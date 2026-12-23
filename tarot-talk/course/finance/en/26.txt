@@ -35,7 +35,48 @@ Work through the four steps on paper before you read the answer.
 ## Three possible answers
 %cards 3 || {g}Yes :: The planet of the matter and the lord of the rising sign are linked, and no malefic breaks the link. || {y}Later :: The planet of the matter looks at the rising sign, but it is not linked with its lord. || {r}Not in this way :: There is no link. Suggest another route for the same need.
 !tip Write every question, your answer and the final result in a notebook. After fifty questions you will know how reliable your own reading is.
-## Quick guide: Chapter 26
-- Take one question, one moment and one chart.
-- The lord of house 1 is the person, and the lord of house 2 is the money.
-- An answer always ends with something the client can do.
+===
+## Will the money come?
+%list question-a
+!if The lord of 2 moves toward a close angle with the lord of 1 or the Moon :: Gain comes. ^ Prashna Tantra, chapter 2, second house, verses 6 to 8 =+3
+!if {L2+benefic or benefic>L2} Benefics join the lord of 2 or look at it :: Gain comes. ^ Prashna Tantra, chapter 2, second house, verses 6 to 8 =+3
+!if {malefic@2} Malefics are in house 2 :: Money comes from far away and with trouble. ~~ {Jupiter>2} ^ Prashna Tantra, chapter 2, second house, verses 6 to 8 =-2
+!if {Jupiter@1} Jupiter is in house 1 :: Money comes soon. ^ Prashna Tantra, chapter 2, second house, verse 12 =+2
+## Will it come back?
+%list question-b
+!if {L1<>L7} The lords of 1 and 7 exchange places :: Lost money comes back. ^ Prashna Tantra, chapter 3, lost things, verse 79 =+3
+!if {L4@1} The lord of 4 is in house 1 :: The money is in its usual place. ~~ {malefic>L4} ^ Prashna Tantra, chapter 3, lost things, verse 76 =+3
+!if {Mars@7,8} Mars is in house 7 or 8 :: It is with another person and does not return easily. ^ Prashna Tantra, chapter 3, lost things, verse 78 =-2
+!if {benefic@11} A benefic is in house 11 :: Lost wealth is recovered soon. ^ Prasna Marga 29.53 =+2
+## Buying and selling
+%list question-c
+!if House 1 and its lord are Strong :: The thing can be bought, and it is useful. ^ Prashna Tantra, chapter 3, trade, verse 184 =+3
+!if Strong planets are in house 11 :: The thing sells at a profit. ^ Prashna Tantra, chapter 3, trade, verse 185 =+2
+## Special combinations
+%list question-combos
+!combo {L1+L2 & L1+Moon & L1@1,2,4,5,7,9,10 & L2@1,2,4,5,7,9,10 or L1+L2 & L1>Moon & Moon>L1 & L1@1,2,4,5,7,9,10 & L2@1,2,4,5,7,9,10 or L1+L2 & rising=Cancer & L1@1,2,4,5,7,9,10 & L2@1,2,4,5,7,9,10 or L1>L2 & L2>L1 & L1+Moon & L1@1,2,4,5,7,9,10 & L2@1,2,4,5,7,9,10 or L1>L2 & L2>L1 & L1>Moon & Moon>L1 & L1@1,2,4,5,7,9,10 & L2@1,2,4,5,7,9,10 or L1>L2 & L2>L1 & rising=Cancer & L1@1,2,4,5,7,9,10 & L2@1,2,4,5,7,9,10} The Moon, the lord of 1 and the lord of 2 are together or look at each other in house 2, an angle or a trine :: The gain is immediate. ^ Prashna Tantra, chapter 2, second house, verse 10 =+5
+!combo {Moon@4,7 & Sun@10 & benefic@1} The Moon is in house 4 or 7, the Sun is in house 10 and a benefic is in house 1 :: Money comes soon. ^ Prashna Tantra, chapter 2, second house, verse 12 =+3
+!combo {Mercury@1 & Moon>1 or Mercury@1 & malefic>1} Mercury is in house 1, and the Moon or a malefic looks at it :: Money comes, and some unpleasant event comes with it. ^ Prashna Tantra, chapter 2, second house, verse 9 =~3
+!combo The lord of 1 is in house 7 and moves toward the lord of 7 :: It is recovered. ^ Prashna Tantra, chapter 3, lost things, verse 91 =+4
+!combo The Moon is in house 1 or 10 and moves toward a benefic :: It is recovered. ^ Prashna Tantra, chapter 3, lost things, verse 84 =+3
+!combo A full Moon is in house 1, and Jupiter or Venus looks at it :: Lost wealth is recovered soon. ^ Prasna Marga 29.53 =+3
+## How to weigh these lines
+- Read the lord of 1, the Moon and the lord of the matter as three votes. Two votes decide the answer.
+- When a quick line and a slow line are both present, say that the money comes in parts.
+### Work it out on one chart
+%kundli s=250 chart=ask1 hl=1g,2y,7b || **The first question again: "Will my late payment arrive?"** // The Moon in house 1 and Mercury in house 7 look at each other. // Ketu is in house 2, and it is a malefic.
+%reading chart=ask1 ch=26
+The answer is the same as in the four steps. The payment comes, and it needs a written reminder.
+===
+!together The Moon, the lord of 1 and the lord of 2 are together or look at each other in house 2, an angle or a trine. Malefics are in house 2 :: The gain is immediate, and some of the money comes from far away and with trouble. ^ Prashna Tantra, chapter 2, second house, verse 10; Prashna Tantra, chapter 2, second house, verses 6 to 8
+!together The lords of 1 and 7 exchange places. Mars is in house 7 or 8 :: Lost money comes back, and it is with another person who does not return it easily. Send a written reminder. ^ Prashna Tantra, chapter 3, lost things, verse 79; Prashna Tantra, chapter 3, lost things, verse 78
+!together Mercury is in house 1, and the Moon or a malefic looks at it. Jupiter is in house 1 :: Money comes soon, and some unpleasant event comes with it. ^ Prashna Tantra, chapter 2, second house, verse 9; Prashna Tantra, chapter 2, second house, verse 12
+!together The support is at least double the pressure :: Say that the answer is yes. Add the pressure as a small warning. ^ Modern practice
+!together The pressure is at least double the support :: Say that the answer is no for now, and another route is needed. Then name the support that is still there. ^ Modern practice
+!together Support and pressure are close to each other :: Both are true. Say the bigger side first, and let the lord of the matter decide. ^ Modern practice
+!mistake The same question is asked again until the answer is good. :: Take one question, one moment and one chart.
+!mistake The question chart is read as a birth chart. :: Use it only for the one question that was asked.
+!mistake The answer ends with yes or no. :: End with something that the client can do.
+!point Take one question, one moment and one chart.
+!point The lord of house 1 is the person, and the lord of house 2 is the money.
+!point An answer always ends with something the client can do.

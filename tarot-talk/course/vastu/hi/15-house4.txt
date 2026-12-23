@@ -16,41 +16,115 @@ Strength basic course ke score card se nikaalte hain. Total 2 ya zyada ho to str
 !tip "Haan, lekin, isliye" answer ka wahi shape hai jo aapne basic course mein seekha tha.
 ===
 ## Har house mein house 4 ka lord
-Yeh table ghar ke questions ke liye hai. Brihat Parashara Hora Shastra 24.37-48 ki verses life ke baaki hisson ke baare mein bhi hain.
-%data lord4
+Yeh matlab bas ghar ke liye hain. Yahi verses life ke doosre parts ki baat bhi karti hain.
+%list lord4
+!if {L4@1} :: Client ko zameen, vehicle aur maa ki khushi milti hai. ~~ {malefic>L4} ^ Brihat Parashara Hora Shastra 24.37 =+3
+!if {L4@2} :: Client family life, savings aur respect enjoy karta hai. ~~ {malefic>L4} ^ Brihat Parashara Hora Shastra 24.38 =+3
+!if {L4@3} :: Client himmat aur apni mehnat se ghar banata hai. ~~ {malefic>L4} ^ Brihat Parashara Hora Shastra 24.39 =+3
+!if {L4@4} :: Ghar life ka strong aur khush hissa hota hai. ~~ {malefic>L4} ^ How to Judge a Horoscope by B. V. Raman, volume 1, page 170 =+3
+!if {L4@5} :: Client khush rehta hai aur apni ability se kamaata hai. ~~ {malefic>L4} ^ Brihat Parashara Hora Shastra 24.41 =+3
+!if {L4@6} :: Ghar ka comfort kam hota hai, aur gusse par dhyan dena hota hai. ~~ {benefic>L4} ^ Brihat Parashara Hora Shastra 24.42 =-3
+!if {L4@7} :: Client ghar aur zameen se khush rehta hai, lekin family property chhod sakta hai. ~~ {malefic>L4} ^ Brihat Parashara Hora Shastra 24.43; How to Judge a Horoscope by B. V. Raman, volume 1, page 170 =+3
+!if {L4@8} :: Ghar ka comfort kam hota hai, aur client apna khud ka ghar banata hai. ~~ {benefic>L4} ^ Brihat Parashara Hora Shastra 24.44; Sarvartha Chintamani 4.168 =-3
+!if {L4@9} :: Client har tarah se khush rehta hai, aur luck uska saath deti hai. ~~ {malefic>L4} ^ Brihat Parashara Hora Shastra 24.45 =+3
+!if {L4@10} :: Kaam se respect aur comfort milta hai. ~~ {malefic>L4} ^ Brihat Parashara Hora Shastra 24.46 =+3
+!if {L4@11} :: Client dil khol kar deta hai aur apna gain khud kamaata hai. ~~ {malefic>L4} ^ Brihat Parashara Hora Shastra 24.47 =+3
+!if {L4@12} :: Client family ki jagah chhodta hai aur kahin aur ghar banata hai. ~! House 12 ghar deta hai, aur woh ghar birthplace se dur hota hai. ^ Sarvartha Chintamani 4.168 =~3
 !rule Sarvartha Chintamani 4.168 :: House 4 ka lord house 12 mein ho, to insaan family ki jagah chhodkar kahin aur ghar banata hai. Woh house 8 mein ho, to insaan apna ghar khud banata hai.
 !remember House 12 mixed sign ka achha example hai. Bachpan ka ghar peeche chhootta hai, lekin doosri jagah naya ghar banta hai.
 ===
+## House 4 mein doosre lords
+Ab sawal ko ulta kijiye. Dekhiye ki house 4 mein aur kaun sa lord baitha hai, kyunki woh apne house ka subject ghar mein laata hai.
+%list lords-in-4
+!if {L1@4} :: Parents se khushi milti hai, aur property milne ke chances achhe hain. ^ Brihat Parashara Hora Shastra 24.4; How to Judge a Horoscope by B. V. Raman, volume 1, page 31 =+2
+!if {L2@4} :: Client kai tarah ka paisa jodta hai. ^ Brihat Parashara Hora Shastra 24.16 =+2
+!if {L3@4} :: Client khush aur intelligent hota hai, aur uske paas paisa hota hai. ^ Brihat Parashara Hora Shastra 24.28 =+2
+!if {L5@4} :: Client khush rehta hai, aur maa aur padhai use support karte hain. ^ Brihat Parashara Hora Shastra 24.52 =+2
+!if {L6@4} :: Client ameer ho sakta hai, lekin ghar ki peace par dhyan dena hota hai. ^ Brihat Parashara Hora Shastra 24.64 =~2
+!if {L7@4} :: Partner ghar se juda hota hai, aur client ke liye sach important hota hai. ^ Brihat Parashara Hora Shastra 24.76 =+2
+!if {L8@4} :: Ghar ka comfort kam hota hai, isliye papers aur repairs par dhyan dijiye. ^ Brihat Parashara Hora Shastra 24.88 =-2
+!if {L9@4} :: Client ko ghar, vehicle aur har comfort milta hai. ^ Brihat Parashara Hora Shastra 24.100 =+2
+!if {L10@4} :: Client ko kaam se vehicle, zameen aur ghar milte hain. ^ Brihat Parashara Hora Shastra 24.112 =+2
+!if {L11@4} :: Maa ki family se gain hota hai, aur ghar aur zameen khushi dete hain. ^ Brihat Parashara Hora Shastra 24.124 =+2
+!if {L12@4} :: Property dheere dheere kam hoti hai, isliye us par bina soche kharch mat kijiye. ^ Brihat Parashara Hora Shastra 24.136 =-2
+===
 ## House 4 mein planets
 %data planets4
+Table mein care batayi gayi hai. Neeche ki list mein har planet ka matlab hai.
+%list planets4 | House 4 mein planets
+!if {Sun@4} :: Client family ke ghar se dur rehta hai, aur mind ko kam hi rest milta hai. ~~ {benefic>4} ^ Chamatkar Chintamani 1.5 =-2
+!if {Moon@4} :: Client ke paas hamesha ghar, family aur vehicle hoti hai. ~~ {malefic>4} ^ Hora Ratnam 7 =+2
+!if {Mars@4} :: Ghar mein disturbance ya repairs hote hain, lekin zameen mil sakti hai. ~! Pehle repairs ke baare mein poochhiye, phir zameen ki baat kijiye. ^ Bhrigu Sutras 3.26; Chamatkar Chintamani 3.4 =~2
+!if {Mercury@4} :: Ghar padhai, papers aur trade se juda hota hai. ^ KP Kundli, page 26 =+2
+!if {Jupiter@4} :: Client khush rehta hai aur zameen ka owner hota hai, aur ghar mandir jaisa lagta hai. ~~ {malefic>4} ^ Bhrigu Sutras 5.19; Bharatiya Jyotish, page 304 =+2
+!if {Venus@4} :: Client ko apna ghar milta hai, aksar shaadi ke baad. ^ Katwe, page 285 =+2
+!if {Saturn@4} :: Yeh property ke liye bura nahi hai, aur client zameen ka owner ban sakta hai. ^ Hora Shatak, page 93 =~2
+!if {Rahu@4} :: Rent ke ya doosre ke ghar mein khushi kam milti hai, aur apne ghar mein peace milta hai. ~~ {benefic>4} ^ Oak, page 191 =-2
+!if {Ketu@4} :: Client ghar par zyada time nahi rukta aur aksar dur rehta hai. ~~ {benefic>4} ^ Chamatkar Chintamani 9.4; Hora Ratnam 3.112 =-2
+===
+%list looks4 | House 4 par nazar aur natural rulers
+!if {benefic>4} :: Ghar ki life ko protection aur pyaar milta hai. ^ Sarvartha Chintamani 4.97 =+1
+!if {benefic>L4} :: Hard planet jo loss dikhata hai, woh aam taur par nahi hota. ^ Sarvartha Chintamani 4.77-78 =+1
+!if {malefic>L4} :: Zameen ya ghar mein loss ho sakta hai, isliye papers aur insurance theek rakhiye. ~x {benefic>L4} ^ Sarvartha Chintamani 4.77-78 =-1
+!if {Saturn>4} :: Zameen patience se mil sakti hai, aur building ke kaam mein time lagta hai. ^ Hora Shatak, page 93 =~1
+!if {Mars=strong} :: Mangal zameen ka natural ruler hai, isliye zameen ko support milta hai. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 18 =+1
+!if {Venus=strong} :: Ghar ke comfort aur beauty ko support milta hai. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 18 =+1
+!if {Mars=weak} :: Zameen khareedne ke liye zyada taiyari chahiye. ~~ {Jupiter>Mars} ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 18 =-1
 !rule Sarvartha Chintamani 6.83-84 :: House 4 ka planet rehne ki jagah batata hai: Surya se jungle jaisi jagah, Chandra se gharelu jagah, Mangal se wall wali jagah, Budh se garden, Guru se temple jaisi jagah aur Shukra se paani ke paas ki jagah.
 House 4 mein do ya teen planets hon, to mixed description milta hai. Sabse strong planet ki baat sabse saaf dikhti hai.
 ===
-## Purani books ke strong signs
-| Kundli mein sign | Reading |
-| Rising sign ka lord aur house 4 ka lord saath baithe hain. | Ghar zyada aasani se milta hai. |
-| Yeh dono lords ek doosre ke sign mein hain. | Insaan apni mehnat se ghar banata hai. |
-| House 4 ka lord house 1, 4, 7 ya 10 mein strong hai, aur us par Guru ya Shukra ki nazar hai. | Achhe ghar ko support hai. |
-| House 4 aur 10 ke lords ek doosre ke sign mein hain, aur Mangal strong hai. | Zameen ko achha support hai. |
-| House 9 ka strong lord, house 4 mein uske lord ke saath baitha hai. | Sundar ghar ko support hai. |
-^ Sarvartha Chintamani 4.55-58, 4.79-85 and Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 19
-## Purani books ke mushkil signs
-| Kundli mein sign | Aap kya kahenge |
-| House 4 ka lord malefic planets ke saath house 6, 8 ya 12 mein hai. | Papers, insurance aur repairs theek rakhiye. |
-| Kai malefic planets house 4 ke lord ke saath hain ya us par nazar daalte hain. | Jaldi mein mat khareediye. |
-| House 6 ya uska lord house 4 se juda hai. | Home loan ho sakta hai, isliye pehle monthly payment plan kijiye. |
-| House 4 ka lord weak hai aur Rahu ke saath bhi baitha hai. | Har paper lawyer se check karwaiye. |
-^ Sarvartha Chintamani 4.63 and 4.77-78, Jataka Tattva F.97 and Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 19
+## Ghar aur zameen ke special combinations
+Combination mein saare parts ek saath hone chahiye. Uska weight kisi bhi akeli line se zyada hota hai.
+%list home-support | Ghar ko support karne wale special combinations
+!combo {L1@1 & L4@1} :: Client ko ghar milta hai. ^ Sarvartha Chintamani 4.55 =+4
+!combo {L1@4 & L4@4} :: Ghar achanak milta hai. ^ Jataka Tattva F.90; Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 19 =+4
+!combo {L1@4 & L4@1} House 1 aur house 4 ke lords ek doosre ke sign mein hain :: Client apni kamaai se ghar banata hai. ^ Jataka Tattva F.81; Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 19 =+4
+!combo {L4=strong & L4@angle & benefic>L4} :: Client ko ghar milta hai. ^ Sarvartha Chintamani 4.56; Jataka Tattva F.82 =+5
+!combo {L9@4 & L4@4 & L9=strong} :: Ghar sundar hota hai aur uska design alag hota hai. ^ Sarvartha Chintamani 4.58 =+4
+!combo {L3+benefic & L3=strong & L4=strong} :: Ghar mein ek se zyada floors aur boundary wall hoti hai. ^ Sarvartha Chintamani 4.59 =+4
+!combo {L4+L10+Saturn & L4@angle} :: Building mein kai floors hote hain aur uska look alag hota hai. ^ Sarvartha Chintamani 4.62 =+4
+!combo {L4<>L10 & Mars=strong} :: Client ke paas achhi zameen hoti hai. ^ Sarvartha Chintamani 4.79; Jataka Tattva F.103 =+5
+!combo {L4+L3 or L4+Mars} :: Zameen bhaiyon ke zariye milti hai. ^ Sarvartha Chintamani 4.82; Jataka Tattva F.107 =+3
+!combo {L6@4 & L6=strong or L4@6 & L4=strong} :: Zameen ek dispute ke baad milti hai. ^ Sarvartha Chintamani 4.87; Jataka Tattva F.110 =~3
+!combo {Moon@4 & Venus@4 & Mars=strong} :: Ghar bade plot par hota hai. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 18 =+4
+!combo {L2@9 & L9@2} House 2 aur house 9 ke lords ek doosre ke sign mein hain :: Zameen, ghar aur property milti hai. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 19 =+4
+!combo {L1+L7 & L1@1,4 & benefic>L1} :: Ghar family se ya shaadi se bina maange milta hai. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 19 =+4
+!combo {benefic@3 & benefic@5} House 3 aur house 5 mein benefic planets hain, yaani house 4 ke dono taraf :: Client ghar mein khush rehta hai aur use respect milti hai. ^ Sarvartha Chintamani 4.97 =+4
+!combo House 4 mein Shukra, Chandra, Budh ya Guru ka sign hai, aur woh strong hai :: Client ko comfort aur special fayde milte hain. ^ Sarvartha Chintamani 4.107 =+3
+!combo {Sun@4 & Sun=strong} :: Apna ghar aur property middle age mein milte hain. ^ Graha Vichar by H. N. Katwe, page 43 =+3
+!combo {L2@4 & L11@4 & L4@10,11} :: Ghar aur savings saath mein badhte hain. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 19 =+5
+!combo {L4@7 & L4+Jupiter} :: Ghar ko partner se aur achhi advice se help milti hai. ~~ {malefic>L4} ^ Modern practice =+4
+===
+%list home-path | Ghar kaise milega, yeh batane wale special combinations
+!combo {L2@4 or L6@4 or L2+L4 or L6+L4} House 2 ya 6 ka lord, house 4 ke lord ke saath hai ya house 4 mein hai :: Ghar loan se banta hai. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 19 =~1
+!combo {L8@4 or L8+L4 or L8@1} House 8 ka lord house 4 ya 1 se juda hai :: Property family se mil sakti hai. ^ Saral Jyotish, page 120 =~1
+!combo {Venus@7 & L4@7} :: Zameen partner ke zariye milti hai. ^ Sarvartha Chintamani 4.86; Jataka Tattva F.109 =+4
+!combo {Venus@4 & Venus@Cancer,Scorpio,Pisces} :: Client ek ghar mein settle nahi hota. ^ Graha Vichar by H. N. Katwe, page 285 =~3
+%list home-care | Jin special combinations mein care chahiye
+!combo {malefic@4 & Jupiter=weak & L4=weak} :: Paisa hota hai, lekin client ko ghar mein khushi nahi lagti. ~~ {benefic>L4} ^ Sarvartha Chintamani 4.101 =-4
+!combo {L4=weak & malefic>L4 & malefic>Mars} :: Zameen ya ghar haath se jaa sakta hai, isliye papers aur insurance check kijiye. ~~ {benefic>L4} ^ Sarvartha Chintamani 4.90; Jataka Tattva F.113 =-5
+!combo {L4@2 & L4=weak & malefic>L4} :: Zameen haath se jaa sakti hai, isliye use bina soche girvi mat rakhiye. ~~ {benefic>L4} ^ Sarvartha Chintamani 4.93 =-4
+!combo {L4=exalted & malefic+L4} :: Zameen baad mein bik sakti hai. ~~ {benefic>L4} ^ Sarvartha Chintamani 4.93 =-4
+!combo {Sun@4 & Sun=weak & malefic>Sun or Mars@4 & Mars=weak & malefic>Mars} Weak Surya ya Mangal house 4 mein hai, aur us par malefic planets ki nazar hai :: Laaparwahi se property ka nuksan hota hai, isliye har date aur paper sambhal kar rakhiye. ~~ {benefic>L4} ^ Sarvartha Chintamani 4.104 =-3
+!combo {L10@4 & malefic@4} :: Kaam ya business ki wajah se zameen jaa sakti hai. ~~ {benefic>L4} ^ Jataka Tattva F.118 =-3
+!combo {L4@10 & Sun@10} :: Zameen ke tax aur government papers par dhyan dijiye. ~~ {benefic>L4} ^ Jataka Tattva F.120 =-3
+!combo {L4@6,8,12 & malefic+L4} :: Papers, insurance aur repairs theek rakhiye. ~~ {benefic>L4} ^ Sarvartha Chintamani 4.63 =-4
+!combo {L4=weak & Rahu+L4} :: Paisa dene se pehle lawyer har paper check kare. ~~ {benefic>L4} ^ Jataka Tattva F.97 =-4
+!combo {Rahu@4 & Saturn>4} :: Apna ghar patience aur sahi papers se milta hai. ~~ {benefic>4} ^ Modern practice =-3
+!combo {Ketu@4 & Saturn>4} :: Abhi rent par rehna comfortable hai, aur khareedne ke liye slow plan chahiye. ~~ {benefic>4} ^ Modern practice =-3
 !rule Sarvartha Chintamani 4.77-78 :: House 4 ke lord par malefic planets hon, to loss ho sakta hai. Us par benefic planet ki nazar ho, to aisa loss nahi hota.
 !caution Kisi se kabhi mat kahiye ki unka ghar chala jayega. Papers, savings, repairs aur time ki baat kijiye. Yeh chaar cheezein unke haath mein hain.
+!together House 4 ka lord strong hai, house 4 ka lord angle mein (house 1, 4, 7 ya 10) hai aur ek benefic planet house 4 ke lord ko dekhta hai (+5). Guru house 4 mein hai (+2). Mangal strong hai (+1) :: Ghar, zameen aur peace, teenon ko support hai. Aap confidence se bol sakte hain. **Support 8 hai, aur pressure 0 hai.** ^ Modern practice
+!together House 4 ka lord house 10 mein hai (+3). Surya house 4 mein hai (−2). Ek malefic planet house 4 ke lord ko dekhta hai (−1) :: Kaam se ghar milta hai, lekin client ko wahan kam rest milta hai. Papers check kijiye aur ghar ke liye time nikaaliye. **Support 3 hai, aur pressure 3 hai.** ^ Modern practice
+!together House 4 ka lord weak hai aur Rahu aur house 4 ka lord saath mein hain (−4). Ketu house 4 mein hai (−2). Ek benefic planet house 4 ke lord ko dekhta hai (+1) :: Chart papers mein care maangta hai. Kuch time rent par rehna safe choice hai. **Support 1 hai, aur pressure 6 hai.** ^ Modern practice
+!mistake House 4 mein ek malefic planet dekhkar aap keh dete hain ki ghar nahi hoga :: Lord, nazar aur time bhi check kijiye.
+!mistake Aap house 4 ke Mangal ya Shani ko bas pareshani maante hain :: Dono zameen bhi de sakte hain, repairs ya patience ke saath.
+!mistake Aap combination ke parts ko dobara count karte hain :: Combination apne parts ki jagah le leta hai.
+!point Pehle house 4, phir uska lord, phir nazar aur phir combinations padhiye.
+!point Achhe house mein baithe strong lord ka weight ek mushkil planet se zyada hota hai.
+!point Papers, savings, repairs aur time ki baat kijiye, aur ghar jaane ki baat kabhi mat kijiye.
 ===
-## Ghar aur zameen ke kuch aur signs
-| Kundli mein sign | Reading |
-| House 1 aur 7 ke lords saath house 1 ya 4 mein hain, aur un par benefic planet ki nazar hai. | Ghar family ya shaadi se mil sakta hai. |
-| House 2 aur 11 ke lords house 4 mein hain, aur house 4 ka lord house 10 ya 11 mein hai. | Ghar aur savings saath badhte hain. |
-| House 4 aur 10 ke lords, Shani aur Mangal ke saath angle house, trine house ya house 3 ya 11 mein hain. | Kai buildings ya kaam ki jagahein ho sakti hain. |
-| House 2 ya 6 ka lord house 4 ya uske lord se juda hai. | Ghar loan se banta hai. |
-^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 19 and 58
+## Kitne ghar?
 !rule Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 58 :: House 1, 2 aur 4 ke lords dekhiye. Inme se jitne lords house 1, 4, 5, 7, 9 ya 10 mein hain, utne zyada ghar ho sakte hain.
 !example Rohan ka Budh house 1 aur 4 ka lord hai aur house 7 mein hai. Chandra house 2 ka lord hai aur house 4 mein hai. Teeno lords is test mein pass hain. Aap kehte hain, "Property aapke liye strong topic hai." Aap yeh nahi kehte, "Aapke teen ghar honge."
 ## Shani aur construction
@@ -70,6 +144,16 @@ Aaj ke kuch teachers kundli ke har house ko building ke ek hisse se jodte hain. 
 ## Do kundli saath-saath
 %kundli s=295 f=12.5 chart=geeta hl=4b || **Geeta** ke house 4 mein Aries hai. Iska lord Mangal usi house mein Surya ke saath baitha hai. Mangal ka total 2 hai, isliye woh strong hai. House 10 se Shani aur Chandra ki nazar is house par hai. // Reading saaf hai. Is life mein ghar aur zameen strong topics hain. Surya aur Mangal garmi bhi laate hain, isliye ghar ki behes mein dhyan rakhna chahiye.
 %kundli s=295 f=12.5 chart=kabir hl=4b,8r || **Kabir** ke house 4 mein Virgo hai. Ketu wahan baitha hai, aur house 7 se Shani ki nazar hai. Iska lord Budh house 8 mein hai, aur uska total -1 hai, isliye woh weak hai. // Mangal 2 ke saath strong hai, isliye zameen ka chance khatam nahi hai. // Reading narm hai. "Abhi rent par rehna theek hai. Lagataar savings kijiye, aur doosron ko dekhkar mat khareediye."
+===
+## Rohan ke house 4 ko weigh kijiye
+Is chapter ki jo bhi line Rohan ke liye sach hai, woh is table mein hai.
+%reading chart=rohan list=lord4,lords-in-4,planets4,looks4,home-support,home-path,home-care
+===
+## Geeta aur Kabir ko weigh kijiye
+**Yeh Geeta ka chart hai.**
+%reading chart=geeta list=lord4,lords-in-4,planets4,looks4,home-support,home-path,home-care
+**Yeh Kabir ka chart hai.**
+%reading chart=kabir list=lord4,lords-in-4,planets4,looks4,home-support,home-path,home-care
 ===
 ## Practice
 %kundli s=295 f=12.5 chart=riya hl=4b || Riya ki kundli par paanch steps use kijiye. Guru ka total 2 hai, Mangal ka 1, Budh ka 3 aur Shukra ka -2.

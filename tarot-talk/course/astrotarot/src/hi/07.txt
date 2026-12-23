@@ -1,0 +1,33 @@
+@level 2 | 22 major cards | Aap saat planets, barah signs aur teen elements ko pictures ki tarah milenge. | har major card ko simple words mein samjhana; use uske planet, sign ya element se jodna; uski achhi side aur hurdle bataana; question badalne par matlab badalna
+@ch 7 | Saat planet cards | Saat major cards saat planets ke hain. Inmein se koi aaye to turant birth chart mein us planet ko dekhiye.
+@can har planet card ka planet bataana; card ko uske planet ke house aur strength ke saath padhna; card ko love, kaam, paise aur ghar ke questions mein use karna
+## Card ke pages kaise padhein
+Card ka pehla page uski picture, uska core aur das conditions dikhata hai. Doosra page uske apne cards, special pairs aur client se kehne wali ek line dikhata hai.
+%legend
+| Page par word{30} | Yeh kya batata hai |
+| Achhi side | Card achhe se use ho to yeh deta hai. |
+| Hurdle | Card is galti ya mushkil ki warning deta hai. |
+| Neighbours help karte hain | Dono sides par same ya friendly element ke cards hain. |
+| Neighbours opposite hain | Dono sides par opposite element ke cards hain. |
+| Planet strong ya weak hai | Birth chart se planet ka score use kijiye, jaise aapne basic course mein seekha. |
+| Dasha chal rahi hai | Is planet ki mahadasha ya antardasha active hai. |
+### Saaton ek nazar mein
+%data planetcards
+^ Golden Dawn, Book T, Meanings of the Twenty-Two Keys
+%list ch7-planets | Main card planet card hai
+!if Uska planet question ke house mein baitha hai :: Card aur chart bilkul ek hi matter ki baat karte hain. ^ Modern practice =+3
+!if Uska planet question ke house ka lord hai :: Card us insaan ya force ka naam leta hai jo matter decide karti hai. ^ Modern practice =+3
+!if Uska planet birth chart mein retrograde hai :: Matter khatam hone se pehle repeat ya review hota hai. ^ Modern practice =~1
+!if Uska planet birth chart mein combust hai :: Insaan is zaroorat ko chhupata hai, ya koi powerful insaan use dhak deta hai. ^ Modern practice =-1
+!if Do ya zyada planet cards saath aate hain :: Chart ki kai forces active hain. Chal rahi dasha ka planet pehle padhiye. ^ Modern practice =~2
+%list ch7-special | Special combinations
+!combo Planet card chal rahi mahadasha ke lord ka hai :: Card poore period ki baat karta hai, bas is mahine ki nahi. ^ Modern practice =+4
+!combo Planet card reversed hai, aur uska planet chart mein weak hai :: Card ka hurdle ek purana pattern hai. Roz ki chhoti practice dijiye. ^ Modern practice =-4
+!combo Planet card seedha hai, aur uska planet chart mein strong hai :: Card jo gift dikhata hai, woh client ke paas pehle se hai. ^ Modern practice =+4
+%%gen cards M19 M2 M16 M1 M10 M3 M21
+%%gen guide 7
+## Planet cards ki practice
+%row 92 M19:Surya; M2:Chandra; M16:Mangal; M1:Budh; M10:Guru; M3:Shukra
+?? Ghar ke question mein Tower aata hai, aur Mangal house 4 mein baitha hai. Aap kya sochenge? :: Ghar mein behas, repair ya property ke matter ke baare mein sochiye. Shaanti se poochhiye, aur kabhi disaster ki baat mat kijiye.
+?? Empress main card hai, aur Shukra chart mein weak hai. Kya badalta hai? :: Love aur comfort ki wish hai, lekin insaan pyaar paane ke liye bahut zyada deta hai.
+?? Shani ko kaun sa card dikhata hai, aur wahan Shani kya laata hai? :: World Shani ka card hai. Woh aisi lambi duty dikhata hai jo poori tarah complete hoti hai.

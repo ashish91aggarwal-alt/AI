@@ -1,0 +1,34 @@
+@ch 4 | Taras and special stars | Your fingers learn to count to 27.
+%sheets
+## One line worked out
+%steps Subtract and add 1 :: The birth star is Revati (27), and the star of the day is Rohini (4). 4 − 27 + 1 = −22. || Add 27 when needed :: −22 + 27 = 5. || Read the tara :: Number 5 is Obstacle, so this is a careful day.
+%sheet easy | 38 | 20 | Count the tara: first round
+%drill taracount n=16 seed=41
+%sheet easy | 38 | 15 | Count the tara: second round
+%drill taracount n=16 seed=42
+%sheet easy | 38 | 20 | Tara tables for Rohini and Ashlesha
+%drill taratable star=4
+%drill taratable star=9
+**Which three groups ask for care? Write one careful habit for such a day.**
+%blank 2
+@@ The careful groups are 3, 5 and 7. A good habit is to read a paper twice before you sign it and to start new work on another day.
+%sheet easy | 38 | 20 | Tara tables for Swati and Shravana
+%drill taratable star=15
+%drill taratable star=22
+**Which three groups ask for care? Write one careful habit for such a day.**
+%blank 2
+@@ The careful groups are 3, 5 and 7. A good habit is to read a paper twice before you sign it and to start new work on another day.
+%sheet easy | 38 | 20 | Tara tables for Purva Ashadha and Uttara Bhadrapada
+%drill taratable star=20
+%drill taratable star=26
+**Which three groups ask for care? Write one careful habit for such a day.**
+%blank 2
+@@ The careful groups are 3, 5 and 7. A good habit is to read a paper twice before you sign it and to start new work on another day.
+%sheet medium | 39 | 15 | The special stars of eight people
+Count from each birth star. The first star of the count is the birth star itself.
+%drill specialof n=4 seed=43
+%drill specialof n=4 seed=44
+%sheet medium | 38 | 25 | What does the tara of the day mean?
+%drill condmean list=tara-day,tara-work,tara-marriage n=11 seed=45
+%sheet medium | 39 | 25 | What does a planet in a special star mean?
+%drill condmean list=special-10,special-16,special-19,special-23,special-25 n=11 seed=46

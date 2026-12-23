@@ -32,16 +32,63 @@ Notice the shape of the answer. It says yes, it gives the condition, and it ends
 ## If the result is Low or Medium
 %cards 2 || {y}Medium :: Name the part that says no. If only time says no, tell the person when the next helpful period begins. || {r}Low :: Do not promise growth. Protect the income that already comes, and work on one skill. Then look at the next sub-period.
 ===
+## What the income houses mean
+%list income-a
+!if {L10+benefic or L10@1,2,4,5,7,9,10,11} The lord of 10 is with a benefic or in a good house :: Income from work is steady. ^ Brihat Parashara Hora Shastra 21.4 =+3
+!if {L11=exalted} The lord of 11 is exalted, even if it is combust :: Gains are many. ^ Brihat Parashara Hora Shastra 22.2 =+3
+!if House 11 is looked at by more benefics than malefics :: Gain is large. ^ Jataka Tattva P.2 =+1
+!if {benefic@11} Benefics are in house 11 :: Gains come by fair means. ^ Jataka Tattva P.1 =+2
+!if {L2+L10} The lord of 2 is with the lord of 10 :: Money comes quickly through work. ^ Sarvartha Chintamani 3.89 =+3
+!if {L1>L2} The lord of 1 looks at the lord of 2 :: The person earns by personal ability. ^ Sarvartha Chintamani 3.62 =+3
+!if {L1@2,9} The lord of 1 is in house 2 or 9 :: A valuable gain can come. ~~ {malefic>L1} ^ Jataka Tattva D.44 =+3
+## Where the money comes from: a planet in house 10 from the rising sign or the Moon
+%list income-b
+!if {Sun@10 or Sun@Moon10} The Sun is in house 10 from the rising sign or from the Moon :: Money comes through the father. ^ Jataka Parijata 15.43 =+2
+!if {Moon@10} The Moon is in house 10 :: Money comes through the mother. ^ Jataka Parijata 15.43 =+2
+!if {Mars@10 or Mars@Moon10} Mars is in house 10 from the rising sign or from the Moon :: Money comes through competition. ^ Jataka Parijata 15.43 =+2
+!if {Mercury@10 or Mercury@Moon10} Mercury is in house 10 from the rising sign or from the Moon :: Money comes through friends. ^ Jataka Parijata 15.43 =+2
+!if {Jupiter@10 or Jupiter@Moon10} Jupiter is in house 10 from the rising sign or from the Moon :: Money comes through brothers. ^ Jataka Parijata 15.43 =+2
+!if {Venus@10 or Venus@Moon10} Venus is in house 10 from the rising sign or from the Moon :: Money comes through the spouse. ^ Jataka Parijata 15.43 =+2
+!if {Saturn@10 or Saturn@Moon10} Saturn is in house 10 from the rising sign or from the Moon :: Money comes through workers and service. ^ Jataka Parijata 15.43 =+2
+## Special combinations
+%list income-combos
+!combo {L10@6,8,12 & L10+malefic} The lord of 10 is in house 6, 8 or 12 with a malefic :: Income from work comes and goes. ^ Brihat Parashara Hora Shastra 21.4 =-4
+!combo {L11+benefic & L11@1,4,5,7,9,10} The lord of 11 is with a benefic in an angle or a trine :: Income is supported in the middle years. ^ Brihat Parashara Hora Shastra 22.5 =+4
+!combo {benefic@11 & malefic@11} Benefics and malefics are both in house 11 :: Some gains come easily, and others come through hard bargaining. ^ Jataka Tattva P.1 =~3
+!combo {Jupiter@11 & Moon@2 & Venus@9} Jupiter is in house 11, the Moon is in house 2 and Venus is in house 9 :: Income and savings are large. ^ Brihat Parashara Hora Shastra 22.6 =+4
+!combo {Jupiter@9 & Mercury@9 & Moon@9} Jupiter, Mercury and the Moon are in house 9 :: Wealth, luck and valuables come. ^ Brihat Parashara Hora Shastra 22.7 =+3
+!combo {L1+L2 & L1+L11 & L1@1,4,5,7,9,10 & benefic>L1} The lords of 1, 2 and 11 are together in an angle or a trine, and a benefic looks at them :: Earning grows by own effort in the middle years. ^ Sarvartha Chintamani 3.57 =+4
+## How to weigh these lines
+- When house 10 is good and house 11 is weak, the person works well and is paid late or too little. Look at the price and the contract.
+- When house 11 is good and house 10 is weak, money comes, and the kind of work changes.
+### Work it out on one chart
+%kundli s=250 chart=farida hl=10b,11y || **Farida.** // The Sun is the lord of house 10, and it sits in house 2. // The Moon sits in house 10. // Jupiter and Saturn sit in house 11.
+%reading chart=farida ch=13
+!example "Farida, your income has strong support, and your work is steady. Some gains will come easily. For the others you must talk about the price, and that is normal for your chart."
+===
 ## Practise: Farida
 %kundli s=280 chart=farida hl=11y || Scorpio rises, and house 11 is Virgo. // Jupiter and Saturn sit there. // Its lord Mercury sits in house 2. // Her result for income is **Medium**, because Votes 1 and 2 say yes and Vote 3 says no.
 %data jup_farida
 ?? What are the two sources of Farida's income? :: Jupiter gives gains through knowledge and advice. Saturn gives gains through industry, labour and farming.
 ?? Which vote is missing, and why? :: Vote 3 is missing. Saturn's sub-period has a link with house 11, but neither Jupiter nor Saturn gives a helpful transit from her Moon in Leo.
-?? When does the next helpful transit of Jupiter begin? :: Jupiter enters Virgo on 27 November 2027. Virgo is the 2nd sign from her Moon.
-?? Jupiter leaves Virgo for Leo in February 2028. What will you tell her? :: The help comes in parts. It returns when Jupiter comes back to Virgo on 25 July 2028. So she should prepare her price list and clients in the quiet months.
+?? When does the next helpful transit of Jupiter begin? :: Jupiter enters Virgo on 26 November 2027. Virgo is the 2nd sign from her Moon.
+?? Jupiter leaves Virgo for Leo in February 2028. What will you tell her? :: The help comes in parts. It returns when Jupiter comes back to Virgo on 24 July 2028. So she should prepare her price list and clients in the quiet months.
 ===
 ## Quick guide: Chapter 13
 %flow House 10::How steady the work is. > House 11::Where gains come from. > Dasha and transit::When effort counts most. > One action::What the client does this month.
-- A strong lord of 11 in its own house gives many gains.
-- A combust or debilitated lord of 11 asks for patience and a second source.
-- If only time says no, give the date of the next helpful transit.
+===
+## The remedies for this topic
+These lines belong to the fixed set of this course. Choose from them, and tell the client the reason as well.
+!rem uneven-income | Income comes unevenly. The lord of house 10 or 11 is Weak, or it sits in house 6, 8 or 12. :: All income goes into one account. The client takes a fixed amount from it each month, and this amount is the average of the three weakest months. A bill is sent on the day the work ends. If the client wishes, the client can also say a short prayer to Lakshmi at the workplace on Friday. ~w The full months carry the empty months. An early bill brings the money sooner. ~d Do it for one year, because the months must balance each other. ~! The fixed amount must stay below the real average. ^ Brihat Parashara Hora Shastra 24.114 to 24.132; Common tradition; Modern practice
+!together The lord of 2 is with the lord of 10. Mercury is in house 10 from the rising sign or from the Moon :: Money comes quickly through work, and friends bring more of it. ^ Sarvartha Chintamani 3.89; Jataka Parijata 15.43
+!together The lord of 11 is exalted, even if it is combust. Benefics and malefics are both in house 11 :: Gains are many. Some come easily, and others need hard bargaining. ^ Brihat Parashara Hora Shastra 22.2; Jataka Tattva P.1
+!together The lord of 11 is with a benefic in an angle or a trine. The lord of 10 is in house 6, 8 or 12 with a malefic :: Gains are supported in the middle years, and income from work comes and goes. So keep a reserve. ^ Brihat Parashara Hora Shastra 22.5; Brihat Parashara Hora Shastra 21.4
+!together The support is at least double the pressure :: Say that income can grow. Add the pressure as a small warning. ^ Modern practice
+!together The pressure is at least double the support :: Say that income needs patience and a second source. Then name the support that is still there. ^ Modern practice
+!together Support and pressure are close to each other :: Both are true. Say the bigger side first, and let the period show when each side comes. ^ Modern practice
+!mistake House 10 and house 11 are read as one thing. :: Read house 10 for the work and house 11 for the reward.
+!mistake A good transit is promised as a pay rise. :: Give it as a time for effort, and never promise an amount.
+!mistake The answer stops when only the time vote says no. :: Give the date of the next helpful transit.
+!point A strong lord of 11 in its own house gives many gains.
+!point A combust or debilitated lord of 11 asks for patience and a second source.
+!point If only time says no, give the date of the next helpful transit.

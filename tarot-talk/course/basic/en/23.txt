@@ -16,9 +16,25 @@ If one of these feels weak, open Volume 1 again and read the quick guide of that
 ====
 @sec Contents
 %toc
+====
+@sec Eleven complete consultations
+Every client topic of this volume has one complete consultation. It begins with the first sentence of the client, and it ends with the words that the client takes home. All eleven people are made-up, and every one of them has a different rising sign.
+%clientlist
+### The nine parts of a consultation
+| Part | What you do |
+| 1. What the client asks | You write down the story and the questions in the words of the client. |
+| 2. Making the chart | You type the birth details into the app, and you check the house of every planet by hand. |
+| 3. Reading the chart | You read only the houses that belong to the question, and you take the first two votes. |
+| 4. Mahadasha and antardasha | You read which topics are active now. The mahadasha is the main dasha, and the antardasha is the internal dasha. |
+| 5. Gochar: the transits | You read the sky of the day, and you take the third vote. |
+| 6. Weighing | You add the points of the condition lists, and you compare them with the votes. |
+| 7. Answers to the questions | You answer every question of the client in simple words. |
+| 8. Remedies | You choose one planet, and you take the remedies only from the numbered tables of this book. |
+| 9. What the client takes home | You say the most important points once more, slowly. |
+!picture Read a consultation like a play. Cover the answers with a paper, say your own answer aloud, and then compare both.
 @level 5 | Consultation | This is the real work. This level has the topics that clients bring to you. Every chapter has the same structure, so you can find a page quickly even while you are talking to a client. | talk about every main topic of life; ask the right questions on every topic; give safe remedies; know when to send a client to a doctor, a lawyer or a counsellor
 @ch 23 | Health | You are not a doctor, and you should not try to be one. Your work is to remind the client to take care, and to send them to a doctor in time.
-@can see the general strength of the body in a chart; tell the client in soft words where to be careful; never name an illness
+@can see the general strength of the body in a chart; tell the client in soft words where to be careful; never name an illness; weigh strength and care with an exact condition list
 !caution **There are three things that you must never do.** 1. Do not name an illness or guess the result of a test. // 2. Do not say, "Stop your medicine." // 3. Do not talk about death or the length of life, even if the client asks. // The translator of Phaladeepika 14.11 also writes that health needs great care and understanding before you speak.
 ## What the client asks
 %cards 3 || {b}"I am always tired." :: Look at house 1, the Sun and the daily routine. || {p}"I cannot sleep." :: Look at the Moon, house 4 and house 12. || {r}"Do I have a serious illness?" :: **The chart cannot answer this.** Send the client to a doctor.
@@ -66,6 +82,56 @@ The houses follow the same order. House 1 is the head, and house 12 is the feet.
 !rule Phaladeepika 15.18 and Uttara Kalamrita 4.16 :: **9.** A malefic in house 6 gives a good **power to fight** trouble. ~~ If that planet is debilitated or combust, this power is less.
 !rule Phaladeepika 15.10 :: **10.** The lord of house 1 protects the person even if it is a malefic. ~! So do not be afraid if Saturn or Mars is the lord of house 1.
 ===
+## Condition list: strength and care
+Every line speaks about strength, rest and habits. No line is about an illness, and you should never turn it into one.
+%list health
+!if {L1@1} :: The body is strong, and the person recovers quickly. ^ Brihat Parashara Hora Shastra 24.1 =+3
+!if {L1@4,5,7,9,10} :: The body gets support, and comfort comes easily. ^ Brihat Parashara Hora Shastra 12.1 =+3
+!if {L1@2,3,11} :: The energy goes into work, family and gains, so the person should also keep time for exercise. ^ Phaladeepika 15.1 =~3
+!if {L1@6} :: The person is strong in a fight but uses too much energy. A fixed routine is necessary. ~~ {benefic>L1} ^ Brihat Parashara Hora Shastra 12.1 =-3
+!if {L1@8} :: The energy goes up and down. A regular check-up brings peace. ~~ {benefic>L1} ^ Brihat Parashara Hora Shastra 12.1 =-3
+!if {L1@12} :: The person gives a lot of energy to others and rests too little. ~~ {benefic>L1} ^ Brihat Parashara Hora Shastra 12.1 =-3
+!if {L6@1} :: The person works very hard and does not notice when they are tired. ~~ {Jupiter>1} ^ Brihat Parashara Hora Shastra 24.61 =-2
+!if {L6@6} :: The power to fight trouble is good. ^ Phaladeepika 15.18 =+2
+!if {L8@1} :: The body needs regular care, and the person should not ignore small signs. ~~ {Jupiter>1} ^ Brihat Parashara Hora Shastra 24.85 =-2
+!if {L12@1} :: Sleep and expenses of energy need attention. ^ Brihat Parashara Hora Shastra 24.133 =-2
+!if {Jupiter@1} :: Many difficulties become lighter. ~x {Jupiter=debilitated or Jupiter=combust} ^ Phaladeepika 13.22 =+2
+!if {Venus@1 or Mercury@1} Venus or Mercury is in house 1 :: The body and the face look fresh. ^ Brihat Parashara Hora Shastra 12.4 =+2
+!if {Sun@1} :: The energy is high, but heat and anger tire the person. ^ Jataka Parijata 8.56 =~2
+!if {Mars@1} :: The person is active and hurries, so small injuries are possible. They should slow down. ^ Phaladeepika 8.8 =~2
+!if {Saturn@1} :: The body tires early, so sleep, warmth and stretching help. ~x {Saturn=own or Saturn=exalted} ^ Hora Sara 21.39-40 =-2
+!if {Rahu@1 or Ketu@1} Rahu or Ketu is in house 1 :: The person thinks too much about the body. Less screen and more fresh air help. ~~ {Jupiter>1} ^ Modern practice =-2
+!if {Sun@6} :: The person recovers through discipline and wins over trouble. ^ Hora Ratnam 3.18 =+2
+!if {Mars@6} :: The power to fight is strong. ~~ {Mars=debilitated} ^ Bhrigu Sutras 3.46-53 =+2
+!if {Saturn@6} :: The person becomes strong through a routine. ^ Hora Ratnam 3.90 =+2
+!if {Rahu@6} :: The person finds a new way out of trouble. ^ Mansagari 2.Ra6 =+2
+!if {Moon@6} :: Food and digestion follow the mood, so meals need a fixed time. ~~ {Jupiter>Moon} ^ Brihat Jataka 20.4 =-2
+!if {Moon@8} :: The person hides worry. Talking to someone early helps. ~~ {Jupiter>Moon} ^ Brihat Jataka 20.5 =-2
+!if {Moon@12} :: Sleep is light, and the mind needs quiet time at night. ~~ {Jupiter>Moon} ^ Phaladeepika 15.15 =-2
+!if {Moon+Saturn} :: The person carries a heavy mind, so rest and friends are necessary. ~~ {Jupiter>Moon} ^ Phaladeepika 15.15 =-2
+!if {Moon+Rahu} :: Thoughts do not stop at night. A quiet hour before bed helps. ~~ {Jupiter>Moon} ^ Phaladeepika 15.15 =-2
+!if {Jupiter>1} :: The body gets protection, and good advice comes at the right time. ^ Saravali 34.1-7 =+1
+!if {Venus>1} :: The person enjoys good food and rest. ^ Brihat Parashara Hora Shastra 12.4 =+1
+!if {Saturn>1} :: Heavy work and little rest tire the person. ^ Saravali 34.1-7 =-1
+!if {Mars>1} :: The person moves too fast, so they should warm up and drive carefully. ^ Hora Ratnam 7.8 =-1
+!if {Sun=strong} :: The energy in the morning is good. ^ Phaladeepika 15.15 =+1
+!if {Sun=weak} :: The energy falls early in the day, so sunlight and sleep help. ^ Phaladeepika 15.15 =-1
+!if {Moon=strong} :: Sleep and mood recover quickly. ^ Phaladeepika 15.15 =+1
+!if {Moon=weak} :: Sleep and mood need more care. ^ Phaladeepika 15.15 =-1
+!if {L1=vargottama} :: Health gets support from the root. ^ Brihat Parashara Hora Shastra 36.38 =+1
+!if {D9:birthL1=strong} :: The inner strength is good. ^ Saravali 5.31-33 =+1
+### Special combinations
+%list health-combinations
+!combo {L1=strong & benefic@1} :: The person has good strength and heals fast. ^ Brihat Parashara Hora Shastra 12.4 =+5
+!combo {L1=strong & Sun=strong & Moon=strong} :: Body, energy and mind work together. ^ Phaladeepika 15.6 =+5
+!combo {L1=weak & Sun=weak} :: The person should spend energy carefully and keep a routine. ~~ {Jupiter>1} ~~ {Jupiter>L1} ^ Phaladeepika 15.6 =-4
+!combo {L1@6,8,12 & Saturn>L1} The lord of house 1 is in house 6, 8 or 12, and Saturn looks at it :: Recovery takes time, so the person should not stop a treatment early. ~~ {Jupiter>L1} ^ Brihat Parashara Hora Shastra 12.1 =-4
+!combo {L1@6,8,12 & Jupiter>L1} The lord of house 1 is in house 6, 8 or 12, and Jupiter looks at it :: The person gets tired, and the right help comes. ^ Phaladeepika 15.5 =~4
+!combo {Moon@6,8,12 & Moon+Saturn or Moon@6,8,12 & Moon+Rahu} The Moon is in house 6, 8 or 12, and Saturn or Rahu sits with it :: Sleep and worry need real care. If it lasts for two weeks, the person should see a doctor or a counsellor. ~~ {Jupiter>Moon} ^ Phaladeepika 15.15 =-4
+!combo {L1+Jupiter & L1@1,4,5,7,9,10} The lord of house 1 and Jupiter sit together in an angle or a trine :: The person stays in good spirits, most of all in the middle of life. ^ Hora Sara 16.14 =+5
+!combo {malefic@6 & L1=strong} :: Trouble comes, and the person wins over it. ^ Phaladeepika 15.18 =+4
+!combo {dasha=L6 & L1=weak or dasha=L8 & L1=weak} The dasha of the lord of house 6 or 8 is running, and the lord of house 1 is weak :: This is a time for a check-up and early sleep. ^ Brihat Parashara Hora Shastra 47.2 =-4
+===
 ## When more care is needed
 | Time | What to say |
 | It is the dasha of the lord of house 6, 8 or 12. | "Have your routine check-up on time." |
@@ -90,6 +156,10 @@ The houses follow the same order. House 1 is the head, and house 12 is the feet.
 | 6. Transit | Saturn is in Pisces. This is house 11 from the Moon and house 6 from the rising sign. | Good |
 | **Vote 3** | Time | **Yes** |
 ===
+### Anita's strength on the scales
+%reading chart=anita list=health,health-combinations
+Look at the sum and at the three votes together. The sum tells you what to say, and the votes tell you how sure you are.
+===
 ### The answer for Anita
 **There is 1 vote, so the confidence is Low.** Please notice that "Low" does **not** mean bad health here. It means that the chart cannot say anything firm. That is why Anita needs a doctor.
 !example "Anita, the planet of your energy sits in the house of rest. You do a lot for everybody and very little for yourself. There is also good news, because the time supports you, and Saturn takes care of people who follow a routine. The chart cannot tell you the real reason for your tiredness. So the first task is a complete blood test and a talk with a doctor. The second task is an early dinner and seven hours of sleep. Please tell me next month how you feel."
@@ -98,18 +168,18 @@ Look at what this answer does.
 - The doctor is the **first** task and not the last one.
 - It speaks of too much responsibility, and it does not blame her.
 - It fixes a time for the next talk.
-===
-## Safe remedies and their reasons
-| What is weak | What to do | The reason |
-| Lord of house 1 | Keep one hour only for yourself on the day of that planet. | House 1 is you. |
-| Sun | Sit in soft morning sunlight for 10 minutes, and offer water to the Sun. | The Sun rules energy. |
-| Moon | Switch off your phone on Monday night, and talk to your mother. | The Moon rules the mind. |
-| Saturn | Sleep at the same time every day, and help an old person on Saturday. | Saturn rules time and discipline. |
-| Rahu in house 1 | Keep the house clean, use less screen and write on paper. | Rahu makes the mind wander. |
-^ The topics come from Phaladeepika 2.1-2.7, and the method comes from tradition
-!caution Never suggest a fast or a change in food to a person with diabetes, blood pressure, a pregnancy, any medicine or an eating disorder, or to anybody under 18. A remedy does not replace a treatment.
 ## What to say and what never to say
 %cards 2 || {g}Say this :: "Take a little more care of yourself in this time." "Have a check-up, and your mind will be at peace." "What the doctor says comes first." || {r}Never say this :: "You will get this illness." "Do not have the operation." "Your life is short." "Wear this and stop your medicine."
+===
+## Safe remedies and their reasons
+Give a remedy only from this table. The number shows the chapter and the place in the table, so you can find it again in the quick guide.
+!rem self-hour | {L1=weak} :: Keep one hour only for yourself on the day of the lord of house 1. ~w House 1 is the person, and this hour gives time back to the body. ~d Do it once a week for 6 weeks. ^ Modern practice
+!rem sun-water | {Sun=weak} :: Sit in soft morning sunlight for 10 minutes, and offer water to the Sun. ~w The Sun is the natural ruler of energy. ~d Do it every morning for 40 days. ~! Never look directly at the Sun. ^ Phaladeepika 2.1
+!rem moon-evening | {Moon=weak} :: Switch off your phone on Monday night, and talk to your mother or to an older woman whom you trust. ~w The Moon is the natural ruler of the mind and of the mother. ~d Do it on six Mondays. ~! If you cannot sleep for two weeks, see a doctor. ^ Phaladeepika 2.2
+!rem saturn-sleep | {Saturn=weak} :: Go to sleep at the same time every day, and help an old person on Saturday. ~w Saturn is the natural ruler of time and discipline. ~d Do it for 40 days. ^ Phaladeepika 2.7
+!rem rahu-clean | {Rahu@1} :: Keep your room clean, use the screen less and write on paper. ~w Rahu makes the mind wander, and a clean place and a pen bring it back. ~d Do it every day for 40 days. ^ Common tradition
+!rem dinner-tea | The day has no fixed time for food and rest :: Eat dinner at a fixed time, and sit for 20 minutes in the afternoon with your own cup of tea. ~w A body that works for everybody needs one fixed rest. ~d Do it every day for 40 days. ^ Modern practice
+!caution Never suggest a fast or a change in food to a person with diabetes, blood pressure, a pregnancy, any medicine or an eating disorder, or to anybody under 18. A remedy does not replace a treatment.
 ====
 ## One habit for every rising sign
 Look at the rising sign of the client and say this one line. It is a friendly reminder, and it is not a treatment.
@@ -130,6 +200,42 @@ Look at the rising sign of the client and say this one line. It is a friendly re
 ====
 ## Three short cases
 %cards 1 || {b}Case 1: "I cannot sleep at night." (Rohan) :: **What we saw:** The Moon is in house 4 with Rahu, and Saturn looks at it. The Moon is vargottama. // **What we said:** "Your mind does not switch off at night. Switch off your phone one hour before sleep, and write three things on paper. If it does not improve in two weeks, please see a doctor." || {g}Case 2: "I need an operation. Look at the chart and tell me if I should have it." :: **What we saw:** We did not open the chart. // **What we said:** "This decision belongs to your doctor. The day that the doctor gave you is the right day. I pray for your courage." || {y}Case 3: "My son is always ill." :: **What we saw:** First we asked, "What does the doctor say?" // **What we said:** "Please complete the treatment of the doctor. The lord of house 1 is good in his chart, so keep your courage. Do not say in front of him that he is always ill."
+@client vimala | Vimala, 47, runs a tailoring shop | I wake up tired, and I sleep badly. Is something wrong with me?
+%step ask
+Vimala works from nine in the morning until late in the evening. At night she thinks about the orders of the next day. Her last blood test was four years ago. A neighbour told her that Rahu makes her ill, and this sentence frightens her more than the tiredness.
+!tip First ask, "When did you last see a doctor?" Open the chart only after the answer.
+%step make
+%make chart=vimala
+%step read
+Read house 1, its lord, the Sun and the Moon. These four show strength and rest.
+| Where we look | What we see | What it means |
+| House 1 | The Moon sits here, and Venus looks at it. Both are strong. | Her mood recovers quickly, and people like to help her. |
+| Lord of house 1 | Mercury is in house 8. It is combust and weak. | Her energy goes up and down, and her thoughts do not stop at night. |
+| Sun | It is weak in house 8. | Mornings feel heavy. |
+| Jupiter | It is exalted in house 2, and it looks at house 8. | The right help comes when she asks for it. |
+| **Vote 1** | House 1 is good. Its lord is weak, and of the two natural rulers only the Moon is strong. | **Half, not counted** |
+| **Vote 2** | In D9, Mercury is in Leo. It is not exalted there and not in its own sign. | **No** |
+%step dasha
+%dashas chart=vimala
+Saturn is the lord of house 8, and house 8 holds the lord of house 1. So this is a time for a check-up, a fixed routine and early sleep. It is **not** a time to be afraid of.
+%step gochar
+%gochar chart=vimala
+Jupiter supports her from 25 January to 26 June 2027. These months are good for building a routine.
+| **Vote 3** | What we see | Result |
+| Time | The antardasha is connected with house 8, which asks for care. The transit of Jupiter helps from January. | **Half, not counted** |
+%step weigh
+%reading chart=vimala list=health,health-combinations
+**There is no full vote, so the confidence is Low.** The pressure is bigger than the support. For a question about health, this has only one meaning. The chart is not sure, and the doctor comes first. Never read these numbers aloud to a client who is worried about health.
+%step answer
+!ask Low | Is something wrong with me? :: A chart cannot answer this, and a doctor can. Please book a full check-up this week, and tell the doctor about your sleep too.
+!ask Low | Will my energy come back? :: Your chart shows that your mood recovers quickly and that good help reaches you. The months from January to June 2027 support a new routine. How fast the energy comes back depends on the check-up and on your sleep.
+!ask My neighbour says that Rahu makes me ill. Is it true? :: No planet makes a person ill, and nobody can say this from a chart. You work twelve hours a day and sleep badly, and anybody would be tired.
+!ask Can I do a remedy and take the medicine later? :: No. A remedy never takes the place of a medicine or a test. Take your medicine as the doctor says, and do the small task next to it.
+%step remedy
+Mercury is the lord of house 1, and it is weak. So Mercury gets the remedy. Both tasks belong to the same planet or to her day, and both are free.
+%pick self-hour :: Mercury is the lord of her house 1, so her hour is on Wednesday. The shop can close one hour earlier on that day. || mercury-habit :: The orders of the next day move from her head to the paper, and she can sleep.
+%step close
+!example "Vimala, please see your doctor this week. That is the first step. Your chart shows a person who recovers quickly and who gets help when she asks for it. Every evening, write the orders of the next day on one page. On Wednesday, one hour belongs only to you. After 40 days, tell me one number. On how many nights did you sleep for 7 hours?"
 ====
 ## Your turn
 %kundli s=235 chart=dev hl=1p f=13 || **Dev** is a made-up person, and he is 33. // Sagittarius is rising, so Jupiter is the lord of house 1. // See where Jupiter is, where the Moon is and which planet is in house 6.
@@ -138,6 +244,24 @@ In Dev's chart, Jupiter is retrograde in house 10. The Moon and an exalted Venus
 2. Say one line to Dev.
 %blank 3
 **Compare your answers:** 1. Rule 1 applies, because the lord is in an angle. Rule 5 applies, because Saturn is in house 12 from the Moon. Rule 9 applies, because the Sun in house 6 gives the power to fight. Rule 8 does not apply, because Jupiter looks at the Moon. 2. "Your strength is good. You forget yourself in your work (house 10), so fix the time of your meals."
+!together {L1=strong & Moon=weak} :: The body has good strength, but worry and poor sleep use it up. Begin with sleep. ^ Modern practice
+!together {L1=weak & Jupiter>1} :: The person gets tired quickly and also recovers with good advice, so regular check-ups help. ^ Brihat Parashara Hora Shastra 12.4
+!together {L1@6,8,12 & malefic@6} :: The body needs more care, and the person also has the will to fight for it. ^ Brihat Parashara Hora Shastra 12.1; Uttara Kalamrita 4.16
+!together {Sun=strong & Moon=weak} :: The energy of the day is good, but the rest of the night is not enough. ^ Modern practice
+!together The chart shows good strength, but the client feels ill :: Believe the client and not the chart. Send them to a doctor. ^ Modern practice
+!together The support is at least two times the pressure :: Say, "Your base is good, so protect it with sleep, movement and a yearly check-up." ^ Modern practice
+!together The pressure is at least two times the support :: Say, "Your body asks for more care this year, so please see a doctor for a full check-up." Do not name an illness. ^ Modern practice
+!together The support and the pressure are close to each other :: Say, "You have strength, and you also use a lot of it." Then ask about sleep and working hours. ^ Modern practice
+!mistake "You have a heart disease." :: A chart never names an illness. Say, "Please have a check-up."
+!mistake "This medicine does not suit your planets." :: Only a doctor starts, changes or stops a medicine.
+!mistake You answer a question about the length of life. :: Never answer it. Listen to the fear behind the question.
+!mistake You suggest a fast to a client with diabetes or during a pregnancy. :: Never suggest a fast or a change in food to a person who is ill, pregnant, on medicine or under 18.
+!mistake You continue the reading when the client speaks of chest pain. :: Close the chart, and send them to a doctor or to 112 immediately.
+!point Look at house 1, its lord, the Sun, the Moon and house 6.
+!point The lord of house 1 protects the person, even if it is a malefic.
+!point The Moon shows the mind and sleep, and Jupiter's aspect makes it steady.
+!point The map of the body shows where to be careful. It never shows an illness.
+!point A doctor always comes before a remedy.
 ====
 ## Quick guide: health
 | Topic | Remember this |

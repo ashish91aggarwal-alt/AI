@@ -1,0 +1,25 @@
+@level 3 | The hour and the person | You divide real days and check the person. | find Rahu Kaal in any city; find a hora and a choghadiya; count the tara and the Moon; choose a rising sign
+@ch 7 | The hours of a day | The sunrise and the sunset are printed. Everything else comes from your pencil.
+%sheets
+%sheet easy | 20 | 20 | Rahu Kaal in five cities
+%drill rahu days=h1,h2,h3,h4,h5
+%sheet medium | 20 | 20 | Rahu Kaal in five more cities
+%drill rahu days=h6,h7,h8,h9,h10
+%sheet medium | 17 | 20 | Abhijit and Brahma Muhurta
+%drill noon days=h1,h4,h6,h8,h11
+%sheet medium | 18 | 20 | Which planet rules this hour?
+%drill hora days=h2,h5,h9 n=9 seed=1
+%sheet medium | 18 | 20 | The hora once more
+%drill hora days=h7,h10,h12 n=9 seed=2
+%sheet medium | 19 | 20 | Which choghadiya runs?
+%drill chog days=h3,h6,h8 n=9 seed=3
+%sheet medium | 19 | 20 | The choghadiya once more
+%drill chog days=h4,h11,h12 n=9 seed=4
+%sheet medium | 18 | 15 | The hora and the work
+%drill condmean list=horawork n=10 seed=1
+%sheet medium | 19 | 15 | A start in a choghadiya
+%drill condmean list=choglist n=8 seed=2
+%sheet medium | 17, 20 | 15 | Special and watched hours
+%drill condmean list=goodhours,rahulist n=10 seed=3
+====
+%answers

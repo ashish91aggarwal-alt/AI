@@ -1,0 +1,89 @@
+@ch 10 | The Moon, mind, mother and movement | The Moon shows how a person feels, where a person travels and how the mother lives.
+@can read the mind of a person; read travel and change; weigh the Moon in a chart
+>> A calm mind makes many problems smaller. A restless mind makes small problems large. The planets around the Moon show you how to speak with this client.
+## What you read from the Moon
+| Place{26} | What it tells you |
+| The sign of the Moon | It shows the mood and the needs of the person. |
+| The same direction | It shows what fills the mind. |
+| The next sign | It shows the next change of place or feeling. |
+| The sign behind | It shows what the person still thinks about. |
+^ Bhrigu Nandi Nadi, Introduction; S. Ravi, Secrets of Nadi Astrology, pages 52 and 87
+!tip Check the time of birth before you read the Moon. It moves about 13 degrees in a day, so a small mistake in the time does not matter. A missing time matters.
+%kundli s=250 chart=chaitali || Chaitali has the Moon in Taurus, where it is exalted. // Jupiter in Capricorn shares the south. // The next signs are empty until Leo, where Rahu stands.
+%path Moon chart=chaitali
+!example Chaitali has a stable and warm mind. Jupiter supports her with hope. The next planet comes late, so she does not like sudden changes.
+===
+## Conditions and their meaning
+### In the same direction as the Moon
+%list moon-group
+!if {Sun@Moon1,5,9} :: The person has a clear will and stays loyal to the family. ^ Modern practice =+2
+!if {Mars@Moon1,5,9} :: The mind is quick, brave and sometimes impatient. ^ Bhrigu Nandi Nadi, chart 310; Modern practice =~2
+!if {Mercury@Moon1,5,9} :: The person is learned and has good intuition. ^ Bhrigu Nandi Nadi, charts 306, 349, 456 and 459 =+2
+!if {Jupiter@Moon1,5,9} :: The mind is generous, and good advice comes at the right time. ^ Bhrigu Nandi Nadi, charts 7 and 427 =+2
+!if {Venus@Moon1,5,9} :: The person likes beauty, comfort and vehicles. ^ Bhrigu Nandi Nadi, chart 101 =+2
+!if {Saturn@Moon1,5,9} :: The person takes life seriously and carries worries quietly. ^ Bhrigu Nandi Nadi, charts 131, 146 and 465 =-2
+!if {Rahu@Moon1,5,9} :: The mind is restless and imagines many things. ^ Bhrigu Nandi Nadi, charts 28, 70, 98 and 225 =-2
+!if {Ketu@Moon1,5,9} :: The mind turns inward, to faith, travel or silence. ^ Bhrigu Nandi Nadi, chart 16; S. Ravi, Secrets of Nadi Astrology, page 77 =~2
+### In the next sign from the Moon
+%list moon-next
+!if {Sun@Moon2} :: The mood becomes stable through a clear aim or a public task. ^ Modern practice =+2
+!if {Mars@Moon2} :: The person acts quickly on a feeling, so a pause before a decision helps. ^ Modern practice =~2
+!if {Mercury@Moon2} :: The person feels better after talking, reading or writing. ^ Bhrigu Nandi Nadi, charts 306 and 456 =+2
+!if {Jupiter@Moon2} :: Good advice and faith calm the mind. ^ Bhrigu Nandi Nadi, charts 7 and 427 =+2
+!if {Venus@Moon2} :: Comfort, music or a loving person calms the mind. ^ Bhrigu Nandi Nadi, chart 101 =+2
+!if {Saturn@Moon2} :: The mind meets duty or loneliness and becomes mature. ^ Bhrigu Nandi Nadi, charts 131 and 146 =-2
+!if {Rahu@Moon2} :: A sudden change of place or a strong wish disturbs the mind for some time. ^ Bhrigu Nandi Nadi, charts 70 and 225; S. Ravi, Secrets of Nadi Astrology, page 77 =-2
+!if {Ketu@Moon2} :: The person withdraws for a while and finds calm in faith. ^ Bhrigu Nandi Nadi, chart 16; S. Ravi, Secrets of Nadi Astrology, page 77 =~2
+### Opposite the Moon and behind it
+%list moon-side
+!if {Sun@Moon7} :: Feelings are strong, and the person sees both sides of a question. ^ Bhrigu Nandi Nadi, chart 460; Modern practice =~1
+!if {Venus@Moon7} :: Other people bring warmth and social contact. ^ Bhrigu Nandi Nadi, chart 466; Modern practice =+1
+!if {Jupiter@Moon7} :: Kind and wise people come into this life. ^ Modern practice =+1
+!if {Saturn@Moon7} :: Other people seem distant, so trust grows slowly. ^ Bhrigu Nandi Nadi, chart 465; Modern practice =-1
+!if {Mars@Moon7} :: Words of others hurt quickly, and an answer after a walk is better. ^ Modern practice =-1
+!if {Mercury@Moon7} :: The person likes discussion and needs an open listener. ^ Modern practice =+1
+!if {Saturn@Moon12} :: A lonely time lies in the past. ^ Pavan Sharma, Prachin Nadi Jyotish, page 6; Modern practice =~1
+!if {Jupiter@Moon12} :: A wise older person gave support in childhood. ^ Pavan Sharma, Prachin Nadi Jyotish, page 6; Modern practice =+1
+!if {Venus@Moon12} :: Childhood had warm and pleasant sides. ^ Pavan Sharma, Prachin Nadi Jyotish, page 6; Modern practice =+1
+### The sign and the state of the Moon
+%list moon-state
+!if {Moon=exalted} :: The mind is stable, and the mother is a strong support. ^ Bhrigu Nandi Nadi, charts 16 and 73 =+3
+!if {Moon=own} :: The person is caring and needs a real home. ^ Bhrigu Nandi Nadi, chart 73 =+3
+!if {Moon=debilitated} :: Feelings go deep and change often. ~x {Moon<>Mars} ^ Bhrigu Nandi Nadi, chart 111 =-3
+!if {Moon@Gemini,Virgo} :: The mind thinks a lot and wants information. ^ Modern practice =~1
+!if {Moon@Capricorn,Aquarius} :: The person shows feelings late and is dependable. ^ Modern practice =~1
+!if {Moon@Sagittarius,Pisces} :: Hope and faith carry the person through difficult days. ^ Modern practice =+1
+!if {Moon@Aries,Leo} :: The person feels strongly and wants to act at once. ^ Modern practice =~1
+!if {Moon@Libra} :: The person needs harmony and good company. ^ Modern practice =+1
+!if {moon=growing} :: The mind recovers quickly after a sad day. ^ Common tradition =+1
+### Exchanges and special combinations
+%list moon-combo
+!combo {Moon<>Mercury} :: The person learns through feeling and memory, and writing helps the mind. ^ Bhrigu Nandi Nadi, charts 215 and 361 =+4
+!combo {Moon<>Mars} :: The person has talent for an art or for a skill with the hands. ^ Bhrigu Nandi Nadi, chart 310 =+4
+!combo {Moon<>Jupiter} :: A new place or another country brings growth. ^ Bhrigu Nandi Nadi, chart 424 =+4
+!combo {Moon<>Saturn} :: The person changes from worry to maturity through regular work. ^ Bhrigu Nandi Nadi, chart 131; Modern practice =~4
+!combo {Moon<>Venus} :: Comfort, art and good relations support the mind. ^ Bhrigu Nandi Nadi, chart 101; Modern practice =+4
+!combo {Rahu@Moon1,5,9 & Saturn@Moon1,5,9} :: The mind carries too much, so rest and a trusted listener are important. ~! If sadness or sleeplessness lasts, please see a doctor or call 14416. ^ Bhrigu Nandi Nadi, charts 28, 225 and 465 =-5
+!combo {Jupiter@Moon1,5,9 & Mercury@Moon1,5,9} :: The person is wise with words and gives good advice. ^ Bhrigu Nandi Nadi, charts 306 and 427 =+5
+!combo {Ketu@Moon1,5,9 & Jupiter@Moon1,5,9} :: Meditation and pilgrimage suit this person very well. ^ Bhrigu Nandi Nadi, charts 16 and 94 =+5
+!combo {Rahu@Moon1,5,9 & Jupiter@Moon1,5,9} :: The mind is restless, and good advice brings it back. ^ Bhrigu Nandi Nadi, charts 7 and 28 =~4
+===
+## Weighing the Moon of Sulochana
+%kundli s=250 chart=sulochana || Sulochana has the Moon in Libra. // The Sun and Venus in Gemini and Ketu in Aquarius share the west.
+%reading chart=sulochana list=moon-group,moon-next,moon-side,moon-state,moon-combo
+!together {Moon=exalted & Rahu@Moon1,5,9} :: The base is stable, and only certain wishes make the mind restless. ^ Bhrigu Nandi Nadi, charts 28 and 73
+!together {Venus@Moon1,5,9 & Ketu@Moon1,5,9} :: The person enjoys company and also needs time alone. ^ Modern practice
+!together {Jupiter@Moon1,5,9 & Saturn@Moon1,5,9} :: The person worries, and a wise word brings back hope. ^ Bhrigu Nandi Nadi, charts 7 and 465
+!together The support is much bigger than the pressure :: The client can handle open words. Give a clear answer. ^ Modern practice
+!together The pressure is much bigger than the support :: Speak slowly, give one task only and ask about sleep and support at home. ^ Modern practice
+!together Support and pressure are close to each other :: The mood changes with the days. Ask the client to decide nothing on a bad day. ^ Modern practice
+!mistake "Your Moon is with Rahu, so you are mentally ill." :: Never name an illness. Say that the mind is active, and send the client to a doctor when the suffering lasts.
+!mistake You frighten a client who is already worried. :: Begin with the support in the chart.
+!mistake You read the mother only from the Moon and judge her. :: Speak about closeness and care, and never about faults.
+!point The Moon shows the mind, the mother, travel and change.
+!point Jupiter, Venus and Mercury help the Moon. Saturn and Rahu make it heavy or restless.
+!point The state of the Moon tells you how to speak with the client.
+## Practice
+?? The Moon and Rahu share a direction, and the client sleeps badly. What do you do? :: You say that the mind is very active. You suggest the remedy with the phone at night, and you advise a doctor if the sleep does not improve.
+?? Mercury is in the next sign from the Moon. What helps this person? :: Talking, reading and writing help this person to feel better.
+?? Why must you check the birth time before you read the Moon? :: The Moon stays in one sign for only about two and a quarter days, so it can change its sign on the day of birth.

@@ -1,0 +1,74 @@
+@level 6 | The deeper charts | You will use the D9 chart as a test of maturity and the D60 chart as a very fine lens, and you will know when a chart is too fine for the birth time. | compare a planet in the birth chart and in D9; calculate D60 by hand; tell soft from hard parts; decide when D60 may be used
+@ch 32 | D9 as the chart of ripening | The birth chart shows the seed, and the D9 chart shows how the fruit tastes when it is ripe. You learn to read the change between the two.
+@can compare each planet in both charts; read the rising sign and the houses of D9; say what grows and what needs care with age
+You know from the basic course how the D9 chart is made and that it speaks about marriage. Karmic teachers also use it for the inner side of every planet. They ask, "What becomes of this gift or this lesson after many years?"
+!rule Hora Ratnam 1.64 :: A planet that stands in the same sign in the birth chart and in the D9 chart is called vargottama. It gives double results.
+!rule Hora Sara 24.27 :: Even a king's son can fall when the Sun is exalted in the birth chart and debilitated in the D9 chart.
+!rule Jataka Parijata 18.72 :: When a planet is debilitated in the birth chart and exalted in the D9 chart, great prosperity can come.
+These rules agree. The second chart can lift the first one or empty it.
+%steps Take one planet :: Write its sign and state in the birth chart. || Write its sign in D9 :: Note if it is exalted, in its own sign or debilitated there. || Compare :: See if it rises, stays or falls. || Say it with time :: "In the first half of life it is like this, and later it is like that."
+===
+## Condition list: from the birth chart to D9
+%list d9-change
+!if The planet is weak in the birth chart and exalted or in its own sign in D9 :: The beginning is hard, and the person becomes very good at it later. ^ Jataka Parijata 18.72, extended =+3
+!if The planet is strong in the birth chart and debilitated in D9 :: Others see the gift, and the person feels empty until the gift serves someone. ^ Hora Sara 24.27, extended =-3
+!if The planet is strong in both charts :: The gift is real and lasts for the whole life. ^ Modern practice =+3
+!if The planet is weak in both charts :: The lesson stays for life, and the person needs help and good habits with it. ^ Modern practice =-3
+!if The planet is vargottama :: The nature of the planet is firm, for good or for bad. ^ Hora Ratnam 1.64 =~3
+!if Three or more planets are vargottama :: The person changes little and is the same outside and inside. ^ Hora Ratnam 1.64, extended =+2
+!if The rising sign is vargottama :: The person knows who they are, and the life has one direction. ^ Hora Ratnam 1.64 =+3
+!if The Atmakaraka is vargottama :: The person keeps to one main lesson and does not run away from it. ^ Modern practice =~3
+===
+## Condition list: single planets in D9
+%list d9-planets
+!if {D9:Sun=exalted} :: Self-respect ripens, and the person leads kindly in later years. ^ Modern practice =+2
+!if {D9:Sun=debilitated} :: The person must find worth inside, because titles do not fill the heart. ^ Hora Sara 24.27, extended =-2
+!if {D9:Moon=exalted} :: The heart becomes calm with age. ^ Modern practice =+2
+!if {D9:Moon=debilitated} :: Old feelings return in quiet hours, and the person learns to welcome and release them. ^ Modern practice =-2
+!if {D9:Mars=exalted} :: Anger ripens into courage. ^ Modern practice =+2
+!if {D9:Mars=debilitated} :: The person fights inside, and needs a peaceful road for this strength. ^ Horasara 11.21, extended =-2
+!if {D9:Mercury=exalted} :: The mind becomes clear, and the person may write or teach. ^ Modern practice =+2
+!if {D9:Mercury=debilitated} :: The person must rest from thinking and trust simple words. ^ Modern practice =-2
+!if {D9:Jupiter=exalted} :: Faith grows deep, and guidance is found. ^ Modern practice =+2
+!if {D9:Jupiter=debilitated} :: Faith is tested, and the person keeps only what they have lived. ^ Modern practice =-2
+!if {D9:Venus=exalted} :: Love becomes generous. ^ Modern practice =+2
+!if {D9:Venus=debilitated} :: The person learns to love what is not perfect. ^ Modern practice =-2
+!if {D9:Saturn=exalted} :: Patience becomes wisdom, and duty feels light. ^ Modern practice =+2
+!if {D9:Saturn=debilitated} :: The person tires of duty and must choose which duties are really their own. ^ Modern practice =-2
+!if {D9:L1@1,4,5,7,9,10} :: The inner life has a good ground. ^ Modern practice =+2
+!if {D9:L1@6,8,12} :: The inner life grows through effort, change and silence. ^ Modern practice =~2
+!if {D9:L9@1,5,9} :: Blessings support the second half of life. ^ Modern practice =+2
+!if {D9:Ketu@12} :: Letting go becomes easier with age. ^ Modern practice =+2
+!if {D9:Saturn@1} :: The person becomes serious and reliable inside. ^ Modern practice =~2
+!if {D9:Jupiter@1,5,9} :: Trust and meaning carry the later years. ^ Modern practice =+2
+## Special combinations
+%list d9-combinations
+!combo {Mars=weak & D9:Mars=strong} :: The person is shy in youth and brave at forty. ^ Jataka Parijata 18.72, extended =+4
+!combo {Venus=weak & D9:Venus=strong} :: Love comes late or changes, and then it is good. ^ Jataka Parijata 18.72, extended =+4
+!combo {Jupiter=weak & D9:Jupiter=strong} :: Faith is lost once and found again, stronger than before. ^ Jataka Parijata 18.72, extended =+4
+!combo {Sun=strong & D9:Sun=weak} :: The person succeeds and asks what it was for. Service gives the answer. ^ Hora Sara 24.27, extended =-4
+!combo {Moon=strong & D9:Moon=weak} :: The person cares for everyone and must build a private place of rest. ^ Hora Sara 24.27, extended =-4
+!combo {Saturn=weak & D9:Saturn=strong} :: A person who feared duty becomes the one on whom others rely. ^ Jataka Parijata 18.72, extended =+4
+!combo {Mercury=weak & D9:Mercury=strong} :: School was hard, and later the person teaches. ^ Jataka Parijata 18.72, extended =+4
+## Worked example: Naman
+%kundli s=240 chart=naman || **The birth chart.** Mercury is weak and combust in house 3. // Venus is strong in house 4. // Mars is strong in house 10.
+%kundli s=240 chart=naman zoom=D9 || **The D9 chart.** Mercury is exalted in Virgo. // Venus is exalted in Pisces. // Mars stays in Sagittarius, so it is vargottama.
+%reading chart=naman list=d9-planets,d9-combinations
+**How sure may you be?** The rising sign of his D9 chart changes from Pisces to Aries if the birth time is wrong by a few minutes. So you use the planets and their states, and you leave out the houses of D9. In this reading you therefore do not say the lines that name a house.
+!example "School may not have shown what your mind can do. I think it shows now, or it will. If someone asks you to teach what you know, say yes."
+!together {Venus=weak & D9:Venus=debilitated} :: Love is a long lesson. Kind habits and honest words are more useful than waiting for luck. ^ Modern practice
+!together {Sun=weak & D9:Sun=exalted} :: The person doubts themselves in youth and leads with warmth later. ^ Modern practice
+!together {Jupiter=strong & D9:Jupiter=debilitated} :: The person knows a lot and loses trust once. Then they keep only what they have lived. ^ Modern practice
+!together A planet is weak in the birth chart and strong in D9 :: Say that the beginning is hard and the later years are good. Give an example of a first step. ^ Modern practice
+!together A planet is strong in the birth chart and weak in D9 :: Say that the gift is real, and that it needs an inner purpose. ^ Modern practice
+!together The birth chart and D9 agree :: You may speak with more confidence, for a gift and for a lesson. ^ Modern practice
+!mistake You read D9 before the birth chart. :: The birth chart comes first. D9 shows how it ripens.
+!mistake You use D9 only for marriage. :: In karmic reading, D9 shows what becomes of every planet.
+!mistake You read the houses of D9 with an uncertain birth time. :: Use only the signs and the states of the planets.
+!point The birth chart is the tree, and D9 is the fruit.
+!point A planet that rises in D9 becomes better with age.
+!point Vargottama makes a planet firm, for good or for bad.
+?? What does vargottama mean? :: The planet stands in the same sign in the birth chart and in the D9 chart.
+?? Venus is weak in the birth chart and exalted in D9. What do you say? :: Love comes late or changes, and then it is good.
+?? The D9 rising sign is not certain. What may you still use? :: You may use the signs and the states of the planets, because they change slowly. You leave out the houses.
+?? A strong Sun is debilitated in D9. Which question will this person ask one day? :: They will ask what the success was for. Service gives the answer.

@@ -32,6 +32,59 @@ Rohan ka birth 19:10 par hua. Us din Lucknow mein sunrise 06:41 par tha.
 Meera ka birth 06:45 par hua. Us din Jaipur mein sunrise 05:57 par tha. Surya Cancer mein 27 degree 43 minute par tha.
 %steps Sunrise ke kitne minute baad birth hua? || Uska Hora Lagna kahan hai? || Woh kis house mein hai? || Wahan kaun se planets hain?
 !example **Answer.** Sunrise ke 48 minute baad birth hua. 48 ka aadha 24 hai, isliye 24 degree jodiye. Hora Lagna Leo mein lagbhag 21 degree par hai. Leo house 1 hai, aur Guru aur Shukra wahan hain. Paisa uske apne naam, knowledge aur achhi taste se aata hai.
+%% conditions
+===
+## Condition se matlab tak
+Hora Lagna aur Ghati Lagna par ek time par ek planet padhiye, aur phir special combinations dhoondhiye.
+%list hl-planet | Hora Lagna par har planet
+!if Hora Lagna ka lord Hora Lagna par baitha hai ya use dekhta hai :: Paise ke results bahut achhe hote hain. ^ Hora Ratnam 2.668 =+3
+!if Surya Hora Lagna par hai :: Paisa government, managers ya father se aata hai. ^ Modern practice =+2
+!if Chandra Hora Lagna par hai :: Paisa public, food ya care ke kaam se aata hai. ^ Modern practice =+2
+!if Mangal Hora Lagna par hai :: Paisa land, machines ya sport se aata hai. ^ Modern practice =+2
+!if Budh Hora Lagna par hai :: Paisa trade, writing ya accounts se aata hai. ^ Modern practice =+2
+!if Guru Hora Lagna par hai :: Paisa salah, teaching, law ya finance se aata hai. ^ Modern practice =+3
+!if Shukra Hora Lagna par hai :: Paisa art, beauty, comfort ya vehicles se aata hai. ^ Modern practice =+3
+!if Shani Hora Lagna par hai :: Paisa industry aur lambe kaam se dheere aata hai. ^ Modern practice =~2
+!if Rahu Hora Lagna par hai :: Paisa technology, foreign logon ya unusual kaam se aata hai. ^ Modern practice =~2
+!if Ketu Hora Lagna par hai :: Paisa exact kaam, research ya spiritual kaam se aata hai. ^ Modern practice =~2
+%list gl-planet | Ghati Lagna par har planet
+!if Ghati Lagna ka lord Ghati Lagna par baitha hai ya use dekhta hai :: Insaan lambe time tak power rakh sakta hai. ^ Modern practice =+3
+!if Surya Ghati Lagna par hai :: Insaan ko government ya seniors se power milti hai. ^ Modern practice =+2
+!if Chandra Ghati Lagna par hai :: Public insaan ko influence deti hai. ^ Modern practice =+2
+!if Mangal Ghati Lagna par hai :: Insaan team ko lead karta hai aur jaldi action leta hai. ^ Modern practice =+2
+!if Budh Ghati Lagna par hai :: Insaan ka influence words aur plans se aata hai. ^ Modern practice =+2
+!if Guru Ghati Lagna par hai :: Log insaan ki salah maante hain. ^ Modern practice =+3
+!if Shukra Ghati Lagna par hai :: Insaan ka influence charm aur contacts se aata hai. ^ Modern practice =+2
+!if Shani Ghati Lagna par hai :: Power deri se aati hai aur badi duty laati hai. ^ Modern practice =~2
+!if Rahu Ghati Lagna par hai :: Power achanak aati hai, aur use dhyan se sambhalna padta hai. ^ Modern practice =-2
+!if Ketu Ghati Lagna par hai :: Insaan ka influence parde ke peeche hota hai. ^ Modern practice =~2
+%list points-combo | Special combinations
+!combo Ek hi planet Lagna, Hora Lagna aur Ghati Lagna teeno ko dekhta hai :: Insaan bahut lucky hota hai aur bahut upar jaata hai. ^ Jaimini Upadesa Sutras 1.3.24 =+5
+!combo Teeno points par exalted ya apne sign wale planets hain :: Raja yoga banta hai. ^ Brihat Parashara Hora Shastra 39.15 =+5
+!combo Exalted planets do ya teen points ko dekhte hain :: Raja yoga banta hai. ^ Brihat Parashara Hora Shastra 39.24 =+4
+!combo Hora Lagna aur Arudha Lagna ek hi sign mein hain :: Logon ko insaan ka paisa dikhta hai. ^ Modern practice =+3
+!combo Ghati Lagna aur house 10 ka Arudha ek hi sign mein hain :: Title aur asli power saath rehte hain. ^ Modern practice =+3
+!combo Varnada Lagna aur Arudha Lagna dono se fifth aur ninth mein benefics hain :: Insaan wisdom aur freedom dhoondhta hai. ^ Jaimini Upadesa Sutras 4.2.46 =+3
+## Special points ka weight kaise dekhein
+- Lagna ka weight sabse zyada hai. Uske baad Arudha Lagna, phir Hora Lagna aur phir Ghati Lagna aata hai.
+- Birth time mein das minutes se zyada ki galti ho sakti ho, to Ghati Lagna chhod dijiye. Aadhe ghante ki galti ho sakti ho, to Hora Lagna bhi chhod dijiye.
+- Hora Lagna sirf us paise ko confirm karta hai jo houses 2 aur 11 pehle se dikhate hain.
+### Rohan ke special points
+Hora Lagna Sagittarius hai, aur Guru aur Budh wahan hain. Ghati Lagna Gemini hai.
+%data weigh_rohan_points
+!example Paisa advice, teaching aur trade se aata hai. Chandra teeno points ko dekhta hai, isliye public contact use upar le jaata hai.
+!together Support pressure se kam se kam double hai :: Paise ya position ko extra support hai. Yeh wahi confirm karta hai jo houses 2, 10 aur 11 pehle se dikhate hain. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain :: Paisa ya power dheere ya alag tareeke se aata hai. Insaan ko patience aur clear records chahiye. ^ Modern practice
+!together Pressure support se kam se kam double hai :: Power ya paisa achanak badal sakta hai. Savings aur milkar decisions lene ki salah dijiye. ^ Modern practice
+!together Hora Lagna strong hai, aur house 2 weak hai :: Paisa aata hai, aur plan ke bina tikta nahi hai. ^ Modern practice
+!together Ghati Lagna strong hai, aur house 10 ka Arudha weak hai :: Decision insaan leta hai, aur title doosron ko milta hai. ^ Modern practice
+!mistake Birth time par doubt hai, phir bhi aap Ghati Lagna use karte hain :: Time mein ten minutes se zyada ki galti ho sakti ho, to ise chhod dijiye.
+!mistake Aap in points ko midnight se ginte hain :: Unhe us jagah ke sunrise se giniye.
+!mistake Aap Hora Lagna ko houses 2 aur 11 se upar rakhte hain :: Woh unhe sirf confirm karta hai.
+!point Hora Lagna paisa dikhata hai, aur Ghati Lagna position dikhata hai.
+!point Jo ek planet teeno points ko dekhe, woh strong yoga deta hai.
+!point Normal Lagna ka weight hamesha sabse zyada hai.
+%% end of conditions
 ## Chapter 25 ki quick guide
 | Point | Ek sign mein time | Use |
 | Bhava Lagna | 2 ghante. | Body aur health |

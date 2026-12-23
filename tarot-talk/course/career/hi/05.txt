@@ -35,6 +35,39 @@ Wahi verse yeh bhi batata hai ki income kis insaan ya group ke through aati hai.
 %kundli s=280 chart=riya hl=10b || Riya ka Lagna Virgo hai, Chandra Libra mein hai aur Surya Leo mein hai. // Teeno starting points se dasva sign nikaliye. // Phir table se sabse strong starting point chuniye.
 %data starts_riya
 **Answer.** Lagna se dasva sign Gemini hai. Chandra Libra mein hai, to 7 plus 9 hota hai 16, minus 12 hota hai 4, yani Cancer. Surya Leo mein hai, to 5 plus 9 hota hai 14, minus 12 hota hai 2, yani Taurus. Uske Lagna ka lord Budh +3 ke saath Strong hai, isliye Lagna lead karta hai.
+## Conditions aur unka matlab
+Chandra se aur sabse strong starting point se dasve sign tak giniye, phir yeh lines check kijiye.
+%list ch5 | Har starting point se dasve sign ko padhna
+!if {Sun@Moon10} :: Insaan jo shuru karta hai usme success paata hai. ^ Jataka Parijata 15.55 =+2
+!if {Mars@Moon10} :: Insaan bold hota hai aur action se pehle use rukna seekhna hota hai. ^ Jataka Parijata 15.55 =+2
+!if {Mercury@Moon10} :: Insaan padha likha hota hai. ^ Jataka Parijata 15.55 =+2
+!if {Jupiter@Moon10} :: Insaan rank wale logon ke barabar khada hota hai. ^ Jataka Parijata 15.55 =+2
+!if {Venus@Moon10} :: Kaam se insaan ko comfort aur achhi cheezein milti hain. ^ Jataka Parijata 15.55 =+2
+!if {Saturn@Moon10} :: Kaam bhaari lagta hai aur rest plan karna padta hai. ^ Jataka Parijata 15.55 =-2
+!if Chandra se dasve sign ka lord strong ho aur house 1, 4, 7, 10, 9 ya 2 mein ho :: Insaan powerful logon ka adviser ban sakta hai. ^ Jataka Tattva N.169 =+2
+!if Dasva sign water sign ho :: Kaam paani, liquids ya paani ke paas ki jagah se juda hota hai. ^ Saravali 33.3; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 269 =+1
+!if Dasva sign human sign ho, jaise Gemini, Virgo, Libra ya Aquarius :: Kaam logon, baat aur ideas se juda hota hai. ^ Saravali 33.3 =+1
+!if Dasva sign animal sign ho, jaise Aries, Taurus, Leo ya Capricorn :: Kaam zameen, animals, forest ya khuli jagah se juda hota hai. ^ Saravali 33.3 =+1
+%list ch5-special | Dasve sign ke special combinations
+!combo {benefic@Moon10 & !malefic@Moon10} Strong benefic Chandra se dasve sign mein ho aur koi malefic use na chhuye :: Achha naam bana rehta hai aur family tak pahunchta hai. ^ Hora Sara 22.17 =+3
+!combo Mangal aur house 4 ka lord achhe houses mein strong hon, aur Shukra aur Chandra house 10 ke lord ko chhuyein :: Insaan zameen, farming aur cattle se kamata hai. ^ Jataka Parijata 15.66 =+3
+!combo {Moon@3 & Moon@Cancer,Scorpio,Pisces} Chandra house 3 mein water sign mein ho :: Insaan purane public works repair karta hai, jaise water tank aur purani building. ^ Jataka Parijata 15.14 =+2
+## Ek example tol kar
+Arjun ke chart mein Chandra se dasve sign mein Shukra hai.
+%reading chart=arjun list=ch5,ch5-special
+**Aap kya bolenge:** "Log aapke kaam ko achhe se yaad rakhte hain, aur yeh achha naam aapki help karega."
+!together Sabse strong starting point se support bahut bada hai :: Uska planet kaam ki main line aasaani se deta hai. ^ Modern practice
+!together Sabse strong starting point se pressure bahut bada hai :: Main line wahi rehti hai, par rest aur patience plan karna hoga. ^ Modern practice
+!together Starting points ka support aur pressure barabar ke paas hai :: Main line strongest point se dijiye aur doosri line agle point se. ^ Modern practice
+!together Teeno dasve signs ya unke lords mein ek hi planet aaye :: Wahi main work planet hai. Apna answer usi se shuru kijiye. ^ Saravali 33.2; Jataka Parijata 15.53; Modern practice
+!together Lagna se dasva weak ho aur Chandra se dasva strong ho :: Formal post se zyada public ka kaam suit karta hai. Chandra wala view lijiye. ^ Saravali 33.2; Jataka Parijata 15.53; Modern practice
+!together Ek starting point se dasve mein benefics hon aur doosre se dasve mein malefics hon :: Insaan mushkil condition mein achha kaam karta hai. Dono baatein boliye. ^ Saravali 33.2; Jataka Parijata 15.53; Modern practice
+!mistake Aap sirf lagna se ginte hain. :: Chandra aur Surya se bhi dasva sign giniye.
+!mistake Aap signs galat ginte hain. :: Starting sign number one hai, aur dasva sign answer hai.
+!mistake Aap do weak starting points chhod dete hain. :: Unhe kaam ki doosri line ke liye rakhiye.
+!point Sabse strong starting point kaam ki main line deta hai.
+!point Do starting points ek hi planet batayein to zyada confidence se boliye.
+!point Birth time na pata ho to Chandra aur Surya help karte hain.
 ?? Chandra Pisces mein hai. Usse dasva sign kaun sa hai? :: Pisces 12 hai. 12 plus 9 hota hai 21, aur 21 minus 12 hota hai 9. Dasva sign Sagittarius hai.
 ?? Kya purani books batati hain ki sabse strong starting point kaise chunna hai? :: Nahi. Is step ke liye hum score card use karte hain.
 ?? Chandra se dasva sign khaali hai. Aap kya dekhenge? :: Us sign ke lord ko dekhenge.
@@ -78,6 +111,41 @@ Budh do baar aaya hai, ek baar Chandra se aur ek baar Surya se. Chandra uska sab
 %data tenths_imran
 **Answer.** Lagna se dasva sign Gemini hai. Uska lord Budh Cancer mein 6.2 degrees par hai. Yeh part 2 hai. Cancer ki row 4 se shuru hoti hai, isliye part 2 par 5 aata hai, yani Leo. Leo ka lord Surya hai. Chandra se Guru aata hai. Surya se Budh aata hai. Teen alag planets aaye hain. Imran mein kai talents hain, aur use pehle ek ko train karna hoga.
 !caution Birth time galat ho to Lagna badal jaata hai, aur kabhi Navamsha bhi. Slow planets ka Navamsha kai din tak same rehta hai, lekin Lagna se dasva sign do ghante mein badal sakta hai. Time pakka na ho to Chandra aur Surya wale views par zyada trust kijiye.
+## Conditions aur unka matlab
+Livelihood planet aapne nikaal liya. Uski condition batati hai ki real life mein kaam kaisa dikhega.
+%list ch6 | Livelihood planet ki condition
+!if Livelihood planet Surya ho aur strong ho :: Medicine, gold, grain, administration ya beech ka kaam karana suit karta hai. ^ Brihat Jataka 10.2; Jataka Parijata 15.44 =+3
+!if Livelihood planet Chandra ho aur strong ho :: Farming, water products, pearls, clothes ya public ka kaam suit karta hai. ^ Brihat Jataka 10.2; Jataka Parijata 15.45 =+3
+!if Livelihood planet Mangal ho aur strong ho :: Metal, fire, tools, defence ya jhagde suljhana suit karta hai. ^ Brihat Jataka 10.2; Jataka Parijata 15.46 =+3
+!if Livelihood planet Budh ho aur strong ho :: Writing, accounts, craft, astrology ya texts ki study suit karti hai. ^ Brihat Jataka 10.2; Jataka Parijata 15.47 =+3
+!if Livelihood planet Guru ho aur strong ho :: Teaching, padhai, religious kaam ya mines suit karte hain. ^ Brihat Jataka 10.3; Jataka Parijata 15.48 =+3
+!if Livelihood planet Shukra ho aur strong ho :: Gems, silver, vehicles, food ya cattle ka kaam suit karta hai. ^ Brihat Jataka 10.3; Jataka Parijata 15.49 =+3
+!if Livelihood planet Shani ho aur strong ho :: Wood, stone, transport, law enforcement ya labour management suit karta hai. ^ Brihat Jataka 10.3; Jataka Parijata 15.50 =+3
+!if Livelihood planet debilitated ya combust ho :: Field wahi rehti hai, par insaan usme neeche ke step se shuru karta hai. ^ Phaladeepika 5.9 =-3
+!if House 10 ka lord movable Navamsha sign mein ho :: Kaam ke liye insaan travel karta rehta hai. ^ Sarvartha Chintamani 8.29 =+1
+!if House 10 ka lord fixed Navamsha sign mein ho :: Insaan ek jagah kaam karta hai. ^ Sarvartha Chintamani 8.29 =+1
+!if House 10 ka lord dual Navamsha sign mein ho :: Insaan roz kaam par jaata hai aur ghar laut aata hai. ^ Sarvartha Chintamani 8.29 =+1
+!if Shani livelihood planet ho aur house 6 ke lord se link ho :: Insaan bahut workers ko manage karta hai. ^ Jataka Tattva E.46 =+2
+%list ch6-special | Income ke special combinations
+!if Guru, Budh ya Shukra lagna ya Chandra se house 10 mein ho :: Us planet ke hisaab se friend, teacher ya partner ke through paisa aata hai. ^ Brihat Jataka 10.1 =+2
+!if Livelihood planet house 10 mein bhi ho ya uska lord ho :: Field clear hai aur insaan ko zyada dhoondhna nahi padta. ^ Modern practice =+3
+!if Livelihood planet ke saath doosra strong planet ho ya uski nazar ho :: Dono fields ko milaiye, jaise Budh aur Mangal se engineering ka software. ^ Modern practice =+2
+## Ek example tol kar
+Maan lijiye ki client ka livelihood planet strong Budh hai. Budh house 10 ka lord bhi hai, aur woh movable Navamsha sign mein hai.
+%reading list=ch6,ch6-special rows=4,9,14
+**Aap kya bolenge:** "Writing, accounts ya craft aapki clear line hai, aur kaam mein travel rahega."
+!together Livelihood planet ka support bahut bada hai :: Uski field clear bataiye. Insaan usmein jaldi kama sakta hai. ^ Modern practice
+!together Livelihood planet par pressure bahut bada hai :: Field wahi rakhiye, aur training ya chhoti post se start kijiye. ^ Modern practice
+!together Livelihood planet ka support aur pressure barabar ke paas hai :: Field suit karti hai, par income dheere badhti hai. ^ Modern practice
+!together Livelihood planet strong ho aur house 10 ka lord weak ho :: Field sahi hai. Pehli workplace mushkil hoti hai. ^ Modern practice
+!together Livelihood planet weak ho aur house 10 ka lord strong ho :: Pehle rank aati hai aur field insaan baad mein seekhta hai. ^ Modern practice
+!together Birth time pakka na ho aur livelihood planet badal jaaye :: Jo planets same rehte hain unhe use kijiye. Client ko batayiye ki kaun si baat certain nahi hai. ^ Modern practice
+!mistake Aap Navamsha sign dekhte hain par uska lord bhool jaate hain. :: Us Navamsha sign ka lord hi livelihood planet hai.
+!mistake Aap house 10 ke lord ko hi livelihood planet maan lete hain. :: Ek step aage uske Navamsha tak jaaiye.
+!mistake Aap andaaze wale birth time se kaam karte hain. :: Time pakka na ho to Chandra aur Surya use kijiye.
+!point Rasta yeh hai: dasva sign, uska lord, lord ka Navamsha, aur us sign ka lord.
+!point Livelihood planet field batata hai, aur uski strength batati hai ki paisa kitni aasaani se aayega.
+!point Fire signs 1 se, earth signs 10 se, air signs 7 se aur water signs 4 se start hote hain.
 ?? Planet Virgo mein 24 degrees par hai. Uska Navamsha sign kya hai? :: 24 degrees, 23°20′ aur 26°40′ ke beech hai, yani part 8. Virgo ki row 10 se shuru hoti hai. Aathve part par 5 aata hai, yani Leo.
 ?? Ek hi livelihood planet do starting points se aata hai. Iska kya matlab hai? :: Woh pehli choice ban jaata hai, kyunki do views agree karte hain.
 ?? Livelihood planet weak hai. Kya kaam ki line galat hai? :: Nahi. Kaam ka type wahi rehta hai. Use zyada training chahiye aur income dheere badhti hai.
@@ -85,17 +153,16 @@ Budh do baar aaya hai, ek baar Chandra se aur ek baar Surya se. Chandra uska sab
 @can house 10 mein har planet padhna; wahan do planets ko saath padhna; kai planets hon to faisla karna
 >> Pehle Lagna se house 10 dekhiye. Phir Chandra se dasva house dekhiye, kyunki purani books dono ko kaam ki jagah maanti hain.
 ## House 10 mein ek planet
-| Planet | Jab strong ho | Jab weak ho |
-| Surya | Insaan shuru kiya hua kaam poora karta hai, naam kamata hai aur government job ke liye suit karta hai. | Pride ki wajah se position ja sakti hai. |
-| Chandra | Insaan helpful hota hai, kai arts jaanta hai aur public ko pasand aata hai. | Mood ke saath har kuch mahine mein kaam badalta hai. |
-| Mangal | Insaan bold hota hai, achha kamata hai aur action se lead karta hai. | Woh harsh bolta hai aur jaldi mein rehta hai. |
-| Budh | Insaan kai cheezein seekhta hai aur numbers mein achha hota hai. | Woh naya banane ki jagah copy aur correction karta hai. |
-| Guru | Insaan achhi post par hota hai, principle par chalta hai aur respect paata hai. | Woh jitna promise karta hai, utna deta nahi hai. |
-| Shukra | Insaan social aur jaana maana hota hai aur ladies ke saath achha kaam karta hai. | Woh mushkil faisle taalta hai. |
-| Shani | Insaan aam logon ke liye kaam karta hai aur patience se upar aata hai. | Career upar neeche hota rehta hai. |
-| Rahu | Insaan artist, writer, traveller ya bold ideas wala trader hota hai. | Woh shortcut leta hai. |
-| Ketu | Insaan clever hota hai aur ek subject mein gehraai tak jaa sakta hai. | Rukawat aane par woh jaldi chhod deta hai. |
-^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 255 onward; Phaladeepika chapter 8
+%list ch7-one
+!if {Sun@10} :: Insaan shuru kiya hua kaam poora karta hai, naam kamata hai aur government job ke liye suit karta hai. Weak ho to pride ki wajah se position ja sakti hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 255 onward; Phaladeepika chapter 8 =+2
+!if {Moon@10} :: Insaan helpful hota hai, kai arts jaanta hai aur public ko pasand aata hai. Weak ho to mood ke saath har kuch mahine mein kaam badalta hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 255 onward; Phaladeepika chapter 8 =+2
+!if {Mars@10} :: Insaan bold hota hai, achha kamata hai aur action se lead karta hai. Weak ho to woh harsh bolta hai aur jaldi mein rehta hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 255 onward; Phaladeepika chapter 8 =+2
+!if {Mercury@10} :: Insaan kai cheezein seekhta hai aur numbers mein achha hota hai. Weak ho to woh naya banane ki jagah copy aur correction karta hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 255 onward; Phaladeepika chapter 8 =+2
+!if {Jupiter@10} :: Insaan achhi post par hota hai, principle par chalta hai aur respect paata hai. Weak ho to woh jitna promise karta hai, utna deta nahi hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 255 onward; Phaladeepika chapter 8 =+2
+!if {Venus@10} :: Insaan social aur jaana maana hota hai aur ladies ke saath achha kaam karta hai. Weak ho to woh mushkil faisle taalta hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 255 onward; Phaladeepika chapter 8 =+2
+!if {Saturn@10} :: Insaan aam logon ke liye kaam karta hai aur patience se upar aata hai. Weak ho to career upar neeche hota rehta hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 255 onward; Phaladeepika chapter 8 =+2
+!if {Rahu@10} :: Insaan artist, writer, traveller ya bold ideas wala trader hota hai. Weak ho to woh shortcut leta hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 255 onward; Phaladeepika chapter 8 =+2
+!if {Ketu@10} :: Insaan clever hota hai aur ek subject mein gehraai tak jaa sakta hai. Weak ho to rukawat aane par woh jaldi chhod deta hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 256 onward; Phaladeepika chapter 8 =+2
 !rule Brihat Jataka 2.19 :: Surya aur Mangal ko house 10 mein directional strength milti hai. ~n Yeh authority aur action ke liye extra strength hai. Ise words mein jodiye. Score card mein iska alag number nahi hai.
 ===
 ## Chandra se dasve house mein do planets
@@ -124,26 +191,73 @@ Budh do baar aaya hai, ek baar Chandra se aur ek baar Surya se. Chandra uska sab
 | Riya | Koi nahi | Budh, Strong | Shukra, Weak | Budh pehle bolta hai. |
 Meera ke liye Mangal aur Shukra ke scores paas paas hain. Mangal target aur repair deta hai. Shukra log, taste aur agreement deta hai. Livelihood planet Budh usmein records aur writing jodta hai. Teeno ko rakhiye. Chapter 12 mein inse shortlist banegi.
 !caution House 10 mein malefic planet koi curse nahi hai. Shani, Mangal aur Surya strong hon to pressure achhe se uthate hain. Jataka Parijata 15.64 mein hard result tab likha hai jab house 10 mein malefics hon, us par malefics ki nazar ho aur uska lord bhi weak ho.
+## Conditions aur unka matlab
+House 10 mein do planets hon to pehle ek ek planet padhiye, phir pair padhiye.
+%list ch7 | House 10 mein ek planet ke saath doosra planet
+!if {Sun@10 & Moon@10} :: Insaan team ko lead karta hai aur rivals ko harata hai, par use pyaar se baat karna seekhna hota hai. ^ Saravali 31.5 =~2
+!if {Sun@10 & Mars@10} :: Insaan government ka senior worker banta hai, par stress zyada hota hai. ^ Saravali 31.9 =~2
+!if {Sun@10 & Mercury@10 & !Sun=debilitated & !Mercury=debilitated} Surya aur Budh house 10 mein hon aur koi debilitated na ho :: Insaan door tak jaana jaata hai. ^ Saravali 31.13 =+2
+!if {Sun@10 & Jupiter@10} :: Insaan simple family se honour ki jagah tak pahunchta hai. ^ Saravali 31.17 =+2
+!if {Sun@10 & Venus@10} :: Insaan trade karta hai ya powerful logon ko advice deta hai, aur arts mein skill hoti hai. ^ Saravali 31.21 =+2
+!if {Sun@10 & Saturn@10} :: Insaan ghar se door kam salary se shuru karta hai aur savings bachani hoti hai. ^ Saravali 31.25 =-2
+!if {Moon@10 & Mars@10} :: Insaan logon aur machines ko command karta hai aur brave hota hai. ^ Saravali 31.29 =+2
+!if {Moon@10 & Mercury@10} :: Insaan famous hota hai aur leaders ko advice deta hai. Writing bhi suit karti hai. ^ Saravali 31.33; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 269 =+2
+!if {Moon@10 & Jupiter@10} :: Insaan ko knowledge, wealth aur bahut respect milti hai. ^ Saravali 31.37 =+2
+!if {Moon@10 & Venus@10} :: Insaan authority wali post par hota hai, ya achhe clothes aur goods ka trade karta hai. ^ Saravali 31.41; Hora Sara 23.13 =+2
+!if {Moon@10 & Saturn@10} :: Insaan doosron ko lead karta hai aur rivals se jeetta hai. ^ Saravali 31.45 =+2
+!if {Mars@10 & Mercury@10} :: Insaan force ya technical team ko lead karta hai aur official support milta hai. ^ Saravali 31.50; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 256 =+2
+!if {Mars@10 & Jupiter@10} :: Insaan famous hota hai aur kaam mein bahut skill hoti hai. ^ Saravali 31.54 =+2
+!if {Mars@10 & Venus@10} :: Insaan padha likha aur famous hota hai aur leaders ko advice deta hai. Foreign trade bhi suit karta hai. ^ Saravali 31.58; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 256 =+2
+!if {Mars@10 & Saturn@10} :: Government se paisa aata hai, par har rule strictly follow karna hota hai. ^ Saravali 31.62 =~2
+!if {Mercury@10 & Jupiter@10} :: Insaan minister banta hai, yaani respected aur modest senior officer. ^ Saravali 31.66 =+2
+!if {Mercury@10 & Venus@10} :: Insaan policy aur ethics samajhta hai, kaam achhe se shuru karta hai aur achha kamata hai. ^ Saravali 31.70 =+2
+!if {Mercury@10 & Saturn@10} :: Insaan rivals ko harata hai aur friends, vehicles aur wealth paata hai. ^ Saravali 31.74 =+2
+!if {Jupiter@10 & Venus@10} :: Insaan ke paas badi authority, honour aur bahut staff hota hai. ^ Saravali 31.78 =+2
+!if {Venus@10 & Saturn@10} :: Insaan bahut achha kaam karta hai aur jaana maana adviser banta hai. ^ Saravali 31.86 =+2
+%list ch7-special | Chandra se dasve mein teen planets
+!combo {Mercury@Moon10 & Jupiter@Moon10 & Saturn@Moon10} Budh, Guru aur Shani Chandra se dasve sign mein hon :: Insaan likhta hai, travel karta hai aur paise wala modest worker hota hai. ^ Saravali 33.29 =+4
+!combo {Mars@Moon10 & Mercury@Moon10 & Venus@Moon10} Mangal, Budh aur Shukra Chandra se dasve sign mein hon :: Fine arts, flowers ya gold ka kaam suit karta hai. ^ Saravali 33.29 =+4
+!combo {Mars@Moon10 & Venus@Moon10 & Saturn@Moon10} Mangal, Shukra aur Shani Chandra se dasve sign mein hon :: Insaan kai kaam karta hai aur badi jagah tak pahunchta hai. ^ Saravali 33.29 =+4
+!combo {Sun@Moon10 & Venus@Moon10 & Jupiter@Moon10} Surya, Shukra aur Guru Chandra se dasve sign mein hon :: Insaan padhai aur knowledge se kamata hai. ^ Saravali 33.29 =+4
+!combo {Sun@Moon10 & Mars@Moon10 & Mercury@Moon10} Surya, Mangal aur Budh Chandra se dasve sign mein hon :: Insaan ko ruler jaisa honour milta hai. ^ Saravali 33.29 =+4
+!combo {Saturn@Moon10 & Mercury@Moon10 & Venus@Moon10} Shani, Budh aur Shukra Chandra se dasve sign mein hon :: Insaan disciplined aur mehnati hota hai aur use abroad rehna pasand hota hai. ^ Saravali 33.29 =+4
+!combo {Saturn@Moon10 & Jupiter@Moon10 & Venus@Moon10} Shani, Guru aur Shukra Chandra se dasve sign mein hon :: Insaan padha likha, fair aur kaam mein sachcha hota hai. ^ Saravali 33.29 =+4
+## Ek example tol kar
+Suresh ke house 10 mein teen planets hain, isliye single planets aur pairs dono count hote hain.
+%reading chart=suresh list=ch7-one,ch7,ch7-special
+**Aap kya bolenge:** "Log aap par responsibility ke liye trust karte hain, aur aap patience se lead karte hain. Guru weak hai, isliye utna hi promise kijiye jitna aap kar sakte hain."
+!together House 10 ke planets mein support bahut bada hai :: Log pehle achhi qualities dekhte hain, aur zimmedari wali post suit karti hai. ^ Modern practice
+!together House 10 ke planets mein pressure bahut bada hai :: Kaam heavy hai. Clear duties aur rest ka fixed time suggest kijiye. ^ Modern practice
+!together House 10 mein support aur pressure barabar ke paas hai :: Insaan ko respect milti hai aur thakan bhi. Main duty sabse strong planet se choose kijiye. ^ Modern practice
+!together House 10 mein malefic ho aur us par benefic ki nazar ho :: Insaan pressure mein kaam karta hai aur use achhe se use karta hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 250; Jataka Tattva E.42; Jataka Parijata 15.66
+!together House 10 mein teen malefics hon aur kisi benefic ki nazar na ho :: Insaan kaafi time doosron ke under salary par kaam karta hai. Pehle certificate wali skill banayiye. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 250; Jataka Tattva E.42; Jataka Parijata 15.66
+!together House 10 mein ek benefic aur ek malefic dono hon :: Kaam mein achhe din aur mushkil din dono aate hain. Zyada strong planet ka naam pehle lijiye. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 250; Jataka Tattva E.42; Jataka Parijata 15.66
+!together Strong planet house 10 par nazar daale, par usme weak planet baitha ho :: Nazar daalne wale planet ki line mein success aati hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 250; Jataka Tattva E.42; Jataka Parijata 15.66
+!mistake Aap house 10 mein Shani ya Mangal ko bad luck bolte hain. :: Strength dekhiye, kyunki strong malefic heavy kaam achhe se karta hai.
+!mistake Aap teen planets ko teen alag careers bana dete hain. :: Sabse strong planet ko lead karne dijiye, baaki ko helper maaniye.
+!mistake Aap pair aur uski dono single lines bina check ke count karte hain. :: Paanch steps ke hisaab se toliye.
+!point House 10 ka planet woh hai jo colleagues sabse pehle dekhte hain.
+!point Teen planets wali lines Chandra se gini jaati hain.
+!point House khaali ho to uska lord bolta hai.
 ?? Chandra se dasve house mein Budh aur Shani hain. Kaun si skill bolenge? :: Checking, editing aur records ko dhyan se copy karna bolenge.
 ?? House 10 khaali hai. Kin do planets ko compare karenge? :: House 10 ke lord aur livelihood planet ko compare karenge.
 ?? House 10 mein teen barabar strength wale planets hain. Aap kya salah denge? :: Ek main kaam aur ek chhota kaam rakhne ki salah denge.
 @ch 8 | House 10 ka lord, barah houses mein | House 10 ka lord insaan ke career ka rasta dikhata hai. Woh jis house mein baitha hai, kaam usi raste se chalta hai.
 @can house 10 ke lord ko har house mein padhna; classical aur modern dono results use karna; weak result ko pyaar se bolna
 >> House lords aapne basic course mein seekhe the. Yahan har placement ke teen parts hain: verse, kaam ka rasta, aur lord weak ho to kya karna hai.
-| House 10 ka lord kahan hai | Verse kya batata hai | Kaam ka rasta |
-| House 1 | Insaan padha likha aur famous hota hai aur uska paisa din par din badhta hai. | Khud ka banaya kaam aur apni practice suit karti hai. |
-| House 2 | Insaan ameer aur generous hota hai aur ruler se respect paata hai. | Family business, food, speech ya finance rasta kholta hai. |
-| House 3 | Insaan brave, sachcha aur achha speaker hota hai. | Writing, media, sales aur chhoti trips rasta kholti hain. |
-| House 4 | Insaan khush rehta hai, uske paas zameen aur vehicle hota hai aur woh maa ka khayal rakhta hai. | Property, farming, education ya ghar se kaam suit karta hai. |
-| House 5 | Insaan har tarah ki learning rakhta hai aur khush rehta hai. | Salah, brokerage, creative kaam ya teaching suit karti hai. |
-| House 6 | Insaan skilful hota hai, lekin paisa kam hota hai aur rivals pareshan karte hain. | Hospital, court, service aur competitive jobs suit karte hain. |
-| House 7 | Insaan intelligent, sachcha aur achha speaker hota hai. | Partnership, customers, diplomacy aur travel rasta kholte hain. |
-| House 8 | Verse mein achhe kaamon ki kami aur lambi umar ki baat hai. | Research, insurance aur repair ka kaam breaks ke saath suit karta hai. |
-| House 9 | Insaan king ki tarah rehta hai aur uske paas wealth aur bachche hote hain. | Teaching, law, religion ya father ka kaam suit karta hai. |
-| House 10 | Insaan har kaam mein skilful hota hai aur badon ki respect karta hai. | Ek hi field mein steady growth suit karti hai. |
-| House 11 | Insaan ke paas wealth aur khushi hoti hai. | Bada network aur badi companies rasta kholti hain. |
-| House 12 | Insaan ka paisa officials ke through kharch hota hai aur skill hote hue bhi tension rehti hai. | Foreign jagah, hospital aur parde ke peeche ka kaam suit karta hai. |
-^ Verses: Brihat Parashara Hora Shastra 24.109 to 24.120. Roads: How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 onward; Astrology of Professions, by A.K. Gour, pages 16 and 17
+%list ch8-houses
+!if {L10@1} :: Insaan padha likha aur famous hota hai aur uska paisa din par din badhta hai. Khud ka banaya kaam aur apni practice suit karti hai. ^ Brihat Parashara Hora Shastra 24.109; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 onward; Astrology of Professions, by A.K. Gour, page 16 =+3
+!if {L10@2} :: Insaan ameer aur generous hota hai aur ruler se respect paata hai. Family business, food, speech ya finance rasta kholta hai. ^ Brihat Parashara Hora Shastra 24.110; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 onward; Astrology of Professions, by A.K. Gour, page 16 =+3
+!if {L10@3} :: Insaan brave, sachcha aur achha speaker hota hai. Writing, media, sales aur chhoti trips rasta kholti hain. ^ Brihat Parashara Hora Shastra 24.111; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 onward; Astrology of Professions, by A.K. Gour, page 16 =+3
+!if {L10@4} :: Insaan khush rehta hai, uske paas zameen aur vehicle hota hai aur woh maa ka khayal rakhta hai. Property, farming, education ya ghar se kaam suit karta hai. ^ Brihat Parashara Hora Shastra 24.112; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 onward; Astrology of Professions, by A.K. Gour, page 16 =+3
+!if {L10@5} :: Insaan har tarah ki learning rakhta hai aur khush rehta hai. Salah, brokerage, creative kaam ya teaching suit karti hai. ^ Brihat Parashara Hora Shastra 24.113; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 onward; Astrology of Professions, by A.K. Gour, page 16 =+3
+!if {L10@6} :: Insaan skilful hota hai, lekin paisa kam hota hai aur rivals pareshan karte hain. Hospital, court, service aur competitive jobs suit karte hain. ^ Brihat Parashara Hora Shastra 24.114; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 onward; Astrology of Professions, by A.K. Gour, page 16 =~3
+!if {L10@7} :: Insaan intelligent, sachcha aur achha speaker hota hai. Partnership, customers, diplomacy aur travel rasta kholte hain. ^ Brihat Parashara Hora Shastra 24.115; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 onward; Astrology of Professions, by A.K. Gour, page 16 =+3
+!if {L10@8} :: Research, insurance aur repair ka kaam breaks ke saath suit karta hai. Verse mein achhe kaamon ki kami aur lambi umar ki baat hai. ^ Brihat Parashara Hora Shastra 24.116; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 onward; Astrology of Professions, by A.K. Gour, page 16 =-3
+!if {L10@9} :: Insaan king ki tarah rehta hai aur uske paas wealth aur bachche hote hain. Teaching, law, religion ya father ka kaam suit karta hai. ^ Brihat Parashara Hora Shastra 24.117; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 onward; Astrology of Professions, by A.K. Gour, page 17 =+3
+!if {L10@10} :: Insaan har kaam mein skilful hota hai aur badon ki respect karta hai. Ek hi field mein steady growth suit karti hai. ^ Brihat Parashara Hora Shastra 24.118; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 onward; Astrology of Professions, by A.K. Gour, page 17 =+3
+!if {L10@11} :: Insaan ke paas wealth aur khushi hoti hai. Bada network aur badi companies rasta kholti hain. ^ Brihat Parashara Hora Shastra 24.119; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 onward; Astrology of Professions, by A.K. Gour, page 17 =+3
+!if {L10@12} :: Insaan ka paisa officials ke through kharch hota hai aur skill hote hue bhi tension rehti hai. Foreign jagah, hospital aur parde ke peeche ka kaam suit karta hai. ^ Brihat Parashara Hora Shastra 24.120; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 onward; Astrology of Professions, by A.K. Gour, page 17 =~3
 ===
 ## Jab lord strong ya weak ho
 !rule Brihat Parashara Hora Shastra 21.2 and 21.3 :: House 10 ka strong lord, jo exalted ho ya apne sign mein ho, fame aur achha kaam deta hai. Weak lord kaam mein rukawat laata hai. ~+ Saath mein benefic ho ya house achha ho to problem halki ho jaati hai.
@@ -166,6 +280,53 @@ Meera ke liye Mangal aur Shukra ke scores paas paas hain. Mangal target aur repa
 %kundli s=280 chart=imran hl=10b,11y || **Imran.** Lagna Virgo hai. House 10 Gemini hai. // Uska lord Budh house 11 mein hai. Bada network aur badi companies rasta kholti hain. // Budh ka score 0 hai, yani Middle. Network par depend karne se pehle use banane mein time lagega.
 %kundli s=280 chart=arjun hl=10b,12r || **Arjun.** Lagna Taurus hai. House 10 Aquarius hai. // Uska lord Shani house 12 mein debilitated hai aur −3 ke saath Weak hai. // Uska rasta distance, patience aur parde ke peeche ke kaam se jaata hai. Ghar se door posting is picture mein fit hoti hai.
 !example Arjun se boliye: "Jin friends ko job jaldi mil gayi, unse apne aap ko compare mat kijiye. Aapke chart mein lamba rasta hai jo ghar se door shuru hota hai. Jis field mein seniority ki value hai, wahan aapko fayda milega."
+## Conditions aur unka matlab
+Lord ka house sirf pehla half hai. Saath baitha planet ya kisi planet ki nazar meaning ko poora karti hai.
+%list ch8 | House 10 ka lord aur ek condition
+!if {L10@1 & L10+L1} House 10 ka lord house 1 mein house 1 ke lord ke saath ho :: Insaan kuch naya shuru karta hai aur uske liye famous hota hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 =+3
+!if {L10@2 & malefic+L10 or L10@2 & malefic>L10} House 10 ka lord house 2 mein ho aur malefics use afflict karein :: Family business mein nuksan hota hai, isliye records dhyan se rakhiye. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246; Astrology of Professions, by A.K. Gour, page 16 =-3
+!if {L10@3 & L10=weak} House 10 ka lord house 3 mein ho aur weak ho :: Insaan dheere upar aata hai. Regular writing ya speaking practice help karti hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 =-3
+!if {L10@4 & L10=strong} House 10 ka lord house 4 mein ho aur strong ho :: Officials favour karte hain, aur zameen ya property se income hoti hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 =+3
+!if {L10@4 & L4@4 & L9@4} House 10 ka lord house 4 mein house 4 aur house 9 ke lords ke saath ho :: Insaan public body ka head ban sakta hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 =+3
+!if {L10@5 & L10+Jupiter or L10@5 & L10+Venus} House 10 ka lord house 5 mein Guru ya Shukra ke saath ho :: Insaan simple aur honest working life pasand karta hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 247 =+3
+!if {L10@6 & Jupiter>L10 or L10@6 & Venus>L10} House 10 ka lord house 6 mein ho aur us par Guru ya Shukra ki nazar ho :: Insaan authority wali post par hota hai aur uske character par trust kiya jaata hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 247 =+3
+!if {L10@6 & Saturn>L10} House 10 ka lord house 6 mein ho aur us par Shani ki nazar ho :: Salary kaafi time kam rehti hai. Naya certificate bahar nikalne ka rasta hai. ^ Astrology of Professions, by A.K. Gour, page 16 =-3
+!if {L10@6 & L10+Sun or L10@6 & L10+Mars} House 10 ka lord house 6 mein Surya ya Mangal ke saath ho :: Medicine ya surgery suit kar sakti hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 263 =+3
+!if {L10@7 & L10+L7} House 10 ka lord house 7 mein house 7 ke lord ke saath ho :: Insaan door ki jagah par respect paata hai aur partner kaam mein help karta hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 264 =+3
+!if {L10@8 & L10+Jupiter} House 10 ka lord house 8 mein Guru ke saath ho :: Insaan deep aur spiritual subjects padhta ya padhata hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 247; Astrology of Professions, by A.K. Gour, page 17 =+3
+!if {L10@9 & Jupiter>L10} House 10 ka lord house 9 mein ho aur us par Guru ki nazar ho :: Log guidance ke liye insaan ke paas aate hain. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 248 =+3
+!if {L10@9 & L10+Sun} House 10 ka lord house 9 mein Surya ke saath ho :: Government service ya medicine suit karti hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 264 =+3
+!if {L10@9 & L10+Mercury & Mercury=strong} House 10 ka lord house 9 mein strong Budh ke saath ho :: Insaan study aur research ke liye door jaata hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 265 =+3
+!if {L10@9 & L10+Saturn} House 10 ka lord house 9 mein Shani ke saath ho :: Insaan industry ya labour office ka head hota hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 265 =+3
+!if {L10@10 & L10=weak} House 10 ka lord house 10 mein ho aur weak ho :: Insaan doosron par depend karta hai aur use skill se self respect banani hoti hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 248 =-3
+!if {L10@11 & L10+L11} House 10 ka lord house 11 mein house 11 ke lord ke saath ho :: Insaan ek se zyada successful business chalata hai aur bahut logon ko kaam deta hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 265; Astrology of Professions, by A.K. Gour, page 17 =+3
+!if {L10@11 & malefic+L10 or L10@11 & malefic>11} House 10 ka lord house 11 mein ho aur malefics us house ko afflict karein :: Friends rivals ban jaate hain, isliye agreement likhit hona chahiye. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 248 =-3
+!if {L10@12 & benefic>L10} House 10 ka lord house 12 mein ho aur us par benefics ki nazar ho :: Insaan hospital, care home ya closed institution ka head hota hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 266 =+3
+!if {L10@12 & L10+Rahu} House 10 ka lord house 12 mein Rahu ke saath ho :: Fast paise ke offer aa sakte hain. Insaan ko unclear kaam ke liye mana karna hota hai. ^ Astrology of Professions, by A.K. Gour, page 17 =-3
+!if {L10@1,4,7,10,11} :: Government ya public kaam ko support milta hai. ^ Jataka Tattva N.43 =+3
+!if {L1+L10} House 1 aur house 10 ke lords saath hon :: Insaan ko trade suit karta hai. ^ Jataka Tattva N.3 =+3
+!if Kai benefics house 10 par nazar daalein :: Trade suit karta hai aur customers trust karte hain. ^ Jataka Tattva N.1 =+1
+!if {L10+L3 or L10<>L3 or L10>L3 or L3>L10} House 10 aur house 3 ke lords ka link ho :: House 10 ke lord ke period se zyada house 3 ke lord ka period help karta hai. ^ Bhavartha Ratnakara 12.4 =~2
+!if {L10+L11 or L10<>L11 or L10>L11 or L11>L10} House 10 aur house 11 ke lords ka link ho :: House 11 ke lord ka period rise deta hai. House 10 ke lord ka period mixed result deta hai. ^ Bhavartha Ratnakara 9.11; Bhavartha Ratnakara 9.12 =+4
+%list ch8-special | House 10 ke lord ke special combinations
+!combo House 10 ka lord house 5 mein aur house 4 ka lord house 10 mein ho, aur house 5 ya 9 ke lord ki help ho :: Insaan apni field ke highest level tak pahunchta hai. ^ Jataka Tattva N.96 =+4
+!combo House 1, 4 aur 9 ke lords house 10 mein hon aur koi debilitated ya combust na ho :: Insaan high authority wali post par hota hai. ^ Sarvartha Chintamani 4.156 =+4
+## Ek example tol kar
+Arjun ke house 10 ka lord Shani house 12 mein hai.
+%reading chart=arjun list=ch8-houses,ch8,ch8-special
+**Aap kya bolenge:** "Ghar se door ya badi institution ke andar ka kaam aapko suit karta hai. Kharche par dhyan dijiye aur achhe logon ke saath rahiye."
+!together House 10 ke lord ka support bahut bada hai :: Uske house ka rasta khula hai, isliye pehle us house ka kaam bataiye. ^ Modern practice
+!together House 10 ke lord par pressure bahut bada hai :: Rasta sahi hai par slow hai. Savings aur ek extra skill suggest kijiye. ^ Modern practice
+!together Lord ka support aur pressure barabar ke paas hai :: Achha result uske better period mein aata hai, aur hard result doosre period mein. ^ Modern practice
+!together Lord achhe house mein ho, par weak ho :: Rasta sahi hai, aur insaan us par dheere chalta hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 248; Modern practice
+!together Lord house 6, 8 ya 12 mein ho, par strong ho :: Insaan service, crisis ya door ke kaam ka expert banta hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 248; Modern practice
+!together House 9 mein baithe lord par benefics aur malefics dono ki nazar ho :: Insaan teaching, healing ya family ke kaam se achha kamata hai, thode disputes ke saath. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 248; Modern practice
+!mistake Aap bolte hain ki house 6, 8 ya 12 mein lord career kharab karta hai. :: Us house wala kaam bataiye.
+!mistake Aap lord ka house padhte hain par strength nahi dekhte. :: Pehle rasta padhiye, phir aasaani.
+!mistake Houses 9 aur 10 ke lords milte hi aap Raja Yoga ka promise kar dete hain. :: Pehle dekhiye ki koi house 8 ya 11 ka lord bhi hai kya.
+!point Lord ka house dikhata hai ki kaam kis raste se chalega.
+!point Saathi planet ya kisi planet ki nazar matlab ko poora karti hai.
+!point Result us planet ke period mein sabse clear dikhta hai.
 ?? House 10 ka lord house 3 mein hai. Kaun se raste bolenge? :: Writing, media, sales aur chhoti trips wala kaam bolenge.
 ?? House 10 ka lord house 8 mein hai. Kaun si practical salah jodenge? :: Gaps ke liye savings rakhne ki aur aisa field chunne ki, jahan change normal ho.
 ?? House 9 aur 10 ke lords ka link kab weak hota hai? :: Jab unmein se koi house 8 ya house 11 ka bhi lord ho.

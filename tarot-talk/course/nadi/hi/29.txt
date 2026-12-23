@@ -1,0 +1,68 @@
+@ch 29 | Nadi tareeke se mahadasha aur antardasha | Aap dasha ko uske lord se padhenge, jaise yeh planet Lagna ho.
+@can dasha ke lord se gin payenge; do dasha lords ka pair padh payenge; dasha, gochar aur yearly round ko jod payenge
+>> Yearly round har saal badalta hai, aur gochar mahinon ke saath badalta hai. Mahadasha unke peeche ka lamba season hai. Yeh bees saal tak chal sakti hai, isliye ise dhyan se dekhna chahiye.
+## Har dasha ke liye teen questions
+%steps Kaun sa subject? :: Planet aur uska matlab {p2} se lijiye. Shukra love aur paisa laata hai, aur Shani kaam laata hai. || Kaun se partners? :: Is planet par act karne wale planets dekhiye. Uski dasha mein woh bhi bolte hain. || Kaun se houses? :: Basic course ki tarah dekhiye ki woh kis house mein hai aur kin houses ka lord hai.
+!rule Saptarishis Astrology, volume 8, pages 10, 11 aur 12 :: Dasha lord ke sign ko temporary Lagna maaniye. Us se doosre, chauthe, paanchve aur nauve sign ke achhe planets dasha ko support karte hain. Us se teesre aur chhathe sign ke difficult planets kam nuksan karte hain.
+!rule Saptarishis Astrology, volume 8, page 12 :: Yeh ginti tab weak ho jaati hai jab dasha lord exchange mein ho, retrograde ho, ya doosre planets ke saath Rahu ya Ketu ho.
+!rule J. N. Bhasin, Commentary on Sapta Rishi Nadi, page 187 :: Antardasha ka lord hamesha mahadasha ke lord par act karta hai, chahe dono planets kahin bhi hon.
+===
+## Vandana ko unki dashas se padhna
+%kundli s=240 chart=vandana || Vandana kaam par wapas aana chahti hain. // Pehle chal rahi mahadasha ka planet dekhiye. Phir is planet se antardasha ke planet tak dekhiye.
+%dashas chart=vandana
+%data allsub_vandana
+!tip Aakhri column ko aise padhiye. "Yeh usi sign mein hai" ya "same direction mein hai" ka matlab hai ki dono planets saath kaam karte hain. "Yeh saamne hai" ka matlab hai ki doosre log bhi shaamil hain. "Koi contact nahi hai" ka matlab hai ki dono subjects side by side chalte hain.
+===
+## Conditions aur unka matlab
+%list dasha-lord | Mahadasha ka lord
+!if Dasha lord exalted hai ya apne sign mein hai :: Dasha is planet ki achhi side strength ke saath laati hai. ^ Common tradition; S. Ravi, Secrets of Nadi Astrology, page 50 =+3
+!if Dasha lord debilitated hai :: Dasha is planet ke subject mein training aur patience maangti hai. ~x Woh exchange mein hai. ^ Common tradition; S. Ravi, Secrets of Nadi Astrology, page 50 =-3
+!if Dasha lord se sign 2 ya 4 mein achhe planets hain :: Is dasha mein paise aur comfort ko support milta hai. ^ Saptarishis Astrology, volume 8, page 11 =+2
+!if Dasha lord se sign 5 ya 9 mein achhe planets hain :: Is dasha mein openings aur success aate hain. ^ Saptarishis Astrology, volume 8, page 11 =+2
+!if Dasha lord se sign 5 ya 9 mein difficult planets hain :: Dasha mein steady pressure hai jo order maangta hai. ^ Saptarishis Astrology, volume 8, page 10 =-2
+!if Dasha lord se sign 3 ya 6 mein difficult planets hain :: Is dasha mein insaan rukawaton se jeet sakta hai. ^ Saptarishis Astrology, volume 8, page 10 =+1
+!if Dasha lord retrograde hai :: Is dasha mein koi purana subject wapas aata hai. ^ Saptarishis Astrology, volume 8, page 12; S. Ravi, Secrets of Nadi Astrology, page 51 =~1
+!if Dasha lord Rahu ya Ketu hai :: Dasha uske saath ke planets se aur uske sign ke lord se bolti hai. ^ J. N. Bhasin, Commentary on Sapta Rishi Nadi, page 19; Saptarishis Astrology, volume 8, page 144 =~2
+!if Gochar mein dasha lord apne birth sign ke upar se guzarta hai :: Is time dasha ke results zyada clear feel hote hain. ^ Deva Keralam, third book, verse 2512 =+1
+%list dasha-pair | Dono lords saath mein
+!if Antardasha lord usi sign mein hai jisme mahadasha lord hai :: Dono subjects saath aate hain, aur events clear hote hain. ^ Modern practice; S. Ravi, Secrets of Nadi Astrology, page 53 =+2
+!if Antardasha lord same direction mein hai :: Antardasha main subject ko support karti hai. ^ Modern practice; S. Ravi, Secrets of Nadi Astrology, page 53 =+2
+!if Antardasha lord agle sign mein hai :: Is antardasha mein kuch naya shuru hota hai. ^ Modern practice; S. Ravi, Secrets of Nadi Astrology, page 51 =+2
+!if Antardasha lord saamne hai :: Doosre logon ka role bada hai, aur do sides ke beech decision chahiye. ^ Modern practice; S. Ravi, Secrets of Nadi Astrology, page 53 =~1
+!if Antardasha lord peeche hai :: Is antardasha mein koi purana matter khatam hota hai. ^ Modern practice; Pavan Sharma, Prachin Nadi Jyotish, page 6 =~1
+!if Antardasha lord mahadasha lord se sign 6 ya 8 mein hai :: Dono subjects ek doosre ko disturb karte hain, aur plans mein zyada time lagta hai. ^ Deva Keralam, second book, verse 1818; Deva Keralam, third book, verse 3141 =-2
+!if Antardasha lord mahadasha lord ka friend hai :: Time easy lagta hai. ^ Deva Keralam, second book, verses 3189 to 3191 =+2
+!if Antardasha lord mahadasha lord ka enemy hai :: Time do wishes ke beech andar ka conflict laata hai. ^ Deva Keralam, second book, verses 3189 to 3191 =-2
+!if Antardasha lord se sign 2 ya 7 mein Guru ya Shukra hai :: Is antardasha mein shaadi aur family life ko support milta hai. ^ Saptarishis Astrology, volume 8, page 19 =+2
+!if Dono dasha lords question ke planet par act karte hain :: Is time mein question active hota hai. ^ J. N. Bhasin, Commentary on Sapta Rishi Nadi, page 193; Modern practice =+3
+%list dasha-combo | Dasha aur gochar ke special combinations
+!combo Dasha lord question ka planet hai, aur gochar ka Guru use chhoota hai :: Time question ko clear support karta hai. ^ Saptarishis Astrology, volume 8, page 30; Deva Keralam, third book, verse 2512 =+5
+!combo Antardasha lord exalted hai aur mahadasha lord ke saath hai :: Yeh poori dasha ki sabse achhi antardashas mein se ek hai. ^ S. Ravi, Secrets of Nadi Astrology, page 50; Modern practice =+5
+!combo Antardasha lord debilitated hai aur mahadasha lord ka enemy hai :: Is antardasha mein plan chhota rakhiye aur loans se bachiye. ^ Deva Keralam, second book, verses 3189 to 3191; S. Ravi, Secrets of Nadi Astrology, page 50 =-4
+!combo Mangal ya Shani dasha lord hai, aur woh Shukra par act karta hai :: Is dasha mein ghar ya zameen aa sakti hai. ^ J. N. Bhasin, Commentary on Sapta Rishi Nadi, pages 118 aur 194 =+4
+===
+## Teen clocks, ek answer
+| Clock{25} | Yeh kya dikhati hai | Iska vote |
+| Dasha | Yeh season dikhati hai. | Jab dasha lord question ka planet ho ya us par act kare, to yeh haan bolti hai. |
+| Gochar | Yeh mahine dikhata hai. | Jab Guru ya Shani question ke planet ko chhoota hai, to yeh haan bolta hai. |
+| Yearly round | Yeh saal dikhata hai. | Jab round question ke planet par ya uski direction mein aata hai, to yeh haan bolta hai. |
+^ Modern practice
+!remember Teen votes high confidence dete hain, do votes medium confidence dete hain, aur ek vote low confidence deta hai. Koi vote na ho, to aap kehte hain ki is question ke liye time quiet hai.
+!example Harbir shaadi ke baare mein poochte hain. 2027 mein Guru aur Shani unke Shukra ko chhoote hain, isliye gochar haan bolta hai. Dasha aur yearly round aap {p39} mein check karenge. Uske baad hi aap confidence batate hain.
+!together Mahadasha support karti hai, aur antardasha pressure deti hai :: Badi direction sahi hai, aur iska yeh part thakata hai. Iska aakhri mahina bataiye. ^ Modern practice
+!together Mahadasha pressure deti hai, aur antardasha support karti hai :: Helpful antardasha mein ek clear step lijiye. ^ Modern practice
+!together Dasha support karti hai, aur birth chart is subject mein weak hai :: Time chance laata hai, aur use pakadne ke liye insaan ko help chahiye. ^ Modern practice
+!together Support pressure se bahut bada hai :: Client ko bataiye ki is season ko actively use kar sakte hain. ^ Modern practice
+!together Pressure support se bahut bada hai :: Order, savings aur rest ki salah dijiye, aur agla change bataiye. ^ Modern practice
+!together Support aur pressure ek doosre ke kareeb hain :: Woh subject bataiye jo badhta hai, aur woh bhi jise protection chahiye. ^ Modern practice
+!mistake "Aapki Shani dasha shuru ho gayi hai, isliye unnees bure saal aayenge." :: Shani ke partners padhiye. Bahut se logon ke liye Shani stable career laata hai.
+!mistake Aap mahadasha ke bina antardasha padhte hain. :: Mahadasha season deti hai, aur antardasha uska ek part deti hai.
+!mistake Aap event ka exact din batate hain. :: Kuch mahinon ka period bataiye.
+!point Dasha lord ko temporary Lagna ki tarah padha jaata hai.
+!point Antardasha lord mahadasha lord par act karta hai.
+!point Dasha, gochar aur yearly round teen votes dete hain.
+## Practice
+%data allsub_chaitali
+?? 23 December 2026 ko Chaitali ki kaun si antardasha chal rahi hai? :: Guru ki mahadasha mein Guru ki antardasha chal rahi hai. Yeh 18 March 2027 ko khatam hoti hai.
+?? Aakhri column Ketu ki antardasha ke baare mein kya batata hai? :: Ketu Guru se agle sign mein hai, isliye us antardasha mein kuch naya shuru ho sakta hai.
+?? Teen mein se do clocks question ko support karti hain. Aap kaun sa confidence batayenge? :: Medium confidence.

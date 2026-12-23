@@ -11,7 +11,7 @@
 Teen planets likhe gaye: Shani, Surya aur Rahu. Koi strong gentle planet inke saath nahi hai aur inhe dekh bhi nahi raha. Isliye teeno rahenge.
 %data point_kavita
 Unke chart mein teen pointers wala yeh ek hi area hai. Woh 40 ki hain, isliye question simple hai.
-!example "Seedhiyon par knees se awaaz aati hai, ya subah jakdan lagti hai? Kuch hafte zameen par kam baithiye, flat jagah par walk kijiye, aur thighs strong karne wali exercise doctor ya physiotherapist se poochhiye."
+!example "Seedhiyon par knees se awaaz aati hai, ya subah jakdan lagti hai? Kuch hafte zameen par kam baithiye, flat jagah par walk kijiye, aur thighs strong karne wali exercise doctor ya physiotherapist se poochiye."
 !tip Vitamin D aur calcium ke liye blood test aur doctor ki salah chahiye. Common tablets bhi mat bataiye, kyunki zyada lene se kidney ko nuksan ho sakta hai.
 ## Skin aur nerves
 | Chart mein kya dikha | Iska kya matlab ho sakta hai | Safe habit |
@@ -26,11 +26,71 @@ Unke chart mein teen pointers wala yeh ek hi area hai. Woh 40 ki hain, isliye qu
 | Til ka size, colour ya kinara badal raha hai | "Jaldi skin doctor ko dikhaiye." |
 | Zakhm do hafte mein nahi bhara | "Doctor ko dikhaiye aur blood sugar test karwaiye." |
 | Ek side mein achanak weakness ya sunn hona | "Abhi 112 par call kijiye." |
-| Insaan hamesha thaka, peela aur saans phoola hua hai | "Doctor se blood test ke liye poochhiye." |
+| Insaan hamesha thaka, peela aur saans phoola hua hai | "Doctor se blood test ke liye poochiye." |
 !caution Fit, behoshi, body kaanpna ya ajeeb behaviour medical baatein hain. Inhe kabhi bhoot pret ya planet ka kaam mat boliye. Fit mein insaan ko khuli jagah dijiye, sir ke neeche naram cheez rakhiye, aur munh mein kuch mat daaliye. Paanch minute se zyada chale to 112 par call kijiye.
+## Yeh dikhe to bones, joints aur legs dekhiye
+
+%list bones-joints
+!if {Saturn@6 & Saturn=weak} :: Chalne aur legs ko care chahiye. ~~ {benefic>6} ^ Jataka Tattva, section H, verse 61 =-3
+!if {Saturn@1} :: Joints aur wind ko care chahiye, khaaskar baad ki age mein. ~~ {Jupiter>1} ~x {Saturn=own or Saturn=exalted} ^ Bhrigu Sutras 7.1 to 7.7 =-2
+!if {Saturn@12} :: Legs aur feet ko care chahiye. ~~ {benefic>12} ^ Mansagari, chapter 2 =-2
+!if {Sun@12} :: Legs thakte hain. ~~ {benefic>12} ^ Mansagari, chapter 2 =-2
+!if {Ketu@12 or Rahu@12} House 12 mein Ketu ya Rahu hai :: Feet ko care chahiye. ~~ {Jupiter>12} ^ Chamatkar Chintamani 8.12 =-2
+!if {Ketu@9} :: Thighs aur arms mein dard hota hai. ~~ {benefic>9} ^ Jyotish mein Rog Nidan, page 69 =-2
+!if {L11@3} :: Heavy khane ke baad kabhi kabhi joints mein dard hota hai. ^ Brihat Parashara Hora Shastra 24.123 =~2
+!if {Moon+Saturn & Moon@12 or Moon+Saturn & Moon@Taurus} House 12 mein Shani aur Chandra saath hain :: Thand mein joints mein dard hota hai. ~~ {Jupiter>Moon} ^ Jyotish mein Rog Nidan, page 28 =-3
+!if {Mars@1,5,7,9 & Saturn>Mars or Mars@1,5,7,9 & Mars+Saturn} Mangal house 1, 5, 7 ya 9 mein hai, aur Shani uske saath hai ya use dekhta hai :: Strain se joints mein dard hota hai. ~~ {Jupiter>Mars} ^ Jyotish mein Rog Nidan, page 28 =-3
+!if {Saturn>10 & Saturn=own} :: Knees ko care chahiye. ^ Jyotish mein Rog Nidan, page 75 =-1
+!if {L6@1 & L8@1 & Saturn@1} :: Wind aur stiffness badhte hain. ^ Brihat Parashara Hora Shastra 17.9 se 17.12 =-5
+!if {Saturn@3,11 & Saturn=strong} :: Body strong hai aur lamba chalti hai. ^ Saravali 30.84 =+3
+## Yeh dikhe to skin, nerves aur khoon dekhiye
+
+%list skin-nerves-blood
+!if {L6@1,6,8} :: Sores ya neel ko care chahiye. ~~ {Jupiter>L6} ^ Brihat Parashara Hora Shastra 17.2 =-3
+!if {Moon+Rahu} :: Skin react karti hai, aur reason clear nahi hota. ~~ {Jupiter>Moon} ^ Brihat Parashara Hora Shastra 17.7 se 17.8 =-2
+!if {rising=Aries,Gemini,Virgo,Scorpio & L1+Moon+Saturn+Rahu} :: Jo patch na jaaye, use skin doctor ko dikhaiye. ^ Brihat Parashara Hora Shastra 17.7 se 17.8 =-5
+!if {Mars@3 & Saturn@3} :: Khujli ko care chahiye. ^ Jataka Parijata 12.43 =-4
+!if {Saturn@1 & rising=Cancer,Scorpio,Pisces} Shani house 1 mein water sign mein hai :: Khujli aur dryness ko care chahiye. ^ Hora Ratnam 7.45 =-2
+!if {Mercury@Pisces or Mercury+Mars} Budh Pisces mein hai ya Mangal ke saath hai :: Skin aur feet ko care chahiye. ^ Jyotish mein Rog Nidan, page 51 =-1
+!if {Venus+Ketu} :: Face ki skin ko creams nahi, doctor chahiye. ~~ {Jupiter>Venus} ^ Jyotish mein Rog Nidan, page 89 =-2
+!if {L6=debilitated & L6+Saturn} :: Nerves ko rest chahiye. ~~ {Jupiter>L6} ^ Jataka Tattva, section H, verse 89 =-4
+!if {Mercury=weak & Saturn=weak} :: Lambe strain mein nerves thakte hain. ^ Jyotish mein Rog Nidan, page 85 =-3
+!if {Mars=debilitated} :: Khoon aur garmi ko care chahiye. ~x Debilitation cancel ho gaya hai ^ Jataka Tattva, section C, verse 47 =-1
+!if {Moon@12 & Moon=weak} :: Blood test kaam ka hai. ~~ {benefic>12} ^ Hora Ratnam 3.36 =-3
+!if {Saturn@8 & Saturn=weak} :: Blood test kaam ka hai. ~~ {benefic>8} ^ Hora Ratnam 3.92 =-3
+!if {Mars+Moon} :: Khoon, garmi aur bukhaar ko care chahiye. ~~ {Jupiter>Moon} ^ Jyotish mein Rog Nidan, page 47 =-2
+!if {Mercury=strong} :: Skin, nails aur daant saaf aur chamakte hue hain. ^ Brihat Parashara Hora Shastra 76.12 =+1
+### Is part ke special combinations
+
+%list joints-skin-combinations
+!combo {Saturn=weak & Sun=weak & L10=weak} :: Stiffness, dhoop aur girne ke baare mein poochiye. ~~ {Jupiter>10} ^ Modern practice =-5
+!combo {Jupiter@1 & Saturn@7} :: Aise dard ke baare mein poochiye jo ek joint se doosre joint mein jata hai. ^ Brihat Jataka 23.13 =-4
+!combo {Moon+Mars+Saturn or Moon+Mars & Saturn>Moon or Moon+Saturn & Mars>Moon or Mars>Moon & Saturn>Moon} Chandra, Mangal aur Shani ek sign mein hain ya ek doosre ko dekhte hain :: Poochiye ki skin patch ya ghaav ko last time lambi care kab chahiye thi. ~~ {Jupiter>Moon} ^ Brihat Jataka 23.9 =-4
+!combo Budh, Rahu aur house 6 jude hue hain :: Poochiye ki insaan kitni creams ya tablets use karta hai. ^ Modern practice =-3
+!combo {Venus>6 or Jupiter>6} Shukra ya Guru house 6 ko dekhta hai :: Recovery ummeed se behtar hoti hai. ^ Prashna Marga 14.56 =+2
+**Ise weigh kaise karein.** Joints ke liye order hai Shani, house 10 aur phir Surya. Skin ke liye order hai Budh, Chandra aur phir house 6. Khoon ke liye Chandra pehle aata hai aur Mangal doosre number par. In mein se kai lines ke liye purani books mein ek dar wali skin disease ka naam hai. Woh naam chhod dijiye. Jis patch mein mehsoos hona band ho jaaye, use doctor ko dikhaiye, kyunki India mein uska treatment free hota hai.
+### Geeta ke joints aur skin, points ke saath
+%reading chart=geeta list=bones-joints,skin-nerves-blood,joints-skin-combinations
+Unke chart mein Chandra, Mangal aur Shani milte hain, isliye skin aur khoon joints se pehle aate hain. Aap poochte hain ki unka normal blood test last time kab hua tha.
+## Is topic ki remedies
+Jo line client ke liye fit ho, woh ek line lijiye. Agar finding ke peeche ek weak planet hai, to uski jagah Chapter 34 se us planet ki remedy bhi le sakte hain.
+!rem chair-rise | Teen planets knees, joints ya bones ki taraf point karte hain :: Roz das baar ek strong chair se dheere dheere uthiye. ~w Shani bones ka ruler hai, aur roz ke chhote kaam ka result deta hai. ~d Yeh 40 din tak kijiye. ~! Girne ya operation ke baad, ya tez dard mein, pehle doctor se poochiye. ^ Modern practice
+!rem skin-care | Teen planets skin aur nerves ki taraf point karte hain :: Hafte mein ek baar sir se pair tak apni skin dekhiye, aur jo simple cream aapko suit karti hai wahi lagaiye. ~w Budh skin ka ruler hai, aur use dhyan pasand hai. ~d Yeh aath weeks kijiye. ~! Til badal raha ho ya ghaav na bhar raha ho to doctor ko dikhaiye. ^ Modern practice
 ## Practice
 %kundli s=280 chart=arjun hl=10b,9g,12r || **Arjun** ka birth 12 December 1999 ko 18:05 baje Kochi mein hua. Unka Lagna, yaani rising sign, Taurus 27.0 degree par hai. // House 10 ka lord Shani hai. Woh house 12 mein Weak hai, aur Guru uske saath hai. // Chandra, Mangal aur Ketu house 9 mein Capricorn mein hain. Chandra badh raha hai.
 ?? Safai se pehle Arjun ke joints ke liye kaun se pressure planets likhenge? :: Shani, kyunki woh house 10 ka Weak lord aur natural ruler hai. Aur Ketu, jo Capricorn mein hai. Mangal Strong hai, isliye nahi likhenge.
 ?? Inme se kaun hatega? :: Shani hatega, kyunki Guru uske saath hai aur Weak nahi hai. Ketu hatega, kyunki badhta Chandra uske saath hai.
 ?? Unke joints par kya bolenge? :: Kuch nahi. Koi pointer nahi bacha.
-?? Client poochhta hai, "Kaun sa gemstone pehnne se skin theek hogi?" Kya kahenge? :: "Illness ke liye main stones nahi bataati. Skin doctor ko dikhaiye, aur neend aur khane ka time regular karte hain."
+?? Client poochta hai, "Kaun sa gemstone pehnne se skin theek hogi?" Kya kahenge? :: "Illness ke liye main stones nahi bataati. Skin doctor ko dikhaiye, aur neend aur khane ka time regular karte hain."
+!together Joints aur skin ka support kaafi bada hai :: Endurance achhi hai, aur roz ka movement use banaye rakhta hai. ^ Modern practice
+!together Joints par pressure kaafi bada hai, aur teen planets agree karte hain :: Poochiye, "Subah stiffness hoti hai?" Phir roz ki stretching suggest kijiye. ^ Modern practice
+!together Is area ka support aur pressure paas paas hain :: Yahan slow aur regular care achha result deti hai. ^ Modern practice
+!together Joints aur digestion dono pressure mein hain :: Dryness aur gas saath badhte hain, isliye garmi aur fixed time ka khana dijiye. ^ Modern practice
+!together Skin aur nerves dono pressure mein hain :: Stress bahar dikhta hai, isliye neend pehle aati hai. ^ Modern practice
+!together House 6 disturbed hai, par Shukra ya Guru use dekhta hai :: Recovery ummeed se behtar hoti hai. ^ Modern practice
+!mistake Purani book se skin disease ka naam lena. :: "Skin" boliye, aur daag rahe to doctor ke paas bhejiye.
+!mistake Vitamin D ya calcium ki tablet batana. :: Pehle blood test aur doctor aate hain.
+!mistake Fit ko bhoot ya planet ka kaam bolna. :: Sir ko bachaiye, munh mein kuch mat daaliye, aur paanch minute se zyada ho to 112 par call kijiye.
+!point Joints ke liye Shani, house 10 aur phir Surya dekhiye.
+!point Skin ke liye Budh, Chandra aur phir house 6 dekhiye.
+!point Do hafte mein na bharne wale zakhm ke liye doctor chahiye.

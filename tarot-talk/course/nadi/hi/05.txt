@@ -1,0 +1,68 @@
+@ch 5 | Strength, neighbours, exchange aur retrograde planets | Chaar quick checks dikhate hain ki planet apna kaam kitna achha kar sakta hai.
+@can planet ka sign check kar payenge; exchange padh payenge; retrograde planet ko do baar padh payenge; friends aur enemies pehchaan payenge
+>> Do clients ke chart mein Shani aur Budh ka same contact ho sakta hai, phir bhi ek ki work life easy hoti hai. Farak planets ki condition ka hai. Aap chaar cheezein check karte hain, aur isme ek minute lagta hai.
+## Check 1: sign
+%cards 3 || {g}Strong :: Planet exalted hai, apne sign mein hai ya friend ke sign mein hai. Uske achhe results aasani se aate hain. || {y}Middle :: Planet neutral sign mein hai. Aas paas ke planets decide karte hain. || {r}Weak :: Planet debilitated hai ya enemy ke sign mein hai. Use apne neighbours ki help chahiye.
+| Planet{13} | Exalted sign{17} | Debilitated sign{18} | Friends{26} | Enemies |
+| Surya | Aries | Libra | Chandra, Mangal, Guru | Shukra, Shani, Rahu |
+| Chandra | Taurus | Scorpio | Surya, Budh | Rahu, Ketu |
+| Mangal | Capricorn | Cancer | Surya, Chandra, Guru | Budh, Rahu |
+| Budh | Virgo | Pisces | Surya, Shukra | Chandra, Ketu |
+| Guru | Cancer | Capricorn | Surya, Chandra, Mangal | Budh, Shukra |
+| Shukra | Pisces | Virgo | Budh, Shani | Surya, Chandra |
+| Shani | Libra | Aries | Budh, Shukra | Surya, Chandra, Mangal |
+^ S. Ravi, Secrets of Nadi Astrology, page 50; Common tradition
+Rahu Shani aur Shukra ke saath achha kaam karta hai. Ketu Guru aur Mangal ke saath achha kaam karta hai. Is table ki chhoti baaton par books mein farak hai, isliye saare clients ke liye ek hi table use kijiye.
+!remember Do enemies milein, tab bhi result achha ho sakta hai. Shani aur Mangal mein agreement nahi hai, phir bhi woh achha engineer banate hain. Har pair ka exact matlab aap Part 2 mein seekhenge, aur woh friends aur enemies ke general rule se hamesha pehle aata hai.
+===
+## Check 2: neighbours
+!rule S. Ravi, Secrets of Nadi Astrology, page 50; Bhrigu Nandi Nadi, charts 20 aur 432 :: Jis planet ke dono sides par friends hon, woh protected hai. Jis planet ke dono sides par enemies hon, woh apni strength nahi dikha paata.
+!rule Bhrigu Nandi Nadi, charts 309 aur 376; Pavan Sharma, Prachin Nadi Jyotish, pages 5, 6, 7 aur 8 :: Jo planet akela ho, jiske dono sides aur saamne ke signs khaali hon, woh plain result deta hai. Insaan ko yeh subject akele banana padta hai.
+## Check 3: exchange
+[[exchange|do planets ek doosre ke signs mein hote hain, isliye har ek ko uske apne sign mein bhi padh sakte hain]] mein do planets apni jagah badalte hain. Aap dono ko doosri baar padhte hain.
+%kundli s=250 chart=jignesh || Jignesh ke chart mein exchange dhoondhiye. // Budh Sagittarius mein hai, jo Guru ka sign hai. // Guru Virgo mein hai, jo Budh ka sign hai.
+%data swap_jignesh
+!rule S. Ravi, Secrets of Nadi Astrology, pages 50 aur 51; Bhrigu Nandi Nadi, Introduction :: Exchange debilitated ya combust planet ki mushkil hata sakta hai, kyunki planet ko uske apne sign mein bhi padha jaata hai.
+!example Doosri reading mein Jignesh ka Budh Virgo mein hai, jahan woh exalted hai, aur Shani ke saath baithta hai. Yeh trade ke liye strong signal hai. Unka Guru Sagittarius mein Surya ke saath hai. Yeh respect ka signal hai.
+Pehle birth wali jagah padhiye. Doosri jagah aksar life mein baad mein ya kisi change ke baad dikhti hai.
+===
+## Check 4: retrograde planet
+!rule S. Ravi, Secrets of Nadi Astrology, pages 51 aur 52; Pavan Sharma, Prachin Nadi Jyotish, page 23 :: Retrograde planet peeche dekhta hai. Woh apne peeche wale sign se bhi act karta hai. Isliye aap use do baar padhte hain, ek baar uske apne sign mein aur ek baar usse pehle wale sign mein.
+!example Vandana ka Guru Aquarius mein retrograde hai. Aap use pehle Aquarius mein padhte hain. Phir aap use Capricorn mein padhte hain, jo usse pehle ka sign hai. Rahu aur Ketu hamesha peeche chalte hain, isliye yeh rule unke liye nahi hai.
+!rule Bhrigu Nandi Nadi, charts 40, 163 aur 183 :: Retrograde Guru aksar birth place se door respect ya kamaai laata hai.
+!rule Bhrigu Nandi Nadi, charts 245 aur 253 :: Retrograde Shani aksar kaam mein changes laata hai.
+!rule Bhrigu Nandi Nadi, chart 285 :: Retrograde Budh padhai ko beech mein rok sakta hai, aur insaan phir bhi intelligent hota hai.
+## Conditions aur unka matlab
+%list strength | Planet ki condition
+!if Planet exalted hai :: Subject mein natural strength hai, aur log ise notice karte hain. ^ S. Ravi, Secrets of Nadi Astrology, page 50 =+3
+!if Planet apne sign mein hai :: Subject stable hai aur doosron par kam depend karta hai. ^ S. Ravi, Secrets of Nadi Astrology, page 50 =+3
+!if Planet friend ke sign mein hai :: Subject ko helpful jagah milti hai. ^ S. Ravi, Secrets of Nadi Astrology, page 50 =+2
+!if Planet enemy ke sign mein hai :: Subject aisi jagah badhta hai jo use zyada suit nahi karti. ^ S. Ravi, Secrets of Nadi Astrology, page 50 =-2
+!if Planet debilitated hai :: Subject ko care aur dheemi, lagataar mehnat chahiye. ~x Planet exchange mein hai. ^ S. Ravi, Secrets of Nadi Astrology, pages 50 aur 51 =-3
+!if Planet combust hai :: Subject father, kisi authority ya pride ki shadow mein rehta hai. ~x Planet exchange mein hai. ^ S. Ravi, Secrets of Nadi Astrology, page 51 =-2
+!if Planet ke dono sides par friends hain :: Helpful log subject ko protect karte hain. ^ S. Ravi, Secrets of Nadi Astrology, page 50 =+2
+!if Planet ke dono sides par enemies hain :: Subject ki strength kuch time chhupi rehti hai. ^ Bhrigu Nandi Nadi, charts 20 aur 432 =-2
+!if Planet friend ke saath exchange mein hai :: Subject ko doosra chance milta hai, aur woh achha hota hai. ^ S. Ravi, Secrets of Nadi Astrology, pages 50 aur 51 =+2
+!if Planet enemy ke saath exchange mein hai :: Subject ek baar apni direction badalta hai, aur insaan ko naya tareeka accept karna padta hai. ^ S. Ravi, Secrets of Nadi Astrology, pages 50 aur 51 =~2
+!if Planet retrograde hai :: Subject ko doosri koshish chahiye, ya woh kisi purani cheez par wapas jaata hai. ^ S. Ravi, Secrets of Nadi Astrology, pages 51 aur 52; Pavan Sharma, Prachin Nadi Jyotish, page 23 =~2
+!if Planet akela hai aur aas paas ke signs khaali hain :: Insaan ko yeh subject zyada help ke bina banana padta hai. ^ Bhrigu Nandi Nadi, charts 309 aur 376 =-2
+!combo Planet debilitated hai, aur woh exchange mein hai :: Shuruaat weak hai, aur baad ka result achha ho sakta hai. ^ S. Ravi, Secrets of Nadi Astrology, pages 50 aur 51 =+4
+!combo Planet exalted hai ya apne sign mein hai, aur ek friend uske saath hai :: Subject is life ki clear strength ban jaata hai. ^ S. Ravi, Secrets of Nadi Astrology, page 50 =+5
+!combo Planet debilitated hai, aur dono sides par enemies hain :: Subject ko bahar se help chahiye, jaise teacher ya adviser se. ^ S. Ravi, Secrets of Nadi Astrology, page 50; Bhrigu Nandi Nadi, chart 20 =-5
+!together Planet strong hai, lekin enemies us par act karte hain :: Insaan mein ability hai, aur use resistance bhi milta hai. Result patience se aata hai. ^ Modern practice
+!together Planet weak hai, lekin friends us par act karte hain :: Doosre log is subject ko sambhalte hain. Client se kahiye ki help accept karein. ^ Modern practice
+!together Support pressure se bahut bada hai :: Planet apna kaam kar sakta hai, isliye aap uske achhe results confidence se bata sakte hain. ^ Modern practice
+!together Pressure support se bahut bada hai :: Planet ko time chahiye. Answer dene se pehle uski aane wali dashas aur uska gochar padhiye. ^ Modern practice
+!together Support aur pressure ek doosre ke kareeb hain :: Birth wali jagah life ka pehla half dikhati hai, aur exchange ki doosri jagah baad ka half dikhati hai. ^ Modern practice
+!mistake Aap har debilitated planet ko kharab kehte hain. :: Pehle exchange aur uske paas ke friends dekhiye.
+!mistake Aap exchange ki sirf doosri jagah padhte hain. :: Pehle birth wali jagah padhiye, phir doosri jagah.
+!mistake Aap kehte hain ki retrograde planet weak hai. :: Kahiye ki woh kisi subject par wapas aata hai, aur use peeche wale sign mein bhi padhiye.
+!point Sign dikhata hai ki planet kitna strong hai, aur neighbours dikhate hain ki use kitni help milti hai.
+!point Exchange do planets ko doosri jagah deta hai.
+!point Retrograde planet apne peeche wale sign se bhi act karta hai.
+===
+## Practice
+?? Mukul ke birth par Surya Libra mein tha. Surya strong hai, middle hai ya weak? :: Weak hai, kyunki Libra mein Surya debilitated hota hai. Guru same direction mein hai aur uski help karta hai.
+?? Taurus ke retrograde Shani ko aap kis doosre sign mein padhenge? :: Aries mein, kyunki Aries Taurus ke peeche wala sign hai.
+?? Budh Capricorn mein hai aur Shani Gemini mein hai. Kya yeh exchange hai? :: Haan. Capricorn Shani ka hai aur Gemini Budh ka hai, isliye dono planets ek doosre ke sign mein hain.
+?? Exchange mein aap pehle kya padhte hain? :: Pehle birth wali jagah padhte hain. Phir doosri jagah padhte hain.

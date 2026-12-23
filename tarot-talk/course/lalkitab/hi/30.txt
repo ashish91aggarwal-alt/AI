@@ -11,6 +11,18 @@ Isliye yearly chart ko kabhi akela mat padhiye. Har baar poochiye: birth par is 
 | Yeh weak hai. | Yeh weak hai. | Is area ko chhota aur simple rakhiye. Ek remedy kijiye. |
 ## Ek saal ke saat steps
 %steps Running year aur uski dates likhiye || 35 year cycle ka ruler likhiye || Yearly chart banaiye || House 1 padhiye, phir house 7, 8 aur 11 || Strong aur weak houses wale planets mark kijiye || Surya ke house se mahina nikaliye || Ek habit aur ek remedy chuniye
+%% cond
+## Agar yeh ho, to yeh matlab
+%list a-planet-at-birth-and-in-the-year | Birth mein aur saal mein planet
+!if Planet is saal house 1 mein aata hai :: Yeh pehle us house par kaam karta hai jismein birth ke waqt baitha tha. ~n Dono houses dekhiye. ^ Lal Kitab 1952, pages 147 to 170 =~2
+!if 35 saal ke cycle ka ruler strong house mein aata hai :: Do clocks ek hi baat kehti hain, aur aap saaf bol sakte hain. ~n Ek akeli clock sirf chhota signal hai. ^ Lal Kitab 1952, pages 147 to 170 =+2
+%list a-planet-at-birth-and-in-the-year-combinations | Special combinations
+!combo Planet birth mein strong hai, aur saal mein bhi strong hai :: Is saal uska promise dikhta hai. ~n Client se kahiye ki is matter ke liye yeh saal use kare. ^ Lal Kitab 1952, pages 147 to 170 =+3
+!combo Planet birth mein strong hai, aur saal mein weak hai :: Is saal uska promise aaram karta hai. ~n Jo hai use bachaiye aur kuch bada shuru mat kijiye. ^ Lal Kitab 1952, pages 147 to 170 =~3
+!combo Planet birth mein weak hai, aur saal mein strong hai :: Uske matter ko sudhaarne ke liye yeh achha saal hai. ~n Remedy ka sabse achha mauka abhi hai. ^ Lal Kitab 1952, pages 147 to 170 =+3
+!combo Planet birth mein weak hai, aur saal mein bhi weak hai :: Is saal uske matter ko care chahiye. ~n Matter ko chhota rakhiye aur ek remedy chuniye. ^ Lal Kitab 1952, pages 147 to 170 =-3
+!combo Ruler strong hai, aur saal ke house 1 ka planet weak hai :: Lamba time achha hai, aur yeh saal dheema hai. ~n Ek saal ke patience par baat kijiye. ^ Lal Kitab 1952, pages 147 to 170 =~3
+%% end cond
 ## Example: Meera ka saal 35
 Meera ka birth 14 August 1992 ko hua. Saal 35 14 August 2026 se 13 August 2027 tak hai. Running year 34 aur 35 par Budh rule karta hai.
 %pair who=meera c1=Meera_birth_par y2=35 c2=Meera_saal_35_mein
@@ -19,7 +31,7 @@ Meera ka birth 14 August 1992 ko hua. Saal 35 14 August 2026 se 13 August 2027 t
 %steps Throne :: House 1 mein Surya aur Budh hain. Surya wahan exalted hai aur apne fixed house mein hai. Birth par dono house 12 mein hain. Jo kaam chhupa tha, woh dikhne lagta hai. || King ka partner :: House 7 mein Rahu hai. Uska Surya se agreement nahi hai, isliye partnership aur shaadi mein saaf baat chahiye. || Aankhein aur pair :: House 8 mein Guru aur Shukra hain, aur house 11 mein Ketu hai. Guru Surya ka friend hai. Shukra friend nahi hai. || Ghar aaye planets :: Chandra house 4 mein hai, jo uska own aur fixed house hai. Mangal house 3 mein hai, jo uska fixed house hai. || Mahina :: Surya house 1 mein hai, isliye main result pehle mahine mein dikhta hai, 14 August se 13 September 2026 tak.
 ### Client ke liye likhiye
 %vs Is saal kya use karna hai :: Apna kaam dikhaiye aur us par apna naam likhiye.; Maa ke saath time bitaiye aur ghar ki care kijiye.; Himmat se kaam kijiye, aur bhai ya close friends se help maangiye. || Kahan careful rehna hai :: Har contract sign karne se pehle do baar padhiye.; Partner se paise aur time ke baare mein khul kar boliye.; Rumour par paisa loan mat dijiye.
-!remedy Lal Kitab, third part (1941), the chapter on Rahu, house 7 :: House 7 ka Rahu Shani ka kaam maangta hai. Har agreement likh kar rakhiye aur workers ko time par paisa dijiye. Isme kharch nahi hai aur yeh safe hai.
+!remedy Lal Kitab, third part (1941), the chapter on Rahu, house 7 :: House 7 ka Rahu Shani ka kaam maangta hai. Har agreement likh kar rakhiye aur workers ko time par paisa dijiye. Isme kharch nahi hai aur yeh safe hai. Yeh set ka remedy {r:rahu-7} hai.
 !example Meera ka page ek sentence par khatam hota hai: "Yeh saal dikhne ka saal hai. Apna kaam apne naam se kijiye, agreements likh kar rakhiye, aur shaam ghar ke liye rakhiye."
 ## Kya chhodna hai
 Purani books ki kuch lines saal ke danger, illness ya loss ki baat karti hain. Yearly chart inme se kisi baat ka proof nahi hai. Aisi lines chhod dijiye. Client health problem bataye, to pehla step doctor hai.
@@ -41,3 +53,14 @@ Clients ke liye yeh form copy kijiye.
 ?? Is saal kaun sa planet exalted hai? :: Guru house 4 mein exalted hai. Budh bhi house 6 mein pahuncha hai, jo uska own aur exalted house hai.
 ?? Result kis mahine mein dikhta hai? :: Surya house 10 mein hai, isliye tenth mahine mein dikhta hai, 8 April se 7 May 2027 tak.
 ?? House 6 mein Budh aur Shukra saath hain. Kya dono strong hain? :: Budh wahan strong hai, aur Shukra debilitated hai. Business aur likhna achha chalta hai, jabki comfort aur romance ko care chahiye.
+%% recap
+!together Planet birth mein strong hai, aur saal mein bhi strong hai. 35 saal ke cycle ka ruler strong house mein aata hai :: Birth, saal aur cycle ek hi baat kehte hain. Promise ko use karne ka yahi time hai. ^ Modern practice
+!together Planet birth mein strong hai, aur saal mein weak hai. Ruler strong hai, aur saal ke house 1 ka planet weak hai :: Promise asli hai, aur yeh saal dheema hai. Jo hai use bachaiye. ^ Modern practice
+!together Planet birth mein weak hai, aur saal mein bhi weak hai. Planet is saal house 1 mein aata hai :: Yeh planet birth mein jis house mein hai, pehle us par kaam kijiye, aur ek remedy chuniye. ^ Modern practice
+!mistake Aap har mahine nayi remedy bechte hain. :: Ek saal ke liye ek habit aur ek remedy kaafi hai.
+!mistake Aap client ko bimaari ya danger ki lines sunaate hain. :: Yearly chart inhe prove nahi kar sakta. Health problem ke liye doctor ke paas bhejiye.
+!mistake Aap ek hi clock par trust karte hain. :: Saaf tab boliye jab do clocks ek hi baat kahein.
+!point Birth chart zameen hai, aur yearly chart mausam.
+!point Saal ko ek page par likhiye: dates, ruler, throne, strong jagah, care, mahina, habit aur remedy.
+!point Birth mein weak aur saal mein strong planet remedy ka sabse achha mauka deta hai.
+%% end recap

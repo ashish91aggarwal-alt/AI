@@ -1,0 +1,401 @@
+{
+"_sets": {
+"confidence": [
+"self-confidence",
+"self-combinations"
+],
+"peace": [
+"self-peace",
+"self-combinations"
+],
+"love": [
+"love-ruler",
+"love-planets",
+"love-natural",
+"love-combinations"
+],
+"money": [
+"money-ruler",
+"money-planets",
+"money-natural",
+"money-combinations"
+],
+"work": [
+"work-ruler",
+"work-planets",
+"work-natural",
+"work-combinations"
+],
+"home": [
+"home",
+"family-combinations"
+],
+"children": [
+"children",
+"family-combinations"
+],
+"energy": [
+"energy",
+"energy-combinations"
+],
+"study": [
+"study"
+],
+"travel": [
+"travel"
+],
+"friends": [
+"friends"
+],
+"inlaws": [
+"inlaws"
+]
+},
+"self-confidence": [
+"R1=own,exalted",
+"R1=detriment,fall",
+"R1@1,4,7,10",
+"R1@6,12",
+"Sun,Jupiter@1",
+"Saturn@1 ? Saturn=own,exalted",
+"Neptune@1",
+"Sun~Mars,Jupiter,Uranus",
+"Sun!Saturn,Neptune,Pluto",
+"Sun^"
+],
+"self-peace": [
+"R4=own,exalted",
+"R4=detriment,fall",
+"R4@1,2,4,5,9,11",
+"R4@6,8,12",
+"Venus,Jupiter@4,12",
+"Mars,Saturn,Uranus,Pluto@4,12",
+"Moon=own,exalted",
+"Moon=detriment,fall",
+"Moon@4",
+"Moon@6,8,12",
+"Moon~Venus,Jupiter",
+"Moon~Saturn",
+"Moon!Mars,Uranus",
+"Moon!Saturn,Pluto",
+"Moon!Neptune",
+"Mercury!Saturn,Uranus,Neptune"
+],
+"self-combinations": [
+"Sun!Saturn&Moon!Saturn",
+"Moon+Neptune&Moon@1,4,12",
+"R1=own,exalted&Sun~Jupiter",
+"Moon@12&Mercury!Neptune",
+"Mars+Uranus&Mars^",
+"Sun~Moon&Jupiter^"
+],
+"love-ruler": [
+"R7=own,exalted",
+"R7=detriment,fall",
+"R7@1,5,7,9,11",
+"R7@6,8,12",
+"R7@2,3,4,10",
+"R7=retro",
+"R7~R1",
+"R7!R1"
+],
+"love-planets": [
+"Sun@7",
+"Moon@7",
+"Mercury@7",
+"Venus@7",
+"Mars@7",
+"Jupiter@7",
+"Saturn@7",
+"Uranus@7",
+"Neptune@7 ? Neptune~Venus,Moon",
+"Pluto@7"
+],
+"love-natural": [
+"Venus=own,exalted",
+"Venus=detriment,fall",
+"Venus~Mars",
+"Venus~Jupiter",
+"Venus~Saturn",
+"Venus!Saturn",
+"Venus!Mars",
+"Venus!Uranus,Neptune",
+"Venus!Pluto",
+"Moon~Venus,Jupiter",
+"Moon!Mars,Saturn"
+],
+"love-combinations": [
+"R7=own,exalted&Venus~Jupiter",
+"Venus+Mars&R5=combust|Venus+Mars&R7*Mars|Venus+Mars&R7*Venus|Venus+Mars&R5*Mars|Venus+Mars&R5*Venus",
+"Saturn@7&Venus~Saturn",
+"Uranus@7&Venus!Uranus",
+"Neptune@7&Moon!Neptune",
+"Jupiter@7&Venus~Jupiter",
+"R7@12&Venus!Neptune",
+"R5~R7",
+"R4!R7"
+],
+"money-ruler": [
+"R2=own,exalted",
+"R2=detriment,fall",
+"R2@1,2",
+"R2@10,11",
+"R2@3,4,9",
+"R2@5",
+"R2@6",
+"R2@7",
+"R2@8",
+"R2@12"
+],
+"money-planets": [
+"Sun@2",
+"Moon@2",
+"Mercury@2",
+"Venus@2",
+"Mars@2",
+"Jupiter@2 ? Jupiter!Saturn",
+"Saturn@2 ? Saturn~Venus,Jupiter",
+"Uranus@2",
+"Neptune@2",
+"Pluto@2"
+],
+"money-natural": [
+"Sun~Moon",
+"Sun!Moon",
+"Venus~Jupiter",
+"Venus!Jupiter",
+"Moon!Jupiter",
+"Mercury~Jupiter",
+"Saturn~Jupiter,Venus",
+"Mars!Jupiter",
+"Jupiter=own,exalted",
+"Jupiter=detriment,fall"
+],
+"money-combinations": [
+"Jupiter@2&Jupiter~Moon|Jupiter@2&Jupiter~R1",
+"R2~R10",
+"R2~R11",
+"R2!R8",
+"R8@2&R8~Sun,Moon,Mercury,Venus,Mars,Jupiter,Saturn",
+"Venus!Jupiter&Neptune*Venus|Venus!Jupiter&Neptune*Jupiter",
+"Saturn=own,exalted&Saturn~Jupiter",
+"H2>2&H2>1"
+],
+"work-ruler": [
+"R10=own,exalted",
+"R10=detriment,fall",
+"R10@1",
+"R10@2,10,11",
+"R10@3,5,6,9",
+"R10@4,7",
+"R10@8,12",
+"R10~R1",
+"R10!R1"
+],
+"work-planets": [
+"Sun@10|Sun^MC",
+"Moon@10|Moon^MC",
+"Mercury@10|Mercury^MC",
+"Venus@10|Venus^MC",
+"Mars@10|Mars^MC",
+"Jupiter@10|Jupiter^MC",
+"Saturn@10|Saturn^MC ? Saturn~Sun,Mars,Jupiter",
+"Uranus@10|Uranus^MC",
+"Neptune@10|Neptune^MC",
+"Pluto@10|Pluto^MC"
+],
+"work-natural": [
+"Sun~Mars,Jupiter,Saturn",
+"Sun!Saturn",
+"Sun!Mars",
+"Mars~Saturn",
+"Mars~Jupiter",
+"Mars!Saturn",
+"Saturn~Jupiter",
+"Saturn=own,exalted"
+],
+"work-combinations": [
+"R1~R10&R10@1,4,7,10|R1~R10&R1@1,4,7,10",
+"Saturn^MC&Mars~Jupiter",
+"Sun!Saturn&Sun~Mars",
+"Uranus*MC&Mercury*Uranus",
+"R6!R10",
+"H10>2&H10>1",
+"H6>2&H6>1",
+"Neptune^MC&Sun!Neptune"
+],
+"home": [
+"R4=own,exalted",
+"R4=detriment,fall",
+"R4@1,2,4,5,10,11",
+"R4@6,8,12",
+"R4@3,7,9",
+"Venus,Jupiter@4",
+"Moon@4",
+"Sun,Mercury@4",
+"Mars@4",
+"Saturn@4",
+"Uranus@4",
+"Neptune,Pluto@4",
+"Moon~Saturn",
+"Moon!Saturn,Uranus"
+],
+"children": [
+"R5=own,exalted",
+"R5=detriment,fall",
+"R5@1,4,5,7,9,11",
+"R5@6,8,12",
+"Jupiter@5",
+"Venus@5",
+"Moon@5",
+"Sun,Mercury@5",
+"Mars@5",
+"Saturn@5",
+"Uranus@5",
+"Neptune@5",
+"Pluto@5",
+"Jupiter~Moon,Venus"
+],
+"family-combinations": [
+"R4~R5",
+"R4!R10",
+"Moon@4&Moon~Jupiter|Moon@4&Moon~Venus",
+"Saturn@4,5&Moon!Saturn",
+"H5>2&H5>1",
+"H4>2&H4>1"
+],
+"inlaws": [
+"R10=own,exalted",
+"R10=detriment,fall",
+"R10~R1,Moon",
+"R10!R1,Moon",
+"Venus,Jupiter@10",
+"Moon@10",
+"Mars@10",
+"Saturn@10",
+"Uranus,Neptune,Pluto@10",
+"R7!R10",
+"R7~R10",
+"Saturn@10&Moon~Saturn"
+],
+"energy": [
+"Sun~Mars,Jupiter",
+"Sun!Saturn",
+"Sun!Mars",
+"Sun~Moon",
+"Sun!Moon",
+"Moon!Mars,Saturn,Uranus",
+"R1=own,exalted",
+"R1=detriment,fall",
+"R1@6",
+"Jupiter,Venus@1,6",
+"Mars@1,6",
+"Saturn@1,6",
+"Uranus,Neptune@1,6"
+],
+"energy-combinations": [
+"Sun!Mars&Moon!Saturn",
+"Saturn@6&Saturn=own,exalted",
+"Mars!Uranus&Mars^|Mars+Uranus&Mars^|Mars!Uranus&Uranus^|Mars+Uranus&Uranus^",
+"Jupiter~Sun&Jupiter~Moon"
+],
+"study": [
+"R9=own,exalted",
+"R9=detriment,fall",
+"R3@3,5,9,10",
+"R3@8,12",
+"Mercury=own,exalted",
+"Mercury=detriment,fall",
+"Mercury~Saturn",
+"Mercury~Jupiter,Uranus",
+"Mercury!Saturn",
+"Mercury!Jupiter,Neptune",
+"Mercury!Mars,Uranus",
+"Jupiter,Sun@3,9",
+"Saturn@3,9",
+"R3~R9",
+"Mercury~Saturn&Jupiter@9"
+],
+"travel": [
+"R9@1,4,7,10",
+"R9@6,8,12",
+"R1@9",
+"R4@9",
+"R9@4",
+"Jupiter@9|Jupiter~R9",
+"Moon,Mercury@9",
+"Mars@9",
+"Saturn@9",
+"Uranus@9",
+"Neptune@9",
+"R9~R10",
+"R9@7&Jupiter@7|R9@7&Venus@7"
+],
+"friends": [
+"R11=own,exalted",
+"R11=detriment,fall",
+"Venus,Jupiter@11",
+"Sun@11",
+"Moon,Mercury@11",
+"Mars@11",
+"Saturn@11",
+"Uranus@11",
+"Neptune@11",
+"R1~R11",
+"R1!R11"
+],
+"pair-ease": [
+"Sun+Moon",
+"Sun~Moon",
+"Moon+Moon|Moon~Moon",
+"Asc=ok",
+"R1~R1|R1+R1",
+"Venus+Jupiter|Venus~Jupiter",
+"Venus+Venus|Venus~Venus",
+"Venus+Sun,Moon|Venus~Sun,Moon",
+"Mercury+Mercury,Moon|Mercury~Mercury,Moon",
+"Saturn~Sun,Moon,Venus"
+],
+"pair-attraction": [
+"Venus+Mars",
+"Venus~Mars",
+"Venus!Mars",
+"Uranus*Venus",
+"Neptune*Venus",
+"Pluto*Venus"
+],
+"pair-pressure": [
+"Sun!Moon",
+"Moon!Moon",
+"Asc=no",
+"Mars!Sun,Moon,Mars",
+"Saturn!Sun,Moon,Venus",
+"Saturn+Sun,Moon,Venus",
+"Mercury!Mercury,Mars",
+"Venus!Sun,Moon,Venus"
+],
+"pair-houses": [
+"Sun,Moon@7",
+"Venus@1,5,7",
+"Jupiter@1,7,9",
+"Sun,Moon@4",
+"Mars@1,7",
+"Saturn@1,4,7",
+"Sun,Moon,Venus@12"
+],
+"pair-combinations": [
+"Sun~Moon&Saturn~Sun,Moon,Venus|Sun+Moon&Saturn~Sun,Moon,Venus",
+"Venus+Mars&Sun~Moon|Venus~Mars&Sun~Moon|Venus+Mars&Sun+Moon|Venus~Mars&Sun+Moon",
+"Mars!Sun,Moon&Saturn!Sun,Moon,Venus",
+"Moon!Moon&Sun+Moon"
+],
+"_pairsets": {
+"couple": [
+"pair-ease",
+"pair-attraction",
+"pair-pressure",
+"pair-houses",
+"pair-combinations"
+]
+}
+}

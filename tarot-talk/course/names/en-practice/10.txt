@@ -1,0 +1,28 @@
+@ch 10 | Phones, houses and towns | Practical life comes first. The number is a small help when several choices are equally good.
+%sheets
+%sheet easy | 27 | 12 | Phone numbers: first round
+%drill totals kind=phone n=12 seed=216
+%sheet easy | 27 | 12 | Phone numbers: second round
+%drill totals kind=phone n=12 seed=217
+%sheet hard | 5, 27 | 25 | Choose the best phone number: first round
+%drill choose kind=phone n=5 options=3 seed=218
+%sheet hard | 5, 27 | 25 | Choose the best phone number: second round
+%drill choose kind=phone n=5 options=3 seed=219
+%sheet medium | 27 | 15 | The phone number and the person
+%drill condmean list=phonenumber,phonefit n=9 seed=220 high=66
+%sheet medium | 27 | 12 | An old number that everybody knows: add the points
+%drill points rows=phonefit:4,phonefit:8,phonefit:7
+%sheet easy | 28 | 10 | House numbers and flats
+%drill totals kind=house n=16 seed=222
+%sheet hard | 5, 28 | 25 | Choose the best flat: first round
+%drill choose kind=house n=5 seed=223
+%sheet hard | 5, 28 | 25 | Choose the best flat: second round
+%drill choose kind=house n=5 seed=224
+%sheet medium | 28 | 15 | The total of a home
+%drill condmean list=homenumber n=9 seed=225 high=66
+%sheet medium | 28 | 12 | The home and its owner
+%drill condmean list=homefit n=9 seed=226 high=66
+%sheet medium | 28 | 12 | A good number with bad papers: add the points
+%drill points rows=homefit:1,homefit:5,homefit:6
+%sheet medium | 29 | 15 | A person and a town
+%drill condmean list=townlist,townnumber n=9 seed=228 high=66

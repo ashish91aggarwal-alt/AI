@@ -1,0 +1,145 @@
+@sec What a panchang tells you
+%guide ch=1
+@sec The panchang by hand
+Take the Moon and the Sun in degrees from 0 to 360, with the Lahiri ayanamsa.
+| Part | Formula | Step |
+| Tithi | Moon minus Sun, divided by 12 | Add 1 to the whole number. |
+| Karana | Moon minus Sun, divided by 6 | Add 1 to the whole number. |
+| Nakshatra | Moon, divided by 13.333 | Add 1 to the whole number. |
+| Yoga | Sun plus Moon, divided by 13.333 | Add 1 to the whole number. |
+| Weekday | It begins at sunrise. | Before sunrise, the earlier weekday still runs. |
+%steps Example :: On 19 February 2027 at sunrise in Delhi, the Moon is at 99.43 and the Sun is at 305.92. || Tithi :: 99.43 plus 360 minus 305.92 is 153.51. Divided by 12, it gives 12.79. The bright thirteenth runs. || Nakshatra :: 99.43 divided by 13.333 is 7.46. Pushya, the eighth star, runs. || End time :: Divide the rest of the part by the speed of the day, and multiply by 24 hours.
+!tip For a tithi or a karana, the speed is the movement of the Moon minus the movement of the Sun. For a star it is the Moon alone, and for a yoga it is both together.
+%data stardeg
+%guide ch=2
+@sec End times, lost tithis and repeated tithis
+%guide ch=3
+@sec Months, seasons and the year
+%guide ch=4
+@sec The seven weekdays
+%guide ch=5
+@sec The five groups of tithis
+%data tithinames
+%vs Good groups :: Nanda, Bhadra group, Jaya and Purna suit a new work. :: They are 1, 6, 11, then 2, 7, 12, then 3, 8, 13, then 5, 10, 15. || Empty group :: Rikta suits only ending and clearing. :: It holds 4, 9 and 14.
+%guide ch=6
+@sec The fifteen tithis at birth
+%guide ch=7
+@sec The fifteen tithis for work
+%guide ch=8
+@sec The nakshatra of the day
+%data classes
+%guide ch=9
+@sec The twenty-seven yogas
+%data yogas
+Names in bold letters are difficult. Vyatipata and Vaidhriti are left out from beginning to end.
+%guide ch=10
+@sec The eleven karanas and Vishti
+%guide ch=11
+@sec Reading a complete birth panchang
+%guide ch=12
+@sec Weekday and tithi together
+%guide ch=13
+@sec Weekday and star together
+%data weekstar
+Names in bold letters are avoided. Amrita and Siddha are the best.
+%guide ch=14
+@sec Tithi with star, triads and Anandadi
+%guide ch=15
+@sec Panchaka, Gandanta, Sankranti and eclipses
+%guide ch=16
+@sec The thirty muhurtas, Abhijit and Brahma Muhurta
+%guide ch=17
+@sec The hora of the planets
+%data horaday
+%guide ch=18
+@sec Choghadiya
+%data chogday
+%data chognight
+%guide ch=19
+@sec Rahu Kaal, Yamaganda and Gulika
+Divide the time from sunrise to sunset by 8. The number names the part.
+%data parts8
+%guide ch=20
+@sec Tara: from the birth star to the star of the day
+%data taras
+%guide ch=21
+@sec The strength of the Moon
+%guide ch=22
+@sec The rising sign of the start
+%guide ch=23
+@sec Weighing flaws and cancellations
+!remember The rising sign is stronger than the star, the star is stronger than the weekday, and the weekday is stronger than the tithi.
+%guide ch=24
+@sec The season comes first
+%data eventstar
+| Event{16} | Good tithis | Good weekdays | Good rising signs |
+| Wedding | 2, 3, 5, 7, 10, 11, 13 | Monday, Wednesday, Thursday, Friday | Gemini, Virgo, Libra |
+| New home | 2, 3, 5, 7, 10, 11, 13 | Monday, Wednesday, Thursday, Friday | Taurus, Leo, Scorpio, Aquarius |
+| Travel | 2, 3, 5, 7, 10, 11, 13 | The direction decides. | Taurus, Leo, Libra |
+| Shop | 2, 3, 5, 7, 10, 11, 13, 15 | Friday, Wednesday, Thursday, Monday | Taurus, Gemini, Leo, Libra, Scorpio |
+| Study | 2, 3, 5, 6, 10, 11 | Wednesday, Thursday, Friday | Gemini, Virgo, Sagittarius, Pisces |
+| Gold | not 4, 9, 14, 15 | Monday, Wednesday, Thursday, Friday | Taurus, Leo, Scorpio, Aquarius |
+| Naming | 1, 2, 3, 5, 7, 11, 12, 13 | Monday, Wednesday, Thursday, Friday | Taurus, Leo, Scorpio, Aquarius |
+%guide ch=25
+@sec The wedding date
+%guide ch=26
+@sec Engagement and the first day in the new home
+%guide ch=27
+@sec Foundation and home entry
+%guide ch=28
+@sec Travel
+For a long journey, some directions are avoided on some weekdays.
+| Avoided direction | Weekdays |
+| East | Monday, Saturday |
+| South | Thursday |
+| West | Sunday, Friday |
+| North | Tuesday, Wednesday |
+%guide ch=29
+@sec Business, shop and job
+%guide ch=30
+@sec Loan, gold, land and vehicle
+%guide ch=31
+@sec Study and learning
+%guide ch=32
+@sec The ceremonies of a child
+%guide ch=33
+@sec Health, clothes, garden and daily acts
+%guide ch=34
+@sec How the date of a festival is fixed
+| Part of the day | Festivals |
+| Sunrise | Most festivals and Ekadashi use this rule. |
+| Midday | Ram Navami and Ganesh Chaturthi use this rule. |
+| Afternoon | Dussehra and the rites for ancestors use this rule. |
+| Evening | Diwali, Dhanteras and the Holi fire use this rule. |
+| Midnight | Maha Shivaratri and Janmashtami use this rule. |
+| Moonrise | Karva Chauth and Sankashti Chaturthi use this rule. |
+!caution No medicine is stopped for a fast. A pregnant woman, a child, an old person and everybody with an illness asks the doctor first.
+%guide ch=35
+@sec The year 2027
+%data ekadashis
+%data moons
+%guide ch=36
+@sec Fasts and vows
+%guide ch=37
+@sec The fortnight of the ancestors
+%guide ch=38
+@sec A complete session
+%steps Ask :: What is the first act, in which city, and which dates are possible? Who are the main people, and which custom does the family follow? || Season :: Are Jupiter and Venus visible? Is it an extra month, or are the Sun in Sagittarius or Pisces and the four closed months a problem? || Day :: Do the star, the tithi, the weekday and the yoga fit? || Person :: Are the tara and the Moon good for each main person? || Hour :: Which rising sign keeps house 8 empty? || Clean window :: Take out Vishti and Rahu Kaal. || Answer :: Give two dates, one hour, one reason and one weak point.
+| Line of the sheet | Your entry{60} |
+| Event and first act | |
+| First choice and city | |
+| Star, tithi and rising sign | |
+| Weak point | |
+| Second choice | |
+!tip "The day supports you. If something delays you, stay calm, because the second date is on the sheet."
+%guide ch=39
+@sec Where the books disagree
+%guide ch=41
+@sec How to choose a remedy
+%guide ch=42
+@sec The birth chart behind the date
+%guide ch=43
+@sec The remedies of this course
+%remedyset
+@sec Clients of the course
+%clientguide

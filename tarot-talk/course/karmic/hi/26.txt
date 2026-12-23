@@ -1,0 +1,78 @@
+@ch 26 | Exalted, debilitated aur combust planets | Exalted planet ki ek duty hai, debilitated planet mein ek chhupi hui skill hai, aur combust planet ne apni light Surya ko de di hai.
+@can har planet ki exalted, debilitated aur combust state ko gift ya lesson ki tarah padh payenge; cancel hui debilitation check kar payenge; pride aur darr se bach payenge
+Class mein hamesha ek bachcha hota hai jo sum pehle se kar sakta hai. Achha teacher sirf uski tareef nahi karta. Teacher bolta hai, "Please apne neighbour ki help kijiye." Exalted planet ko aap aise padhte hain.
+## Condition list: exalted planets
+%list exalted
+!if {Sun=exalted} :: Insaan courage se lead karta hai, aur duty hai doosron ko bhi courage dena. ^ Horasara 9.5, extended =+3
+!if {Moon=exalted} :: Dil steady hai, aur duty hai doosron ko shaant jagah dena. ^ Horasara 10.12, extended =+3
+!if {Mars=exalted} :: Strength aur discipline ek saath hain, aur duty hai weak logon ko protect karna. ^ Horasara 11.24, extended =+3
+!if {Mercury=exalted} :: Dimaag har detail dekhta hai, aur duty hai clear tareeke se sikhana. ^ Horasara 12.11, extended =+3
+!if {Jupiter=exalted} :: Wisdom aur kindness ek saath hain, aur duty hai bina pride ke guide karna. ^ Horasara 13.9, extended =+3
+!if {Venus=exalted} :: Pyaar bada aur generous hai, aur duty hai beauty ko share karna, use rakh lena nahi. ^ Horasara 14.20, extended =+3
+!if {Saturn=exalted} :: Justice ki feeling strong hai, aur duty hai kam power wale logon ke saath fair hona. ^ Horasara 15.12, extended =+3
+!if {Rahu@Taurus} :: Success ki wish strong aur practical hai, aur insaan ko use honest rakhna hai. ^ Brihat Parashara Hora Shastra 47.34-39, extended =+2
+!if {Ketu@Scorpio} :: Insaan gehraai se dekhta hai aur bahut kuch chhod sakta hai. ^ Brihat Parashara Hora Shastra 47.34-39, extended =+2
+!tip Rahu aur Ketu ke exalted hone par teachers agree nahi karte. Upar ke verse mein Rahu ke liye Taurus aur Ketu ke liye Scorpio hai. Isi disagreement ki wajah se in do lines ko sirf 2 points milte hain.
+===
+## Condition list: debilitated planets
+%list debilitated
+!if {Sun=debilitated} :: Insaan khud ko doosron se compare karta hai, aur seekhta hai ki value rank par depend nahi karti. ^ Modern practice =-3
+!if {Moon=debilitated} :: Insaan sab kuch gehraai se feel karta hai, aur dard ko pakde bina dil ko shaant karna seekhta hai. ^ Modern practice =-3
+!if {Mars=debilitated} :: Insaan hurt feelings se kaam karta hai, aur clear decision se kaam karna seekhta hai. ^ Modern practice =-3
+!if {Mercury=debilitated} :: Dimaag lists mein nahi, pictures mein kaam karta hai, aur insaan step by step samjhana seekhta hai. ^ Modern practice =-3
+!if {Jupiter=debilitated} :: Insaan words se zyada results par trust karta hai, aur proof se pehle trust karna seekhta hai. ^ Modern practice =-3
+!if {Venus=debilitated} :: Insaan pyaar mein aur khud mein har kami dekhta hai, aur jo kaafi achha hai use accept karna seekhta hai. ^ Modern practice =-3
+!if {Saturn=debilitated} :: Insaan jaldi karta hai aur wait karna pasand nahi karta, aur seekhta hai ki slow kaam bhi progress hai. ^ Modern practice =-3
+## Jab debilitation cancel hoti hai
+Yeh idea aap basic course se jaante hain. Karmic reading mein iska matlab hai ki lesson achhe se seekha jaata hai aur profession ya gift ban jaata hai.
+%list debilitation-help
+!if Debilitated planet ke sign ka lord rising sign se ya Chandra se house 1, 4, 7 ya 10 mein hai :: Weak subject effort ke baad strong ban jaata hai. ^ Phaladeepika 7.26-30 =+3
+!if Is sign mein exalted hone wala planet rising sign se ya Chandra se house 1, 4, 7 ya 10 mein hai :: Isi skill wala ek helper milta hai. ^ Phaladeepika 7.26-30 =+3
+!if Sign ka lord debilitated planet ko dekhta hai :: Insaan ko wahin se support milta hai jahan woh sabse weak feel karta hai. ^ Phaladeepika 7.26-30 =+3
+!if Planet birth chart mein debilitated hai aur D9 mein exalted hai :: Shuruaat hard hai, aur baad ki life bahut better hai. ^ Jataka Parijata 18.72, extended =+3
+!if Planet birth chart mein exalted hai aur D9 mein debilitated hai :: Gift sabko dikhta hai, aur phir bhi khaali lagta hai jab tak woh doosron ke kaam na aaye. ^ Hora Sara 24.27, extended =-3
+!if Debilitation ko kuch cancel nahi karta :: Lesson rehta hai, aur insaan usi weakness wale doosre logon ke saath bahut kind ho jaata hai. ^ Modern practice =~2
+===
+## Condition list: combust planets
+Surya ke bahut paas wala planet sky mein dikhta nahi. Karmic teachers kehte hain ki uska subject self mein pighal gaya hai. Insaan use bahar se nahi dekh sakta.
+%list combust
+!if {Moon=combust} :: Insaan feelings ko will aur duty ke neeche rakhta hai, aur inner crisis ke baad aksar nayi shuruaat hoti hai. ^ Modern practice =-2
+!if {Mars=combust} :: Courage aur pride mil jaate hain, isliye insaan ya to bahut loud hota hai ya bahut chup. ^ Modern practice =-2
+!if {Mercury=combust} :: Insaan idea ki criticism ko apni criticism samajhta hai. ~n Yeh 100 mein se 40 charts mein milta hai, isliye yeh halki line hai. ^ Modern practice =-1
+!if {Jupiter=combust} :: Insaan sirf apni knowledge par trust karta hai, ya luck par faith kho deta hai. ^ Horasara 13.23, extended =-2
+!if {Venus=combust} :: Insaan pyaar bahut chahta hai aur yeh wish chhupata hai. ^ Modern practice =-2
+!if {Saturn=combust} :: Insaan doosron ki duties le leta hai aur andar se jaldi old ho jaata hai. ^ Horasara 15.18, extended =-2
+!if Combust planet apne sign mein ya exalted hai :: Planet apni skill rakhta hai, chahe koi uski tareef na kare. ^ Modern practice =+1
+!if Combust planet house 1 ka lord hai :: Insaan khud ko apne role ke saath mix kar deta hai. ^ Modern practice =-3
+===
+## Khaas combinations
+%list state-combinations
+!combo {Sun=exalted & Sun@9,10} :: Insaan kaam ya faith mein bahut logon ko lead kar sakta hai. ^ Horasara 9.5, extended =+4
+!combo {Saturn=exalted & Moon=weak} :: Insaan sabke saath fair hai aur khud ke saath hard hai. ^ Modern practice =~4
+!combo {Jupiter=debilitated & Saturn=strong} :: Faith kaam se badhta hai, aur insaan apni banayi cheez par trust karta hai. ^ Modern practice =+3
+!combo {Venus=combust & L7=weak} :: Insaan wait karta hai ki koi poochhe, aur use khud poochhna seekhna hai. ~~ {Jupiter>7} ^ Modern practice =-4
+!combo {Mars=exalted & Saturn>Mars} :: Strength ko discipline sambhalta hai, aur hard kaam success hote hain. ^ Modern practice =+4
+!combo {Mercury=exalted & Mercury=combust} :: Insaan answer jaanta hai, aur batata nahi ki woh jaanta hai. ^ Modern practice =~3
+## Poora example: Rehan
+%kundli s=280 chart=rehan hl=9g,6r || Surya house 9 mein exalted hai. // Shukra aur Budh uske paas hain, aur dono combust hain. // Guru house 6 mein debilitated hai. Uska sign Capricorn hai, aur is sign ka lord Shani house 8 mein hai.
+%reading chart=rehan list=exalted,debilitated,combust,state-combinations
+%steps Kya Guru ki debilitation cancel hoti hai? :: Sign ka lord Shani house 8 mein Chandra ke saath hai. Chandra se ginne par woh house 1 mein hai, isliye list ki pehli line lagti hai. || Matlab :: Proof dekhne se pehle trust karna unke liye mushkil hai. Mushkil mein pade logon ke saath kaam karke trust unki strength ban jaata hai. || Combust Shukra :: Shukra unka Atmakaraka bhi hai. Woh pyaar bahut chahte hain aur yeh wish chhupate hain.
+!example "Aap doosron ko courage dete hain, aur woh asli hai. Ek insaan ko batana mat bhooliye ki aapko kya chahiye. Bahar se yeh kisi ko nahi dikhta."
+!together {Sun=exalted & Saturn>Sun} :: Gift bada hai, aur tareef late aati hai. Insaan ko uska wait nahi karna chahiye. ^ Modern practice
+!together {Moon=debilitated & Jupiter>Moon} :: Dil sab kuch deeply feel karta hai, aur trust use shaant karta hai. Yeh insaan doosron ko achhe se comfort deta hai. ^ Modern practice
+!together {Mars=debilitated & Saturn=strong} :: Courage kam hai, aur patience bahut hai. Insaan tik kar jeetta hai. ^ Modern practice
+!together Planet exalted hai aur house 6, 8 ya 12 mein hai :: Gift asli hai aur quiet jagah mein kaam karta hai. Kam log use dekhte hain. ^ Modern practice
+!together Planet debilitated hai aur uske sign ka lord strong hai :: Insaan chhota shuru karta hai aur use sahi helper milta hai. Subject baad mein strength ban jaata hai. ^ Modern practice
+!together Support pressure se kam se kam double hai :: Gift bataiye aur uski duty bhi. ^ Modern practice
+!together Pressure support se kam se kam double hai :: Boliye ki insaan is subject mein chhota feel karta hai, aur chart jo help dikhata hai uska naam lijiye. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain :: Insaan ek hi subject mein proud bhi hai aur unsure bhi. Ek achhe insaan ka honest feedback help karta hai. ^ Modern practice
+!mistake Planet exalted hai, isliye aap success promise karte hain. :: Exalted planet ek gift hai jiske saath duty hai. Use na ho to woh pride ban jaata hai.
+!mistake Aap client ko debilitated planet se darate hain. :: 100 mein se 45 charts mein yeh hota hai. Bolne se pehle uski help dhoondhiye.
+!mistake Aap combust Budh ko bada fault padhte hain. :: 100 mein se 40 charts mein yeh hota hai, isliye yeh light line hai.
+!point Exalted planet deta hai, debilitated planet seekhta hai, aur combust planet chhupata hai.
+!point Debilitated planet ki help hamesha dhoondhiye.
+!point Har gift ki ek duty hoti hai.
+?? Exalted Mangal ki duty kya hai? :: Uski duty weak logon ko protect karna hai.
+?? Combust Budh ko sirf 1 point kyun milta hai? :: Yeh 100 mein se 40 charts mein milta hai, isliye yeh halki line hai.
+?? Surya birth chart mein exalted hai aur D9 mein debilitated hai. Aap kya bolte hain? :: Gift sabko dikhta hai, aur phir bhi khaali lagta hai jab tak woh doosron ke kaam na aaye.
+?? Client kehta hai, "Mera Chandra debilitated hai, isliye main kabhi khush nahi rahoonga." Aap kya answer dete hain? :: "Yeh Chandra sab kuch gehraai se feel karta hai. Aap dil ko shaant karna seekhte hain, aur phir doosron ko bhi shaant kar sakte hain. Isse yeh decide nahi hota ki aap khush rahenge ya nahi."

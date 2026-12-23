@@ -1,0 +1,12 @@
+@ch 20 | Travel and living abroad | Conditions, combinations, and two new charts.
+%sheets
+%sheet easy | 24 | 15 | Travel and living abroad: the conditions
+%drill condmean list=travel n=9 seed=1091 high=62
+%sheet easy | 24 | 15 | Travel and living abroad: the conditions once more
+%drill condmean list=travel n=9 seed=1092 high=62
+%sheet medium | 24 | 12 | Travel and living abroad: the special combinations
+%drill condmean list=travel-combo n=5 seed=1093 high=92
+%sheet medium | 24 | 15 | Travel and living abroad: search in the chart of Bhupesh
+%drill condfind chart=bhupesh list=travel,travel-combo n=9 seed=1094
+%sheet hard | 24 | 20 | Travel and living abroad: weigh the chart of Sharmila
+%drill condweigh chart=sharmila list=travel,travel-combo rows=7

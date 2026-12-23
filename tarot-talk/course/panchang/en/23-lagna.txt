@@ -1,0 +1,83 @@
+@ch 23 | The rising sign of the start | The rising sign changes about every two hours. It is the strongest part of a muhurta, and it turns a good day into an exact hour.
+@can list the rising signs of a day; choose movable, fixed or dual; check the houses of a start; use the remainder of nine
+>> You have found a good day. Now somebody asks, "At what time?" The answer is the rising sign.
+## Twelve signs in one day
+At sunrise the sign of the Sun rises. Then the next sign follows, and in 24 hours all twelve signs rise once.
+%data lagna_a
+On 19 February 2027 the Sun is at 5.92 degrees of Aquarius. At 06:56 Aquarius rises, and it leaves at 08:10.
+%steps Name the sign of the Sun :: It rises at sunrise. || Estimate the rest of this sign :: The Sun has finished 6 of 30 degrees, so about four fifths of the sign are left. || Add about two hours for each next sign :: Pisces and Aries rise faster, and Leo to Scorpio rise slower in India. || Check with an app :: Use the exact table of your city for the final time.
+!caution Never fix a wedding or a home entry with an estimate. The app table and the city must be correct.
+===
+## Movable, fixed and dual signs
+| Kind | Signs | Work |
+| Movable | Aries, Cancer, Libra, Capricorn | They suit travel and short work. |
+| Fixed | Taurus, Leo, Scorpio, Aquarius | They suit a home, a shop and savings. |
+| Dual | Gemini, Virgo, Sagittarius, Pisces | They suit study, a wedding and trade. |
+%list lagnakind | The kind of the rising sign
+!if The sign is fixed, and the work should stay for years :: The work gets a firm base. ^ Kalaprakasika 26 =+3
+!if The sign is movable, and the work is a home entry :: The family may move again soon, so this sign is not used. ^ Kalaprakasika 26 =-3
+!if The sign is movable, and the work is a journey :: The movement is easy, and the person returns. ^ Kalaprakasika 29 =+2
+!if The sign is dual, and the work is study or learning :: The mind is flexible. ^ Kalaprakasika 6 =+3
+!if The sign is Gemini, Virgo or Libra, and the work is a wedding :: These three are the best signs for a wedding. ^ Kalaprakasika 14 =+3
+!if The sign is Aries, Scorpio, Capricorn or Pisces, and the work is a wedding :: The book leaves these signs out. ^ Kalaprakasika 14 =-3
+!if The sign is the eighth from the birth rising sign or from the Moon sign of the person :: This sign is avoided for a wedding and for a sacred thread. ^ Jyotishsar, page 106 =-3
+!if The sign is the tenth or the eleventh from the Moon sign of the person :: Success and gain support a home. ^ Kalaprakasika 26 =+2
+===
+## The houses of the start
+Draw a chart for the chosen minute. The rising sign is house 1. Then check the planets.
+!rule Brihat Samhita 98.18 :: A work ends well when the harsh planets stand in houses 3, 6 and 11, when house 8 and house 12 are empty, and when Jupiter or Venus stands in house 1 or in a central house.
+%list lagnahouse | Planets in the chart of the start
+!if Jupiter stands in house 1 :: Jupiter covers a great number of faults. ^ Kalaprakasika 34 =+4
+!if Venus stands in house 1 :: Venus covers many faults and brings joy. ^ Kalaprakasika 34 =+3
+!if Mercury stands in house 1 without a harsh planet :: Good words and good papers support the work. ^ Kalaprakasika 34 =+2
+!if Jupiter, Venus or Mercury stands in house 4, 5, 7, 9 or 10, and the work is not a wedding :: The benefic planet supports the whole chart. ^ Kalaprakasika 34 =+2
+!if A harsh planet stands in house 3, 6 or 11 :: The harsh planet works for the person against problems. ^ Brihat Samhita 98.18 =+2
+!if A harsh planet stands in house 1 :: The start is hard, and people argue. ^ Jyotishsar, page 102 =-3
+!if House 8 is empty :: The work has no hidden break. ^ Brihat Samhita 98.18 =+2
+!if A harsh planet stands in house 8 :: The work can stop suddenly. ~x the work is a wedding, where some books accept Saturn there ^ Kalaprakasika 26 =-3
+!if House 7 is empty, and the work is a wedding :: The place of the partner is free, as the wedding rules ask. ^ Kalaprakasika 14 =+3
+!if A planet stands in house 7, and the work is a wedding :: The place of the partner is disturbed. ^ Brihat Samhita 103.7 =-3
+!if The Moon stands in house 6, 8 or 12 of the start :: The Moon loses its support, so another sign is chosen. ^ Jyotishsar, page 103 =-3
+!if The Moon stands in house 2, 3, 5, 9, 10 or 11 of the start :: Peace, money and good results come. ^ Jyotish Sarva Sangrah, page 92 =+2
+!if A planet stands in house 7 from the Moon, and the work is a wedding :: The mind of the couple is pulled in another direction. ^ Jyotish Sarva Sangrah, pages 77 and 78 =-2
+!combo Harsh planets stand in both house 2 and house 12 :: The rising sign is caught between them. This is called Kartari, and the sign is left out. ~x a benefic planet stands in one of these houses or in the rising sign ^ Jyotishsar, page 106 =-4
+!combo Jupiter is in house 1, and harsh planets are in houses 3, 6 or 11 :: This is one of the finest charts for any start. ^ Brihat Samhita 98.18 =+5
+!combo The rising sign is the same sign in the navamsa chart :: The sign becomes firm, and a harsh look loses force. ^ Kalaprakasika 34 =+3
+===
+## The remainder of nine
+A second meaning of the word Panchaka is a short sum for the rising sign.
+%steps Write the number of finished tithis :: On the bright fourteenth 13 tithis are finished. || Add the number of the rising sign :: Taurus is 2. The sum is 15. || Divide by 9 :: 15 ÷ 9 leaves 6. || Read the table :: The remainder 6 is avoided.
+| Remainder | Avoided for |
+| 1 | It is avoided for a wedding. |
+| 2 | It is avoided for the start of a building. |
+| 4 | It is avoided for service of the state. |
+| 6 | It is avoided for buying and travel. |
+| 8 | It is avoided for the sacred thread. |
+| 0, 3, 5, 7 | These four remainders are free. |
+^ Jyotishsar, page 191. The uses for 4 and 6 follow the common tradition.
+A second method in Kalaprakasika 29 adds the weekday and the star too. Use one method, and give it only 1 point.
+### A worked weighing: Suresh at 06:30 on 21 May 2027
+Taurus rises from 05:56 to 07:38 in Ahmedabad.
+%kundli s=290 lagna=2 t=1:Sun,Mercury;3:Jupiter,Ketu;4:Mars;7:Moon;9:Rahu;11:Saturn;12:Venus || **Taurus is a fixed sign,** so the home gets a firm base. // House 8, Sagittarius, is empty. // The Moon is in house 7. This is a wedding rule and not a home rule. // Saturn is in house 11, where a harsh planet helps. // The Sun is in house 1, and Mars is in house 4.
+%reading list=lagnakind,lagnahouse rows=1,13,14,15
+Support is 7 and pressure is 3. The Sun in house 1 is the weak point, so the family should keep the start calm and should not argue about small things.
+## The rising sign of the hour is weak
+Move the hour first. When the hour is fixed by an office, use the oldest support of all.
+!rem elders | The hour is fixed, and the rising sign is weak :: Bow to your elders, or call one of them, and ask for a blessing before you leave. ~w The rising sign is the body and the first step of the event. The good words of an elder give courage to the first step. The book also says that respect for elders pleases every planet. ~d Do it once, on the day itself. ^ Jyotish Sarva Sangrah, page 43
+!together Jupiter is in house 1, and a harsh planet is in house 8 :: Jupiter covers many faults, but the pressure of house 8 is still counted and named. ^ Modern practice
+!together The sign is right for the work, and the Moon is in house 6, 8 or 12 :: Another rising sign is chosen, because the Moon has lost its support. ^ Modern practice
+!together The day is only average, and the rising sign is very strong :: The date can be used, because the rising sign is the strongest part. ^ Modern practice
+!together The support is at least double the pressure :: The rising sign carries the date, and the main act is placed in the middle of this sign. ^ Modern practice
+!together The pressure is at least double the support :: Another rising sign of the same day is checked before the day is dropped. ^ Modern practice
+!together Support and pressure are close to each other :: The sign can be used when no better one rises, and its weak point is named. ^ Modern practice
+!mistake One kind of rising sign is used for all works. :: A fixed sign suits a home, a movable sign suits a journey, and a dual sign suits study.
+!mistake All harsh planets are called bad. :: They help in houses 3, 6 and 11.
+!mistake The rising sign is taken from an estimate. :: An exact table for the city is used for the final time.
+!point House 8 is kept empty, and for a wedding house 7 is kept empty too.
+!point The eighth sign from the birth rising sign or the Moon sign is avoided.
+!point The chart is drawn for the minute of the main act.
+?? Which kind of sign suits a new home? :: A fixed sign suits it, which means Taurus, Leo, Scorpio or Aquarius.
+?? Where do harsh planets help? :: They help in houses 3, 6 and 11.
+?? Six tithis are finished, and Gemini rises. What is the remainder? :: 6 + 3 = 9, and 9 ÷ 9 leaves 0. This remainder is free.
+?? Why is house 7 important? :: It is the place of the partner, so it stays empty in a wedding chart.
+?? What is Kartari? :: Harsh planets stand in house 2 and in house 12, so the rising sign is caught between them.

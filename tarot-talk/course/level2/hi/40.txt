@@ -79,6 +79,44 @@ Gulika Kaal bhi 8:20 se 9:45 tak hai. Business ke liye yeh fault nahi hai, kyunk
 ===
 ## Jab kuch fit na ho
 %steps Pehle sabse chhota rule chhodiye :: Choghadiya aur hora pehle chhodte hain. || Three cheezein rakhiye :: Achha nakshatra, insaan ke liye achha Chandra aur khaali house 8. || Abhijit use kijiye :: Panchang achha ho, to din ka middle help karta hai. || Chhoti shuruaat kijiye :: Pehli payment, pehla page ya doodh ka pehla pot achhe time par ho sakta hai. Badi party baad mein hoti hai.
+// conditions start
+===
+## Agar yeh dikhe, to iska matlab yeh hai
+Har line mein ek condition aur uska matlab hai. Points batate hain ki uska asar kitna bada hai. Uske baad special combinations ki list aur ek case ki weighing hai.
+%list l2-40-a | Kya date achhi hai
+!if Chandra birth Chandra se house 3, 6, 7, 10 ya 11 mein hai. :: Date is insaan ko fit hoti hai. ~n Zyada kaam ke liye house 1 bhi accept hota hai. ^ Muhurta Chintamani 4.1-2 =+2
+!if Chandra birth Chandra se house 4, 8 ya 12 mein hai. :: Is insaan ke liye doosri date chuniye. ~n House 8 sabse important warning hai. ^ Muhurta Chintamani 4.1-2 =-3
+!if Bright half mein Chandra birth Chandra se house 2, 5 ya 9 mein hai. :: Date achhi hai. ~n House 6, 8 ya 4 se koi planet ise block na kare. ^ Muhurta Chintamani 4.4 =+1
+!if Date ka star birth star se number 2, 4, 6, 8 ya 9 hai. :: Date is insaan ke liye achhi hai. ~n Number 3, 5 aur 7 avoid hote hain. ^ Muhurta Chintamani 4.12; Agni Purana 121.21-23 =+2
+!if Guru ya Shukra combust hai. :: Shaadi wait karti hai. ~n Pehle aur baad ke kuch din bhi chhod dete hain. ^ Agni Purana 121.4; Jyotishsar p.91 =-3
+!if Surya Sagittarius ya Pisces mein hai. :: Shaadi wait karti hai. ~n Prayer, daan aur roz ka kaam chalta rehta hai. ^ Agni Purana 121.5 =-2
+!if Insaan ke Surya wale Ashtakavarga mein is solar month ke dots kam hain. :: Bade event ke liye doosra month lijiye. ~n Bahut dots wala month behtar hai. ^ Brihat Parashara Hora Shastra 70.19-20 =-2
+!if Chandra apne Ashtakavarga mein bahut dots wale sign se guzarta hai. :: Din achha jaata hai. ~n Family events ke liye kam dots wala sign chhod dete hain. ^ Brihat Parashara Hora Shastra 70.21-23 =+2
+%list l2-40-b | Us moment ka Lagna
+!if Benefics house 1, 4, 5, 7, 9 aur 10 mein hain, aur malefics house 3, 6 aur 11 mein hain. :: Moment bahut achha hai. ~n Yeh rare hai, isliye iska zyada hissa dhoondhiye. ^ Muhurta Chintamani 5.18 =+4
+!if Moment ka house 8 khaali hai. :: Kaam disturb nahi hota. ~n Shaadi aur naye ghar ke liye yeh important hai. ^ Modern practice =+2
+!if Moment ke house 2 aur 12 mein malefics hain. :: Moment daba hua lagta hai. ~n House 1 mein ya ek side par benefic ise cancel karta hai. ^ Jyotish Sarva Sangrah p.89 =-2
+!if Lagna us matter ke lord ka sign hai. :: Moment matter ko suit karta hai. ~n Papers ke liye Budh ka sign lijiye. ^ Saravali 7.5-6 =+2
+%list l2-40-c | Special combinations
+!combo Tara, Chandra aur moment ka Lagna teeno achhe hain. :: Yeh date use kijiye. ~n Aapko perfect panchang ki zarurat nahi hai. ^ Muhurta Chintamani 4.12, 4.1-2 =+5
+!combo Date ek partner ke liye achhi hai aur doosre ke liye kadi. :: Dono ke liye achhi date dhoondhiye. ~n Dono ki tara nikaaliye aur compare kijiye. ^ Muhurta Chintamani 4.12 =~4
+### Ek case: step by step weighing
+Ek kundli mein is table ki lines milti hain. Support jodiye, pressure jodiye aur dono totals ko compare kijiye.
+%reading list=l2-40-a,l2-40-b,l2-40-c rows=1,4,7,10
+**Aap yeh kahiye:** Yeh date aapke liye achhi hai. Yeh month aapka sabse strong month nahi hai, isliye achhi preparation kijiye.
+!together Support bahut zyada hai, aur pressure kam hai. :: Date event aur insaan dono ke liye theek hai. Achhi taiyaari kijiye aur shuru kijiye. ^ Modern practice
+!together Pressure bahut zyada hai, aur support kam hai. :: Date mein support se zyada warnings hain. Doosri date lijiye. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain. :: Date chhote event ke liye kaafi hai. Shaadi ya ghar ke liye aage dhoondhiye. ^ Modern practice
+!together Din general mein achha hai, lekin insaan ke liye Chandra house 8 mein hai. :: Doosri date chuniye. Insaan calendar se pehle aata hai. ^ Muhurta Chintamani 4.1-2
+!together Date normal hai, aur hour bahut achha hai. :: Chhote event ke liye yeh kaafi hai. Shaadi ke liye dono achhe hone chahiye. ^ Jyotish Sarva Sangrah p.83
+!together Koi date perfect nahi hai. :: Sabse kam warnings wali date lijiye. Achhi preparation last rule se zyada important hai. ^ Modern practice
+!mistake Aap perfect din dhoondhte hain. :: Koi din perfect nahi hota. Woh din lijiye jisme achha mushkil se saaf zyada ho.
+!mistake Aap calendar ki date insaan ko dekhe bina use karte hain. :: Insaan ke birth chart se tara aur Chandra test kijiye.
+!mistake Aap court date, surgery ya exam badal dete hain. :: Legal aur medical dates pehle aati hain. Muhurta sirf un dates ke liye hai jo aap chun sakte hain.
+!point Six filters order mein use kijiye aur jo din fit na hon unhe hata dijiye.
+!point Har bade event ke liye birth Chandra se house 8 chhoda jaata hai.
+!point Achha hour plan, licence ya savings ki jagah nahi leta.
+// conditions end
 ## Practice
 Meera ka birth nakshatra Dhanishta hai, number 23. Unka Chandra Aquarius mein hai aur birth Lagna Leo hai. Unhe Rohan ki date, 19 February 2027, apni chhoti shop ke liye pasand hai. Tara, Chandra aur dono Lagnas test kijiye.
 **Answer.** Tara: 8 - 23 + 27 + 1 = 13. 13 ÷ 9 ka remainder 4 hai: Kshema, achha. Chandra: Aquarius se Cancer house 6 hai: achha. Pisces Leo se eighth sign hai, isliye Meera ke liye Pisces hat jaata hai. Aries Leo se ninth aur Aquarius se third sign hai, isliye Aries achha hai. Unka time 9:34 se 11:09 hai. Ek hi din mein alag insaan ka achha time alag hota hai.

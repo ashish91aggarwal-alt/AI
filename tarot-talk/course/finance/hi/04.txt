@@ -32,6 +32,49 @@ Paise ke liye do aur lords zaroori hain. House 9 ka lord luck laata hai, aur hou
 %kundli s=280 chart=gurpreet hl=8r,9g || **Gurpreet** ka Lagna Capricorn hai. // Budh house 9 ka lord hai, aur woh house 8 mein baitha hai. // Budh Middle hai. Isliye help der se aati hai, aur aksar plan badalne ke baad aati hai. Woh reserve rakhte hain, aur kisi ke promise par budget nahi banate.
 !caution House 6 ya 8 mein baitha ek lord poori life tay nahi karta. Income ya savings par kuch bolne se pehle teeno votes padhiye.
 ===
+## Savings ka lord aur doosra lord
+%list lords-a
+!if {L2<>L11} House 2 aur 11 ke lords ka exchange hai :: Income se savings banti hai, aur savings se income badhti hai. ^ Brihat Parashara Hora Shastra 13.4 =+3
+!if {L2+L12 or L11+L12} House 2 ka lord ya house 11 ka lord house 12 ke lord ke saath hai :: Paisa aata hai, aur uska bada hissa phir nikal jaata hai. ^ Bhavartha Ratnakara 2.5 =-3
+## Weak aur special jagah
+%list lords-b
+!if {L2@8 & L2=strong} House 2 ka lord house 8 mein Strong hai :: Gain aur loss dono aate hain. Kamaai kam rehti hai, aur inheritance ka paisa kharch hota hai. ^ How to Judge a Horoscope, volume 1, page 84, B. V. Raman =~3
+!if {L2@12 & !L2+malefic & !malefic>L2} House 2 ka lord house 12 mein hai aur malefics se free hai :: Izzat bani rehti hai, aur government ya dharmik kaam se kamaai ho sakti hai. ^ How to Judge a Horoscope, volume 1, page 84, B. V. Raman =+3
+!if House 11 ka lord do benefics ke beech mein hai :: Income aati rehti hai. ^ Jataka Tattva D.66 =+3
+## Special combinations
+%list lords-combos
+### Savings ka lord aur doosra lord
+!combo {L2+L11 & L2@1,4,5,7,9,10} House 2 aur 11 ke lord angle ya trine house mein saath hain :: Paisa badhta hai aur tikta hai. ^ Brihat Parashara Hora Shastra 13.4 =+4
+!combo House 2 ka lord angle house mein hai, aur house 11 ka lord usse trine mein hai :: Income ki lagataar help se savings badhti hain. ^ Brihat Parashara Hora Shastra 13.5 =+4
+!combo {L2+Jupiter & L2+Venus & L2@angle or Jupiter>L2 & Venus>L2} Angle house mein house 2 ke lord ke saath Guru aur Shukra dono hain, ya dono ki nazar us par hai :: Achhi salah aur achhe rishte savings ko bachate hain. ^ Brihat Parashara Hora Shastra 13.5 =+4
+!combo {L11@2 & L2@angle & L2+Jupiter} House 11 ka lord house 2 mein hai, aur house 2 ka lord Guru ke saath angle house mein hai :: Gains bahut bade hote hain. ^ Brihat Parashara Hora Shastra 22.3 =+4
+!combo {L1@2 & L2@11 & L11@1} Lagna ka lord house 2 mein, house 2 ka lord house 11 mein aur house 11 ka lord Lagna mein hai :: Achanak kisi keemti gain ko support milta hai. ^ Jataka Tattva D.43 =+4
+!combo {L2+L10 & L2@1,4,5,7,9,10} House 2 aur 10 ke lord angle ya trine house mein saath hain :: Kaam se paisa achanak badh sakta hai. ^ Jataka Tattva D.4 =+4
+!combo {L2<>L9 & L1@1,4,5,7,9,10} House 2 aur 9 ke lords ka exchange hai, aur Lagna ka lord angle ya trine house mein hai :: Paisa aur achha luck saath aate hain. ^ Brihat Parashara Hora Shastra 36.25 se 36.26 =+4
+!combo {L2=strong & L9=strong & L11=strong & L2@angle & L9@angle & L11@angle} House 2, 9 aur 11 ke lord Strong hain aur angle houses mein hain :: Paisa bahut hota hai. ^ Jataka Tattva D.39 =+5
+!combo {L2@6,8,12 & L11@6,8,12 & malefic@2} House 2 aur 11 ke lord dono house 6, 8 ya 12 mein hain, aur house 2 mein malefic hai :: Paisa tight rehta hai, aur loan ka plan jaldi banana chahiye. ^ Brihat Parashara Hora Shastra 13.6 =-4
+!combo {L2@6,8,12 & L11@6,8,12 & Mars@11 & Rahu@2} House 2 aur 11 ke lord house 6, 8 ya 12 mein hain, house 11 mein Mangal hai aur house 2 mein Rahu hai :: Government, tax ya penalty mein paisa ja sakta hai. ^ Brihat Parashara Hora Shastra 13.8 =-5
+!combo {L11@6,8,12 & L11=debilitated or L11@6,8,12 & L11=combust or L11@6,8,12 & L11+malefic} House 11 ka lord debilitated ya combust hai, ya house 6, 8 ya 12 mein malefic ke saath hai :: Bahut mehnat ke baad bhi gains kam rehte hain. ^ Brihat Parashara Hora Shastra 22.11 =-4
+### Paisa kaun laata hai: Strong house 2 ka lord doosre lord se juda hai
+!combo {L2=strong & L2+L3 or L2=strong & L2>L3 or L2=strong & L3>L2 or L2=strong & L2<>L3} House 2 ka lord Strong hai, aur house 3 ke lord se juda hai :: Paisa bhai ya behen ke through aata hai. ^ Jataka Parijata 11.55 =+4
+!combo {L2=strong & L2+L4 or L2=strong & L2>L4 or L2=strong & L4>L2 or L2=strong & L2<>L4} House 2 ka lord Strong hai, aur house 4 ke lord se juda hai :: Paisa maa, rishtedaar ya kheti ke through aata hai. ^ Sarvartha Chintamani 3.63 =+4
+!combo {L2=strong & L2+L6 or L2=strong & L2>L6 or L2=strong & L6>L2 or L2=strong & L2<>L6 or L2=strong & L2+Mars or L2=strong & L2>Mars or L2=strong & Mars>L2} House 2 ka lord Strong hai, aur house 6 ke lord ya Mangal se juda hai :: Opponent se competition ke baad paisa aata hai. ^ Jataka Tattva D.54 =+4
+!combo {L2=strong & L2+L7 or L2=strong & L2>L7 or L2=strong & L7>L2 or L2=strong & L2<>L7 or L2=strong & L2+Venus or L2=strong & L2>Venus or L2=strong & Venus>L2} House 2 ka lord Strong hai, aur house 7 ke lord ya Shukra se juda hai :: Paisa spouse ke through aata hai. ^ Jataka Tattva D.55 =+4
+!combo {L2=strong & L2+L10 or L2=strong & L2>L10 or L2=strong & L10>L2 or L2=strong & L2<>L10} House 2 ka lord Strong hai, aur house 10 ke lord se juda hai :: Paisa pita ya unke kaam ke through aata hai. ^ Jataka Tattva D.56 =+4
+!combo {L2=strong & L2+L11 or L2=strong & L2>L11 or L2=strong & L11>L2 or L2=strong & L2<>L11} House 2 ka lord Strong hai, aur house 11 ke lord se juda hai :: Paisa kai sources se aata hai. ^ Sarvartha Chintamani 3.69 =+4
+### Weak aur special jagah
+!combo {L2@6 & L2+malefic} House 2 ka lord house 6 mein Surya ya kisi aur malefic ke saath hai :: Paisa court ke kharch mein jaata hai. ^ Jataka Tattva D.76 =-4
+!combo {L2@7 & Jupiter=combust & Venus=combust & L1=weak} House 2 ka lord house 7 mein hai, Guru aur Shukra combust hain aur Lagna ka lord Weak hai :: Savings kam rehti hain, isliye pehle ek steady income chahiye. ^ Hora Ratnam 6b.39 aur 6b.44 =-4
+!combo {L2@8 & malefic>L2 & L1=weak} House 2 ka lord house 8 mein hai, us par malefics ki nazar hai aur Lagna ka lord Weak hai :: Savings kam rehti hain, isliye pehle insurance aur reserve chahiye. ^ Hora Ratnam 6b.38 =-4
+!combo {L2@12 & rising=Aries} House 2 ka lord house 12 mein hai, aur Lagna Aries hai :: Yeh ek hi achha case hai, kyunki Shukra wahan exalted hota hai. ^ Bhavartha Ratnakara, chapter 1 =+4
+!combo Lagna ka lord house 2 mein hai, house 11 ka lord house 10 mein hai aur house 2 ka lord benefic ke Navamsha mein hai :: Insaan paise wala dikhta hai, par savings chhoti hoti hain. ^ Sarvartha Chintamani 3.90 =-4
+!combo {L11@1,4,5,7,9,10 & malefic@11} House 11 ka lord angle ya trine house mein hai, aur house 11 mein malefic hai :: Income achhi aati hai. ^ Jataka Tattva D.61 =+4
+!combo {L11@3 & benefic@11} House 11 ka lord house 3 mein hai, aur house 11 mein benefic hai :: Beech ki age mein bade gain ko support milta hai. ^ Brihat Parashara Hora Shastra 22.4 =+4
+## Ek kundli par karke dekhte hain
+%kundli s=250 chart=leela hl=2y,11y,12r || **Leela.** // Libra Lagna hai. // Mangal house 2 ka lord hai, aur apne hi sign mein wahan baitha hai. // Mangal house 7 ka lord bhi hai, aur Shukra uske saamne hai. // Surya aur Budh house 11 aur 12 ke lords hain, aur house 9 mein saath hain.
+%reading chart=leela ch=4
+!example "Leela ji, aapke paas paisa ek se zyada side se aata hai, aur partner unmein se ek hai. Uska ek hissa jaldi nikal jaata hai, isliye paisa aate hi savings alag kar dijiye."
+===
 ## Practice
 %kundli s=290 chart=leela hl=2y,11y || **Leela** ka Lagna Libra hai. // House 2 aur house 11 ke lord dhoondhiye. // Dono tables mein unki jagah padhiye, phir strength jodiye.
 ?? Leela ki savings ka rasta kya hai? :: House 2 ka lord Mangal hai, aur woh house 2 mein apne sign mein hai. Paisa judta hai aur tikta hai. Mangal Strong hai, isliye rasta kaam karta hai.
@@ -42,6 +85,16 @@ Paise ke liye do aur lords zaroori hain. House 9 ka lord luck laata hai, aur hou
 ?? House 9 ka lord house 8 mein hai aur Weak hai. Aap kya kahenge? :: Luck ya bade logon ki help der se aa sakti hai. Aisi help ke bharose loan nahi lena chahiye, aur pehle reserve fund banana chahiye.
 ## Quick guide: Chapter 4
 %cards 3 || {g}Aasaan jagah :: House 1, 2, 4, 5, 7, 9, 10 aur 11 mein savings ke lord ka rasta saaf hai. || {y}Mehnat wali jagah :: House 3 mein himmat, skill aur baar baar kaam chahiye. || {r}Dhyan wali jagah :: House 6, 8 aur 12 mein budget, reserve aur saaf papers chahiye.
-- Pehle jagah padhiye, phir strength, aur phir D9 chart.
-- Family ke purane words ko client ke hisaab se badaliye.
-- Weak lord ho to plan banaiye. Darna ya daraana zaroori nahi hai.
+!together House 2 aur 11 ke lord angle ya trine house mein saath hain. House 11 ka lord do benefics ke beech mein hai :: Paisa badhta aur tikta hai, aur income aati rehti hai. ^ Brihat Parashara Hora Shastra 13.4; Jataka Tattva D.66
+!together House 2 ka lord Strong hai, aur house 11 ke lord se juda hai. House 2 ka lord ya house 11 ka lord house 12 ke lord ke saath hai :: Paisa kai raston se aata hai, aur uska bada hissa phir nikal jaata hai. Paisa aate hi usi din save kijiye. ^ Sarvartha Chintamani 3.69; Bhavartha Ratnakara 2.5
+!together House 11 ka lord debilitated ya combust hai, ya house 6, 8 ya 12 mein malefic ke saath hai. House 2 ka lord house 12 mein hai aur malefics se free hai :: Zyada mehnat ke baad bhi gain kam hai. Government ya dharmik kaam se kamaai ko phir bhi support milta hai. ^ Brihat Parashara Hora Shastra 22.11; How to Judge a Horoscope, volume 1, page 84, B. V. Raman
+!together House 11 ka lord angle ya trine house mein hai, aur house 11 mein malefic hai. House 2 ka lord house 6 mein Surya ya kisi aur malefic ke saath hai :: Income achhi aati hai, aur court ka kharch uska hissa le jaata hai. Har paper saaf rakhiye. ^ Jataka Tattva D.61; Jataka Tattva D.76
+!together Support pressure se kam se kam double hai :: Boliye ki income savings tak pahunchti hai. Pressure ko chhoti warning ki tarah boliye. ^ Modern practice
+!together Pressure support se kam se kam double hai :: Boliye ki savings ke raste ko budget aur saaf papers chahiye. Phir jo support bacha hai, use bhi bataiye. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain :: Dono sach hain. Badi side pehle boliye, aur dasha se dekhiye ki kaun si side kab aayegi. ^ Modern practice
+!mistake Lord ki jagah dekhte hain, par strength nahi dekhte. :: Pehle jagah, phir strength aur phir D9 chart padhiye.
+!mistake House 6 ya 8 ka ek lord poora answer tay kar deta hai. :: Kuch bolne se pehle teenon votes padhiye.
+!mistake Family ke purane words client ko waise hi bol dete hain. :: Paise ka matlab rakhiye, aur client ke hisaab se words chuniye.
+!point Pehle jagah padhiye, phir strength, aur phir D9 chart.
+!point Family ke purane words ko client ke hisaab se badaliye.
+!point Weak lord ho to plan banaiye. Darna ya daraana zaroori nahi hai.

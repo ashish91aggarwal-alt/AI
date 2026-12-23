@@ -1,0 +1,74 @@
+@level 6 | Deeper charts | Aap D9 chart ko maturity ke test ki tarah aur D60 chart ko bahut fine lens ki tarah use karenge, aur jaanenge ki kab chart birth time ke liye zyada fine hai. | birth chart aur D9 mein planet compare kar payenge; haath se D60 nikaal payenge; soft aur hard parts ka fark bata payenge; decide kar payenge ki D60 kab use ho sakta hai
+@ch 32 | D9, ripening ka chart | Birth chart beej dikhata hai, aur D9 chart dikhata hai ki pakne ke baad fruit ka taste kaisa hai. Aap dono ke beech ka change padhna seekhte hain.
+@can dono charts mein har planet compare kar payenge; D9 ka rising sign aur houses padh payenge; bata payenge ki umar ke saath kya badhta hai aur kise care chahiye
+Aap basic course se jaante hain ki D9 chart kaise banta hai aur woh shaadi dikhata hai. Karmic teachers use har planet ki andar ki side ke liye bhi use karte hain. Woh poochhte hain, "Bahut saalon ke baad is gift ya lesson ka kya hota hai?"
+!rule Hora Ratnam 1.64 :: Jo planet birth chart aur D9 chart mein ek hi sign mein hota hai, use vargottama kehte hain. Woh double results deta hai.
+!rule Hora Sara 24.27 :: Jab Surya birth chart mein exalted aur D9 chart mein debilitated ho, to king ka beta bhi gir sakta hai.
+!rule Jataka Parijata 18.72 :: Jab planet birth chart mein debilitated aur D9 chart mein exalted ho, to badi prosperity aa sakti hai.
+Yeh rules agree karte hain. Doosra chart pehle chart ko upar utha sakta hai ya khaali kar sakta hai.
+%steps Ek planet lijiye :: Birth chart mein uska sign aur state likhiye. || D9 mein uska sign likhiye :: Note kijiye ki wahan woh exalted hai, apne sign mein hai ya debilitated hai. || Compare kijiye :: Dekhiye ki woh upar jaata hai, wahi rehta hai ya neeche aata hai. || Time ke saath boliye :: "Life ke first half mein aisa hai, aur baad mein waisa hai."
+===
+## Condition list: birth chart se D9 tak
+%list d9-change
+!if Planet birth chart mein weak hai, aur D9 mein exalted ya apne sign mein hai :: Shuruaat hard hai, aur baad mein insaan ismein bahut achha ho jaata hai. ^ Jataka Parijata 18.72, extended =+3
+!if Planet birth chart mein strong hai aur D9 mein debilitated hai :: Doosre gift dekhte hain, aur insaan khaali feel karta hai jab tak gift kisi ke kaam na aaye. ^ Hora Sara 24.27, extended =-3
+!if Planet dono charts mein strong hai :: Gift asli hai aur poori life rehta hai. ^ Modern practice =+3
+!if Planet dono charts mein weak hai :: Lesson life bhar rehta hai, aur insaan ko usmein help aur achhi habits chahiye. ^ Modern practice =-3
+!if Planet vargottama hai :: Planet ki nature firm hai, achhe ke liye ya bure ke liye. ^ Hora Ratnam 1.64 =~3
+!if Three ya zyada planets vargottama hain :: Insaan kam badalta hai, aur bahar aur andar ek jaisa hai. ^ Hora Ratnam 1.64, extended =+2
+!if Rising sign vargottama hai :: Insaan jaanta hai ki woh kaun hai, aur life ki ek direction hai. ^ Hora Ratnam 1.64 =+3
+!if Atmakaraka vargottama hai :: Insaan ek main lesson ke saath rehta hai aur usse bhaagta nahi. ^ Modern practice =~3
+===
+## Condition list: D9 mein alag planets
+%list d9-planets
+!if {D9:Sun=exalted} :: Self-respect pakti hai, aur insaan baad ke saalon mein kindness se lead karta hai. ^ Modern practice =+2
+!if {D9:Sun=debilitated} :: Insaan ko andar apni value dhoondhni hai, kyunki titles dil ko nahi bharte. ^ Hora Sara 24.27, extended =-2
+!if {D9:Moon=exalted} :: Umar ke saath dil shaant hota hai. ^ Modern practice =+2
+!if {D9:Moon=debilitated} :: Shaant ghanton mein purani feelings wapas aati hain, aur insaan unhe welcome karna aur chhodna seekhta hai. ^ Modern practice =-2
+!if {D9:Mars=exalted} :: Gussa pak kar courage ban jaata hai. ^ Modern practice =+2
+!if {D9:Mars=debilitated} :: Insaan andar ladta hai, aur is strength ko peaceful rasta chahiye. ^ Horasara 11.21, extended =-2
+!if {D9:Mercury=exalted} :: Dimaag clear ho jaata hai, aur insaan likh ya sikha sakta hai. ^ Modern practice =+2
+!if {D9:Mercury=debilitated} :: Insaan ko sochne se rest lena aur simple words par trust karna hai. ^ Modern practice =-2
+!if {D9:Jupiter=exalted} :: Faith gehra hota hai, aur guidance mil jaati hai. ^ Modern practice =+2
+!if {D9:Jupiter=debilitated} :: Faith ka test hota hai, aur insaan sirf wahi rakhta hai jo usne jiya hai. ^ Modern practice =-2
+!if {D9:Venus=exalted} :: Pyaar generous ho jaata hai. ^ Modern practice =+2
+!if {D9:Venus=debilitated} :: Insaan us cheez se pyaar karna seekhta hai jo perfect nahi hai. ^ Modern practice =-2
+!if {D9:Saturn=exalted} :: Patience wisdom ban jaata hai, aur duty halki lagti hai. ^ Modern practice =+2
+!if {D9:Saturn=debilitated} :: Insaan duty se thak jaata hai, aur use chunna hai ki kaun si duties sach mein uski hain. ^ Modern practice =-2
+!if {D9:L1@1,4,5,7,9,10} :: Inner life ki zameen achhi hai. ^ Modern practice =+2
+!if {D9:L1@6,8,12} :: Inner life effort, change aur silence se badhti hai. ^ Modern practice =~2
+!if {D9:L9@1,5,9} :: Blessings life ke second half ko support karti hain. ^ Modern practice =+2
+!if {D9:Ketu@12} :: Umar ke saath chhodna aasan hota hai. ^ Modern practice =+2
+!if {D9:Saturn@1} :: Insaan andar se serious aur reliable ho jaata hai. ^ Modern practice =~2
+!if {D9:Jupiter@1,5,9} :: Trust aur matlab baad ke saalon ko sambhalte hain. ^ Modern practice =+2
+## Khaas combinations
+%list d9-combinations
+!combo {Mars=weak & D9:Mars=strong} :: Insaan young age mein shy hai aur forty par brave hai. ^ Jataka Parijata 18.72, extended =+4
+!combo {Venus=weak & D9:Venus=strong} :: Pyaar der se aata hai ya badalta hai, aur phir achha hota hai. ^ Jataka Parijata 18.72, extended =+4
+!combo {Jupiter=weak & D9:Jupiter=strong} :: Faith ek baar khota hai aur phir milta hai, pehle se zyada strong. ^ Jataka Parijata 18.72, extended =+4
+!combo {Sun=strong & D9:Sun=weak} :: Insaan success paata hai aur poochhta hai ki yeh kisliye tha. Service answer deti hai. ^ Hora Sara 24.27, extended =-4
+!combo {Moon=strong & D9:Moon=weak} :: Insaan sabki care karta hai, aur use rest ki private jagah banani hai. ^ Hora Sara 24.27, extended =-4
+!combo {Saturn=weak & D9:Saturn=strong} :: Jo insaan duty se darta tha, wahi baad mein doosron ka sahara banta hai. ^ Jataka Parijata 18.72, extended =+4
+!combo {Mercury=weak & D9:Mercury=strong} :: School hard tha, aur baad mein insaan sikhata hai. ^ Jataka Parijata 18.72, extended =+4
+## Poora example: Naman
+%kundli s=240 chart=naman || **Birth chart.** Budh house 3 mein weak aur combust hai. // Shukra house 4 mein strong hai. // Mangal house 10 mein strong hai.
+%kundli s=240 chart=naman zoom=D9 || **D9 chart.** Budh Virgo mein exalted hai. // Shukra Pisces mein exalted hai. // Mangal Sagittarius mein hi rehta hai, isliye woh vargottama hai.
+%reading chart=naman list=d9-planets,d9-combinations
+**Aap kitne sure ho sakte hain?** Agar birth time kuch minutes galat hai, to unke D9 chart ka rising sign Pisces se Aries ho jaata hai. Isliye aap planets aur unki states use karte hain, aur D9 ke houses ko chhod dete hain. Is reading mein aap woh lines nahi bolte jinmein house ka naam hai.
+!example "School ne shayad nahi dikhaya ki aapka dimaag kya kar sakta hai. Mujhe lagta hai ki yeh ab dikhta hai, ya dikhega. Agar koi aapse kehta hai ki jo jaante hain woh sikhaiye, to haan boliye."
+!together {Venus=weak & D9:Venus=debilitated} :: Pyaar ek lamba lesson hai. Kind habits aur honest words luck ka wait karne se zyada kaam aate hain. ^ Modern practice
+!together {Sun=weak & D9:Sun=exalted} :: Insaan youth mein khud par doubt karta hai aur baad mein warmth ke saath lead karta hai. ^ Modern practice
+!together {Jupiter=strong & D9:Jupiter=debilitated} :: Insaan bahut kuch jaanta hai aur ek baar uska trust toot jaata hai. Phir woh sirf wahi rakhta hai jo usne khud jiya hai. ^ Modern practice
+!together Planet birth chart mein weak aur D9 mein strong hai :: Boliye ki shuruaat hard hai aur baad ke saal achhe hain. Pehle step ka example dijiye. ^ Modern practice
+!together Planet birth chart mein strong aur D9 mein weak hai :: Boliye ki gift asli hai, aur use andar ka purpose chahiye. ^ Modern practice
+!together Birth chart aur D9 agree karte hain :: Aap zyada confidence se bol sakte hain, gift ke liye bhi aur lesson ke liye bhi. ^ Modern practice
+!mistake Aap D9 ko birth chart se pehle padhte hain. :: Birth chart pehle aata hai. D9 dikhata hai ki woh kaise ripen hota hai.
+!mistake Aap D9 ko sirf shaadi ke liye use karte hain. :: Karmic reading mein D9 dikhata hai ki har planet aage kya banta hai.
+!mistake Birth time sure nahi hai, aur aap D9 ke houses padhte hain. :: Sirf planets ke signs aur states use kijiye.
+!point Birth chart tree hai, aur D9 fruit hai.
+!point Jo planet D9 mein upar aata hai, woh age ke saath behtar hota hai.
+!point Vargottama planet ko firm banata hai, achhe ke liye ya bure ke liye.
+?? Vargottama ka kya matlab hai? :: Planet birth chart aur D9 chart mein ek hi sign mein hai.
+?? Shukra birth chart mein weak hai aur D9 mein exalted hai. Aap kya bolte hain? :: Pyaar der se aata hai ya badalta hai, aur phir achha hota hai.
+?? D9 ka rising sign sure nahi hai. Aap phir bhi kya use kar sakte hain? :: Aap planets ke signs aur states use kar sakte hain, kyunki woh dheere badalte hain. Houses ko aap chhod dete hain.
+?? Strong Surya D9 mein debilitated hai. Yeh insaan ek din kaun sa question poochhega? :: Woh poochhega ki success kisliye thi. Service answer deti hai.

@@ -13,6 +13,16 @@ Har debt mein ek planet pareshan hota hai. Debt tab hai jab use disturb karne wa
 !rule Lal Kitab 1952, page 125 :: Debt sirf birth chart se dekha jaata hai, yearly chart se kabhi nahi. Uska weight tabhi hai jab house 9 ya house 12 bhi disturbed ho.
 %steps Kya debt hai? :: Upar ki table use kijiye. || Kya house 9 ya 12 disturbed hai? :: Wahan owner ka enemy, debilitated planet, ya weak house wale Rahu aur Ketu dekhiye. Dono houses shant ya khaali hon, to debt halka rehta hai. || Kya problem family mein dohrati hai? :: Poochiye ki kya do ya zyada blood relatives ko wahi difficulty hai. 1952 ki book ke rule mein kai relatives ke charts mein wahi planet disturbed hota hai.
 Teeno answer haan hon, tabhi debt ki baat kijiye.
+%% cond
+## Agar yeh ho, to yeh matlab
+%list family-debts | Family debts
+!if Kai relatives ke chart mein wahi planet disturbed hai :: Debt family ka hai, ek insaan ka nahi. ~n Family ka kaam sab milkar karte hain. ^ Lal Kitab 1952, pages 117 to 126 =-2
+!if Debt wala planet 35 saal ke doosre round mein hai :: Guru nuksan ki kami poori karta hai. ~n Kisi khaas kaam ki zaroorat nahi. ^ Lal Kitab 1952, pages 117 to 126 =+2
+%list family-debts-combinations | Special combinations
+!combo Table mein debt hai, aur house 9 aur 12 shant hain :: Debt halka hai. ~n Yeh baat mat chhediye. ^ Lal Kitab 1952, pages 117 to 126 =~3
+!combo Table mein debt hai, aur house 9 ya 12 bhi disturbed hai :: Debt mein weight hai. ~n Poochhiye ki kya relatives ko bhi yahi mushkil hai. ^ Lal Kitab 1952, pages 117 to 126 =-3
+!combo Rahu house 12 mein aur Ketu house 6 mein hai, aur koi achha planet house 3 se 8 ko support nahi karta :: Debt sirf duniya ke matters ko chhoota hai. ~n Mann ki shanti par asar nahi hota. ^ Lal Kitab 1952, pages 117 to 126 =~3
+%% end cond
 ## Example: Rohan
 %teva who=rohan s=260 hl=5g || Shukra house 5 mein hai. // House 5 do debts mein aata hai, isliye Shukra dono ko chhoota hai. // House 9 aur 12 khaali hain.
 %data debts_rohan
@@ -27,17 +37,15 @@ Debt ka remedy hamesha share kiya jaata hai. Books ke rules yeh hain.
 !rule Lal Kitab 1952, pages 119 and 126 :: Har blood relative barabar share deta hai. Yeh kaam 40 se 43 hafte tak hafte mein ek baar kijiye, ya ek hi din saath mein. Ek time par do debts par kaam kabhi mat kijiye.
 !rule Goswami and Vashisth, Lal Kitab, page 145 :: Koi relative shaamil na hona chahe, to aap khud uske share ka das guna daal sakte hain. Kisi ko force nahi kiya jaata.
 Purani books ke bahut se kaam mehnge hain ya cheezein river mein daalne ko kehte hain. Is table mein usi meaning wala safe kaam hai. Share ek rupee jitna chhota ho sakta hai.
-| Debt | Family ka safe kaam |
-| Ancestors ka debt | Har insaan ek hi din pooja ki jagah ek coin deta hai, aur family peepal ki care karti hai. |
-| Khud ka debt | Family chhoti prayer ke liye saath baithti hai, aur har insaan khane ka barabar chhota share laata hai. |
-| Maa ka debt | Family apne share se kisi maa ya akeli buzurg aurat ki help karti hai. |
-| Patni ka debt | Family gaushala ko barabar chhote shares deti hai aur ghar ki auraton ki respect karti hai. |
-| Relatives ka debt | Family gareeb kaarigar ko, ya free ilaaj karne wale healer ko, kaam ya thoda paisa deti hai. |
-| Behen ya beti ka debt | Family ek ladki ki school books ka paisa deti hai. |
-| Harsh conduct ka debt | Family workers ko ek achha khana khilati hai aur har worker ko time par paisa deti hai. |
-| Unborn ka debt | Family fruit aur khana un logon ke saath share karti hai jinke paas kam hai. |
-| Nature ka debt | Family dog shelter ko barabar chhote shares deti hai. |
-^ Lal Kitab 1952, from page 135, in a safe form
+!rem debt-ancestors | Ancestors ka debt hai :: Family ka har insaan ek hi din pooja ki jagah ek barabar coin deta hai, aur family peepal ki care karti hai. ~w Yeh debt Guru ka hai, aur peepal uska tree hai. ^ Lal Kitab 1952, from page 135, in a safe form
+!rem debt-self | Khud ka debt hai :: Family chhoti prayer ke liye saath baithti hai, aur har insaan khane ka barabar chhota share laata hai. ~w Yeh debt Surya ka hai, aur family saath baithe to Surya chamakta hai. ^ Lal Kitab 1952, from page 135, in a safe form
+!rem debt-mother | Maa ka debt hai :: Family apne barabar shares se kisi maa ya akeli buzurg aurat ki help karti hai. ~w Yeh debt Chandra ka hai, aur Chandra maa ko dikhata hai. ^ Lal Kitab 1952, from page 135, in a safe form
+!rem debt-wife | Patni ka debt hai :: Family gaushala ko barabar chhote shares deti hai aur ghar ki auraton ki respect karti hai. ~w Yeh debt Shukra ka hai, aur gaay Shukra ko dikhati hai. ^ Lal Kitab 1952, from page 135, in a safe form
+!rem debt-relatives | Relatives ka debt hai :: Family gareeb kaarigar ko, ya free ilaaj karne wale healer ko, kaam ya thoda paisa deti hai. ~w Yeh debt Mangal ka hai, aur Mangal help karne wale haathon mein rehta hai. ^ Lal Kitab 1952, from page 135, in a safe form
+!rem debt-sister | Behen ya beti ka debt hai :: Family ek ladki ki school books ka paisa deti hai. ~w Yeh debt Budh ka hai, aur ladkiyan aur books uski hain. ^ Lal Kitab 1952, from page 135, in a safe form
+!rem debt-harsh | Harsh conduct ka debt hai :: Family workers ko ek achha khana khilati hai aur har worker ko time par paisa deti hai. ~w Yeh debt Shani ka hai, aur workers uske log hain. ^ Lal Kitab 1952, from page 135, in a safe form
+!rem debt-unborn | Unborn ka debt hai :: Family fruit aur khana un logon ke saath share karti hai jinke paas kam hai. ~w Yeh debt Rahu ka hai, aur share kiya khana usme order laata hai. ^ Lal Kitab 1952, from page 135, in a safe form
+!rem debt-nature | Nature ka debt hai :: Family dog shelter ko barabar chhote shares deti hai. ~w Yeh debt Ketu ka hai, aur dog uska animal hai. ^ Lal Kitab 1952, from page 135, in a safe form
 !tip Kaam se pehle family ko uska meaning bataiye. Das log jo chhota kaam samajh kar karte hain, unhe un das logon se zyada shanti milti hai jo chup chaap bade kaam ka paisa dete hain.
 ## Chhoti lists jo aapko mil sakti hain
 Aaj bahut se teachers chhe debts ki list use karte hain aur usme planets jod dete hain. Client aisi list laaye, to use 1952 ki book ki table se compare kijiye.
@@ -59,3 +67,13 @@ Chhoti list mein aksar do tests bhi chhoot jaate hain. Usme yeh nahi dekha jaata
 ?? Do debts hain. Kya aap dono ka remedy ek saath karenge? :: Nahi. Aap ek par kaam karenge aur agle se pehle gap denge.
 ?? Client poochta hai, "Mere dada ne kaun sa paap kiya tha?" Aap kya kahenge? :: Aap kahenge ki chart aisi koi baat nahi dikhata, aur family ka kaam aaj ki respect aur care ke liye hai.
 ?? Client kehta hai, "Mere house 9 mein Shani hai, isliye mujh par ancestors ka debt hai." Aap kya answer denge? :: Aap kahenge ki 1952 ki book mein is debt ke liye sirf Shukra, Budh aur Rahu ka naam hai. House 9 ka Shani yeh debt nahi dikhata.
+%% recap
+!together Table mein debt hai, aur house 9 ya 12 bhi disturbed hai. Kai relatives ke chart mein wahi planet disturbed hai :: Teeno answers haan hain. Poori family ek kaam saath mein karti hai. ^ Modern practice
+!together Table mein debt hai, aur house 9 aur 12 shant hain. Debt wala planet 35 saal ke doosre round mein hai :: Baat halki hai. Buzurgon ki izzat ki baat kijiye, aur debt word mat boliye. ^ Modern practice
+!mistake Aap dada ya maa ko blame karte hain. :: Debt sirf ek picture hai, kisi ki galti ka proof nahi.
+!mistake Aap safed baal, khoya gold ya sookha ped proof maante hain. :: Inse kuch prove nahi hota.
+!mistake Aap table ka har debt bata dete hain. :: Lagbhag har chart mein do ya teen hote hain. Teeno tests kijiye.
+!point Teen tests hain: table, house 9 aur 12, aur relatives mein wahi mushkil.
+!point Har blood relative barabar chhota share deta hai. Ek rupee kaafi hai.
+!point Ek time par ek debt par kaam kijiye, har week ek baar, 40 se 43 weeks tak.
+%% end recap

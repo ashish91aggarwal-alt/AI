@@ -53,6 +53,59 @@ Make two columns in your notebook. Count each sign once.
 Rahu, house 9 and house 12 are the usual signs. Rahu in house 7 or with its lord suggests a partner with another language, region or faith. It is not a bad sign. It asks the couple to talk about food, festivals and children before the wedding.
 
 ====
+## From the condition to its meaning
+%list love-match | List A: signs of a love match
+!if {L5+L7} :: The person may marry someone they already love. ^ Phalit Rajendra (Brajesh Pathak), page 143 =+3
+!if {L5@7 or L7@5} :: Love and marriage meet in one place. ^ Phalit Rajendra (Brajesh Pathak), page 143 =+3
+!if {L5>L7 or L5>7 or L7>5} :: Romance looks towards marriage. ^ Phalit Rajendra (Brajesh Pathak), page 143 =+2
+!if {L1@7 or L7@1 or L1+L7} :: The person takes a full part in the choice. ^ Saptarishis Astrology, volume 8, page 28 =+2
+!if {L7+Venus} :: The person is drawn into love easily. ^ Saptarishis Astrology, volume 8, page 29 =+2
+!if {Venus+Mars or Mars>Venus} :: Attraction is quick and strong. ^ Saptarishis Astrology, volume 8, page 29 =+2
+!if {Venus+Moon or Moon>Venus} :: The person falls in love through feeling. ^ Saptarishis Astrology, volume 8, page 28 =+2
+!if {Mercury+Rahu or Mercury+Ketu or Mercury+Moon} :: Messages and talk lead to a love story. ^ Saptarishis Astrology, volume 8, page 28 =+1
+!if {Rahu@5,7 or Venus+Rahu} :: The love story crosses a custom. ^ Modern practice =+2
+%list introduced-match | List B: signs of an introduced match
+!if {L7@2,4,9} :: The family plays the main part. ^ Modern practice =+3
+!if {L9@7} :: Elders bless and help the match. ^ Brihat Parashara Hora Shastra 24.103 =+2
+!if {Jupiter@7} :: The match follows custom. ^ Prasna Marga 20.20 =+2
+!if {Jupiter>7} :: The person listens to the advice of elders. ^ Modern practice =+1
+!if {Saturn@7 or Saturn>7} :: The match is made after careful thought. ^ Modern practice =+1
+!if {!L5+L7 & !L5<>L7 & !L5>L7 & !L7>L5 & !L5@7 & !L7@5 & !L5>7 & !L7>5} The lords of houses 5 and 7 have no link :: Romance and marriage come from different people. ^ Phalit Rajendra (Brajesh Pathak), page 143 =+3
+%list love-to-marriage | Will love become marriage?
+!if {L5+L11 or L7+L11} :: Friends and wishes help love to become marriage. ^ K.P. Reader 6 (K.S. Krishnamurti), love affairs =+2
+!if {L5+L6} :: Quarrels or duties stop the story. ~~ {Jupiter>L5} ^ K.P. Reader 6 (K.S. Krishnamurti), love affairs =-3
+!if {L5+L12} :: The bond ends through distance. ~~ {Jupiter>L5} ^ K.P. Reader 6 (K.S. Krishnamurti), love affairs =-2
+!if {Venus=retrograde} :: An early affair may fail through misunderstanding. ~x {Jupiter>Venus} ^ Saptarishis Astrology, volume 8, page 27 =-1
+!if {Saturn>Venus} :: The person waits long for the loved one. ~~ {Jupiter>Venus} ^ Saptarishis Astrology, volume 8, page 28 =-1
+!if Venus is in house 6 or 12 between two malefics :: A love story may end with regret. ~~ {Jupiter>Venus} ^ Saptarishis Astrology, volume 8, page 29 =-2
+%list love-combos-13-links | Close links between two lords
+!if {L5<>L7} :: The bond between love and marriage is as close as it can be. ^ Phalit Rajendra (Brajesh Pathak), page 143 =+5
+%list love-combos-13 | Special combinations
+!combo {L1+L5 & L5+L7} :: A love marriage is strongly shown. ^ Phalit Rajendra (Brajesh Pathak), page 143 =+5
+!combo {L5+L7 & benefic@9} :: The love marriage happens with the blessing of the family. ^ Modern practice =+4
+!combo {L5+L7 & malefic@9} :: The love marriage happens, and elders need time. ^ Modern practice =+3
+!combo {L5+L7 & malefic@2} :: Love is strong, and family talk about money or custom is the problem. ^ Modern practice =~3
+!combo {Venus+Mars & Venus+Rahu} :: Desire is urgent. The person should wait some months and check facts. ~~ {Jupiter>Venus} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 64 =~4
+!combo {Venus+Mars & Jupiter@1,4,7,10} :: Passion is guided by good sense. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 64 =+3
+## How to weigh this topic
+- Add List A and List B separately. The list with the bigger sum tells you what opens the door.
+- The third list asks if love becomes marriage. Weigh it alone, with plus for yes and minus for no.
+- If the two sums are close, the person may meet the partner alone and then ask the family to complete the match.
+- Two adults decide for themselves. No sign in the chart can replace their consent.
+!example Rohan has 2 points in List A and 8 points in List B. So the door opens through an introduction, and he takes a full part in the choice. Pooja has no line of List B, so attraction opens the door.
+## The same lists in a real chart
+**Pooja's chart, List A.** These are the lines that are present, with their points.
+%reading chart=pooja list=love-match
+**Rohan's chart, List A.** These are the lines that are present, with their points.
+%reading chart=rohan list=love-match
+**Rohan's chart, List B.** These are the lines that are present, with their points.
+%reading chart=rohan list=introduced-match
+===
+## Remedies for love and family
+!rem love-elder | The family opposes the match :: Ask one respected elder to meet your partner first, and to speak with your parents afterwards. ~w Jupiter shows the wise person whom both sides hear. ~d Give this talk two months. ~! If anyone locks you in or threatens you, call 112 or 181. ^ Modern practice
+!rem love-katyayani | A person who prays wishes for a husband :: Say the prayer to the goddess Katyayani that begins "Katyayani Mahamaye Mahayoginyadhishvari". ~w In the Bhagavata Purana, the young women of Vraja say it to ask for the partner whom they love. ~d Say it once a day for 40 days. ~! It gives courage, and it is not a guarantee. ^ Bhagavata Purana 10.22.4
+!rem love-argala | A person who prays wishes for a wife :: Read the Argala Stotra, which has the line "Patnim manoramam dehi". ~w It asks for a partner whose mind agrees with one's own. ~d Read it once a day for 40 days. ~! It gives courage, and it is not a guarantee. ^ Durga Saptashati, Argala Stotra
+====
 ## Practice
 %kundli s=230 chart=farah hl=5g,7b || **Farah** has Taurus rising. House 5 is Virgo and house 7 is Scorpio.
 
@@ -61,3 +114,18 @@ Rahu, house 9 and house 12 are the usual signs. Rahu in house 7 or with its lord
 ?? Mercury, the lord of house 5, sits in house 2. What does this add? :: House 2 is the family. Her love story needs open talk with the family.
 ?? What is the fair reading? :: Both sides are present. She may know the person herself, and the family's agreement will matter to her.
 ?? A client asks, "Will my parents agree?" What do you answer? :: Describe what the chart suggests about elders and suggest calm steps. Do not promise the decision of another person.
+====
+!together The support is at least double the pressure :: In the third list this means that love has a good way to marriage. ^ Modern practice
+!together The pressure is at least double the support :: In the third list this means that love needs time, facts and the talk with elders before a decision. ^ Modern practice
+!together Support and pressure are close to each other :: In the third list this means that both people should name their conditions early. ^ Modern practice
+!together List A and List B are both high :: The person meets the partner alone, and the family completes the match. ^ Modern practice
+!together List A is high, and house 9 or house 2 is under pressure :: Love is real, and the elders need time and facts. ^ Modern practice
+!together Both lists are low :: The chart does not choose a way. A friend, work or family can open the door. ^ Modern practice
+!together Love is strong, and the third list is negative :: Attraction is there, and the step to marriage needs an honest talk. ^ Modern practice
+!mistake Adding List A and List B into one sum :: Keep two sums, and compare them.
+!mistake Calling every link of house 5 and house 7 a love marriage :: A link shows feelings. The third list shows whether it becomes marriage.
+!mistake Taking the side of the family or of the couple :: Help both sides to talk. Consent comes first.
+!point House 5 shows love, house 7 shows marriage, and house 9 shows the blessing of elders.
+!point The bigger sum opens the door, and the smaller sum helps.
+!point Two adults have the legal right to choose each other.
+!point For fear or force, give 112 and 181.

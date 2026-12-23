@@ -1,0 +1,24 @@
+@ch 24 | Gochar over the birth planets | Follow Jupiter, Saturn and Rahu through the next months.
+%sheets
+%sheet easy | 28 | 12 | Where is the planet on this date? First round
+%drill sky n=10 seed=1111
+%sheet easy | 28 | 12 | Where is the planet on this date? Second round
+%drill sky n=10 seed=1112
+%sheet medium | 28 | 15 | Which birth planets of Yatin are touched?
+%drill gochar chart=yatin
+%sheet medium | 28 | 15 | Which birth planets of Naresh are touched?
+%drill gochar chart=naresh
+%sheet medium | 28 | 15 | Which birth planets of Sharmila are touched?
+%drill gochar chart=sharmila
+%sheet medium | 28 | 15 | Which birth planets of Urvashi are touched?
+%drill gochar chart=urvashi
+%sheet medium | 28 | 15 | Which birth planets of Dinkar are touched?
+%drill gochar chart=dinkar
+%sheet medium | 28 | 15 | Which birth planets of Sangeeta are touched?
+%drill gochar chart=sangeeta
+%sheet easy | 28 | 15 | The meaning of Jupiter in gochar
+%drill condmean list=go-jup n=9 seed=1113 high=62
+%sheet easy | 28 | 15 | The meaning of Saturn and Rahu in gochar
+%drill condmean list=go-sat,go-rahu n=9 seed=1114 high=62
+%sheet medium | 28 | 15 | Quick planets and special combinations
+%drill condmean list=go-fast,go-combo n=9 seed=1115 high=62

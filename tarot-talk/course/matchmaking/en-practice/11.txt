@@ -61,3 +61,15 @@
 **The answer for check 4, with the reason:**
 %blank 3
 %drill marsline id=c19
+%sheet medium | 20 | 20 | Which conditions are present in Bhuvan's chart?
+%drill condfind chart=bhuvan list=seven-lord,seven-lord-state,seven-lord-special,seven-planets,seven-planets-special,seven-venus,seven-venus-special n=10 seed=214
+%sheet medium | 20 | 20 | Which conditions are present in Charu's chart?
+%drill condfind chart=charu list=seven-lord,seven-lord-state,seven-lord-special,seven-planets,seven-planets-special,seven-venus,seven-venus-special n=10 seed=215
+%sheet hard | 20 | 35 | Weigh the marriage side of Eklavya
+%drill condweigh chart=eklavya list=seven-lord,seven-lord-state,seven-lord-special,seven-planets,seven-planets-special,seven-venus,seven-venus-special rows=8
+%sheet hard | 20 | 35 | Weigh the marriage side of Lavanya
+%drill condweigh chart=lavanya list=seven-lord,seven-lord-state,seven-lord-special,seven-planets,seven-planets-special,seven-venus,seven-venus-special rows=8
+%sheet hard | 20 | 35 | Weigh the marriage side of Samar
+%drill condweigh chart=samar list=seven-lord,seven-lord-state,seven-lord-special,seven-planets,seven-planets-special,seven-venus,seven-venus-special rows=8
+%sheet hard | 20 | 35 | Weigh the marriage side of Trisha
+%drill condweigh chart=trisha list=seven-lord,seven-lord-state,seven-lord-special,seven-planets,seven-planets-special,seven-venus,seven-venus-special rows=8

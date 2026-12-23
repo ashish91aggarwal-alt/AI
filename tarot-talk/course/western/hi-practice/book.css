@@ -1,0 +1,4 @@
+.wgl{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin:10px 0}.wgl.five{grid-template-columns:repeat(5,1fr)}.wgl.six{grid-template-columns:repeat(6,1fr)}
+.wgl div{border:1px solid #d9cfe6;border-radius:8px;background:#fffdf7;text-align:center;padding:7px 2px;font-size:13.4px;line-height:1.35}.wgl b,.wgl span{display:block}.wgl svg{display:block;margin:0 auto}
+.ks svg.west{max-width:none}
+td:has(a),td:has(+td a){white-space:nowrap}

@@ -27,9 +27,63 @@ Health card par Harish ka sirf ek vote haan hai, phir bhi unke paas do asli help
 %kundli s=260 chart=kavita hl=7b,8r,1g || **Helper 1:** Budh house 7 mein apne sign mein hai aur Strong hai. // **Helper 5:** Unka Chandra house 8 mein hai. Usse 12th sign Gemini hai, jahan Budh baitha hai. Yahi Anapha hai. // Dono helpers Budh se hain, isliye Budh ko support karna hai.
 Roz ki life mein Budh ko support kaise karein? Usi ki bhasha mein: likhna, seekhna, baat karna aur saans. Kavita ke liye iska matlab hai health diary, doctor ke liye ek saaf question, aur friend ke saath roz ki walk.
 ====
+## Yeh dikhe to protection hai
+Saat helpers pehli list hain. Purani books mein aur bhi hain. Saat ke baad inhe dekhiye.
+
+%list protection
+!if {Jupiter>1} :: Body achhi bani hai, aur takleef mein achhi advice mil jati hai. ~~ {Jupiter=combust or Jupiter=debilitated} ^ Jataka Tattva, section C, verse 25 =+2
+!if {Jupiter+L1+L6} :: Insaan illness se free rehta hai. ^ Bhavartha Ratnakara 5.4 =+4
+!if {benefic@3 & benefic@6 & benefic@11} :: Shuru ki life comfortable hai, aur energy achhi hai. ^ Modern practice =+4
+!if {benefic@4} :: Chest aur mann shaant hain. ~~ {malefic>4} ^ Jataka Tattva, section F, verse 52 =+2
+!if {benefic@6} :: Takleef chali jati hai. ~~ {malefic>6} ^ Prashna Marga 14.56 =+2
+!if {benefic@8} :: Himmat bani rehti hai, aur illness kam hoti hai. ~~ {malefic>8} ^ Prashna Marga 14.59 =+2
+!if House 11 ka lord gentle aur strong hai :: Kaan healthy rehte hain. ^ Sarvartha Chintamani 8.48 se 8.51 =+3
+!if {L12+benefic} :: Aankhein aur neend healthy rehti hain. ^ Sarvartha Chintamani 8.78 =+3
+!if {L4@1,4,5,7,9,10 & L4=strong} :: Ghar ki life recovery mein help karti hai. ^ Sarvartha Chintamani 2.108 =+4
+!if {Mercury@1} :: Yeh doosre planets ka nuksan hata deta hai. ~~ {Mercury=combust} ^ Chamatkar Chintamani 4.1 =+2
+!if Chart ka sabse strong planet gentle hai :: Body soft, saaf aur healthy hai. ^ Phaladeepika 16.17 =+2
+!if {Saturn@3,11} :: Insaan der tak tikta hai, aur health achhi hai. ^ Saravali 30.84 =+2
+!if {Mars@3} :: Body mein himmat hai, aur woh illness se free hai. ^ Hora Ratnam 3.39 =+2
+!if {Ketu@6 or Sun@6 & Sun=strong} House 6 mein Ketu ya strong Surya hai :: Body illness par jeet jati hai. ^ Jataka Tattva, section R, verse 99 =+2
+### Protect karne wale special combinations
+
+%list protection-combinations
+!combo {L9@1,4,5,7,9,10 & L9=own & Venus@1,4,5,7,9,10 & Venus=own or L9@1,4,5,7,9,10 & L9=exalted & Venus@1,4,5,7,9,10 & Venus=exalted or L9@1,4,5,7,9,10 & L9=own & Venus@1,4,5,7,9,10 & Venus=exalted or L9@1,4,5,7,9,10 & L9=exalted & Venus@1,4,5,7,9,10 & Venus=own} House 9 ka lord aur Shukra, dono apne ya exalted sign mein hain, aur angle ya trine mein hain :: Yeh health aur comfort deta hai. Yeh Lakshmi yoga hai. ^ Phaladeepika 6.24 =+5
+!combo {Jupiter@angle & Jupiter=own or Jupiter@angle & Jupiter=exalted} Guru apne ya exalted sign mein hokar angle mein hai :: Body achhi bani hai. Yeh Hamsa yoga hai. ~~ Guru combust hai ^ Phaladeepika 6.1 se 6.4 =+4
+!combo {Venus@angle & Venus=own or Venus@angle & Venus=exalted} Shukra apne ya exalted sign mein hokar angle mein hai :: Body strong hai, aur skin mein glow hai. Yeh Malavya yoga hai. ~~ Shukra combust hai ^ Phaladeepika 6.1 se 6.4 =+4
+!combo {Mars@angle & Mars=own or Mars@angle & Mars=exalted} Mangal apne ya exalted sign mein hokar angle mein hai :: Muscles aur himmat strong hain. Yeh Ruchaka yoga hai. ~~ Mangal combust hai ^ Phaladeepika 6.1 se 6.4 =+4
+!combo {Saturn@angle & Saturn=own or Saturn@angle & Saturn=exalted} Shani apne ya exalted sign mein hokar angle mein hai :: Tikne ki strength achhi hai. Yeh Shasha yoga hai. ~~ Shani combust hai ^ Phaladeepika 6.1 se 6.4 =+4
+!combo {Mercury@angle & Mercury=own or Mercury@angle & Mercury=exalted} Budh apne ya exalted sign mein hokar angle mein hai :: Mann aur saans tez hain. Yeh Bhadra yoga hai. ~~ Budh combust hai ^ Phaladeepika 6.1 se 6.4 =+4
+!combo {Mars+Mercury+Jupiter+Venus & Mars+Mercury+Jupiter+Venus} Mangal, Budh, Guru aur Shukra saath baithe hain :: Agar koi combust na ho, to insaan illness se free hai. ~x Unmein se koi ek combust hai ^ Saravali 17.31 =+5
+## Kis takleef par kaun sa helper jeetta hai?
+
+| Takleef | Uske liye sabse achha helper |
+| House 1 mein harsh planet hai. | Guru ya house 1 ka lord house 1 ko dekhta hai. |
+| House 1 ka lord Weak hai. | Koi gentle planet angle mein hai. |
+| House 6 ka lord strong hai. | Koi gentle planet uske saath hai, ya Guru use dekhta hai. |
+| House 8 bhara hua hai. | Koi gentle planet house 8 ko dekhta hai. |
+| Chandra par pressure hai. | Guru Chandra ko dekhta hai, ya uske dono taraf gentle planets hain. |
+| Rahu kisi house ko disturb karta hai. | Us house ka lord Strong hai. |
+^ Helpers isi chapter ke rules hain. Har helper us takleef ke saath rakha gaya hai jiska woh answer hai.
+**Helpers ko weigh kaise karein.** Kisi bhi takleef ki baat karne se pehle helpers ke points support mein jodiye. Strong helper 1 point zyada deta hai. Weak helper 1 kam deta hai, par aap use bhi pyaar se bolte hain. Ek jaise do helpers se alag alag type ke do helpers behtar hain.
+### Harish ke helpers, points ke saath
+%reading chart=harish list=protection,protection-combinations
+Harish ke baare mein har doosre chapter mein bhi yeh points support ki side par rehte hain.
 ## Practice
 %kundli s=245 chart=meera hl=1g,7b,6r || **Meera** ka birth 14 August 1992 ko 06:45 baje Jaipur mein hua. Unka Lagna, yaani rising sign, Leo hai. // Guru aur Shukra house 1 mein hain. Chandra house 7 mein hai aur Shani house 6 mein. // Unke helpers dhoondhiye.
 ?? Meera ke paas kaun se helpers hain? :: Helper 1, kyunki Guru aur Shukra angle mein hain. Helper 3, kyunki Guru house 1 mein Strong hai. Helper 5, kyunki Shani Chandra se 12th sign mein hai.
 ?? Kya Meera ke paas helper 2 hai? :: Nahi. House 1 ka lord Surya hai. Woh Weak hai aur house 12 mein hai.
 ?? Chart mein koi helper na mile to kya karenge? :: Pehle dobara check karenge, kyunki sirf helper 1 hi zyada charts mein mil jata hai. Sach mein koi na ho to client ki apni kisi achhi habit se shuru karenge.
 ?? Helper Weak hai. Kya use chhod denge? :: Nahi. Use aisi cheez ki tarah bolenge jise banana hai.
+!together Helpers ke points trouble se kaafi zyada hain :: Confidence se boliye, aur normal check-ups rakhiye. ^ Modern practice
+!together Trouble ke points helpers se kaafi zyada hain :: Pehle us ek helper ka naam boliye, aur roz ki habit se use banaiye. ^ Modern practice
+!together Helpers aur trouble paas paas hain :: Help tab kaam karti hai jab insaan use jaldi use kare. ^ Modern practice
+!together Alag alag tarah ke kai helpers hain :: Support achha hai, isliye baat isi se shuru kijiye. ^ Modern practice
+!together Helper hai, par weak hai :: Woh 1 point kam ke saath gina jaata hai, aur habits use banati hain. ^ Modern practice
+!together Strong helper bhi hai aur zyada pressure bhi :: Pehle helper boliye, phir ek question poochiye. ^ Modern practice
+!mistake Baat problem se shuru karna. :: Ek sachche helper se shuru kijiye.
+!mistake Combust ya debilitated planet ko poora helper ginna. :: Uske points kam kijiye, aur bataiye ki use banana hai.
+!mistake Anapha yoga ke liye Surya, Rahu ya Ketu lena. :: Sirf Mangal se Shani tak ke paanch planets lijiye.
+!point Har chart mein saat helpers check kijiye.
+!point Angle mein gentle planet sabse common helper hai.
+!point Helpers ko notes ki pehli line mein likhiye.

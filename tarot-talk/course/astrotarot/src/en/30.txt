@@ -1,0 +1,30 @@
+@ch 30 | The spread of the twelve houses | Twelve cards lie on the twelve houses of the client. This is the natural spread for an astrologer.
+@can lay a card on every house; read a suit in a house; compare the card with the planets in the same house
+## Lay the spread
+Lay card 1 on house 1 and continue in the order of the houses, against the direction of a clock. The picture has the shape of a North Indian chart.
+%spread houses W2,P9,SN,C10,P8,S5,M11,M18,W3,M4,C3,C8
+%steps House :: Read the topic of the house. || Card :: Read the card for this topic. || Chart :: Look at the sign, the lord and the planets of the same house in the birth chart. || Difference :: Where card and chart agree, speak clearly. Where they disagree, separate the present mood from the long pattern.
+!tip Never read all twelve houses with the same length. Ask the client for the three most important topics, and give the other houses one sentence each.
+### Wands in the twelve houses
+%%gen suits W
+### Cups in the twelve houses
+%%gen suits C
+### Swords in the twelve houses
+%%gen suits S
+### Pentacles in the twelve houses
+%%gen suits P
+%list ch30-majors | Other cards in the houses
+!if A major card falls in a house :: This house has the strongest subject of the spread. ^ Modern practice =~3
+!if A court card falls in a house :: A person influences this part of life. ^ Modern practice =~2
+!if An ace falls in a house :: Something begins in this part of life. ^ Modern practice =+2
+!if The planet of the card sits in the same house in the birth chart :: Card and chart repeat the same message. ^ Modern practice =+3
+!if The birth chart has no planet in this house, and the card is a major card :: The topic is active now, although it is quiet in the long run. ^ Modern practice =~2
+%list ch30-special | Special combinations in the house spread
+!combo Good cards fall in houses 2, 6 and 10 :: Money, daily work and position support each other. ^ Modern practice =+4
+!combo Good cards fall in houses 1, 5 and 9 :: The person, the learning and the luck support each other. ^ Modern practice =+4
+!combo Hard cards fall in houses 1 and 7 :: The client and the partner need a calm talk before any decision. ^ Modern practice =-4
+!combo Hard cards fall in houses 6, 8 and 12 :: The problems are in the places of problems, so the other houses stay free. ^ Modern practice =~4
+!combo Hard cards fall in houses 4 and 10 :: Home and work press the client at the same time. ^ Modern practice =-4
+%%gen guide 30
+?? The Six of Swords falls in house 4. What can it show? :: It can show a move, or a home that slowly becomes calmer after tension.
+?? The Emperor falls in house 10, and the chart has a weak lord of house 10. What do you say? :: A chance to lead is present now. The client needs support and preparation to keep it.

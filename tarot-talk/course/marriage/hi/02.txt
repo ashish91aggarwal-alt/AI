@@ -90,7 +90,57 @@ Ab houses 6 aur 8 ko house 7 ki jagah se dekhein. House 6 house 7 se theek pehle
 
 !remember House koi event nahi laata. Woh life ka woh hissa dikhata hai jahan aapko question poochhna chahiye.
 
+====
+## Condition se uske matlab tak
+In lists ki har line mein ek exact condition aur uska ek exact matlab hai. Baaki chapters mein bhi yahi form hai.
+%steps Condition dhoondhein :: Kundli dekhein, aur jo line present hai us par mark lagayein. || Matlab padhein :: Pehla sentence bolein. Doosra sentence detail deta hai. || Dekhein ki use kya badalta hai :: "Zyada asar", "Kam asar" aur "Cancel" batate hain ki matlab kab badhta hai, kab chhota hota hai aur kab hat jaata hai. || Points likhein :: Plus support hai, minus pressure hai, aur plus minus saath mein ho to dono hain. Teen points heavy hain, do medium hain, aur ek chhota sa hint hai.
+!remember [[Benefic|woh planet jo narmi se help karta hai: Guru, Shukra ya badhta hua Chandra]] wahi hai jise yeh book helper kehti hai. [[Malefic|woh planet jo pressure deta hai aur sikhata hai: Surya, Mangal, Shani, Rahu ya Ketu]] hard planet hai. Strong planet zyada support aur kam pressure deta hai, aur weak planet iska ulta karta hai. Yeh har line ke liye sach hai.
+%list house7 | House 7: wahan kaun baitha hai aur use kaun dekhta hai
+!if {benefic@7} :: Partner kind hai, aur married life ko support milta hai. ~~ {malefic@7} ~! Jo benefic house 6, 8 ya 12 ka lord ho, woh kam help deta hai. ^ Phaladeepika 10.1 =+2
+!if {benefic>7} :: Har jhagde ke baad pyaar wapas aa jaata hai. ~~ {malefic@7} ^ Phaladeepika 10.1 =+1
+!if {malefic@7} :: Rishte ko patience, care aur clear rules chahiye. ~~ {benefic>7} ~x {L7@7} ^ Phaladeepika 10.4 =-2
+!if {malefic>7} :: Bahar ki duties ya strong opinions couple tak pahunchte hain. ~~ {benefic>7} ~x {L7>7} ^ Phaladeepika 10.4 =-1
+!if {L7@7} :: House 7 khud ko bachata hai, chahe paas mein malefic ho. ^ Brihat Parashara Hora Shastra 18.1 =+3
+!if {L7>7} :: Lord apne hi house ko dekhta hai, isliye house apna promise nibhata hai. ^ Phaladeepika 10.1 =+3
+!if {7=empty} :: Yeh house apne lord ke through kaam karta hai, isliye pehle lord ko padhein. ^ Modern practice =~1
+!if House 7 ke dono taraf, houses 6 aur 8 mein, benefics hain :: Partner ke paas achhe log hain jo use bachate hain. ^ Modern practice =+2
+!if House 7 ke dono taraf, houses 6 aur 8 mein, malefics hain :: Bahar ka pressure couple tak aata hai. ~~ {benefic>7} ^ Phaladeepika 10.4 =-2
+!if House 7 mein teen ya zyada malefics hain :: Pehle rishte par bahut pressure hai, aur use jaldi help chahiye. ~~ {Jupiter>7} ^ Jataka Tattva K.73 =-3
+%list houses-of-marriage | Shaadi ke baaki houses
+!if {benefic@2} :: Nayi family achhe se set hoti hai, aur ghar mein log pyaar se bolte hain. ~~ {malefic>2} ^ Prasna Marga 14.52 =+2
+!if {malefic@2} :: Bolne ka tareeka, paisa ya family ke customs tension dete hain. ~~ {benefic>2} ^ Prasna Marga 14.52 =-2
+!if {malefic@4} :: Ghar ki shaanti disturb hoti hai. ~~ {benefic>4} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 70 =-2
+!if {benefic@4} :: Ghar comfortable hai, aur sabko wahan lautna achha lagta hai. ~~ {malefic>4} ^ Mansagari 2, Venus in house 4 =+2
+!if {benefic@5} :: Pyaar dikhana aasaan hai. ~~ {malefic>5} ^ Modern practice =+2
+!if {malefic@5 & malefic@7} :: Shaadi thodi late aati hai, aur romance ko time chahiye. ~~ {Jupiter>7} ^ Modern practice =-2
+!if {L11@7} :: Partner ke relatives se gains aate hain. ^ Brihat Parashara Hora Shastra 24.127 =+3
+!if {L11=strong} :: Friends aur relatives shaadi ki wish mein help karte hain. ^ Modern practice =+1
+!if {L12@angle or L12@trine} :: Private life mein comfort hai. ~~ {malefic>L12} ^ Phalit Rajendra (Brajesh Pathak), page 146 =+1
+!if {L12@6,8} :: Neend, privacy ya kharche couple ko disturb karte hain. ~~ {benefic>L12} ^ Phalit Rajendra (Brajesh Pathak), page 146 =-1
+!if Mangal, Shani, Rahu aur Ketu charon house 8 ko touch karte hain :: Couple apni family ke custom se alag shaadi kar sakta hai. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 76 =~1
+%list house7-combos | Special combinations
+!combo {benefic@7 & benefic@2} :: Rishta achha hai, aur uske baad ki family life bhi steady hai. ^ Phaladeepika 10.1 =+4
+!combo {benefic@7 & malefic@2} :: Couple aapas mein khush hai, aur badi family ko dhyan chahiye. ~~ {benefic>2} ^ Prasna Marga 14.52 =~3
+!combo {malefic@7 & benefic@2} :: Mushkil time mein family ka support couple ko jod kar rakhta hai. ^ Prasna Marga 14.52 =~3
+!combo {malefic@7 & malefic@2} :: Rishta aur family life, dono ko clear rules chahiye. ~~ {Jupiter>7} ^ Prasna Marga 14.52 =-4
+!combo {7=empty & Jupiter>7} :: House mein koi planet disturb nahi karta, aur Guru use bachata hai. ^ Jataka Tattva K.108 =+3
+!combo Houses 2, 7 aur 11 ke lords saath mein hain ya signs exchange karte hain :: Wish, promise aur nayi family saath kaam karte hain. Yeh sabse achhe signals mein se ek hai. ^ Modern practice =+5
+!combo House 7 ko Lagna se support hai, lekin Chandra se nahi :: Bahar se life settled dikhti hai, aur feelings ko dhyan chahiye. ^ Phaladeepika 10.1 =~3
+!combo House 7 ko Chandra se support hai, lekin Lagna se nahi :: Couple dil se kareeb hai, aur bahar ki duties unhe disturb karti hain. ^ Phaladeepika 10.1 =~3
+## Is topic ko kaise weigh karein
+- House 7 ka lord sabse pehle aata hai. Jo lord apne house ko bachata hai, uska weight wahan baithe malefic se zyada hai.
+- House ke andar baithe planet ka weight use dekhne wale planet se zyada hai.
+- House 2 sabse baad mein aata hai. Woh house 7 ke result ko ek step upar ya neeche karta hai.
+## Yahi lists ek asli kundli mein
+**Rohan ki kundli.** Jo lines present hain, woh yahan apne points ke saath hain.
+%reading chart=rohan list=house7,houses-of-marriage,house7-combos
+**Asha ki kundli.** Jo lines present hain, woh yahan apne points ke saath hain.
+%reading chart=asha list=house7,houses-of-marriage,house7-combos
 ===
+## Shaadi ke house ki remedies
+!rem house-question | {malefic@7 or malefic>7} :: Har shaam ghar mein ek khula question poochhein, aur answer poora hone tak sunein. ~w House 7 dikhata hai ki do log kaise milte hain, aur hard planet ki wajah se dono ek doosre ki baat nahi sunte. ~d Yeh 40 din tak karein. ^ Modern practice
+!rem house-table | {malefic@2} :: Din mein ek baar saath khana khayein, aur table par paise ya complaint ki baat na karein. ~w House 2 khana, speech aur family dikhata hai. ~d Yeh 40 din tak karein. ^ Modern practice
+====
 ## Practice
 %kundli s=230 chart=leela || **Leela** ka rising sign Scorpio hai. Pehle teen questions ke liye yeh kundli use karein.
 
@@ -109,3 +159,18 @@ Ab houses 6 aur 8 ko house 7 ki jagah se dekhein. House 6 house 7 se theek pehle
 | Ghar ka sukoon | House 4 |
 | Repair aur in-laws | House 8 |
 | Private life | House 12 |
+====
+!together Support pressure se kam se kam double hai :: Shaadi ke houses achhe hain. Steady rishte ki baat karein, aur ek house batayein jis par dhyan chahiye. ^ Modern practice
+!together Pressure support se kam se kam double hai :: Rishte ko protection chahiye. Batayein ki kis house par pressure hai, aur kaun sa house help kar sakta hai. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain :: Ek house deta hai, aur doosra maangta hai. Batayein ki life kahan easy hai aur kahan rule help karega. ^ Modern practice
+!together House 7, house 2 aur house 11, teeno ko support hai :: Wish, shaadi aur nayi family ek hi direction mein chalte hain. Yeh steady picture hai. ^ Modern practice
+!together House 7 mein malefic hai, aur uska lord wahin hai ya use dekhta hai :: House protected hai. Aise strong partner ki baat karein jiske saath thoda patience chahiye. ^ Modern practice
+!together House 7 achha hai, aur house 8 ya house 12 par pressure hai :: Couple theek hai, aur paise, neend ya private time ke liye plan chahiye. ^ Modern practice
+!together Benefic aur malefic dono house 7 ko touch karte hain :: Dono sach hain. Jo house ke andar hai, uska asar dekhne waale planet se zyada hota hai. ^ Modern practice
+!mistake Sirf house 7 padhna :: Uske saath houses 2 aur 11 bhi padhein, kyunki teeno group mein kaam karte hain.
+!mistake Khaali house 7 ko bura signal kehna :: Uske lord ko dekhein. Khaali house normal baat hai.
+!mistake House 7 ke malefic lord ko pressure ginna :: Apne house mein baitha lord us house ko protect karta hai.
+!point Is order mein padhein: sign, guests, dekhne waale planets, lord.
+!point Lord ka weight sabse zyada hai, phir guest ka, aur phir nazar ka.
+!point House 2, house 7 ke result ko sirf ek step badalta hai.
+!point House batata hai ki question kahan poochhna hai. Woh event nahi laata.

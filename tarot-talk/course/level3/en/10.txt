@@ -31,7 +31,7 @@ Ashwini belongs to Ketu, so its first sub also belongs to Ketu. The order is Ket
 ### Find the sub lord by hand
 %steps Find the nakshatra :: Note where it starts and who rules it. || Subtract :: Take the start of the nakshatra away from the degree of the planet. || Add the subs :: Begin with the nakshatra lord and add the lengths until you pass your number. || Read the lord :: The sub where your number falls gives the sub lord.
 !example Rohan's Venus is at Libra 23 degrees. Vishakha begins at Libra 20 degrees and belongs to Jupiter. The difference is 3 degrees. The sub of Jupiter ends at 1 degree 46 minutes 40 seconds. The sub of Saturn ends at 3 degrees 53 minutes 20 seconds. So the sub lord of Venus is Saturn.
-There are 27 nakshatras with nine subs each, which makes 243. Six subs cross from one sign to the next and are counted as two. So the full table has 249 numbers. It is printed in Chapter 43 on {p43}.
+There are 27 nakshatras with nine subs each, which makes 243. Six subs cross from one sign to the next and are counted as two. So the full table has 249 numbers. It is printed in Chapter 45 on {p45}.
 ===
 ## The planets of Rohan
 %data kpl_rohan
@@ -43,7 +43,43 @@ There are 27 nakshatras with nine subs each, which makes 243. Six subs cross fro
 | The sub lord | It shows if the result is good or bad for the question. | It is the hand on the valve. |
 ^ K. S. Krishnamurti, Krishnamurti Paddhati Reader 2 and Reader 3
 !caution A sub can be as small as 40 minutes of a degree. The rising degree covers 40 minutes in less than three minutes of time. This system needs a birth time that is right to the minute. If the time is a guess, use the number method in Chapter 14.
-====
+## Conditions and their meaning
+### Star lord and sub lord together
+%list c10-a
+!if The star lord is good for the question and the sub lord is also good :: The result comes and it pleases the person. ~~ The planet is debilitated. ^ K. S. Krishnamurti, Krishnamurti Paddhati Reader 3 =+3
+!if The star lord is good for the question and the sub lord is not :: The subject comes up, but it brings loss or disappointment. ^ K. S. Krishnamurti, Krishnamurti Paddhati Reader 3 =-3
+!if The star lord is not good and the sub lord is good :: The person gets relief for a short time, while the general road stays hard. ^ K. S. Krishnamurti, Krishnamurti Paddhati Reader 3 =~3
+!if The star lord and the sub lord are both against the question :: Do not expect the result from this planet. ^ K. S. Krishnamurti, Krishnamurti Paddhati Reader 3 =-3
+### The strength of a planet in this school
+%list c10-b
+!if The planet is exalted or in its own sign :: The result is large. It can still be good or bad for the question. ^ K. S. Krishnamurti, Krishnamurti Paddhati Reader 6 =~2
+!if The planet is debilitated :: The result is small. It can still be good or bad for the question. ^ K. S. Krishnamurti, Krishnamurti Paddhati Reader 6 =~2
+!if A debilitated planet has an exalted star lord :: It gives a valuable result. ^ K. S. Krishnamurti, Krishnamurti Paddhati Reader 6 =+2
+!if An exalted planet has a debilitated star lord :: It gives a limited result. ^ K. S. Krishnamurti, Krishnamurti Paddhati Reader 6 =-2
+!if The planet is retrograde in a birth chart :: Nothing changes, so read it like any other planet. ^ K. S. Krishnamurti, Krishnamurti Paddhati Reader 6 =~2
+### Places near a cusp
+| Condition{36} | Meaning |
+| A planet stands less than 3 degrees 20 minutes before the next cusp. | It also gives results of the next house. |
+| A sub lord has no planet in its own nakshatras. | It becomes a strong giver for the house of that cusp. |
+| Two planets stand within 2 degrees in one nakshatra. | They share their results. |
+| Two planets stand more than 2 degrees apart. | They mix very little. |
+^ Tin Win, KP for Beginners, page 68, and M. P. Shanmugam, Astro Secrets, page 84
+!together The support is much bigger than the pressure :: The planet has the power to give its result, and the sub lord confirms it. ^ Modern practice
+!together The pressure is much bigger than the support :: The planet speaks weakly, so expect a smaller result. ^ Modern practice
+!together Support and pressure are close to each other :: One of the three lords helps and another holds back. Let the sub lord give the final word. ^ Modern practice
+!together A planet is in its own nakshatra :: Its sub lord takes the place of the star lord. ^ Suresh Shahasane, Krishnamurti Phaladesh Pranali part 2, page 12
+!together A planet is in its own nakshatra and in its own sub :: The next smaller part takes the place of the star lord. ^ Suresh Shahasane, Krishnamurti Phaladesh Pranali part 2, page 12
+!together The planet, the star lord and the sub lord say different things :: The star lord names the subject and the sub lord gives the final word. ^ K. S. Krishnamurti, Krishnamurti Paddhati Readers 3 and 6
+!together The strength of the planet and the verdict of the sub lord disagree :: Follow the sub lord. The strength shows only how much comes. ^ K. S. Krishnamurti, Krishnamurti Paddhati Readers 3 and 6
+!mistake Leaving the app on the Lahiri setting. :: Choose the Krishnamurti setting and Placidus houses.
+!mistake Giving every house 30 degrees. :: Read where each house begins from the table of cusps.
+!mistake Reading the sign of a planet from its box in this drawing. :: Read the sign from the table of degrees.
+!mistake Using sub lords with a birth time that is a guess. :: Use the number method of Chapter 14.
+!point The planet shows the source, the star lord shows the subject, and the sub lord decides.
+!point The length of a sub follows the years of its planet in the Vimshottari dasha.
+!point The rising degree crosses a small sub in less than three minutes, so the time must be right to the minute.
+!point A planet can stand in one house in the basic chart and in another house here.
+===
 ## Practice
 ?? What is the difference between a sign and a house in this system? :: A sign always has 30 degrees. A house begins at its cusp and ends at the next cusp, so its size can change.
 ?? Why is Rohan's Saturn in house 9 here and in house 10 in the basic chart? :: In the basic chart the whole sign Pisces is house 10. In this chart house 10 begins at 7 degrees 59 minutes of Pisces, and Saturn is before that point.

@@ -20,6 +20,33 @@
 ## Ishita, checked by hand
 %steps The sign :: Her Mars is in Virgo. This is not its own sign or its sign of exaltation, and it is not Leo or Aquarius. Go on. || The house and the sign :: The dosha comes from house 7, counted from the Moon. The table allows Cancer and Capricorn in house 7. Virgo is not there. Go on. || Jupiter and the Moon :: Jupiter is in Capricorn. Its aspects fall on the fifth, seventh and ninth signs from itself. The ninth sign from Capricorn is Virgo. So Jupiter looks at Mars, and the dosha is cancelled. || The result :: Write "Dosha, cancelled by Jupiter".
 %aspect Jupiter 5,7,9 || Jupiter looks at the fifth, seventh and ninth houses from itself. // Place Capricorn in box 1. Then box 9 is Virgo, where Ishita's Mars stands.
+## Condition and meaning: what cancels the dosha
+%list mars-cancel
+!if {Mars=own} :: Mars is at home, so there is no dosha. The strength of Mars goes into work and protection. ^ KP Reader 4, chapter on the mitigation of Mars =+3
+!if {Mars=exalted} :: Mars is exalted, so there is no dosha. The person has energy and can control it. ^ KP Reader 4, chapter on the mitigation of Mars =+3
+!if {Mars@Leo,Aquarius} :: There is no dosha in these two signs. ^ How to Judge a Horoscope, Volume 2, page 70 =+3
+!if {Mars+Jupiter} :: The dosha is cancelled. Good advice reaches the person in time. ^ How to Judge a Horoscope, Volume 2, page 70 =+3
+!if {Mars+Moon} :: The dosha is cancelled. Anger passes as quickly as it comes. ^ How to Judge a Horoscope, Volume 2, page 70 =+3
+!if {Jupiter>Mars} :: The dosha is cancelled. The person listens to an older voice when anger rises. ^ KP Reader 4, chapter on the mitigation of Mars =+3
+!if {Mars@4 & Mars@Aries,Scorpio} :: The dosha of house 4 is cancelled by the sign. ^ How to Judge a Horoscope, Volume 2, page 70 =+3
+!if {Mars@7 & Mars@Cancer,Capricorn} :: The dosha of house 7 is cancelled by the sign. ^ How to Judge a Horoscope, Volume 2, page 70 =+3
+!if {Mars@8 & Mars@Sagittarius,Pisces} :: The dosha of house 8 is cancelled by the sign. ^ How to Judge a Horoscope, Volume 2, page 70 =+3
+!if {Mars@12 & Mars@Taurus,Libra} :: The dosha of house 12 is cancelled by the sign. ^ How to Judge a Horoscope, Volume 2, page 70 =+3
+!if {Mars@2 & Mars@Gemini,Virgo} :: The dosha of house 2 is cancelled by the sign. ^ How to Judge a Horoscope, Volume 2, page 70 =+3
+## Reasons that only some authors accept
+Write these as remarks. Do not cancel a dosha with one of them alone.
+%list mars-disputed
+!if {Mars+Mercury or Mercury>Mars} :: One author cancels the dosha, because clear thinking cools the anger. ^ KP Reader 4, chapter on the mitigation of Mars =+1
+!if {Mars+Saturn or Saturn>Mars} :: Some authors cancel the dosha, because Saturn slows Mars down. The person may also hold anger for a long time. ^ KP Reader 4, chapter on the mitigation of Mars =~1
+!if {Mars+Rahu or Mars+Ketu} :: Some authors cancel the dosha. The anger is harder to predict, so use this reason last. ^ KP Reader 4, chapter on the mitigation of Mars =~1
+!if {Mars@Cancer} :: Some authors cancel the dosha in every house. Mars is debilitated here, so use the house table first. ^ KP Reader 4, chapter on the mitigation of Mars =~1
+### Special combinations
+%list mars-cancel-special
+!combo {Mars=own & Jupiter>Mars} :: Two strong reasons agree, so the subject is closed. Tell the family that nothing remains to be done. ^ KP Reader 4, chapter on the mitigation of Mars =+4
+!combo {Mars@Leo,Aquarius & Jupiter>Mars} :: Two strong reasons agree, so the subject is closed. Tell the family that nothing remains to be done. ^ How to Judge a Horoscope, Volume 2, page 70 =+4
+### Weighed for Nikhil
+%reading chart=nikhil list=mars-rising,mars-moon,mars-cancel,mars-disputed,mars-cancel-special
+Every line of pressure is cancelled, so its points are 0. This is how a cancellation looks when you weigh it.
 ## Cancellations that need more care
 Some lists are longer. KP Reader 4 also excuses Mars in every movable sign and in a friend's sign. If you use every line of every list, almost nobody keeps the dosha. If you use none, half of all people have it.
 !tip Choose one list and keep it for both charts. The three steps of this chapter are enough. If the family's own astrologer uses another list, show both results calmly.
@@ -27,6 +54,19 @@ Some lists are longer. KP Reader 4 also excuses Mars in every movable sign and i
 Many people say that Mangal dosha ends at 28. The books do not agree about it.
 !rule Manglik Dosh: Karan aur Nivaran :: Rekha Kalpdev rejects the idea that the dosha ends at 28. She writes that worship only reduces it. ~! A list of remedies later in the same book says that marriage after 28 helps.
 !tip Leave the age out of the count. You can say something useful instead. At 28 many people know their own temper better than at 21.
+!together Mars is in its own sign, and Jupiter looks at it. :: The dosha is cancelled twice. The subject is closed. ^ Modern practice
+!together None of the strong reasons is present. :: The dosha stays. Compare it with the other chart in the next step. ^ Modern practice
+!together Only a disputed reason is present. :: Write that the dosha stays, and mention that some lists cancel it. ^ Modern practice
+!together The dosha is cancelled from the rising sign but not from the Moon. :: Ask whether the reason belongs to one house or to Mars itself. A sign such as Leo, or Jupiter's look, works from every starting point. ^ Modern practice
+!together A strong reason and a disputed reason are both present. :: Quote only the strong one. ^ Modern practice
+!together Another astrologer uses a longer list. :: Show both results, and say which list each of you uses. ^ Modern practice
+!mistake You cancel the dosha with a reason that only one author gives. :: Use a strong reason, such as the sign of Mars or the look of Jupiter.
+!mistake You search longer lists until the dosha disappears. :: Choose one list and keep it for both charts.
+!mistake You say that the dosha ends at the age of 28. :: Leave the age out and look at the chart.
+!point Look at the sign first, then at the house with the sign, then at Jupiter and the Moon.
+!point Mars in Leo or Aquarius gives no dosha.
+!point Write one of three results: no dosha, cancelled, or not cancelled.
+## Practice
 Here are three placements. Decide the result for each.
 | Person | Mars | House from the rising sign | Other facts |
 | Nikhil | Aries | 4 | The Moon is in another sign. |

@@ -3,6 +3,7 @@ Reads people.json, charts.json, score.json and couples.json in this folder, writ
 The kuta tables follow engine/matching.py; the yoni middle scores follow the grid most apps use (the engine list of friendly animals is shorter).
 Usage: python match.py [folder]   (the folder of another set of people, such as practice; needs pyswisseph, like kit/charts.py)"""
 import sys,os,json
+from datetime import date,timedelta
 H=os.path.dirname(os.path.abspath(__file__));ENG=os.environ.get("ASTRO_ENGINE",os.path.join(H,"../../astro-engine"))
 sys.path[:0]=[os.path.join(ENG,d) for d in("engine","rules")]
 from chart import BirthData,vedic_chart,navamsa_sign,SIGNS,SIGN_LORD,NAKSHATRAS,NAK_SPAN
@@ -123,6 +124,35 @@ def years(c,sc,ys=(2027,2028,2029,2030,2031)):
         t=f"{y}-07-01";md=next(m for m in c["vimshottari"]["mahadashas"] if str(m["start"])[:10]<=t<str(m["end"])[:10]);ad=next(s for s in md["sub"] if str(s["start"])[:10]<=t<str(s["end"])[:10])
         r=[cond(md["lord"]),cond(ad["lord"])];out.append(dict(y=y,md=md["lord"],ad=ad["lord"],res=r,hard=r[1]=="weak"))
     return out
+GOOD={"Jupiter":(2,5,7,9,11),"Saturn":(3,6,11),"Rahu":(3,6,11),"Ketu":(3,6,11)}   # good places of a transit from the Moon, Phaladeepika 26, as in the basic course
+def periods(c,sc,today,until="2030-12-31"):
+    """Every sub dasha from today on: main lord, sub lord, dates, place of the sub lord counted from the main lord in the birth chart, houses it rules and sits in, its result."""
+    P={p["p"]:p for p in sc["planets"]};out=[]
+    for m in c["vimshottari"]["mahadashas"]:
+        for s in m["sub"]:
+            a,z=str(s["start"])[:10],str(s["end"])[:10]
+            if z<=today or a>until: continue
+            q=P[s["lord"]];out.append(dict(md=m["lord"],ad=s["lord"],start=a,end=z,place=(q["house"]-P[m["lord"]]["house"])%12+1,owns=q["owns"],house=q["house"],res=q.get("res") or P[q["lord"]]["res"]))
+    return out
+def first_dasha(c):
+    """The dasha at birth: how far the Moon has gone in its star and how many years are left."""
+    x=next(p["longitude"] for p in c["planets"] if p["name"]=="Moon");n=int(x//NAK_SPAN);gone=x-n*NAK_SPAN;Y=dict(Ketu=7,Venus=20,Sun=6,Moon=10,Mars=7,Rahu=18,Jupiter=16,Saturn=19,Mercury=17)[STARLORD[n%9]]
+    return dict(nak=n,start=n*NAK_SPAN,moon=x,gone=gone,lord=STARLORD[n%9],years=Y,left=Y*(1-gone/NAK_SPAN))
+def sky(today,until=2031):
+    """The slow planets on the day of the consultation and the days (Indian time) on which they change their sign."""
+    at=lambda d,h=23,mi=59:{p["name"]:p for p in raw((d.year,d.month,d.day,h,mi,28.61,77.21,"Delhi"))["planets"]};SL=("Jupiter","Saturn","Rahu","Ketu")
+    d=date.fromisoformat(today);P=at(d,12,0);now={k:dict(sign=int(P[k]["longitude"]//30),deg=round(P[k]["longitude"]%30,1),retro=bool(P[k]["retrograde"])) for k in P};mv=[];last={k:now[k]["sign"] for k in SL}
+    while d.year<until:
+        d+=timedelta(days=1);Q=at(d)
+        for k in SL:
+            s=int(Q[k]["longitude"]//30)
+            if s!=last[k]: mv.append([str(d),k,s]);last[k]=s
+    return dict(day=today,now=now,moves=mv)
+def unknown(u,PE):
+    """A partner without a birth time: the Moon from midnight to midnight, and the points for the first and the last star of that day."""
+    y,m,d,la,lo,pl=u["day"];mo=lambda x:next(p["longitude"] for p in raw((y,m,d,x//60,x%60,la,lo,pl))["planets"] if p["name"]=="Moon");b=next(p["longitude"] for p in raw(PE[u["bride"]])["planets"] if p["name"]=="Moon")
+    a,z=mo(0),mo(1439);ch=next((x for x in range(1440) if int(mo(x)//NAK_SPAN)!=int(a//NAK_SPAN)),None);P=raw((y,m,d,12,0,la,lo,pl))["planets"]
+    return dict(groom=u["groom"],bride=u["bride"],day=u["day"],moon=[a,z],change=ch,early=dict(kuta=kuta(a,b),stars=stars(a,b)),late=dict(kuta=kuta(z,b),stars=stars(z,b)),signs={p["name"]:int(p["longitude"]//30) for p in P})
 def couple(g,b,R,J,S):
     a,c=R[g],R[b];ma,mb=[next(p["longitude"] for p in x["planets"] if p["name"]=="Moon") for x in(a,c)]
     k=kuta(ma,mb);st=stars(ma,mb);m1,m2=mangal(a,S[g]),mangal(c,S[b]);s1,s2=side(a,S[g],J[g]),side(c,S[b],J[b]);x=cross(a,c);av1,av2=moonav(a),moonav(c)
@@ -146,5 +176,6 @@ if __name__=="__main__":
     H=os.path.abspath(sys.argv[1]) if len(sys.argv)>1 else H
     L=lambda f:json.load(open(os.path.join(H,f)));PE,J,S,C=L("people.json"),L("charts.json"),L("score.json"),L("couples.json")
     R={k:raw(v) for k,v in PE.items() if k!="_today"};out={k:couple(v[0],v[1],R,J,S) for k,v in C.items()}
-    json.dump(dict(grid=GRID,animals=ANIMAL,couples=out),open(os.path.join(H,"match.json"),"w"));
+    T=PE.get("_today",date.today().isoformat());W=L("unknown.json") if os.path.exists(os.path.join(H,"unknown.json")) else {}
+    json.dump(dict(grid=GRID,animals=ANIMAL,couples=out,sky=sky(T),time={k:periods(R[k],S[k],T) for k in R},birth={k:first_dasha(R[k]) for k in R},unknown={k:unknown(v,PE) for k,v in W.items()}),open(os.path.join(H,"match.json"),"w"));
     for k,v in out.items(): print(k,v["groom"],v["bride"],v["kuta"]["points"],v["kuta"]["total"],v["result"],v["checks"],[m["status"] for m in v["mangal"]])

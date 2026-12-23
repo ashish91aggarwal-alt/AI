@@ -1,0 +1,35 @@
+@level 4 | Events and dates | You solve fifteen date questions. | open or close a season; name the stars of an event; compare three starts; name the weak point
+@ch 10 | The lists of the events | Learn the lines of a list before you use it for a client.
+%sheets
+%sheet medium | 25 | 20 | Is the season open?
+%drill season
+%sheet easy | 26 to 34 | 15 | One star and many events
+%drill starevent n=10 seed=1
+%sheet medium | 26 to 34 | 15 | Which stars fit the event?
+%drill eventstar n=8 seed=2
+%sheet medium | 26 | 20 | The day of the wedding
+%drill condmean list=wedstar,wedday n=10 seed=1
+%sheet hard | 26 | 20 | The couple
+%drill condmean list=wedperson n=10 seed=2
+%sheet hard | 26 | 20 | The chart of the ceremony
+%drill condmean list=wedchart n=10 seed=3
+%sheet medium | 28 | 20 | The entry into a new home
+%drill condmean list=homelist n=10 seed=4
+%sheet medium | 28 | 20 | The first stone
+%drill condmean list=foundlist n=10 seed=5
+%sheet medium | 29 | 20 | The start of a journey
+%drill condmean list=travellist,travelway n=10 seed=6
+%sheet medium | 30 | 20 | The first day of a business
+%drill condmean list=shoplist n=10 seed=7
+%sheet medium | 30 | 20 | The first day in a job
+%drill condmean list=joblist n=10 seed=8
+%sheet medium | 31 | 20 | Loans
+%drill condmean list=loanlist n=8 seed=9
+%sheet medium | 31 | 20 | A vehicle
+%drill condmean list=carlist n=8 seed=10
+%sheet medium | 32 | 20 | The start of study
+%drill condmean list=studylist n=10 seed=11
+%sheet medium | 33 | 20 | The naming of a baby
+%drill condmean list=naminglist n=10 seed=12
+====
+%answers

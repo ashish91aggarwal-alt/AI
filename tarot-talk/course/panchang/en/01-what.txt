@@ -1,0 +1,64 @@
+@level 1 | The five parts of a day | You learn what the five facts of a day are, and you calculate all of them with a pencil. | read a panchang page; calculate the five parts; find their end times; name the month and the season
+@ch 1 | What a panchang tells you | A panchang gives five facts about a day. This chapter introduces them and shows where they stand on an app page.
+@can name the five parts of a day; say what each part is made from; read an app page without help
+>> Open a calendar app and you see Friday, 19 February. That is one fact. An Indian day page gives four more facts about the same day, and it also gives the times at which they change.
+The word panchang has two parts: "panch" is five and "anga" is part. The five parts come from only two bodies in the sky, the Sun and the Moon.
+%cards 2 || {y}Weekday :: It comes from the sunrise. Each weekday belongs to one planet. || {b}Tithi :: The [[tithi|one of 30 steps of the Moon away from the Sun]] shows how far the Moon has moved away from the Sun. || {g}Nakshatra :: It shows the part of the sky where the Moon stands. You know the 27 nakshatras already. || {r}Yoga :: This [[yoga|one of 27 steps made by adding the positions of the Sun and the Moon]] is made by adding the positions of the Sun and the Moon. || {p}Karana :: The [[karana|half of a tithi]] is half of a tithi, so one tithi holds two karanas.
+!caution The word yoga has a second meaning in a birth chart, where it is a combination of planets. In this course it always means the daily yoga, unless a line says "planet combination".
+## Why a day starts at sunrise
+On a wall clock the date changes at midnight. In a panchang the weekday changes at sunrise. A baby born on Friday at 04:00 therefore has Thursday as its weekday.
+!tip Ask about a birth before sunrise with extra care. The clock date and the panchang weekday are different in those hours.
+===
+## One real day page
+A lunar month has two halves. The [[bright half|the 15 tithis in which the Moon grows, from new moon to full moon]] is the time of the growing Moon. The [[dark half|the 15 tithis in which the Moon becomes smaller, from full moon to new moon]] is the time after the full moon.
+%data day_a
+Read it from the top. Then look at the times. The thirteenth tithi ends at 11:15, so a shop that opens at 10:00 and a shop that opens at 12:00 have different tithis on the same Friday. This is why a date alone is never enough.
+%line day=a || **One day as four strips.** Each strip begins at sunrise and ends at the next sunrise. // A colour change shows a new tithi, nakshatra, yoga or karana. // The small number is the time of the change.
+!remember The parts do not change at midnight or at sunrise. Each part ends at its own time, and that time can be in the middle of the day.
+===
+## The words on an app page
+| Line in the app | What it is |
+| Shukla Paksha | This is the bright half. |
+| Krishna Paksha | This is the dark half. |
+| Tithi up to 11:15 | The tithi ends at 11:15, and the next one begins then. |
+| Sunrise and sunset | These times belong to one city, so the city must be correct. |
+| [[Rahu Kaal|one eighth of the daytime that people avoid for a new start]] | This is one eighth of the day that people avoid for a new start. Chapter 20 explains it. |
+| [[Abhijit|the middle muhurta of the day, around noon]] | This is the middle muhurta of the day. Chapter 17 explains it. |
+| Lagna table | This is the list of rising signs with their times. |
+## Four settings to check in the app
+%steps City :: Choose the city where the work will happen. || Ayanamsa :: Choose Lahiri. The [[ayanamsa|the distance between the star based zodiac and the season based zodiac]] was explained in the basic course as an app setting. || Month style :: Choose the style of your family. Chapter 4 shows both styles. || Clock :: Choose the 24 hour clock, so that morning and evening never get mixed.
+===
+## What does each part give to a work?
+!rule Atharvana Jyotisha 7.11-13 :: The tithi gives wealth, the nakshatra gives protection, the karana gives completion, and the muhurta gives profit.
+!rule Atharvana Jyotisha 7.21-23 :: The tithi counts once, the nakshatra four times, the weekday eight times, the karana sixteen times, the yoga thirty-two times and the Moon a hundred times.
+!rule Atharvana Jyotisha 7.14-16 :: When the tithi or the nakshatra is not favourable, rely on the other parts.
+The second rule is from a different book than Kalaprakasika, and its order is different too. Both agree on the most important point: the strength of the Moon comes before the tithi.
+%list limbs | What a good or a weak part means
+!if The tithi suits the work :: The work brings gain and money. ^ Atharvana Jyotisha 7.11-13 =+2
+!if The nakshatra suits the work :: The person is protected while the work goes on. ^ Atharvana Jyotisha 7.11-13 =+3
+!if The karana suits the work :: The work reaches its end and does not stop in the middle. ^ Atharvana Jyotisha 7.11-13 =+2
+!if The muhurta of the hour suits the work :: The work brings profit in the end. ^ Atharvana Jyotisha 7.11-13 =+1
+!if The Moon is strong for the person :: The whole day supports the person, and smaller flaws lose much of their force. ^ Atharvana Jyotisha 7.21-23 =+3
+!if The Moon is weak for the person :: The mind is unsettled on that day, so a new start needs another date. ^ Atharvana Jyotisha 7.7 =-3
+!if One day touches three tithis or three nakshatras :: The day keeps changing its nature, so an important start is moved to another day. ^ Kalaprakasika 33 =-2
+!combo The tithi, the nakshatra, the karana and the muhurta all suit the work :: All four helpers are present, and the work succeeds with ordinary effort. ^ Atharvana Jyotisha 7.11-13 =+5
+!combo The Moon is strong and the person is calm, with willing companions :: The start is good even when the tithi is only average. ^ Atharvana Jyotisha 7.17-18 =+4
+### Weighing one simple day
+A friend wants to start a class. The nakshatra suits study, and the Moon is strong for the friend. The tithi does not suit study, so it adds nothing. The day touches three tithis.
+%reading list=limbs rows=2,5,7
+!together The star suits the work, and the tithi does not :: The work can go on, because the star counts more than the tithi. ^ Atharvana Jyotisha 7.21-23
+!together The Moon is weak for the person, and the other parts are good :: The day is good in general, but this person takes another date for a new start. ^ Atharvana Jyotisha 7.7
+!together Two helpers are good, and the day touches three tithis :: The support is real, but the day keeps changing, so an important start moves to another day. ^ Kalaprakasika 33
+!together The support is at least double the pressure :: The day helps the work, and the client hears which part helps most. ^ Modern practice
+!together The pressure is at least double the support :: Another day is chosen, and the client hears which part is weak. ^ Modern practice
+!together Support and pressure are close to each other :: A small work can go on, and a large work waits for a clearer day. ^ Modern practice
+!mistake The weekday is changed at midnight. :: The weekday of a panchang changes at sunrise.
+!mistake Only the tithi printed beside the date is read. :: The end time is read as well, because the next tithi can begin before noon.
+!mistake The word yoga is mixed up with a combination of planets. :: On a day page, yoga means the daily yoga from the Sun and the Moon.
+!point The five parts are the weekday, the tithi, the nakshatra, the yoga and the karana.
+!point Every part ends at its own time, so the city and the hour are always written down.
+!point The strength of the Moon is checked before the tithi.
+?? Which two bodies make the panchang? :: The Sun and the Moon make all five parts.
+?? A baby is born on Friday at 04:00, before sunrise. Which weekday do you write? :: You write Thursday, because the weekday changes at sunrise.
+?? A page says "tithi 13 up to 11:15". Which tithi runs at 15:00? :: The fourteenth tithi runs at 15:00.
+?? How many karanas are in one tithi? :: One tithi holds two karanas.

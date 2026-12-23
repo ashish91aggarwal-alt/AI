@@ -112,6 +112,48 @@ Weights ek practical choice hain, kisi purani book ka law nahi. Client ko reason
 !caution Match making un adults ke liye hai jo apni marzi se haan kehte hain. Pressure, dowry ya violence ki baat sunein, to reading rok dijiye aur help ki baat kijiye: 181 ya 112. Doosre insaan ki birth details ke liye us insaan ki consent chahiye.
 !tip Purane rules bride aur groom ki baat karte hain. Is chapter ke seven checks kisi bhi do adults ke liye kaam karte hain, kyunki yeh do charts compare karte hain, do roles nahi.
 ===
+// conditions start
+===
+## Agar yeh dikhe, to iska matlab yeh hai
+Har line mein ek condition aur uska matlab hai. Points batate hain ki uska asar kitna bada hai. Uske baad special combinations ki list aur ek case ki weighing hai.
+%list l2-42-a | Har kundli akele
+!if {L7=own or L7=exalted} :: Yeh insaan steady bond nibha sakta hai. ~n Kundli mein yeh sabse achha single signal hai. ^ Modern practice =+3
+!if {L7@6,8,12} :: Partner kaam, change ya door ki jagah se milta hai. ~n Strong lord is bond ko achha aur tikne wala banata hai. ^ Modern practice =-1
+!if {Venus=combust} :: Tenderness ko time aur private words chahiye. ~n Judge karne se pehle Shukra ke sign ka lord dekhiye. ^ Modern practice =-1
+!if {benefic@7 or Jupiter>7} :: Kindness aur achhi advice bond ko protect karti hain. ~n Guru ki nazar sabse zyada help karti hai. ^ Modern practice =+2
+!if {malefic@7} :: Is bond mein saaf rules aur patience important hain. ~n Apne sign ka malefic loyal partner deta hai. ^ Modern practice =-1
+%list l2-42-b | Mangal dosha
+!if Mangal sirf ek kundli ke house 1, 2, 4, 7, 8 ya 12 mein hai. :: Dosha word use karne se pehle exceptions check kijiye. ~n House 2 south mein gina jaata hai aur house 1 north mein. ^ Jyotishsar p.90 =-1
+!if {Mars=own or Mars=exalted} :: Dosha hat jaata hai. ~n Insaan ke paas direction wali energy hai. ^ Modern practice =+1
+!if Dono ka Mangal house 1, 2, 4, 7, 8 ya 12 mein hai. :: Dosha hat jaata hai. ~n Dono ko saaf words aur quick action pasand hai. ^ Jyotishsar p.90 =+2
+!if {Jupiter>Mars or Jupiter+Mars} :: Dosha bahut chhota ho jaata hai. ~n Guru gusse ko judgement deta hai. ^ Modern practice =+2
+%list l2-42-c | Ek kundli doosri ke upar
+!if Ek ka Chandra doosre ke house 1, 5, 7, 9 ya 11 mein hai. :: Dono ek doosre ke saath ghar jaisa feel karte hain. ~n Ise dono directions mein test kijiye. ^ Modern practice =+2
+!if Ek ka Chandra doosre ke house 6, 8 ya 12 mein hai. :: Moods ko saaf words chahiye. ~n Har week ek shaant baat cheet achha kaam hai. ^ Modern practice =-1
+!if Ek ka Shukra doosre ke Mangal ke saath hai. :: Attraction hai. ~n Respect ise warm rakhti hai. ^ Modern practice =+1
+!if Ek ka Shani doosre ke Chandra ke saath hai. :: Loyalty aur duty hai. ~n Warm words chahiye. ^ Modern practice =~1
+!if Ek ka Guru doosre ke Chandra ya Shukra ke saath hai. :: Ek doosre ko trust aur achhi advice deta hai. ~n Yeh sabse achhe links mein se ek hai. ^ Modern practice =+2
+%list l2-42-d | Special combinations
+!combo House 7 ke dono lords strong hain, aur agle saalon ke liye dono dashas achhi hain. :: Match ki base strong hai. ~n Points ke chhote dosh apna weight kho dete hain. ^ Hora Ratnam 10b.17 =+5
+!combo Dono ki kadi dasha ek hi saal shuru hoti hai. :: In saalon ke liye paisa aur aaram saath plan kijiye. ~n Alag alag achhe times hote to dono ek doosre ko sambhal lete. ^ Hora Ratnam 10b.17 =-4
+!combo Ek kundli kisi topic mein weak hai, aur doosri usme strong hai. :: Strong kundli weak wali ko support karti hai. ~n Comparison ka yeh sabse achha use hai. ^ Hora Ratnam 10b.17 =+4
+### Ek case: step by step weighing
+Ek kundli mein is table ki lines milti hain. Support jodiye, pressure jodiye aur dono totals ko compare kijiye.
+%reading list=l2-42-a,l2-42-b,l2-42-c,l2-42-d rows=1,6,9,12
+**Aap yeh kahiye:** Aap dono steady bond nibha sakte hain. Mangal ka dosha yahan chhota hai, aur aap dono ke beech warmth hai.
+!together Support bahut zyada hai, aur pressure kam hai. :: Do charts ek doosre ko support karte hain. Couple ka base achha hai. ^ Modern practice
+!together Pressure bahut zyada hai, aur support kam hai. :: Charts bahut patience maangte hain. Topic bataiye, aur decision un dono ko lene dijiye. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain. :: Pyaar hai aur ek mushkil topic bhi hai. Shaadi se pehle dono ki baat kijiye. ^ Modern practice
+!together Points low hain, aur poori kundli strong hai. :: Poori kundli ka weight zyada hai. Family ko bataiye ki har check kya bolta hai. ^ Prasna Marga 17.2; Hora Ratnam 10b.17
+!together Points high hain, aur ek kundli ko care chahiye. :: Topic aur ek useful habit ka naam lijiye. Ek check ki wajah se match ko kabhi mana mat kijiye. ^ Prasna Marga 17.2
+!together Checks three aur three mein bat gaye hain. :: Agle five saal ki dashas dekhiye. Phir decision dono logon ko wapas dijiye. ^ Hora Ratnam 10b.17
+!mistake Aap Mangal dosha ki wajah se match reject karte hain. :: Exceptions dhoondhiye aur dono charts compare kijiye. Ek dosha kabhi akela decide nahi karta.
+!mistake Aap har chart padhe bina charts compare karte hain. :: Pehle har insaan ka shaadi ka apna gift padhiye.
+!mistake Aap violence ko planet se samjhaate hain. :: Violence chart ka question nahi hai. 112 aur 181 dijiye.
+!point Dono ke chart mein Mangal dosha ho to woh balance ho jaata hai.
+!point Ek insaan ke planets doosre ke Lagna se giniye.
+!point Dono log adult hone chahiye aur apni marzi se haan karni chahiye.
+// conditions end
 ## Practice
 Om ka Lagna Virgo hai. Unke planets: Surya, Chandra, Budh aur Shukra Sagittarius mein, Mangal Cancer mein, Guru Gemini mein aur Shani Leo mein hain. Tara ka Lagna Libra hai. Unke planets: Surya aur Budh Virgo mein, Chandra Pisces mein, Mangal aur Shukra Libra mein, Guru Scorpio mein aur Shani Aquarius mein hain.
 1. Om ke chart ke kis house mein Tara ka Chandra aata hai?

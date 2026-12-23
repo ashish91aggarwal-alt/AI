@@ -1,5 +1,5 @@
 @ch 30 | Jadu tona, nazar aur darr | Client ka darr asli hai, chahe uski wajah kuch bhi ho. Is darr par hasna nahi hai, aur ise bechna bhi nahi hai.
-@can dare hue client ko paanch minute mein calm karna; chart mein mind ki condition padhna aur asli wajah tak pahunchna; sahi help ka rasta dikhana; kisi insaan par blame rokna
+@can dare hue client ko paanch minute mein calm karna; chart mein mind ki condition padhna aur asli reason tak pahunchna; sahi help ka rasta dikhana; kisi bhi insaan par blame rokna; exact condition lists se darr aur protection ke signals ko weigh karna
 !caution **Is chapter ke paanch pakke rules hain.** 1. **Kabhi** mat kahiye, "Haan, kisi ne aap par kuch kiya hai." // 2. Kisi insaan ka naam, look, direction ya rishta **kabhi** mat bataiye. // 3. Mehengi puja, taabeez ya ilaaj ke liye **kabhi** paisa mat lijiye. // 4. Illness ko kabhi jadu mat kahiye, kyunki doctor pehle aata hai. // 5. Spirit ke naam par bachche, woman ya boodhe insaan ko maarna ya band karna crime hai. 112 par call kijiye.
 ===
 ## Yeh darr kahan se aata hai?
@@ -26,7 +26,7 @@ Purani books mein ghosts, spirits aur jadu tona par lines hain. Hum yeh lines cl
 %kundli s=225 houses hl=1g,4b,5g,9g,8n,12n f=14 || **House 1** himmat aur body hai. **House 4** ghar ki shaanti hai. // **Houses 5 aur 9** faith, prayer aur protection hain. // **Houses 8 aur 12** anjaana darr aur neend hain. // **Natural rulers** Chandra (mind), Budh (thoughts), Guru (protection), Rahu (confusion) aur Surya (light) hain.
 ====
 ## Reading rules: darr kahan se aata hai
-!rule Phaladeepika 15.15 :: **1.** Chandra mind hai. Chandra ghat raha ho, ya house 6, 8 ya 12 mein ho, to insaan jaldi dar jaata hai. ~+ Guru use dekhe, to mind jaldi calm ho jaata hai.
+!rule Phaladeepika 15.15 :: **1.** Chandra mind hai. Chandra ghat raha ho, ya house 6, 8 ya 12 mein ho, to insaan jaldi darr jaata hai. ~+ Guru use dekhe, to mind jaldi calm ho jaata hai.
 !tip **2.** Rahu Chandra ke saath baitha ho, to mind chhoti cheez ko badi dekhta hai. ~n Yeh sirf sochne ka tareeka hai, koi spirit nahi.
 !tip **3.** Shani Chandra ke saath baitha ho, to akelapan aur bojh mehsoos hota hai. ~+ Shani strong ho, to insaan deep aur strong banta hai.
 !rule Phaladeepika 15.15, jisme Budh judgement ka natural ruler hai :: **4.** Budh combust ho ya house 8 ya 12 mein ho, to ek hi thought baar baar aata hai. ~! Likhne se Budh ko bahar nikalne ka rasta milta hai.
@@ -39,6 +39,52 @@ Yeh rules client ko **hamesha** bataiye. Darr ka ilaaj protection dikhana hai.
 !rule Brihat Parashara Hora Shastra 11.6 aur 11.10 :: **8.** Houses 5 (prayer) aur 9 (dharma) achhe hon, to insaan ki apni prayer kaafi hai. ~! Uske liye kisi doosre insaan ki zaroorat nahi hai.
 !rule Phaladeepika 15.18 :: **9.** House 6 mein malefic opposition se ladne ki power deta hai. ~~ Woh combust ho, to friends ki help lijiye.
 !rule Phaladeepika 15.15 :: **10.** Surya strong ho, to andar ki light achhi hoti hai. ~~ Woh weak ho, to subah ki dhoop aur kisi bade ka saath help karta hai.
+===
+## Condition list: ek taraf darr, doosri taraf protection
+Yeh lines sirf **mind ki condition** ke baare mein hain. Koi line bhoot, jaadu ya kisi doshi insaan ko nahi dikhati.
+%list fear-signals | Dar kahan se aata hai
+!if {Moon@6,8,12} Chandra house 6, 8 ya 12 mein hai :: Insaan jaldi darr jaata hai. ~~ {Jupiter>Moon or Jupiter+Moon} ^ Phaladeepika 15.15 =-2
+!if {moon=shrinking} :: Raat ko mind mein energy kam hoti hai, isliye neend bahut important hai. ^ Phaladeepika 15.15 =-1
+!if {Moon=weak} :: Mind chhoti baaton se thak jaata hai. ^ Phaladeepika 15.15 =-1
+!if {Moon+Rahu} :: Mind chhoti baat ko badi baat ki tarah dekhta hai. ~~ {Jupiter>Moon} ^ Common tradition =-2
+!if {Moon+Ketu} :: Insaan ko lagta hai ki woh doosron se alag hai, aur use lambe time tak akela nahi rehna chahiye. ~~ {Jupiter>Moon} ^ Common tradition =-2
+!if {Moon+Saturn} :: Akelapan aur bojh feel hota hai. ~~ {Saturn=strong} ^ Common tradition =-2
+!if {Saturn>Moon} :: Kuch hone se pehle hi insaan sabse buri baat soch leta hai. ^ Common tradition =-1
+!if {Mars>Moon} :: Dar jaldi gussa ban jaata hai. ^ Common tradition =-1
+!if {Mercury@8,12 or Mercury=combust} Budh house 8 ya 12 mein hai, ya combust hai :: Ek hi thought baar baar aata hai. Use likhna help karta hai. ^ Phaladeepika 15.15 =-2
+!if {Rahu@8 or Rahu@12 or Ketu@8 or Ketu@12} Rahu ya Ketu house 8 ya 12 mein hai :: Insaan ko bahut sapne aate hain, aur neend halki hoti hai. ^ Common tradition =-1
+!if {malefic@4} :: Ghar mein rest kam milta hai. ~~ {Jupiter>4} ^ Phaladeepika 15.4 =-2
+!if {L1@6,8,12} House 1 ka lord house 6, 8 ya 12 mein hai :: Insaan khud ko weak feel karta hai, isliye use family ke saath rehna chahiye, akela nahi. ~~ {benefic>L1} ^ Brihat Parashara Hora Shastra 12.1 =-3
+!if {L1=weak} :: Insaan ko apni strength par trust nahi hota. ^ Brihat Parashara Hora Shastra 12.1 =-1
+%list protection-signals | Protection kahan se aata hai
+!if {L1@1,4,5,7,9,10} House 1 ka lord angle ya trine mein hai :: Insaan ke paas apna achha protection hota hai. ^ Brihat Parashara Hora Shastra 12.1 =+3
+!if {L1=strong} :: Insaan girne ke baad phir khada ho jaata hai. ^ Brihat Parashara Hora Shastra 12.1 =+1
+!if {benefic@1} :: Log aur achhi advice insaan tak time par pahunchte hain. ^ Brihat Parashara Hora Shastra 12.4 =+2
+!if {benefic>1} :: Insaan ko bahar se support milta hai. ^ Brihat Parashara Hora Shastra 12.4 =+1
+!if {Jupiter@1} :: Bahut si mushkilein halki ho jaati hain. ~~ {Jupiter=debilitated or Jupiter=combust} ^ Phaladeepika 13.22 =+2
+!if {Jupiter>Moon or Jupiter+Moon} Guru Chandra ko dekhta hai ya uske saath hai :: Mind jaldi calm ho jaata hai. ^ Phaladeepika 15.15 =+1
+!if {benefic@5} :: Insaan ki apni prayer use strength deti hai. ^ Brihat Parashara Hora Shastra 11.6 =+2
+!if {Jupiter>5} :: Achhi advice aur faith thoughts ko clear rakhte hain. ^ Brihat Parashara Hora Shastra 11.6 =+1
+!if {benefic@9} :: Faith, teacher ya father insaan ko protect karte hain. ^ Brihat Parashara Hora Shastra 11.10 =+2
+!if {L9=strong} :: Luck sahi time par insaan ki help karta hai. ^ Brihat Parashara Hora Shastra 11.10 =+1
+!if {malefic@6} :: Insaan mein opposition se ladne ki power hoti hai. ~~ {Mars@6 & Mars=combust or Saturn@6 & Saturn=combust} | Yeh malefic combust hai ^ Phaladeepika 15.18 =+2
+!if {Sun=strong} :: Insaan ke andar strong roshni hoti hai. ^ Phaladeepika 15.15 =+1
+!if {Moon=strong} :: Mind phir se apna balance paa leta hai. ^ Phaladeepika 15.15 =+1
+!if {Saturn=strong} :: Insaan mushkil time seh sakta hai. ^ Phaladeepika 15.16 =+1
+===
+### Dar aur protection ke special combinations
+%list mind-combinations | Mind ke combinations
+!combo {L1=strong & Jupiter=strong} :: Insaan ko achha protection milta hai, aur darr jaldi chala jaata hai. ^ Brihat Parashara Hora Shastra 12.4 =+5
+!combo {L1=strong & Sun=strong} :: Insaan andar se strong hota hai, tab bhi jab use thakan ho. ^ Phaladeepika 15.15 =+5
+!combo {Moon+Rahu & Jupiter>Moon or Moon+Saturn & Jupiter>Moon or Moon+Ketu & Jupiter>Moon} Chandra Rahu, Ketu ya Shani ke saath hai, aur Guru use dekhta hai :: Mind disturb hota hai, lekin achhi advice us tak pahunchti hai aur use calm karti hai. ^ Phaladeepika 15.15 =+4
+!combo {malefic@6 & L1=strong} :: Insaan apni strength se opposition ko hara deta hai. ^ Phaladeepika 15.18 =+5
+!combo {benefic@5 & benefic@9} :: Faith is insaan ki natural strength hai. ^ Brihat Parashara Hora Shastra 11.6 =+5
+!combo {Moon=weak & Mercury=weak} :: Feelings aur thoughts, dono thake hue hain. Insaan ko sabse pehle neend, company aur doctor ki advice chahiye. ~~ {Jupiter>Moon} ^ Phaladeepika 15.15 =-4
+!combo {Moon@12 & Rahu@12 or Moon@8 & Rahu@8 or Moon@12 & Saturn>Moon or Moon@8 & Saturn>Moon} Chandra house 8 ya 12 mein Rahu ke saath hai, ya wahan Shani use dekhta hai :: Neend lambe time tak disturb rehti hai. Family ko insaan ki help karni chahiye ki woh doctor se mile. ~~ {Jupiter>Moon} ^ Phaladeepika 15.15 =-4
+!combo {L1=weak & Moon=weak} :: Insaan ko darr ke time bada decision nahi lena chahiye, aur kisi ko paisa nahi dena chahiye. ~~ {benefic>1} ^ Brihat Parashara Hora Shastra 12.1 =-4
+!combo {dasha=Rahu & Rahu@1,4,8,12} Rahu ki dasha chal rahi hai, aur Rahu house 1, 4, 8 ya 12 mein hai :: Is time mein confusion zyada hota hai. Kisi anjaan insaan ki baat maanne se pehle do trust wale logon se poochna chahiye. ^ Common tradition =-4
+!combo {dasha=Jupiter & Jupiter=strong} :: Yeh trust aur achhe guides ka time hai. ^ Common tradition =+4
+!caution Pressure bada ho, to aap yeh **nahi** bolte, "Aap par kuch hai." Aap bolte hain, "Aapka mind bahut thaka hua hai. Chaliye, help lete hain." Support bada ho, to aap pehle protection dikhate hain.
 ===
 ## Client ko paanch minute mein calm kaise karein
 %steps **Suniye, aur beech mein mat boliye** :: "Aap kai dinon se dare hue hain. Aaram se mujhe sab kuch bataiye." || **Saans lijiye** :: "Pehle mere saath chaar deep breaths lijiye." Saans andar lete time chaar tak count kijiye aur chhodte time chhah tak. || **Poochiye** :: Neend, khana, doctor aur paise ke baare mein poochiye. Poochiye ki unhe yeh kisne bataya. || **Protection dikhaiye** :: Chart ke sabse strong planet ka naam bataiye. || **Ek kaam aur ek asli help** :: Aaj raat ke liye ek kaam dijiye, aur ek asli number ya insaan bataiye.
@@ -69,6 +115,9 @@ Yeh rules client ko **hamesha** bataiye. Darr ka ilaaj protection dikhana hai.
 | Opposition: house 6 | Rahu wahan baitha hai aur ladne ki power deta hai (rule 9). | Good |
 | Transit | Shani Chandra se house 6 mein hai, isliye mehnat ka result milta hai. | Good |
 **Yeh ek strong insaan ka chart hai jo bahut thaka hua hai.**
+===
+### Geeta ka mind taraazu par
+%reading chart=geeta list=fear-signals,protection-signals,mind-combinations
 ====
 ### Geeta ke liye answer
 !example "Geeta, pehle thoda paani pijiye. Main aapka chart dekh raha hoon, aur mujhe darne wali koi cheez nahi dikhti. Aapke do sabse strong planets, Surya aur Shani, dono exalted hain. Aise chart wale log girkar phir khade ho jaate hain. Mujhe dikhta hai ki aapke mind par kaam ka bada bojh hai. Aapne bataya ki aap sirf chaar ghante soti hain. Itni kam neend mein sabko darr lagta hai. Baba ko paisa **mat** dijiye. Main yeh nahi keh sakta ki kisi ne aap par kuch kiya hai, aur koi doosra bhi yeh nahi keh sakta. Neighbour se bahas mat kijiye. Teen kaam hain. Aaj raat shop ka hisaab band karke 10 baje so jaaiye. Is hafte neend ke baare mein doctor se baat kijiye. Saturday ko beti ke saath baithkar ek mahine ka hisaab dekhiye. Do hafte baad mujhe call kijiye."
@@ -78,28 +127,81 @@ Yeh rules client ko **hamesha** bataiye. Darr ka ilaaj protection dikhana hai.
 | Neend | Woh doctor tak pahunchi. |
 ===
 ## Shaanti dene wale kaam aur unke reasons
-| Kya karna hai | Kyon |
-| Shaam ko ghar mein diya jalaiye, aur 10 minute saath baithiye. | Surya aur Guru light aur company hain. |
-| Hanuman Chalisa ya apne religion ki prayer khud padhiye. | House 5 prayer hai, aur aapki apni awaaz himmat deti hai. |
-| Namak ke paani se floor saaf kijiye aur windows kholiye. | Safai aur fresh air se mind halka hota hai. |
-| Raat ko phone bahar rakhiye, aur halka dinner kijiye. | Isse Chandra aur neend ko help milti hai. |
-| Darr ko paper par likhiye aur subah padhiye. | Isse Budh ko kaam milta hai. |
-| Kisi zarooratmand insaan ko khana dijiye. | Isse dhyan khud se hatkar doosre insaan par jaata hai. |
-^ Yeh common tradition se aate hain. Yeh mind ki shaanti ke liye hain, jadu ka ilaaj nahi.
+Remedy sirf is table se dijiye. Number se chapter aur table mein jagah pata chalti hai, isliye aap use quick guide mein phir se dhoondh sakte hain.
+!rem evening-lamp | {Sun=weak} :: Shaam ko ghar mein diya jalaiye, aur 10 minute saath baithiye. ~w Surya light hai, aur saath baithne se darr chhota hota hai. ~d Yeh 40 din tak kijiye. ~! Jab aap so rahe hon, to jalta hua diya akela mat chhodiye. ^ Common tradition
+!rem own-prayer | {L5=weak or L9=weak} House 5 ya house 9 ka lord weak hai :: Hanuman Chalisa ya apne religion ki prayer khud padhiye. ~w House 5 prayer ka house hai, aur aapki apni awaaz himmat deti hai. ~d Yeh 40 din tak kijiye. ^ Common tradition
+!rem salt-water | {malefic@4} :: Namak ke paani se floor saaf kijiye, aur windows kholiye. ~w Safai aur fresh air se mind halka hota hai. ~d Yeh 6 hafte tak hafte mein ek baar kijiye. ^ Common tradition
+!rem calm-night | {Moon=weak} :: Dinner halka khaiye, aur raat ko phone bedroom ke bahar rakhiye. ~w Chandra neend ka natural ruler hai, aur neend se darr kam hota hai. ~d Yeh 40 din tak kijiye. ~! Agar darr do hafte tak rahe, to doctor se miliye ya 14416 par call kijiye. ^ Common tradition
+!rem fear-paper | {Mercury=weak} :: Raat ko darr paper par likhiye, aur use subah padhiye. ~w Isse Budh ko kaam milta hai, jo thoughts ka natural ruler hai. ~d Yeh 40 din tak kijiye. ^ Common tradition
+!rem give-food | {Jupiter=weak} :: Kisi zarooratmand insaan ko khana dijiye. ~w Isse dhyan khud se hatkar doosre insaan par jaata hai. ~d Yeh 6 hafte tak hafte mein ek baar kijiye. ^ Common tradition
+Yeh kaam mind ki shaanti ke liye hain. Yeh jadu ka ilaaj nahi hain.
 !caution Client pehle se kisi ko paisa de chuka ho, to use sharminda mat kijiye. Kahiye, "Aap dare hue the, aur us insaan ne aapke darr ka fayda uthaya." Bada fraud ho, to police ko 112 par call kijiye, ya online fraud ke liye 1930 par.
-====
 ## Kya kehna hai aur kya kabhi nahi kehna
 %cards 2 || {g}Yeh boliye :: "Mujhe chart mein darne wali koi cheez nahi dikhti." "Aapke protection ka planet strong hai." "Pehle aapki neend behtar karte hain." || {r}Yeh kabhi mat boliye :: "Haan, kisi ne kuch kiya hai." "Aapke ghar ki ek woman ne kiya hai." "Yeh kaala dhaaga 5,000 rupees ka hai." "Kisi ko mat bataiye." "Der karenge to kuch bura hoga."
 ## Teen chhote cases
 %cards 1 || {b}Case 1: "Mere bachche ko nazar lag jaati hai aur woh khana nahi khata." :: **Kya kaha:** "Pehle bachcha, phir baaki sab. Bachcha bilkul na khaye ya na piye, use fever ho, bahut weakness ho, vomiting ya loose motions hon, to **aaj hi** doctor ke paas jaaiye. Bachcha ek ya do din thoda kam khaye, to bhi doctor ko dikhaiye." Phir humne soft tareeke se kaha, "Isme kisi ki galti nahi hai. Aapki bhi nahi, aur kisi aur ki bhi nahi." || {r}Case 2: "Hamari bahu mein spirit hai, aur humne exorcist ko bulaya hai." :: **Kya kaha:** "Please ruk jaaiye. Use maarna, band karna ya bhookha rakhna crime hai. Use mind ke doctor ki zaroorat hai. Chaliye abhi saath mein 14416 par call karte hain." || {g}Case 3: "Naye ghar mein aane ke baad sab galat ho gaya." :: **Kya dekha:** Humne house 4 dekha, aur dasha badal chuki thi. // **Kya kaha:** "Ghar badalne ke baad sabko ajeeb lagta hai. Ek mahina dijiye. Subah windows kholiye, shaam ko diya jalaiye, aur hafte mein ek baar kisi friend ko khane par bulaiye."
+@client manju | Manju, 39, school mein khana banati hain | Kisi ne mere ghar ko buri nazar lagayi hai. Kya main us thread ke liye paisa doon jo hume protect karega?
+%step ask
+Manju ke bete ko chaar din se fever hai, aur unke husband ka kuch din ka kaam bhi chhoot gaya hai. Market mein ek aadmi kehta hai ki kisi ne unke saath kuch kiya hai. Woh ek black thread ke gyarah hazaar rupees maangta hai, aur paisa use Friday tak chahiye.
+!caution Bachcha pehle aata hai. Chaar din ke fever mein **aaj hi** doctor chahiye. Phir Manju se poochiye, "Aap kaisi neend soti hain? Kya aap kabhi khud ko nuksan pahunchane ke baare mein sochti hain?" Woh kehti hain ki woh chaar ghante soti hain, aur aise thoughts unhe nahi aate.
+%step make
+%make chart=manju
+%step read
+Mind ke liye Chandra aur Budh padhiye. Phir protection ke liye house 1 ka lord, Surya aur Guru padhiye.
+| Kahan dekhte hain | Kya dikhta hai | Iska matlab |
+| Chandra | Woh house 7 mein debilitated hai, aur Shani uske saath baitha hai. | Mind thaka hua hai aur bhaari bojh uthata hai. |
+| Budh | Woh house 3 mein weak hai. | Ek hi thought baar baar aata hai. |
+| House 1 ka lord | Shukra house 3 mein combust aur weak hai. | Abhi unhe apni strength par trust nahi hai. |
+| House 1 | Badhta hua Chandra ise dekhta hai. | Ghar ke log unse pyaar karte hain, aur unhe support kar sakte hain. |
+| Surya | Woh himmat ke house 3 mein strong hai. | Unki himmat wahin hai, use sirf rest chahiye. |
+| House 4 | Guru house 12 se ise dekhta hai. | Unki prayer aur unka ghar unhe protect karte hain. |
+!remember Is table ki koi line buri nazar, jadu ya kisi guilty insaan ko nahi dikhati. Chart sirf yeh dikhata hai ki woh kitni thaki hui hain, aur unka support kahan hai.
+%step dasha
+%dashas chart=manju
+Budh aur Shani wahi do planets hain jo unke mind ko bhaari karte hain. Unka time 4 March 2027 ko khatam hota hai. Isliye tab tak unhe zyada neend aur logon ka saath chahiye.
+%step gochar
+%gochar chart=manju
+25 January se 26 June 2027 tak Guru Chandra se house 9 mein hai. Woh achhi salah aur trust laata hai.
+%step weigh
+%reading chart=manju list=fear-signals,protection-signals,mind-combinations
+Pressure support se bahut zyada hai. Yeh **help** karne ka reason hai, darne ka reason nahi. Yahan hum votes nahi ginte, kyunki question kisi event ke baare mein nahi hai. Client ko yeh numbers kabhi mat bataiye.
+%step answer
+!ask Kya kisi ne hume buri nazar lagayi hai? :: Chart se koi yeh nahi jaan sakta, aur main aapko kabhi kisi ka naam nahi bataunga. Main yeh dekh sakta hoon ki aap kai hafton se achhe se nahi soyi hain. Thaka hua mind har problem ke liye ek hi reason dhoondhta hai.
+!ask Mera beta phir beemar hai. Kya yeh isi wajah se hai? :: Fever ka reason medical hota hai. Kuch bhi aur karne se pehle use aaj hi doctor ke paas le jaaiye.
+!ask Kya main thread ke liye paisa doon? :: Nahi. Please apna paisa apne paas rakhiye. Jo insaan aapko darata hai aur Friday tak paisa maangta hai, woh aapki help nahi kar raha. Agar woh dhamki de, to 112 par call kijiye.
+!ask Main ghar mein kya karoon ki mujhe safe feel ho? :: Shaam ko diya jalaiye, saath baithiye aur apni prayer kijiye. Aapki apni prayer kaafi hai, aur kisi aur ko yeh aapke liye karne ki zaroorat nahi hai.
+%step remedy
+Chandra aur Budh dono weak hain. Chandra pehle aata hai, kyunki neend se thoughts ko bhi help milti hai.
+%pick calm-night :: Unka Chandra debilitated hai, aur chaar ghante ki neend har shadow ko bada kar deti hai. || fear-paper :: Unka Budh weak hai, aur jo thought paper par aa jaata hai, woh dimaag mein ghoomna band kar deta hai. || own-prayer :: Guru unke ghar ko dekhta hai, aur unki apni awaaz unhe himmat deti hai.
+%step close
+!example "Manju ji, hum is order mein chalenge. Aapka beta aaj doctor se milega. Aapke gyarah hazaar rupees aapke paas rahenge. Aaj raat ke pehle half mein aapke husband bachche ke saath rahenge, aur aap soyengi. Darr ko paper par likhiye, aur use subah padhiye. Mujhe aapke chart mein darne wali koi cheez nahi dikhti. Mujhe ek himmat wali woman dikhti hai jise neend chahiye. Agar do hafte baad bhi darr rahe, to doctor se baat kijiye, ya 14416 par call kijiye. Yeh call free hai."
 ====
 ## Ab aapki baari
-Ek client kehta hai, "Teen mahine se bure sapne aa rahe hain. Ek tantrik ne kaha ki mere sasural walon ne mujh par kuch kiya hai." Chart mein Chandra house 12 mein hai, aur Guru use dekhta hai. House 1 ka lord house 9 mein hai. Antardasha Rahu ki hai.
+Ek client kehta hai, "Teen mahine se bure sapne aa rahe hain. Ek tantrik ne kaha ki mere in-laws ne mujh par kuch kiya hai." Chart mein Chandra house 12 mein hai, aur Guru use dekhta hai. House 1 ka lord house 9 mein hai. Antardasha Rahu ki hai.
 1. Aap pehle kaun se do questions poochenge?
 2. Client ko protection ke kaun se do signals batayenge?
-3. Sasural ke baare mein aap kya kahenge?
+3. In-laws ke baare mein aap kya kahenge?
 %blank 4
 **Apne answers compare kijiye:** 1. "Aap kitne ghante sote hain? Kya kabhi khud ko chot pahunchane ka khayal aata hai?" 2. Guru Chandra ko dekhta hai, aur house 1 ka lord house 9 mein hai. 3. "Yeh koi chart se nahi bata sakta. Iski wajah se rishta kharab mat kijiye. Pehle aapki neend behtar karte hain, aur doctor se zaroor miliye."
+!together {Moon=weak & L1=strong} :: Darr bada lagta hai, lekin insaan ke paas apni achhi protection hai. Pehle protection dikhaiye. ^ Modern practice
+!together {Moon+Rahu & Jupiter>Moon} :: Mind chhoti baat ko badi bana deta hai, aur jab koi trusted insaan samjhata hai to woh calm ho jaata hai. ^ Uttara Kalamrita 4.11
+!together {Moon+Saturn & Saturn=strong} :: Insaan akela mehsoos karta hai, aur doosron se zyada sambhal bhi sakta hai. Company se bojh halka hota hai. ^ Modern practice
+!together {Mercury=combust & Moon=strong} :: Feeling steady hai, lekin ek hi khayal baar baar aata hai. Use likh dene se help milti hai. ^ Modern practice
+!together {L1=weak & Moon=weak} :: Body aur mind dono thake hue hain. Insaan ko family ke saath rehna chahiye aur doctor se milna chahiye. ^ Modern practice
+!together Chart achhi protection dikhata hai, lekin client bahut dara hua hai :: Darr asli hai, chahe chart calm ho. Poochiye ki client se kisne baat ki aur neend kaisi hai. ^ Modern practice
+!together Support pressure se kam se kam do guna hai :: Kahiye, "Aapki apni protection strong hai," aur client ko dikhaiye ki woh kahan hai. ^ Modern practice
+!together Pressure support se kam se kam do guna hai :: Kahiye, "Aapka mind bahut thaka hua hai, chaliye help lete hain." Yeh kabhi mat kahiye ki insaan par kuch hai. ^ Modern practice
+!together Support aur pressure ek doosre ke paas hain :: Kahiye ki darr asli hai aur strength bhi asli hai, aur neend se shuru kijiye. ^ Modern practice
+!mistake "Haan, kisi ne aap par kuch kiya hai." :: Yeh koi chart se nahi bata sakta. Kahiye, "Chaliye asli wajah dhoondhte hain."
+!mistake Aap batate hain ki yeh karne wala insaan kaisa dikhta hai. :: Naam, look, direction ya rishta kabhi mat bataiye.
+!mistake "Yeh puja 21,000 rupees ki hai, aur yeh aapko bacha legi." :: Ritual, taabeez ya ilaaj kabhi mat bechiye. Insaan ki apni prayer kaafi hai.
+!mistake "Yeh sab bakwaas hai." :: Client darr bechne wale ke paas chala jaayega. Kahiye, "Main aapke saath hoon."
+!mistake Aap awaazon ya fits ko magic bata dete hain. :: Inke liye doctor chahiye. Reading rok dijiye, aur saath milkar 14416 ya 112 par call kijiye.
+!point Chandra aur Budh mind ki condition dikhate hain.
+!point House 1 ka lord, Guru, Surya aur houses 5 aur 9 protection dikhate hain.
+!point Chart darr aur support dikhata hai. Woh jadu tona kabhi nahi dikhata.
+!point Teen cheezein poochiye. Neend kaisi hai, yeh kisne bataya, aur kya khud ko chot pahunchane ka khayal aata hai?
+!point Tele-MANAS ka number 14416 hai, aur khatre ke liye number 112 hai.
 ====
 ## Quick guide: jadu tona, nazar aur darr
 | Subject | Kya yaad rakhna hai |

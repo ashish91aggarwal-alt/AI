@@ -1,0 +1,23 @@
+@level 2 | The sound of a name | You will work with the Hindi sound of a name, find its star and its sign, and choose good days. | find a naming letter; find the name sign; compare letter groups; find the good tithis of a name
+@ch 5 | Stars, signs and naming letters | The Hindi sound stands beside every name, because the English letters do not show the difference between hard and soft sounds.
+%sheets
+%sheet medium | 10 | 18 | From the Moon to the naming letter: first round
+%drill moon n=8 seed=158
+%sheet medium | 10 | 18 | From the Moon to the naming letter: second round
+%drill moon n=8 seed=159
+%sheet medium | 10 | 18 | From the Moon to the naming letter: third round
+%drill moon n=8 seed=160
+%sheet medium | 10 | 18 | From the Moon to the naming letter: fourth round
+%drill moon n=8 seed=161
+%sheet medium | 10 | 18 | From the Moon to the naming letter: fifth round
+%drill moon n=8 seed=162
+%sheet medium | 10 | 15 | Which first sound can the family take?
+%drill condmean list=letterway n=9 seed=163 high=66
+%sheet easy | 11 | 12 | From the name to the name sign: first round
+%drill namesign n=12 seed=164
+%sheet easy | 11 | 12 | From the name to the name sign: second round
+%drill namesign n=12 seed=165
+%sheet easy | 11 | 12 | From the name to the name sign: third round
+%drill namesign n=12 seed=166
+%sheet medium | 11 | 12 | Birth sign or name sign?
+%drill condmean list=whichsign n=9 seed=167 high=66

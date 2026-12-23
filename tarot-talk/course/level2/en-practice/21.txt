@@ -82,3 +82,13 @@ A client writes, "I want to talk about my job, my marriage, my house, my health 
 @@ | 45 to 55 | Give dates and one task. | "These three dates are important." |
 @@ | 55 to 60 | Let the client repeat it. | "What do you take home from today?" |
 @@ Two questions are enough for one hour. For the health question you give no result. You say, "Please ask your doctor," and you speak only about rest and rhythm.
+%sheet medium | 45 | 25 | If this, then this: The nature of a person
+%drill condmean ch=45 n=10 seed=45
+%drill condboth ch=45 n=4 seed=45
+%sheet hard | 45 | 35 | What is true in this chart? The nature of a person
+%drill condfind ch=45 chart=komal n=8 seed=45
+%drill condweigh ch=45 chart=lalit rows=6
+%sheet medium | 46 | 25 | If this, then this: A complete Level 2 reading
+%drill condmean ch=46 n=10 seed=46
+%drill condboth ch=46 n=4 seed=46
+%drill condrows ch=46 rows=3,6

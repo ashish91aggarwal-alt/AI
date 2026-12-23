@@ -29,9 +29,101 @@ Jupiter rules house 12, the house of rest and spending. So until July 2028 the h
 | Ketu | Look after small wounds, and do not stay alone too much. |
 ^ The natures of the planets in Chapter 6. The habits are practical advice.
 !caution Never say, "You will fall ill in this period." Nobody can know that. Say, "In these years this habit will help you most."
+## If this period runs, this part of the body asks for care
+Each planet has two lines. The first one is for a planet that is Strong or Middle, and the second one is for a Weak planet.
+
+%list period-planet
+!if {dasha=Sun & !Sun=weak} :: Energy and confidence rise. ~~ this planet rules house 6, 8 or 12 ^ Brihat Jataka 8.12 to 8.18 =+2
+!if {dasha=Sun & Sun=weak} :: Eyes, teeth, stomach, chest and heat need care. ~~ {Jupiter>Sun} ^ Brihat Jataka 8.12 to 8.18 =-2
+!if {dasha=Moon & !Moon=weak} :: Food, sleep and mood improve. ~~ this planet rules house 6, 8 or 12 ^ Brihat Jataka 8.12 to 8.18 =+2
+!if {dasha=Moon & Moon=weak} :: Sleepiness, phlegm, anxiety and digestion need care. ~~ {Jupiter>Moon} ^ Brihat Jataka 8.12 to 8.18 =-2
+!if {dasha=Mars & !Mars=weak} :: Strength and courage rise. ~~ this planet rules house 6, 8 or 12 ^ Brihat Jataka 8.12 to 8.18 =+2
+!if {dasha=Mars & Mars=weak} :: Heat, blood, fever, cuts and thirst need care. ~~ {Jupiter>Mars} ^ Brihat Jataka 8.12 to 8.18 =-2
+!if {dasha=Mercury & !Mercury=weak} :: The mind is quick, and the skin is clear. ~~ this planet rules house 6, 8 or 12 ^ Brihat Jataka 8.12 to 8.18 =+2
+!if {dasha=Mercury & Mercury=weak} :: Wind, bile and phlegm mix, and nerves tire. ~~ {Jupiter>Mercury} ^ Brihat Jataka 8.12 to 8.18 =-2
+!if {dasha=Jupiter & !Jupiter=weak} :: Good advice and weight increase. ~~ this planet rules house 6, 8 or 12 ^ Brihat Jataka 8.12 to 8.18 =+2
+!if {dasha=Jupiter & Jupiter=weak} :: Ears, phlegm, weight and digestion need care. ^ Brihat Jataka 8.12 to 8.18 =-2
+!if {dasha=Venus & !Venus=weak} :: Comfort, glow and rest increase. ~~ this planet rules house 6, 8 or 12 ^ Brihat Jataka 8.12 to 8.18 =+2
+!if {dasha=Venus & Venus=weak} :: Eyes, urine, sugar and private health need care. ~~ {Jupiter>Venus} ^ Brihat Jataka 8.12 to 8.18 =-2
+!if {dasha=Saturn & !Saturn=weak} :: Order and endurance increase. ~~ this planet rules house 6, 8 or 12 ^ Brihat Jataka 8.12 to 8.18 =+2
+!if {dasha=Saturn & Saturn=weak} :: Wind, joints, legs and tiredness need care. ~~ {Jupiter>Saturn} ^ Brihat Jataka 8.12 to 8.18 =-2
+!if {dasha=Rahu & !Rahu=weak} :: New methods and help come. ~~ this planet rules house 6, 8 or 12 ^ Uttara Kalamrita 6.37 to 6.41 =+2
+!if {dasha=Rahu & Rahu=weak} :: Head, eyes, legs and unclear troubles need care. ~~ {Jupiter>Rahu} ^ Phaladeepika 19.9 to 19.25 =-2
+!if {dasha=Ketu & !Ketu=weak} :: The person needs less and heals in quiet. ~~ this planet rules house 6, 8 or 12 ^ Uttara Kalamrita 6.37 to 6.41 =+2
+!if {dasha=Ketu & Ketu=weak} :: Teeth, legs, phlegm, heat and small wounds need care. ~~ {Jupiter>Ketu} ^ Phaladeepika 19.9 to 19.25 =-2
+## If the period belongs to the lord of this house
+
+%list period-lord
+!if {dasha=L1} :: Physical well-being comes, unless the planet is Weak. ^ Brihat Parashara Hora Shastra 48.2 to 48.8 =+3
+!if {dasha=L2} :: Food, mouth and eyes need order. ^ Brihat Parashara Hora Shastra 48.2 to 48.8 =~3
+!if {dasha=L3} :: Effort is high, so shoulders and ears need rest. ^ Brihat Parashara Hora Shastra 48.2 to 48.8 =~3
+!if {dasha=L4} :: Peace at home decides health. ^ Brihat Parashara Hora Shastra 48.2 to 48.8 =~3
+!if {dasha=L5} :: The mind and the stomach feel good news and worry. ^ Brihat Parashara Hora Shastra 48.2 to 48.8 =~3
+!if {dasha=L6} :: Trouble can appear, and it can also be solved. ^ Brihat Parashara Hora Shastra 48.2 to 48.8 =-3
+!if {dasha=L7} :: The partner's health and the lower back need attention. ^ Brihat Parashara Hora Shastra 48.2 to 48.8 =-3
+!if {dasha=L8} :: Old matters come up for a proper check. ^ Brihat Parashara Hora Shastra 48.2 to 48.8 =-3
+!if {dasha=L9} :: Protection and good guidance increase. ^ Brihat Parashara Hora Shastra 48.2 to 48.8 =+3
+!if {dasha=L10} :: Work takes energy. ^ Brihat Parashara Hora Shastra 48.2 to 48.8 =~3
+!if {dasha=L11} :: Gains come, but late evenings and rich food disturb health. ^ Brihat Parashara Hora Shastra 48.2 to 48.8 =~3
+!if {dasha=L12} :: Rest, sleep and feet need care. ^ Brihat Parashara Hora Shastra 48.2 to 48.8 =-3
+## If the period planet stands here
+
+%list period-place
+!if The period planet stands in house 1 :: The nature of the planet is felt directly in the body. ^ Sarvartha Chintamani 13.42 to 13.48 =~2
+!if The period planet stands in house 2 :: Mouth, eyes and food are touched. ^ Sarvartha Chintamani 13.42 to 13.48 =~2
+!if The period planet stands in house 3 :: Courage helps, and the arms work hard. ^ Sarvartha Chintamani 13.42 to 13.48 =+2
+!if The period planet stands in house 4 :: Chest and home are touched. ^ Sarvartha Chintamani 13.42 to 13.48 =~2
+!if The period planet stands in house 5 :: Stomach and mind are touched. ^ Sarvartha Chintamani 13.42 to 13.48 =~2
+!if The period planet stands in house 6 :: Trouble comes up and is fought. ^ Sarvartha Chintamani 13.42 to 13.48 =~2
+!if The period planet stands in house 7 :: Urine, lower back and the partner are touched. ^ Sarvartha Chintamani 13.42 to 13.48 =-2
+!if The period planet stands in house 8 :: Slow matters come up. ^ Sarvartha Chintamani 13.42 to 13.48 =-2
+!if The period planet stands in house 9 :: Prayer and travel help. ^ Sarvartha Chintamani 13.42 to 13.48 =+2
+!if The period planet stands in house 10 :: Work and knees are touched. ^ Sarvartha Chintamani 13.42 to 13.48 =~2
+!if The period planet stands in house 11 :: Health is mostly good. ^ Sarvartha Chintamani 13.42 to 13.48 =+2
+!if The period planet stands in house 12 :: Feet, eyes and sleep are touched. ^ Sarvartha Chintamani 13.42 to 13.48 =-2
+### If the sub-period planet stands here from the main period planet
+
+%list subperiod-place
+!if The sub-period planet stands in place 1, 4, 7 or 10 from the main period planet :: The two planets work together. ^ Brihat Parashara Hora Shastra, chapters 52 to 60 =+1
+!if The sub-period planet stands in place 5 or 9 from the main period planet :: The sub-period is easy. ^ Brihat Parashara Hora Shastra, chapters 52 to 60 =+1
+!if The sub-period planet stands in place 3 or 11 from the main period planet :: Effort brings improvement. ^ Brihat Parashara Hora Shastra, chapters 52 to 60 =+1
+!if The sub-period planet stands in place 2 from the main period planet :: Food and speech matter. ^ Brihat Parashara Hora Shastra, chapters 52 to 60 =~1
+!if The sub-period planet stands in place 6 or 8 from the main period planet :: The body feels strain between two demands. Rest more. ^ Brihat Parashara Hora Shastra, chapters 52 to 60 =-1
+!if The sub-period planet stands in place 12 from the main period planet :: Energy leaks. Sleep more. ^ Brihat Parashara Hora Shastra, chapters 52 to 60 =-1
+### Special combinations of periods
+
+%list period-combinations
+!combo Main and sub-period lords are both friends of the lord of house 1 :: The body is supported. ^ Commentary on Sapta Rishi Nadi =+3
+!combo Both are enemies of the lord of house 1 and stand badly :: This is a serious time for good care. Do every check-up that is due. ~~ Jupiter looks at the lord of house 1 ^ Commentary on Sapta Rishi Nadi =-5
+!combo The lord of house 6 runs inside the period of the lord of house 8, or the other way round :: Do not ignore a small sign. ^ Brihat Parashara Hora Shastra 50.90 to 50.96 =-3
+!combo The lord of house 1 runs inside a hard period :: Relief comes in these months. ^ Modern practice =+3
+!combo Jupiter or Venus is Strong and runs inside a hard period :: Help and comfort come in these months. ^ Modern practice =+3
+!combo A strong planet runs inside the period of a weak planet :: Relief is partial, because the main period is heavier. ^ Modern practice =~3
+!combo The period planet has 5 or more bindus :: The hard side becomes softer. ^ Jataka Parijata 10.11 =+3
+!combo The period changes within six months :: Begin the habit of the next planet now. ^ Modern practice =~1
+**How to weigh periods.** The main period is the heaviest, the sub-period comes second, and the third level is a small hint. A period can only wake up a line that is already in the birth chart. If the birth chart has no line for an area, a period does not create one.
+### The running periods of Geeta, weighed
+%reading chart=geeta list=period-planet,period-lord
+You say the support first. Then you give one habit for the lord of house 8, which is the yearly check-up.
+## Remedies for this topic
+Take one line when it fits the client. If one weak planet stands behind the finding, you may take the remedy of this planet from Chapter 34 in its place.
+!rem new-period | A new main period or sub-period begins :: Clear the medicine shelf, and take out everything whose date is over. ~w A new period begins well with one small act of order. ~d Do it once, on the first Sunday. ~! Never stop a medicine that a doctor has prescribed. Buy a fresh pack in its place. ^ Modern practice
 ## Practice
 %kundli s=280 chart=kavita hl=5g,8r,1g || **Kavita** is in the main period of Venus and the sub-period of Rahu. // Venus is in house 8. Rahu is in Aries in house 5. // Do the checks for both.
 ?? What is the vote for the main period of Venus? :: No. Venus is Weak, and it also rules house 6.
 ?? Which planet do you read for Rahu, and what is the vote? :: Rahu is in Aries, so you read Mars. Mars is Strong, but it rules house 12, so the vote is no.
 ?? Which habits do you suggest for these years? :: For Venus, fewer sweets and an early visit to the doctor for any private trouble. For Rahu, fewer screens and one doctor.
 ?? A client asks, "Will I be ill in Saturn's period?" What do you say? :: "Nobody can know that from a chart. In Saturn's years, fixed hours, stretching and regular check-ups help most."
+!together The support of the running periods is much bigger :: Use these years to build a habit that stays. ^ Modern practice
+!together The pressure of the running periods is much bigger :: Give one habit for the main period, and do every check-up that is due. ^ Modern practice
+!together Support and pressure of the periods are close :: Say the support first, and then give one habit for the hard planet. ^ Modern practice
+!together The main period is hard, and the sub-period is good :: Relief comes in these months, and the habit of the main period continues. ^ Modern practice
+!together The main period is good, and the sub-period is hard :: A short time asks for more rest. ^ Modern practice
+!together The period planet points to an area, and the birth chart also shows it :: Ask the question about this area now. ^ Modern practice
+!together The period planet points to an area that is quiet at birth :: Give only the general habit of the planet. ^ Modern practice
+!mistake You say, "You will fall ill in this period." :: Say which habit will help most in these years.
+!mistake You read Rahu or Ketu alone. :: Read the lord of the sign in which it stands.
+!mistake You vote no for the lord of house 1 because it also rules house 6 or 8. :: It only needs not to be Weak.
+!point The main period is the heaviest, and the sub-period comes second.
+!point A period can wake up only what is already in the birth chart.
+!point Turn every period into one habit.

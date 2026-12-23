@@ -70,6 +70,46 @@ Iske kai chhote parts hain. Yeh hisaab aapki app karti hai. Aap har part ka matl
 **Rohan ke chart mein Shukra.** Rohan ka birth Friday ko hua, isliye din ke lord ke liye Shukra ko 45 milte hain. Birth shaam ko hua, isliye din wala mark sirf 24.0 hai. Chandra ghat raha tha aur Surya ke paas tha, isliye Chandra ke phase se 17.4 milte hain. Last part 9.0 deta hai. Total 95.3 virupas hai.
 %data kala_rohan
 "Four lords" column mein saal, month, din aur ghante ke lords jude hain. Rohan ke liye yeh Mangal, Guru, Shukra aur Mangal hain.
+// conditions start
+===
+## Agar yeh dikhe, to iska matlab yeh hai
+Har line mein ek condition aur uska matlab hai. Points batate hain ki uska asar kitna bada hai. Uske baad special combinations ki list aur ek case ki weighing hai.
+%list l2-06-a | Har kind ki strength kya deti hai
+!if Planet ke paas position ki poori strength hai. :: Uske topics se paisa, aaram aur achha naam aata hai. ~n Chandra ko chhod kar har planet ke liye position sabse important strength hai. ^ Saravali 5.28-30; Phaladeepika 4.21 =+3
+!if Chandra ke paas fortnight ki poori strength hai. :: Mind steady hai aur baaki sab planets ko support deta hai. ~n Chandra ke liye yeh uske sign se zyada count hota hai. ^ Phaladeepika 4.21, 4.11 =+3
+!if Chandra bright half ke day 11 aur dark half ke day 5 ke beech hai. :: Woh bahut strong hai. ~n Pehle ten days mein woh medium hai. New Moon ke paas weak hai. ^ Saravali 5.16-17 =+2
+!if Birth par Chandra full aur bright hai. :: Baaki kundli jitna batati hai, insaan usse upar jaa sakta hai. ~n Yeh Chandra ke har yoga ka support hai. ^ Saravali 5.16-17 =+3
+!if Surya ya Mangal house 10 mein hai. :: Uske paas direction ki poori strength hai. Kaam himmat aur respect deta hai. ~n Planet debilitated ya combust nahi hona chahiye. ^ Phaladeepika 4.2; Saravali 5.36-38 =+2
+!if Chandra ya Shukra house 4 mein hai. :: Uske paas direction ki poori strength hai. Ghar peace deta hai. ~n House 4 mein malefics check kijiye. ^ Phaladeepika 4.2; Brihat Jataka 2.19 =+2
+!if Budh ya Guru house 1 mein hai. :: Uske paas direction ki poori strength hai. Insaan achha sochta hai aur achhi advice deta hai. ~n Yeh bachpan se dikhta hai. ^ Phaladeepika 4.2; Brihat Jataka 2.19 =+2
+!if Shani house 7 mein hai. :: Uske paas direction ki poori strength hai. Insaan agreements ko serious leta hai. ~n Strength aur aaram ek cheez nahi hain. Shaadi ko time aur maturity chahiye. ^ Phaladeepika 4.2; Brihat Jataka 2.19 =+2
+!if Planet ke paas direction ki strength hai. :: Us planet ki direction se paisa, clothes aur pehchaan aati hai. ~n Planet combust ya debilitated ho to yeh kaam nahi karta. ^ Saravali 5.36-38 =+1
+!if Surya ke paas direction ki strength hai. :: Paisa aur achha naam failta hai. ~n Gains us sign ki direction se aate hain jisme Surya hai. ^ Sarvartha Chintamani 13.52 =+1
+!if Surya ke paas time ki strength hai. :: Farming, zameen aur paisa gains dete hain, aur state respect deta hai. ~n Weak Surya ho to yeh kaam zyada care se plan kijiye. ^ Sarvartha Chintamani 13.53 =+1
+!if Planet birth ki hora ka lord hai. :: Uski dasha khushi, paisa aur naam sabse zyada badhati hai. ~n Day lord iska aadha deta hai, month lord uska aadha, aur year lord phir uska aadha. ^ Saravali 5.42; Phaladeepika 4.1 =+2
+!if Birth din mein hai, aur Surya, Guru ya Shani achhi jagah par hai. :: Is planet ke paas time ki strength hai. ~n Raat mein yeh Chandra, Mangal aur Shukra ke paas hoti hai. Budh ke paas hamesha hoti hai. ^ Phaladeepika 4.1 =+1
+!if Birth month ke bright half mein hai. :: Benefics ke paas zyada strength hai. ~n Dark half mein malefics ke paas zyada strength hoti hai, aur woh insaan ke liye achha kaam kar sakte hain. ^ Phaladeepika 4.1 =~1
+%list l2-06-b | Special combinations
+!combo Planet angle mein hai, apne navamsha mein hai aur direction se strong hai. :: Woh apne topics se respect laata hai. ~n Yahan strength ke three sources agree karte hain. ^ Phaladeepika 4.3; Saravali 5.31-33 =+4
+!combo Planet exalted hai, lekin Surya uski light ko chhupa deta hai. :: Woh weak ho jaata hai. ~n Uski light uske sign se zyada count hoti hai. ^ Phaladeepika 4.4 =-3
+!combo Planet debilitated hai, lekin bright ya retrograde hai. :: Apne sign ke baad bhi woh strong hai. ~n Uski motion check kiye bina use weak mat kahiye. ^ Phaladeepika 4.4 =+3
+!combo Planet ke paas sab strengths hain, aur woh saaf chamakta hai. :: Insaan ne jitna maanga, woh usse zyada de sakta hai. ~n Yeh rare hai. {c7} ke score se test kijiye. ^ Saravali 5.44 =+5
+### Ek case: step by step weighing
+Ek kundli mein is table ki lines milti hain. Support jodiye, pressure jodiye aur dono totals ko compare kijiye.
+%reading list=l2-06-a,l2-06-b rows=6,14,16
+**Aap yeh kahiye:** Aapka ghar aapko peace deta hai. Aapka ek talent chhupa rehta hai, kyunki Surya use dhak leta hai.
+!together Support bahut zyada hai, aur pressure kam hai. :: Planet ke paas achhi jagah, direction aur time hai. Woh apne dam par kaam kar sakta hai. ^ Modern practice
+!together Pressure bahut zyada hai, aur support kam hai. :: Planet ke paas energy bahut kam hai. Insaan ko uski skill practise karni hogi. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain. :: Ek strength achhi hai aur doosri missing hai. Bataiye ki insaan ke paas kaun si strength hai. ^ Modern practice
+!together Position ki strength high hai, aur time ki strength low hai. :: Talent hai, aur moment slow hai. Planet ki dasha use kijiye. Birth ne jo time nahi diya, woh dasha deti hai. ^ Phaladeepika 4.21
+!together Time ki strength high hai, aur position ki strength low hai. :: Insaan ko chances milte hain, lekin skill chahiye. Pehle skill sikhaiye. ^ Phaladeepika 4.21; Saravali 5.42
+!mistake Aap apna total app se compare karte hain aur chhote difference ko fault maan lete hain. :: Part B mein apps ke beech kuch virupas ka difference hota hai. Isse reading nahi badalti.
+!mistake Aap Mangal ko house 4 mein direction ki full strength dete hain. :: Mangal house 10 mein sabse strong hai. House 4 uski sabse weak jagah hai.
+!mistake Aap pehle three parts ko final strength maan lete hain. :: Baaki three parts bhi jodiye. Woh agle chapter mein aate hain.
+!point Position, direction aur time six strengths mein se pehli three hain.
+!point Guru aur Budh house 1 mein strong hain, Surya aur Mangal 10 mein, Shani 7 mein, aur Chandra aur Shukra 4 mein.
+!point Dopahar ka birth aur full Moon alag alag planets ko help karte hain.
+// conditions end
 ## Quick guide
 | Part | Pehle kya dekhna hai |
 | Position | Kya planet apne ya exalted sign mein hai, aur house 1, 4, 7 ya 10 mein hai? |

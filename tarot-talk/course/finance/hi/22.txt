@@ -46,6 +46,36 @@ Teen limits dijiye. Client utna hi paisa lagaye jiske jaane se dard na ho. Iske 
 Yeh signs baatcheet mein dekhiye, kundli mein nahi: insaan loss chhupata hai, paisa wapas jeetne ke liye loan leta hai, na khelne par bechain rehta hai, ya family se jhooth bolta hai. Yeh health ka maamla hai. Pyaar se baat kijiye, counsellor ki salah dijiye, aur Tele-MANAS ka number 14416 dijiye.
 !caution Bada loss hone ke baad client kahe ki life ka koi matlab nahi hai, to reading rok dijiye aur turant help lijiye. 14416 ya 112 par call kijiye, aur use akela mat chhodiye.
 ===
+## In lines ka matlab
+%list shares-a
+!if {Moon@5} Chandra house 5 mein hai :: Insaan ka mann speculation ki taraf jaata hai. ^ How to Judge a Horoscope, volume 1, B. V. Raman, page 219 =~2
+!if {L10@5} House 10 ka lord house 5 mein hai :: Insaan broker ke kaam mein ya investors ke saath achha kar sakta hai. ~~ {malefic>L10} ^ Astrology of Professions A. K. Gour, page 16 =+3
+!if Planet house 2, 5, 6 aur 11 se juda hai, aur house 8 aur 12 se nahi :: Risk se gain aa sakta hai. ^ Astro-secrets aur KP, part 1, M. P. Shanmugam =+3
+!if Planet house 8 aur 12 se juda hai :: Risk se loss aata hai. ^ Krishnamurti Reader 3 =-3
+!if {L5+L8 or L5>L8 or L8>L5 or L5<>L8} House 5 ka lord house 8 ke lord se juda hai :: Achanak loss ho sakta hai, isliye loan ka paisa risk mein mat lagaiye. ^ Modern practice =-3
+!if {L5+L6 or L5>L6 or L6>L5 or L5<>L6} House 5 ka lord house 6 ke lord se juda hai :: Risk loan mein badal sakta hai. ^ Modern practice =-3
+!if {L5+L12 or L5>L12 or L12>L5 or L5<>L12} House 5 ka lord house 12 ke lord se juda hai :: Ummeed mein paisa nikal jaata hai. ^ Modern practice =-3
+!if Achha Budh house 5 ya 7 se guzarta hai :: Padhai aur trade ke liye dimaag tez rehta hai. ^ Gochar Vichar Future Point, pages 18 se 19 =+1
+!if Mushkil Budh house 7 se guzarta hai :: Words ya numbers ki galti se loss hota hai, isliye rukiye. ^ Gochar Vichar Future Point, page 19 =-1
+## Special combinations
+%list shares-combos
+!combo {Mercury@5 & Jupiter>5} Budh house 5 mein hai, aur us par Guru ki nazar hai :: Achhi samajh se gain ko support milta hai. ^ How to Judge a Horoscope, volume 1, B. V. Raman, page 220 =+3
+!combo {Sun@5 & Sun+malefic or Sun@5 & malefic>Sun} House 5 mein afflicted Surya hai :: Speculation se loss hota hai. ^ How to Judge a Horoscope, volume 1, B. V. Raman, page 219 =-3
+!combo {L11@5 & L11+malefic or L11@5 & malefic>L11} House 11 ka lord house 5 mein hai, aur us par malefics ka dabaav hai :: Insaan bina soche risk leta hai. ^ How to Judge a Horoscope, volume 2, B. V. Raman, page 370 =-4
+!combo {Mercury@12 & Mercury+malefic or Mercury@12 & malefic>Mercury} Budh house 12 mein hai, aur us par malefics ka dabaav hai :: Jaldbaazi ke share deals mein paisa jaata hai. ^ How to Judge a Horoscope, volume 2, B. V. Raman, page 423 =-3
+!combo {Mercury@10 & Jupiter@10 or Mercury@10 & Jupiter>10 or Mercury@10 & Jupiter+L10 or Mercury@10 & Jupiter>L10 or Mercury@10 & L10>Jupiter or Mercury>10 & Jupiter@10 or Mercury>10 & Jupiter>10 or Mercury>10 & Jupiter+L10 or Mercury>10 & Jupiter>L10 or Mercury>10 & L10>Jupiter or Mercury+L10 & Jupiter@10 or Mercury+L10 & Jupiter>10 or Mercury+L10 & Jupiter+L10 or Mercury+L10 & Jupiter>L10 or Mercury+L10 & L10>Jupiter or Mercury>L10 & Jupiter@10 or Mercury>L10 & Jupiter>10 or Mercury>L10 & Jupiter+L10 or Mercury>L10 & Jupiter>L10 or Mercury>L10 & L10>Jupiter or L10>Mercury & Jupiter@10 or L10>Mercury & Jupiter>10 or L10>Mercury & Jupiter+L10 or L10>Mercury & Jupiter>L10 or L10>Mercury & L10>Jupiter} Budh aur Guru house 10 se jude hain :: Finance, accounts ya bank ka kaam insaan ko suit karta hai. ^ Astro-secrets aur KP, part 1, M. P. Shanmugam =+3
+!combo {L5=weak & L5+Rahu or L5=weak & Rahu>L5} House 5 ka lord Weak hai, aur Rahu saath hai ya nazar daalta hai :: Faisla numbers se nahi, excitement se hota hai. ^ Modern practice =-4
+!combo {Saturn=strong & Saturn@5 or Saturn=strong & Saturn>5 or Saturn=strong & Saturn+L5 or Saturn=strong & Saturn>L5 or Saturn=strong & L5>Saturn} Shani house 5 se juda hai aur Strong hai :: Roz ki trading se lamba aur simple investment zyada suit karta hai. ^ Modern practice =+3
+!combo {Mars=weak & Mars@5 or Mars=weak & Mars>5 or Mars=weak & Mars+L5 or Mars=weak & Mars>L5 or Mars=weak & L5>Mars} Mangal Weak hai aur house 5 se juda hai :: Jaldbaazi se loss bada ho jaata hai. ^ Modern practice =-3
+## In lines ko kaise tolein
+- Is topic mein mana karne ke liye ek mushkil line kaafi hai. Achhi line ka matlab bas itna hai ki insaan licensed adviser ke saath is topic ko seekh sakta hai.
+- Achhi line dekhkar kabhi kisi share, coin, number ya betting ke din ka naam mat bataiye.
+- Is topic ki Krishnamurti method wali lines {p27} mein hain.
+### Ek kundli par karke dekhte hain
+%kundli s=250 chart=farida hl=5g,11y || **Farida.** // Guru house 5 ka lord hai, aur house 11 mein Shani ke saath hai. // Budh house 8 ka lord hai, aur Mangal house 6 ka lord hai. // Dekhiye ki dono Guru se kaise jude hain.
+%reading chart=farida ch=22
+!example "Farida ji, aapki kundli mein daily trading ke liye haan nahi hai. Dheere chalne wala simple investment aapko zyada suit karta hai. Kaun sa sahi hai, yeh SEBI registered adviser se poochhiye, aur loan ke paise se kabhi mat kijiye."
+===
 ## Practice: Vikram
 %kundli s=290 chart=vikram hl=5g,2y || Lagna Leo hai, aur house 5 Sagittarius hai. // Wahan Shukra hai. // Uska lord **Guru** house 8 ka bhi lord hai. Woh Weak hai aur Shani ke saath house 2 mein hai. // Vikram poochhte hain, "Kya lottery jeetkar main loan chuka sakta hoon?"
 ?? Risk ke baare mein kundli mein kya dikhta hai? :: House 5 ka lord house 8 ka bhi lord hai aur Weak hai. Isliye risk ki side ko support nahi hai.
@@ -53,8 +83,20 @@ Yeh signs baatcheet mein dekhiye, kundli mein nahi: insaan loss chhupata hai, pa
 ?? Shukra house 5 mein hai. Kya yeh achha sign nahi hai? :: Isse creative talent aur khushi dikhti hai. Printing shop mein design ke kaam mein help mil sakti hai. Isse bet income nahi ban jaati.
 ?? Client ka Budh house 5 mein hai, aur Guru ki nazar us par hai. Kya aap trading ki salah denge? :: Nahi. Aap keh sakte hain ki samajh achhi hai, aur har investment registered adviser se poochhkar karein.
 ?? Client kehta hai, "Mere house 5 mein Rahu hai, isliye main trading ke liye bana hoon." Aap kya kahenge? :: Kahiye ki wahan Rahu jaldi ke paise ki taraf strong kheenchav dikhata hai. Kheenchav skill nahi hota, aur SEBI ki study mein zyadatar traders ka loss hua. Registered adviser aur ek chhoti fixed limit ki salah dijiye.
-## Quick guide: Chapter 22
-- "Kaun sa share" ko "kya abhi risk mujhe suit karta hai" mein badaliye.
-- House 5 ke saath 8 ya 12 ho to loss dikhta hai, aur 6 aur 11 ho to gain.
-- Share, coin, number ya khareedne ka din kabhi mat bataiye.
-- Chhupa loss aur jhooth health problem ke signs hain, isliye 14416 dijiye.
+===
+## Is topic ki remedies
+Yeh lines is course ke fixed set ka hissa hain. Inhi mein se chuniye, aur client ko reason bhi bataiye.
+!rem quick-money | Quick paisa client ko kheenchta hai. Rahu house 5 se juda hai, ya house 5 ka lord house 6, 8 ya 12 ke lord se juda hai :: Har risky step se pehle saat din rukiye, aur uske liye kabhi loan mat lijiye. In dinon mein ek aise samajhdaar insaan se poochhiye jise is decision se koi kamaai nahi hoti. Client chahe to Thursday ko Vishnu ya apne teacher ki prayer bhi padh sakte hain. ~w Ek hafte mein tip ka kheenchaav kam ho jaata hai. Doosra insaan woh dikha deta hai jo excitement chhupa leti hai. ~d Yeh har risky step se pehle kijiye. ~! Client khud ko rok na paayein, to Tele-MANAS ke number 14416 ke baare mein bataiye. ^ Krishnamurti Reader 3; Common tradition; Modern practice
+!together Budh house 5 mein hai, aur us par Guru ki nazar hai. House 5 ka lord house 8 ke lord se juda hai :: Samajh achhi hai, phir bhi achanak loss ho sakta hai. Is topic mein mushkil line faisla karti hai, isliye risk ko na boliye. ^ How to Judge a Horoscope, volume 1, B. V. Raman, page 220; Modern practice
+!together House 5 ka lord Weak hai, aur Rahu saath hai ya nazar daalta hai. Budh aur Guru house 10 se jude hain :: Finance, accounts ya bank ka kaam suit karta hai, par apni trading suit nahi karti. ^ Modern practice; Astro-secrets aur KP, part 1, M. P. Shanmugam
+!together Shani house 5 se juda hai aur Strong hai. Planet house 8 aur 12 se juda hai :: Trading se zyada lamba aur simple investment suit karta hai. Mushkil planet ke period mein risk mat lijiye. ^ Modern practice; Krishnamurti Reader 3
+!together Support pressure se kam se kam double hai :: Boliye ki insaan registered adviser ke saath yeh subject seekh sakta hai. Pressure ko chhoti warning ki tarah boliye. ^ Modern practice
+!together Pressure support se kam se kam double hai :: Boliye ki abhi risk insaan ko suit nahi karta. Phir jo support bacha hai, use bhi bataiye. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain :: Dono sach hain. Badi side pehle boliye, aur faisla mushkil side se kijiye. ^ Modern practice
+!mistake Share, coin ya din ka naam bata dete hain. :: Client ko SEBI registered adviser ke paas bhejiye.
+!mistake House 5 ke Rahu ko "trader ki kundli" bol dete hain. :: Boliye ki numbers ki jagah jaldbaazi faisla kar sakti hai.
+!mistake Is topic mein bhi achhi aur mushkil lines ko barabar tolte hain. :: Na bolne ke liye ek mushkil line kaafi hai.
+!point "Kaun sa share" ko "kya abhi risk mujhe suit karta hai" mein badaliye.
+!point House 5 ke saath 8 ya 12 ho to loss dikhta hai, aur 6 aur 11 ho to gain.
+!point Share, coin, number ya khareedne ka din kabhi mat bataiye.
+!point Chhupa loss aur jhooth health problem ke signs hain, isliye 14416 dijiye.

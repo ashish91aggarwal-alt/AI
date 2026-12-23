@@ -55,6 +55,46 @@ House ke liye total use kijiye, aur planet ke liye uska apna dot chart. Pisces m
 Rohan ke house 7 mein sirf 21 dots hain, lekin wahan Guru apne sign mein baitha hai. Planet achhe partner ka promise deta hai. Kam dots batate hain ki shaadi ko har hafte time aur care chahiye, kyunki bahar se help kam hai.
 !caution Kam dots ki wajah se kisi house ko kabhi "dead" mat kahiye. Number support dikhata hai, luck nahi.
 ===
+// conditions start
+===
+## Agar yeh dikhe, to iska matlab yeh hai
+Har line mein ek condition aur uska matlab hai. Points batate hain ki uska asar kitna bada hai. Uske baad special combinations ki list aur ek case ki weighing hai.
+%list l2-20-a | Sign ka total
+!if House ka total 30 se zyada hai. :: House khushi, paisa aur achha naam laata hai. ~n House ka lord bhi agree karna chahiye. ^ Jataka Parijata 10.53; Brihat Parashara Hora Shastra 72.6 =+2
+!if House ka total 25 se 30 hai. :: House normal level par kaam karta hai. ~n Achha lord use upar uthata hai. ^ Jataka Parijata 10.53; Hora Sara 17.76 =~1
+!if House ka total 25 se kam hai. :: House khud se kam deta hai. ~n Jab Chandra is sign mein ho, bada kaam shuru mat kijiye. ^ Jataka Parijata 10.53; Brihat Parashara Hora Shastra 72.3-5 =-2
+!if House ka total 40 se zyada hai. :: Paisa, property, bachche aur achha naam badhte hain. ~n Yeh rare hai. ^ Brihat Parashara Hora Shastra 72.29 =+3
+!if House 6 ka total bahut high hai. :: Insaan ke opponents bahut hain, aur jeetne ki strength bhi hai. ~n House 6, 8 aur 12 mein zyada hamesha behtar nahi hota. ^ Hora Sara 17.79-80 =~2
+!if House 12 ka total bahut high hai. :: Kharche zyada hain. ~n Chinta karne se pehle house 11 se compare kijiye. ^ Hora Sara 17.79-80 =-1
+%list l2-20-b | Special combinations
+!combo House 11 mein house 10 se zyada hai, house 12 mein house 11 se kam hai, aur house 1 mein house 12 se zyada hai. :: Insaan khush, wealthy aur strong hai. ~n Three ki three conditions chahiye. ^ Jataka Parijata 10.56; Brihat Parashara Hora Shastra 72.7-8 =+5
+!combo House 1, 4 aur 11 mein har ek ka total 30 se zyada hai. :: Bachpan ke baad rank aur aaram badhta hai. ~n Yeh rise ka saaf signal hai. ^ Jataka Parijata 10.63 =+4
+!combo House 4 aur 9 mein 25 se 30 hai. :: Lagbhag 28 ki age se bada aaram aa sakta hai. ~n Lords strong hone chahiye. ^ Jataka Parijata 10.64 =+4
+!combo House 1 aur 4 ke lords signs exchange karte hain, aur dono signs ke totals high hain. :: Insaan logon ko lead karta hai. ~n Exchange aur totals dono chahiye. ^ Jataka Parijata 10.62 =+4
+!combo Insaan ki age house 1 ke total ke barabar ho jaati hai. :: Vehicles, paisa, bachche aur padhai aa sakte hain. ~n Kundli mein pehle se achha yoga hona chahiye. ^ Jataka Parijata 10.60 =+2
+!combo High total wale sign se ek saath kai slow planets guzarte hain. :: House zor se aage badhta hai. ~n 25 se kam ho to wahi bheed pressure laati hai. ^ Phaladeepika 23.15, 24.39 =+3
+%list l2-20-c | Direction aur life ka stage
+!if Ek direction ka total sabse high hai. :: Kaam aur paisa wahan aasaani se aate hain. ~n Is group mein benefic ise confirm karta hai. ^ Jataka Parijata 10.67; Hora Sara 17.94-95 =+1
+!if Four houses ke ek group ka total sabse high hai. :: Life ka woh hissa sabse khushi wala hai. ~n Benefics hisse ko uthate hain. Malefics use kaam ka time banate hain. ^ Hora Sara 17.84-85; Brihat Parashara Hora Shastra 72.9-10 =+1
+!if Dasha lord sabse rich group mein baitha hai. :: Uska period achha hai. ~n Sabse poor group mein use support chahiye. ^ Hora Sara 17.84-85 =+2
+### Ek case: step by step weighing
+Ek kundli mein is table ki lines milti hain. Support jodiye, pressure jodiye aur dono totals ko compare kijiye.
+%reading list=l2-20-a,l2-20-b,l2-20-c rows=1,6,13
+**Aap yeh kahiye:** Yeh house aapke sabse achhe houses mein se ek hai. Kharche bhi zyada hain, isliye har month dono figures compare kijiye.
+!together Support bahut zyada hai, aur pressure kam hai. :: Yeh house chart ke sabse achhe houses mein hai. Yahan lead lijiye. ^ Modern practice
+!together Pressure bahut zyada hai, aur support kam hai. :: House ko help chahiye. Dheere chaliye aur salah lijiye. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain. :: House tab kaam karta hai jab insaan regular rahe. Ise kharche ke house se compare kijiye. ^ Modern practice
+!together Strong planet low total wale sign mein hai. :: Insaan capable hai, aur aas paas ka mahaul help nahi karta. Phir bhi kaam ho sakta hai, lekin result kam hota hai. ^ Jataka Parijata 10.54
+!together Weak ya kada planet high total wale sign mein hai. :: Woh apni position se zyada achha deta hai. Total use ek step upar uthata hai. ^ Jataka Parijata 10.55
+!together Total achha hai, aur Chandra se gina transit kada hai. :: Important event kar sakte hain. Achhi date ke liye total kaafi hai. ^ Brihat Parashara Hora Shastra 72.30-31
+!together Total low hai, aur Chandra se transit achha hai. :: Khushi chhoti hai. Sabse achhe din kaise milte hain, yeh {c21} dikhata hai. ^ Brihat Parashara Hora Shastra 72.30-31; Phaladeepika 23.16
+!mistake Aap kam dots wale house ko dead keh dete hain. :: Kahiye ki is house ko plan aur help chahiye.
+!mistake Aap three ya four dots ke difference ko matlab dete hain. :: Life ke stages mein sirf 15 ya zyada dots ke saaf difference ki baat kijiye.
+!mistake Aap house dekhte hain aur planet ko bhool jaate hain. :: House ke liye total lijiye, aur transit ke liye planet ka apna chart.
+!point Twelve signs milkar hamesha 337 dots banate hain.
+!point Average 28 hai. 30 dots se support achha hai, aur 25 se kam par house ko care chahiye.
+!point House 11 ko house 12 se compare kijiye, kyunki gain aur kharcha saath chalte hain.
+// conditions end
 ## Practice: Meera
 %data sav_meera
 Aage padhne se pehle in questions ke answer dijiye. Kaun sa house sabse strong hai? Kya house 11 house 12 se upar hai? Shaadi mein kis house ko care chahiye?

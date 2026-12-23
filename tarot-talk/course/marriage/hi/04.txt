@@ -51,7 +51,111 @@ Is khaali card ko print ya copy karein. Notebook ki har kundli ke liye ek card b
 ?? Shukra aur Guru ka mark kya hai? :: Dono strong hain, isliye dono lines support karti hain.
 ?? Chandra se house 7 ka mark kya hai? :: Chandra Leo mein hai, isliye house Aquarius hai. Wahan Surya hai. Badhta hua Chandra aur is house ka lord Shani dono dekhte hain. Shani yahan lord hai, isliye use hard nahi ginte. Yeh line support karti hai.
 
+====
+## Condition se uske matlab tak
+!remember In lists mein **D9** Navamsha ka short name hai. "D9 mein house 7 ka lord" woh planet hai jo Navamsha ke rising sign se ginne par house 7 ka lord banta hai.
+%list card | Saat lines, conditions ki tarah
+!if {benefic@7 or benefic>7} :: Line 1 ko support hai. ~~ {malefic@7} ^ Phaladeepika 10.1 =+2
+!if {malefic@7 or malefic>7} :: Line 1 par dhyan chahiye. ~~ {benefic>7} ~x {L7@7 or L7>7} ^ Phaladeepika 10.4 =-2
+!if {L7@7 or L7>7} :: Line 1 khud ko bachati hai, kyunki lord apne house ko dekhta hai. ^ Phaladeepika 10.1 =+3
+!if {L7=strong} :: Line 2 ko support hai, aur yeh card ka sabse heavy support hai. ^ Brihat Parashara Hora Shastra 18.1 =+3
+!if {L7=weak} :: Line 2 par dhyan chahiye, aur yeh card ka sabse heavy pressure hai. ~~ {Jupiter>L7} ^ Brihat Parashara Hora Shastra 18.2 =-3
+!if {Venus=strong} :: Line 3 ko support hai, isliye pyaar aasaani se aata hai. ^ Phaladeepika 10.1 =+1
+!if {Venus=weak} :: Line 3 par dhyan chahiye, isliye pyaar dikhane ki practice karni hogi. ~~ {Jupiter>Venus} ^ Phaladeepika 10.4 =-1
+!if {Jupiter=strong} :: Line 4 ko support hai, isliye trust maujood hai. ^ Prasna Marga 20.28 =+1
+!if {Jupiter=weak} :: Line 4 par dhyan chahiye, isliye achhi salah ki kami hai. ^ Modern practice =-1
+!if {benefic@Moon7} :: Line 5 ko support hai, isliye dil ko ghar jaisa lagta hai. ~~ {malefic@Moon7} ^ Brihat Jataka 23.1 =+2
+!if {malefic@Moon7} :: Line 5 par dhyan chahiye, isliye dil pressure expect karta hai. ~~ {benefic@Moon7} ^ Brihat Jataka 23.1 =-2
+!if {D9:L7=strong or D9:birthL7=strong} House 7 ke do lords mein se ek Navamsha mein strong hai :: Line 6 ko support hai, isliye private life strong hai. ^ Modern practice =+3
+!if {L7=vargottama} :: Line 6 ko support hai, kyunki lord ka sign same rehta hai. ^ Prasna Marga 20.27 =+2
+!if {D9:L7=debilitated & D9:birthL7=debilitated} House 7 ke dono lords Navamsha mein debilitated hain :: Line 6 par dhyan chahiye, isliye private life par kaam karna hoga. ^ Modern practice =-3
+!if Upapada se house 2 mein benefic hai :: Line 7 ko support hai, isliye rishta tikta hai. ^ Brihat Parashara Hora Shastra 30.7 =+2
+!if Upapada se house 2 mein sirf malefics hain :: Line 7 par dhyan chahiye, isliye rishte ko baar baar repair karna hoga. ~~ koi benefic use dekhta hai ^ Brihat Parashara Hora Shastra 30.8 =-2
+%list card-combos | Do lines ke special combinations
+!combo {L7=strong & Venus=strong} :: Lines 2 aur 3 agree karti hain, isliye rishta aur pyaar dono achhe hain. ^ Brihat Parashara Hora Shastra 18.1 =+5
+!combo {L7=weak & D9:L7=strong or L7=weak & D9:birthL7=strong} House 7 ka lord birth chart mein weak hai, aur do lords mein se ek Navamsha mein strong hai :: Bahar mushkil hai, aur andar strong hai. Shuruaat slow hai, aur rishta badh sakta hai. ^ Prasna Marga 20.27 =~4
+!combo {L7=strong & D9:L7=debilitated & D9:birthL7=debilitated} House 7 ka lord birth chart mein strong hai, aur dono lords Navamsha mein debilitated hain :: Shaadi aasaani se ho jaati hai, aur private life ko dhyan chahiye. ^ Prasna Marga 20.39 =~4
+!combo {L7=weak & Venus=weak} :: Lines 2 aur 3 dono par dhyan chahiye, isliye pehle patience aata hai. ~~ {Jupiter>L7 or Jupiter>7} ^ Brihat Parashara Hora Shastra 18.2 =-5
+!combo {malefic@7 & L7=strong} :: House 7 par pressure hai, lekin uska lord use sambhal sakta hai. ^ Brihat Parashara Hora Shastra 18.1 =+3
+!combo {benefic@7 & L7=weak} :: Partner achha hai, aur situation mushkil hai. ^ Brihat Parashara Hora Shastra 18.2 =~3
+====
+## Jab signals agree na karein, to kaise weigh karein
+Asli kundli mein dono taraf signals hote hain. Har baar yahi paanch steps use karein.
+%steps Jo present hai, uski list banayein :: Sirf woh conditions likhein jo kundli mein dikhti hain. || Combination use karein :: Special combination present ho, to uske alag alag hisse dobara nahi gine jaate. || Points theek karein :: Strong planet 1 point zyada support deta hai, ya 1 point kam pressure. Weak planet iska ulta karta hai. "Zyada asar" aur "Kam asar" wali lines bhi aise hi kaam karti hain. Badlaav kabhi 1 se zyada nahi hota. || Har side jodein :: Support jodein, aur pressure jodein. Ek hi planet dono de, to sirf farak bachta hai. || Answer bolein :: Ek side doosri se double ya zyada ho, to wahi answer hai. Chhoti side aapke sentence ka "lekin" hai. Warna dono sach hain, aur dasha batati hai ki kaun kab feel hoga.
+!rule Brihat Jataka 8.23 :: Ek hi planet do ulte results de, to dono kat jaate hain, aur sirf zyada strong hissa bachta hai. Do alag planets ek doosre ko nahi kaatte. Har planet apna result apni dasha mein deta hai.
+!remember Points batate hain ki **kya** bolna hai. Teen votes batate hain ki aap **kitne sure** hain. Total 3 points se kam ho, to bolein ki is question par kundli bahut kam dikhati hai.
+### Card ke liye
+- Points aapke apne notes ke liye hain. Client sentences sunta hai, number kabhi nahi.
+## Points ke saath card
+**Rohan ki kundli.** Jo lines present hain, woh yahan apne points ke saath hain.
+%reading chart=rohan list=card,card-combos
+**Asha ki kundli.** Jo lines present hain, woh yahan apne points ke saath hain.
+%reading chart=asha list=card,card-combos
 ===
+## Poore card ki ek remedy
+!rem card-strong | Client ko card ki sirf weak lines dikhti hain :: Card ki sabse strong line ek paper par likhein, aur use har subah padhein. ~w Dara hua insaan apna support bhool jaata hai. ~d Yeh 21 din tak karein. ^ Modern practice
+@client nikhil | Nikhil, 37, Indore ke engineer | Meri kundli mein house 7 khaali hai. Kya iska matlab hai ki koi nahi aayega?
+%step ask
+Nikhil kaam ki wajah se baar baar sheher badalte rahe, aur das saal se single hain. Ek friend ne unki kundli dekhkar kaha, "Tumhara shaadi ka house khaali hai." Us shaam se unhe theek se neend nahi aayi. Woh do cheezein aur poochhte hain. Unhe jaanna hai ki partner kahan mil sakta hai, aur aane wala time achha hai ya nahi.
+!tip Pehle dar ka answer dein. Khaali house normal hai. Nau planets barah houses nahi bhar sakte.
+%step make
+%make chart=nikhil
+%step read
+%data card_nikhil
+| Kahan dekhein | Kya dikhta hai | Kya matlab hai |
+| House 7 | Yeh Pisces hai, aur koi planet yahan nahi baithta ya ise nahi dekhta. | House apne lord ke through kaam karta hai. |
+| House 7 ka lord | Guru house 9 mein Taurus mein hai. Woh middle hai. | Rasta teacher, course, journey ya temple se khulta hai. |
+| Shukra | Shukra house 5 mein strong hai. | Woh pyaar kar sakte hain aur use dikha sakte hain. |
+| Chandra | Woh house 11 mein apne sign mein strong hai. | Friends unki help karte hain, aur unhe poochhna chahiye. |
+%step dasha
+%dashas chart=nikhil
+Shukra shaadi ka natural ruler hai, aur is kundli mein Guru house 7 ka lord hai. Dono 4 January 2029 tak saath chalte hain. Unke question ke liye yeh helpful time hai.
+%step gochar
+%gochar chart=nikhil
+Rising sign se Shani 3 June 2027 tak house 7 mein hai. Meetings dheere hoti hain, aur serious log aate hain. 26 November 2027 se 28 February 2028 tak Guru unke rising sign Virgo mein hai aur house 7 ko dekhta hai. Yeh sabse achha time hai.
+%step weigh
+%reading chart=nikhil list=card,card-combos
+Card ki do lines support karti hain, chaar mixed hain aur ek par dhyan dena hai. Kundli shaant hai, aur woh mana nahi karti.
+%step answer
+!ask High | House 7 khaali hai. Kya iska matlab hai ki koi nahi aayega? :: Nahi. Khaali house sirf yeh kehta hai ki uska lord padhein. Aapka lord Guru house 9 mein hai, jo achhi jagah hai.
+!ask Medium | Main kisi se kahan mil sakta hoon? :: Padhai, travel aur faith ki jagah dekhiye, aur apne friends se kahiye. Friends ke house mein aapka Chandra strong hai.
+!ask Medium | Kya aane wala time achha hai? :: Haan, dasha January 2029 tak support karti hai. 2027 ke pehle hisse mein logon se aaraam se miliye. Sabse achhe months November 2027 ke end se February 2028 ke end tak hain.
+%step remedy
+%pick search-place :: House 9 ka Guru rasta dikhata hai, isliye woh ek course ya ek travel group join karte hain. || pray-jupiter :: Guru house 7 ka lord hai aur helper planet hai. Woh prayer karte hain, isliye Thursday ko apne teacher ko thank you keh sakte hain.
+%step close
+!example "Nikhil, aapka house band nahi hai. Woh learning aur friends ke through kaam karta hai. Is month ek class join kijiye, aur do friends ko apni wish bataiye. June mein phir baat karte hain, jab Shani apna sign badlega."
+
+@client sahil | Sahil, 31, Nashik ke shop owner | Ek astrologer ne kaha ki mera Shukra debilitated hai aur main patni ke saath kabhi khush nahi rahunga. Kya yeh sach hai?
+%step ask
+Sahil ko ek mehngi ring khareedne ke liye kaha gaya. Unke parents ne ek family dekhi hai, aur woh haan bolne se darte hain. Woh poochhte hain ki kya unka Shukra shaadi ko nuksan karega, aur ring ka kya karein.
+%step make
+%make chart=sahil
+%step read
+%data card_sahil
+| Kahan dekhein | Kya dikhta hai | Kya matlab hai |
+| Shukra | Yeh Virgo mein debilitated hai aur house 10 mein hai. | Woh galti jaldi dekhte hain aur tareef karna bhool jaate hain. |
+| House 7 ka lord | Budh exalted hai, aur woh Shukra ke saath baitha hai. | Partner samajhdaar hai aur weak Shukra ki help karta hai. |
+| House 7 | Chandra ise house 1 se dekhta hai. | Unhe partner ki feelings ki parwah hai. |
+| Navamsha | Wahan house 7 ka lord Mangal apne sign mein hai. | Shaadi andar se firm hai. |
+!caution Pehle astrologer ne ek planet padha aur ruk gaye. Card mein saat lines hain. Is kundli mein unmein se chaar shaadi ko support karti hain.
+%step dasha
+%dashas chart=sahil
+Guru house 1 aur house 4 ka lord hai, yani khud Sahil aur unka ghar. Woh house 12 mein hai, isliye kharche aur doubt aate hain. Guru ki antardasha 1 April 2028 tak hai, aur uske baad Shani aata hai.
+%step gochar
+%gochar chart=sahil
+Shani house 4 mein hai, isliye 3 June 2027 tak ghar ka kaam aur parents ki duty time leti hai. 24 July se 26 December 2028 tak Guru Virgo mein unke house 7 ke lord ke saath hai. Dono log chahein, to yeh shaadi ke liye achha time hai.
+%step weigh
+%reading chart=sahil list=card,venus-state,venus-company,love-combos
+Wahi Shukra support bhi laata hai aur pressure bhi. Faisla house 7 ka lord karta hai, aur woh strong hai.
+%step answer
+!ask High | Kya mera Shukra shaadi ko nuksan karega? :: Nahi. Aapki kundli shaadi ko clear support karti hai. Aapka Shukra kehta hai ki tareef zyada kijiye aur galti kam nikaliye.
+!ask High | Kya mujhe ring chahiye? :: Nahi. Apna paisa bachaiye. Planet ko jewellery ki zaroorat nahi hai. Use ek habit chahiye.
+!ask Medium | Kya main is family ko haan bol doon? :: Aapki kundli mein darne ka koi reason nahi hai. Unse teen baar miliye, aur poochhiye ki woh kya chahti hain. Phir aap dono faisla kijiye.
+%step remedy
+%pick venus-praise :: Unka Shukra galti dhoondhta hai, isliye woh roz iska ulta practise karte hain. || food-venus :: Pareshaani ka cause Shukra hai. Unhe Friday ko khana banana pasand hai, isliye yeh service unke liye sahi hai.
+%step close
+!example "Sahil, ek weak planet aapki poori shaadi nahi hai. Aapki shaadi ka lord strong hai. Roz ghar mein ek achhi baat boliye. Jab aap unse milein, to unhe ek cheez bataiye jo aapko pasand aayi."
+====
 ## Card se pehli summary
 Teen lines mein bolein. Client ke saamne table mat padhein.
 
@@ -60,3 +164,18 @@ Teen lines mein bolein. Client ke saamne table mat padhein.
 !example Kabir ke liye: "Aapki kundli mein shaadi ko achha support hai, aur isme friends ka role ho sakta hai. Dono taraf strong will bhi hai, isliye behes garam ho sakti hai. Shuru mein hi ek rule bana lein ki gusse mein koi faisla nahi karenge."
 
 !caution Weak line se shuru mat karein. Jo client pehle buri baat sunta hai, woh baaki baat sunna band kar deta hai.
+====
+!together Support pressure se kam se kam double hai :: Card shaadi ko support karta hai. Do sabse strong lines se shuru karein. ^ Modern practice
+!together Pressure support se kam se kam double hai :: Card patience maangta hai. Us ek line se shuru karein jise support hai, phir batayein ki dhyan kahan chahiye. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain :: Card mixed hai. "Haan, lekin, isliye" waala form use karein aur dono lines batayein. ^ Modern practice
+!together Line 1 par dhyan chahiye, aur line 2 ko support hai :: House par pressure hai, aur lord use sambhalta hai. Shaadi tikti hai. ^ Modern practice
+!together Line 1 se 4 ko support hai, aur line 5 par dhyan chahiye :: Sab settled dikhta hai, aur dil ko zyada baat cheet chahiye. ^ Modern practice
+!together Line 2 aur line 6, dono ko support hai :: Yeh card ka sabse strong pair hai. Chhoti weak lines ise nahi badalti. ^ Modern practice
+!together Line 2 aur line 6, dono par dhyan chahiye :: Patience aur dhyan se choose karne ki baat karein, aur sabse strong doosri line ko help batayein. ^ Modern practice
+!mistake Client ko points ka number batana :: Points aapke notes ke liye hain. Client ko sentences batayein.
+!mistake Weak line se shuru karna :: Sabse strong line se shuru karein, phir batayein ki dhyan kahan chahiye.
+!mistake Combination aur uske parts, dono ginna :: Combination apne parts ki jagah leta hai. Use ek hi baar ginein.
+!point Koi bhi answer dene se pehle saaton lines bharein.
+!point Line 2 aur line 6 ka weight sabse zyada hai.
+!point Points batate hain ki kya kehna hai. Votes batate hain ki aap kitne sure hain.
+!point Total 3 points se kam ho to kahein ki kundli bahut kam dikhati hai.

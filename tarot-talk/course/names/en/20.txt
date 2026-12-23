@@ -1,0 +1,56 @@
+@ch 20 | Pet name, stage name, signature and online name | A second name is easy to change, so this is the best place to use numbers.
+@can choose a pet name and a stage name; read an online name with digits; give simple advice for a signature
+>> A legal name costs months. An online name costs two minutes. If a person loves numbers, begin here.
+### Which life does each name belong to?
+| Name | It speaks for |
+| Pet name | It speaks for the home and for childhood friends. |
+| Stage name or pen name | It speaks for the public. |
+| Online name | It speaks for followers and customers. |
+| Signature | It speaks for agreements and money. |
+^ Cheiro, Book of Numbers, pages 117 and 118, in shorter words
+%list secondname | A second name
+!if The pet name suits the Mulank :: The person feels at home when it is used. ^ Cheiro, Book of Numbers, page 118 =+2
+!if The pet name is embarrassing for an adult :: Keep it inside the family. ^ Modern practice =-1
+!if The stage name suits the Mulank :: The person can stand behind the name with ease. ^ Cheiro, Book of Numbers, page 88 =+3
+!if The stage name gives 1, 3, 5 or 6 :: These numbers bring attention, learning, contact and charm. ^ Modern practice =+2
+!if The stage name gives 15, 19, 21, 23, 24 or 27 :: The compound number is one of the easy numbers for the public. ^ Cheiro, Book of Numbers, page 78 =+2
+!if The online name can be said in a phone call without spelling it :: People find it again. ^ Modern practice =+3
+!if The online name contains many digits, dots or lines :: People forget it, and a false account can copy it. ^ Modern practice =-2
+!if The online name is the same in every app :: One name builds one memory. ^ Modern practice =+2
+!if The name is already used by a famous person or a brand :: Choose another one, because it brings confusion and legal trouble. ^ Modern practice =-4
+===
+### How to count an online name
+%steps Leave out the signs. :: Dots, lines and the sign at the beginning have no value. || Give each digit its own value. :: The digit 7 counts as 7. || Read it as one word. :: If the words are joined, add everything as one word. If a dot or a line separates them, treat them as separate words.
+%data nw_KABIRCOOKS
+%data nw_KABIR_COOKS
+The joined form gives 30, and the form with two words gives 12. Both lead to 3, the Mulank of Kabir. So he can choose the form that is free in every app.
+### The signature
+A signature can be learned in one evening. These points are modern practice, and they are mostly good manners on paper.
+%list signature | The signature
+!if The signature shows the name in a readable way :: It looks open and honest. ^ Modern practice =+2
+!if The signature rises a little to the right :: It looks hopeful. ^ Modern practice =+1
+!if The first letter is clear and a little bigger :: It gives a confident beginning. ^ Modern practice =+1
+!if A line cuts through the name :: The name looks crossed out. Place the line under the name. ^ Modern practice =-1
+!if The signature is very small and closed :: Give it a little more space. ^ Modern practice =-1
+!if The signature in the bank and the signature in daily use are different :: Payments can be refused. Tell the bank before you change it. ^ Modern practice =-3
+### Special combinations
+!combo The stage name suits the Mulank, is easy to say and is free in every app :: Take it on the same day. ^ Modern practice =+5
+!combo The stage name has a wonderful number, but it belongs to someone else :: Leave it. A legal dispute costs more than a number can give. ^ Modern practice =-5
+!combo The legal name does not suit, and the stage name does :: Use the stage name for the public, and keep the papers unchanged. ^ Modern practice =+4
+===
+### A worked example: a stage name for Devika
+Devika Nair, Mulank 3 and Bhagyank 1, wants to teach colour and design online. She thinks about three names.
+%data pd_DEVIKA__DEVIKA_NAIR__COLOUR_WITH_DEVIKA
+Her best numbers are 3, 6 and 9. The names Devika and Devika Nair give 1, the same as her Bhagyank. Both have an easy compound number, 19 and 10. The third name gives 9, a friend of her Mulank 3. It also says what she teaches.
+%reading list=secondname rows=3,6,8
+Colour with Devika says the topic, can be spoken in a phone call and is free in every app. She takes it for the channel, and her own name stays on the invoices.
+!together The second name is easy, free and friendly :: The support is much bigger. Reserve it in every app today. ^ Modern practice
+!together The second name is hard to spell and already in use :: The pressure is much bigger. Choose another one. ^ Modern practice
+!together The number is good, but the name says nothing about the work :: Both are close. Add one word that tells the topic, and count again. ^ Modern practice
+!mistake Changing the signature in the bank without telling the bank. :: Fill in the form of the bank first.
+!mistake Counting the sign, the dot or the line. :: Only letters and digits have a value.
+!point A second name is the easiest place for a change.
+!point Say it in a phone call: if you must spell it, it is too difficult.
+!point The legal name stays on money papers.
+?? How do you count the digit 4 in an online name? :: It counts as 4.
+?? What is more important for an online name, the number or that people remember it? :: It is more important that people remember it. The number chooses between two good names.

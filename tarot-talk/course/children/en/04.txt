@@ -1,0 +1,173 @@
+@ch 4 | Planets in house 5 and planets that look at it | A guest in the house brings its own mood, and a planet that looks at the house does the same from a distance.
+@can read each planet in house 5 at its best and at its hardest; read the three strongest lookers; judge two guests with opposite moods
+
+>> Read a guest in three steps. First take the nature of the planet, then its strength, and then the houses that it owns for this rising sign.
+
+## The nine planets in house 5
+%list guests
+!if {Sun@5} :: The parent is proud, warm and a clear guide. ~~ {malefic>5} ~n A strained Sun expects too much. ^ Bhrigu Sutras 1.51 =+2
+!if {Moon@5} :: The parent is tender and stays close to the child. ~~ {moon=shrinking} ~n Moods and worry come and go. ^ Brihat Jataka 20.4 =+2
+!if {Mars@5} :: The parent is brave and playful, but haste and anger need a pause. ~~ {Jupiter>5} ^ Jataka Parijata 8.72 =-2
+!if {Mercury@5} :: There is talk, learning and humour between parent and child. ~~ {malefic>5} ^ Jataka Parijata 8.72 =+2
+!if {Jupiter@5} :: There is wisdom, trust and good counsel, and the hopes are high. ~~ {Jupiter=debilitated or Jupiter=combust} ^ Bhrigu Sutras 5.24 =+2
+!if {Venus@5} :: There is affection, art and a pleasant home, and the child may get too much comfort. ~~ {Venus=combust} ^ Jataka Parijata 8.73 =+2
+!if {Saturn@5} :: The pace is slow, and the parent is patient and responsible. ~~ {benefic>5} ~x {Saturn=own or Saturn=exalted} ^ Chamatkar Chintamani 7.5 =-2
+!if {Rahu@5} :: The path is new or modern, and the mind is restless about it. ~~ {benefic>5} ~x {rising=Sagittarius,Capricorn,Pisces} ~n House 5 is then Aries, Taurus or Cancer. ^ Jataka Tattva G.156 =-2
+!if {Ketu@5} :: The bond is quiet and spiritual, and the parent may feel unsure. ~~ {benefic>5} ~x {rising=Sagittarius,Capricorn,Pisces} ~n House 5 is then Aries, Taurus or Cancer. ^ Chamatkar Chintamani 9.5 =-2
+!if {Rahu@11} :: Joy from children grows in later life. ^ Jataka Tattva G.182 =+1
+
+!caution The old books say much harder things about the Sun, Mars, Saturn, Rahu and Ketu in this house. Some speak of loss. Those lines are not for clients, and Chapter 15 shows why they are also poor evidence.
+
+===
+## The old debate about Jupiter in its own subject
+Some books say that a natural ruler harms the house when it sits there. Others praise it. Students often become afraid when they read the first group.
+
+| Who says it{34} | What it says{42} | How to use it{24} |
+| Phaladeepika 15.26 | Others hold that Jupiter in house 5 troubles that house. | The author reports an opinion of others. |
+| Jataka Parijata 13.30 and 13.31 | Jupiter in house 5 in Cancer, Sagittarius, Aquarius or Pisces may give few children. | It is limited to four signs. |
+| Bhrigu Sutras 5.24 | Jupiter in house 5 gives intelligence and love of family. | The children do well. |
+| Jataka Tattva G.159 | A strong Jupiter in house 5 with the look of the lord of house 1 gives children. | Strength is the condition. |
+| Saral Jyotish Part 1, page 172 | The good of the house is felt only thinly without help from other benefics. | Look for a second helper. |
+
+%steps Check the strength of Jupiter :: A strong Jupiter supports the house. || Look for a second helper :: The look of Venus, the Moon or the lord of house 5 removes the doubt. || Translate the strained side :: "You hope for a great deal, so let small joys count as well."
+
+===
+## Planets that look at house 5
+The usual look is at the seventh house. Mars also looks at houses 4 and 8 from itself, Jupiter at 5 and 9, and Saturn at 3 and 10.
+
+%list lookers
+!if {Jupiter>5} :: There is good support, trust and sound advice. ^ Jataka Parijata 13.16 =+1
+!if {Venus>5} :: Affection and comfort surround the subject. ~~ {Venus=combust} ^ Brihat Parashara Hora Shastra 16.12 =+1
+!if {Mercury>5} :: Clear talk and good information help. ^ Brihat Parashara Hora Shastra 16.12 =+1
+!if {L5>5} :: The owner looks at its own house, so the house can look after itself. ~n This is true even for a hard planet. ^ Phaladeepika 15.1 =+3
+!if {Saturn>5} :: The pace is slow, and the sense of duty is strong. ~~ {Jupiter>5 or Venus>5} ~x {L5=own} ^ Modern practice =-1
+!if {Mars>5} :: There is energy and haste, and sometimes medical help is part of the path. ~~ {Jupiter>5} ~x {rising=Aries,Scorpio,Sagittarius,Cancer} ~n Mars then owns house 1 or house 5. ^ Phaladeepika 15.10 =-1
+### Special combinations
+%list guests-combinations
+!combo {Mercury>5 & Jupiter>5 & Venus>5} :: Three helpers look at the house together, so children are very well supported. ~+ {L5=strong} ^ Brihat Parashara Hora Shastra 16.12 =+4
+!combo {Jupiter@5 & L1>5} :: Jupiter has the client's own effort behind it, and this supports children. ^ Jataka Tattva G.159 =+4
+!combo {Jupiter@5 & Rahu@5} :: Trust and restlessness live side by side, so the client believes and doubts on the same day. ~~ {Venus>5 or Mercury>5} ^ Modern practice =-3
+!combo {Mars@5 & Saturn>5} :: One part of the mind hurries and another part delays. A written plan with dates helps the couple. ~~ {Jupiter>5} ^ Modern practice =-3
+!combo {malefic@5 & benefic@10} :: Joy from children comes late, and work or good name comes first. ^ Jataka Tattva G.172 =-3
+
+!tip "Medical action" for Mars is modern practice. Mars rules cuts and operations, so many astrologers connect it with treatment. Never tell a client that an operation will happen.
+
+====
+## Two guests with opposite moods
+%kundli s=245 chart=pooja hl=5g,11y || **Pooja** was born on 18 June 1994 at 7:20 AM in Delhi. // Gemini is rising, and house 5 is Libra. // Jupiter and Rahu sit there. Mars looks at the house from house 11, in Aries, its own sign.
+
+%reading chart=pooja list=guests,lookers,guests-combinations
+
+%steps Name the helper :: Jupiter brings trust and good counsel. It is in the sign of an enemy, and it is retrograde. || Name the hard planets :: Rahu brings a new path and restlessness. Mars brings energy and haste. || Write the mark :: A helper and two hard planets touch the house, so its mark is mixed. || Say it in one sentence :: "You trust that it will happen, and at the same time your mind runs from one plan to another."
+
+## Practice
+%kundli s=225 chart=joel hl=5g || **Joel** has Taurus rising, and house 5 is Virgo.
+
+?? Which planets touch house 5 in Joel's chart? :: No planet sits there. Jupiter looks at it from Pisces in house 11, because house 5 is seventh from Jupiter.
+?? What mark does the house get? :: It gets a good mark, because only a helper touches it.
+?? What can you say about Joel as a future parent? :: He would teach with patience and good principles. Virgo adds care for details.
+?? A client has Saturn in house 5 and is afraid. What do you say? :: Saturn is linked with a slow pace and a strong sense of duty. Many careful and loving parents have it. It says nothing about the body.
+
+===
+## This chapter in short
+!together The helpers have much more weight than the hard planets. :: The daily mood with children is warm and easy. ^ Modern practice
+!together The hard planets have much more weight than the helpers. :: The daily mood is strained, so name one habit that brings calm. ^ Modern practice
+!together Helpers and hard planets have almost the same weight. :: The client feels joy and strain in the same week. ^ Modern practice
+!together A helper and a hard planet sit in the house together. :: Both are true, so name the help first and the strain second. ^ Modern practice
+!together A hard planet sits in the house, and Jupiter or Venus looks at it. :: The pressure stays, and it becomes weaker. ^ Modern practice
+!together Saturn looks at the house, and it also owns the house. :: It protects the house and slows it at the same time. ^ Modern practice
+!mistake You read the hard old verses to a client. :: Say "slow", "new" or "restless", and never speak about loss.
+!mistake You think that Jupiter in house 5 always harms children. :: Check its strength, and look for a second helper.
+!mistake You promise an operation because Mars looks at the house. :: Say only that medical help is sometimes part of the path.
+!point Read a guest in three steps: nature, strength and the houses that it owns.
+!point A guest gives 2 points, and a look gives 1 point.
+!point The lord that looks at its own house protects it, even when it is a hard planet.
+@ch 5 | The lord of house 5 in the twelve houses | The lord carries the subject of children to another part of life.
+@can find the house of the lord; read all twelve places; tell the difference between a strong and a weak lord in the same place
+
+>> This is the most important single line in the whole subject. It has the largest weight when you put all the signs of a chart together.
+
+## The twelve places
+%list lord-places
+!if {L5@1} :: Children and learning are part of the client's identity. ~~ {L5=combust} ^ Brihat Parashara Hora Shastra 24.49 =+3
+!if {L5@2} :: The family grows, and children bring pride to the home. A weak lord brings pressure from relatives. ~~ {L5=combust} ^ Brihat Parashara Hora Shastra 24.50 =+3
+!if {L5@3} :: The client puts courage and effort into this wish, and a busy life leaves little time for it. ~+ {Jupiter>L5} ^ Brihat Parashara Hora Shastra 24.51 =~3
+!if {L5@4} :: The home is happy, and the grandmother's side helps. ~~ {L5=combust} ^ Brihat Parashara Hora Shastra 24.52 =+3
+!if {L5@5} :: The house has its own owner at home, and joy comes from children. ~~ {malefic@5} ^ Brihat Parashara Hora Shastra 24.53 =+3
+!if {L5@6} :: The path goes through daily care, treatment or service, and there may be friction. ~~ {benefic>L5} ~x {L5=own} ^ Brihat Parashara Hora Shastra 24.54 =-3
+!if {L5@7} :: The couple carries this wish together, and children bring respect. ~~ {L5=combust} ^ Brihat Parashara Hora Shastra 24.55 =+3
+!if {L5@8} :: The path has worry and waiting in it, and the client learns much from this time. ~~ {benefic>L5} ~x {L5=own} ^ Brihat Parashara Hora Shastra 24.56 =-3
+!if {L5@9} :: Elders, teachers and faith give support. ~~ {L5=combust} ^ B. V. Raman, How to Judge a Horoscope 1, p.216 =+3
+!if {L5@10} :: Children grow up beside active work and bring honour. ~~ {L5=combust} ^ Brihat Parashara Hora Shastra 24.58 =+3
+!if {L5@11} :: A wish comes true, and friends and learning help. ~~ {L5=combust} ^ Brihat Parashara Hora Shastra 24.59 =+3
+!if {L5@12} :: The path leads through distance, a hospital or adoption, and there are expenses. ~~ {benefic>L5} ~x {L5=own} ^ Brihat Parashara Hora Shastra 24.60 =-3
+
+!caution The old verses for houses 6, 8 and 12 use much harder words. Translate them as "a different or a slower path". In a random count, 24 of 100 charts had the lord in one of these three houses. One person in four is not a person without children.
+
+===
+## Conditions of the lord and their weight
+%list lord-state
+!if {L5=exalted} :: The promise is good, and children are linked with pride. ~~ {L5=combust} ^ Brihat Parashara Hora Shastra 16.16 =+3
+!if {L5=own} :: The owner is in its own sign, so there is happiness from children. ~~ {L5=combust} ^ Brihat Parashara Hora Shastra 16.1 =+3
+!if {Jupiter+L5} :: Help and good advice arrive, even after a difficult start. ~~ {Jupiter=combust} ^ Brihat Parashara Hora Shastra 16.16 =+3
+!if {Jupiter>L5} :: Help arrives from a teacher, an elder or a doctor. ^ Brihat Parashara Hora Shastra 16.16 =+3
+!if {L5=combust} :: The wish is hidden behind work or pride, so it needs to be said aloud. ~x {L5=own or L5=exalted} ^ Phaladeepika 15.3 =-3
+!if {L5=debilitated} :: More effort and more support are needed. ~x {Jupiter>L5} ~n Cancelled debilitation also repairs much of it. ^ Phaladeepika 15.3 =-3
+!if {L5=retrograde} :: Joy from children comes later than the client expected. ^ Saral Jyotish Part 2, p.170 =-3
+### Special combinations
+%list lord-combinations
+!combo {L5+benefic & L5@angle or L5+benefic & L5@trine} :: The subject opens early and with help from others. ~~ {L5+malefic} ^ Jataka Parijata 13.14 =+4
+!combo {L5@6,8,12 & benefic>5} :: The path is slow, and the house itself is protected. ^ Phaladeepika 15.5 =~3
+!combo {L5@6,8,12 & L5=own & !L5=combust} The lord of house 5 is in house 6, 8 or 12, it is in its own sign, and it is not combust :: The planet gives the good results of house 5, and the difficult house loses its force. ~n Saturn in Aquarius or Capricorn for Virgo rising is an example. ^ Phaladeepika 15.29 =+4
+!combo {L5@6,8,12 & L5=weak & !L5=own} The lord of house 5 is in house 6, 8 or 12, and it is weak in the sign of another planet :: Two signs of delay stand together, so support and medical advice matter more than dates. ~~ {Jupiter>L5} ^ Phaladeepika 15.5 =-4
+
+## How to weigh the place and the strength
+%steps Judge the strength first :: Use the score card from the basic course. A strong lord gets +1, a middle one gets 0 and a weak one gets −1. || Read the place second :: The house shows the road, and the strength shows how easy the road is. || Look for repair :: The look of Jupiter, a cancelled debilitation or a good place in the seventh part chart can repair a weak lord. || Speak about the road :: "The path goes through a clinic" is a road. It is not a verdict.
+
+====
+## Example: the same planet in two moods
+%grid 2 s=215 chart=pooja hl=5g,2y :: **Pooja:** Venus owns Libra and sits in Cancer in house 2. || s=215 chart=manoj hl=5g :: **Manoj:** the Sun owns Leo and sits in Leo.
+
+| Question | Pooja | Manoj |
+| Which planet is the lord? | Venus | The Sun |
+| Which house does it sit in? | House 2 | House 5 |
+| How strong is it? | It is weak, because it is in the sign of an enemy. | It is strong, because it is in its own sign. |
+| What does the place say? | The family is close to this wish. | The house has its owner at home. |
+| What does the strength say? | Family talk presses on her. | He enjoys his children with ease. |
+
+House 2 is a good place in Brihat Parashara Hora Shastra 16.16, and Pooja's lord is weak there. Both facts are true. The family wants this child very much, and this love has become a pressure.
+
+!example "Pooja, your family is a real support, and their questions also tire you. Choose one person who gives news to all the others. Then you have to answer only once."
+
+===
+## Example: a strong lord in a difficult house
+%kundli s=235 lagna=6 t=6:Saturn;7:Jupiter hl=5g,6r || **Virgo is rising** in this practice drawing. // House 5 is Capricorn, and its lord is Saturn. // Saturn sits in Aquarius in house 6. This is also its own sign.
+
+%steps The place :: House 6 is a house of service, treatment and daily care. || The strength :: Saturn is in its own sign, so it is strong. || Join them :: The path may be slow, and it is steady. Regular appointments and a fixed routine suit this chart.
+
+## How to weigh them: Manoj's chart
+%reading chart=manoj list=lord-places,lord-state,lord-combinations
+
+## Practice
+%kundli s=225 chart=rahul hl=5g,8r || **Rahul** has Aquarius rising. House 5 is Gemini, and its lord Mercury is in Virgo in house 8 with the Sun and Mars.
+
+?? Mercury is in Virgo. What is good about it? :: Virgo is the sign where Mercury is exalted, and it is also its own sign.
+?? Why does the score card still call it weak? :: It is combust, it sits in house 8, and Mars sits with it. These three points take away what the sign gives.
+?? What do you say about the road? :: The road has worry and waiting in it, and he thinks about it alone. He should share the plan with his wife and with a doctor.
+?? What could repair this lord? :: You look at the seventh part chart. If the same Mercury is strong there, the inner support is better than the outer picture.
+
+===
+## This chapter in short
+!together The place and the strength of the lord both support. :: The road is open, and the client walks it with ease. ^ Modern practice
+!together The place and the strength of the lord both bring pressure. :: The road is slow, so the client needs a plan, a doctor and good company. ^ Modern practice
+!together The place supports, and the strength does not. :: The road is good, and the client gets tired on it. ^ Modern practice
+!together The lord is in house 6, 8 or 12, and it is in its own sign. :: The difficult house loses its force, and the planet gives good results. ^ Modern practice
+!together The lord is in a good house, and it is weak. :: The place is friendly, and the client needs more effort and help. ^ Modern practice
+!together The lord is in house 6, 8 or 12, and it is weak. :: Two signs of delay stand together, so advice from a doctor matters more than dates. ^ Modern practice
+!together The lord is weak, and Jupiter looks at it. :: Help arrives and repairs a part of the weakness. ^ Modern practice
+!mistake You read house 6, 8 or 12 as "no child". :: One chart in four has the lord there, so say "a different or a slower path".
+!mistake You read the place and forget the strength. :: Judge the strength first, and read the house second.
+!mistake You forget the repair. :: Look for Jupiter, a cancelled debilitation and a good place in D7.
+!point The lord of house 5 has the largest weight in the birth chart.
+!point The house shows the road, and the strength shows how easy the road is.
+!point A road is not a verdict.

@@ -1,0 +1,32 @@
+@ch 4 | The grid and the planet of the number | Fill the nine boxes, and then look at the birth chart.
+%sheets
+%sheet easy | 8 | 15 | The Lo Shu grid: first round
+%drill loshu seed=143
+%sheet easy | 8 | 15 | The Lo Shu grid: second round
+%drill loshu seed=144
+%sheet medium | 8 | 15 | The Lo Shu grid: third round
+%drill loshu seed=145
+%sheet medium | 8 | 15 | The Lo Shu grid: fourth round
+%drill loshu seed=146
+%sheet medium | 8 | 15 | The Lo Shu grid: fifth round
+%drill loshu seed=147
+%sheet medium | 8 | 12 | The full lines of the grid
+%drill condmean list=loline n=8 seed=148 high=66
+%sheet medium | 8 | 15 | Repeated and missing numbers
+%drill condmean list=lorepeat,lomiss n=9 seed=149 high=66
+%sheet medium | 9 | 12 | The planet of the number: the list
+%drill condmean list=numplanet,numchoose n=9 seed=150 high=66
+%sheet hard | 9 | 15 | The planet of the Mulank: the chart of Gagan
+%drill numplanet chart=gagan
+%sheet hard | 9 | 15 | The planet of the Mulank: the chart of Neha
+%drill numplanet chart=neha
+%sheet hard | 9 | 15 | The planet of the Mulank: the chart of Komal
+%drill numplanet chart=komal
+%sheet hard | 9 | 15 | The planet of the Mulank: the chart of Bhavna
+%drill numplanet chart=bhavna
+%sheet hard | 9 | 15 | The planet of the Mulank: the chart of Vinay
+%drill numplanet chart=vinay
+%sheet hard | 9 | 15 | The planet of the Mulank: the chart of Yogita
+%drill numplanet chart=yogita
+%sheet hard | 9 | 15 | The planet of the Mulank: the chart of Mohan
+%drill numplanet chart=mohan

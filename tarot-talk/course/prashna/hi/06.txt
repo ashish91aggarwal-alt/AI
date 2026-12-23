@@ -1,0 +1,60 @@
+@ch 6 | Question chart ke planets | Aap seekhenge ki kaun sa planet help karta hai, kaun jaldi karta hai aur kaun delay karta hai.
+>> Nau planets aap basic course se jaante hain. Question chart mein unke baare mein teen nayi baatein chahiye: woh kis side par hain, kitna tez move karte hain, aur kis insaan ya cheez ko dikhate hain.
+@can Question chart mein benefics aur malefics alag karna.; Planets ko speed ke order mein rakhna.; Planets se insaan ya cheez ko describe karna.
+## Planet kis side par hai
+| Planet | Question chart mein side |
+| Guru aur Shukra | Yeh hamesha benefic hain. |
+| Chandra | Badhta Chandra benefic hai. Ghatta Chandra koi side nahi leta. |
+| Budh | Akela ho ya Guru ya Shukra ke saath ho, to benefic hai. Sirf malefics ke saath ho, to koi side nahi leta. |
+| Surya, Mangal, Shani, Rahu aur Ketu | Yeh malefic hain. Yeh pressure, mehnat ya delay laate hain. |
+^ Phaladeepika 2.27
+Malefic ka matlab bura insaan nahi hai. Jo malefic baat ke house ka lord hai, woh us baat ke liye kaam karta hai. Is book mein aise planet ko uske apne house ke against count nahi karte.
+!example Chapter 23 mein {p23} par jo chart hai, usmein Budh house 9 mein akela hai, isliye benefic hai. Agar Shani uske saath hota aur koi benefic wahan nahi hota, to Budh koi side nahi leta.
+## Speed ka order
+Jab do planets ek doosre ke paas aate hain, to move faster wala karta hai. Isliye yeh order aapko yaad hona chahiye: Chandra sabse fast hai, aur Guru ke baad Shani aata hai, jo sabse slow hai.
+%flow Chandra > Budh > Shukra > Surya > Mangal > Guru
+!picture Chandra city traffic mein scooter ki tarah hai. Shani bhare hue truck ki tarah hai. Scooter truck ke peeche ho, to jaldi truck tak pahunch jaata hai. Woh pehle se aage ho, to aur door nikal jaata hai. ~n Rahu aur Ketu yahan nahi hain, kyunki milne ke purane rules sirf saat planets use karte hain.
+## Planet kya dikha sakta hai
+| Planet | Insaan | Cheez | Jagah |
+| Surya | father, officer, leader | gold, copper, sealed paper | roshni wala room, office |
+| Chandra | maa, aurat, public | silver, doodh, pearl, white cheez | kitchen, bathroom, paani ke paas |
+| Mangal | bhai, police, engineer | tool, knife, red cheez | stove, machine |
+| Budh | student, trader, writer | phone, book, card, chaabi | study table, shop, playground |
+| Guru | teacher, adviser, elder | yellow cheezein, certificate, holy book | puja ki jagah, papers ka cupboard |
+| Shukra | wife, artist, female friend | jewellery, clothes, perfume, car | bedroom, wardrobe, garden |
+| Shani | worker, buzurg insaan | iron, leather, purani aur black cheezein | andhera corner, store room, floor |
+| Rahu | ajnabi, foreigner | electronics, plastic, mixed cheezein | drain, cable |
+| Ketu | shaant insaan, monk | chhoti cheez, flag, dhaaga | neeche ya peeche |
+^ Prashna Tantra 1.11 se 1.18, aur roz ki cheezein modern practice se
+Ek ya do words lijiye jo question se match karein. Client ko poori row mat sunaiye.
+## Baat ke house mein planet
+%list inmatter | Baat ke house mein planet
+!if Surya baat ke house mein hai. :: Koi authority wala insaan is baat ka decision leta hai. ^ Prasna Marga 14.31 =-2
+!if Chandra baat ke house mein hai. :: Baat jaldi badalti hai, aur yeh tabhi achha hai jab Chandra badhta hua ho. ^ Prasna Marga 14.31 =~2
+!if Mangal baat ke house mein hai. :: Is baat mein jhagda ya jaldbaazi hai. ^ Prasna Marga 14.31 =-2
+!if Budh baat ke house mein hai. :: Baat talks aur papers se aage badhti hai. ^ Prasna Marga 14.31 =+2
+!if Guru baat ke house mein hai. :: Baat achhi hoti hai, aur ek honest adviser help karta hai. ^ Prasna Marga 14.31 =+2
+!if Shukra baat ke house mein hai. :: Baat achhi lagti hai, aur dono sides aasaani se agree karte hain. ^ Prasna Marga 14.31 =+2
+!if Shani baat ke house mein hai. :: Baat slow ho jaati hai aur patience maangti hai. ^ Prasna Marga 14.31 =-2
+!if Rahu baat ke house mein hai. :: Is baat mein kuch chhupa hua ya unusual hai. ^ Prasna Marga 14.31 =-2
+!if Ketu baat ke house mein hai. :: Is baat mein interest kam ho jaata hai. ^ Prasna Marga 14.31 =-2
+
+!remember Benefic house ka darwaza kholta hai. Malefic darwaza khulne se pehle mehnat, patience ya himmat maangta hai.
+## Try kijiye
+%kundli s=275 chart=payment hl=1g,2y || **Question:** Geeta poochti hain: Mera customer baaki paisa dega kya? // **Kab poocha:** 12 March 2026, 12:04 PM, Patna. // **Lagna (rising sign):** Gemini 10°49′, dual sign. // **Chandra:** ghatta hua, house 7. // **Baat ka house:** 2. Iska lord hai Chandra.
+
+Question paise ka hai, isliye house 2 baat ka house hai. House 2 mein koi planet nahi hai, isliye agla step uska lord hai. Chandra house 2 ka lord hai aur house 7 mein hai, yaani customer ke paas.
+
+!together Surya baat ke house mein hai. Guru baat ke house mein hai. :: Decision authority wale insaan ka hai, aur ek honest adviser help karta hai. ^ Modern practice
+!together Budh baat ke house mein hai. Rahu baat ke house mein hai. :: Baatcheet aur papers se kaam badhta hai, par ek baat chhupi rehti hai. ^ Modern practice
+!together Shukra baat ke house mein hai. Mangal baat ke house mein hai. :: Dono sides ko idea pasand hai, par jhagda ya jaldbaazi use disturb karti hai. ^ Modern practice
+!mistake Aap har chart mein Chandra ko benefic maante hain. :: Pehle uski light dekhiye.
+!mistake Aap malefic ko final nahi samajhte hain. :: Malefic pehle mehnat aur patience maangta hai.
+!point Fast se slow ka order Chandra, Budh, Shukra, Surya, Mangal, Guru, Shani hai.
+!point Budh tab benefic hai jab woh sirf malefics ke saath na ho.
+
+?? Chandra ghatta hua hai. Woh kaun si side leta hai? :: Woh koi side nahi leta.
+?? Budh, Mangal aur Shani ke saath hai. Woh kaun si side leta hai? :: Woh koi side nahi leta, kyunki sirf malefics ke saath hai.
+?? Shukra aur Mangal mein se kaun faster hai? :: Shukra faster hai.
+?? Chaabi aur phone kaun sa planet dikhata hai? :: Budh inhe dikhata hai.
+?? Shani baat ke house ka lord hai aur usi mein baitha hai. Kya Shani us house par pressure count hota hai? :: Nahi, kyunki planet ko uske apne house ke against count nahi karte.

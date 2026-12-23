@@ -1,0 +1,12 @@
+@ch 13 | Study and exams | Conditions, combinations, and two new charts.
+%sheets
+%sheet easy | 17 | 15 | Study and exams: the conditions
+%drill condmean list=study n=9 seed=1063 high=62
+%sheet easy | 17 | 15 | Study and exams: the conditions once more
+%drill condmean list=study n=9 seed=1064 high=62
+%sheet medium | 17 | 12 | Study and exams: the special combinations
+%drill condmean list=study-combo n=5 seed=1065 high=92
+%sheet medium | 17 | 15 | Study and exams: search in the chart of Dinkar
+%drill condfind chart=dinkar list=study,study-combo n=9 seed=1066
+%sheet hard | 17 | 20 | Study and exams: weigh the chart of Yatin
+%drill condweigh chart=yatin list=study,study-combo rows=7

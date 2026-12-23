@@ -1,0 +1,22 @@
+@ch 8 | Does the day belong to the person? | Two counts answer this question: the tara and the Moon.
+%sheets
+%sheet easy | 21 | 15 | Count the tara
+%drill tara n=12 seed=1
+%sheet easy | 21 | 15 | Count the tara once more
+%drill tara n=12 seed=2
+%sheet medium | 22 | 20 | Count the Moon
+%drill moonpos n=10 seed=3
+%sheet medium | 22 | 20 | Count the Moon once more
+%drill moonpos n=10 seed=4
+%sheet medium | 22 | 15 | The ghata table for a journey
+%drill ghata n=8 seed=5
+%sheet hard | 21, 22 | 25 | Four people and four dates
+%drill twopeople people=bhavna,naveen,varun,amit days=h1,h3,h5,h7
+%sheet hard | 21, 22 | 25 | Four other people and four dates
+%drill twopeople people=madhu,yamini,bela,charu days=h2,h6,h9,h12
+%sheet medium | 21 | 15 | The tara and its round
+%drill condmean list=taralist,tararound n=10 seed=6
+%sheet medium | 22 | 15 | More about the Moon
+%drill condmean list=moonmore n=8 seed=7
+====
+%answers

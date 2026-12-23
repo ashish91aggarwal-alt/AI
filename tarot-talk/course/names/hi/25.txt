@@ -1,0 +1,69 @@
+@level 5 | Hamare aas paas ke numbers | Aap vehicle numbers, phone numbers, houses, towns, dates aur years padhenge. | vehicle number choose karna; phone numbers compare karna; house aur town padhna; personal year nikaalna
+@ch 25 | Car ya bike ka number | Plate ke digits jodte hain aur owner se compare karte hain.
+@can number plate padh payenge; kai free numbers mein se sabse achha choose kar payenge; samjha payenge ki number dhyan se driving ki jagah kabhi nahi leta
+>> Nayi car family ke liye bada din hai. Number is khushi ka chhota part hai. Achhe brakes, helmet aur belt safety ka bada part hain.
+### Kya jodte hain?
+%steps Aakhri digits lijiye. :: Indian plate par aakhri chaar digits personal number hain. Pehle unhe padhte hain. || Unhe jodiye. :: 4123 ke liye 4, 1, 2 aur 3 jodne par 10 aata hai. Isse 1 banta hai. || Phir poori plate padhiye. :: Letters ko unki value milti hai, digits apni value rakhte hain, aur sab ko ek word ki tarah jodte hain. Yeh second judge hai.
+%data nw_TS09EA4123
+Aakhri digits se 10 aur 1 aata hai. Poori plate se 32 aur 5 aata hai.
+!rule Modern practice :: Cheiro cars ki number plates ke baare mein nahi likhte. Readers unka houses aur tickets wala rule use karte hain, jisme number ko birth number se compare karte hain.
+### Kiska Mulank ginte hain?
+| Situation | Kiska number lein |
+| Ek owner car chalata hai. | Owner ko lijiye. |
+| Family ek car use karti hai. | Us insaan ko lijiye jo sabse zyada chalata hai, aur phir owner ko. |
+| Taxi ya truck | Business ke owner ko lijiye. |
+| Bachcha parent ka scooter chalata hai. | Us bachche ko lijiye jo use chalata hai. |
+^ Modern practice
+===
+%list carfit | Vehicle ka number aur owner
+!if Aakhri digits se owner ka Mulank aata hai, aur Mulank 4 ya 8 nahi hai :: Vehicle par owner ka apna number hai. ^ Modern practice =+3
+!if Aakhri digits se Mulank ka best number aata hai :: Number owner ke liye friendly hai. ^ Modern practice =+2
+!if Mulank 4 ya 8 hai, aur aakhri digits se 1, 3, 5 ya 6 aata hai :: Is owner ke liye number halka aur friendly hai. ^ Cheiro, Book of Numbers, page 91 =+3
+!if Mulank 4 ya 8 hai, aur aakhri digits se 4, 8 ya 9 aata hai :: Jab tak choice khuli hai, doosra number choose kijiye. ^ Cheiro, Book of Numbers, page 91 =-2
+!if Aakhri digits se 5 aata hai :: Movement Budh ka hai, isliye 5 har driver ke liye easy hai. ^ Cheiro, Book of Numbers, page 49 =+2
+!if Number Bhagyank ko bhi suit karta hai :: Yeh chhota extra support hai. ^ Modern practice =+1
+!if Poori plate ka compound number easy hai :: Second judge agree karta hai. ^ Modern practice =+1
+!if Number ka owner se koi khaas link nahi hai :: Number neutral hai, aur ise bina chinta ke use kar sakte hain. ^ Modern practice =~1
+!if Vehicle pehle se achha chal raha hai, aur number dhyan wala number hai :: Vehicle rakhiye. Dhyan se chalaiye, jaise sabko chalana chahiye. ^ Modern practice =~1
+!if Special number bahut mehnga hai :: Fee ko insurance, tyres aur service se compare kijiye, jo zyada protection dete hain. ^ Modern practice =-2
+### Total vehicle ke baare mein kya kehta hai
+%list carnumber | Aakhri digits ka total
+!if Total 1 hai :: Vehicle officer ko ya apne business wale insaan ko suit karta hai. ^ Modern practice =+1
+!if Total 2 hai :: Vehicle family trips aur shaant drives ko suit karta hai. ^ Modern practice =+1
+!if Total 3 hai :: Vehicle teachers, advisers aur teerth yatra ko suit karta hai. ^ Modern practice =+1
+!if Total 4 hai :: Vehicle repairs mein chhote surprises de sakta hai, isliye service dates yaad rakhiye. ^ Modern practice =~1
+!if Total 5 hai :: Vehicle roz ke travel, sales aur delivery ko suit karta hai. ^ Modern practice =+1
+!if Total 6 hai :: Vehicle comfort, style aur family functions ko suit karta hai. ^ Modern practice =+1
+!if Total 7 hai :: Vehicle lambi aur shaant journeys ko suit karta hai. ^ Modern practice =+1
+!if Total 8 hai :: Vehicle bhaari kaam aur lambe use ko suit karta hai. Yeh patience wali driving maangta hai. ^ Modern practice =~1
+!if Total 9 hai :: Vehicle active logon ko suit karta hai. Yeh pedal par shaant pair maangta hai. ^ Modern practice =~1
+!caution Number se kabhi accident nahi hota, aur number accident ko rokta bhi nahi. Speed, neend, alcohol, brakes aur tyres decide karte hain. Yeh har client ko bataiye.
+===
+### Special combinations
+!combo Aakhri digits aur poori plate dono Mulank ko suit karte hain :: Dono judges agree karte hain. ^ Modern practice =+4
+!combo Number friendly hai, lekin owner bahut tez ya bina belt ke chalata hai :: Achhi habits pehle aati hain. Yeh khul kar boliye. ^ Modern practice =-5
+!combo Mulank 8 hai, aur aakhri digits se 6 aata hai :: Shukra serious driver ko comfort deta hai. ^ Modern practice =+4
+### Ek worked choice: Imran ki taxi
+Imran Qureshi ka birth 17 April 1984 ko hua. Unka Mulank 8 aur Bhagyank 7 hai. Woh Hyderabad mein taxi khareedte hain. Chaar numbers free hain: 4123, 1500, 8127 aur 3216.
+| Aakhri digits | Total | Mulank 8 ke liye |
+| 4123 | Isse 10 aur phir 1 aata hai. | Yeh best numbers mein se ek hai. |
+| 1500 | Isse 6 aata hai. | Yeh best numbers mein se ek hai. |
+| 8127 | Isse 18 aur phir 9 aata hai. | Yeh dhyan wala number hai. |
+| 3216 | Isse 12 aur phir 3 aata hai. | Yeh best numbers mein se ek hai. |
+{p5} ki table Mulank 8 aur Bhagyank 7 ke liye 1 aur 5 dikhati hai, isliye 4123 pehli choice hai. Poori plate se 32 aata hai, jo easy compound number hai.
+%reading list=carfit rows=3,6,7
+### India mein chuna hua number kaise lete hain
+Transport ministry ki website par, ya kuch states mein state ki website par, buyer account kholta hai, state aur office choose karta hai, aur free numbers dekhta hai. Ek fee deni hoti hai. Kai log ek hi number chahein, to online auction hota hai. Allotment letter par jo time print hai, number usi ke andar use karna hota hai.
+!tip Fees aur time limits har state mein alag hain. Present rule aapko dealer bata sakta hai.
+===
+!together Aakhri digits suit karte hain, aur poori plate agree karti hai :: Support bahut bada hai. Fee theek ho, to number lijiye. ^ Modern practice
+!together Number dhyan wala number hai, aur woh mehnga bhi hai :: Pressure bahut bada hai. Ek normal free number lijiye. ^ Modern practice
+!together Aakhri digits suit karte hain, lekin poori plate nahi :: Dono kareeb hain, aur aakhri digits jeette hain, kyunki log unhe dekhte aur bolte hain. ^ Modern practice
+!mistake Plate ke sirf pehle do digits jodna. :: Woh digits office ke hain. Aakhri chaar digits jodiye.
+!mistake "Apni car bech dijiye, kyunki number bura hai." :: Boliye ki neutral number ya dhyan wala number car bechne ka reason nahi hai.
+!mistake Special number ke liye credit par badi fee dena. :: Koi bhi friendly total kaafi hai, aur zyadatar free ya saste hain.
+!point Aakhri chaar digits pehle aate hain, aur poori plate uske baad.
+!point Jo insaan sabse zyada chalata hai, wahi gina jaata hai.
+!point Belt, brakes aur neend family ko protect karte hain.
+?? Aakhri digits 2706 hain, aur Mulank 6 hai. Aap kya kahenge? :: 2, 7 aur 6 se 15 aur phir 6 aata hai. Yeh driver ka apna number hai, isliye yeh bahut achhi choice hai.
+?? Purani car ka number dhyan wala number hai, aur car das saal se achhi chal rahi hai. Aap kya advice denge? :: Owner car rakhe aur service dates par dhyan de.

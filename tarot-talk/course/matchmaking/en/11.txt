@@ -31,12 +31,40 @@ Ashwini is Adi and Uttara Bhadrapada is Madhya. The groups are different, so Nad
 | The nadi is the same, the nakshatra is the same and the padas differ. | Write 0, cancelled. |
 | The nadi is the same, the Moon sign is the same and the nakshatras differ. | Write 0, cancelled. |
 | The nadi is the same and none of these applies. | Write 0, and check the other nine checks with care. |
+## Condition and meaning: Nadi
+%list nadi
+!if The nadis are different :: The two balance each other's habits of body, and the full 8 points are given. ^ Jyotish Sarva Sangrah, page 50 =+3
+!if Both are Adi :: Both are restless, so they need fixed hours for sleep and meals. ~x They have one nakshatra and different padas, or one Moon sign and different nakshatras. ^ Jyotish Sarva Sangrah, pages 50 and 51 =-3
+!if Both are Madhya :: Both heat up fast, so they need a pause before an answer. ~x They have one nakshatra and different padas, or one Moon sign and different nakshatras. ^ Jyotish Sarva Sangrah, pages 50 and 51 =-3
+!if Both are Antya :: Both put things off, so they need a weekly plan. ~x They have one nakshatra and different padas, or one Moon sign and different nakshatras. ^ Jyotish Sarva Sangrah, pages 50 and 51 =-3
+!if They have the same nakshatra and the same pada, and the star is on the good list of Chapter 13 :: The southern book praises the pair, although the pada rule does not help. Write both facts. ^ Kalaprakasika, Chapter 13 =+2
+### Special combinations
+%list nadi-special
+!combo Nadi is 0 and Bhakoot is 0, and nothing cancels them :: Fifteen points are missing, and check 2 is a no. The full charts must carry the match. ^ Jyotish Sarva Sangrah, page 49 =-5
+!combo Nadi is 8 and Bhakoot is 7 :: The two largest parts are full. The couple shares a rhythm at home and balances each other's habits. ^ Jyotishsar, page 97, and Jyotish Sarva Sangrah, page 50 =+4
+!combo Nadi is 0 without a cancellation, and the lords of the Moon signs are friends :: The daily rhythm is too alike, but the two can talk about it. Plan rest together. ^ Jyotish Sarva Sangrah, pages 50 and 59 =~4
+### Weighed for two couples
+%reading couple=main list=nadi,nadi-special rows=1
+%reading couple=same list=nadi,nadi-special rows=4 off=4
+The second table is for Dev and Tara, who have the same star and different padas.
 ## Four fears and their answers
 %vs {n}What people say :: Nadi dosha means the couple cannot have children.; Nadi is the same as a blood group.; Nadi dosha needs a costly ritual with gold.; Nadi dosha ends the match. || {n}What you answer :: No chart can say this. A couple who plan children can ask a doctor for the usual health checks before marriage.; The two have nothing to do with each other. A blood group is found only by a blood test.; No costly ritual is needed. A calm talk about health habits is more useful.; One pair in three has it. It is one point of a sheet with ten checks.
 !caution Never link Nadi dosha with a disease, with infertility or with the death of a child. If a client is worried about health or pregnancy, the right person is a doctor.
 ## What it means in daily life
 Read the same nadi as the same body habit. Both people may be restless, both may be quick to get angry, or both may be slow to start. They then lack a partner who balances them.
 %cards 3 || {b}Both Adi :: They can both be restless. A fixed time for sleep and meals helps them. || {b}Both Madhya :: They can both heat up quickly. A pause before an answer helps them. || {b}Both Antya :: They can both put things off. A shared weekly plan helps them.
+!together Nadi is 8, and Bhakoot is 7. :: The stars have given 15 points in two parts. Do not count this as proof of a happy marriage. ^ Modern practice
+!together Nadi is 0 and Bhakoot is 0, and nothing cancels them. :: Check 2 is a no. Speak about sleep, meals and money habits, and read the full charts. ^ Modern practice
+!together Nadi is 0, and the padas of the shared star differ. :: The dosha is cancelled. Keep the 0 in the total and say that it does not stay. ^ Modern practice
+!together Nadi is 0, and every other check is good. :: Check 2 becomes a half. The match can still be High. ^ Modern practice
+!together A family wants to stop because of Nadi alone. :: Show the ten checks. One pair in three has the same nadi. ^ Modern practice
+!together One list cancels Nadi for a certain star, and your book does not name that star. :: Use only the two rules of this chapter, the pada and the Moon sign. ^ Modern practice
+!mistake You link Nadi with children, illness or blood groups. :: Speak only about sleep, meals and rest.
+!mistake You forget to compare the padas when the star is the same. :: Look at the pada and at the Moon sign before you write a dosha.
+!mistake You sell a costly ritual for a zero in Nadi. :: Give one free habit, such as a fixed bedtime.
+!point Different groups give 8 points, and the same group gives 0.
+!point One pair in three has the same nadi.
+!point The same star with different padas, or the same sign with different stars, cancels the dosha.
 ?? Karan has Anuradha and Divya has Mrigashira. What does Nadi give? :: Both are Madhya, so Nadi gives 0. The stars and the signs are different, so it is not cancelled.
 ?? Dev and Tara both have Revati. He has pada 1 and she has pada 4. What do you write? :: Both are Antya, so Nadi gives 0. The star is the same and the padas differ, so you write "0, cancelled".
 ?? Gagan has Shravana and Simran has Uttara Ashadha. Both Moons are in Capricorn. What do you write? :: Both are Antya, so Nadi gives 0. The sign is the same and the stars differ, so you write "0, cancelled".

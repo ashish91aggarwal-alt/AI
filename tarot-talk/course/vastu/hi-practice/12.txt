@@ -95,5 +95,11 @@ Do sources ke do answers hain. Likhiye ki client ko kya kahenge.
 @@ | Kitchen | "Books alag hain. Kitchen wahin rakhiye, aur chulha uske south-east corner mein rakhiye." |
 @@ | Phalguna | "Ek purani book is mahine ko accept karti hai aur ek nahi. Family faisla kar sakti hai, aur hum doosra din bhi dekh sakte hain." |
 @@ | Seedhiyan | "Purani book inhe accept karti hai. Hum railing, light aur steps check karenge." |
+%sheet medium | 26 | 20 | Jab signs alag baat bolein
+%drill condmean list=weigh-home n=10 seed=59
+%sheet medium | 27 | 15 | Ek rule ka weight kitna hai?
+%drill condmean list=sources,sources-combos n=10 seed=60
+%sheet medium | 28 | 15 | Client ko bhi dhyan se padhiye
+%drill condmean list=session n=8 seed=61
 ====
 %answers

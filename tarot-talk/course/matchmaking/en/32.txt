@@ -1,44 +1,119 @@
-@level 7 | Practice | This part contains complete matches, five practice couples, a final test and the reference pages. | complete a match from birth details to the final talk; check your own work; find any table quickly
-@ch 32 | One complete match: Aarav and Ishita | You have seen this couple in pieces. Here is the whole match in the order in which you would do it.
-@can follow a match from start to end; write a one page summary; prepare the talk for the couple
+@level 7 | Practice | This part contains one complete consultation, more matches, eight client visits, five practice couples, a final test and the reference pages. | complete a match from birth details to the remedies; answer the questions of real clients; check your own work; find any table quickly
+@ch 32 | One complete consultation: Aarav and Ishita | You have seen this couple in pieces. Here is the whole consultation in the order in which you would do it.
+@can make both charts and check every house by hand; read the charts, the dashas and the transits of two people; answer the questions of a couple; weigh the match and choose remedies from the fixed set
 >> Read this chapter with a pencil. Cover the answers and say each result aloud before you look at it.
-## Step 1: the details and the question
+## The nine parts of a consultation
+%steps The client asks :: Write the questions in their own words. || Making the chart :: Make both charts and check the houses. || Reading the chart :: Read each chart alone, and then the two together. || Dasha :: Read the mahadasha, which is the main dasha, and the antardasha, which is the internal dasha inside it. || Gochar :: Place the slow planets of the day on both charts. || Weighing :: Fill the sheet and weigh the conditions. || Answers :: Answer every question that was asked. || Remedies :: Choose from the fixed set in {p29}. || The end of the talk :: The client leaves with one clear sentence and one small task.
+## How sure are you?
+For the question about the match itself, the confidence is the support from the sheet. For every other question you count three layers.
+| Layer | It counts when |
+| Birth chart | The house of the question or its lord is in good order. |
+| Dasha | One of the running lords is linked with the subject. |
+| Transit | Jupiter or Saturn supports the subject in the months of the question. |
+Three layers give High, two give Medium, and one or none gives Low.
+!tip Some questions ask for advice and not for a forecast. "How should we talk to my mother?" is one of them. Give no confidence there.
+@client couple | Aarav, 33, and Ishita, 29, introduced by their families | Should we go ahead with this marriage?
+%step ask
 %data main_people
-The birth times are from hospital records. Both agreed to the match. Their families introduced them, and they have met four times. They ask whether they should go ahead.
-## Step 2: the two charts
-%kundli s=280 chart=aarav hl=7b || **Aarav** has Libra rising. // His lord of house 7 is Mars. // His Moon sits in house 7.
-%kundli s=280 chart=ishita hl=7b || **Ishita** has Cancer rising. // Her lord of house 7 is Saturn. // Her Jupiter and Sun sit in house 7.
-## Step 3: star matching
-%data main_points
-Two parts are zero. Bhakoot dosha is cancelled, because Mars and Jupiter are friends. Rajju and Vedha both agree. Checks 1, 2 and 3 are yes.
-## Step 4: Mangal dosha
-%data main_mangal
-Ishita has it from the Moon, and Jupiter's aspect cancels it. The pair is balanced. Check 4 is yes.
-## Step 5: the marriage side of each chart
+The birth times are from hospital records. They have met four times. You ask each of them alone whether they agree to the match, and both say yes. Then they tell you what they want to know.
+- Both ask, "Should we go ahead?"
+- Aarav's mother asks, "When should the wedding be? And is there a Mangal dosha?"
+- Ishita asks, "Will I be able to live with his parents? And can I keep my job?"
+- Ishita adds in a low voice, "He is kind, but he does not notice when I am sad."
+!tip The last sentence was not a question. Write it down, because it often shows you which remedy will help.
+%step make
+### Aarav
+%make chart=aarav
+### Ishita
+%make chart=ishita
+### How the first dasha of Aarav was found
+%data firstdasha_aarav
+### The D9 charts
+%grid 2 s=240 chart=aarav zoom=D9 :: **Aarav** has Taurus rising in D9, with Jupiter in it. || s=240 chart=ishita zoom=D9 :: **Ishita** has Libra rising in D9, and Venus sits in house 10.
+%step read
+Read each chart alone first. Look only at the houses that belong to the questions.
+### Aarav alone
+| Where we look | What we see | What it means |
+| House 7 | It is Aries. The Moon sits there, and Saturn looks at it. | He wants a partner to whom he can feel close, and he takes the promise seriously. |
+| Its lord, Mars | It is in house 11 and it is Middle. | Friends and plans bring the partner. |
+| Venus | It is in its own sign in house 8, and it is Strong. | His love is deep, and he does not show it on the outside. |
+| House 4, his mother and home | It is empty. Its lord Saturn is Strong in house 5. | The home is steady and has clear rules. |
+### Ishita alone
+| Where we look | What we see | What it means |
+| House 7 | It is Capricorn. Jupiter and the Sun sit there. | She looks for a partner with values whom she can respect. |
+| Its lord, Saturn | It is in house 9 and it is Middle. | A shared belief holds the marriage together. |
+| Venus | It is in house 6 with Mercury, and it is Weak. | She gives affection through work and help, and she does not ask for it herself. |
+| House 10, work and the partner's mother | It is Aries. Its lord Mars is Middle in house 3 and looks at house 10. | She works with energy, and a direct talk with his mother is better than silence. |
+| House 8, the family of the partner | It is empty. Its lord Saturn is in house 9. | The family becomes close through shared customs. |
+### The marriage side of both
 %data main_side
 Check 5 is yes for Aarav, and check 6 is half for Ishita.
-## Step 6: the two charts together
+%step points | The two charts together
+### Star matching
+%data main_points
+Two parts are zero. Bhakoot dosha is cancelled, because Mars and Jupiter are friends. Rajju and Vedha both agree. Checks 1, 2 and 3 are yes.
+### Mangal dosha
+%data main_mangal
+Ishita has it from the Moon, and Jupiter's aspect cancels it. The pair is balanced. Check 4 is yes.
+### Checks 7, 8 and 9
 - Ishita's sign has 4 Moon points in his row, and Aarav's sign has 4 Moon points in her row. Check 7 is yes.
 - The lords of the rising signs are not friends, there is no Moon link, and the soft and hard places are equal. Check 8 is no.
 - The D9 rising signs are 6 and 8 apart, but Venus rules both. Check 9 is half.
-## Step 7: time
+%step dasha
+### Aarav
+%dashas chart=aarav n=3 back=1
+His mahadasha is the Moon in house 7, and his antardasha is Mars, the lord of house 7. Both speak about marriage until 27 May 2027.
+### Ishita
+%dashas chart=ishita n=3 back=1
+Venus rules both periods, and Venus is the natural ruler of marriage. It is Weak, so she thinks about love a great deal and speaks about it very little.
+### The next five years of both
 %data main_years
 No year is weak for both. Check 10 is yes.
-## The sheet
+%step gochar
+### Aarav
+%gochar chart=aarav
+### Ishita
+%gochar chart=ishita
+### Both together
+%data main_moves
+Three facts are useful for the talk. Both are in Sade Sati, so both have more duties than usual, and a simple wedding suits them. Jupiter enters Cancer on 25 January 2027. It then stands in a good place from Ishita's Moon and looks at her house 7. This lasts until 26 June 2027.
+%step weigh
+### The sheet
 %data main_sheet
 %data main_result
-## What stands out
-%cards 2 || {g}What will be easy :: Their minds are friendly, because the lords of their Moon signs are friends. They share the same beliefs, because their Jupiters are 5 and 9 apart. Their coming years are steady. || {y}What needs care :: Their moods rise and fall at different times. They do not understand each other without words. Her Venus is weak, so she may not ask for affection.
-## The talk
-!example "Yes, the charts support your match well. Three of three votes agree. You think in similar ways, and that will help you with every large decision. // But your feelings move at different speeds. Aarav acts first and feels later. Ishita feels first and may wait for him to notice. // So take two agreements with you. When one of you is upset, ask: do you want advice, or do you want me to listen? And Ishita, tell him once a week what made you happy. No chart can promise a happy marriage. These two habits will help you build one."
-## The written summary
+### The conditions of the full charts
+%reading couple=main list=moon-points-special,two-sides,mars-pair,across,pairs-special,rising-pair,rising-special,d9-pair,d9-special,two-dashas,dasha-special,disagree rows=7,16,21,34,39,43,51,58,61,64,68,69 down=58
+### The conditions of the sheet
+%reading couple=main list=sheet,sheet-special rows=1,11,14,17
+### The conditions of the time
+%reading couple=main list=main-sub,main-sub-special,transit-pair,transit-pair-special rows=1,4,6,8,9,12,13,14,17
+The sheet gives the answer to the first question. The table of the time tells you how to say it. The time speaks about marriage, and it also asks for patience.
+%step answer
+!ask High | Should we go ahead with this marriage? :: Yes, the charts support your match, and all three votes agree. But your moods rise and fall at different times. So use words, and do not wait for the other one to notice.
+!ask Medium | When should the wedding be? :: The time from 25 January to 27 May 2027 supports the decision. Aarav's antardasha speaks about marriage, and Jupiter looks at Ishita's house of marriage. But both of you are in Sade Sati, so keep the wedding simple. The exact day is chosen with the rules of Chapter 31.
+!ask High | Is there a Mangal dosha? :: Ishita has it from the Moon, and the aspect of Jupiter cancels it. The pair is balanced, so nobody needs a ritual.
+!ask Low | Will I be able to live well with his parents? :: The chart shows no fight, and it does not promise an easy start either. Saturn enters your house 10 in June 2027 and brings duties there. So agree before the wedding who does what at home, and let Aarav speak to his parents.
+!ask Medium | Can I keep my job? :: Yes, Mars looks at your house of work and supports it. Saturn asks for steady work there from June 2027, so plan the travel and the home together.
+%step remedy
+Ishita told you what hurts. "He does not notice when I am sad." Check 8 is a no, and it says the same thing. Her Venus is Weak, and Venus is one of the four planets that you look at.
+%pick ask-one :: Check 8 is a no, so they guess and do not ask. || venus-compliment :: Ishita's Venus is Weak and also rules her antardasha. She tells Aarav once a day what made her happy.
+Aarav gets no planet habit. The lord of his house 7 is Middle, his Venus is Strong, and his Moon is Middle.
+%step close
+!example "Yes, the charts support your match well. You think in similar ways, and that will help you with every large decision. // But your feelings move at different speeds. Aarav acts first and feels later. Ishita feels first and waits for him to notice. // So ask each other one open question every day. And Ishita, tell him once a day what made you happy. We look at it again after 40 days. No chart can promise a happy marriage. These two habits will help you to build one."
+### The written summary
 | Part | What to write |
 | Support | The support is High. |
-| Easy | You share ideas, beliefs and steady years. |
+| Easy | You share ideas and beliefs, and no coming year is weak for both. |
 | Care | Your moods move at different times, and you need to use words. |
-| Agreement 1 | Ask whether the other wants advice or a listener. |
-| Agreement 2 | Say once a week what made you happy. |
+| Time | The months from 25 January to 27 May 2027 support the decision. |
+| Remedies | You ask one question a day, and Ishita gives one true compliment a day. |
 | Limit | Astrology is a traditional belief system and gives no guarantee. |
+@sec Look back at the consultation
+!mistake You answer only the first question and forget the others. :: Read the list of questions again before the couple leaves.
+!mistake You add a remedy because the talk felt short. :: One agreement and one habit are enough.
+!point A consultation has nine parts, and the questions of the client come first.
+!point The remedy answers the sentence that hurt the client, and the chart confirms it.
 ?? Which single check is no for this couple? :: Check 8, one chart on the other, is no.
 ?? Why is Bhakoot not counted against them? :: The lords of the two Moon signs, Mars and Jupiter, are friends from both sides.
-?? Why does the talk contain only two agreements? :: A couple can keep two promises more easily than ten.
+?? Why do both dashas of Aarav speak about marriage? :: The Moon sits in his house 7, and Mars is the lord of his house 7.
+?? Why does Aarav get no planet habit? :: None of the four planets that you look at is Weak in his chart.

@@ -1,5 +1,5 @@
 @ch 21 | When the time of birth is not exact | Every third client will say, "I do not remember the time." You can still help on that day, and you can be honest.
-@can test how exact a time is; know clearly what you can say and what you cannot; do a full reading from the Moon
+@can test how exact a time is; know clearly what you can say and what you cannot; do a full reading from the Moon; use a condition list that does not need a rising sign
 ## How much difference it makes
 %dasha Saturn, Jupiter, Rahu, Ketu:4:same all day:#2f6b4f;Sun, Mercury, Venus, Mars:3:same all day:#22379a;Moon:2:can change:#a07a14;Rising sign:1:2 hours:#a5331b
 !remember When the time is wrong, the **rising sign** and all the **houses** change first. The signs of the planets usually stay the same.
@@ -33,12 +33,50 @@
 !example **What to tell the client:** "Your time is not certain, so today we will not go deep into the houses. We will only talk about what your Moon and planets show clearly."
 !caution The Moon also changes its sign in about two and a quarter days. If it changed on the day of birth, and the time is not known, there can be two possible Moon signs. Check the app with 12:05 AM and also with 11:55 PM.
 ===
+## Condition list: a reading without the time of birth
+Every line of this list uses only the signs of the planets and the houses from the Moon. You can use it when the client does not know the time.
+%list from-the-moon
+!if {Jupiter@Moon2,5,7,9,11} :: The person gets help in money, study or relationships. ^ Phaladeepika 10.1 and 6.4 =+2
+!if {Venus@Moon4,5,7} :: The person has warmth in the home and in love. ^ Phaladeepika 10.1 and 6.4 =+2
+!if {Saturn@Moon7} :: Marriage comes with duty, and it grows steady with age. ^ Phaladeepika 10.1 and 6.4 =~2
+!if {Mars@Moon7} :: Arguments start quickly in a relationship, so the person needs a pause. ~~ {Jupiter>Mars} ^ Phaladeepika 10.1 and 6.4 =-2
+!if {Rahu@Moon7 or Ketu@Moon7} Rahu or Ketu is in house 7 from the Moon :: The partner can be very different from the person, so both need time to understand each other. ^ Phaladeepika 10.1 and 6.4 =~2
+!if {Saturn@Moon4} :: The mind carries the worries of the home. A fixed time for rest helps. ^ Phaladeepika 10.1 and 6.4 =-2
+!if {Sun@Moon10} :: The person succeeds in the work that they begin. ^ Jataka Parijata 15.55 =+2
+!if {Mars@Moon10} :: The person works fast, but should think before a big step. ^ Jataka Parijata 15.55 =~2
+!if {Mercury@Moon10} :: The person earns through learning and skill. ^ Jataka Parijata 15.55 =+2
+!if {Jupiter@Moon10} :: The person gets a respected position. ^ Jataka Parijata 15.55 =+2
+!if {Venus@Moon10} :: The work brings comfort and pleasure. ^ Jataka Parijata 15.55 =+2
+!if {Saturn@Moon10} :: The work feels heavy, and the position comes after patience. ^ Jataka Parijata 15.55 =-2
+!if {Moon=strong} :: The mind is a support, so the person recovers quickly. ^ Saravali 5.25 =+1
+!if {Moon=weak} :: The mood changes easily, so the person needs rest and good company. ^ Saravali 5.27 =-1
+!combo {Jupiter@Moon3,6,10,11 & Venus@Moon3,6,10,11 & Mercury@Moon3,6,10,11} Jupiter, Venus and Mercury are all in houses 3, 6, 10 or 11 from the Moon :: The person collects a lot of money with time. ^ Saravali 13.32 =+5
+!combo Two benefics are in houses 3, 6, 10 or 11 from the Moon :: The person has a good and steady income. ^ Saravali 13.32 =+4
+!combo {Saturn@Moon1,4,7,10 & Moon=weak} Saturn is in house 1, 4, 7 or 10 from the Moon, and the Moon is weak :: The mind carries too much. The person should share the load and not decide at night. ~~ {Jupiter>Moon} ^ Phaladeepika 10.1 and 6.4 =-4
+### Rohan from the Moon, weighed
+%reading chart=rohan list=from-the-moon
+===
 ## Your turn
 A client says, "I was born on 6 December 1996 in Lucknow, in the evening, at about 7 o'clock."
 1. Look at the rising sign in the app at 6:30, 7:00 and 7:30 PM. Did it change?
 2. Can you trust house 7 of D9?
 %blank 2
 **Compare your answers:** 1. The rising sign is Gemini at all three times. On that evening, Gemini was rising from about 5:50 PM to 8:00 PM. So you can trust the houses of the birth chart. 2. No. Use only the signs of the Moon and the planets in D9.
+!together The rising sign and the Moon chart give the same answer :: The signal is firm, even when the time has a small error. ^ Phaladeepika 10.1 and 6.4
+!together The rising sign says yes, and the Moon chart says no :: Use the rising sign when the time is exact, and lower the confidence by one step. ^ Phaladeepika 10.1 and 6.4
+!together The time is not exact, and the Moon chart gives a clear answer :: Give the answer with Medium confidence at the most, and tell the client the reason. ^ Modern practice
+!together The time is not known, and the Moon changed its sign on that day :: Read both Moon signs. Say only the lines that are true in both of them. ^ Modern practice
+!together The rising sign changes within ten minutes, but the question is about the mind :: The Moon and its sign still answer this question well. ^ Modern practice
+!together The rising sign changes within ten minutes, and the question needs a house :: Read the house from the Moon, and do not use the houses of a zoom chart. ^ Phaladeepika 10.1 and 6.4
+!mistake You use 12:00 noon for an unknown time and read the houses. :: Without a time, the houses are not known. Read from the Moon and from the signs of the planets.
+!mistake You find the time from the events of a life. :: This is very difficult work. Say, "I do not do this."
+!mistake You keep the problem to yourself. :: Tell the client what you can read and what you cannot read.
+!mistake You read D9 houses with a time such as "about 8 o'clock". :: Use only the signs of the planets in a zoom chart then.
+!point Test every time with ten minutes less and ten minutes more.
+!point When the time is wrong, the rising sign and the houses change first.
+!point The signs of the planets usually stay the same.
+!point In the Moon chart, the sign of the Moon is house 1.
+!point Without a time of birth, the confidence is never High.
 ## Quick guide: Chapter 21
 | Time | How to work |
 | It is exact. | Use the rising sign, and take the Moon as a second vote. |

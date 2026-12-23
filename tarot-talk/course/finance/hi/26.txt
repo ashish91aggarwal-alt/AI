@@ -35,7 +35,48 @@ Answer padhne se pehle chaaro steps paper par kijiye.
 ## Teen answer ho sakte hain
 %cards 3 || {g}Haan :: Question wala planet aur Lagna ka lord jude hain, aur koi malefic is link ko nahi todta. || {y}Der se :: Question wala planet Lagna par nazar daalta hai, par uske lord se juda nahi hai. || {r}Is tareeke se nahi :: Koi link nahi hai. Usi zaroorat ke liye doosra rasta bataiye.
 !tip Har question, apna answer aur asli result notebook mein likhiye. Pachaas questions ke baad aapko pata chalega ki aapki reading kitni sahi rehti hai.
-## Quick guide: Chapter 26
-- Ek question, ek moment aur ek kundli lijiye.
-- House 1 ka lord insaan hai, aur house 2 ka lord paisa.
-- Answer hamesha aise kaam par khatam ho jo client kar sake.
+===
+## Kya paisa aayega?
+%list question-a
+!if House 2 ka lord Lagna ke lord ya Chandra ke paas aata ja raha hai :: Gain aata hai. ^ Prashna Tantra, chapter 2, second house, verses 6 se 8 =+3
+!if {L2+benefic or benefic>L2} Benefics house 2 ke lord ke saath hain ya us par nazar daalte hain :: Gain aata hai. ^ Prashna Tantra, chapter 2, second house, verses 6 se 8 =+3
+!if {malefic@2} House 2 mein malefics hain :: Paisa door se aur pareshani ke saath aata hai. ~~ {Jupiter>2} ^ Prashna Tantra, chapter 2, second house, verses 6 se 8 =-2
+!if {Jupiter@1} Guru Lagna mein hai :: Paisa jaldi aata hai. ^ Prashna Tantra, chapter 2, second house, verse 12 =+2
+## Kya woh wapas aayega?
+%list question-b
+!if {L1<>L7} Lagna aur house 7 ke lords ka exchange hai :: Gaya hua paisa wapas aata hai. ^ Prashna Tantra, chapter 3, lost things, verse 79 =+3
+!if {L4@1} House 4 ka lord Lagna mein hai :: Paisa apni roz wali jagah par hai. ~~ {malefic>L4} ^ Prashna Tantra, chapter 3, lost things, verse 76 =+3
+!if {Mars@7,8} Mangal house 7 ya 8 mein hai :: Cheez kisi aur ke paas hai aur aasaani se wapas nahi aati. ^ Prashna Tantra, chapter 3, lost things, verse 78 =-2
+!if {benefic@11} House 11 mein benefic hai :: Gaya hua paisa jaldi wapas milta hai. ^ Prasna Marga 29.53 =+2
+## Khareedna aur bechna
+%list question-c
+!if Lagna aur uska lord Strong hain :: Cheez khareedi ja sakti hai, aur woh kaam aati hai. ^ Prashna Tantra, chapter 3, trade, verse 184 =+3
+!if House 11 mein Strong planets hain :: Cheez profit par bikti hai. ^ Prashna Tantra, chapter 3, trade, verse 185 =+2
+## Special combinations
+%list question-combos
+!combo {L1+L2 & L1+Moon & L1@1,2,4,5,7,9,10 & L2@1,2,4,5,7,9,10 or L1+L2 & L1>Moon & Moon>L1 & L1@1,2,4,5,7,9,10 & L2@1,2,4,5,7,9,10 or L1+L2 & rising=Cancer & L1@1,2,4,5,7,9,10 & L2@1,2,4,5,7,9,10 or L1>L2 & L2>L1 & L1+Moon & L1@1,2,4,5,7,9,10 & L2@1,2,4,5,7,9,10 or L1>L2 & L2>L1 & L1>Moon & Moon>L1 & L1@1,2,4,5,7,9,10 & L2@1,2,4,5,7,9,10 or L1>L2 & L2>L1 & rising=Cancer & L1@1,2,4,5,7,9,10 & L2@1,2,4,5,7,9,10} Chandra, Lagna ka lord aur house 2 ka lord saath hain ya ek doosre ko dekhte hain, aur house 2, angle house ya trine house mein hain :: Gain turant hota hai. ^ Prashna Tantra, chapter 2, second house, verse 10 =+5
+!combo {Moon@4,7 & Sun@10 & benefic@1} Chandra house 4 ya 7 mein, Surya house 10 mein aur benefic Lagna mein hai :: Paisa jaldi aata hai. ^ Prashna Tantra, chapter 2, second house, verse 12 =+3
+!combo {Mercury@1 & Moon>1 or Mercury@1 & malefic>1} Budh Lagna mein hai, aur us par Chandra ya malefic ki nazar hai :: Paisa aata hai, par saath mein koi buri baat bhi hoti hai. ^ Prashna Tantra, chapter 2, second house, verse 9 =~3
+!combo Lagna ka lord house 7 mein hai, aur house 7 ke lord ke paas aata ja raha hai :: Cheez wapas milti hai. ^ Prashna Tantra, chapter 3, lost things, verse 91 =+4
+!combo Chandra Lagna ya house 10 mein hai, aur benefic ke paas aata ja raha hai :: Cheez wapas milti hai. ^ Prashna Tantra, chapter 3, lost things, verse 84 =+3
+!combo Poora Chandra Lagna mein hai, aur us par Guru ya Shukra ki nazar hai :: Gaya hua paisa jaldi wapas milta hai. ^ Prasna Marga 29.53 =+3
+## In lines ko kaise tolein
+- Lagna ke lord, Chandra aur question wale planet ko teen votes ki tarah padhiye. Do votes se answer tay hota hai.
+- Jaldi wali aur der wali, dono lines hon, to kahiye ki paisa hisson mein aata hai.
+### Ek kundli par karke dekhte hain
+%kundli s=250 chart=ask1 hl=1g,2y,7b || **Pehla question phir se: "Kya mera late payment aayega?"** // House 1 ka Chandra aur house 7 ka Budh ek doosre ko dekhte hain. // House 2 mein Ketu hai, aur woh malefic hai.
+%reading chart=ask1 ch=26
+Answer wahi hai jo chaar steps mein aaya tha. Payment aayega, aur uske liye written reminder chahiye.
+===
+!together Chandra, Lagna ka lord aur house 2 ka lord saath hain ya ek doosre ko dekhte hain, aur house 2, angle house ya trine house mein hain. House 2 mein malefics hain :: Gain turant hai, par kuch paisa door se aur pareshani ke saath aata hai. ^ Prashna Tantra, chapter 2, second house, verse 10; Prashna Tantra, chapter 2, second house, verses 6 se 8
+!together Lagna aur house 7 ke lords ka exchange hai. Mangal house 7 ya 8 mein hai :: Khoya paisa wapas aata hai, par woh doosre insaan ke paas hai jo aasani se nahi deta. Likh kar reminder bhejiye. ^ Prashna Tantra, chapter 3, lost things, verse 79; Prashna Tantra, chapter 3, lost things, verse 78
+!together Budh Lagna mein hai, aur us par Chandra ya malefic ki nazar hai. Guru Lagna mein hai :: Paisa jaldi aata hai, par saath mein koi buri lagne wali baat bhi hoti hai. ^ Prashna Tantra, chapter 2, second house, verse 9; Prashna Tantra, chapter 2, second house, verse 12
+!together Support pressure se kam se kam double hai :: Boliye ki answer haan hai. Pressure ko chhoti warning ki tarah boliye. ^ Modern practice
+!together Pressure support se kam se kam double hai :: Boliye ki answer abhi nahi hai, aur doosra rasta chahiye. Phir jo support bacha hai, use bhi bataiye. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain :: Dono sach hain. Badi side pehle boliye, aur faisla us topic ke lord se kijiye. ^ Modern practice
+!mistake Achha answer aane tak wahi question baar baar poochhte hain. :: Ek question, ek moment aur ek kundli lijiye.
+!mistake Question chart ko birth chart ki tarah padhte hain. :: Use sirf usi ek question ke liye use kijiye.
+!mistake Answer haan ya nahi par khatam kar dete hain. :: Aise kaam par khatam kijiye jo client kar sake.
+!point Ek question, ek moment aur ek kundli lijiye.
+!point House 1 ka lord insaan hai, aur house 2 ka lord paisa.
+!point Answer hamesha aise kaam par khatam ho jo client kar sake.

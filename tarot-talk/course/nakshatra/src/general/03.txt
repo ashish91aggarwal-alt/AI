@@ -1,0 +1,57 @@
+@ch 3 | The nine star lords | Nine planets share 27 stars. The lord of your birth star is like the first teacher of your life.
+@can say the nine lords in order; find the lord of any star without a table; know the family of each lord; read what the family of the birth star means
+>> Every nakshatra is owned by one planet, and every planet owns three nakshatras. The planet is called the **star lord**. The nakshatra of the Moon at birth is called the **birth star**.
+## The fixed order
+%data lords
+!rule Brihat Parashara Hora Shastra 46.12-14 :: The lords are counted from Krittika in the order Sun, Moon, Mars, Rahu, Jupiter, Saturn, Mercury, Ketu and Venus. After nine stars the order begins again.
+When you begin with Ashwini, the order starts with Ketu. It is the same circle with another starting point.
+%steps Take the number of the star :: Take Dhanishta, which is number 23. || Take away 9 until the number is 9 or less :: 23 − 9 = 14, and 14 − 9 = 5. || Count in the order :: Ketu 1, Venus 2, Sun 3, Moon 4, Mars 5. || Read the lord :: Mars rules Dhanishta.
+!tip Learn the first letters as a small sentence: "Kind Visitors Save My Money, Rahul Just Smiled Mildly." It stands for Ketu, Venus, Sun, Moon, Mars, Rahu, Jupiter, Saturn and Mercury.
+===
+## Three stars, one family
+The three stars of one lord share a theme. Each of them shows the theme in a different way.
+| Lord | Theme of the family | First star | Second star | Third star |
+| **Ketu** | Beginnings and roots | Ashwini starts. | Magha remembers. | Mula digs. |
+| **Venus** | Pleasure and value | Bharani carries. | Purva Phalguni enjoys. | Purva Ashadha believes. |
+| **Sun** | Duty and light | Krittika purifies. | Uttara Phalguni supports. | Uttara Ashadha endures. |
+| **Moon** | Care and skill | Rohini grows. | Hasta makes. | Shravana listens. |
+| **Mars** | Effort and search | Mrigashira searches. | Chitra designs. | Dhanishta performs. |
+| **Rahu** | Change and freedom | Ardra clears. | Swati moves. | Shatabhisha heals. |
+| **Jupiter** | Hope and purpose | Punarvasu returns. | Vishakha aims. | Purva Bhadrapada vows. |
+| **Saturn** | Duty and depth | Pushya feeds. | Anuradha befriends. | Uttara Bhadrapada holds. |
+| **Mercury** | Mind and passage | Ashlesha senses. | Jyeshtha manages. | Revati guides. |
+===
+## Conditions: the lord of the birth star
+%list birth-lords
+!if {Moon@Ashwini,Magha,Mula} The birth star is ruled by Ketu :: The mind looks for the root of things and needs quiet time. ^ Modern practice =~2
+!if {Moon@Bharani,Purva Phalguni,Purva Ashadha} The birth star is ruled by Venus :: The mind looks for love, beauty and value, and it works best in pleasant company. ^ Modern practice =+2
+!if {Moon@Krittika,Uttara Phalguni,Uttara Ashadha} The birth star is ruled by the Sun :: The mind needs respect and takes duty seriously. ^ Modern practice =+2
+!if {Moon@Rohini,Hasta,Shravana} The birth star is ruled by the Moon :: The mind is close to its own nature, so care, memory and skill come easily. ^ Modern practice =+2
+!if {Moon@Mrigashira,Chitra,Dhanishta} The birth star is ruled by Mars :: The mind wants to do something with its energy, and idle days bring anger. ^ Modern practice =~2
+!if {Moon@Ardra,Swati,Shatabhisha} The birth star is ruled by Rahu :: The mind likes new ideas and unusual roads, and it needs facts to stay calm. ^ Modern practice =~2
+!if {Moon@Punarvasu,Vishakha,Purva Bhadrapada} The birth star is ruled by Jupiter :: The mind looks for meaning, and good teachers change the life. ^ Modern practice =+2
+!if {Moon@Pushya,Anuradha,Uttara Bhadrapada} The birth star is ruled by Saturn :: The mind becomes mature early and gains by patience. ^ Modern practice =~2
+!if {Moon@Ashlesha,Jyeshtha,Revati} The birth star is ruled by Mercury :: The mind reads people quickly, and honest words make this gift safe. ^ Modern practice =+2
+===
+### Special combinations: the star lord is also the lord of the rising sign
+%list birth-lord-combos
+!combo {Moon@Bharani,Purva Phalguni,Purva Ashadha & rising=Taurus,Libra} The birth star is ruled by Venus, and the rising sign is Taurus or Libra :: Venus guides both the mind and the body, so the state of Venus describes a large part of the life. ^ Modern practice =+4
+!combo {Moon@Krittika,Uttara Phalguni,Uttara Ashadha & rising=Leo} The birth star is ruled by the Sun, and the rising sign is Leo :: The Sun guides both the mind and the body, so the person is recognised by a clear and proud nature. ^ Modern practice =+4
+!combo {Moon@Rohini,Hasta,Shravana & rising=Cancer} The birth star is ruled by the Moon, and the rising sign is Cancer :: The Moon guides both the mind and the body, so sleep and mood decide the quality of each day. ^ Modern practice =~4
+!combo {Moon@Mrigashira,Chitra,Dhanishta & rising=Aries,Scorpio} The birth star is ruled by Mars, and the rising sign is Aries or Scorpio :: Mars guides both the mind and the body, so sport and useful work keep the life in order. ^ Modern practice =~4
+!combo {Moon@Punarvasu,Vishakha,Purva Bhadrapada & rising=Sagittarius,Pisces} The birth star is ruled by Jupiter, and the rising sign is Sagittarius or Pisces :: Jupiter guides both the mind and the body, so teaching and learning give direction. ^ Modern practice =+4
+!combo {Moon@Pushya,Anuradha,Uttara Bhadrapada & rising=Capricorn,Aquarius} The birth star is ruled by Saturn, and the rising sign is Capricorn or Aquarius :: Saturn guides both the mind and the body, so success comes late and stays. ^ Modern practice =~4
+!combo {Moon@Ashlesha,Jyeshtha,Revati & rising=Gemini,Virgo} The birth star is ruled by Mercury, and the rising sign is Gemini or Virgo :: Mercury guides both the mind and the body, so study, speech and trade shape the life. ^ Modern practice =+4
+## One worked weighing
+%kundli s=240 chart=utkarsh || Utkarsh is a made-up person. The Moon is in Jyeshtha, so Mercury is the star lord. // Virgo is the rising sign, and Mercury rules it too. The special combination is present.
+%reading chart=utkarsh list=birth-lords,birth-lord-combos
+In a combination, one planet has two jobs. Look at the strength of Mercury before you say how easy the life is. You will do that in Chapter 36.
+## Quick guide: Chapter 3
+| Topic | Remember this |
+| Order | Ketu, Venus, Sun, Moon, Mars, Rahu, Jupiter, Saturn, Mercury |
+| Rule | Take away 9 from the number of the star until it is 9 or less. |
+| Meaning | The star lord colours the mind and starts the first dasha. |
+| Special case | When the star lord also rules the rising sign, its strength counts twice. |
+?? Who rules star number 16? :: 16 − 9 = 7. The seventh lord is Jupiter, and the star is Vishakha.
+?? Name the three stars of Rahu. :: They are Ardra, Swati and Shatabhisha.
+?? Which lord also starts the first dasha at birth? :: The lord of the birth star starts it.

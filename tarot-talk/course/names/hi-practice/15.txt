@@ -1,0 +1,46 @@
+@ch 15 | Vehicles, phones, homes, towns aur saal | Practical side story mein batayi gayi hai. Calculate karne se pehle use do baar padhiye.
+%sheets
+%sheet hard | 25 | 25 | Jatin ke liye scooter
+Jatin Kolkata mein chaar free numbers mein se choose kar sakte hain, aur sabka price same hai. **4246** par end hone wale number ko weigh kijiye.
+%drill case kind=carfit who=jatin options=WB_02_K_1502__WB_02_K_4246__WB_02_K_3105__WB_02_K_1130 pick=2
+@@ **Aapka answer:** "Number 4246 pehle 16 aur phir 7 deta hai, jo aapka apna number hai. Pasand ho, to ise lijiye. Aapko helmet protect karta hai, number nahi."
+%sheet hard | 25 | 25 | Simran aur mehnga number
+Simran ko apni pehli car ke liye **6000** number pasand hai. Dealer iske liye zyada fee maangta hai. Baaki numbers free hain. Number 6000 ko weigh kijiye.
+%drill case kind=carfit who=simran options=PB_02_C_6000__PB_02_C_2310__PB_02_C_1407__PB_02_C_3203 pick=1 more=10
+@@ **Aapka answer:** "Number 6000 aapka friend hai, lekin 2310 bina fee ke wahi single digit deta hai. Paise insurance aur achhe tyres par lagaiye."
+%sheet hard | 27 | 25 | Mohan ke liye doosra phone
+Mohan ko apni shop ke liye doosra number chahiye. Teen numbers free hain. Number **1000200700** yaad rakhna bahut easy hai. Ise weigh kijiye.
+%drill case kind=phonefit who=mohan options=1204503110__1000200700__1342001022 pick=2 more=7
+@@ **Aapka answer:** "Shop ke liye 1000200700 lijiye. Yeh 1 deta hai, jo aapka apna number hai, aur har customer ise yaad rakh sakta hai."
+%sheet hard | 27 | 25 | Ritu ka purana number
+Ritu ke paas chaudah saal se number **1230021400** hai. Bank, school aur saare customers ise jaante hain. Ek friend kehti hai ki ise badalna zaroori hai. Is number ko weigh kijiye.
+%drill case kind=phonefit who=ritu options=1230021400__1020300030 pick=1 more=8
+@@ **Aapka answer:** "Apna number rakhiye, kyunki ise sab jaante hain. Naye kaam ke liye friendly number chahiye, to doosra wala extra number ki tarah le lijiye."
+%sheet hard | 28 | 25 | Harish aur house 17
+Harish bees saal se house **17** mein rehte hain. Unke bachche yahin bade hue, aur family khush hai. Ek visitor ne is number ki wajah se unhe dara diya. Is house ko weigh kijiye.
+%drill case kind=homefit who=harish options=17 pick=1 more=7
+@@ **Aapka answer:** "Aapke ghar ne bees saal mein apne aap ko prove kiya hai, isliye yeh aapke liye achha ghar hai. Mann ho, to door ke paas friendly naam wali nameplate laga dijiye."
+%sheet hard | 28 | 25 | Yogita ke liye flat
+Yogita teen flats compare kar rahi hain. Flat **902** mein achhi light hai, aur uske papers clear hain. Flat 1001 ke papers complete nahi hain. Flat 604 mein andhera hai. Flat 902 ko weigh kijiye.
+%drill case kind=homefit who=yogita options=902__1001__604 pick=1
+@@ **Aapka answer:** "Flat 902 mein achhi light hai, uske papers clear hain, aur 2 aapka apna number hai. Payment se pehle ek lawyer ko papers phir se padhne dijiye."
+%sheet hard | 11, 12, 29 | 35 | Komal do towns ke beech
+Komal ke paas do job offers hain, aur dono mein salary same hai.
+%drill town name=Komal who=komal town=Kochi,Nashik
+@@ **Aapka answer:** "Dono towns aapke liye achhe hain, aur Kochi mein pressure thoda kam hai. Pehle chhe mahine flat rent par lijiye, aur jaldi mein kuch mat khareediye."
+%sheet hard | 11, 12, 29 | 35 | Jatin do towns ke beech
+Jatin apni bookshop ki branch do towns mein se ek mein khol sakte hain.
+%drill town name=Jatin who=jatin town=Lucknow,Patna
+@@ **Aapka answer:** "Patna mein Lucknow se saaf zyada support hai, lekin yeh ginti ek chhota hint hai. Rent contract sign karne se pehle dono towns jaaiye, aur har town mein teen shop owners se baat kijiye."
+%sheet hard | 31 | 25 | Neha ka 2027 ka plan
+Neha saal 2027 ke liye ek theme chahti hain.
+%drill yearcase chart=neha year=2027
+@@ **Aapka answer:** "Number ka theme sirf title hai. Aapki dasha dikhati hai ki kaun se houses active honge, isliye mahinon ki planning dasha se kijiye, number se nahi."
+%sheet hard | 31 | 25 | Vinay ka 2027 ka plan
+Vinay poochhte hain ki kya woh 2027 mein doosra kitchen khol sakte hain.
+%drill yearcase chart=vinay year=2027
+@@ **Aapka answer:** "Yeh saal kuch bhi mana nahi karta. Iske theme ko advice ki tarah lijiye, aur date apni dasha, savings aur team se decide kijiye."
+%sheet hard | 31 | 25 | Harish ka 2027 ka plan
+Harish ek achhe order ko mana kar rahe hain, kyunki kisi ne unse kaha ki unka personal year kharab hai.
+%drill yearcase chart=harish year=2027
+@@ **Aapka answer:** "Theme kabhi kisi kaam ko mana nahi karta. Price aur time achhe hon, to order le lijiye."

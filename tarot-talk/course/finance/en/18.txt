@@ -32,6 +32,37 @@ If only one sign is present, keep it to yourself. A single planet in house 8 is 
 %kundli s=280 chart=leela hl=9g || **Leela** has Libra rising. // House 9 is Gemini, and its lord **Mercury** sits there. // House 11 is Leo, and its lord the **Sun** also sits in house 9. // The lords of 9 and 11 are together, so the first rule applies.
 !example "Leela, your chart has a pattern in which money that was stuck can return. It is a possibility and not a promise. So keep every receipt, and ask for the money in writing."
 ===
+## What kind of loss it is
+%list loss-a
+!if {L2@6} The lord of 2 is in house 6 :: Loss comes through rivals or a court matter. ~~ {Jupiter>L2} ^ Jataka Tattva D.97 =-3
+!if {Rahu@5,9 or Rahu+L5 or Rahu+L9} Rahu is linked with house 5 or 9 :: Check the person who gives advice. ^ Modern practice =-2
+!if A planet is linked with houses 5, 8 and 12 :: Its period can bring a loss. ^ Krishnamurti Reader 6 =-2
+## When it can return
+%list loss-b
+!if {L9<>L11 or L9+L11} The lords of 9 and 11 are together or exchange places :: Lost wealth is regained. ^ Sarvartha Chintamani 7.101 to 7.102 =+3
+!if A planet is linked with houses 2, 6 and 11 :: Lost property can return in its period. ^ Krishnamurti Reader 6 =+2
+!if Planets in their own signs run their period :: Lost things can be recovered. ^ Phaladeepika 9.15 =+2
+## Special combinations
+%list loss-combos
+!combo {L2@6,12 & L11@6,8,12} The lord of 2 is in house 12 or 6, and the lord of 11 is in house 6, 8 or 12 :: Wealth can be lost. ^ Jataka Parijata 11.60 =-4
+!combo {L12@2 & L11@6,8,12} The lord of 12 is in house 2, and the lord of 11 is in house 6, 8 or 12 :: Savings are used up. ^ Jataka Parijata 11.60 =-4
+!combo {L2@6 & L2+malefic} The lord of 2 is in house 6 with the Sun or another malefic :: Loss comes through court costs. ^ Jataka Tattva D.76 =-4
+!combo {L1=weak & L2@12 & L2+Sun} The lord of 1 is Weak, and the lord of 2 is in house 12 with the Sun :: Loss comes through official action, so papers must be clean. ^ Sarvartha Chintamani 3.72 =-4
+!combo {L12@2 & L11@12 & L2@6,8,12} The lord of 12 is in house 2, the lord of 11 is in house 12 and the lord of 2 is in house 6, 8 or 12 :: Loss comes through a fine or penalty. ^ Sarvartha Chintamani 3.73 =-4
+!combo {L2@8 & L2=debilitated & L2+malefic} The lord of 2 is debilitated in house 8 with malefics :: Loss comes through a fine or penalty. ^ Sarvartha Chintamani 3.74 =-4
+!combo {L10@8 & L10+malefic} The lord of 10 is with malefics in house 8 :: Loss comes through a public complaint, so written proof matters. ^ Sarvartha Chintamani 3.79 =-4
+!combo {Sun@12 & Moon@12 & moon=shrinking} The Sun and a decreasing Moon are in house 12 :: An authority can hold the money for some time. ^ Jataka Tattva Q.23 =-3
+!combo {Rahu@2 & Rahu+Mercury or Ketu@2 & Ketu+Mercury or Rahu+L2 & Rahu+Mercury or Ketu+L2 & Ketu+Mercury} Rahu or Ketu is linked with house 2 and Mercury :: Check messages, passwords and online offers. ^ Modern practice =-3
+!combo {Mars=weak & Mars@2 or Mars=weak & Mars>2 or Mars=weak & Mars+L2 or Mars=weak & Mars>L2 or Mars=weak & L2>Mars} Mars is linked with house 2 and is Weak :: Check haste, locks and quarrels. ^ Modern practice =-3
+!combo Jupiter and Venus touch house 9 and its lord, and the lords of 1 and 2 are Strong :: Fortune is lost and regained. ^ Sarvartha Chintamani 7.99 =+4
+## How to weigh these lines
+- Two lines must point to the same kind of loss before you say anything. One line is a private note.
+- If a recovery line is also present, give the warning and the hope together.
+### Work it out on one chart
+%kundli s=250 chart=asha hl=2y,6r,12r || **Asha.** // Mercury is the lord of house 2. It sits in house 6 with the Sun and Rahu. // Rahu is a shadow planet, so check messages and online offers.
+%reading chart=asha ch=18
+!example "Asha, two things need care. Keep written proof for every payment, and never share a code or a password on the phone. If you lose money online, call 1930 on the same day."
+===
 ## Practise: Vikram and Asha
 %kundli s=280 chart=vikram hl=2y,6r || Leo rises. // Mercury owns houses 2 and 11, and it sits in house 6 with Mars. // Jupiter, from house 2, looks at house 6.
 %kundli s=280 chart=asha hl=2y,6r,7b || Taurus rises. // Mercury, the lord of 2, sits in house 6. // Jupiter, the lord of 11, sits in house 7.
@@ -40,8 +71,22 @@ If only one sign is present, keep it to yourself. A single planet in house 8 is 
 ?? Is there any relief for Vikram? :: Yes. Jupiter looks at Mercury from house 2. Jupiter is Weak, so the relief is small. Good advice helps him when he asks for it early.
 ?? Does the same rule apply to Asha? :: No. The lord of 2 is in house 6, but the lord of 11 is in house 7. So only half of the pattern is present, and you do not announce a loss.
 ?? A client asks you to look at the chart and name the thief. What will you say? :: "I do not name people from a chart. Let us file the complaint, and let us close the door through which this happened."
-## Quick guide: Chapter 18
-- Two signs and a period are needed before you speak of loss.
-- After an online fraud, the first call goes to 1930.
-- Never name a thief.
-- The lords of 9 and 11 together support the return of money.
+===
+## The remedies for this topic
+These lines belong to the fixed set of this course. Choose from them, and tell the client the reason as well.
+!rem fraud-guard | Fraud or sudden loss is a danger. Rahu or Ketu is linked with house 2, house 9 or Mercury, or the lords of houses 2 and 11 are both in hard houses. :: The client never shares a code, calls back only on the number printed on the bank card, and turns on the second login step. After a fraud the client calls 1930 and the bank at once. If the client wishes, the client can also read the Durga Chalisa, or help a cleaner on Saturday. ~w The call back breaks the hurry on which every fraud depends. A fast report gives the bank a chance to stop the money. ~d The code rule and the call back stay for life. ~! Never ask the client for a card number, a PIN or a code. ^ Jataka Parijata 11.60; Common tradition; Modern practice
+!rem loss-courage | Courage is low after a loss. The lord of house 8 is Strong, or the Sun or the lord of the rising sign is Weak. :: The client takes one small step each week, and only with a written paper and a part payment in advance. If the client wishes, the client can also offer water to the rising Sun, or sit quietly in the morning light for five minutes. ~w Small steps that succeed bring back trust in one's own judgement. The advance payment closes the door through which the loss came. ~d Do it for twelve weeks. ~! Do not tell a client with low courage to take a large risk. ^ Phaladeepika 15.15 to 15.16; Common tradition; Modern practice
+!together The lord of 2 is in house 12 or 6, and the lord of 11 is in house 6, 8 or 12. The lords of 9 and 11 are together or exchange places :: Wealth can be lost, and it can also be regained. Give the warning and the hope together. ^ Jataka Parijata 11.60; Sarvartha Chintamani 7.101 to 7.102
+!together Rahu or Ketu is linked with house 2 and Mercury. Rahu is linked with house 5 or 9 :: Two lines point to wrong advice and online offers. Check the person and the message before you pay. ^ Modern practice
+!together Jupiter and Venus touch house 9 and its lord, and the lords of 1 and 2 are Strong. Mars is linked with house 2 and is Weak :: Fortune is lost and regained, and haste makes the loss. Check locks, and wait one night. ^ Sarvartha Chintamani 7.99; Modern practice
+!together A planet is linked with houses 2, 6 and 11. A planet is linked with houses 5, 8 and 12 :: One planet can return lost property, and another can bring a loss. Each one works in its own period. ^ Krishnamurti Reader 6
+!together The support is at least double the pressure :: Say that the money is safe or can return. Add the pressure as a small warning. ^ Modern practice
+!together The pressure is at least double the support :: Say that the money needs protection now. Then name the support that is still there. ^ Modern practice
+!together Support and pressure are close to each other :: Both are true. Say the bigger side first, and let the period show when each side comes. ^ Modern practice
+!mistake A thief is named from the chart. :: Speak only about locks, cards and passwords, and send the client to the police.
+!mistake A loss is told from one line. :: Wait for two signs of the same kind and a period.
+!mistake After an online fraud the chart is read first. :: Call 1930 first, then the bank, and read the chart later.
+!point Two signs and a period are needed before you speak of loss.
+!point After an online fraud, the first call goes to 1930.
+!point Never name a thief.
+!point The lords of 9 and 11 together support the return of money.

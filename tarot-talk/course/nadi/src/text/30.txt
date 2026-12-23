@@ -1,0 +1,79 @@
+@ch 30 | Bhrigu Saral Paddhati, a quick second look | Two short rules about Jupiter and Saturn give you a fast second opinion.
+@can use the rule for Jupiter; use the rule for Saturn; join both with a Nadi reading
+>> Sometimes a client has ten minutes. For such a talk you need a method that is short and still sensible. Bhrigu Saral Paddhati means "the easy method of Bhrigu". It was explained in the magazine Saptarishis Astrology, and here you learn its two main rules.
+## Two rules
+!rule S5.7 :: Wherever Jupiter stands, it wakes at least one matter of the sixth and of the tenth house counted from its place.
+!rule S5.8-9 :: Saturn judges the house where it stands. Duties there must be completed, and unfair conduct there has a price. It also moves one matter of the second house counted from its place.
+%steps Jupiter :: Find the house of Jupiter from the rising sign. Count six and ten from it. || Saturn :: Find the house of Saturn. Look at this house and at the house after it. || Ask :: Ask the client about these four houses. || Speak :: Name only one matter for each house.
+You use these rules for the birth chart, and you use them for gochar too.
+===
+## Example: Mukul
+%kundli s=250 chart=mukul || Jupiter is in house 3. The sixth house from it is house 8, and the tenth house from it is house 12. // Saturn is in house 2. The house after it is house 3.
+| Planet{14} | House{12} | What becomes active{26} | How you ask |
+| Jupiter | 3 | House 8 and house 12 become active. | "Do you like research? Do you think about work far away from home?" |
+| Saturn | 2 | House 2 and house 3 become active. | "Do you carry duty for the family money? Do you train a skill every week?" |
+!tip A house has many meanings. Choose the meaning that fits the age and the life of the client. A student and a grandmother do not get the same sentence for house 5.
+### The table for quick counting
+| Jupiter in house{23} | It wakes houses{23} | Saturn in house{23} | It works on houses |
+| 1 | 6 and 10 | 1 | 1 and 2 |
+| 2 | 7 and 11 | 2 | 2 and 3 |
+| 3 | 8 and 12 | 3 | 3 and 4 |
+| 4 | 9 and 1 | 4 | 4 and 5 |
+| 5 | 10 and 2 | 5 | 5 and 6 |
+| 6 | 11 and 3 | 6 | 6 and 7 |
+| 7 | 12 and 4 | 7 | 7 and 8 |
+| 8 | 1 and 5 | 8 | 8 and 9 |
+| 9 | 2 and 6 | 9 | 9 and 10 |
+| 10 | 3 and 7 | 10 | 10 and 11 |
+| 11 | 4 and 8 | 11 | 11 and 12 |
+| 12 | 5 and 9 | 12 | 12 and 1 |
+^ S5.7-9, counted for all houses
+===
+## Conditions and their meaning
+%list bsp | Jupiter and Saturn from the rising sign
+!if {Ju@1,9} :: Jupiter wakes daily work and service, so health habits and duty become a subject. ^ S5.7 =~1
+!if {Ju@5} :: Jupiter wakes career and family money together. ^ S5.7 =+2
+!if {Ju@2,10} :: Jupiter wakes partnership and wishes, and contacts bring something new. ^ S5.7 =+1
+!if {Ju@3,11} :: Jupiter wakes hidden matters, so research and honesty about money are important. ^ S5.7 =~1
+!if {Ju@4} :: Jupiter wakes luck and the own person, and teachers help. ^ S5.7 =+2
+!if {Ju@6} :: Jupiter wakes gains and skills, and effort is paid. ^ S5.7 =+1
+!if {Ju@7} :: Jupiter wakes the home and far places, and a move can be discussed. ^ S5.7 =~1
+!if {Ju@8} :: Jupiter wakes the own person and children or study. ^ S5.7 =~1
+!if {Ju@12} :: Jupiter wakes children, study and faith. ^ S5.7 =+1
+!if {Sa@1} :: The person must take own health habits and promises seriously. ^ S5.8-9 =~1
+!if {Sa@2} :: Family money and words must be handled fairly. ^ S5.8-9 =~1
+!if {Sa@3} :: A skill has to be repeated until it is firm, and brothers and sisters need fairness. ^ S5.8-9 =+1
+!if {Sa@4} :: Duty at home and towards the mother must be completed. ^ S5.8-9 =-1
+!if {Sa@5} :: Study and children need steady attention. ^ S5.8-9 =~1
+!if {Sa@6} :: Daily work is a strength when it is honest. ^ S5.8-9 =+1
+!if {Sa@7} :: A partner or a business partner must be treated fairly. ^ S5.8-9 =-1
+!if {Sa@8} :: Loans, tax and shared money need clean papers. ^ S5.8-9 =-1
+!if {Sa@9} :: Duty towards the father, teachers and values must be kept. ^ S5.8-9 =~1
+!if {Sa@10} :: The career grows through long and correct work. ^ S5.8-9 =+2
+!if {Sa@11} :: Income grows slowly, and friends must be treated fairly. ^ S5.8-9 =+2
+!if {Sa@12} :: Expenses and sleep need order, and old matters must be closed. ^ S5.8-9 =-1
+%list bsp-combo | Special combinations
+!combo {Ju@5 & Sa@10} :: Career is touched by Jupiter and by Saturn, so it is the main subject. ^ S5.7-9+MP =+4
+!combo {Ju@12 & Sa@5} :: Children or study is touched from two sides. ^ S5.7-9+MP =~4
+!combo {Ju@7 & Sa@4} :: The home is touched from two sides, so a decision about the house comes. ^ S5.7-9+MP =~4
+!combo {Ju@2 & Sa@7} :: Partnership is touched from two sides. ^ S5.7-9+MP =~4
+===
+## The number of the rising sign
+!rule S5.11 :: The house with the same number as the rising sign is a large theme of the life. For a Gemini rising sign, sign number 3, this is house 3.
+!example Chaitali has Gemini rising, so house 3 is a large theme. Writing, talks, short journeys and brothers or sisters belong to it.
+%reading chart=chaitali list=bsp,bsp-combo
+!together {Ju@5 & Sa@2} :: Career and family money are one subject for this person. ^ S5.7-9
+!together {Ju@4 & Sa@9} :: Luck comes through teachers, and respect for them is a duty. ^ S5.7-9
+!together The support is much bigger than the pressure :: The quick look is friendly. Go back to the planet of the question. ^ MP
+!together The pressure is much bigger than the support :: Ask which duty has been left open. ^ MP
+!together Support and pressure are close to each other :: The quick look is not enough. Use the complete Nadi reading. ^ MP
+!mistake You give a complete reading from these two rules. :: Use them as a quick second look only.
+!mistake You frighten a client with "damage" of a house. :: Say which duty needs attention.
+!mistake You forget to count the starting house. :: The house of the planet is number 1.
+!point Jupiter wakes the sixth and the tenth house from itself.
+!point Saturn asks for honest duty in its own house and moves the next one.
+!point The house with the number of the rising sign is a large theme.
+## Practice
+?? Jupiter is in house 9. Which houses does it wake? :: It wakes house 2, which is the sixth from house 9, and house 6, which is the tenth from house 9.
+?? Saturn is in house 12. Which houses do you look at? :: You look at house 12 and at house 1.
+?? A client has Leo rising. Which house is a large theme? :: Leo is sign number 5, so house 5 is a large theme.

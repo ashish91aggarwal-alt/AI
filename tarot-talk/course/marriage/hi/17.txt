@@ -19,12 +19,12 @@ Ab inhi months mein baaki checks jodein.
 | 30 December 2026 se 25 January 2027 | Haan | Haan | 31 |
 | 25 January se 26 June 2027 | Haan | Nahi | 28 |
 | 26 June se 20 October 2027 | Haan | Nahi | 31 |
-| 20 October se 27 November 2027 | Haan | Haan | 31 |
-| 29 February se 25 July 2028 | Haan | Nahi | 31 |
+| 20 October se 26 November 2027 | Haan | Haan | 31 |
+| 28 February se 24 July 2028 | Haan | Nahi | 31 |
 
 Pehli line mein har support hai, lekin woh kuch hi weeks ki hai. Jo insaan kisi se mil hi nahi raha, uski shaadi chaar weeks mein nahi hogi. Chauthi line mein wahi support achhi dasha ke das months ke baad aata hai.
 
-**Result:** Sabse achha period 2027 ka doosra half hai, aur uska aakhri hissa sabse strong hai. Agla period 29 February se 25 July 2028 hai.
+**Result:** Sabse achha period 2027 ka doosra half hai, aur uska aakhri hissa sabse strong hai. Agla period 28 February se 24 July 2028 hai.
 
 ====
 ## Client ko kaise kahein
@@ -40,9 +40,9 @@ Dekhein ki yeh answer kya karta hai.
 | Months | Trine | House 7 par double transit |
 | 25 January se 26 June 2027 | Haan | Nahi |
 | 26 June se 20 October 2027 | Nahi | Haan |
-| 27 November 2027 se 29 February 2028 | Haan | Nahi |
-| 29 February se 25 July 2028 | Nahi | Haan |
-| 25 July se 27 December 2028 | Haan | Nahi |
+| 26 November 2027 se 28 February 2028 | Haan | Nahi |
+| 28 February se 24 July 2028 | Nahi | Haan |
+| 24 July se 26 December 2028 | Haan | Nahi |
 
 Dono methods alag months chunte hain. Aisa aksar hota hai. Ise chhupayein nahi. Shani mein Shani ki dasha in sabhi months mein chalti hai, isliye January se October 2027 tak poore time kuch support hai.
 
@@ -57,6 +57,75 @@ Future ka period batane se pehle apna method kisi aisi cheez par test karein jo 
 !remember Kisi published study ne yeh nahi dikhaya hai ki kundli se shaadi ki date chance se behtar batayi ja sakti hai. Apna record honestly rakhein, aur client ko batayein ki reading mein time sabse kam sure hissa hai.
 
 ====
+## Condition se uske matlab tak
+%list month-strength | Months ka ek group kitna strong hai?
+!if Promise, dasha, Guru aur double transit agree karte hain :: Strong support ki baat karein. ^ Modern practice =+5
+!if Promise, dasha aur Guru agree karte hain :: Achhe support ki baat karein. ^ Modern practice =+4
+!if Promise aur dasha agree karte hain, lekin transit quiet hai :: Bina best months ke period ki baat karein. ^ Modern practice =+3
+!if Promise aur transit agree karte hain, lekin dasha quiet hai :: Meetings ki baat karein, shaadi ki nahi. ^ Modern practice =~2
+!if Dasha aur transit agree karte hain, lekin promise halka hai :: Ek asli chance ki baat karein jise mehnat chahiye. ^ Modern practice =~3
+!if Chaar checks mein se sirf ek agree karta hai :: Months ka naam na lein. ^ Modern practice =-2
+%list two-periods | Jab do periods mein competition ho
+!if Pehle period mein do marriage planets hain, aur doosre mein ek hai :: Pehle period ka naam pehle lein. ^ Modern practice =+3
+!if Dono periods barabar hain, aur Guru sirf ek ki help karta hai :: Guru wala period chunein. ^ Modern practice =+3
+!if Dono periods dasha aur Guru mein barabar hain :: Double transit wala period chunein. ^ Modern practice =+2
+!if Sab kuch barabar hai :: Dono ka naam lein, aur pehle aane wala period pehle batayein. ^ Modern practice =~1
+!if Behtar period kai saal door hai :: Use honest tareeke se batayein, aur usse pehle ka chhota chance bhi batayein. ^ Modern practice =~2
+%list past-check | Jab past method se match na kare
+!if Past ki engagement aise period mein hui jiska koi link nahi tha :: Agla period batane se pehle birth time check karein. ^ Modern practice =-3
+!if Achha period bina shaadi ke nikal gaya, kyunki insaan ne mana kiya :: Method galat nahi hai. Wish nahi thi. ^ Modern practice =~2
+!if Achhe period mein engagement hui aur toot gayi :: Us period mein house 6 aur uske lord ko dekhein. ^ K.P. Reader 6 (K.S. Krishnamurti), house 7 =-2
+!if Married client ki shaadi method se match karti hai :: Aap birth time par zyada trust kar sakte hain. ^ Modern practice =+2
+%list month-combos | Special combinations
+!combo Strong period mein shaadi ka aisa mahina hai jise custom mana karta hai :: Engagement abhi karein, aur shaadi ke liye agla allowed mahina chunein. ^ Modern practice =~3
+!combo Family ke do logon ke strong months alag time par hain :: Jiski shaadi hai, uski baat pehle rakhein. ^ Modern practice =~3
+!combo Houses 2, 7 aur 11 ka method bhi yahi period chunta hai :: Is period par zyada trust karein. ^ K.P. Reader 6 (K.S. Krishnamurti), house 7 =+4
+!combo Isi period mein houses 1, 6 aur 10 active hain :: Is period par kam trust karein, lekin uska naam lein. ^ K.P. Reader 6 (K.S. Krishnamurti), house 7 =-3
+## Is topic ko kaise weigh karein
+- Hamesha isi order mein chalein: promise, dasha, Guru, double transit aur chhote checks. Baad ka step pehle wale ko repair nahi kar sakta.
+- Months ki range aur ek doosra period dein. Yeh method kabhi ek din nahi deta.
+## Points ke saath ek case
+Promise, dasha, Guru aur double transit agree karte hain, aur houses 2, 7 aur 11 ka method bhi yahi period chunta hai.
+%reading list=month-strength,month-combos rows=1,9
+===
+## Sabse achhe months ki ek remedy
+!rem months-plan | Client sabse achhe month ka wait karta hai aur kuch nahi karta :: Calendar par har month ke liye ek chhota step likhein. ~w Achha period unki help karta hai jo pehle se step le rahe hain. ~d Yeh agle chhe months tak karein. ^ Modern practice
+@client ritika | Ritika, 28, Jammu ki bank officer | Mere parents har week poochhte hain. Shaadi is saal hogi ya agle saal?
+%step ask
+Ritika ki chhoti cousin ki engagement ho gayi hai, aur family ek date chahti hai. Unhe ek proposal pasand hai. Woh poochhti hain ki kaun se months achhe hain, zyada time chahiye ho to kya hoga, aur sab kuch itna serious kyun lagta hai.
+%step make
+%make chart=ritika
+%step read
+%data card_ritika
+| Kahan dekhein | Kya dikhta hai | Kya matlab hai |
+| House 7 | Surya, Mangal, Budh aur Shani yahan baithe hain. | Bahut log unki shaadi par bolte hain, aur duty ki awaaz tez hai. |
+| House 7 ka lord | Guru house 6 mein weak hai. | Kaam aur chhoti tension unki energy le leti hai. |
+| Navamsha | Guru apne sign mein hai, aur wahan bhi house 7 ka lord hai. | Shuruaat ke baad bond achha ho jaata hai. |
+| Shukra | Yeh house 5 mein strong hai. | Woh jaanti hain ki unhe kaun pasand hai, aur is feeling par trust kar sakti hain. |
+%step dasha
+%dashas chart=ritika
+Shukra ki mahadasha August 2028 tak hai. Budh house 1 aur house 10 ka lord hai aur house 7 mein baitha hai. Isliye unka apna faisla aur shaadi 20 June 2027 tak active hain. Uske baad Ketu ek shaant saal laata hai.
+%data inner_ritika
+%step gochar
+%gochar chart=ritika
+Shani 3 June 2027 tak Pisces mein unke house 7 mein hai. Unke birth ke time bhi Shani isi sign mein tha. Is umar mein log serious mehsoos karte hain aur lambe time ke faisle lete hain. Guru 25 January se 26 June 2027 tak Cancer mein hai. Yeh Pisces se trine hai, jahan Navamsha mein unke house 7 ka lord baitha hai.
+### Months ke teen clues
+| Clue | Kab se | Kab tak |
+| Shukra mein Budh ki dasha | 19 August 2024 | 20 June 2027 |
+| Cancer mein Guru | 25 January 2027 | 26 June 2027 |
+| Dono saath | 25 January 2027 | 20 June 2027 |
+%step weigh
+%reading chart=ritika list=card,early,late,dasha-link
+Dono sides lagbhag barabar hain. Dasha step lene ka reason deti hai, aur house 7 sambhalkar chalne ka reason deta hai.
+%step answer
+!ask Medium | Shaadi is saal hogi ya agle saal? :: 2027 ke pehle hisse mein sabse achha support hai, 25 January se 20 June tak. Aap dono chahein, to engagement ke liye yeh time achha hai.
+!ask Medium | Mujhe zyada time chahiye, to kya hoga? :: Aap time le sakti hain. Agle clear months 26 December 2028 se 29 March 2029 tak hain. Sochkar diya hua answer jaldi wale answer se achha hai.
+!ask High | Sab kuch itna serious kyun lagta hai? :: In months mein Shani aapke shaadi ke house mein hai. Woh paise, ghar aur kaam ke baare mein honest questions maangta hai. Yeh questions poochhiye, aur mann halka ho jaayega.
+%step remedy
+%pick saturn-evening :: Chaar planets house 7 par pressure daalte hain. Unke saath ek halki shaam dikhati hai ki families ke bina dono kaise hain. || transit-jupiter :: Guru January se June tak help karta hai, isliye woh har do weeks mein ek clear baat plan karti hain.
+%step close
+!example "Ritika, apne parents se kahiye: Main unse March ke end tak mil rahi hoon, aur phir apna answer dungi. Yeh ek date hai, aur yeh aapki apni date hai."
+====
 ## Practice
 %kundli s=225 chart=vikram || **Vikram** ka promise clear hai. Uske 2028 se early 2029 tak ke achhe months yahan hain.
 %data win3_vikram
@@ -66,3 +135,18 @@ Future ka period batane se pehle apna method kisi aisi cheez par test karein jo 
 ?? Client poochhta hai, "Kya meri shaadi usse pehle ho sakti hai?" Aap kya kahenge? :: Haan. Us time se pehle kundli special support kam deti hai, lekin shaadi ko rokti nahi hai.
 ?? Do methods alag months chunte hain. Aap kya karenge? :: Khulkar bata dein. Bada period dein aur kahein ki koi ek month alag se strong nahi hai.
 ?? Saare rules agree karein, phir bhi teen weeks ka period weak answer kyun hai? :: Do logon ko milne, baat karne aur faisla karne ka time chahiye. Bahut chhota period practical nahi hai, aur birth time itna exact kam hi hota hai.
+====
+!together Support pressure se kam se kam double hai :: In months ko confidence ke saath batayein, aur phir bhi ek doosri period add karein. ^ Modern practice
+!together Pressure support se kam se kam double hai :: Months na dein. Us agli period ki baat karein jismein zyada agreement hai. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain :: In months ko possible kahein, aur client ko batayein ki kaun sa clue missing hai. ^ Modern practice
+!together Promise, dasha aur double transit agree karte hain :: Is period ko sabse pehle batayein, months ke saath. ^ Modern practice
+!together Do periods ko barabar support hai :: Dono batayein, aur jiski dasha strong hai use pehle rakhein. ^ Modern practice
+!together Transit strong hai, aur promise faint hai :: Achhi meetings ki baat karein. Shaadi ki baat na karein. ^ Modern practice
+!together Pichhla event apni strong period mein nahi aaya :: Apna confidence kam karein, aur birth time check karein. ^ Modern practice
+!mistake Steps ka order badalna :: Har baar promise se dasha aur phir transit par jaayein.
+!mistake Sirf ek date dena :: Months ki range dein, aur ek doosri period bhi.
+!mistake Sirf sahi nikli baatein yaad rakhna :: Jo galat nikla, use bhi notebook mein likhein.
+!point Baad ka step pehle ke step ko kabhi repair nahi kar sakta.
+!point Periods ko rank karein, aur sabse achhi period pehle batayein.
+!point Future ki baat karne se pehle apna method pichhle events par test karein.
+!point Timing reading ka sabse kam certain part hai. Yeh client ko batayein.

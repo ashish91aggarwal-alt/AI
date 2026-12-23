@@ -1,0 +1,70 @@
+@ch 34 | D60 chart padhna | Aap soft aur hard parts use karte hain, aur jab birth time allow kare tab D60 ke barah houses bhi. Aap hamesha ise third voice ki tarah use karte hain.
+@can planet ko uske part se judge kar payenge; D60 ke barah houses mein planet padh payenge; three charts ko ek sentence mein jod payenge
+!rule Jataka Tattva F.56, F.100 aur G.7 :: Jab house 4 ka lord D60 ke achhe part mein ho, to insaan khush hota hai aur uska ghar tikta hai. Jab house 5 ka lord achhe part mein ho, to insaan bahut clever hota hai.
+!rule Jataka Parijata 12.95 :: D60 ke soft part mein house 4 ka strong lord insaan ko shaant aur mind mein saaf banata hai.
+Purani books D60 se lambi stories nahi banati. Woh ek simple rule use karti hain. Soft part ka planet apna result zyada aasani se deta hai. Hard part ke planet ko zyada kaam karna padta hai. Yeh ise use karne ka sabse safe tareeka hai, aur ismein D60 ka rising sign nahi chahiye.
+%steps Question ka planet chuniye :: Talent ke liye house 5 ka lord lijiye, peace ke liye house 4 ka lord, aur main lesson ke liye Atmakaraka. || Uska part dhoondhiye :: Table mein dekhiye ki woh soft hai ya hard. || Birth chart se compare kijiye :: Hard part ka strong planet kaam kar sakta hai. Soft part ke weak planet ko help milti hai. || Ek sentence boliye :: Part ka naam chhod dijiye.
+## Condition list: soft aur hard parts
+%list d60-parts
+!if Planet strong hai aur soft part mein hai :: Gift aasani se aata hai aur rehta hai. ^ Jataka Tattva G.7, extended =+3
+!if Planet strong hai aur hard part mein hai :: Insaan mein mushkil subject ke liye strength hai. ^ Modern practice =~2
+!if Planet weak hai aur soft part mein hai :: Subject naazuk hai, aur kind help mil jaati hai. ^ Modern practice =+2
+!if Planet weak hai aur hard part mein hai :: Subject ko kai saal patience chahiye. ^ Jataka Tattva G.17, extended =-3
+!if Atmakaraka soft part mein hai :: Insaan main lesson ko zyada struggle ke bina accept karta hai. ^ Modern practice =+2
+!if Atmakaraka hard part mein hai :: Insaan pehle main lesson se ladta hai, aur phir use sikhata hai. ^ Modern practice =-2
+!if House 4 ka lord soft part mein hai :: Insaan ko inner peace aur tikne wala ghar milta hai. ^ Jataka Tattva F.56 aur F.100 =+2
+!if House 5 ka lord soft part mein hai :: Talent quick aur clear hai. ^ Jataka Tattva G.7 =+2
+!if House 9 ka lord hard part mein hai :: Faith aur luck kamane padte hain. ^ Jataka Parijata 14.96, extended =-2
+!if House 2 ka lord hard part mein hai :: Paisa thoda-thoda aata hai, ya uspar dhyan rakhna padta hai. ^ Jataka Tattva D.10, extended =-2
+!if Seven planets mein se five ya zyada soft parts mein hain :: Life birth chart se zyada halki lagti hai. ^ Modern practice =+2
+!if Seven planets mein se five ya zyada hard parts mein hain :: Insaan is life mein bahut kuch par kaam karta hai. 100 mein se lagbhag 15 charts mein aisa hota hai. ^ Modern practice =-2
+===
+## Condition list: D60 ke houses mein planets
+Yeh list tabhi use kijiye jab birth time minute tak exact ho.
+%list d60-houses
+!if D60 ke house 1 mein benefic hai :: Insaan is life mein kind nature lekar aata hai. ^ Modern practice =+1
+!if D60 ke house 1 mein malefic hai :: Insaan strong will lekar aata hai, aur use use soft karna hai. ^ Modern practice =~1
+!if D60 ke house 2 mein planet hai :: Speech, values aur family habits saath aaye hue saamaan ka part hain. ^ Modern practice =~1
+!if D60 ke house 3 mein planet hai :: Courage aur skill pehle se trained hain aur use hone ka wait karte hain. ^ Modern practice =+1
+!if D60 ke house 4 mein planet hai :: Ghar ki feeling main subject hai. ^ Modern practice =~1
+!if D60 ke house 5 mein planet hai :: Art, salah ya prayer ka talent saath aata hai. ^ Modern practice =+1
+!if D60 ke house 6 mein planet hai :: Service, discipline ya purana conflict poora hona chahta hai. ^ Modern practice =-1
+!if D60 ke house 7 mein planet hai :: Insaan sabse zyada kareebi partners se seekhta hai. ^ Modern practice =~1
+!if D60 ke house 8 mein planet hai :: Insaan loss aur depth ko jaanta hai, aur trust karna seekhta hai. ^ Modern practice =-1
+!if D60 ke house 9 mein planet hai :: Teachers aur faith purana support hain. ^ Modern practice =+1
+!if D60 ke house 10 mein planet hai :: Insaan public ke liye ek kaam lekar aata hai. ^ Modern practice =~1
+!if D60 ke house 11 mein planet hai :: Friends aur groups insaan ki help karte hain. ^ Modern practice =+1
+!if D60 ke house 12 mein planet hai :: Insaan silence aur freedom ki wish lekar aata hai. ^ Modern practice =~1
+!if D60 ke rising sign ka lord D60 ke house 1, 4, 5, 7, 9 ya 10 mein hai :: Insaan jo laata hai use use kar sakta hai. ^ Modern practice =+2
+!if D60 ke rising sign ka lord D60 ke house 6, 8 ya 12 mein hai :: Gift free hone se pehle insaan ko safai karni padti hai. ^ Modern practice =-2
+## Khaas combinations: three charts saath mein
+%list three-charts
+!combo Planet birth chart mein weak hai, D9 mein achhi jagah hai aur D60 ke soft part mein hai :: Mushkil shuruaat asli gift ban jaati hai, aur do charts ismein agree karte hain. ^ Modern practice =+5
+!combo Planet birth chart mein strong hai, D9 mein achhi jagah nahi hai aur D60 ke hard part mein hai :: Success dikhti hai, aur use enjoy karne ke liye insaan ko andar kaam karna hai. ^ Modern practice =-4
+!combo Planet three charts mein strong hai :: Yeh chart ka anchor hai. Insaan har crisis mein uspar depend kar sakta hai. ^ Modern practice =+5
+!combo Planet three charts mein weak hai :: Is subject ko patience, doosron ki help aur chhote steps chahiye. ^ Modern practice =-5
+!combo Atmakaraka aur Chandra dono soft parts mein hain :: Dil aur main lesson friends hain. ^ Modern practice =+4
+## Poora example: Naman ka Shukra aur Guru
+%data d60_naman
+| Question | Shukra | Guru |
+| Birth chart mein woh kitna strong hai? | Woh house 4 mein strong hai. | Woh house 12 mein weak hai. |
+| D9 mein woh kahan hai? | Woh Pisces mein exalted hai. | Woh Taurus mein hai, jo Shukra ka sign hai. |
+| D60 mein uska part kaisa hai? | Woh part 40 mein hai, jo hard part hai. | Woh part 54 mein hai, jo soft part hai. |
+Shukra clear gift hai, aur hard part dikhata hai ki use ek purpose chahiye. Guru weak hai aur use soft part se help milti hai, isliye faith kind logon ke zariye wapas aata hai.
+!example "Pyaar, beauty aur achha ghar aapki life ki strong side hain. Agar kabhi aap poochhte hain ki yeh kaafi kyun nahi hain, to yeh sign hai ki aap inhe share karna chahte hain. Trust mein kind teachers ko apni help karne dijiye. Woh side dheere aur achhe se badhti hai."
+!together Atmakaraka weak hai aur soft part mein hai :: Lesson difficult hai, aur insaan uske saath patient hai. Kind help aati hai. ^ Modern practice
+!together Atmakaraka strong hai aur hard part mein hai :: Insaan khud par hard kaam kar sakta hai. Use boliye ki uske paas strength hai. ^ Modern practice
+!together House 5 ka lord soft part mein hai aur house 9 ka lord hard part mein :: Talent quick hai, aur luck kamana padta hai. Insaan ko apna kaam dikhana chahiye. ^ Modern practice
+!together Support pressure se kam se kam double hai :: Boliye ki insaan is life mein kuch achha lekar aaya hai, aur subject ka naam lijiye. ^ Modern practice
+!together Pressure support se kam se kam double hai :: Boliye ki is subject ko patience chahiye, aur birth chart ki sabse strong help jodiye. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain :: Kam boliye. Birth chart aur D9 ko follow kijiye. ^ Modern practice
+!mistake Aap D60 se past life ki story sunate hain. :: Purani books sirf poochhti hain ki part soft hai ya hard. Usi par rahiye.
+!mistake Ek planet hard part mein hai, aur aap client ko darate hain. :: Strong planet wahan achha kaam kar sakta hai. Use birth chart se compare kijiye.
+!mistake Aap har client ke liye D60 ke saare planets padhte hain. :: Ek question aur ek planet chuniye.
+!point Soft aur hard parts planet ki tone badalte hain.
+!point Jo planet teeno charts mein strong hai, woh life ka anchor hai.
+!point Jo planet teeno charts mein weak hai, use help aur chhote steps chahiye.
+?? Purani books D60 ko kaise use karti hain? :: Woh dekhti hain ki planet soft part mein hai ya hard part mein. Woh usse lambi story nahi banati.
+?? Atmakaraka hard part mein hai. Iska kya matlab hai? :: Insaan pehle main lesson se ladta hai, aur phir use doosron ko sikhata hai.
+?? Kya aap Naman ke liye D60 ke houses padh sakte hain? :: Sirf tab, jab unka birth time minute tak exact ho, kyunki D60 ka rising sign har do minutes mein badalta hai.
+?? Kya aap client ko part ka naam batate hain? :: Nahi. Aap matlab ek kind sentence mein batate hain aur naam chhod dete hain.

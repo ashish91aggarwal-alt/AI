@@ -35,5 +35,45 @@ Count the malefics in the second and in the eighth from the starting point.
 %drill special chart=bharat,daksha,jatin
 %sheet easy | 25 | 15 | Eight Varnada Lagnas
 %drill varnada n=8 seed=61
+%% new sheets
+%sheet medium | 24 | 15 | What does this yoga bring?
+%drill condmean list=yoga-rise,yoga-money,yoga-learning,yoga-break n=10 seed=28
+%sheet easy | 25 | 15 | Money and power at the special points
+%drill condmean list=hl-planet,gl-planet,points-combo n=10 seed=29
+%sheet medium | 26 | 15 | What does this say about work?
+%drill condmean list=amk-stand,field,work-time,work-combo n=10 seed=30
+%sheet medium | 27 | 15 | What does this say about marriage?
+%drill condmean list=partner,marriage-time,marriage-combo n=10 seed=31
+%sheet medium | 28 | 15 | What does this say about money?
+%drill condmean list=income,saving,money-combo n=10 seed=32
+%sheet medium | 29 | 15 | What does this say about the family?
+%drill condmean list=relatives,family-arudha,family-combo n=10 seed=33
+%sheet medium | 30 | 15 | What does this say about energy and rest?
+%drill condmean list=energy,energy-periods n=10 seed=34
+%sheet medium | 24 | 25 | Find the yogas of Daksha
+%drill find chart=daksha set=yogas n=8 seed=35
+%sheet medium | 26 | 25 | Find the conditions of work: Tarun
+%drill find chart=tarun set=work n=8 seed=36
+%sheet medium | 28 | 25 | Find the conditions of money: Jatin
+%drill find chart=jatin set=money n=8 seed=37
+%sheet hard | 2, 24 | 30 | Weigh the yogas of Sonal
+%drill weigh chart=sonal set=yogas
+@@ !example Sonal can become well known and prosperous. Money does not stay by itself, so she needs a fixed plan for savings.
+%sheet hard | 2, 26 | 30 | Weigh the work of Sameer
+%drill weigh chart=sameer set=work
+@@ !example Nothing speaks against the career of Sameer. He can get a visible post, and this period supports a new role or a rise.
+%sheet hard | 2, 27 | 30 | Weigh the marriage of Naveen
+%drill weigh chart=naveen set=marriage
+@@ !example Naveen can find a partner with a strong will from another place, and married life can bring comfort. The time is not clear yet, so he should not hurry and should ask people he trusts.
+%sheet hard | 2, 28 | 30 | Weigh the money of Girish
+%drill weigh chart=girish set=money
+@@ !example Money goes out faster than it comes, and the income changes. Girish earns through effort and contests, so a fixed saving on payday is his first step.
+%sheet hard | 2, 29 | 30 | Weigh the family of Jatin
+%drill weigh chart=jatin set=family
+@@ !example Children or students are at the centre of the life of Jatin. The home needs more care now, and kind limits help his mother and his partner to live in peace.
+%sheet hard | 2, 30 | 30 | Weigh the energy of Girish
+%drill weigh chart=girish set=energy
+@@ !example Girish has good energy and recovers quickly. He uses too much of it, so movement in the day and a fixed rest at night help him.
+%% end of new sheets
 ====
 %answers

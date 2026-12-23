@@ -43,7 +43,63 @@ Harish ke ab tak do votes nahi mein hain. Iska matlab yeh **nahi** ki woh bimaar
 !caution Client ko total kabhi mat bataiye. "Aapka health card Low hai" sun kar koi bhi dar jayega. Yeh galat bhi hai, kyunki card chart ko naapta hai, body ko nahi.
 !example "Harish ji, aapke chart mein waste karne wali extra energy nahi dikhti. Aap fixed time par chalte hain to lambe time tak tikte hain. Thakan ke kai reason ho sakte hain, isliye pehle poora check-up karwa lijiye. Uske baad aapka din plan karenge."
 !remember Card par Low ka matlab hai "sirf chart dekh kar main tasalli nahi de sakti". Iska matlab "yeh insaan bimaar hai" kabhi nahi hota. High ka matlab "check-up ki zaroorat nahi" bhi nahi hota.
+## Agar yeh hai, to matlab yeh hai: pehla vote
+Is course ke har topic mein ab conditions aur unke matlab ki list hai. Pehla hissa woh hai jo aapko chart mein dikhta hai. Doosra hissa woh hai jiski taraf condition ishara karti hai. List ki line ek pointer hai, faisla kabhi nahi.
+
+%list first-vote
+!if {L1@1,4,5,7,9,10} :: Body ko aaraam hai, aur woh achhi tarah recover karti hai. ^ Brihat Parashara Hora Shastra 12.1 se 12.3 =+3
+!if {L1@6,8,12} :: Body ka aaraam kam hai, isliye regular care zyada zaroori hai. ~~ {Jupiter>L1} ^ Brihat Parashara Hora Shastra 12.1 =-3
+!if {L1=debilitated or L1=combust or L1=enemy} House 1 ka lord debilitated hai, combust hai ya enemy ke sign mein hai :: Natural strength kam hai, isliye uski jagah achhi habits leni hongi. ~~ {Jupiter>L1} ^ Brihat Parashara Hora Shastra 12.1 =-3
+!if {L1@6,8,12 & L1+malefic} :: Body ka aaraam kam hai. Do habits dijiye aur check-up ki ek date. ~x {L1=own or L1=exalted} ^ Brihat Parashara Hora Shastra 12.1 =-4
+!if House 1 ka lord house 6 ke lord se zyada strong hai :: Body takleef par jeet jati hai. ^ Phaladeepika 16.17 =+2
+!if House 6 ka lord house 1 ke lord se zyada strong hai :: Takleef insaan ki ummeed se zyada time leti hai. ~~ Guru house 6 ke lord ko dekhta hai ^ Phaladeepika 16.17 =-2
+!if {Sun@1 & !rising=Leo & !benefic@1 & !benefic>1 or Sun>1 & !rising=Leo & !benefic@1 & !benefic>1 or Mars@1 & !rising=Aries,Scorpio & !benefic@1 & !benefic>1 or Mars>1 & !rising=Aries,Scorpio & !benefic@1 & !benefic>1 or Saturn@1 & !rising=Capricorn,Aquarius & !benefic@1 & !benefic>1 or Saturn>1 & !rising=Capricorn,Aquarius & !benefic@1 & !benefic>1 or Rahu@1 & !benefic@1 & !benefic>1 or Ketu@1 & !benefic@1 & !benefic>1} House 1 mein koi harsh planet hai ya use dekhta hai. Woh house 1 ka lord nahi hai, aur koi gentle planet help nahi karta :: Body ko bahar se pressure mehsoos hota hai. ^ Brihat Parashara Hora Shastra 12.1 se 12.3 =-2
+!if {benefic@1 or benefic>1} Koi gentle planet Lagna mein hai ya Lagna ko dekhta hai :: Body ko protection hai. ^ Brihat Parashara Hora Shastra 12.1 se 12.3 =+2
+!if {malefic@2 & malefic@12} :: Body par dono taraf se pressure hai, isliye rest aur khane mein order chahiye. ~~ {Jupiter>1} ^ Phaladeepika 6.11 =-3
+!if {benefic@2 & benefic@12} :: Body dono taraf se safe hai. ^ Phaladeepika 6.11 =+3
+!if {Sun=weak} :: Roz ki energy kam rehti hai, khaaskar subah. ^ Phaladeepika 14.2 =-1
+!if {Moon=weak} :: Neend, hunger aur mood jaldi badalte hain. ^ Phaladeepika 14.3 =-1
+### Pehle vote ke special combinations
+
+%list first-vote-combinations
+!combo {L1=weak & malefic@1} :: Yeh sabse clear sign hai ki body ko support chahiye. ~~ {Jupiter>1} ^ Brihat Parashara Hora Shastra 12.1 =-4
+!combo {L1@angle & Jupiter@angle & !malefic@1,4,5,7,9,10} House 1 ka lord aur Guru dono angle mein hain, aur kisi angle ya trine mein harsh planet nahi hai :: Purani books mein yeh health ke sabse achhe combinations mein se ek hai. ^ Jataka Parijata 11.34 =+5
+!combo House 1 ka lord house 6 ke lord se strong hai, koi gentle planet use dekhta hai, aur house 4 ka lord angle ya trine mein strong hai :: Body strong hai, aur roz ki life aaraam se chalti hai. ^ Sarvartha Chintamani 2.108 =+4
+!combo {Mercury@Moon6,7,8 & Jupiter@Moon6,7,8 & Venus@Moon6,7,8} :: Yeh achhi health aur himmat deta hai. Yeh Adhi yoga hai. ~~ Teenon mein se koi ek combust hai ^ Brihat Jataka 13.2 =+4
+## Lines alag baat karein to weigh kaise karein
+Ek chart mein list ki do lines aksar alag alag baat karti hain. Ek line strength dikhati hai, aur doosri weakness ki taraf ishara karti hai. Sirf woh line mat chuniye jo aapko pasand hai. Har line ke points hain, aur aap unhe har baar inhi paanch steps mein use karte hain.
+%steps Jo present hai use likhiye :: Har woh condition likhiye jo aapko chart mein dikhti hai, aur jo nahi dikhti use chhod dijiye. || Combination use kijiye :: Jab special combination present ho, to uske alag alag hisse dobara mat giniye. || Points theek kijiye :: Strong planet support ka 1 point badhata hai, ya pressure ka 1 point ghatata hai. Weak planet iska ulta karta hai. Line mein likhe "Zyada asar" aur "Kam asar" bhi aise hi kaam karte hain. Badlaav kabhi 1 se zyada nahi hota, aur cancel hui line ke 0 points hote hain. || Dono sides jodiye :: Support alag jodiye, aur pressure alag jodiye. Jab ek hi planet dono de, to sirf unka difference rakhiye. || Result padhiye :: Jab ek side doosri se double ya zyada ho, to wahi answer hai. Warna dono baatein sach hain, aur badi side pehle bolte hain. Kul 3 se kam points hon to chart bahut kam dikha raha hai.
+| Points | Kahan se aate hain |
+| 4 ya 5 | Special combination se. |
+| 3 | Jis house ko padh rahe hain, uske lord se. Uski jagah, uske saath ke planets aur uski state dekhiye. |
+| 2 | Us house mein baithe planet se, ya saath baithe do planets se. |
+| 1 | Nazar, natural ruler, sign, nakshatra ya transit se. |
+^ Phaladeepika 14.1 mein do ya teen agree karne wale signs chahiye. Brihat Jataka 8.23 mein do results wale ek planet ka rule hai. Points ginne ka tarika modern hai.
+### Health ki baat mein result ka matlab
+| Result | Aap kya karte hain |
+| Support saaf zyada hai. | Strength boliye, aur normal check-ups yaad dilaiye. |
+| Dono sach hain. | Pehle strength boliye. Phir ek habit dijiye. |
+| Pressure saaf zyada hai. | Ek pyaara question poochiye, ek habit dijiye aur check-up suggest kijiye. |
+| Points 3 se kam hain. | Boliye ki chart yahan shaant hai, aur roz ki habits par baat kijiye. |
+Points batate hain ki **kya** bolna hai. Health card ke teen votes batate hain ki aap **kitne sure** hain. Aapko dono chahiye.
+### Harish ka pehla vote, points ke saath
+%reading chart=harish list=first-vote,first-vote-combinations
+### Kavita ka pehla vote, points ke saath
+%reading chart=kavita list=first-vote,first-vote-combinations
+!caution Body ke ek part ke liye sirf points kaafi nahi hain. Teen alag planets bhi us part ki taraf ishara karne chahiye. Chapter 20 mein yeh samjhaya gaya hai.
 ?? Health reading mein sabse zaroori planet kaun sa hai? :: House 1 ka lord, kyunki house 1 body hai.
 ?? Harish ka Lagna Capricorn hai, aur Shani house 1 ko dekh raha hai. Harsh planets ki ginti mein Shani ko kyun chhoda? :: Capricorn ka lord Shani hai, yaani woh unke house 1 ka lord hai. Planet apne ghar ko bachata hai.
 ?? Vote 1 kitne total par haan hota hai? :: 4 mein se 3 ya usse zyada par.
 ?? Client ke card mein ek vote haan hai. Card ke baare mein client ko kya batayenge? :: Kuch nahi. Card aapka apna working paper hai. Baat habits, check-up aur doctor ki hogi.
+!together First vote ka support kaafi bada hai :: Boliye ki body ka base strong hai, aur normal check-ups yaad dilaiye. ^ Modern practice
+!together First vote ka pressure kaafi bada hai :: Ek pyaara question poochiye, rest ka ek fixed time dijiye aur check-up suggest kijiye. ^ Modern practice
+!together Vote 1 haan hai aur Vote 2 nahi hai :: Body ka base achha hai, aur habits use protect karti hain. ^ Modern practice
+!together Vote 1 nahi hai aur Vote 2 haan hai :: Shuruaat slow hai, par andar ki strength support deti hai. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain :: Dono sach hain. Badi side pehle boliye, phir ek habit dijiye. ^ Modern practice
+!together Special combination bhi hai aur uske alag hisse bhi :: Sirf combination ko giniye. ^ Modern practice
+!mistake House 1 ke lord ko house 1 par harsh planet ginna. :: Use is ginti se bahar rakhiye, kyunki planet apne house ko protect karta hai.
+!mistake Client ko bolna, "Aapka health card Low hai." :: Sirf habits aur check-up ki baat kijiye.
+!mistake Do lines alag hon to apni pasand ki line chunna. :: Dono sides ke points jodiye.
+!point Health reading mein house 1 ka lord sabse zaroori planet hai.
+!point 3 points se Vote 1 haan hota hai.
+!point Points batate hain ki kya bolna hai, aur votes batate hain ki aap kitne sure hain.

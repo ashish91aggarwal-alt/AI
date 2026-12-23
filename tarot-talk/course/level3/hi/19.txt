@@ -55,8 +55,60 @@ Ek house ke do planets teesre planet jaisa kaam kar sakte hain. Ise [[artificial
 ^ Lal Kitab 1940, Armaan 13, aur Lal Kitab 1952
 ===
 %kundli s=250 lagna=1 t=1:Surya,Budh;2:Mangal,Ketu;8:Rahu;10:Chandra,Guru,Shani;12:Shukra hl=10b || Suresh ka birth 30 December 1980 ko subah 8:00 baje Ahmedabad mein hua. // House 10 mein Guru aur Shani saath baithe hain. Yeh dharmi chart hai. // House 1 mein Surya ke saath Budh achhe Mangal jaisa kaam karta hai.
-## Meera ke chart par practice
-%data lk_meera
+## Conditions aur unka matlab
+### Ek house mein do planets
+%list c19-a
+!if Guru aur Surya ek house mein hain :: Father aur bachche ka good luck ek saath chalta hai. ^ Lal Kitab 1941, page 217 se =+2
+!if Guru aur Chandra saath mein house 2 ya 3 mein hain :: Income, maa ki khushi aur family property badhti hai. ^ Lal Kitab 1941, page 217 se =+2
+!if Guru aur Mangal ek house mein hain :: Paisa aur helpers achhe hote hain. ^ Lal Kitab 1941, page 217 se =+2
+!if Guru aur Budh ek house mein hain :: Dono ek doosre ko baandhte hain, isliye insaan doosron ko guide karta hai par apne raste par doubt karta hai. ^ Lal Kitab 1941, page 217 se =~2
+!if Guru aur Shani ek house mein hain :: Insaan satisfied rahe to opposition ke baad bhi paisa aata hai. ^ Lal Kitab 1941, page 217 se =+2
+!if Surya aur Budh ek house mein hain :: Insaan samajhdaar hota hai aur maths mein achha hota hai. Seniors ke decisions uske liye achhe jaate hain. ^ Lal Kitab 1941, page 217 se =+2
+!if Chandra aur Mangal ek house mein hain :: Insaan ke paas authority aur achha paisa hota hai. ^ Lal Kitab 1941, page 217 se =+2
+!if Chandra aur Budh ek house mein hain :: Insaan ko darr aur doubt hota hai. ~~ Pair house 4 mein hai. ^ Lal Kitab 1941, page 217 se =-2
+!if Shukra aur Mangal ek house mein hain :: Paisa aur family saath mein badhte hain. ^ Lal Kitab 1941, page 217 se =+2
+!if Shukra aur Budh ek house mein hain :: Health aur income achhi hoti hai. Property aur imaandari ka paisa tikta hai. ^ Lal Kitab 1941, page 217 se =+2
+!if Shukra aur Shani ek house mein hain :: Shani naram ho jaata hai, aur property badhti hai. ^ Lal Kitab 1941, page 217 se =+2
+!if Mangal aur Shani ek house mein hain :: Shani ka result double ho jaata hai, aur insaan mein himmat aur patience hota hai. ^ Lal Kitab 1941, page 217 se =+2
+### Do planets ke beech nazar
+%list c19-b
+!if Surya Shani ko dekhta hai :: Insaan strong hota hai aur technical kaam seekhta hai. ^ Lal Kitab 1941, pages 222, 264 aur 271 =+1
+!if Shani Surya ko dekhta hai :: Ghar ke comforts badhte hain, aur insaan ko maths ya building ka kaam pasand hota hai. ^ Lal Kitab 1941, pages 222, 264 aur 271 =+1
+!if Chandra aur Budh ek doosre ko poori nazar se dekhte hain :: Mann darta hai aur use shaanti chahiye. Aadhi nazar mein asar chhota hota hai. ~~ Woh ek doosre ko sirf aadhi nazar se dekhte hain. ^ Lal Kitab 1941, pages 222, 264 aur 271 =-1
+!if Mangal Guru aur Chandra ko dekhta hai :: Paisa, family aur padhai, teeno achhe hote hain. ^ Lal Kitab 1941, pages 222, 264 aur 271 =+1
+!if Shani Guru aur Chandra ko dekhta hai :: Aas paas ke logon ko is insaan se gain hota hai. ^ Lal Kitab 1941, pages 222, 264 aur 271 =+1
+### Do planets ke beech ki doori
+%list c19-c
+!if Baad wala planet pehle wale se house 3 mein hai :: Woh ek doosre ki help karte hain. ^ Lal Kitab 1952, pages 108 aur 112 =+1
+!if Baad wala planet pehle wale se house 7 mein hai :: Us house ke relatives ke liye asar ulta ho jaata hai. ^ Lal Kitab 1952, pages 108 aur 112 =~1
+!if Baad wala planet pehle wale se house 8 mein hai :: Apna time aane par woh takraate hain. House 9 aur 2 alag hain, aur woh gain laate hain. ^ Lal Kitab 1952, pages 108 aur 112 =-1
+### Special combinations
+%list c19-p
+!combo Mangal aur Budh saath mein house 8 mein hain :: Yeh jodi achhi hai, chahe dono akele mein kathin hon. ^ Books neeche =+4
+!combo Shukra aur Ketu saath mein house 9 mein hain :: Yeh jodi bahut achhi hai. ^ Books neeche =+4
+!combo Shani house 11 mein ya Guru ke saath hai, ya Rahu ya Ketu house 4 mein ya Chandra ke saath hai :: Kathin planets bura nahi karte. ^ Books neeche =+4
+!combo Surya Budh ke saath hai :: Budh apne time ke pehle aadhe hisse mein chup rehta hai, aur Surya ka bura nahi hota. ^ Books neeche =+4
+^ Lal Kitab 1952, pages 43 aur 231, aur Lal Kitab ke Farmaan 1939, Farmaan 118
+### Ek case, weigh karke
+Maan lijiye Chandra aur Budh ek house mein hain. Mangal Guru aur Chandra ko dekhta hai.
+%reading list=c19-a,c19-b rows=8,16
+!together Support pressure se bahut bada hai :: Planet jaaga hua hai aur bina push ke achha result de sakta hai. ^ Aaj ki practice
+!together Pressure support se bahut bada hai :: Pair ya soya hua planet result ko rokta hai, isliye chhoti habit help kar sakti hai. ^ Aaj ki practice
+!together Support aur pressure paas paas hain :: Result kuch din aata hai aur kuch din rukta hai. Pair ko last mein padhiye, kyunki final baat usi ki hai. ^ Aaj ki practice
+!together Planet akele mein achha hai aur jodi mein kathin hai :: Jodi ko sabse aakhir mein padhiye, aur final baat usi ki maaniye. ^ Lal Kitab 1952, pages 99, 115, 172 aur 231
+!together Do male planets ek house mein hain :: Woh enmity chhod dete hain aur friendship rakhte hain. Male planets Guru, Surya aur Mangal hain. ^ Lal Kitab 1952, pages 99, 115, 172 aur 231
+!together Pehle wala house aur baad wala house alag baat kehte hain :: Pehle wala house apna asar baad wale mein daalta hai, isliye wahin se shuru kijiye. ^ Lal Kitab 1952, pages 99, 115, 172 aur 231
+!together Planet achha hai aur soya hua hai :: Promise maujood hai, aur ek habit ya event use jagata hai. ^ Aaj ki practice
+!together Planet kathin hai aur soya hua hai :: Insaan ko darayiye mat, aur planet ko remedy se jagayiye mat. ^ Aaj ki practice
+!mistake Soye hue planet ko bura planet kehna. :: Kahiye ki use habit, insaan ya saal se ek push chahiye.
+!mistake Nazar ko planet se dhoondhna. :: House dekhiye. Nazar us house par depend karti hai jahan planet baitha hai.
+!mistake Mushkil planet ko remedy se jagana. :: Use soya rehne dijiye, aur insaan ko daraiye mat.
+!mistake Mushkil pair ke dono planets ke khilaf kaam karna. :: Dono mein se ek ko shaant kijiye, isse pair toot jaata hai.
+!point Jo planet apne pakka ghar mein ho woh jaaga hua hai. Jo planet doosre planet ko dekhta ho woh bhi jaaga hua hai.
+!point Soye hue house ko woh planet jagata hai jiska naam table mein us house ke saath hai.
+!point Ek house ke do planets teesre planet ki tarah kaam kar sakte hain, jise artificial planet kehte hain.
+!point Pair ko last mein padhte hain, aur final baat usi ki hoti hai.
+===
 ?? Meera ke kaun se planets jaage hue hain? :: Guru aur Shukra jaage hue hain. Woh house 1 mein hain aur house 7 ko dekhte hain, jahan Chandra hai. Shani house 6 mein hai aur house 12 ko dekhta hai, jahan Surya aur Budh hain, isliye woh bhi jaaga hua hai.
 ?? Unka Mangal best house mein hokar bhi soya hua kyun hai? :: House 10 kisi house ko nahi dekhta, aur woh Mangal ka pakka ghar nahi hai. Isliye Mangal khud se kaam nahi karta.
 ?? Unke house 4 ko kaun sa planet jagata hai? :: Use Chandra jagata hai.

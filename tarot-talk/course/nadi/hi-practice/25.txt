@@ -1,0 +1,30 @@
+@ch 25 | Mahadasha, antardasha aur teen clocks | Do lords saath bolte hain, aur teen clocks vote karti hain.
+%sheets
+%sheet medium | 29 | 15 | Bhupesh ki antardashas
+%drill dashapair chart=bhupesh
+%sheet medium | 29 | 15 | Kusum ki antardashas
+%drill dashapair chart=kusum
+%sheet medium | 29 | 15 | Sohail ki antardashas
+%drill dashapair chart=sohail
+%sheet medium | 29 | 15 | Lopa ki antardashas
+%drill dashapair chart=lopa
+%sheet easy | 29 | 15 | Mahadasha ke lord ka matlab
+%drill condmean list=dasha-lord n=8 seed=1116 high=66
+%sheet easy | 29 | 15 | Dasha ke do lords saath mein
+%drill condmean list=dasha-pair n=9 seed=1117 high=62
+%sheet hard | 27, 28, 29 | 20 | Yatin ke liye teen clocks, jo kaam ke baare mein poochte hain
+%drill clocks chart=yatin planet=Saturn months=2027-08,2027-12
+%sheet hard | 27, 28, 29 | 20 | Naresh ke liye teen clocks, jo paise ke baare mein poochte hain
+%drill clocks chart=naresh planet=Venus months=2027-03,2028-10
+%sheet hard | 27, 28, 29 | 20 | Sharmila ke liye teen clocks, jo padhai ke baare mein poochti hain
+%drill clocks chart=sharmila planet=Mercury months=2027-04,2028-03
+%sheet hard | 27, 28, 29 | 20 | Urvashi ke liye teen clocks, jo ghar ke baare mein poochti hain
+%drill clocks chart=urvashi planet=Mars months=2027-02,2027-08
+%sheet hard | 27, 28, 29 | 20 | Dinkar ke liye teen clocks, jo shaadi ke baare mein poochte hain
+%drill clocks chart=dinkar planet=Venus months=2027-04,2028-08
+%sheet hard | 27, 28, 29 | 20 | Sangeeta ke liye teen clocks, jo kaam ke baare mein poochti hain
+%drill clocks chart=sangeeta planet=Saturn months=2027-04,2028-05
+%sheet medium | 27, 28, 29 | 15 | Time ke baare mein mistake dhoondhiye
+%drill wrong ch=27,28,29,30,31 n=7 seed=1118
+%sheet medium | 27, 28, 29 | 20 | Time ke baare mein combined results
+%drill together ch=27,28,29,30 n=7 seed=1119

@@ -1,0 +1,90 @@
+@ch 47 | Ek poora example, part 1: chart banana | Tanvi aapko date, time aur place deti hain. Aap usse chart, soul planet, dashas aur gochar ka table banate hain.
+@can birth time se Lagna calculate kar payenge; nine planets haath se rakh payenge; D9 signs nikaal payenge; mahadasha, antardasha aur transit ke houses calculate kar payenge
+>> Tanvi 30 saal ki hain, aur Indore mein ek chhoti design team lead karti hain. Pune ki ek company ne unhe badi position offer ki hai. Unki mother Indore mein akeli rehti hain. Woh kehti hain, "Sab mujhe congratulations bolte hain, aur mujhe neend nahi aati."
+%facts Birth date: 3 September 1996; Time: 3:35 PM; Place: Indore; Reading ki date: 23 December 2026
+Unke five questions hain. Kuch bhi calculate karne se pehle aap unhe word by word likhte hain.
+| Number | Unka question |
+| 1 | "Kya main Pune wali position loon?" |
+| 2 | "Har baar ghar se nikalte time mujhe guilty kyun feel hota hai?" |
+| 3 | "Kya kisi pehli life se mujh par mother ka kuch baaki hai?" |
+| 4 | "Mera mind phir kab shaant hoga?" |
+| 5 | "Main roz kya kar sakti hoon?" |
+===
+## Step 1: birth details check karna
+%steps Source poochhiye :: Tanvi ke paas hospital card hai. Uspar 3:35 PM likha hai. || Poochhiye ki time kitna exact hai :: Jo time 0 ya 5 par khatam hota hai woh aksar round kiya hua hota hai, isliye aap dono side five minutes rakhte hain. || Place likhiye :: Indore 22° 43′ north aur 75° 51′ east par hai. || Summer time check kijiye :: 1996 mein India mein summer time nahi tha, isliye kuch add ya minus nahi hota.
+## Step 2: clock se Lagna tak
+Lagna sidereal time par depend karta hai. Yeh woh time hai jo stars dikhate hain. App yeh kaam ek second mein karta hai. Aap ise ek baar haath se karte hain, taaki aapko pata ho ki app kya kar raha hai.
+| Step | Calculation | Result |
+| World time | 15:35 minus 5:30 | 10:05 |
+| Greenwich mein midnight ka star time, ephemeris se | 3 September 1996 | 22 h 49 m 38 s |
+| World time add kijiye | 22:49:38 plus 10:05:00 | 32 h 54 m 38 s |
+| World time ke har ghante ke liye 9.86 seconds add kijiye | 10.08 × 9.86 seconds | 1 m 39 s |
+| 24 ghante minus kijiye | 32:56:17 minus 24:00:00 | 8 h 56 m 17 s |
+| Longitude add kijiye, har degree ke 4 minutes | 75.86 × 4 minutes | 5 h 3 m 26 s |
+| Indore ka star time | 8:56:17 plus 5:03:26 | 13 h 59 m 43 s |
+| Western zodiac mein Lagna ka degree, 22° 43′ north ke ascendant table se | 13 h 59 m 43 s | 288° 34′ |
+| Us din ka ayanamsha minus kijiye | 288° 34′ minus 23° 48′ | 264° 46′ |
+| 30 degrees wale poore signs | 264° 46′ mein 8 signs aur 24° 46′ hain | Sagittarius, 24° 46′ |
+!tip Result ko Surya se check kijiye. Sunrise par Surya eastern horizon par hota hai, isliye tab Lagna Surya ka sign hota hai. Us din Indore mein Surya lagbhag 6:10 par Leo mein uga. Nine ghante aur 25 minutes baad lagbhag four ya five signs upar aa chuke hain. Leo se ginne par aap Sagittarius ya Capricorn tak pahunchte hain, isliye result sahi lagta hai.
+===
+## Step 3: planets rakhna
+Ephemeris 10:05 world time ke liye har planet ka Western degree deta hai. Aap ayanamsha minus karte hain, 30 se divide karte hain, aur Sagittarius se house ginte hain. App mein one minute of arc ka farak aa sakta hai, kyunki woh round karta hai.
+%data west_tanvi
+%kundli s=290 chart=tanvi hl=9g,10b,4b || **Ab aap chart banate hain.** Sagittarius ka number 9 hai, isliye pehle box mein 9 hai. // Surya Leo mein hai. Sagittarius, Capricorn, Aquarius, Pisces, Aries, Taurus, Gemini, Cancer, Leo: yeh house 9 hai. // Ketu hamesha Rahu ke opposite hota hai.
+===
+## Step 4: galat time se kya badlega
+| Kya badalta hai | Kab badalta hai | Decision |
+| Lagna | Woh is time ke baad lagbhag 20 minutes aur isse pehle 30 minutes se zyada Sagittarius rehta hai. | Aap ispar trust kar sakte hain. |
+| D9 ka Lagna | Woh lagbhag 6 minutes pehle se lagbhag 7 minutes baad tak Scorpio rehta hai. | Aap ise dhyan se use kar sakte hain. |
+| Chandra ka sign | Chandra lagbhag dhai ghante pehle Taurus mein aaya. | Aap ispar trust kar sakte hain. |
+| D60 ka Lagna | Woh lagbhag two minutes baad badalta hai. | Aap D60 ke houses chhod dete hain. |
+## Step 5: strength
+Aap seven planets ke liye basic course ka score card use karte hain.
+%data score_tanvi
+===
+## Step 6: soul planet aur D9 signs
+Signs ke andar ke degrees compare kijiye. Sabse bada degree Atmakaraka ka hai.
+%data soul_tanvi
+Surya 17° 21′ ke saath leader hai. Guru three degrees se zyada peeche hai, isliye lesson clear hai.
+| Point | Degree | 3° 20′ ka part | Ginti | D9 sign |
+| Surya | Leo 17° 21′ | Sixth part | Leo fire sign hai, isliye aap Aries se shuru karte hain aur six ginte hain. | Virgo |
+| Lagna | Sagittarius 24° 46′ | Eighth part | Sagittarius fire sign hai, isliye aap Aries se shuru karte hain aur eight ginte hain. | Scorpio |
+| Chandra | Taurus 1° 23′ | First part | Taurus earth sign hai, isliye aap Capricorn se shuru karte hain. | Capricorn |
+%kundli s=240 chart=tanvi zoom=D9 hl=11n || **D9 chart.** Ismein Lagna Scorpio hai. // Surya Virgo mein hai, isliye Virgo Karakamsha hai. // Guru Leo mein hai, jo usse pehle wala sign hai.
+===
+## Step 7: pehli dasha
+Chandra poore zodiac ke 31° 23′ par hai. Ek nakshatra 13° 20′ lamba hota hai.
+| Step | Calculation | Result |
+| Chandra se pehle ke poore nakshatras | 31.38 ko 13.33 se divide kijiye | 2 poore nakshatras, isliye Chandra third nakshatra Krittika mein hai |
+| Krittika ka lord | Basic course ki list mein hai. | Surya, 6 saal |
+| Krittika ka jo part guzar chuka hai | 31.38 minus 26.67 matlab 4.71, aur 4.71 ko 13.33 se divide kijiye | 0.353 |
+| Jo part baaki hai | 1 minus 0.353 | 0.647 |
+| Pehli dasha ka balance | 0.647 × 6 saal | 3 saal, 10.5 months |
+| Pehli dasha ka end | 3 September 1996 plus balance | 21 July 2000 |
+%data maha_tanvi
+===
+## Step 8: andar ki dasha
+Rahu ke 18 saal hain. Antardasha ki length nikaalne ke liye pehle lord ke saal ko doosre lord ke saal se multiply kijiye, aur 120 se divide kijiye.
+%flow 18 × 17::Rahu ke 18 saal hain, aur Budh ke 17. > 306 / 120::Aap 120 se divide karte hain. > 2.55 saal::Yeh lagbhag 2 saal, 6 months aur 18 din hain.
+%data antar_tanvi
+Tanvi Rahu ki mahadasha aur Budh ki antardasha mein hain. Dono planets house 10 mein saath hain. Yeh pehla strong sign hai ki kaam ka question isi time ka hai.
+===
+## Step 9: gochar ka table
+%kundli s=250 chart=tanvi hl=4b,9g || **23 December 2026 ka aasman.** Shani Pisces se guzarta hai, jo house 4 hai. // Guru Leo se guzarta hai, jo house 9 hai aur jahan Surya hai. // Rahu Capricorn ke end par hai, aur Ketu Cancer ke end par.
+%data gochar_tanvi
+Agle movements aapko answer mein months batane mein help karte hain.
+%data moves_tanvi
+Birth par Shani Pisces ke 11° 53′ par tha. Woh 6 April 2026 ko phir is degree par aaya. Isliye Tanvi apne pehle Shani return ke time mein hain.
+===
+## Padhne se pehle twelve checks
+%steps Kya birth time ka source likha hai? :: Haan, woh hospital card hai. || Kya Lagna safe hai? :: Haan. || Kya Surya din ke time par fit hota hai? :: Afternoon mein use houses 8 aur 9 ke paas hona chahiye. Woh house 9 mein hai. || Kya Chandra ka phase sahi hai? :: Chandra Surya se lagbhag 254 degrees aage hai, isliye woh ghat raha hai. || Kya Budh aur Shukra Surya ke paas hain? :: Haan, dono 48 degrees ke andar hain. || Kya Rahu aur Ketu ek doosre ke opposite hain? :: Haan, houses 10 aur 4 mein. || Kya chart mein nine planets hain? :: Haan. || Kya sabse bada degree mark kiya hua hai? :: Haan, woh Surya hai. || Kya D9 signs check ho gaye? :: Haan. || Kya pehli dasha Chandra ke star se shuru hoti hai? :: Haan, Surya se. || Kya antardashas mahadasha ke saath khatam hoti hain? :: Haan, 22 July 2035 ko. || Kya five questions abhi bhi aapke saamne hain? :: Haan. Ab aap padh sakte hain.
+!mistake Aap ek bhi check kiye bina app par trust karte hain. :: Surya ko din ke time se compare kijiye. Galat AM ya PM five seconds mein mil jaata hai.
+!mistake Aap round kiye hue time ke saath D60 houses use karte hain. :: Unhe chhod dijiye aur yeh bata dijiye.
+!mistake Aap questions likhne se pehle padhna shuru karte hain. :: Questions se hi decide hota hai ki aapko kaun si lists chahiye.
+!point Lagna, planets, strength, soul planet, D9, dasha aur transit isi order mein aate hain.
+!point Jo time 0 ya 5 par khatam hota hai woh aksar round kiya hua hota hai.
+!point Pehli dasha ka balance Chandra ke degree se aata hai.
+?? Aap Indore ke liye 5 ghante aur 3 minutes kyun add karte hain? :: Indore Greenwich se lagbhag 76 degrees east mein hai, aur har degree star time ke 4 minutes ke barabar hai.
+?? Rahu ki mahadasha mein Shukra ki antardasha kitni lambi hoti hai? :: 18 times 20 ko 120 se divide karne par 3 aata hai, isliye woh 3 saal ki hoti hai.
+?? Aap jaldi kaise dekhte hain ki afternoon 3 baje ka chart sahi ho sakta hai? :: Surya houses 8 aur 9 ke paas hota hai.
+?? Aap yahan D60 ke houses kyun chhod dete hain? :: Time round kiya hua hai, aur D60 ka Lagna lagbhag two minutes baad badal jaata hai.

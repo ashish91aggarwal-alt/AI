@@ -1,0 +1,90 @@
+@ch 57 | Leela after retirement | The working years are over. The chart is not.
+@can read a chart for the years after sixty; answer a worry about health without naming an illness; weigh a move to the children; refuse a question about death with kindness
+>> Older clients often come with one question and carry another one under it. You listen for the second one. It is mostly about being needed.
+## Before the client comes
+| Look at | Because |
+| House 1 and its lord | They show energy and protection. |
+| House 4 | It shows home, peace and the place where one belongs. |
+| The Moon | It shows sleep and mood. |
+| House 11 | It shows friends and groups. |
+| House 5 and house 9 | They show joy, teaching and faith. |
+| D4 | It is the topic chart for the home. |
+Ask first: When did you last have a full check-up? Who calls you in the morning? Is there anything that you are afraid to tell your children?
+!caution Never speak about the length of life. Never name an illness, and never advise a client to stop a medicine. The number 14567 helps older people. If somebody asks for money on the phone, the number is 1930.
+@client leela | Leela, 63, a retired school teacher | What is left for me to do?
+%step ask
+Leela lives alone in her flat in Chennai. Her husband died four years ago. Her daughter lives in Bengaluru and wants her to sell the flat and move in. Her son lives in Canada. She sleeps badly, and small pains worry her.
+!example "For thirty-five years a bell told me where to go. Now it is quiet. My daughter means well. But in her house I would be a guest with a suitcase."
+Her questions are these: Do I have an illness? Should I sell the flat and move to my daughter? How can I fill my days? How many years do I still have?
+%step make
+%make chart=leela
+### Is the birth time safe?
+%data time_leela
+Sagittarius had been rising for 20 minutes. The time comes from the diary of her father, so it is good.
+%step read | Reading the birth chart
+**House 4, the home.** Jupiter is the lord of houses 1 and 4 and sits in Pisces, its own sign. Venus is exalted beside it. This is Hamsa and Malavya in one house. Few charts have such a strong home. She belongs to a place, and people like to sit in her room.
+**House 5, teaching.** The Sun is exalted there with Mercury. The Sun is the lord of house 9. A teacher does not retire inside. She only has no class at the moment.
+**The Moon.** It sits in house 3 in Aquarius. It is shrinking and is the lord of house 8. She becomes tired in a crowd, and worries come at night.
+**House 8.** Mars is debilitated there with Rahu. Her energy goes up and down, and fear makes a small pain bigger. This is a reason for a regular check-up and not for a guess.
+%list cl-leela | The lines that are true in the chart of Leela
+!if {L1@4} :: The person has the comfort of parents and a home, and a good nature. Peace at home gives them their strength. ^ Brihat Parashara Hora Shastra 24.4 =+3
+!if {benefic@4} :: The home is peaceful, and the mother is a support. ^ Phaladeepika 15.1 =+2
+!if {malefic>4} :: Something at home always needs repair or attention. ^ Phaladeepika 15.1 =-1
+!if {Sun=strong} :: The energy in the morning is good. ^ Phaladeepika 15.15 =+1
+!if {Moon=weak} :: Sleep and mood need more care. ^ Phaladeepika 15.15 =-1
+!if {moon=shrinking} :: The person gets energy back by spending time alone, but becomes tired in a crowd. ^ Phaladeepika 2.27 =~1
+!if {L4=strong} :: The person can make a stable home. ^ Phaladeepika 15.1 =+1
+!if {Jupiter@angle & Jupiter=own or Jupiter@angle & Jupiter=exalted} Jupiter is in an angle, in its own or exalted sign. :: Hamsa is present. Good people respect the person. ~n A link with a trine lord adds a high post. ^ Phaladeepika 6.3; Saral Jyotish, V. P. Goel, Part IV, p.150 =+3
+!if {Venus@angle & Venus=own or Venus@angle & Venus=exalted} Venus is in an angle, in its own or exalted sign. :: Malavya is present. The person has comfort, family and luck. ~n A link with a trine lord adds fame and money. ^ Phaladeepika 6.3; Saral Jyotish, V. P. Goel, Part IV, p.152 =+3
+!if {Moon@Jupiter6,8,12 & !Moon@angle} :: Shakata is present. Luck falls and rises again. ~n Savings in the good years carry the other years. ~x {Mars>Moon or Moon+Venus} ^ Phaladeepika 6.17 =-2
+!combo {L1=strong & Jupiter=strong} :: The person is well protected, and fear leaves them soon. ^ Brihat Parashara Hora Shastra 12.4 =+5
+!combo {dasha=Jupiter & Jupiter=strong} :: This is a time of trust and good guides. ^ Common tradition =+4
+%step depth | Strength and the chart D4
+%data str_leela
+Venus has 1.55 times the strength that it needs, and Jupiter has 1.05. The Moon has 1.29, but it is shrinking. So the mood needs care although the number is good.
+**D4.** Sagittarius rises in D4 as well. Venus is exalted in Pisces, in house 4 of D4 too. The home is a real source of strength. Saturn sits in house 11, so old friends stay.
+%data hs_leela
+House 11 has 9.89 rupas, and house 1 has 9.13. Friends and her own energy are the two strongest houses here. House 4 has a strong lord but only 25 dots. The flat gives peace, and it also needs repairs and help from others.
+%step dasha
+%data bal_leela
+%dashas chart=leela
+%data pra_leela
+**Mahadasha.** Mercury is the lord of houses 7 and 10 and sits in house 5. It runs until July 2031. Teaching, writing and talking still belong to her days.
+**Antardasha.** Jupiter runs from 12 August 2026 to 17 November 2028. It is the lord of houses 1 and 4 and sits in house 4. This is the best antardasha for peace at home, for learning and for good guides.
+**Pratyantardasha.** Saturn runs until 10 April 2027. It asks for order and early sleep. Mercury follows until 5 August 2027 and is good for a first class with children.
+%step gochar
+%gochar chart=leela
+%data dots_leela
+%data dbl_leela
+Saturn is in the second sign from her Moon, so she is in the last part of Sade Sati. Quiet days feel heavier now than they will feel later. Saturn finally leaves this sign in February 2028. Jupiter and Saturn touch house 4 together from 25 January to 3 June 2027. The home becomes a subject in these months, so this is a good time to try something and not to sell something.
+%step weigh
+%reading chart=leela list=cl-leela
+| Vote | What it says | Result |
+| Birth chart | The home and the protection are very strong. | yes |
+| D4 | Venus is exalted in house 4 once more. | yes |
+| Time | Jupiter runs, and Sade Sati is ending. | yes, but |
+The three votes say that she has a home and a task. The "but" belongs to sleep and mood, and it is stronger until February 2028.
+%step answer
+!ask Do I have an illness? :: A chart cannot answer this, and a doctor can. Please have a full check-up in January, and take your list of small pains with you. Do not stop any medicine because of something that an astrologer says.
+!ask Medium | Should I sell the flat and move? :: Do not sell now. Your chart ties your strength to your own home. Stay with your daughter for six weeks between February and May 2027 as a trial. Decide after February 2028, when Sade Sati is over. Before you sign any paper, show it to a lawyer of your own.
+!ask High | How can I fill my days? :: Teach again. Your house 5 has an exalted Sun, and your dasha belongs to Mercury and Jupiter. Two afternoons a week with a few children or with one adult who wants to read are enough. The best time to begin is April 2027, and you may begin earlier.
+!ask How many years do I still have? :: I never answer this, and nobody should. Tell me what you would like to finish or to see. Then we can speak about that.
+%step remedy
+%steps The problem :: No bell rings, and the evenings are long. || The cause in the chart :: The Moon is weak and shrinking, and her strong house 11 is empty of meetings. || The task :: She joins one friendly group and goes there on the same day every week. || Why it helps :: A fixed day takes the place of the bell. || How it was found :: Peace depends on the Moon, and house 11 is her strongest open door. So she takes the task of this house.
+%pick house-11 :: A reading group or the group of her temple is a good beginning. || moon-prayer :: The Moon stands behind the bad sleep. Five minutes in the evening are enough. || mars-deb :: This second task begins after 30 days, and only if the doctor agrees. A walk with a neighbour is exercise too.
+%data first_leela_Venus
+Venus rules house 11, so its day is the day to begin.
+**After 30 days** you ask: On how many weeks did you go? Whom did you meet twice? How was your sleep? What did the doctor say?
+%step close
+!example "Leela, your chart has one of the finest homes that I know. Do not sell it in a sad winter. Visit your daughter for some weeks, as a mother and not as a guest. Go to one group every week, and teach again from April. In January the doctor looks at everything, so that the small pains get a name from the right person. You asked what is left for you to do. Quite a lot. There are children who cannot read yet."
+!together The support is much bigger than the pressure. :: The person may plan. Name one task that others need. ^ Modern practice
+!together The pressure is much bigger than the support. :: Make the days small and safe first: sleep, food, a doctor and one daily call. ^ Modern practice
+!together Support and pressure are close to each other. :: Decide nothing big in this year. Try it for some weeks. ^ Modern practice
+!together House 4 is strong, and Sade Sati is running. :: Keep the home, and do not decide about it on a sad day. ^ Common tradition
+!together The lord of house 1 is strong, and the Moon is weak. :: The body has more strength than the mood believes. Company helps more than rest. ^ Brihat Parashara Hora Shastra 12.4
+!mistake You answer a question about the length of life. :: Say kindly that you never answer it, and ask what the person wishes to finish.
+!mistake You name an illness from house 6 or 8. :: Say only that a check-up is a good idea, and send the client to a doctor.
+!mistake You decide between a parent and a child. :: Offer a trial of some weeks. Both can learn from it.
+!point After sixty, read house 4 for peace, house 11 for friends and house 5 for joy.
+!point A trial is better than a sale.
+!point Under the question about health there is often a question about being needed.

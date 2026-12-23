@@ -1,0 +1,14 @@
+@ch 2 | Degrees and number cards | A planet has a degree, and the degree has a number card. You will find it by three steps and not from a table.
+%sheets
+%sheet easy | 4 | 15 | From the degree to the number card: first round
+%drill degcard n=12 seed=107
+%sheet easy | 4 | 15 | From the degree to the number card: second round
+%drill degcard n=12 seed=108
+%sheet medium | 4 | 12 | From the degree to the number card: against the clock
+%drill degcard n=14 seed=109
+%sheet medium | 4, 12 to 14 | 15 | How does the planet of the card feel?
+%drill state n=12 seed=110
+%sheet medium | 4, 12 to 14 | 15 | The planet of the card once more
+%drill state n=12 seed=111
+%sheet hard | 4 | 25 | The whole wheel from memory
+%drill wheel

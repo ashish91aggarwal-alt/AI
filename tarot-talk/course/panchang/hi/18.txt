@@ -1,0 +1,64 @@
+@ch 18 | Planets ka hora | Hora din ya raat ka barahvan hissa hai. Har hora ek planet ka hota hai, isliye aap khaas kaam ke liye ek hour chun sakte hain.
+@can din ka pehla hora nikaalna; order aage badhana; hours haath se calculate karna; kaam ke liye hora chunna
+>> Teacher ko har phone call ke liye aap Thursday ka wait nahi kar sakte. Lekin har din mein Guru ke hours hote hain, aur ek aaj dopahar bhi aa sakta hai.
+## Order
+Sunrise par pehle weekday ke lord ka [[hora|din ki roshni ya raat ka barahvan hissa, jise ek planet rule karta hai]] aata hai. Phir planets ek fixed order mein aate hain.
+%flow Surya > Shukra > Budh > Chandra > Shani > Guru > Mangal
+Mangal ke baad phir Surya aata hai. Order slow planets se fast planets tak chalta hai: Shani, Guru, Mangal, Surya, Shukra, Budh, Chandra.
+!rule Kalaprakasika 33 :: Weekday ka lord pehle hora ko rule karta hai, aur har agla hora weekdays ke order mein pichhle planet se chhathe planet ka hota hai.
+!example Friday Shukra se shuru hota hai. Friday se chhe weekdays giniye: Friday, Saturday, Sunday, Monday, Tuesday, Wednesday. Wednesday Budh ka hai, isliye doosra hora Budh rule karta hai.
+%data horaday
+Table din ke pehle saat horas dikhata hai. Aathve hora ka lord wahi hai jo pehle ka hai.
+===
+## Hours calculate kijiye
+%steps Din ki length :: 19 February 2027 ko Delhi mein din 678 minute ka hai. || 12 se divide kijiye :: 678 ÷ 12 = 56.5 minute, din ke har hora ke liye. || Raat ki length :: Raat 761 minute ki hai. || 12 se divide kijiye :: 761 ÷ 12 = 63.4 minute, raat ke har hora ke liye.
+%data hora_a
+!tip Kai log sunrise se 60 minute ke simple hours ginte hain. March aur September mein yeh kaafi paas hota hai. June aur December mein shaam tak farak ek ghante se zyada ho sakta hai.
+===
+## Har hora mein kaam
+%list horawork | Hora aur kaam
+!if Hora Surya ka hai, aur kaam officer ya employer ke saath hai :: Authority sunti hai. ^ Jyotish Sarva Sangrah, page 44 =+1
+!if Hora Chandra ka hai :: Yeh lagbhag har kaam ko support karta hai, sabse zyada care, khana aur paani se travel ko. ^ Jyotish Sarva Sangrah, page 44 =+1
+!if Hora Mangal ka hai, aur kaam contest, sport ya repair hai :: Energy high hai. ^ Jyotish Sarva Sangrah, page 44 =+1
+!if Hora Budh ka hai, aur kaam padhai, writing ya accounts hai :: Mind tez hai. ^ Jyotish Sarva Sangrah, page 44 =+1
+!if Hora Guru ka hai, aur kaam wedding, salah ya prayer hai :: Blessing aur achhi salah paas hain. ^ Jyotish Sarva Sangrah, page 44 =+1
+!if Hora Shukra ka hai, aur kaam travel, art ya love hai :: Comfort aur khushi paas hain. ^ Jyotish Sarva Sangrah, page 44 =+1
+!if Hora Shani ka hai, aur kaam doosron se apna paisa wapas lena hai :: Patience paisa wapas laata hai. ^ Jyotish Sarva Sangrah, page 44 =+1
+!if Hora Mangal ka hai, aur kaam peace ki baat-cheet hai :: Words sharp ho jaate hain, isliye agle hora ka wait kijiye. ^ Kalaprakasika 33 =-1
+!if Hora Shani ka hai, aur kaam khushi ki shuruaat hai :: Start bhaari aur slow lagta hai. ^ Kalaprakasika 33 =-1
+!if Hora Surya ka hai, aur kaam gentle ceremony hai :: Surya ki garmi ise suit nahi karti. ^ Kalaprakasika 33 =-1
+!combo Hora weekday ke lord ka hai, aur kaam is planet ko suit karta hai :: Planet do baar present hai, isliye hour ka nature saaf hai. ^ Common tradition =+3
+!combo Hora insaan ke Moon sign ke lord ka hai, aur kaam is planet ko suit karta hai :: Hour insaan aur kaam, dono ko suit karta hai. ^ Modern practice =+3
+!combo Hora achha hai, aur din ka star kaam ke liye kharab hai :: Ek achha hour star ko theek nahi kar sakta, isliye bada kaam phir bhi wait karta hai. ^ Kalaprakasika 34 =-3
+===
+## Birth ka hora
+Birth ka hora birth panchang mein ek chhoti line jodta hai.
+%list horabirth | Is planet ke hora mein birth
+!if Birth Surya ke hora mein hai :: Insaan ko jaldi mehnat karni padti hai, aur usse woh strong banta hai. ^ Jataka Parijata 9.127 =-1
+!if Birth Chandra ke hora mein hai :: Paisa zyada aasaani se aata hai. ^ Jataka Parijata 9.127 =+1
+!if Birth Mangal ke hora mein hai :: Body aur gusse mein care chahiye. ^ Jataka Parijata 9.127 =-1
+!if Birth Budh ke hora mein hai :: Padhai se paisa aata hai. ^ Jataka Parijata 9.127 =+1
+!if Birth Guru ke hora mein hai :: Insaan prosper karta hai aur use respect milti hai. ^ Jataka Parijata 9.127 =+1
+!if Birth Shukra ke hora mein hai :: Married life mein comfort hai. ^ Jataka Parijata 9.127 =+1
+!if Birth Shani ke hora mein hai :: Paise ke liye slow aur careful plan chahiye. ^ Jataka Parijata 9.127 =-1
+### Weighing ka example: Friday ko teacher
+Riya 19 February 2027 ko naye teacher ko call karna chahti hain. Din ka teesra hora Chandra ka hai, aur paanchvan Guru ka. Paanchvan 10:42 se 11:39 tak chalta hai. Guru ka doosra hora 17:18 par shuru hota hai.
+Woh 10:45 par call karti hain. Hora ka 1 point hai. Phone call ke liye yeh kaafi hai, aur bade faisle ke liye bahut kam.
+%reading list=horawork rows=5
+!remember Hora ko roz ke chhote steps ke liye use kijiye. Wedding ya ghar ke liye hora sirf aakhri chhota helper hai.
+!together Hora achha hai, aur star kaam ke liye bura hai :: Hour star ko theek nahi kar sakta, isliye bada kaam wait karta hai. ^ Kalaprakasika 34
+!together Hora weekday ke lord ka hai, aur kaam is planet ko suit karta hai :: Planet do baar present hai, isliye hour ko 3 points milte hain. ^ Common tradition
+!together Hora kaam ko suit karta hai, aur Rahu Kaal chal raha hai :: Naya start wait karta hai, kyunki Rahu Kaal ke points ek hora se zyada hain. ^ Modern practice
+!together Support kam se kam pressure ka double hai :: Hour chhote kaam ko suit karta hai, isliye call ya visit kar lete hain. ^ Modern practice
+!together Pressure kam se kam support ka double hai :: Insaan agle hora ka wait karta hai. ^ Modern practice
+!together Support aur pressure ek doosre ke paas hain :: Hour neutral hai, isliye din ka nature decide karta hai. ^ Modern practice
+!mistake Shaadi ko sirf hora se fix karte hain. :: Bade event ke liye hora aakhri chhota helper hai.
+!mistake June ya December mein bhi 60 minute ke hours count karte hain. :: Din ke time ko 12 se divide karte hain, kyunki length badalti hai.
+!mistake Shani ke hora se har kaam ke liye bachte hain. :: Yeh doosron se apna paisa wapas lene ko suit karta hai.
+!point Din ka pehla hora weekday ke lord ka hota hai.
+!point Order hai Shani, Guru, Mangal, Surya, Shukra, Budh aur Chandra.
+!point Ek hora ka 1 point hai, jo phone call ya chhote step ke liye kaafi hai.
+?? Wednesday ka pehla hora kaun sa planet rule karta hai? :: Budh rule karta hai, kyunki Budh Wednesday ka lord hai.
+?? Horas ke order mein Chandra ke baad kaun sa planet aata hai? :: Chandra ke baad Shani aata hai.
+?? Din ki roshni 660 minute lambi hai. Ek hora kitna lamba hai? :: 660 ÷ 12 = 55 minute.
+?? Insaan friend se paisa wapas maangna chahta hai. Kaun sa hora theek hai? :: Shani ka hora theek hai, kyunki Jyotish Sarva Sangrah ise paisa collect karne ke liye deti hai.

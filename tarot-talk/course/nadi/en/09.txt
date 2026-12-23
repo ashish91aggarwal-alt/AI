@@ -1,0 +1,87 @@
+@ch 9 | The Sun, father and honour | The Sun shows the father, the name of a person and the contact with authority.
+@can read the father and the family name; read honour and government; weigh the Sun in a chart
+>> A client may speak about a father, a superior or a public office. In all three cases you go to the Sun. It moves one sign in a month, so its next sign shows quickly what the person meets.
+## What you read from the Sun
+| Place{26} | What it tells you |
+| The sign of the Sun | It shows the position of the father and the self-respect of the person. |
+| The same direction | It shows the work and the friends of the father. |
+| The next sign | It shows what the family name leads to. |
+| The sign behind | It shows the older generation. |
+^ Bhrigu Nandi Nadi, Introduction; S. Ravi, Secrets of Nadi Astrology, page 52
+%kundli s=250 chart=anirudh || Anirudh has the Sun in Capricorn with Mercury. // Jupiter and Saturn in Taurus and the Moon in Virgo share the south. // Venus stands in the next sign, Aquarius.
+%path Sun chart=anirudh
+!example The Sun of Anirudh works with learning (Mercury), wisdom (Jupiter) and duty (Saturn). His father probably values study and a safe post. The next planet is Venus, so the family means improve with time.
+===
+## Conditions and their meaning
+### In the same direction as the Sun
+%list sun-group
+!if {Moon@Sun1,5,9} :: The parents work together, and the family name is known to many people. ^ Modern practice =+2
+!if {Mars@Sun1,5,9} :: The family has courage, land or a technical field, and tempers are quick. ^ Bhrigu Nandi Nadi, charts 152, 190, 196 and 326 =~2
+!if {Mercury@Sun1,5,9} :: The father is learned or has a sense for trade, and the person is intelligent. ^ Bhrigu Nandi Nadi, charts 17, 41, 174, 378, 380 and 398 =+2
+!if {Jupiter@Sun1,5,9} :: The father is respected, and the person has good values. ^ Bhrigu Nandi Nadi, charts 31, 78, 208 and 390 =+2
+!if {Venus@Sun1,5,9} :: The father builds wealth and spends generously. ^ Bhrigu Nandi Nadi, charts 1, 6 and 344 =+2
+!if {Saturn@Sun1,5,9} :: The father had a hard beginning and rose through work. ^ Bhrigu Nandi Nadi, charts 13, 114, 178, 368 and 432 =~2
+!if {Rahu@Sun1,5,9} :: The father or his work is connected with another place, and his path has sudden turns. ^ Bhrigu Nandi Nadi, charts 32, 44, 73 and 353 =~2
+!if {Ketu@Sun1,5,9} :: The father is religious, learned or withdrawn. ^ Bhrigu Nandi Nadi, charts 67, 76, 90, 108, 194 and 335 =~2
+### In the next sign from the Sun
+%list sun-next
+!if {Moon@Sun2} :: The father or the family moves to another place. ^ Modern practice =~2
+!if {Mars@Sun2} :: The family gains land, or the father has a dispute that needs a clear end. ^ Bhrigu Nandi Nadi, charts 152 and 170 =~2
+!if {Mercury@Sun2} :: The family values study and trade, and the person profits from it. ^ Bhrigu Nandi Nadi, charts 378 and 380 =+2
+!if {Jupiter@Sun2} :: The respect of the family grows. ^ Bhrigu Nandi Nadi, charts 31 and 208 =+2
+!if {Venus@Sun2} :: The wealth of the family grows, and a vehicle or a better home is possible. ^ Bhrigu Nandi Nadi, charts 1 and 344 =+2
+!if {Saturn@Sun2} :: The father carries more duty with the years, and patience between both of you is needed. ^ Bhrigu Nandi Nadi, charts 114 and 432 =-2
+!if {Rahu@Sun2} :: The person or the father takes a sudden new direction away from the family line. ^ Bhrigu Nandi Nadi, charts 44 and 353 =~2
+!if {Ketu@Sun2} :: Honour comes through faith, study or service and less through money. ^ Bhrigu Nandi Nadi, charts 76, 194 and 335 =~2
+### Opposite the Sun and behind it
+%list sun-side
+!if {Moon@Sun7} :: The parents have different opinions, and the person stands between them. ^ Bhrigu Nandi Nadi, chart 460; Modern practice =~1
+!if {Jupiter@Sun7} :: Teachers and advisers support the honour of the person. ^ Modern practice =+1
+!if {Saturn@Sun7} :: Authority and the own wishes disagree, so a clear written agreement helps. ^ Bhrigu Nandi Nadi, charts 432 and 453 =-1
+!if {Mars@Sun7} :: Open competition is a part of public life. ^ Modern practice =-1
+!if {Mercury@Sun12} :: The person learned early from the family. ^ Pavan Sharma, Prachin Nadi Jyotish, page 6; Modern practice =+1
+!if {Venus@Sun12} :: The mother or the women of the family gave a comfortable start. ^ Pavan Sharma, Prachin Nadi Jyotish, page 6; Modern practice =+1
+!if {Saturn@Sun12} :: Hard years of the father are already past. ^ Pavan Sharma, Prachin Nadi Jyotish, page 6; Bhrigu Nandi Nadi, chart 178 =~1
+!if {Mars@Sun12} :: A family quarrel lies in the past, or the family had land. ^ Pavan Sharma, Prachin Nadi Jyotish, page 6; Bhrigu Nandi Nadi, chart 196 =~1
+### The sign and the state of the Sun
+%list sun-state
+!if {Sun=exalted} :: The father or the person holds a position of honour. ^ Bhrigu Nandi Nadi, charts 182, 328 and 405 =+3
+!if {Sun=own} :: Self-respect is strong, and the family name helps. ^ Bhrigu Nandi Nadi, chart 390 =+3
+!if {Sun=debilitated} :: Confidence before authority grows slowly. ~x {Sun<>Venus} ^ S. Ravi, Secrets of Nadi Astrology, page 50 =-3
+!if {Sun@Capricorn,Aquarius} :: The person respects work more than titles. ^ Modern practice =~1
+!if {Sun@Gemini,Virgo} :: Honour comes through knowledge and clear words. ^ Modern practice =+1
+!if {Sun@Taurus} :: Honour comes through steady money or property. ^ Modern practice =+1
+!if {Sun@Cancer,Pisces} :: Honour comes through care for others. ^ Modern practice =+1
+!if {Sun@Sagittarius} :: Honour comes through teachers, faith or law. ^ Bhrigu Nandi Nadi, chart 31; Modern practice =+1
+!if {Sun@Scorpio} :: Honour comes after a test of courage. ^ Modern practice =~1
+### Exchanges and special combinations
+%list sun-combo
+!combo {Sun<>Mars} :: The person has authority with courage and suits a leading, technical or public role. ^ Bhrigu Nandi Nadi, charts 451 and 478 =+4
+!combo {Sun<>Jupiter} :: The person gains a respected place through knowledge. ^ Bhrigu Nandi Nadi, charts 31 and 208 =+4
+!combo {Sun<>Mercury} :: The person gains through study, trade or writing connected with authority. ^ Bhrigu Nandi Nadi, charts 17 and 174 =+4
+!combo {Sun<>Saturn} :: The person first struggles with authority and later carries responsibility. ^ Bhrigu Nandi Nadi, charts 13, 178 and 368 =~4
+!combo {Sun<>Venus} :: Family wealth and honour change places, and the second half of life is easier. ^ Bhrigu Nandi Nadi, charts 6 and 344; Modern practice =+4
+!combo {Mercury@Sun1,5,9 & Jupiter@Sun1,5,9} :: The person is intelligent, well mannered and fit for a learned profession. ^ Bhrigu Nandi Nadi, charts 17, 31 and 378 =+5
+!combo {Saturn@Sun1,5,9 & Jupiter@Sun1,5,9} :: The person can hold an office with trust. ^ Bhrigu Nandi Nadi, charts 27, 244 and 477 =+5
+!combo {Rahu@Sun1,5,9 & Saturn@Sun1,5,9} :: The relationship with the father or with superiors needs patience for many years. ^ Bhrigu Nandi Nadi, charts 32 and 432 =-4
+!combo {Mars@Sun1,5,9 & Jupiter@Sun1,5,9} :: The person can lead with good values. ^ Bhrigu Nandi Nadi, charts 31 and 162 =+5
+===
+## Weighing the Sun of Harbir
+%kundli s=250 chart=harbir || Harbir has the Sun in Cancer. No planet shares the north with it. // Four planets stand in the next sign, Leo.
+%reading chart=harbir list=sun-group,sun-next,sun-side,sun-state,sun-combo
+!together {Sun=debilitated & Jupiter@Sun1,5,9} :: Confidence is low at first, and good teachers build it up. ^ S. Ravi, Secrets of Nadi Astrology, page 50; Bhrigu Nandi Nadi, chart 31
+!together {Mercury@Sun1,5,9 & Saturn@Sun1,5,9} :: Learning is good, and recognition comes late. ^ Bhrigu Nandi Nadi, charts 17 and 114
+!together {Venus@Sun2 & Saturn@Sun1,5,9} :: The hard early years of the family lead to better means later. ^ Bhrigu Nandi Nadi, charts 114 and 344
+!together The support is much bigger than the pressure :: The person can use the family name and may speak openly to authority. ^ Modern practice
+!together The pressure is much bigger than the support :: The person should build a name through own results and keep a calm tone with superiors. ^ Modern practice
+!together Support and pressure are close to each other :: The relationship with the father has warm and difficult sides. Speak about both with respect. ^ Modern practice
+!mistake "Your Sun is debilitated, so your father is a bad man." :: Never judge a parent. Say that closeness or confidence needed time.
+!mistake You promise a government post because the Sun is with Saturn. :: Say that public work fits, and that the exam decides.
+!mistake You forget that the Sun is an enemy of Saturn and Venus. :: Read the exact line of the pair, because the books also give good results.
+!point The Sun shows the father, honour and authority.
+!point Mercury or Jupiter in the direction of the Sun is a sign of learning and respect.
+!point Saturn in the direction of the Sun shows a slow rise.
+## Practice
+?? Venus is in the next sign from the Sun. What do you say about the family? :: You say that the means of the family grow with time. A better home or a vehicle is possible.
+?? A client has the Sun in Libra and asks why she is shy with her superior. What do you see? :: The Sun is debilitated in Libra, so confidence before authority grows slowly. You look for planets that help the Sun, and you suggest one prepared sentence before each meeting.
+?? Which two planets in the direction of the Sun point to a learned profession? :: They are Mercury and Jupiter.

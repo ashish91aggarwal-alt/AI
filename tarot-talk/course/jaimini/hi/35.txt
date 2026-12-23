@@ -1,39 +1,133 @@
-@ch 35 | Paanch practice charts | Har chart khud padhiye. Answers har task ke baad hain, isliye unhe ek paper se dhak lijiye.
-@can naye chart ke main Jaimini points nikaal payenge; har chart ka ek question solve kar payenge; apna kaam khud check kar payenge
->> Yeh paanch charts naye hain. Har chart ko lagbhag tees minute dijiye. Aap sure na hon, tab bhi pehle apna answer likhiye.
-## Practice chart 1: paise ka question
-%kundli s=290 chart=p1 || Birth 19 January 1991 ko 10:00 par Kolkata mein hua. Lagna Pisces hai. // **1.** Atmakaraka aur Darakaraka ke naam likhiye. // **2.** Arudha Lagna nikaaliye. // **3.** Usse eleventh aur twelfth ko kaun se planets dekhte hain? // **4.** Paise ke baare mein client se kya kahenge?
-%data degrees_p1
-!example **1.** Atmakaraka Shukra hai, jo 23 degree 45 minute par hai. Darakaraka Shani hai, jo 4 degree 4 minute par hai. // **2.** Pisces ka lord Guru Cancer mein hai. Ginti 5 hai. Cancer se 5 giniye, to Scorpio aata hai. // **3.** Eleventh Virgo hai, aur Budh use dekhta hai. Twelfth Libra hai, aur Chandra aur Mangal use dekhte hain. // **4.** Income trade, writing ya accounts se aati hai. Kharcha comfort, family aur bhai-behen par hota hai. Likha hua budget help karta hai.
+@ch 35 | Remedies | Remedy ek chhota, regular aur free kaam hai. Jab tak time apna kaam karta hai, client ke paas karne ke liye kuch achha hota hai.
+@can bees remedies ka closed set use kar payenge; ek shaant remedy aur ek practical step chun payenge; har remedy ko free aur safe rakh payenge; mehengi puja ki request ko mana kar payenge
+>> Clients aksar answer sunne se pehle hi remedy maangte hain. Pehle answer dijiye. Phir ek aisi remedy dijiye jo forty days tak aasaani se ho sake.
+## Har remedy ke four rules
+%cards 2 || {g}Woh free ya bahut sasti ho. :: Kisi ko stone khareedne ya badi puja ke paise dene ki zaroorat nahi hai. || {b}Woh safe ho. :: Woh doctor, lawyer ya medicine ki jagah kabhi nahi leti. || {y}Woh regular ho. :: Mahine mein ek lambe din se roz ke paanch minute behtar hain. || {p}Woh belief ki respect kare. :: Kisi bhi religion ka insaan use kar sake, aur jo religion na maane woh bhi.
+## Remedy kahan se milti hai?
+| Problem | Kis jagah se remedy milti hai |
+| Mann bechain hai. | Karakamsha se twelfth wala God form lijiye. |
+| Kaam aage nahi badhta. | Amatyakaraka ke Navamsha sign se sixth sign, ya house 10 ke Arudha ka lord lijiye. |
+| Shaadi ko support chahiye. | Upapada se second sign ka lord lijiye. |
+| Koi planet weak hai. | Us planet ko suit karne wali habit lijiye. |
+^ Pehli do rows: Brihat Parashara Hora Shastra 33.63-74. Kaam aur shaadi: P. V. R. Narasimha Rao, Lessons on Vedic Astrology, Volume 2, pages 89 aur 144.
 ===
-## Practice chart 2: kaam ka question
-%two chart=p2 :: Birth 30 July 1984 ko 21:15 par Amritsar mein hua. Lagna Aquarius hai. | chart=p2_kl :: Yeh wahi insaan hai, Karakamsha Gemini se.
-%steps Amatyakaraka kaun sa planet hai? || Karakamsha mein kaun se planets hain, aur kaun use dekhte hain? || House 10 ka Arudha kahan hai? || Is insaan ko kis type ka kaam suit karta hai?
-%data karakas_p2
-!example **Amatyakaraka** Shukra hai, jo house 6 mein Cancer mein Surya ke saath hai. **Karakamsha** mein Mangal hai, aur Rahu aur Ketu use dekhte hain. **House 10 ka Arudha** Virgo hai, jo Arudha Lagna Gemini se fourth hai, isliye position mehnat se milti hai. Machines, engineering, technical design aur service suit karte hain. Shukra design, vehicles ya customers ka comfort jodta hai.
+%% remedy set
+## Is course ka remedy set
+Is course mein bees remedies hain, aur inke bahar koi remedy nahi hai. Har remedy ka ek number hai, isliye aap notes mein sirf number likh sakte hain. {r:sun} se {r:work-prayer} tak ek shaant remedy dijiye, aur {r:budget} se {r:limit} tak ek practical step dijiye. Remedy {r:helper} sahi helper hai, aur use aap hamesha jod sakte hain.
+!remember Is course mein aap in bees remedies se bahar nahi jaate. Client kuch aur maange, to pyaar se kahiye ki aap woh nahi dete.
+### Har planet ke liye ek habit
+!rem sun | Topic mein Surya weak hai :: Roz subah das minute dhoop mein baithiye, aur hafte mein ek baar father ya kisi senior ko thank you boliye. ~w Surya confidence aur badon ki respect dikhata hai. ~d Yeh forty days tak roz kijiye. ^ Modern practice
+!rem moon | Chandra weak hai ya pressure mein hai :: Time par paani peejiye, fixed time par soiye, aur hafte mein ek baar mother ya kisi badi umar ki woman ko call kijiye. ~w Chandra neend, care aur mood dikhata hai. ~d Yeh forty days tak kijiye. ^ Modern practice
+!rem mars | Mangal weak hai, ya gussa baat bigaad deta hai :: Bees minute tez walk ya exercise kijiye, aur hafte mein ek baar kisi ki bhaari kaam mein help kijiye. ~w Mangal ko movement chahiye, aur movement se gussa thanda hota hai. ~d Yeh forty days tak kijiye. ~! Health ki problem ho, to doctor se poochiye ki kaun si exercise safe hai. ^ Modern practice
+!rem mercury | Kaam, padhai ya paise ke question mein Budh weak hai :: Roz ek page likhiye, aur hafte mein ek baar kisi bachche ko padhna ya ginna sikhaiye. ~w Budh likhna, ginna aur saaf baat dikhata hai. ~d Yeh forty days tak kijiye. ^ Modern practice
+!rem jupiter | Topic mein Guru weak hai :: Roz kisi achhi book ka ek page padhiye, aur jo seekha woh kisi ke saath share kijiye. ~w Guru learning aur achhi advice dikhata hai. ~d Yeh forty days tak kijiye. ^ Modern practice
+!rem venus | Shukra weak hai, ya pyaar kam mehsoos hota hai :: Ghar ka ek corner saaf aur sundar rakhiye, aur roz ek baar partner ya friend ki tareef kijiye. ~w Shukra beauty, comfort aur pyaar dikhata hai. ~d Yeh forty days tak kijiye. ~! Iske liye shopping ki zaroorat nahi hai. ^ Modern practice
+!rem saturn | Shani topic mein delay deta hai, ya Ketu ke saath wala planet kaam adhoora chhodta hai :: Har Saturday ek ruka hua kaam poora kijiye, aur kisi buzurg ya worker ki help kijiye. ~w Shani duty ke through result deta hai. ~d Yeh chhah Saturdays ko kijiye. ^ Modern practice
+!rem rahu | Rahu mann mein shor karta hai, ya question ke karaka ke saath hai :: Din mein ek ghanta phone se door rahiye, aur jise group mein akela lagta ho, usse pyaar se baat kijiye. ~w Rahu shor se badhta hai aur attention se shaant hota hai. ~d Yeh forty days tak kijiye. ^ Modern practice
+!rem ketu | Ketu question ke karaka ke saath hai, ya insaan prayer nahi karta :: Roz das minute shaant baithiye, aur hafte mein ek baar street dog ya kisi aur animal ko khana dijiye. ~w Ketu ko shaanti aur simple help pasand hai. ~d Yeh forty days tak kijiye. ^ Modern practice
+### Prayer, sirf unke liye jo karna chahein
+!rem weekday | House 10 ke Arudha ka lord weak hai, ya Upapada se second sign ka lord weak hai :: Us planet ke weekday par prayer kijiye ya halka fast rakhiye. ~w Pehla lord kaam ko support karta hai, aur doosra lord shaadi ko. ~d Yeh chhah weekdays par kijiye. ~! Diabetes wale log, pregnant women, bachche, buzurg aur medicine lene wale log fast se pehle doctor se poochein, ya sirf prayer karein. ^ P. V. R. Narasimha Rao, Lessons on Vedic Astrology, Volume 2, page 89
+!rem god-form | Mann bechain hai, aur insaan ko prayer pasand hai :: Roz das minute us God form ke saath baithiye jo Karakamsha se twelfth sign dikhata hai. ~w Yeh jagah dikhati hai ki andar ki shaanti kahan se aati hai. ~d Yeh forty days tak kijiye. ~! Doosre religion ka insaan apne religion ki prayer kare. ^ Brihat Parashara Hora Shastra 33.63-74
+!rem work-prayer | Kaam aage nahi badhta, aur Amatyakaraka ke Navamsha sign se sixth mein koi planet hai :: Kaam shuru karne se pehle us planet ke God form ki chhoti prayer kijiye. ~w Yeh jagah kaam ke planet ko help deti hai. ~d Yeh forty days tak kijiye. ~! Apply karna, seekhna aur poochna phir bhi zaroori hai. ^ P. V. R. Narasimha Rao, Lessons on Vedic Astrology, Volume 2, page 144
+### Practical steps
+!rem budget | Savings nahi tikti, ya Karakamsha se twelfth mein malefics hain :: Budget likhiye, aur salary aate hi ek fixed amount saving mein daaliye. ~w Paisa tabhi rukta hai jab likha ho ki woh kahan jaata hai. ~d Yeh teen mahine kijiye. ~! Loan bahut zyada ho, to pehle registered financial adviser se miliye. ^ Modern practice
+!rem bedtime | Chandra Mangal, Shani ya Rahu ke saath hai, ya student aaram nahi kar paata :: Fixed time par soiye, aur usse ek ghanta pehle phone rakh dijiye. ~w Shaam shaant ho, to Chandra ko aaram milta hai. ~d Yeh forty days tak kijiye. ~! Do hafte se zyada neend kharab rahe, to doctor se miliye. ^ Modern practice
+!rem couple-talk | Mangal ya Ketu Upapada se juda hai, ya Darakaraka weak hai :: Hafte mein ek baar couple baat kare. Ek bole, doosra sune, aur koi chillaye nahi. ~w Fixed talk bond ko achanak bole gaye words se bachati hai. ~d Yeh chhah hafte tak hafte mein ek baar kijiye. ~! Jis ghar mein violence ho, wahan yeh remedy nahi hai. Wahan 181 par call kijiye. ^ Modern practice
+!rem facts | Rahu question ke karaka ke saath hai, ya uske house se guzar raha hai :: Facts paper par likhiye, aur sign karne se pehle do samajhdaar logon se poochiye. ~w Rahu chhoti details chhupata hai, aur paper unhe dikha deta hai. ~d Yeh har bade decision se pehle kijiye. ^ Modern practice
+!rem elder | Kaam, padhai ya decision mein Guru ya kisi buzurg ki help chahiye :: Har mahine ek teacher, senior ya buzurg se miliye, aur ek question saath le jaaiye. ~w Guru aur Amatyakaraka advisers ke through kaam karte hain. ~d Yeh chhah mahine kijiye. ^ Modern practice
+!rem service | Shani question ke topic ko dekhta hai, ya insaan ko akela lagta hai :: Har hafte ek ghanta kisi ki free help kijiye. ~w Isse Shani ka weight respect aur company mein badal jaata hai. ~d Yeh aath hafte kijiye. ^ Modern practice
+!rem limit | Relatives ya colleagues bahut zyada maangte hain, aur unke house se malefics jude hain :: Ek kind limit chuniye, aur use ek sentence mein boliye. ~w Saaf limit dono sides ko gusse se bachati hai. ~d Ek baar boliye, aur forty days tak us par tike rahiye. ~! Jahan koi darata ho, wahan yeh mat kijiye. Wahan 181 par call kijiye. ^ Modern practice
+### Sahi helper
+!rem helper | Beemari, danger, bahut zyada loan ya court ka matter hai :: Doctor, counsellor, lawyer, registered financial adviser ya helpline ke paas jaaiye. ~w Chart beemari ka ilaaj ya legal matter solve nahi kar sakta. ~d Yeh baaki sab remedies se pehle kijiye. ~! Helplines ke numbers isi chapter ke end mein hain. ^ Modern practice
+### Set mein se kaise chunein
+%steps Woh planet dhoondhiye jo question ke weak points mein sabse zyada baar aata hai. :: {r:sun} se {r:ketu} mein uska number pehli choice hai. || {r:budget} se {r:limit} mein se ek practical step jodiye. :: Woh step chuniye jo roz ki problem solve kare. || Limits check kijiye. :: Health, belief aur time dekhiye, aur remedy fit na ho to badal dijiye. || Forty days aur ek date fix kijiye. :: Doosra number dene se pehle poochiye ki kaisa raha.
+| Question | Shaant remedy | Practical step | Remedy {r:helper} |
+| Kaam aur padhai | {r:mercury}, {r:jupiter}, {r:saturn}, {r:weekday} ya {r:work-prayer} use kijiye. | {r:facts} ya {r:elder} use kijiye. | Client ko career adviser ya teacher ke paas bhejiye. |
+| Paisa aur loan | {r:mercury} ya {r:saturn} use kijiye. | {r:budget} ya {r:facts} use kijiye. | Client ko registered financial adviser ke paas bhejiye. |
+| Shaadi | {r:mars}, {r:venus} ya {r:weekday} use kijiye. | {r:couple-talk} use kijiye. | Couple ko counsellor ke paas bhejiye. |
+| In-laws aur family | {r:moon} ya {r:venus} use kijiye. | {r:couple-talk} ya {r:limit} use kijiye. | Client ko counsellor ke paas bhejiye, aur danger ho to 181 par call kijiye. |
+| Bachche aur students | {r:jupiter} ya {r:rahu} use kijiye. | {r:bedtime} ya {r:elder} use kijiye. | Family ko school counsellor ke paas bhejiye. |
+| Mann ki shaanti | {r:moon}, {r:ketu} ya {r:god-form} use kijiye. | {r:bedtime} ya {r:service} use kijiye. | Client ko doctor ke paas bhejiye, aur bhaari thoughts hon to 14416 par call kijiye. |
+### Set ke bahar kya hai
+| Client yeh maangta hai | Aap yeh kehte hain |
+| Gemstone ya yantra | "Hum stone ya khareedne wali cheez nahi dete. Aapki habit free hai." |
+| Paise wali puja, ya ek planet ke liye ritual | "Kisi ko paise dene ki zaroorat nahi hai. Family ki apni prayer ho, to use continue kijiye." |
+| Lamba ya strict fast | "Lambe fast se nuksan ho sakta hai. Aasaan option bhi utna hi achha hai." |
+| Kisi aur ka mann badalne ka tareeka | "Hum sirf aapke apne kaam ke liye remedy dete hain." |
+| Promise ki remedy kaam karegi | "Isse aap shaant mann se kaam kar paate hain. Result ka promise hum nahi kar sakte." |
+%% end of remedy set
+!tip Yeh habits basic course ke planet natures se bani hain. Yeh sabke liye achhi hain, isliye reading galat ho tab bhi client ka nuksan nahi hota.
 ===
-## Practice chart 3: time ka question
-%kundli s=290 chart=p3 || Birth 5 May 2001 ko 05:15 par Chennai mein hua. Lagna Aries hai. // **1.** Chara dasha aage chalti hai ya peeche? // **2.** Aries ko kitne saal milte hain? // **3.** 22 December 2026 ko kaun sa period chal raha hai? // **4.** Yeh period kis baare mein hai?
-%data chara_p3
-!example **1.** Aries se ninth sign Sagittarius hai, isliye order aage chalta hai. // **2.** Mangal Sagittarius mein hai. Aries se ginti 9 hai, isliye period 8 saal ka hai. // **3.** Gemini period 5 May 2019 se 5 May 2030 tak hai. // **4.** Gemini house 3 hai, aur Rahu usmein hai. Chandra, Mangal, Shukra aur Ketu use dekhte hain. Skills, writing, himmat, media aur chhote travel saamne hain. In saalon mein technology ya communication ki padhai suit karti hai.
-!caution Is chart mein Surya aur Guru ke beech sirf 13 arc minutes ka fark hai. Client ke liye dono planets padhiye, jaisa Chapter 5 mein Geeta ke liye kiya tha.
+## Fast aur prayer
+!rule P. V. R. Narasimha Rao, Lessons on Vedic Astrology, Volume 2, page 89 :: House 10 ke Arudha ke lord ke weekday par fast kaam ko support karta hai. Upapada ke lord ke weekday par fast shaadi ko support karta hai.
+| Weekday | Planet |
+| Sunday | Surya |
+| Monday | Chandra |
+| Tuesday | Mangal |
+| Wednesday | Budh |
+| Thursday | Guru |
+| Friday | Shukra |
+| Saturday | Shani |
+!caution Diabetes wale log, pregnant women, bachche, buzurg aur medicine lene wale log fast se pehle doctor se zaroor poochein. Unhe aasaan option dijiye, jaise ek din sweets chhodna.
+### Example: Rohan aur Meera ki remedies
+!example **Rohan.** Uska mann bechain hai, aur Karakamsha se twelfth sign se Shiva milte hain. Yeh remedy {r:god-form} hai. Woh roz subah das minute shaant baithta hai, aur chahe to chhoti prayer karta hai. Upapada se second Aries hai, isliye Mangal shaadi ko support karta hai. Remedy {r:mars} use exercise deti hai, aur remedy {r:couple-talk} couple ko hafte mein ek talk deti hai. // **Meera.** Woh thaki hui hai, aur uska Surya weak hai. Remedy {r:sun} use subah das minute ki dhoop deti hai, aur remedy {r:bedtime} use sone ka fixed time deti hai. Upapada se second Libra hai, isliye Shukra bond ko support karta hai. Forty days ke baad remedy {r:venus} aa sakti hai, aur woh roz partner se ek pyaar ka sentence bolti hai.
 ===
-## Practice chart 4: faith ka question
-%two chart=p4 :: Birth 12 October 1973 ko 14:20 par Surat mein hua. Lagna Capricorn hai. | chart=p4_kl :: Yeh wahi insaan hai, Karakamsha Pisces se.
-%steps Karakamsha mein kaun se planets hain? || Usse twelfth sign kaun sa hai, aur wahan kya hai? || Table mein God ka kaun sa form milta hai? || Faith aur padhai ke baare mein kya kahenge?
-!example **Karakamsha** mein Chandra, Budh aur Guru hain. Usse twelfth Aquarius hai, aur woh khaali hai. Iske lords Shani aur Rahu hain. Navamsha mein Shani Capricorn mein hai, jo uska apna sign hai, isliye Shani lijiye. Table mein **Vishnu** milte hain. Pisces mein Chandra aur Guru gehre faith ka signal hai, aur yahi pair author bhi banata hai. Yeh insaan spiritual topics sikha sakta hai aur un par likh sakta hai.
+## Jab koi badi puja maange
+%vs Aap yeh keh sakte hain :: Iske liye paisa kharch karne ki zaroorat nahi hai.; Yeh habit forty days kijiye, aur phir bataiye ki kaisa feel hua.; Aapki family ki apni prayer ho, to use continue kijiye. || Yeh kabhi mat kahiye :: Abhi paise dijiye, warna problem double hogi.; Sirf meri puja aapko bacha sakti hai.; Kisi ne aap par black magic kiya hai.; Aaj hi yeh stone khareediye.
+!caution Client ko lage ki kisi ne magic se nuksan kiya hai, to haan mat boliye. Poochiye ki roz ki life mein kya chal raha hai. Darr ke peeche aksar neend, health, paisa ya family ki behes hoti hai. Unhe sahi helper ke paas bhejiye.
+## Helplines
+| Number | Kiske liye hai |
+| 112 | Yeh har emergency ke liye hai. |
+| 14416 | Yeh mental health aur khud ko nuksan pahunchane ke thoughts ke liye hai. |
+| 181 | Yeh danger mein women ke liye hai. |
+| 1098 | Yeh danger mein bachchon ke liye hai. |
+| 15100 | Yeh free legal help ke liye hai. |
+| 1930 | Yeh online fraud ke liye hai. |
+| 14567 | Yeh buzurg logon ke liye hai. |
+%% conditions
 ===
-## Practice chart 5: shaadi ka question
-%two chart=p5 :: Birth 27 March 1996 ko 00:40 par Guwahati mein hua. Lagna Sagittarius hai. | chart=p5_ul :: Yeh wahi insaan hai, Upapada Cancer se.
-%steps Darakaraka kaun sa planet hai, aur woh kaisa baitha hai? || Upapada mein kaun se planets hain, ya use kaun dekhte hain? || Upapada se second mein kya hai? || Arudha Lagna se house 7 ke Arudha ka distance kya hai? || Client se kya kahenge?
-%data arudha_p5
-!example **Darakaraka** Shani hai, jo house 4 mein Pisces mein four aur planets ke saath hai. Life partner serious hai aur family ke close hai. **Upapada** Cancer hai. Woh khaali hai, aur koi planet use nahi dekhta, isliye uska lord padhiye. Chandra house 7 mein Gemini mein strong hai. Usse second Leo hai, aur Shukra use dekhta hai, isliye pyaar bond ko support karta hai. Arudha Lagna aur house 7 ka Arudha **dono Virgo mein** hain, isliye log dono ko ek team ki tarah dekhte hain. Aap keh sakte hain, "Aapki shaadi mein pyaar aur support hai. Aapka partner family duties ko seriously leta hai. Family se alag, sirf aap dono ke liye bhi kuch time rakhiye."
-===
-## Aapne kaisa kiya?
-| Sahi answers | Ab kya karna hai |
-| 21 mein se 17 ya zyada | Final test par jaaiye. |
-| 11 se 16 | Chapters 5, 14, 17 aur 20 ki quick guides phir padhiye. |
-| 10 ya kam | Parts 2 aur 4 ko apne family charts ke saath dohraiye. |
-?? Arudha mein zyada tar students kaun si galti karte hain? :: Woh pehle sign ko 1 ginna bhool jaate hain, ya do corrections bhool jaate hain.
-?? Chara dasha mein zyada tar students kaun si galti karte hain? :: Woh order ki direction ko ginti ki direction se mix kar dete hain.
-?? Answer dekhne se pehle apna answer kyun likhna chahiye? :: Apni galtiyon se pata chalta hai ki kis cheez ki practice karni hai.
+## Condition se matlab tak
+Pehle question ka weak point dhoondhiye. Phir usi line ka remedy chuniye.
+### Kis condition mein kaun sa remedy
+| Agar{40} | To |
+| Atmakaraka weak hai ya pressure mein hai. | Us planet ka number dijiye, yaani remedy 35.1 se 35.9, forty days ke liye. |
+| Chandra Rahu ya Shani ke saath hai. | Remedy 35.14 dijiye, yaani sone ka fixed time aur shaant evening. |
+| Upapada se second sign ka lord weak hai. | Us planet ke weekday par remedy 35.10 dijiye, ya 35.1 se 35.9 mein se uska number. |
+| House 10 ke Arudha ka lord weak hai. | Us planet ke weekday par remedy 35.10 dijiye, agar health theek ho. |
+| Amatyakaraka ke Navamsha sign se sixth mein planet hai. | Us planet ke God form ke saath remedy 35.12 dijiye. |
+| Karakamsha se twelfth mein planet hai. | Us planet ke God form ke saath remedy 35.11 dijiye. |
+| Karakamsha se twelfth mein malefics hain. | Remedy 35.13 dijiye, yaani likha hua budget. |
+| Mangal Upapada ko dekhta hai. | Remedy 35.15 dijiye, yaani hafte ki ek talk ek rule ke saath. |
+| Shani question ke topic ko dekhta hai. | Remedy 35.18 dijiye, yaani hafte mein ek ghanta kisi ki free help. |
+| Rahu topic ke karaka ke saath hai. | Remedy 35.16 dijiye, taaki client facts check kare aur advice le. |
+| Ketu topic ke karaka ke saath hai. | Remedy 35.7 dijiye, yaani har hafte ek ruka hua kaam poora karna. |
+| Client God mein believe nahi karta. | Shaant baithne ke liye remedy 35.9 dijiye, walk ke liye remedy 35.3, ya 35.1 se 35.9 mein se kisi ki help. |
+| Kisi relative ke house se sirf malefics jude hain. | Remedy 35.19 dijiye, yaani ek kind limit. |
+| Kaam ya padhai ke question mein Guru weak hai. | Remedy 35.17 dijiye, yaani har mahine ek buzurg se milna. |
+| Beemari, danger, bahut zyada loan ya court ka matter hai. | Baaki sabse pehle remedy 35.20 dijiye. |
+^ P. V. R. Narasimha Rao, Lessons on Vedic Astrology, Volume 2, pages 89 aur 144; Brihat Parashara Hora Shastra 33.63-74. Baaki lines is chapter ki planet habits use karti hain.
+## Kai remedies mein se ek kaise chunein
+- Woh planet chuniye jo question ke weak points mein sabse zyada baar aaye.
+- Do planets barabar hon, to woh chuniye jo chal rahe period ka lord hai.
+- Forty days tak ek shaant remedy aur ek practical step, ek hafte ki paanch remedies se behtar hai.
+- Bees ke set ke andar rahiye. Jo remedy set mein nahi hai, woh is course ka part nahi hai.
+- Remedy ke saath ek kaam ka step hamesha dijiye. Budget, doctor ya baat-cheet ka weight kisi bhi puja se zyada hai.
+!together Weak point ko support hai :: Ek chhoti habit kaafi hai. ^ Modern practice
+!together Do weak points hain :: Woh chuniye jo question se juda hai. ^ Modern practice
+!together Client sach mein mushkil mein hai :: Pehle doctor, lawyer ya helpline bataiye, phir remedy. ^ Modern practice
+!mistake Aap ek saath five remedies dete hain :: Ek shaant remedy, ek practical step aur dobara dekhne ki date dijiye.
+!mistake Aap kahin aur dekhi hui remedy jod dete hain :: Bees ke set ke andar rahiye.
+!mistake Aap stone ya mehngi puja bechte hain :: Is course mein remedy free hoti hai.
+!mistake Aap promise karte hain ki remedy result badal degi :: Kahiye ki remedy se insaan shaant dimaag se kaam karta hai.
+!point Set mein bees remedies hain, aur is course mein inke alawa koi remedy nahi hai.
+!point Remedy chhoti, regular aur free hoti hai.
+!point Woh client ke faith aur roz ki life mein fit honi chahiye.
+!point Remedy kabhi doctor ya lawyer ki jagah nahi leti.
+%% end of conditions
+## Chapter 35 ki quick guide
+%flow Answer::Pehle answer dijiye. > Remedy::Set mein se chuniye. > Forty days::Ise roz kijiye. > Follow-up::Poochiye ki kaisa feel hua.
+?? Client mehenga stone khareedna chahta hai. Aap kya kahenge? :: Hum kahenge ki uski zaroorat nahi hai, aur ek free habit denge.
+?? Client aisi remedy maangta hai jo bees mein nahi hai. Aap kya karenge? :: Hum pyaar se kahenge ki woh nahi dete, aur set se ek number denge.
+?? Shaadi ke liye remedy kis jagah se milti hai? :: Upapada se second sign ke lord se milti hai.
+?? Diabetes wala client fast karna chahta hai. Aap kya kahenge? :: Hum kahenge ki pehle doctor se baat kijiye, aur ek aasaan option denge.
+?? Client kitne din remedy kare, phir aap baat karenge? :: Client forty days tak remedy kare.

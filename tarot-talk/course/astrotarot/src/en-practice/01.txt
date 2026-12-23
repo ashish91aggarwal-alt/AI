@@ -1,0 +1,15 @@
+@level 1 | Drills | You will repeat one small skill at a time until your hand knows it. | match every card with its planet or sign; find the cards of any degree; read a card together with its neighbours
+@ch 1 | Card and planet match | These sheets join the 78 cards with planets, signs and elements. Everything else in the course stands on this link.
+%sheets
+%sheet easy | 7 | 10 | Match the seven planet cards
+%drill match set=planet n=7 seed=101
+%sheet easy | 8, 9 | 10 | Match the twelve sign cards
+%drill match set=sign n=12 seed=102
+%sheet easy | 7 to 11 | 10 | Major cards and aces from memory
+%drill link set=major n=14 seed=103
+%sheet medium | 12 to 14 | 15 | Match number cards with planet and degrees
+%drill match set=number n=12 seed=104
+%sheet medium | 4 to 18 | 15 | All kinds of cards mixed: first round
+%drill link set=all n=15 seed=105
+%sheet medium | 4 to 18 | 15 | All kinds of cards mixed: second round
+%drill link set=all n=15 seed=106

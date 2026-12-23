@@ -1,0 +1,92 @@
+@level 2 | Planets ka milna | Aap seekhenge ki jab koi doosra planet saath mein, aage, saamne ya peeche ho, to har planet ka kya matlab hota hai. | planets ka koi bhi pair padhna; exalted, debilitated aur exchange wale planets padhna; pair ko simple words mein samjhana
+@ch 7 | Guru, insaan aur life | Guru insaan ka nature aur poori life ka rasta dikhata hai.
+@can insaan ka nature padh payenge; life ki pehli help aur pehli rukawat dekh payenge; chart mein Guru ko weigh kar payenge
+>> Jab client baithta hai, tab aap us insaan ko nahi jaante. Guru aapko pehli picture deta hai. Kya yeh insaan shaant hai ya active? Kya use jaldi help milti hai, ya sab kuch akele banana pada? Yeh aap ek minute mein padh lete hain.
+## Guru se aap kya padhte hain
+| Jagah{26} | Isse kya pata chalta hai |
+| Guru ka sign | Yeh nature aur pehla ghar dikhata hai. |
+| Guru ke saath aur uski direction ke planets | Yeh woh talents dikhate hain jo insaan ke paas birth se hain. |
+| Agla sign | Yeh dikhata hai ki life kahan jaati hai. |
+| Peeche ka sign | Yeh family, bade bhai behen aur past dikhata hai. |
+| Gochar ka Guru | Yeh life ke seasons dikhata hai. Yeh aap Part 4 mein seekhenge. |
+^ Bhrigu Nandi Nadi, Introduction; S. Ravi, Secrets of Nadi Astrology, pages 50, 51 aur 52
+%kundli s=250 chart=jignesh || Jignesh ka Guru Virgo mein Shani ke saath hai. // Mangal aur Ketu Capricorn mein hain, isliye chaaron south mein saath hain. // To unka Guru duty (Shani), energy (Mangal) aur faith (Ketu) ke saath kaam karta hai.
+%path Jupiter chart=jignesh
+!example Aap Jignesh se keh sakte hain: "Aap apne kaam ko seriously lete hain, aur aasani se haar nahi maante. Log aap par responsibility ke liye trust karte hain."
+===
+## Conditions aur unka matlab
+### Guru ki same direction mein
+%list jup-group
+!if {Sun@Jupiter1,5,9} :: Insaan ka character achha hai aur use respect milti hai. ^ Bhrigu Nandi Nadi, charts 31, 207, 208, 337, 450 aur 452 =+2
+!if {Moon@Jupiter1,5,9} :: Insaan kind hai, use travel pasand hai, aur uski life mein kai changes aate hain. ^ Bhrigu Nandi Nadi, charts 7 aur 427 =+2
+!if {Mars@Jupiter1,5,9} :: Insaan seedha aur sachha hai, aur uske paas action lene ki himmat hai. ^ Bhrigu Nandi Nadi, charts 162 aur 188 =+2
+!if {Mercury@Jupiter1,5,9} :: Insaan intelligent hai aur meetha bolta hai. ^ Bhrigu Nandi Nadi, charts 11, 101, 124 aur 449 =+2
+!if {Venus@Jupiter1,5,9} :: Insaan padha likha aur polite hai, aur use comfortable life pasand hai. ~n Dono planets friends nahi hain, isliye comfort aur wisdom kabhi kabhi do alag directions mein kheenchte hain. ^ Bhrigu Nandi Nadi, charts 42, 251, 337 aur 338 =+2
+!if {Saturn@Jupiter1,5,9} :: Insaan izzat wala kaam karta hai aur duty ko seriously leta hai. ^ Bhrigu Nandi Nadi, charts 236, 244, 460 aur 483 =+2
+!if {Rahu@Jupiter1,5,9} :: Insaan ka mind tez aur logical hai, aur use unusual subjects mein interest hai. ~n Life aksar family se door le jaati hai. ^ Bhrigu Nandi Nadi, charts 21 aur 409; S. Ravi, Secrets of Nadi Astrology, page 88 =~2
+!if {Ketu@Jupiter1,5,9} :: Insaan mein faith hai, aur learning aur holy places use attract karte hain. ^ Bhrigu Nandi Nadi, charts 94, 113, 115, 376, 413 aur 423 =+2
+### Guru se agle sign mein
+%list jup-next
+!if {Sun@Jupiter2} :: Life respect aur oonchi position wale logon ke contact ki taraf jaati hai. ^ Bhrigu Nandi Nadi, charts 31 aur 337; S. Ravi, Secrets of Nadi Astrology, page 51 =+2
+!if {Moon@Jupiter2} :: Life mein jaldi hi koi travel ya jagah ka change aata hai. ~~ {Moon=debilitated} ^ Bhrigu Nandi Nadi, charts 7 aur 146 =~2
+!if {Mars@Jupiter2} :: Birth place ke paas zameen ya ghar possible hai. ^ Bhrigu Nandi Nadi, charts 8, 67, 365 aur 462 =+2
+!if {Mercury@Jupiter2} :: Padhai, trade aur friends life ke pehle half ko shape dete hain. ^ Bhrigu Nandi Nadi, charts 101 aur 449 =+2
+!if {Venus@Jupiter2} :: Paisa aur achhi cheezein valuable goods ya finance ke kaam se aati hain. ^ Bhrigu Nandi Nadi, chart 236 =+2
+!if {Saturn@Jupiter2} :: Insaan ko duty jaldi milti hai, aur woh responsible ban jaata hai. ^ Bhrigu Nandi Nadi, charts 244 aur 483 =~2
+!if {Rahu@Jupiter2} :: Padhai ya pehla plan beech mein rukta hai, aur phir insaan ko doosra rasta milta hai. ^ Bhrigu Nandi Nadi, chart 60 =-2
+!if {Ketu@Jupiter2} :: Faith, law, medicine ya research insaan ko jaldi attract karta hai. ^ Bhrigu Nandi Nadi, charts 40, 130 aur 429 =~2
+### Guru ke saamne aur peeche
+%list jup-side
+!if {Saturn@Jupiter7} :: Insaan kuch karne se pehle sochta hai, aur uska nature shaant hai. ^ Bhrigu Nandi Nadi, chart 2 =+1
+!if {Mars@Jupiter7} :: Insaan ghar ya zameen se kamaata hai, aur family mein is par discussions hote hain. ^ Bhrigu Nandi Nadi, charts 151 aur 257 =~1
+!if {Venus@Jupiter7} :: Comfort partner ya doosre logon ke through aata hai. ^ Bhrigu Nandi Nadi, chart 255 =+1
+!if {Sun@Jupiter7} :: Respect doosre logon ke through aati hai, aur insaan ki apni opinion father se alag hoti hai. ^ Modern practice =~1
+!if {Mercury@Jupiter7} :: Insaan discussion se seekhta hai aur kai opinions compare karta hai. ^ Modern practice =+1
+!if {Moon@Jupiter7} :: Insaan bahut se logon se milta hai aur unki zarooraton ki care karta hai. ^ Modern practice =+1
+!if {Mars@Jupiter12} :: Insaan aisi family se aata hai jahan zameen hai ya active men hain. ^ Bhrigu Nandi Nadi, charts 8 aur 151 =+1
+!if {Venus@Jupiter12} :: Bachpan ke ghar mein comfort tha. ~n Books mein family ki women ke through chinta bhi likhi hai, aur shaanti ke liye prayer ki salah di gayi hai. ^ Bhrigu Nandi Nadi, chart 79 =~1
+!if {Saturn@Jupiter12} :: Shuru ke saalon mein bahut duty thi, aur baad ke saal halke hain. ^ Modern practice; Pavan Sharma, Prachin Nadi Jyotish, page 6 =~1
+===
+### Guru ka sign aur condition
+%list jup-state
+!if {Jupiter=exalted} :: Insaan ko respect milti hai, aur achhi salah use protect karti hai. ^ Bhrigu Nandi Nadi, charts 9, 135, 424, 430, 440 aur 441 =+3
+!if {Jupiter=own} :: Insaan respected family se aata hai aur uski values rakhta hai. ^ Bhrigu Nandi Nadi, charts 102, 111, 335 aur 353 =+3
+!if {Jupiter=debilitated} :: Insaan ko practical kaam se confidence banana padta hai. ~x {Jupiter<>Saturn} ^ S. Ravi, Secrets of Nadi Astrology, page 50 =-3
+!if {Jupiter=retrograde} :: Insaan birth place se door kamaata hai ya wahan famous hota hai. ^ Bhrigu Nandi Nadi, charts 40, 163 aur 183 =~2
+!if {Jupiter=combust} :: Insaan ki apni voice kuch time father ya kisi leader ke peeche rehti hai. ^ S. Ravi, Secrets of Nadi Astrology, page 51 =-2
+!if {Jupiter@Leo} :: Insaan ki appearance pleasant aur impressive hai. ^ Bhrigu Nandi Nadi, chart 384 =+1
+!if {Jupiter@Scorpio} :: Insaan ambitious hai, aur uski ek religious side bhi hai. ^ Bhrigu Nandi Nadi, charts 20, 37 aur 169 =+1
+!if {Jupiter@Taurus,Libra} :: Insaan comfort mein bada hota hai, ya family ke paas means hain. ^ Bhrigu Nandi Nadi, charts 298 aur 479 =+1
+!if {Jupiter@Aquarius} :: Insaan independent hai aur society ke baare mein sochta hai. ^ Bhrigu Nandi Nadi, chart 196 =+1
+!if {Jupiter@Gemini,Virgo} :: Insaan dimaag se seekhta hai aur proof chahta hai. ^ Modern practice =~1
+### Exchanges aur special combinations
+%list jup-combo
+!combo {Jupiter<>Mars} :: Insaan mein patience hai, use God par faith hai, aur phir bhi woh energy se kaam karta hai. ^ Bhrigu Nandi Nadi, chart 37 =+4
+!combo {Jupiter<>Mercury} :: Knowledge aur trade ek doosre ki help karte hain, aur insaan dono se kamaata hai. ^ Bhrigu Nandi Nadi, charts 152 aur 420 =+4
+!combo {Jupiter<>Saturn} :: Insaan independent banta hai, aur uski ek devotional side hai. ^ Bhrigu Nandi Nadi, charts 194, 196 aur 206 =+4
+!combo {Jupiter<>Venus} :: Wisdom aur comfort apni jagah badalte hain, aur shaadi ke baad ya doosre town mein life behtar hoti hai. ^ Bhrigu Nandi Nadi, charts 249 aur 418 =+4
+!combo {Jupiter<>Moon} :: Doosri country ka travel ya nayi jagah ki life insaan ko support karti hai. ^ Bhrigu Nandi Nadi, chart 424 =+4
+!combo {Ketu@Jupiter1,5,9 & Saturn@Jupiter1,5,9} :: Insaan kaam mein honest hai, aur use faith mein gehra interest hai. ^ Bhrigu Nandi Nadi, charts 94 aur 130; S. Ravi, Secrets of Nadi Astrology, page 96 =+5
+!combo {Mars@Jupiter1,5,9 & Sun@Jupiter1,5,9} :: Insaan doosron ko lead kar sakta hai, aur uske liye use respect milti hai. ^ Bhrigu Nandi Nadi, charts 31 aur 162 =+5
+!combo {Rahu@Jupiter1,5,9 & Mercury@Jupiter1,5,9} :: Insaan ka mind logic, language ya technology ke liye strong hai. ^ Bhrigu Nandi Nadi, charts 21 aur 409 =+4
+!combo {Rahu@Jupiter2 & Saturn@Jupiter12} :: Pehle saal tight lagte hain, isliye teacher ya mentor se bahut help milti hai. ^ Bhrigu Nandi Nadi, chart 60; Modern practice =-4
+===
+## Tanuja ke Guru ki weighing
+%kundli s=250 chart=tanuja || Tanuja ka Guru Scorpio mein Shukra ke saath hai. // Pehle north dekhiye. Phir agla sign aur saamne ka sign dekhiye.
+%reading chart=tanuja list=jup-group,jup-next,jup-side,jup-state,jup-combo
+!together {Jupiter=exalted & Rahu@Jupiter2} :: Insaan ko baad mein respect milti hai, chahe shuru ka ek plan beech mein ruka ho. ^ Bhrigu Nandi Nadi, charts 60 aur 424
+!together {Jupiter=debilitated & Jupiter<>Saturn} :: Shuru ki weakness badal jaati hai, aur insaan kaam se independent banta hai. ^ S. Ravi, Secrets of Nadi Astrology, pages 50 aur 51; Bhrigu Nandi Nadi, chart 194
+!together {Venus@Jupiter1,5,9 & Ketu@Jupiter1,5,9} :: Insaan ko comfort pasand hai, aur woh simple life bhi chahta hai. Dono wishes asli hain. ^ Modern practice
+!together Support pressure se bahut bada hai :: Insaan ka base achha hai. Pehle talents ki baat kijiye. ^ Modern practice
+!together Pressure support se bahut bada hai :: Insaan ko zyada help ke bina badhna pada. Is strength ka naam lijiye, aur teacher ya mentor ki salah dijiye. ^ Modern practice
+!together Support aur pressure ek doosre ke kareeb hain :: Life ka pehla half aur doosra half alag feel hote hain. Guru se agla sign doosra half dikhata hai. ^ Modern practice
+!mistake "Aapka Guru weak hai, isliye aapke paas luck nahi hai." :: Kahiye ki confidence dheere dheere badhta hai, aur Guru ki help karne wale planets dekhiye.
+!mistake Aap sirf Guru ka sign padhte hain. :: Uski direction aur agla sign bhi padhiye.
+!mistake Woman ke chart mein aap Guru ko insaan maan kar Shukra ko bhool jaate hain. :: Dono padhiye, aur unke nature ke liye Shukra se shuru kijiye.
+!point Guru insaan ko aur life ke raste ko dikhata hai.
+!point Uski direction ke planets talents hain, aur aage ka planet life ki direction hai.
+!point Guru ka exchange aksar jagah ya kaam ka aisa change laata hai jo help karta hai.
+## Practice
+?? Guru aur Ketu same direction mein hain, aur client hobby ke baare mein poochta hai. Aap kya suggest kar sakte hain? :: Aap faith ki padhai, meditation, ya prayer ki jagah par help suggest kar sakte hain, kyunki Guru ke saath Ketu learning aur holy places mein interest deta hai.
+?? Guru se agle sign mein Rahu hai. Client 19 saal ka hai aur padhai chhodna chahta hai. Aap kya kahenge? :: Aap kahenge ki is pattern mein aisa break aata hai. Aap wapas aane ki date ke saath break suggest karenge, ya doosra course jo zyada suit kare.
+?? Guru se agle sign ka Mangal kya dikhata hai? :: Yeh birth place ke paas zameen ya ghar se connection dikhata hai.

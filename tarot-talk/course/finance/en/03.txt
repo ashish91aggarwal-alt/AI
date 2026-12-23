@@ -40,6 +40,30 @@ The table also has a line for house 4, because home and land are a money questio
 - So the loan side is stronger than the savings side. You will find this table useful again in {p16} and {p17}.
 !tip Do not speak to the client yet. This table is your worksheet. The client should hear the answer only after the three votes.
 ===
+## What the lord of the rising sign says about money
+%list rising-lord-a
+!if {L1@1,4,5,7,9,10,11 & L1=strong} The lord of 1 is in house 1, an angle, a trine or house 11, and it is Strong :: The person builds wealth by personal effort. ^ Mansagari, chapter 4 =+3
+!if {L1@2} The lord of 1 is in house 2 :: The person earns, learns and keeps respect in the family. ~~ {malefic>L1} ^ Brihat Parashara Hora Shastra 24.2 =+3
+!if {L1@3} The lord of 1 is in house 3 :: Courage and skill bring many kinds of wealth. ~~ {malefic>L1} ^ Brihat Parashara Hora Shastra 24.3 =+3
+!if {L1@4 & !L1=weak} The lord of 1 is in house 4 and well placed :: Land and vehicles come, often from the mother's side. ^ How to Judge a Horoscope, volume 1, page 31, by B. V. Raman =+3
+!if {L1@9} The lord of 1 is in house 9 :: Fortune stays with the person for life. ~~ {malefic>L1} ^ Mansagari, chapter 4 =+3
+!if {L1@10} The lord of 1 is in house 10 :: Income grows from work, trade or public position. ~~ {malefic>L1} ^ Hora Ratnam 7b.10 =+3
+!if {L1@11} The lord of 1 is in house 11 :: Gains are steady, and business brings little money trouble. ~~ {malefic>L1} ^ Brihat Parashara Hora Shastra 24.11 =+3
+!if {L1@12} The lord of 1 is in house 12 :: Family money goes to charity and public good, and business needs care. ~~ {Jupiter>L1} ^ How to Judge a Horoscope, volume 1, page 32, by B. V. Raman =-3
+!if {L1>1} The lord of 1 looks at house 1 :: The person can use every chance and becomes the support of the family. ^ Jataka Parijata 11.14 =+3
+## Special combinations
+%list rising-lord-combos
+!combo {L1@2 & L1=strong} The lord of 1 is in house 2 and is Strong :: A large saving or a valuable asset comes. ^ Jataka Parijata 11.52 =+4
+!combo {L1@2 & L1=weak & L1+malefic} The lord of 1 is in house 2, Weak and with a malefic :: Others can trick the person about money. ^ Jataka Parijata 11.52 =-4
+!combo {L1@7 & L1=weak & rising=Taurus,Libra,Sagittarius,Pisces} The lord of 1 is in house 7, and it is a benefic without strength :: The person moves around, and money stays short until one line of work is fixed. ^ Brihat Parashara Hora Shastra 24.7 =-4
+!combo {L1@12 & L1+malefic & Jupiter=weak & Venus=weak or L1@12 & L1+malefic & Jupiter=weak & Venus=combust or L1@12 & L1+malefic & Jupiter=combust & Venus=weak or L1@12 & L1+malefic & Jupiter=combust & Venus=combust} The lord of 1 is in house 12 with a malefic, and the benefics are Weak or combust :: Money stays short, so spending needs a limit first. ^ Hora Ratnam 6b.32 =-4
+!combo {L1+Jupiter & L1@1,2,4,5,7,9,10} The lord of 1 is with Jupiter in an angle, a trine or house 2 :: All kinds of wealth are supported. ^ Jataka Tattva D.123 =+4
+!combo {L1=strong & Mercury=strong & Jupiter=strong & Venus=strong & !Mercury=combust & !Jupiter=combust & !Venus=combust} The lord of 1 is Strong, and Mercury, Jupiter and Venus are Strong and not combust :: Wealth is supported from many sides. ^ Hora Ratnam 6b.6 =+5
+## Work it out on one chart
+%kundli s=250 chart=asha hl=1g,7b || **Asha.** // Taurus rises, and its lord Venus sits in house 7 with Jupiter. // Venus looks at house 1 from there.
+%reading chart=asha ch=3
+!example "Asha, you can use your chances well, and your family leans on you. Your own effort is your best asset, so put a price on it at work."
+===
 ## Practise: Joseph's money table
 %kundli s=290 chart=joseph hl=2y,11y || **Joseph** wants to buy a house. Virgo rises. // Write his seven money lords in your notebook, together with the house where each one sits. // Then compare your answer with the table under this chart.
 %data money_joseph
@@ -49,3 +73,15 @@ The table also has a line for house 4, because home and land are a money questio
 ?? Why should a Pisces rising client plan before a Saturn period? :: Saturn owns house 11 and house 12, so income and spending can both rise in that period.
 ## Quick guide: Chapter 3
 %steps Name the rising sign :: Find its row in the table of money lords. || Write seven lords :: Take houses 2, 11, 5 and 9, and then houses 6, 8 and 12. || Write where each lord sits :: Add its score and its D9 condition. || Circle a planet with two jobs :: It will give both results in its own period.
+!together The lord of 1 is with Jupiter in an angle, a trine or house 2. The lord of 1 is in house 10 :: All kinds of wealth are supported, and income grows from work, trade or public position. ^ Jataka Tattva D.123; Hora Ratnam 7b.10
+!together The lord of 1 is Strong, and Mercury, Jupiter and Venus are Strong and not combust. The lord of 1 is in house 12 :: Wealth is supported from many sides, and business still needs care. Keep charity and family money in a written budget. ^ Hora Ratnam 6b.6; How to Judge a Horoscope, volume 1, page 32, by B. V. Raman
+!together The lord of 1 is in house 7, and it is a benefic without strength. The lord of 1 looks at house 1 :: Money stays short until one line of work is fixed. After that the person can use every chance. ^ Brihat Parashara Hora Shastra 24.7; Jataka Parijata 11.14
+!together The support is at least double the pressure :: Say that the person builds wealth by personal effort. Add the pressure as a small warning. ^ Modern practice
+!together The pressure is at least double the support :: Say that the person needs one steady line of work first. Then name the support that is still there. ^ Modern practice
+!together Support and pressure are close to each other :: Both are true. Say the bigger side first, and let the period show when each side comes. ^ Modern practice
+!mistake Only houses 2 and 11 are written in the money table. :: Write all seven lords, because houses 6, 8 and 12 test the money.
+!mistake A planet with two jobs is called only good or only bad. :: Say that it gives both results in its own period.
+!mistake The single line and the combination are both counted. :: Count only the combination, because it already holds the single line.
+!point Write the lords of 2, 11, 5 and 9 first, and then the lords of 6, 8 and 12.
+!point Add the house, the score and the D9 condition of each lord.
+!point A planet with two jobs gives both results in its own period.

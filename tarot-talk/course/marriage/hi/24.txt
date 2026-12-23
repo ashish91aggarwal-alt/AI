@@ -88,6 +88,87 @@ Marriage reading mein couples aksar bachchon ke baare mein poochhte hain. House 
 Kabhi yeh predict na karein ki couple ke bachche nahi honge. Baby ladka hai ya ladki, is par kabhi na bolein. India mein birth se pehle yeh pata karna ya batana illegal hai.
 
 ====
+## Condition se uske matlab tak
+%list luck-after | Shaadi ke baad paisa aur luck
+!if {L2+L7} :: Paisa partner ke through aata hai. ^ Sarvartha Chintamani 3.67 =+3
+!if {L7@2,11} :: Partner gains laata hai. ^ Brihat Parashara Hora Shastra 24.83 =+3
+!if {L2<>L11} :: Shaadi ke baad luck badhta hai. ^ Phalit Rajendra (Brajesh Pathak), page 145 =+4
+!if {L7<>L9} :: Partner ke through achha luck aata hai. ^ Bhavartha Ratnakara 8.19 =+4
+!if {L9@7} :: Shaadi ke baad paisa aur comfort badhte hain. ^ Brihat Parashara Hora Shastra 24.103 =+2
+!if {L7@3,6,7,10,11} :: Shaadi ke baad life step by step behtar hoti hai. ~~ {malefic>L7} ^ Jataka Tattva M.73 =+1
+!if {Venus@6,8,12} :: Comforts ko plan karna hoga, kyunki unka kharch socha tha usse zyada hai. ~~ {Jupiter>Venus} ^ Sarvartha Chintamani 6.63 =-1
+!if {L2@6,8,12} :: Shaadi ke baad savings ke liye likha hua plan chahiye. ~~ {benefic>L2} ^ Sarvartha Chintamani 6.63 =-3
+!if {L12@7} :: Couple khul kar kharch karta hai. ^ Brihat Parashara Hora Shastra 24.139 =-2
+%list partner-work | Partner ka kaam
+!if {4=empty} :: Partner ke kaam ke liye house 4 ka lord padhein. ^ K.P. Reader 4 (K.S. Krishnamurti), work of the partner =~1
+!if {L4=strong} :: Partner ka career hai. ^ K.P. Reader 4 (K.S. Krishnamurti), work of the partner =+3
+!if {L7+L10 or L7@10 or L10@7} :: Partner insaan ke career mein help karta hai, ya dono saath kaam karte hain. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 11 =+3
+!if {L10=weak & L10@7 or L10=weak & L7+L10} :: Kaam ka stress shaadi mein aata hai. ~~ {benefic>L10} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 247 =-3
+!if House 4 ka sabse strong planet Surya hai :: Kaam official ya management ka hai. ^ K.P. Reader 4 (K.S. Krishnamurti), work of the partner =+1
+!if Wahan ka sabse strong planet Budh hai :: Kaam trade, accounts ya writing ka hai. ^ K.P. Reader 4 (K.S. Krishnamurti), work of the partner =+1
+!if Wahan ka sabse strong planet Shani hai :: Kaam service, industry ya law ka hai. ^ K.P. Reader 4 (K.S. Krishnamurti), work of the partner =+1
+%list far-away | Door rehna
+!if {L7@12 or L12@7} :: Couple ghar se door reh sakta hai. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 25 =~3
+!if {L7+L9} :: Couple travel karta hai, aur doosra country luck laata hai. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 201 =+3
+!if {L7+L12} :: Couple abroad reh sakta hai. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 25 =~3
+!if {Venus+L9 or Venus+L12} :: Shaadi ke baad insaan abroad jaata hai. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 226 =~2
+!if {Rahu@7,9,12} :: Doosre country ka theme strong ho jaata hai. ^ Modern practice =~2
+%list children | Bachche
+!if {benefic@5} :: Bachchon ke topic ko support hai. ~~ {malefic@5} ^ Phaladeepika 12 =+2
+!if {L5=strong} :: Bachchon ki wish ki base achhi hai. ^ Phaladeepika 12 =+3
+!if {Jupiter=strong} :: Insaan caring parent hai. ^ Phaladeepika 12 =+1
+!if {L5=weak} :: Is topic ko patience aur doctor ki salah chahiye. ~~ {Jupiter>L5} ^ Phaladeepika 12 =-3
+!if {Saturn@5 or Saturn>5} :: Couple baad mein decide karta hai. ~~ {Jupiter>5} ^ Modern practice =-1
+%list after-combos | Special combinations
+!combo {L2=strong & malefic@12} :: Couple achha kamata hai aur achha kharch karta hai. Saving ka ek rule kaafi hai. ^ Jataka Tattva Q.20 =~3
+!combo {L10=strong & L7=weak} :: Kaam woh time le leta hai jo shaadi ko chahiye. ~~ {Jupiter>L7} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 247 =-3
+!combo {L7+L9 & L4=weak} :: Birthplace se door jaana luck laata hai, aur ghar ki yaad bhi. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 201 =~4
+!combo {L7@10 & L7=strong} :: Roles likhe hon, to couple business bana sakta hai. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 11 =+4
+!combo {L5=strong & Jupiter=strong} :: Bachchon ke saath family life ko achha support hai. ^ Phaladeepika 12 =+4
+## Is topic ko kaise weigh karein
+- Har list ko akele weigh karein. Paisa, kaam, doori aur bachche chaar alag questions hain.
+- Door ki jagah ka ek signal journey dikhata hai. Teen signals door ka ghar dikhate hain.
+- Bachchon ke signals ko promise dene ke liye kabhi weigh na karein. Is question ka answer doctor deta hai.
+## Yahi lists ek asli kundli mein
+**Kabir ki kundli.** Jo lines present hain, woh yahan apne points ke saath hain.
+%reading chart=kabir list=luck-after,after-combos
+**Mona ki kundli.** Jo lines present hain, woh yahan apne points ke saath hain.
+%reading chart=mona list=far-away
+===
+## Roz ki life ki remedies
+!rem money-page | {L2=weak or malefic@8} :: Income, kharche aur gifts ek page par likhein, aur paise ki baat month ke sirf ek fixed din karein. ~w House 2 aur house 8 dono families ka paisa dikhate hain. ~d Yeh chhe months tak karein. ^ Modern practice
+!rem child-time | {L5=weak or malefic@5} :: Roz 20 minute apne bachche ke saath padhein ya khelein, bina phone ke. Aapka bachcha na ho, to yeh time family ke kisi bachche ko dein. ~w House 5 bachche aur khushi dikhata hai. ~d Yeh 40 din tak karein. ^ Modern practice
+@client preeti | Preeti, 42, Jaipur ki school principal | Mere husband doosre sheher mein kaam karte hain, aur hum phone par paise ke liye ladte hain. Kya yeh theek hoga?
+%step ask
+Preeti ki shaadi ko 16 saal hue hain, aur unke do bachche hain. Unke husband ne do saal pehle doosre sheher mein job li. Har call bills par khatam hoti hai. Woh poochhti hain ki kya yeh theek hoga, kya unhe apni post chhodkar wahan jaana chahiye, aur calls ke liye kya karein.
+!tip Pehle poochhein ki kya woh husband ke saath safe mehsoos karti hain. Preeti haan bolti hain. Unhe husband ki yaad aati hai, aur woh thaki hui hain.
+%step make
+%make chart=preeti
+%step read
+%data card_preeti
+| Kahan dekhein | Kya dikhta hai | Kya matlab hai |
+| House 7 ka lord | Budh house 6 mein Surya aur Shukra ke saath hai. | Shaadi mein kaam, bills aur duties ki baat hoti hai. |
+| Shukra | Yeh house 6 mein weak hai. | Romance ka apna time nahi hai. |
+| Chandra aur Guru | Chandra house 4 mein strong hai, aur Guru use dekhta hai. | Ghar mein apnapan hai, aur woh jaldi maaf kar deti hain. |
+| Guru | Yeh house 10 mein strong hai aur house 1 ka lord hai. | Unki post unhe strength aur respect deti hai. |
+| Navamsha | Budh exalted hai. | Bond khud achha hai. |
+%step dasha
+%dashas chart=preeti
+Shani house 12 ka lord hai, jo doori aur kharche dikhata hai, aur house 11 ka bhi, jo income dikhata hai. Isliye doosre sheher ki job is time se match karti hai. Mangal ki antardasha 29 April 2027 ko shuru hoti hai. Mangal house 2 ka lord hai, yani family aur paisa, aur woh strong hai. Tab paise ka system theek kiya ja sakta hai.
+%step gochar
+%gochar chart=preeti
+Shani 3 June 2027 tak house 1 mein hai aur house 7 ko dekhta hai. Thakan ka reason yahi hai. 26 June se 26 November 2027 tak Guru Leo mein unke house 7 ke lord ke saath hai. In months mein baat cheet mein zyada apnapan hai.
+%step weigh
+%reading chart=preeti list=card,harmony,strain,harmony-combos,luck-after
+%step answer
+!ask High | Kya yeh theek hoga? :: Haan, pressure se bahut zyada support hai. 3 June 2027 ke baad thakan kam hoti hai, aur 2027 ka doosra hissa zyada warm hai.
+!ask Medium | Kya main post chhodkar wahan chali jaaun? :: Aapki kundli mein strength aapke kaam se aati hai. Jab tak Shani aapke house 1 mein hai, faisla mat kijiye. Pehle dekhiye ki June 2027 ke baad woh wapas aa sakte hain ya apni jagah badal sakte hain.
+!ask High | Hum calls ke liye kya karein? :: Do cheezein alag kijiye. Month mein ek call bills ke liye rakhiye. Baaki calls aap dono aur bachchon ke liye hain.
+%step remedy
+%pick money-page :: Har baat mein bills aa jaate hain, isliye unhe ek fixed din milta hai. || lord-six :: House 6 shaadi mein kaam laata hai. Dono Sunday ki pehli chai video call par saath peete hain. || harmony-lamp :: Dono ko prayer karna pasand hai. Do sheheron mein dono ek hi time par diya jalate hain.
+%step close
+!example "Preeti, aapki shaadi thaki hui hai, tooti hui nahi hai. Is week se roz ki calls mein bills ki baat band kijiye. Kal unse poochhiye ki dinner mein kya khaya, aur unhe bataiye ki bachchon ne kya kiya."
+====
 ## Practice
 %kundli s=225 chart=sana || **Sana** ka rising sign Sagittarius hai. House 7 ka lord Budh house 2 mein Surya, Shani aur Rahu ke saath hai.
 
@@ -98,3 +179,18 @@ Kabhi yeh predict na karein ki couple ke bachche nahi honge. Baby ladka hai ya l
 ?? House 2 mein Shani aur Rahu bhi hain. Aap kya salah denge? :: Paise ki baat shaanti se karein, hisaab likhkar rakhein aur achanak loan lene se bachein.
 ?? Client poochhti hai, "Kya shaadi ke baad visa mil jayega?" Aap kya kahenge? :: Kundli mein doori ka topic dikh sakta hai, lekin visa documents aur rules par depend karta hai. Iske liye official adviser se poochhna sahi hai.
 ?? Couple poochhta hai ki kya pehla bachcha ladka hoga. Aap kya kahenge? :: Kahein ki aap is question ka answer nahi dete, aur birth se pehle yeh pata karna illegal hai. Unhe healthy baby ki blessing dein.
+====
+!together Support pressure se kam se kam double hai :: Life ka yeh part shaadi ke saath badhta hai. Batayein ki aap kis part ki baat kar rahe hain. ^ Modern practice
+!together Pressure support se kam se kam double hai :: Life ke is part ko shaadi se pehle plan chahiye. Ek likha hua agreement suggest karein. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain :: Fayda hai, aur uski keemat bhi hai. Dono batayein, taaki couple decide kar sake. ^ Modern practice
+!together Paisa badhta hai, aur saath ka time kam hota hai :: Income badhti hai, aur couple ko ek doosre ke liye fixed evening chahiye. ^ Modern practice
+!together House 7 house 12 se juda hai, aur house 4 strong hai :: Travel ya doori aati hai, aur ghar ki base bani rehti hai. ^ Modern practice
+!together House 7 house 10 se juda hai, aur house 7 ka lord weak hai :: Kaam aur shaadi ek doosre ko touch karte hain. Evening mein business ki baat na karein. ^ Modern practice
+!together Shaadi ke baad house 9 improve hota hai, aur house 2 weak hai :: Mauke badhte hain, aur savings ke liye rule chahiye. ^ Modern practice
+!mistake Shaadi se luck ya paise ka promise karna :: Saath ki mehnat ki baat karein. Shaadi koi remedy nahi hai.
+!mistake Visa ya foreign ghar ka promise karna :: Kahein ki signals doori dikhate hain. Baaki papers decide karte hain.
+!mistake Bachche, uski date ya uska gender predict karna :: Client ko doctor ke paas bhejein. Sirf family life ke support ki baat karein.
+!point Paisa, kaam, doori aur bachche, inhe chaar alag questions ki tarah weigh karein.
+!point House 8 partner ka paisa dikhata hai, aur house 2 family ka paisa.
+!point Doori ke teen signals door ka ghar dikhate hain. Ek signal journey dikhata hai.
+!point Kaam padhne se pehle dono partners se poochhein ki woh kya chahte hain.

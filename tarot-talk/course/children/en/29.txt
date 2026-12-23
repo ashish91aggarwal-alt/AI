@@ -1,0 +1,101 @@
+@ch 29 | Talent, friends, screens and behaviour | These four questions come up in every second session with parents.
+@can find three talents in a chart; read friendships; make a rule for screens that fits the child; look for the need behind difficult behaviour
+
+>> Parents often come with a complaint. Look for the gift first, because the same planet usually carries both.
+
+## Talent: the planet that wants to be used
+Find the strongest planets of the score card. Then look at house 3 for the hands, at house 5 for creative joy and at house 10 for the stage.
+
+%list talent
+!if {Sun=strong} :: The child can lead, act and speak in front of people. ^ Phaladeepika 15.17 =+1
+!if {Moon=strong} :: The child can care for others, cook, tell stories and feel music. ^ Phaladeepika 15.17 =+1
+!if {Mars=strong} :: The child has a gift for sport, tools, machines and quick decisions. ^ Phaladeepika 15.17 =+1
+!if {Mercury=strong} :: The child has a gift for words, numbers, jokes and trade. ^ Phaladeepika 15.17 =+1
+!if {Jupiter=strong} :: The child can teach, advise and organise a group. ^ Phaladeepika 15.17 =+1
+!if {Venus=strong} :: The child has a gift for drawing, dance, clothes and good taste. ^ Phaladeepika 15.17 =+1
+!if {Saturn=strong} :: The child can practise for years, build and repair. ^ Phaladeepika 15.17 =+1
+!if {Venus@3 or Mercury@3} :: The hands are skilful, for example at an instrument or in handwriting. ^ Modern practice =+2
+!if {L5=strong} :: Creative joy is strong, so a hobby may become a profession. ^ Brihat Parashara Hora Shastra 11.6 =+3
+### Special combinations
+%list talent-combinations
+!combo {L5+L10 or L5<>L10} :: The hobby and the later work belong together. ^ Brihat Parashara Hora Shastra 24.113 =+4
+!combo {Mars=strong & Saturn=strong} :: Courage and patience meet, so sport or engineering can go far. ^ Phaladeepika 15.25 =+4
+!combo {Venus=strong & Mercury=strong} :: Beauty and words meet, so writing, music or design can go far. ^ Phaladeepika 15.25 =+4
+!combo {Sun=strong & Jupiter=strong} :: The child can stand in front and guide others with a good heart. ^ Phaladeepika 15.25 =+4
+
+===
+## Friends
+%list friends
+!if {L11=strong} :: The child finds friends quickly and keeps them. ^ Phaladeepika 15.1 =+3
+!if {L11=weak} :: The child has few friends, and one good friend is enough. ~~ {benefic>11} ^ Phaladeepika 15.5 =-3
+!if {benefic@11} :: The friends are kind and come from good homes. ^ Phaladeepika 15.1 =+2
+!if {malefic@11} :: The friends are loud and brave, so invite them home and get to know them. ^ Phaladeepika 15.1 =~2
+!if {Rahu@11 or Rahu@7} :: Friends from the internet or from a different world attract the child. ^ Modern practice =~2
+!if {Saturn@11 or Saturn>11} :: Older friends suit the child better than friends of the same age. ^ Modern practice =~1
+!if {L6@11 or L11@6} :: Friendship and quarrel come together, so the child needs words to end a fight. ~~ {benefic>L11} ^ Modern practice =-2
+### Special combinations
+%list friends-combinations
+!combo {Moon=weak & L11=weak} :: The child feels left out quickly. One play date a week with one child helps more than a party. ^ Phaladeepika 15.6 =-4
+!combo {Jupiter@11 & L11=strong} :: The child finds friends who bring out the best in him or her. ^ Phaladeepika 15.25 =+5
+
+!caution When a child suddenly does not want to go to school, asks for money or hides the phone, ask about bullying and about strangers online. The helpline for children is 1098. Do not wait for a better dasha.
+
+====
+## Screens
+Screens belong to Rahu, Mercury and Venus in modern practice. Rahu gives the pull, Mercury gives the play and Venus gives the comfort.
+
+%list screens
+!if {Rahu@1,2,4,5} :: The pull of the screen is strong. The device sleeps outside the bedroom. ~~ {Jupiter>Rahu} ^ Modern practice =-2
+!if {Moon+Rahu} :: Pictures stay in the head at night, so the last hour before sleep is free of screens. ~~ {Jupiter>Moon} ^ Modern practice =-2
+!if {Mercury=strong} :: The child can use the computer to learn and to create, and not only to watch. ^ Modern practice =+1
+!if {Saturn=strong} :: The child accepts a fixed rule well, if the parents keep it too. ^ Modern practice =+1
+!if {Mars=strong} :: Sport can take the place of the game, and a match in the evening works better than a ban. ^ Modern practice =+1
+!if {Venus@5 or Venus@2} :: Music and pretty videos comfort the child, so offer another comfort first. ^ Modern practice =~2
+### Special combinations
+%list screens-combinations
+!combo {Moon+Rahu & Moon=weak} :: Fear and screens feed each other. A quiet hour, a story and a small light come before any punishment. ~~ {Jupiter>Moon} ^ Modern practice =-4
+!combo {Rahu@1,2,4,5 & Mercury=strong} :: The child can become very good with technology when an adult gives a real project. ^ Modern practice =+3
+
+===
+## Behaviour: what does the child need?
+| What the parents see | Look at this | The need behind it | What helps |
+| The child shouts and hits. | Mars, Moon | The body needs movement, and the child needs to be heard. | The child runs first and talks later. |
+| The child lies. | Mercury, Rahu | The child is afraid of the reaction. | The parent says thank you for the truth and corrects later. |
+| The child does nothing for school. | Lord of 5, Saturn | The task looks too big. | The parent cuts the task into three parts. |
+| The child cries often. | Moon | The child is tired or worried. | Sleep, food and one quiet question help. |
+| The child always wants to win. | Sun | The child wants to be seen. | The parents praise effort, and the child plays in a team. |
+| The child does not speak. | Saturn, Moon | The child does not want to be a burden. | Parent and child do something together, side by side. |
+
+!remember No planet makes a child bad. A planet shows a need and a strength, and the adults show the way.
+
+### How to weigh them: Diya's friends and screens
+%kundli s=225 chart=diya hl=11y || **Diya** has the Moon with Rahu in house 6. // Mars is exalted in house 11. // Saturn, lord of house 11, sits in house 9.
+%reading chart=diya list=talent,talent-combinations
+
+%reading chart=diya list=friends,friends-combinations,screens,screens-combinations
+
+Mars gives her a brave circle of friends and a gift for sport or tools. The Moon with Rahu makes the evening difficult.
+
+!example "Let Diya join the football team or the robotics club, because she likes brave people. In the evening the phone sleeps in the kitchen, and yours sleeps there too."
+
+===
+## Practice
+?? A child has a strong Venus and a strong Mercury. Which talents do you name? :: You name writing, music, design and good taste, because beauty and words meet.
+?? The lord of house 11 is weak. Is the child lonely? :: The child has few friends, and one good friend is enough. You do not call the child lonely.
+?? A boy of ten shouts every evening. Which planets do you look at, and what do you suggest first? :: You look at Mars and the Moon. You suggest movement in the afternoon and an early dinner, and then a quiet talk.
+?? A girl hides her phone and does not want to go to school. What do you do? :: You tell the parents to ask about bullying and about strangers online, and you give 1098. You do not wait for a better period.
+
+===
+## This chapter in short
+!together The support for talent and friends is much bigger. :: The child needs a team or a stage. ^ Modern practice
+!together The pressure from friends or screens is much bigger. :: The family makes one clear rule and spends more time together. ^ Modern practice
+!together Talent and pressure are close. :: The gift and the problem belong together, so give the gift a task. ^ Modern practice
+!together Mars and Saturn are both strong. :: Courage and patience meet, so sport or engineering can go far. ^ Modern practice
+!together The Moon is with Rahu, and the Moon is weak. :: Fear and screens feed each other, so a quiet hour comes before any punishment. ^ Modern practice
+!together Rahu is in house 1, 2, 4 or 5, and Mercury is strong. :: A real project turns the love of screens into a skill. ^ Modern practice
+!mistake You begin with the complaint. :: Name the gift first, because the same planet carries both.
+!mistake You call a child with few friends lonely. :: One good friend is enough.
+!mistake You wait for a better dasha when a child hides the phone. :: Ask about bullying and strangers online now, and give 1098.
+!point The strongest planets of the score card show the talent.
+!point Behind every behaviour there is a need.
+!point No planet makes a child bad.

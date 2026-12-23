@@ -1,0 +1,12 @@
+@ch 9 | Budh | Budh ke contacts, haalat aur combinations.
+%sheets
+%sheet easy | 12 | 15 | Budh: uski direction ke aur aage ke planets
+%drill condmean list=merc-group,merc-next n=9 seed=1045 high=62
+%sheet easy | 12 | 15 | Budh: saamne ki side, sign aur haalat
+%drill condmean list=merc-side,merc-state n=9 seed=1046 high=62
+%sheet medium | 12 | 15 | Budh: exchanges aur special combinations
+%drill condmean list=merc-combo n=6 seed=1047 high=84
+%sheet medium | 12 | 15 | Naresh ke chart mein Budh dhoondhiye
+%drill condfind chart=naresh list=merc-group,merc-next,merc-side,merc-state,merc-combo n=9 seed=1048
+%sheet hard | 12 | 20 | Dinkar ke chart mein Budh ki weighing kijiye
+%drill condweigh chart=dinkar list=merc-group,merc-next,merc-side,merc-state,merc-combo rows=7

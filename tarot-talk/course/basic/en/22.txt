@@ -1,5 +1,5 @@
 @ch 22 | One complete chart from start to end | Until now you met Rohan in pieces. Today you will read his full story in one sitting. This chapter is your biggest example.
-@can read a complete chart in 45 minutes; write three votes for questions like marriage, work and money; give the client one clear summary at the end
+@can read a complete chart in 45 minutes; write three votes for questions like marriage, work and money; give the client one clear summary at the end; put all twelve houses on the scales with points
 %kundli s=300 chart=rohan hl=1n f=14 || This is **Rohan**, a made-up person. // He was born on 6 December 1996 at 7:10 PM in Lucknow. // Gemini is rising at 19 degrees. // His nakshatra is Chitra, pada 2. // His mahadasha is Jupiter, until 2035. // His antardasha is Venus, from 30 December 2026 to 30 August 2029. // He is 30 years old in December 2026.
 !remember After you open a chart, say nothing for the first five minutes. Only fill in your page. The client sees that you are looking carefully, and you really are.
 ====
@@ -34,6 +34,14 @@
 | 11 | Empty | House 3 (Mars) | Jupiter, Venus | Good |
 | 12 | Empty | House 5 (Venus) | Sun, Saturn | Fair |
 !remember This table will take 20 minutes in the beginning. After ten charts it will take 5 minutes. Work hard on this page, and everything else will become easy.
+====
+### The same twelve houses on the scales
+The word "Condition" in the table before this one is a quick impression. Now add the points. For each house, take the list of the house from Chapter 7 and the list of its lord from Chapter 8.
+%housesum chart=rohan
+!remember Houses 7 and 10 have the most support, so start the reading there. House 4 has the most pressure, so speak about it gently and give a task for it.
+### How the sum of house 4 was made
+%reading chart=rohan list=house4,lord4
+===
 ### Yogas and doshas
 Rohan has Hamsa (Jupiter), Gajakesari and Durudhara. The lords of house 1 and of house 10 are joined (Mercury and Jupiter). He has half a dhana yoga (Chapter 16). He does **not** have Mangal dosha, because Mars is in house 3. He does **not** have Kaal Sarp.
 ===
@@ -137,12 +145,26 @@ House 11 is the second house of money, so we count it together with house 2.
 ## The final summary that Rohan received
 !example // "Rohan, please remember four things. // **One.** Your relationships and the people you know are your biggest strength. // **Two.** The time from June 2027 to July 2028 is good for marriage talks. // **Three.** Choose one line of work and stay in it for three years, even when you want to change. // **Four.** You have to work on two things only, your sleep and your savings. // These are signals, and they are not promises. The decision is yours."
 ### Simple remedies for Rohan
-!remedy From the topics of planets in Phaladeepika 2.2 and 2.7; the method comes from tradition :: 1. Switch off your phone one hour before sleep, and drink a glass of water. **The reason:** The Moon is the mind, and Rahu disturbs it. // 2. Call or visit your mother on Mondays. **The reason:** The Moon is the natural ruler of the mother, and it sits in house 4. // 3. On Saturdays, write down your work for the next week. **The reason:** Saturn in house 10 asks for discipline in writing.
+!remedy From the topics of planets in Phaladeepika 2.2 and 2.7; the method comes from tradition :: 1. Put the phone in another room at 10 o'clock at night ({r:moon-habit}). **The reason:** The Moon is the mind, and Rahu disturbs it. // 2. Call or visit your mother on Mondays ({r:moon-service}). **The reason:** The Moon is the natural ruler of the mother, and it sits in house 4. // 3. After 40 days, keep a written list of your work ({r:saturn-worklist}). **The reason:** Saturn in house 10 asks for discipline in writing.
 ## How long it takes
 | Task | First time | After ten charts |
 | Report of the planets | 30 minutes | 8 minutes |
 | Twelve houses | 20 minutes | 5 minutes |
 | Seven steps for one topic | 15 minutes | 4 minutes |
+====
+## Rohan's money on the scales
+House 2 shows savings, and house 11 shows income. So take the lists of both houses and of both lords.
+%reading chart=rohan list=house2,lord2,house11,lord11
+!example "Rohan, your income has clear support. **But** savings do not grow by themselves, **so** put money aside on the day your salary comes."
+!mistake You begin to speak as soon as the chart opens. :: Say nothing for the first five minutes, and fill in your page.
+!mistake You read the difficult house first. :: Start with the houses that have the most support.
+!mistake You show the client a table of five years. :: The table is for you. Tell the client about the next year, and give one task.
+!mistake You end the reading without a summary. :: Close with one clear summary that the client can repeat.
+!point Make the page of the planets first. Every topic uses it later.
+!point Use the same steps and the same three votes for every topic.
+!point The house with the most support opens the reading, and the house with the most pressure gets a task.
+!point A reading has a beginning, a few clear topics and one summary.
+!point The chart shows the weather, and the people make the decisions.
 ====
 ## Your empty page: make a copy of it
 | Planet | House | Sign | Lord of | Strength | Supportive? |

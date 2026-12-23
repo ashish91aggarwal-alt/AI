@@ -37,6 +37,8 @@ module.exports=(M,file=__dirname+"/../data/marriage.json")=>{const J=JSON.parse(
   D["ads_"+k]=()=>[row([t.period,t.from,t.to,t.role]),...v.ads.filter(a=>a[3]>"2026-12-22"&&a[2]<"2033-01-01").map(a=>row([`${P[a[0]]}, ${P[a[1]]}`,dt(a[2]),dt(a[3]),v.rel[a[1]]?sen(v.rel[a[1]]):hi?"Koi link nahi hai.":"It has no link."]))];
   D["mars_"+k]=()=>[row([t.count,t.h,t.dosha]),...Object.entries(v.mars.h).map(([f,h])=>row([t.cf[f],h,v.mars.has.includes(f)?t.yes:t.no]))];
   D["dk_"+k]=()=>[row([t.order,t.pl,t.degree]),...v.dkdeg.map((x,i)=>row([i+1,P[x[0]],DM(x[1])]))];}
+ // the pratyantar dashas for the client consultations
+ for(const [k,v] of Object.entries(J)){if(k[0]==="_"||!v.dasha)continue;D["inner_"+k]=()=>[row(["Antardasha","Pratyantar dasha",t.from,t.to]),...v.dasha.pd.slice(0,8).map(x=>row([P[x[1]],P[x[2]],dt(x[3]),dt(x[4])]))];}
  D.jupiter=()=>[row([t.jtr,t.from,t.to]),...J._go.Jupiter.map(a=>row([R[a[0]],dt(a[1]),dt(a[2])]))];
  D.saturn=()=>[row([hi?"Shani kahan":"Saturn in",t.from,t.to]),...J._go.Saturn.map(a=>row([R[a[0]],dt(a[1]),dt(a[2])]))];
  return D;};

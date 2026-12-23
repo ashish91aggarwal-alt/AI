@@ -43,7 +43,63 @@ Harish has two no votes so far. This does **not** say that he is ill. It says th
 !caution Never tell a client the total. "Your health card is Low" is a frightening sentence, and it is also false, because the card measures the chart and not the body.
 !example "Harish ji, your chart does not show a person with spare energy to waste. It shows a person who lasts long when he keeps fixed hours. Tiredness has many causes, so please have a full check-up first. After that we will plan your day."
 !remember Low on the card means "I cannot reassure from the chart alone". It never means "this person is ill". High does not mean "no check-up needed" either.
+## If this, then that: the first vote
+Every topic in this course now has a list of conditions and their meanings. The left side is what you see in the chart. The right side is what it points to. A line in a list is a pointer, and it is never a verdict.
+
+%list first-vote
+!if {L1@1,4,5,7,9,10} :: The body has ease, and it recovers well. ^ Brihat Parashara Hora Shastra 12.1 to 12.3 =+3
+!if {L1@6,8,12} :: Bodily ease is less, so regular care matters more. ~~ {Jupiter>L1} ^ Brihat Parashara Hora Shastra 12.1 =-3
+!if {L1=debilitated or L1=combust or L1=enemy} The lord of house 1 is debilitated, combust or in an enemy's sign :: Natural strength is less, and good habits have to replace it. ~~ {Jupiter>L1} ^ Brihat Parashara Hora Shastra 12.1 =-3
+!if {L1@6,8,12 & L1+malefic} :: Comfort of the body is low. Give two habits and one check-up date. ~x {L1=own or L1=exalted} ^ Brihat Parashara Hora Shastra 12.1 =-4
+!if The lord of house 1 is stronger than the lord of house 6 :: The body wins over trouble. ^ Phaladeepika 16.17 =+2
+!if The lord of house 6 is stronger than the lord of house 1 :: Trouble lasts longer than the person expects. ~~ Jupiter looks at the lord of house 6 ^ Phaladeepika 16.17 =-2
+!if {Sun@1 & !rising=Leo & !benefic@1 & !benefic>1 or Sun>1 & !rising=Leo & !benefic@1 & !benefic>1 or Mars@1 & !rising=Aries,Scorpio & !benefic@1 & !benefic>1 or Mars>1 & !rising=Aries,Scorpio & !benefic@1 & !benefic>1 or Saturn@1 & !rising=Capricorn,Aquarius & !benefic@1 & !benefic>1 or Saturn>1 & !rising=Capricorn,Aquarius & !benefic@1 & !benefic>1 or Rahu@1 & !benefic@1 & !benefic>1 or Ketu@1 & !benefic@1 & !benefic>1} A harsh planet that is not the lord of house 1 joins or looks at house 1, and no gentle planet helps :: The body feels pressure from outside. ^ Brihat Parashara Hora Shastra 12.1 to 12.3 =-2
+!if {benefic@1 or benefic>1} A gentle planet joins or looks at the rising sign :: The body has protection. ^ Brihat Parashara Hora Shastra 12.1 to 12.3 =+2
+!if {malefic@2 & malefic@12} :: The body is pressed from both sides, so rest and food need order. ~~ {Jupiter>1} ^ Phaladeepika 6.11 =-3
+!if {benefic@2 & benefic@12} :: The body is protected from both sides. ^ Phaladeepika 6.11 =+3
+!if {Sun=weak} :: Daily energy is low, mostly in the morning. ^ Phaladeepika 14.2 =-1
+!if {Moon=weak} :: Sleep, appetite and mood change quickly. ^ Phaladeepika 14.3 =-1
+### Special combinations for the first vote
+
+%list first-vote-combinations
+!combo {L1=weak & malefic@1} :: This is the clearest sign of a body that needs support. ~~ {Jupiter>1} ^ Brihat Parashara Hora Shastra 12.1 =-4
+!combo {L1@angle & Jupiter@angle & !malefic@1,4,5,7,9,10} The lord of house 1 and Jupiter are both in angles, and no harsh planet is in an angle or a trine :: This is one of the best combinations for health in the old books. ^ Jataka Parijata 11.34 =+5
+!combo The lord of house 1 is stronger than the lord of house 6, a gentle planet looks at it, and the lord of house 4 is strong in an angle or a trine :: The body is strong, and daily life is comfortable. ^ Sarvartha Chintamani 2.108 =+4
+!combo {Mercury@Moon6,7,8 & Jupiter@Moon6,7,8 & Venus@Moon6,7,8} :: It gives good health and courage. This is Adhi yoga. ~~ one of the three is combust ^ Brihat Jataka 13.2 =+4
+## How to weigh when the lines disagree
+Two lines of a list often disagree in one chart. One line promises strength, and another one points to weakness. Do not choose the line that you like. Every line has points, and you use them in the same five steps every time.
+%steps List what is present :: Write every condition that you can see in the chart, and leave out what you cannot see. || Use the combination :: When a special combination is present, do not count its single parts again. || Correct the points :: A Strong planet gives 1 more point of support, or 1 less point of pressure. A Weak planet does the opposite. The words "Stronger" and "Weaker" in a line work in the same way. The change is never more than 1, and a cancelled line has 0. || Add each side :: Add the support, and add the pressure. When one planet gives both, only the difference stays. || Read the result :: When one side is double the other or more, it is the answer. Otherwise both are true, and you say the bigger side first. With fewer than 3 points in all, the chart shows too little.
+| Points | Where they come from |
+| 4 or 5 | They come from a special combination. |
+| 3 | They come from the lord of the house that you read. Look at its place, its company and its state. |
+| 2 | They come from a planet in that house, or from two planets together. |
+| 1 | It comes from a look, a natural ruler, a sign, a nakshatra or a transit. |
+^ Phaladeepika 14.1 asks for two or three signs that agree. Brihat Jataka 8.23 gives the rule for one planet with two results. The points are a modern way to count.
+### What the result means in a health talk
+| Result | What you do |
+| The support is clearly bigger. | Say the strength, and remind the person of the normal check-ups. |
+| Both are true. | Say the strength first. Then give one habit. |
+| The pressure is clearly bigger. | Ask one gentle question, give one habit and suggest the check-up. |
+| There are fewer than 3 points. | Say that the chart is quiet here, and talk about daily habits. |
+The points show **what** to say. The three votes of the health card show **how sure** you are. You need both.
+### The first vote of Harish, weighed
+%reading chart=harish list=first-vote,first-vote-combinations
+### The first vote of Kavita, weighed
+%reading chart=kavita list=first-vote,first-vote-combinations
+!caution For one part of the body you need more than points. You also need three different planets that point to it, as Chapter 20 explains.
 ?? Which planet is the most important in a health reading? :: The lord of house 1, because house 1 is the body.
 ?? Harish has Capricorn rising, and Saturn looks at house 1. Why is Saturn left out of the count of harsh planets? :: Saturn is the lord of Capricorn, so it is the lord of his house 1. A planet protects its own house.
 ?? What total makes Vote 1 a yes? :: A total of 3 or more out of 4.
 ?? A client's card has one yes vote. What do you tell the client about the card? :: Nothing. The card is your own working paper. You speak about habits, check-ups and the doctor.
+!together The support of the first vote is much bigger :: Say that the body has a firm base, and remind the person of the normal check-ups. ^ Modern practice
+!together The pressure of the first vote is much bigger :: Ask one gentle question, give one fixed hour of rest and suggest the check-up. ^ Modern practice
+!together Vote 1 is yes, and Vote 2 is no :: The body has a good base, and habits must protect it. ^ Modern practice
+!together Vote 1 is no, and Vote 2 is yes :: The start is slow, and inner strength supports the person. ^ Modern practice
+!together Support and pressure are nearly equal :: Both are true. Say the bigger side first, and then give one habit. ^ Modern practice
+!together A special combination and its single parts are present :: Count only the combination. ^ Modern practice
+!mistake You count the lord of house 1 as a harsh planet on house 1. :: Leave it out of this count, because a planet protects its own house.
+!mistake You tell the client, "Your health card is Low." :: Speak only about habits and the check-up.
+!mistake You choose the line that you like when two lines disagree. :: Add the points of both sides.
+!point The lord of house 1 is the most important planet in a health reading.
+!point Vote 1 is yes from 3 points.
+!point The points show what to say, and the votes show how sure you are.

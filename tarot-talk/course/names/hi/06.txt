@@ -1,0 +1,55 @@
+@ch 6 | Letters se numbers tak | Har English letter ki ek value hai, aur naam teen steps mein number ban jaata hai.
+@can har letter ki value yaad se likh payenge; ek word aur poore naam ka number nikaal payenge; choose kar payenge ki naam ki kaun si form calculate karni hai
+>> Is chapter ke liye pencil chahiye. Das names ke baad values aapko yaad ho jaayengi.
+### Letters ki values
+!rule Cheiro, Book of Numbers, page 70 :: Letters ki values 1 se 8 tak hain. Kisi letter ki value 9 nahi hai.
+%data letters
+### Wahi table alphabet ke order mein
+%data alpha
+!tip Bade groups yaad karne ke liye chhote words use kijiye. BAKER mein 2, 1, 2, 5 aur 2 hain. Likhte time values zor se boliye.
+===
+### Naam ke number tak teen steps
+%steps Values likhiye. :: Har letter ke neeche ek value likhiye. MEERA ke liye aap 4, 5, 5, 2 aur 1 likhte hain. || Har word ko ek digit tak laiye. :: MEERA se 17 aata hai, aur 1 plus 7 se 8 aata hai. JOSHI se bhi 17 aur 8 aata hai. || Words ke digits jodiye. :: 8 plus 8 se 16 aata hai. Yeh [[compound number|naam ka total, ek digit banane se pehle]] hai. 1 plus 6 se 7 aata hai. Yeh name number hai.
+%data nw_MEERA_JOSHI
+!rule Cheiro, Book of Numbers, page 87 :: Naam ke har word ko pehle uske apne single digit tak laate hain. Phir yeh digits jodte hain.
+### Ek word wala naam
+Jab sirf ek word use hota hai, to uske letters ka total hi compound number hai.
+%data nw_ROHAN
+### Words ko alag kyun rakhte hain
+Agar aap Meera Joshi ke saare letters ek line mein jodein, to 34 aata hai. Sahi method se 16 aata hai. Dono tareekon se last digit 7 hai, lekin compound number alag hai. Isliye steps khaas hain.
+===
+### Naam ki kaun si form calculate karein?
+%list whichname | Naam ki kaun si form calculate karein
+!if Insaan ko har jagah first name se bulate hain :: First name main naam hai. ^ Cheiro, Book of Numbers, page 117 =+3
+!if Work papers, website ya door sign par poora naam likha hai :: Kaam ke liye poora naam main naam hai. ^ Cheiro, Book of Numbers, page 118 =+3
+!if Family pet name use karti hai :: Pet name ghar ki life ke baare mein bolta hai, aur kaam ke liye use nahi ginte. ^ Cheiro, Book of Numbers, page 118 =+1
+!if Naam ke saath har din Doctor jaisa title use hota hai :: Title ko ginte hain, kyunki log use naam ka part samajh kar sunte hain. ^ Cheiro, Book of Numbers, page 117 =+2
+!if Insaan ke do first names hain, lekin woh sirf ek use karta hai :: Sirf woh naam ginte hain jo use hota hai. ^ Cheiro, Book of Numbers, page 118 =+2
+!if Beech ka letter hamesha likha jaata hai, jaise Devika R Nair :: Letter apne aap mein ek word hai aur use ginte hain. ^ Cheiro, Book of Numbers, page 88 =+1
+!if Passport wala naam bolne mein kabhi use nahi hota :: Woh sirf papers ke liye hai, aur reading ke liye sabse weak form hai. ^ Modern practice =~1
+!if Insaan ek hi time par kai spellings use karta hai :: Koi spelling strong nahi hai. Ek choose kijiye, aur use har jagah use kijiye. ^ Modern practice =-2
+!if Naam Hindi ya kisi aur Indian script mein likhte hain :: Woh English spelling lijiye jo insaan sabse zyada likhta hai. ^ Modern practice =~1
+### Special combinations
+!combo First name aur poora naam dono Mulank ko suit karte hain :: Ghar aur kaam ko ek jaisa support milta hai. ^ Modern practice =+4
+!combo First name suit karta hai, lekin work papers wala poora naam nahi :: Insaan ghar mein achha mehsoos karta hai, aur office mein attention ke liye zyada mehnat karta hai. Beech ka ek letter test kar sakte hain. ^ Modern practice =~4
+!combo Papers wala naam, website wala naam aur signature, teeno ki spelling alag hai :: Logon ko naam yaad nahi rehta. Numbers sochne se pehle teeno ko same kijiye. ^ Modern practice =-4
+===
+### Ek worked choice: Doctor Leela Rao ke liye kaun sa naam ginein?
+Leela ek chhote clinic mein doctor hain. Patients "Doctor Leela" kehte hain. Unke door sign par "Dr Leela Rao" likha hai. Ghar par sab unhe Leela bulate hain.
+%data pd_LEELA__DOCTOR_LEELA__DR_LEELA_RAO
+Ghar ki life ke liye aap Leela padhte hain, jisse 8 aata hai. Clinic mein aap Doctor Leela padhte hain, jisse 17 aur 8 aata hai. Dono ka unke Mulank 3 se koi khaas link nahi hai. Door sign se 15 aur 6 aata hai, aur 6, 3 ka friend hai. Isliye door sign sabse zyada help karta hai, aur woh yahi form apne cards aur website par print karti hain.
+%reading list=whichname rows=1,4
+### Letters ki ek aur table
+Kuch log aisi table jaante hain jisme letters seedhe 1 se 9 tak chalte hain aur phir se shuru hote hain. Usse alag totals aate hain.
+%data pyth
+Aaj dono tables use hoti hain. Inhe kabhi mix mat kijiye. Is book ke saare totals pehli table se hain, kyunki compound numbers ke matlab usi ke saath aate hain.
+!together Naam ki ek hi form har jagah use hoti hai, aur woh suit karti hai :: Support bahut bada hai. Kuch badalne ki zaroorat nahi hai. ^ Modern practice
+!together Kai spellings use ho rahi hain, aur koi bhi suit nahi karti :: Pressure bahut bada hai. Ek achhi spelling choose kijiye, aur jahan legal paper ki zaroorat nahi hai, wahan har jagah wahi use kijiye. ^ Modern practice
+!together Ghar ka naam suit karta hai aur kaam ka naam nahi, ya iska ulta hai :: Dono kareeb hain. Boliye ki har naam life ke apne part ke baare mein bolta hai. ^ Cheiro, Book of Numbers, page 118
+!mistake Letter I ke liye 9 likhna. :: Is table mein I ki value 1 hai, aur kisi letter ki value 9 nahi hai.
+!mistake Business ke question mein pet name ginna. :: Woh naam lijiye jo customers aur papers use karte hain.
+!point A, I, J, Q aur Y ki value 1 hai.
+!point Words jodne se pehle har word ko ek digit tak laate hain.
+!point Jo naam sabse zyada use hota hai, wahi gina jaata hai.
+?? KABIR ka number nikaaliye. :: K 2 hai, A 1 hai, B 2 hai, I 1 hai aur R 2 hai. Total 8 hai, isliye name number 8 hai.
+?? KABIR KHAN ka number nikaaliye. :: KABIR se 8 aata hai. KHAN se 2, 5, 1 aur 5 milte hain, jo 13 aur phir 4 hai. 8 plus 4 se 12 aata hai, aur 1 plus 2 se 3 aata hai.

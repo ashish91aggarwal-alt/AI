@@ -1,6 +1,6 @@
 @level 3 | Weigh them | You have learned what a chart shows. In this level you will learn how strong each signal is, for whom it works and when it works. | use six checks to say if a planet is strong or weak; recognise the supportive planets for every rising sign; estimate the timing from dashas and transits; read yogas and doshas without fear
 @ch 11 | The strength of a planet | The same planet gives different results to two people, because its strength is different in each chart.
-@can weigh a planet with six simple checks; recognise a planet that is hidden by the Sun or moves backwards; say clearly if a planet is strong, middle or weak
+@can weigh a planet with six simple checks; recognise a planet that is hidden by the Sun or moves backwards; say clearly if a planet is strong, middle or weak; correct the points of a condition with the strength of its planet
 ## Why strength matters
 !picture Two houses have the same bulb. One house gets full power, and the other gets less. The bulb is not broken, but the light is different. A planet is the bulb, and its strength is the power supply.
 The old books measure strength in six ways and use long calculations. An app can do those calculations. In the beginning, we will use six checks that you can do with your eyes.
@@ -82,6 +82,28 @@ Rahu and Ketu have no score card, because their own signs are not fixed. **Treat
 !example Rohan has three strong planets. They are Jupiter (advice and children), Venus (art and love) and Mars (courage). When you answer his questions, look for a path through these three first.
 !caution Strong does not mean good. A strong planet does its work **loudly**. The house and the rising sign decide if that work is easy or difficult. You will learn this in Chapter 12.
 ===
+## Strength changes the points
+In every condition list, the lines have points. When the planet of the line is strong or weak, change the points by 1. This rule works for every list in the book, so it is not printed again and again.
+| Line | The planet is strong | The planet is middle | The planet is weak |
+| Support | Add 1 point. | Do not change it. | Take away 1 point. |
+| Pressure | Take away 1 point. | Do not change it. | Add 1 point. |
+| Mixed | Do not change it. | Do not change it. | Do not change it. |
+Two small limits keep the sum honest. The change is never more than 1, even if there is also a "Stronger" line. A condition that is present never falls below 1 point.
+!example Rohan's Jupiter is the lord of house 7 and it is in house 7. This line has +3. Jupiter is strong on the score card, so it becomes **+4**. In a chart where the same Jupiter is weak, the line would give +2.
+## The condition of the planet itself
+%list strength-signals || The condition of a planet
+!if A planet is strong on the score card :: Its good results come clearly, and its difficult results are easier to bear. ^ Saravali 5.25 =+1
+!if A planet is weak on the score card :: Its good results are small, and its difficult results need more care. ^ Saravali 5.27 =-1
+!if A planet is combust :: Its topic works in the shadow of another person, and credit comes late. ~~ the planet is in its own or exalted sign ^ Saravali 5.12 =-1
+!if A benefic is retrograde :: The planet has strength, and its good result often comes at the second try. ^ Saravali 5.39 =+1
+!if A malefic is retrograde :: The planet makes the person repeat a task and wander before the result comes. ^ Saravali 5.39 =-1
+!if A planet is in its house of direction :: The planet has a little more confidence, and people notice its work. ^ Saravali 5.36-38 =+1
+!combo A planet is exalted and also in an angle or a trine :: Its topic becomes one of the best parts of life. ^ Saravali 5.5 =+5
+!combo A planet is debilitated, combust and in house 6, 8 or 12 :: Its topic needs the most patience in the whole chart. ~~ Jupiter looks at the planet ^ Saravali 5.27 =-5
+!combo A planet is debilitated, and one of the four ways of support is present :: The beginning is difficult, and the person rises later through this very topic. ^ Phaladeepika 7.26 =+4
+!combo The lord of house 1, the Sun and the Moon are all strong :: The whole chart stands on strong feet, so every other support works better. ^ Saravali 5.18 =+5
+!combo The lord of house 1, the Sun and the Moon are all weak :: The person needs good company, a routine and time before big steps. ~~ Jupiter is in an angle ^ Uttara Kalamrita 4.11 =-4
+===
 ## When a debilitated planet gets support
 People are afraid when they see a debilitated planet. The old books also explain when its weakness is removed. This is called [[cancelled debilitation|a rule that removes the weakness of a debilitated planet; the Indian name is neecha bhanga]].
 There are four main ways. In each of them, some planet gives a hand to the weak one. An **angle** here means house 1, 4, 7 or 10.
@@ -97,6 +119,15 @@ This table saves you the search. Look only at the row of the weak planet.
 | Jupiter | Capricorn | Saturn | Moon | Mars |
 | Venus | Virgo | Mercury | Jupiter | Mercury |
 | Saturn | Aries | Mars | Venus | Sun |
+### The first way, planet by planet
+%list cancelled-debilitation || A cancelled debilitation
+!combo {Sun=debilitated & Venus@1,4,7,10} :: The person becomes confident after they stop waiting for praise. ^ Phaladeepika 7.26 =+4
+!combo {Moon=debilitated & Mars@1,4,7,10} :: The person becomes emotionally strong after a difficult start. ^ Phaladeepika 7.26 =+4
+!combo {Mars=debilitated & Moon@1,4,7,10} :: The person learns to use anger as energy for work. ^ Phaladeepika 7.26 =+4
+!combo {Mercury=debilitated & Jupiter@1,4,7,10} :: The person becomes a good speaker or writer after early mistakes. ^ Phaladeepika 7.26 =+4
+!combo {Jupiter=debilitated & Saturn@1,4,7,10} :: The person finds real faith and good advisers after disappointments. ^ Phaladeepika 7.26 =+4
+!combo {Venus=debilitated & Mercury@1,4,7,10} :: The person learns to value themselves, and love and art become easier. ^ Phaladeepika 7.26 =+4
+!combo {Saturn=debilitated & Mars@1,4,7,10} :: The person becomes disciplined after a time of haste and delay. ^ Phaladeepika 7.26 =+4
 ====
 ### All four ways in one chart
 %kundli s=250 chart=riya || This is **Riya**, a made-up person with Virgo rising. // Her Venus is in Virgo, so it is **debilitated**. // The row of Venus in the table says: look for Mercury, Jupiter and Mercury again.
@@ -118,6 +149,24 @@ You made Tara's chart yourself in Chapter 3. Weigh two of her planets now.
 | Company and aspect | | |
 | Total and result | | |
 **Compare your answers:** **Venus** gets +2 for its own sign and +1 for house 1. It is 13 degrees away from the Sun, so it gets 0. Mars and Rahu sit with it, so it gets −1. The total is +2, and Venus is **strong**. **Mercury** gets +2 for its exalted sign and −1 for house 12. It is 9 degrees away from the Sun, so it is combust and gets −1. No planet sits with it or looks at it with points, so it gets 0. The total is 0, and Mercury is **middle**. It is also retrograde. Its results stay hidden, even though it is exalted.
+!together A planet is exalted, but it is in house 6, 8 or 12 :: The ability is great, but the person finds the right place for it late. ^ Phaladeepika 1.17 and 2.36
+!together A planet is debilitated, but it is in an angle or a trine :: The place is good and the beginning is slow. Practice brings the result. ^ Modern practice
+!together A planet is in its own sign, but it is combust :: The person does the work well and receives less credit for it. ^ Modern practice
+!together A planet is debilitated, and a benefic looks at it :: The weakness is lighter, because help comes from good people. ^ Uttara Kalamrita 4.11 and 4.14
+!together A planet is debilitated, and the debilitation is cancelled :: The beginning is difficult, and later the person rises through the same topic. ^ Phaladeepika 7.26 and 7.30
+!together {L1=strong & Moon=weak} :: The person is capable, but tires in the mind. Sleep and a routine bring the ability out. ^ Modern practice
+!together {L1=weak & Moon=strong} :: The mind is steady, while the body or the confidence needs support. Small steps work best. ^ Modern practice
+!together The planet of the question is strong, and the lord of house 1 is weak :: The chance is good, but the person must have the energy to use it. ^ Modern practice
+!mistake "Strong means good." :: A strong planet does its work loudly. The house and the rising sign decide if this work is easy.
+!mistake "Your Sun is debilitated." :: This word feels like an insult to a client. Say, "Your Sun needs a little support."
+!mistake "Your Mercury is combust, so it is finished." :: A combust planet works together with the Sun. It does the work and gets less credit.
+!mistake You call a planet weak and forget the four ways that cancel a debilitation. :: Check the four ways first. One of them is enough.
+!mistake You judge the strength after one check. :: Do all six checks and add the numbers.
+!point The check of the sign is the most important one.
+!point A total of +2 or more is strong, 0 or +1 is middle, and −1 or less is weak.
+!point In its own or exalted sign, a planet is strong even with +1.
+!point Retrograde is only a note, because the books do not agree on it.
+!point A weak planet does not say no. It says that this topic needs support.
 ===
 ## Quick guide: Chapter 11
 %data strength

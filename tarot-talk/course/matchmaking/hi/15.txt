@@ -29,6 +29,36 @@ Aarav ka Chandra Aries mein hai. Ishita ki row mein Aries ke 4 points hain.
 !example Aarav ko 4 milte hain aur Ishita ko 4 milte hain. Aap aise keh sakte hain. "Aap dono mein se kisi ko doosre ke saath ghutan nahi hogi. Lekin aap ek doosre ko apne aap shaant bhi nahi karte. Isliye jab rest chahiye ho, to ek doosre ko bata dijiye."
 Joseph ka Chandra Gemini mein hai aur Maria ka Chandra Capricorn mein hai. Yeh Maria ki row hai.
 %data moonrow_maria
+## Condition aur matlab: Moon points
+Yeh list do baar padhiye, har insaan ke liye ek baar. "Yeh insaan" woh hai jiski row aap padh rahe hain, aur "partner" woh hai jiska Moon sign aap dekh rahe hain.
+%list moon-points
+!if Partner ke Moon sign ke 0 se 2 points hain :: Partner ke moods is insaan ko thaka dete hain. Akela shaant time ek zaroorat hai, rejection nahi. ^ Prasna Marga 21.52 =-3
+!if Partner ke Moon sign ke 3 points hain :: Saath mein lamba din bitane ke baad is insaan ko break chahiye. ^ Prasna Marga 21.52 =-2
+!if Partner ke Moon sign ke 4 points hain :: Feeling normal aur steady hai. ^ Prasna Marga 21.52 =+1
+!if Partner ke Moon sign ke 5 points hain :: Partner is insaan ko shaant karta hai. ^ Prasna Marga 21.52 =+2
+!if Partner ke Moon sign ke 6 se 8 points hain :: Mushkil hafte mein partner se is insaan ko aaram milta hai. ^ Prasna Marga 21.52 =+3
+!if Partner ke Moon sign ke points baaki har sign se zyada hain :: Books mein yeh achhe match wale partner ka sign hai. ^ Phaladeepika 10.11 =+2
+!if Partner ke Moon sign ke points baaki har sign se kam hain :: Barah signs mein se is insaan ko sabse kam aaram isi sign se milta hai. Thoda time alag bitaiye, aur uske liye guilt mat rakhiye. ^ Phaladeepika 10.11 =-2
+### Special combinations
+%list moon-points-special
+!combo Dono ko 5 ya zyada points milte hain :: Aaram dono taraf se milta hai. 36 points kam hon, tab bhi yeh couple ko support karta hai. ^ Prasna Marga 21.52 =+4
+!combo Ek ko 6 ya zyada milte hain, aur doosre ko 2 ya kam :: Ek paas rehna chahta hai aur doosre ko space chahiye. Akele time par pehle se baat tay kijiye. ^ Prasna Marga 21.52 =~4
+!combo Dono ko 3 ya kam points milte hain :: Dono ko ek doosre se break chahiye. Is couple ko saath mein chhutti se zyada alag alag hobbies help karti hain. ^ Prasna Marga 21.52 =-4
+!combo Dono ko 4 ya zyada milte hain, lekin dono ko 5 nahi, aur Gana 0 ya 1 hai :: Dono saath mein achha feel karte hain, aur jhagde ka tone hi mushkil hai. Pehle sentence par kaam kijiye. ^ Prasna Marga 21.52, and Kalaprakasika, Chapter 13 =~3
+### Vikram aur Pooja ka weighing
+%reading couple=low side=g list=moon-points,moon-points-special rows=8
+Vikram aur Pooja dono ko 5 points milte hain, isliye single line ki jagah special combination aata hai.
+!together Dono logon ko 5 ya zyada points milte hain. :: Dono ko ek doosre ke paas achha lagta hai. Check 7 poora support deta hai. ^ Modern practice
+!together Dono logon ko 3 ya kam points milte hain. :: Dono ko shaant time chahiye. Boliye ki akele ka aur saath ka time plan karein. ^ Modern practice
+!together Ek insaan ko 6 ya zyada milte hain, aur doosre ko 2 ya kam. :: Ek ko saath mein aaram milta hai, aur doosra jaldi thakta hai. Dono ko pyaar se bataiye. ^ Modern practice
+!together 36 points kam hain, aur dono ke Moon points 5 ya zyada hain. :: Moon points poore chart ke aath givers se bante hain. Comfort ke question par inhi par zyada trust kijiye. ^ Modern practice
+!together Ek ko 5 milte hain aur doosre ko 3. :: Jo shaant hai, use doosre ki aaram ki zaroorat ko insult nahi samajhna chahiye. Yeh dono ko bataiye. ^ Modern practice
+!mistake Aap insaan ki apni row mein usi ka Moon sign dekh lete hain. :: Partner ka Moon sign dekhiye.
+!mistake Aap barah signs ka total check nahi karte. :: Ek baar add kijiye. Total 49 hona chahiye.
+!mistake Aap kam number ko napasand samajh lete hain. :: Boliye ki saath mein lambe din ke baad is insaan ko shaant time chahiye.
+!point Har sign ka average lagbhag 4 points hai.
+!point Points dono taraf se padhiye, kyunki woh alag ho sakte hain.
+!point Birth time chahiye, kyunki Lagna bhi points deta hai.
 ?? Maria ki row mein Joseph ke Moon sign ko kitne points milte hain? :: Gemini ko 4 points milte hain.
 ?? Joseph ki row mein Maria ke sign Capricorn ko 3 points milte hain. Final sheet par aap kya likhenge? :: Ek number 4 hai aur doosra 4 se kam hai, isliye aap aadha likhenge.
 ?? Ek row ka total 48 aaye to aap kya karenge? :: Aap ek chhoota hua point dhoondhenge, kyunki total 49 hona chahiye.

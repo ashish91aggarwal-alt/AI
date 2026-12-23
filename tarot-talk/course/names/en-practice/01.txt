@@ -1,0 +1,45 @@
+@level 1 | Sums by hand | You will calculate names and dates quickly and without mistakes, and compare every number with its owner. | know the letter values by heart; calculate any name; find Mulank and Bhagyank; choose the best number
+@ch 1 | Letters and names | Learn the values by heart. After these sheets you will not need the table any more.
+%sheets
+%sheet easy | 6 | 5 | The value of every letter
+%drill letters seed=101
+%sheet easy | 6 | 5 | The letters again, in another order
+%drill letters seed=102
+**Now with fewer minutes.** Take only three minutes for the second row of tables.
+%drill letters seed=103
+%sheet easy | 6 | 12 | Single names: first round
+%drill words n=12 seed=104
+%sheet easy | 6 | 12 | Single names: second round
+%drill words n=12 seed=105
+%sheet easy | 6 | 12 | Single names: third round
+%drill words n=12 seed=106
+%sheet easy | 6 | 12 | Single names: fourth round
+%drill words n=12 seed=107
+%sheet easy | 6, 7 | 15 | Full names: first round
+%drill fullnames n=9 seed=108
+%sheet easy | 6, 7 | 15 | Full names: second round
+%drill fullnames n=9 seed=109
+%sheet medium | 6, 7 | 15 | Full names: third round
+%drill fullnames n=9 seed=110
+%sheet medium | 6, 7 | 15 | Full names: fourth round
+%drill fullnames n=9 seed=111
+%sheet medium | 6, 7 | 18 | Names with an initial: first round
+%drill fullnames n=8 words=3 seed=112
+%sheet medium | 6, 7 | 18 | Names with an initial: second round
+%drill fullnames n=8 words=3 seed=113
+%sheet medium | 6 | 12 | Which form of the name do you calculate?
+%drill condmean list=whichname n=9 seed=114 high=66
+%sheet medium | 7 | 12 | Compound numbers: first round
+%drill compounds n=14 seed=115
+%sheet medium | 7 | 12 | Compound numbers: second round
+%drill compounds n=14 seed=116
+%sheet medium | 7 | 12 | Compound numbers: third round
+%drill compounds n=14 seed=117
+%sheet easy | 7 | 15 | The meaning of the compound numbers: 10 to 21
+%drill condmean list=comp1 n=9 seed=118 high=66
+%sheet easy | 7 | 15 | The meaning of the compound numbers: 22 to 51
+%drill condmean list=comp2 n=9 seed=119 high=66
+%sheet hard | 6, 7, 18 | 25 | The missing value of an initial: first round
+%drill letterchange n=7 seed=120
+%sheet hard | 6, 7, 18 | 25 | The missing value of an initial: second round
+%drill letterchange n=7 seed=121

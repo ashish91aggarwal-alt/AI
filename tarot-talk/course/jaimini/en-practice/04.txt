@@ -49,5 +49,25 @@ Write each answer as one complete sentence that Komal can understand.
 @@ **3. Home.** House 4 is Aquarius. It is empty, and the Sun and the Moon look at it. Home becomes better with care and order. The chart does not promise a purchase.
 @@ 
 @@ **4. Work.** House 10 is Leo. It is empty, and the Sun and Mercury look at it. She can earn through a well-known profession, and written work or a public office suits her.
+%% new sheets
+%sheet easy | 10 | 15 | What does this Karakamsha sign mean?
+%drill condmean list=kl-sign,kl-sign-combo n=10 seed=17
+%sheet easy | 11 | 15 | Which work belongs to this condition?
+%drill condmean list=kl-planet,kl-look,kl-planet-combo n=10 seed=18
+%sheet medium | 12 | 20 | Seven parts of life from the Karakamsha
+%drill condmean list=kl-learning,kl-hands,kl-courage,kl-home,kl-spouse,kl-faith-work,kl-money n=10 seed=19
+%sheet medium | 13 | 15 | Faith and inner peace
+%drill condmean list=ishta,ishta-combo,spiritual n=10 seed=20
+%sheet medium | 11 | 25 | Find the gift of Preeti
+%drill find chart=preeti set=gift n=8 seed=23
+%sheet medium | 12 | 25 | Find the spouse and the home of Preeti
+%drill find chart=preeti set=partnerkl n=8 seed=24
+%sheet hard | 2, 11 | 30 | Weigh the gift of Zubin
+%drill weigh chart=zubin set=gift
+@@ !example Zubin has several gifts: medicines, writing and religious service. He should choose one of them as his work and keep the others as a hobby.
+%sheet hard | 2, 12 | 30 | Weigh the learning of Tarun
+%drill weigh chart=tarun set=learning
+@@ !example Clear reasoning, philosophy and machines suit Tarun. Jupiter completes his learning, so a long course with a good teacher is right for him.
+%% end of new sheets
 ====
 %answers

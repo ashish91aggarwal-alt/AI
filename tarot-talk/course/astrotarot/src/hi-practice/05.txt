@@ -1,0 +1,12 @@
+@ch 5 | Houses aur dasha cards | Yahan card ek insaan ki life mein apni jagah paata hai. Aap Lagna se card ke sign tak ginte hain.
+%sheets
+%sheet easy | 20 | 10 | Sign card ka house
+%drill house set=sign n=12 seed=128
+%sheet medium | 20 | 15 | Number card ka house: pehla round
+%drill house n=12 seed=129
+%sheet medium | 20 | 15 | Number card ka house: doosra round
+%drill house n=14 seed=130
+%sheet easy | 10, 22 | 10 | Dasha ka card: pehla round
+%drill dashacard n=11 seed=131
+%sheet medium | 10, 22 | 10 | Dasha ka card: doosra round
+%drill dashacard n=12 seed=132

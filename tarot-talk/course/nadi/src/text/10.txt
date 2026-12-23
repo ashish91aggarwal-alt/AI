@@ -1,0 +1,89 @@
+@ch 10 | The Moon, mind, mother and movement | The Moon shows how a person feels, where a person travels and how the mother lives.
+@can read the mind of a person; read travel and change; weigh the Moon in a chart
+>> A calm mind makes many problems smaller. A restless mind makes small problems large. The planets around the Moon show you how to speak with this client.
+## What you read from the Moon
+| Place{26} | What it tells you |
+| The sign of the Moon | It shows the mood and the needs of the person. |
+| The same direction | It shows what fills the mind. |
+| The next sign | It shows the next change of place or feeling. |
+| The sign behind | It shows what the person still thinks about. |
+^ BI+R52,87
+!tip Check the time of birth before you read the Moon. It moves about 13 degrees in a day, so a small mistake in the time does not matter. A missing time matters.
+%kundli s=250 chart=chaitali || Chaitali has the Moon in Taurus, where it is exalted. // Jupiter in Capricorn shares the south. // The next signs are empty until Leo, where Rahu stands.
+%path Moon chart=chaitali
+!example Chaitali has a stable and warm mind. Jupiter supports her with hope. The next planet comes late, so she does not like sudden changes.
+===
+## Conditions and their meaning
+### In the same direction as the Moon
+%list moon-group
+!if {Su g Mo} :: The person has a clear will and stays loyal to the family. ^ MP =+2
+!if {Ma g Mo} :: The mind is quick, brave and sometimes impatient. ^ B310+MP =~2
+!if {Me g Mo} :: The person is learned and has good intuition. ^ B306,349,456,459 =+2
+!if {Ju g Mo} :: The mind is generous, and good advice comes at the right time. ^ B7,427 =+2
+!if {Ve g Mo} :: The person likes beauty, comfort and vehicles. ^ B101 =+2
+!if {Sa g Mo} :: The person takes life seriously and carries worries quietly. ^ B131,146,465 =-2
+!if {Ra g Mo} :: The mind is restless and imagines many things. ^ B28,70,98,225 =-2
+!if {Ke g Mo} :: The mind turns inward, to faith, travel or silence. ^ B16+R77 =~2
+### In the next sign from the Moon
+%list moon-next
+!if {Su n Mo} :: The mood becomes stable through a clear aim or a public task. ^ MP =+2
+!if {Ma n Mo} :: The person acts quickly on a feeling, so a pause before a decision helps. ^ MP =~2
+!if {Me n Mo} :: The person feels better after talking, reading or writing. ^ B306,456 =+2
+!if {Ju n Mo} :: Good advice and faith calm the mind. ^ B7,427 =+2
+!if {Ve n Mo} :: Comfort, music or a loving person calms the mind. ^ B101 =+2
+!if {Sa n Mo} :: The mind meets duty or loneliness and becomes mature. ^ B131,146 =-2
+!if {Ra n Mo} :: A sudden change of place or a strong wish disturbs the mind for some time. ^ B70,225+R77 =-2
+!if {Ke n Mo} :: The person withdraws for a while and finds calm in faith. ^ B16+R77 =~2
+### Opposite the Moon and behind it
+%list moon-side
+!if {Su o Mo} :: Feelings are strong, and the person sees both sides of a question. ^ B460+MP =~1
+!if {Ve o Mo} :: Other people bring warmth and social contact. ^ B466+MP =+1
+!if {Ju o Mo} :: Kind and wise people come into this life. ^ MP =+1
+!if {Sa o Mo} :: Other people seem distant, so trust grows slowly. ^ B465+MP =-1
+!if {Ma o Mo} :: Words of others hurt quickly, and an answer after a walk is better. ^ MP =-1
+!if {Me o Mo} :: The person likes discussion and needs an open listener. ^ MP =+1
+!if {Sa b Mo} :: A lonely time lies in the past. ^ P6+MP =~1
+!if {Ju b Mo} :: A wise older person gave support in childhood. ^ P6+MP =+1
+!if {Ve b Mo} :: Childhood had warm and pleasant sides. ^ P6+MP =+1
+### The sign and the state of the Moon
+%list moon-state
+!if {Mo=exalted} :: The mind is stable, and the mother is a strong support. ^ B16,73 =+3
+!if {Mo=own} :: The person is caring and needs a real home. ^ B73 =+3
+!if {Mo=debilitated} :: Feelings go deep and change often. ~x {Mo<>Ma} ^ B111 =-3
+!if {Mo@Gemini,Virgo} :: The mind thinks a lot and wants information. ^ MP =~1
+!if {Mo@Capricorn,Aquarius} :: The person shows feelings late and is dependable. ^ MP =~1
+!if {Mo@Sagittarius,Pisces} :: Hope and faith carry the person through difficult days. ^ MP =+1
+!if {Mo@Aries,Leo} :: The person feels strongly and wants to act at once. ^ MP =~1
+!if {Mo@Libra} :: The person needs harmony and good company. ^ MP =+1
+!if {moon=growing} :: The mind recovers quickly after a sad day. ^ CT =+1
+### Exchanges and special combinations
+%list moon-combo
+!combo {Mo<>Me} :: The person learns through feeling and memory, and writing helps the mind. ^ B215,361 =+4
+!combo {Mo<>Ma} :: The person has talent for an art or for a skill with the hands. ^ B310 =+4
+!combo {Mo<>Ju} :: A new place or another country brings growth. ^ B424 =+4
+!combo {Mo<>Sa} :: The person changes from worry to maturity through regular work. ^ B131+MP =~4
+!combo {Mo<>Ve} :: Comfort, art and good relations support the mind. ^ B101+MP =+4
+!combo {Ra g Mo & Sa g Mo} :: The mind carries too much, so rest and a trusted listener are important. ~! If sadness or sleeplessness lasts, please see a doctor or call 14416. ^ B28,225,465 =-5
+!combo {Ju g Mo & Me g Mo} :: The person is wise with words and gives good advice. ^ B306,427 =+5
+!combo {Ke g Mo & Ju g Mo} :: Meditation and pilgrimage suit this person very well. ^ B16,94 =+5
+!combo {Ra g Mo & Ju g Mo} :: The mind is restless, and good advice brings it back. ^ B7,28 =~4
+===
+## Weighing the Moon of Sulochana
+%kundli s=250 chart=sulochana || Sulochana has the Moon in Libra. // The Sun and Venus in Gemini and Ketu in Aquarius share the west.
+%reading chart=sulochana list=moon-group,moon-next,moon-side,moon-state,moon-combo
+!together {Mo=exalted & Ra g Mo} :: The base is stable, and only certain wishes make the mind restless. ^ B28,73
+!together {Ve g Mo & Ke g Mo} :: The person enjoys company and also needs time alone. ^ MP
+!together {Ju g Mo & Sa g Mo} :: The person worries, and a wise word brings back hope. ^ B7,465
+!together The support is much bigger than the pressure :: The client can handle open words. Give a clear answer. ^ MP
+!together The pressure is much bigger than the support :: Speak slowly, give one task only and ask about sleep and support at home. ^ MP
+!together Support and pressure are close to each other :: The mood changes with the days. Ask the client to decide nothing on a bad day. ^ MP
+!mistake "Your Moon is with Rahu, so you are mentally ill." :: Never name an illness. Say that the mind is active, and send the client to a doctor when the suffering lasts.
+!mistake You frighten a client who is already worried. :: Begin with the support in the chart.
+!mistake You read the mother only from the Moon and judge her. :: Speak about closeness and care, and never about faults.
+!point The Moon shows the mind, the mother, travel and change.
+!point Jupiter, Venus and Mercury help the Moon. Saturn and Rahu make it heavy or restless.
+!point The state of the Moon tells you how to speak with the client.
+## Practice
+?? The Moon and Rahu share a direction, and the client sleeps badly. What do you do? :: You say that the mind is very active. You suggest the remedy with the phone at night, and you advise a doctor if the sleep does not improve.
+?? Mercury is in the next sign from the Moon. What helps this person? :: Talking, reading and writing help this person to feel better.
+?? Why must you check the birth time before you read the Moon? :: The Moon stays in one sign for only about two and a quarter days, so it can change its sign on the day of birth.

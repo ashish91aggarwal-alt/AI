@@ -1,22 +1,26 @@
 @sec Yeh guide kaise use karein
-Is chhoti guide mein "Astrology for beginners" ke dono volumes ki sabse important baatein hain. Pehle poori book padhiye. Uske baad client ke saamne yeh guide kholiye.
-## Kaun sa page kab kaam aata hai
-| Page | Isme kya hai | Kab kholna hai |
-| 3 | Important words | Aap koi word bhool jaate hain. |
-| 4 se 6 | Planets, signs, houses | Aap chart kholte hain. |
-| 7 se 9 | Blank chart, houses ki jodiyan | Aapko sirf Lagna pata hai. |
-| 10 | Nazar | Aap dekhte hain ki house ko kaun dekh raha hai. |
-| 11 | Rishtedar | Client kisi aur ke baare mein poochta hai. |
-| 12 | Planet ki strength | Aapko votes chahiye. |
-| 13 | Saat steps, teen votes | Aapke paas ek question hai. |
-| 14 aur 15 | Time, nakshatras | Client poochta hai, "Kab?" |
-| 16 se 19 | Gyarah subjects | Client question poochta hai. |
-| 20 | Remedies, doshas ka sach | Aap answer de chuke hain. |
-| 21 | Ready sentences, helplines | Baat mushkil ho jaati hai. |
+Is guide mein book "Shuruaat se astrology" ke dono volumes ka har topic short tables mein hai. Pehle poori book padhiye. Uske baad client ke saamne yeh guide kholiye.
+## Har topic ka order same hai
+| Part | Yeh aapko kya deta hai |
+| Conditions aur unka matlab | Aap dekhte hain ki condition ka matlab kya hai aur uske kitne points hain. |
+| Special combinations | Aap dekhte hain ki do ya zyada conditions saath present hon to unka matlab kya hai. |
+| Combined results | Aap dekhte hain ki kai signals agree ya disagree karein to kya kehna hai. |
+| Common mistakes | Aap dekhte hain ki beginner kya karta hai, aur sahi tareeka kya hai. |
+| Yaad rakhne wale points | Yeh sentences aap yaad kar lijiye. |
+| Remedies | Aapko topic ki numbers wali remedies dikhti hain. Remedies ka poora set is guide ke end ke paas hai. |
+"Course ke clients" section gyarah clients ko unke questions, answers aur remedies ke saath dikhata hai. Topic ke upar "Poora lesson" wali line book ka chapter aur page batati hai.
+| Table ka word | Woh kya karta hai |
+| **Zyada asar** | Yeh bhi present ho, to line ka 1 point badhta hai. |
+| **Kam asar** | Yeh bhi present ho, to line ka 1 point kam hota hai. |
+| **Cancel** | Yeh bhi present ho, to line ke 0 points hote hain. |
+| **Dhyan rakhiye** | Yeh batata hai ki kis baat ka dhyan rakhna hai. |
 !caution Astrology ek traditional belief hai, guarantee nahi. Yeh doctor, lawyer ya financial advisor ki jagah nahi leti.
 !remember Yeh teen cheezein kabhi mat kijiye. **Illness ka naam ya death ki baat kabhi mat kijiye. Kisi insaan ko blame mat kijiye. Kabhi promise mat kijiye.**
 ## Woh rule jo aap sabse zyada use karenge
 !rule Brihat Parashara Hora Shastra 24 :: House A ka lord house B mein ho, to A ka subject B ke subject ke through kaam karta hai. ~~ Lord weak ho, to result chhota dikhta hai.
+====
+@sec Contents
+%toc
 ====
 @sec Important words
 | Subject | Word aur uska meaning |
@@ -36,39 +40,52 @@ Is chhoti guide mein "Astrology for beginners" ke dono volumes ki sabse importan
 | Zoom charts | Yeh [[D9|shaadi ka zoom chart, jise Navamsha bhi kehte hain]], [[D10|kaam ka zoom chart]] aur [[D7|bachchon ka zoom chart]] hain. |
 | Confidence | 3 votes High hain. 2 votes Medium hain. 1 ya 0 vote Low hai. |
 ====
+@sec Chart ke saath pehle steps
+%guide ch=1,2,3,4
+====
 @sec Nau planets
 %data planets_quick
 ^ Phaladeepika 2.1-2.7 aur 15.15-16; Brihat Jataka 1.6 aur 1.13. Number sign ka number hai.
 **Friendship:** Surya, Chandra, Mangal aur Guru zyada tar ek doosre ke friends hain. Budh, Shukra aur Shani ek doosre ke friends hain. Exceptions poori book ke Chapter 5 mein hain.
 **[[Benefics|woh planets jo aasaani se dete hain]]:** Guru, Shukra, badhta hua Chandra, aur akela Budh.
 **[[Malefics|woh planets jo mehnat ke baad dete hain]]:** Shani, Mangal, Surya, Rahu, Ketu aur ghatta hua Chandra.
+%guide ch=5
 ====
-@sec Barah Lagna
-%data rising_quick
-^ Brihat Parashara Hora Shastra 34.19-44; Brihat Jataka 1.6. Bold naam [[star planet|woh planet jo ek angle aur ek trine dono ka lord hai]] hai.
-!remember Lagna ka lord insaan ka apna planet hai. Testing planet bura nahi hai. Woh mehnat ke baad result deta hai.
-!example **Planet kis house mein hai?** Planet ke sign ka number lijiye, Lagna ka number minus kijiye, aur 1 add kijiye. Result 0 ya kam ho, to 12 add kijiye. Lagna 3 aur Surya sign 8 mein ho, to sum 8 - 3 + 1 = 6 hai. Surya house 6 mein hai.
-!example **House mein kaun sa sign hai?** Lagna ka number aur house ka number add kijiye, aur 1 minus kijiye. Result 12 se zyada ho, to 12 minus kijiye. Lagna 4 aur house 10 ho, to sum 4 + 10 - 1 = 13 hai, aur 13 - 12 = 1 hai. Sign Aries hai, aur uska lord Mangal hai.
+@sec Barah signs
+%guide ch=6
 ====
 @sec Barah houses
 %kundli s=165 houses hl=1g,5g,9g,4b,7b,10b,6r,8r,12r f=13 || **Green** houses trines hain, jo luck laate hain. // **Blue** houses angles hain, jo chart ko sambhalte hain. // **Red** houses difficult hain, aur unhe care chahiye. // Houses 2, 3 aur 11 paisa, himmat aur kamai hain.
 %data houses_quick
 ^ Brihat Parashara Hora Shastra 11.2-11.13; Phaladeepika 15.17
+%guide ch=7
 ====
-@sec Blank chart
-Table mein likha hai ki kaun sa planet kin houses ka lord hai.
-%data blank_quick
-!remember Do houses ka lord dono topics jodta hai. Pages 8 aur 9 par lines hain.
-%steps Chaar signs :: House 1 ka sign dekhiye. Phir paisa, partner aur kaam ke liye houses 2, 7 aur 10 dekhiye. || Jodiyan :: Do houses wale har planet ki line padhiye. || Rukiye :: Teen lines boliye, phir planets rakhiye.
-!caution Same Lagna wale har insaan ka blank chart same hota hai.
+@sec House ka lord
+%guide ch=8
 ====
-@sec Do houses, ek lord
-%data pairs_quick
-^ Brihat Parashara Hora Shastra 24.145-148. Lines dono houses ke topics ko jodti hain.
-!example **Lagna Gemini hai.** Budh houses 1 aur 4 ka lord hai, isliye insaan ka mood ghar se juda hai. Guru houses 7 aur 10 ka lord hai, isliye kaam partners aur customers se badhta hai. Shani houses 8 aur 9 ka lord hai, isliye luck achanak change ke baad khulta hai.
-!remember Pehle dono houses dekhiye. Phir dekhiye ki unka lord kahan baitha hai. Lord ki jagah dikhati hai ki dono topics life mein kahan milte hain.
+@sec Relatives aur ginti
+| House | Relative | House | Relative |
+| 1 | Insaan khud | 7 | Life partner, business partner |
+| 2 | Ghar ki family | 8 | In-laws |
+| 3 | Chhote bhai-behen | 9 | Father, teacher |
+| 4 | Maa | 10 | Boss |
+| 5 | Pehla bachcha | 11 | Bade bhai-behen, friends |
+| 6 | Chhote mama, mausi | 12 | Door ke log |
+^ Phaladeepika 1.10-1.16 aur 15.17. Chhote [[bhai-behen|ek hi parents ke bachche]] house 3 mein hain, aur bade house 11 mein.
+!rule Phaladeepika 15.20-21 :: Relative ka house us relative ka house 1 ban jaata hai. ~~ Isse sirf general picture milti hai. Relative ka apna chart hamesha behtar hota hai.
+!example **Chhota sum:** Dono numbers jodiye aur 1 ghataiye. Answer 12 se zyada ho, to 12 ghataiye. Chhote bhai ke career ka sum hai 3 + 10 - 1 = 12, isliye house 12 padhiye.
+| Ginkar milne wala relative | House | Ginkar milne wala relative | House |
+| Sasur (7 se 9) | 3 | Doosra bachcha (5 se 3) | 7 |
+| Saas (7 se 4) | 10 | Dada (9 se 9) | 5 |
+| Life partner ke bade bhai-behen (7 se 11) | 5 | Dadi (9 se 4) | 12 |
+| Life partner ke chhote bhai-behen (7 se 3) | 9 | Nani (4 se 4) | 7 |
+| Chhote chacha, bua (9 se 3) | 11 | Bade mama, mausi (4 se 11) | 2 |
+!caution Relative ki bimaari ya death par baat mat kijiye. Unki private baatein mat bataiye.
 ====
-@sec Nazar
+@sec Har planet har house mein
+%guide ch=9
+====
+@sec Nazar aur conjunction
 Planet ka apna house number 1 hai. Har planet apne se house 7 ko dekhta hai.
 | Planet ka house | Saare planets (7) | Mangal (4, 8) | Guru (5, 9) | Shani (3, 10) |
 | 1 | 7 | 4, 8 | 5, 9 | 3, 10 |
@@ -88,27 +105,9 @@ Planet ka apna house number 1 hai. Har planet apne se house 7 ko dekhta hai.
 | Mangal | 4: mehnat aur repair | Energy, seedhi baat | 8: achanak change |
 | Guru | 5: learning aur salah | Khula support | 9: faith aur luck |
 | Shani | 3: baar baar mehnat | Der se, tikne wale results | 10: duty |
+%guide ch=10
 ====
-@sec Rishtedar aur ginti
-| House | Rishtedar | House | Rishtedar |
-| 1 | Insaan khud | 7 | Life partner, business partner |
-| 2 | Ghar ki family | 8 | Sasural |
-| 3 | Chhote bhai-behen | 9 | Father, teacher |
-| 4 | Maa | 10 | Boss |
-| 5 | Pehla bachcha | 11 | Bade bhai-behen, friends |
-| 6 | Chhote mama, mausi | 12 | Door ke log |
-^ Phaladeepika 1.10-1.16 aur 15.17. Chhote [[bhai-behen|ek hi parents ke bachche]] house 3 mein hain, aur bade house 11 mein.
-!rule Phaladeepika 15.20-21 :: Rishtedar ka house us rishtedar ka house 1 ban jaata hai. ~~ Isse sirf general picture milti hai. Rishtedar ka apna chart hamesha behtar hota hai.
-!example **Chhota sum:** Dono numbers jodiye aur 1 ghataiye. Answer 12 se zyada ho, to 12 ghataiye. Chhote bhai ke career ka sum hai 3 + 10 - 1 = 12, isliye house 12 padhiye.
-| Ginkar milne wala rishtedar | House | Ginkar milne wala rishtedar | House |
-| Sasur (7 se 9) | 3 | Doosra bachcha (5 se 3) | 7 |
-| Saas (7 se 4) | 10 | Dada (9 se 9) | 5 |
-| Life partner ke bade bhai-behen (7 se 11) | 5 | Dadi (9 se 4) | 12 |
-| Life partner ke chhote bhai-behen (7 se 3) | 9 | Nani (4 se 4) | 7 |
-| Chhote chacha, bua (9 se 3) | 11 | Bade mama, mausi (4 se 11) | 2 |
-!caution Rishtedar ki bimaari ya death par baat mat kijiye. Unki private baatein mat bataiye.
-====
-@sec Planet kitna strong hai?
+@sec Planet ki strength
 %data strength
 ^ Phaladeepika 2.36; Uttara Kalamrita 4.11-4.16; Brihat Jataka 2.19
 **Surya se itne degrees ke andar combust:** Chandra 12, Mangal 17, Budh 14, Guru 11, Shukra 10, Shani 15.
@@ -116,6 +115,80 @@ Planet ka apna house number 1 hai. Har planet apne se house 7 ko dekhta hai.
 !rule Phaladeepika 7.26, 7.28 aur 7.30; Hora Ratnam 5.414 :: Chaar mein se ek signal debilitation ko cancel karta hai. Us sign ka lord Lagna se ya Chandra se house 1, 4, 7 ya 10 mein ho. Planet ke exalted sign ka lord inme se kisi house mein ho. Sign ka lord planet ko dekhta ho. Usi sign mein exalted hone wala planet inme se kisi house mein ho. ~~ Planet combust bhi ho, to aadha support maaniye.
 %cards 3 || {g}Strong :: Total +2 ya zyada hai. Exalted ya own sign mein +1 bhi kaafi hai. || {y}Middle :: Total 0 ya +1 hai. || {r}Weak :: Total −1 ya kam hai.
 !remember Weak planet yeh nahi kehta, "Aapko nahi milega." Woh kehta hai ki is subject ko support chahiye.
+%guide ch=11
+====
+@sec Barah Lagna
+%data rising_quick
+^ Brihat Parashara Hora Shastra 34.19-44; Brihat Jataka 1.6. Bold naam [[star planet|woh planet jo ek angle aur ek trine dono ka lord hai]] hai.
+!remember Lagna ka lord insaan ka apna planet hai. Testing planet bura nahi hai. Woh mehnat ke baad result deta hai.
+!example **Planet kis house mein hai?** Planet ke sign ka number lijiye, Lagna ka number minus kijiye, aur 1 add kijiye. Result 0 ya kam ho, to 12 add kijiye. Lagna 3 aur Surya sign 8 mein ho, to sum 8 - 3 + 1 = 6 hai. Surya house 6 mein hai.
+!example **House mein kaun sa sign hai?** Lagna ka number aur house ka number add kijiye, aur 1 minus kijiye. Result 12 se zyada ho, to 12 minus kijiye. Lagna 4 aur house 10 ho, to sum 4 + 10 - 1 = 13 hai, aur 13 - 12 = 1 hai. Sign Aries hai, aur uska lord Mangal hai.
+%guide ch=12
+====
+@sec Blank chart
+Table mein likha hai ki kaun sa planet kin houses ka lord hai.
+%data blank_quick
+!remember Jo planet do houses ka lord hai, woh unke topics ko jodta hai. Next section mein har pair ki ek line hai.
+%steps Chaar signs :: House 1 ka sign dekhiye. Phir paisa, partner aur kaam ke liye houses 2, 7 aur 10 dekhiye. || Jodiyan :: Do houses wale har planet ki line padhiye. || Rukiye :: Teen lines boliye, phir planets rakhiye.
+!caution Same Lagna wale har insaan ka blank chart same hota hai.
+====
+@sec Do houses, ek lord
+%data pairs_quick
+^ Brihat Parashara Hora Shastra 24.145-148. Lines dono houses ke topics ko jodti hain.
+!example **Lagna Gemini hai.** Budh houses 1 aur 4 ka lord hai, isliye insaan ka mood ghar se juda hai. Guru houses 7 aur 10 ka lord hai, isliye kaam partners aur customers se badhta hai. Shani houses 8 aur 9 ka lord hai, isliye luck achanak change ke baad khulta hai.
+!remember Pehle dono houses dekhiye. Phir dekhiye ki unka lord kahan baitha hai. Lord ki jagah dikhati hai ki dono topics life mein kahan milte hain.
+====
+@sec 27 nakshatras
+%data nakshatras_quick
+^ Lords ke liye Brihat Parashara Hora Shastra 46.12-14. Birth ke time ka Chandra birth nakshatra dikhata hai, aur uske lord ki mahadasha pehle aati hai.
+%guide ch=13
+====
+@sec Dasha
+| Mahadasha | Saal | Uske subjects |
+| Ketu | 7 | Chhodna, search |
+| Shukra | 20 | Rishta, comfort, art |
+| Surya | 6 | Respect, position, father |
+| Chandra | 10 | Mind, maa, ghar |
+| Mangal | 7 | Himmat, zameen |
+| Rahu | 18 | Nayi cheezein, foreign, confusion |
+| Guru | 16 | Knowledge, bachche, paisa |
+| Shani | 19 | Mehnat, responsibility |
+| Budh | 17 | Business, padhai |
+^ Brihat Parashara Hora Shastra 46.12-15. Antardasha kitne saal ki hai, yeh jaanne ke liye dono numbers multiply kijiye aur 120 se divide kijiye.
+%guide ch=14
+====
+@sec Transits
+| Shani kab tak | Sign | Guru kab tak | Sign |
+| 3 June 2027 | Pisces | 25 January 2027 | Leo |
+| 20 October 2027 | Aries | 26 June 2027 | Cancer |
+| 23 February 2028 | Pisces | 26 November 2027 | Leo |
+| 8 August 2029 | Aries | 28 February 2028 | Virgo |
+|  |  | 24 July 2028 | Leo |
+|  |  | 26 December 2028 | Virgo |
+^ Swiss Ephemeris aur Lahiri ayanamsha se calculate kiya gaya
+| Planet | Chandra se achhe houses | Planet | Chandra se achhe houses |
+| Surya | 3, 6, 10, 11 | Guru | 2, 5, 7, 9, 11 |
+| Chandra | 1, 3, 6, 7, 10, 11 | Shukra | 1, 2, 3, 4, 5, 8, 9, 11, 12 |
+| Mangal | 3, 6, 11 | Shani | 3, 6, 11 |
+| Budh | 2, 4, 6, 8, 10, 11 | Rahu, Ketu | 3, 6, 11 |
+^ Phaladeepika 26. Rahu aur Ketu ki row Shani jaisi hai, jaise bahut se teachers lete hain.
+Shani Chandra se 12, 1 ya 2 mein ho, to [[Sade Sati|Shani ke saadhe saat saal]] hai. Shani 4 ya 8 mein ho, to [[Dhaiya|Shani ke dhai saal]] hai.
+%guide ch=15
+====
+@sec Yogas
+%guide ch=16
+====
+@sec Dosh
+| Dosh ka naam | Sach |
+| [[Mangal dosh|Mangal house 1, 4, 7, 8 ya 12 mein ho]] | Lagbhag 100 mein se 42 logon ko yeh hota hai. Bahut saare rules ise cancel karte hain. Jaise Guru ya Chandra Mangal ke saath baithe ho, ya partner ko bhi yeh ho. |
+| [[Nadi dosh|dono logon ki nadi same ho]] | [[Nakshatra|aasman ke 27 parts mein se ek]] same ho aur pada alag, ya sign same ho aur nakshatra alag, to yeh cancel hota hai. |
+| [[Kaal Sarp|saaton planets Rahu aur Ketu ke ek taraf hon]] | Humne jo purani books padhi, unme yeh nahi mila. |
+| Sade Sati | Yeh har insaan ko lagbhag 30 saal mein ek baar aati hai. Yeh responsibility ka time hai, barbaadi nahi. |
+^ Jyotishsar p.90; B. V. Raman, How to Judge a Horoscope 2, p.70; Phalit Rajendra p.171
+%guide ch=17
+====
+@sec Zoom charts
+%guide ch=18
 ====
 @sec Saat steps aur teen votes
 | Step | Kya poochna hai |
@@ -137,48 +210,43 @@ Planet ka apna house number 1 hai. Har planet apne se house 7 ko dekhta hai.
 | 2 | **Medium** | "Signal achha hai, aur aapki mehnat chahiye." |
 | 0 ya 1 | **Low** | "Abhi yeh pakka nahi dikhta. Tab tak yeh ek kaam kijiye." |
 Hum half vote count nahi karte. High bhi promise nahi hai.
+%guide ch=19
 ====
-@sec Time ki tables
-| Mahadasha | Saal | Uske subjects |
-| Ketu | 7 | Chhodna, search |
-| Shukra | 20 | Rishta, comfort, art |
-| Surya | 6 | Respect, position, father |
-| Chandra | 10 | Mind, maa, ghar |
-| Mangal | 7 | Himmat, zameen |
-| Rahu | 18 | Nayi cheezein, foreign, confusion |
-| Guru | 16 | Knowledge, bachche, paisa |
-| Shani | 19 | Mehnat, responsibility |
-| Budh | 17 | Business, padhai |
-^ Brihat Parashara Hora Shastra 46.12-15. Antardasha kitne saal ki hai, yeh jaanne ke liye dono numbers multiply kijiye aur 120 se divide kijiye.
-| Shani kab tak | Sign | Guru kab tak | Sign |
-| 3 June 2027 | Pisces | 25 January 2027 | Leo |
-| 20 October 2027 | Aries | 26 June 2027 | Cancer |
-| 23 February 2028 | Pisces | 26 November 2027 | Leo |
-| 8 August 2029 | Aries | 28 February 2028 | Virgo |
-|  |  | 24 July 2028 | Leo |
-|  |  | 26 December 2028 | Virgo |
-^ Swiss Ephemeris aur Lahiri ayanamsha se calculate kiya gaya
-| Planet | Chandra se achhe houses | Planet | Chandra se achhe houses |
-| Surya | 3, 6, 10, 11 | Guru | 2, 5, 7, 9, 11 |
-| Chandra | 1, 3, 6, 7, 10, 11 | Shukra | 1, 2, 3, 4, 5, 8, 9, 11, 12 |
-| Mangal | 3, 6, 11 | Shani | 3, 6, 11 |
-| Budh | 2, 4, 6, 8, 10, 11 | Rahu, Ketu | 3, 6, 11 |
-^ Phaladeepika 26. Rahu aur Ketu ki row Shani jaisi hai, jaise bahut se teachers lete hain.
-Shani Chandra se 12, 1 ya 2 mein ho, to [[Sade Sati|Shani ke saadhe saat saal]] hai. Shani 4 ya 8 mein ho, to [[Dhaiya|Shani ke dhai saal]] hai.
+@sec Points, aur signals jo agree nahi karte
+Poori book ki har condition list mein yahi points hain. Chart mein jo lines present hain unhe dhoondhiye, aur har side ke points jodiye.
+| Condition ka type | Points |
+| Question ke house ka lord kisi house mein baitha hai, ya uski dasha chal rahi hai | 3 |
+| Planet us house mein baitha hai, ya do planets saath baithe hain | 2 |
+| Nazar, natural ruler, sign, nakshatra, transit, ya planet ki strength | 1 |
+| Do ya zyada conditions ka special combination | 4 ya 5 |
+
+| Aap kya dekhte hain | Kya karna hai |
+| Line ka planet strong hai | Plus 1 se badhta hai, aur minus 1 se chhota hota hai. |
+| Line ka planet weak hai | Plus 1 se chhota hota hai, aur minus 1 se badhta hai. |
+| "Thoda weak" likha hai, aur woh condition bhi present hai | Line ka 1 point kam hota hai. |
+| "Cancelled" likha hai, aur woh condition bhi present hai | Line ke 0 points hain. |
+| Ek hi planet ke paas plus bhi hai aur minus bhi | Bade number mein se chhota number ghata dijiye. |
+| Badi side chhoti side se kam se kam do guna hai | Yahi side answer deti hai. |
+| Dono sides isse zyada paas hain | Dono sach hain. Badi side pehle boliye, phir doosri side. |
+!remember Points **birth chart** ko weigh karte hain. Yeh pehla vote hai. Doosra aur teesra vote phir bhi zoom chart aur time dete hain.
+%guide ch=20
 ====
-@sec 27 nakshatras
-%data nakshatras_quick
-^ Lords ke liye Brihat Parashara Hora Shastra 46.12-14. Birth ke time ka Chandra birth nakshatra dikhata hai, aur uske lord ki mahadasha pehle aati hai.
+@sec Birth time jo exact nahi hai
+%guide ch=21
 ====
-@sec Health, shaadi, bachche
-### Health
+@sec Ek poora chart
+%guide ch=22
+====
+@sec Health
 | Kahan dekhein | House 1 aur uska lord, Surya, Chandra aur house 6 dekhiye. D9 mein house 1 ka lord dekhiye. |
 | Achhe signals | Lord angle ya trine mein hai, ya benefic house 1 ko dekhta hai. |
 | Care | Lord 6, 8 ya 12 mein hai, ya Rahu ya Shani Chandra ke saath hai. |
 | Kya poochein | Kya koi treatment chal raha hai? Last check-up kab hua tha? Neend kaisi hai? |
 | Kahan bhejein | Doctor, emergency mein 112 |
 | **Kabhi nahi** | Illness ka naam mat lijiye, medicine band mat karwaiye, aur life ki length mat bataiye. |
-### Shaadi aur matching
+%guide ch=23
+====
+@sec Shaadi aur match making
 | Kahan dekhein | House 7 aur uska lord, Shukra, Guru, aur D9 ka house 7 dekhiye. |
 | Achhe signals | Lord exalted ya own sign mein hai, ya benefic house 7 ko dekhta hai. |
 | Slow signals | Shani ya 6, 8 aur 12 ke lords ka asar hai. |
@@ -186,45 +254,53 @@ Shani Chandra se 12, 1 ya 2 mein ho, to [[Sade Sati|Shani ke saadhe saat saal]] 
 | Chhah steps | Points, Mangal dosh, dono ka house 7, dono ka D9, Chandra, dasha |
 | Kahan bhejein | Marriage counsellor ke paas bhejiye. Darr ya violence ho, to 181 ya 112 par call kijiye. |
 | **Kabhi nahi** | Ek dosh ki wajah se match mana mat kijiye. |
-### Bachche
+%guide ch=24
+====
+@sec Bachche
 | Kahan dekhein | House 5 aur uska lord, Guru, house 9, dono ke charts, aur D7 ka house 5 dekhiye. |
 | Achhe signals | Lord own sign mein ya 2, 5, 9 ya 11 mein hai, ya Guru use dekhta hai. |
 | Patience | Lord debilitated, combust ya 6, 8 ya 12 mein hai, ya us par Shani ka asar hai. |
 | Kahan bhejein | Doctor, counsellor |
 | **Kabhi nahi** | Baby ka sex mat bataiye. Bachche ka promise mat kijiye, aur "kabhi nahi" bhi mat kahiye. |
+%guide ch=25
 ====
-@sec Kaam, paisa, sasural
-### Kaam
+@sec Kaam, job aur business
 | Kahan dekhein | House 10 aur uska lord, sabse strong planet, Surya, Shani aur Budh dekhiye. |
 | D10 | Houses 2, 6 aur 10 bhare hon, to job dikhti hai. Houses 3, 7 aur 11 bhare hon, to apna kaam dikhta hai. |
 | Slow signals | Lord weak hai ya house 8 mein hai. |
 | Kab | Dasha house 10 se judi hai, aur Shani ya Guru use support karta hai. |
 | Kya poochein | Aapko position chahiye, paisa ya shaanti? Kitne mahine ki savings hai? |
 | **Kabhi nahi** | "Job chhod dijiye" mat kahiye. |
-### Paisa aur loans
+%guide ch=26
+====
+@sec Paisa, savings aur loans
 | Kahan dekhein | 11 income, 2 savings, 12 kharch aur 6 loans hain. Guru paise ka ruler hai. Mangal aur Shani loans ke rulers hain. |
 | Achhe signals | 2 aur 11 ke lords jude hain, ya angle ya trine mein hain. |
 | Holes | 12 ka lord house 2 mein hai, ya 11 ka lord house 12 mein hai. |
 | Loan kam hona | 6 ka lord house 8 ya 12 mein hai. |
 | Kahan bhejein | Accountant, bank ya registered advisor ke paas bhejiye. Gehri udaasi ho, to 14416 par call kijiye. |
 | **Kabhi nahi** | Shares, crypto ya lottery ka number mat dijiye. |
-### Sasural aur family
-| Kahan dekhein | Sasural ke liye house 8, shaanti ke liye house 4 aur speech ke liye house 2 dekhiye. |
+%guide ch=27
+====
+@sec In-laws aur family
+| Kahan dekhein | In-laws ke liye house 8, shaanti ke liye house 4 aur speech ke liye house 2 dekhiye. |
 | Garmi | Mangal 4, 7 ya 8 ko dekhta hai. |
 | Thandak | Guru unhe dekhta hai, ya lord own sign mein hai. |
 | Kya poochein | Last achha din kab tha? Kya koi violence hai? |
 | Kahan bhejein | Family counsellor, lawyer, 181, 112 |
 | **Kabhi nahi** | Kisi ek insaan ko galat mat thehraiye. |
+%guide ch=28
 ====
-@sec Court cases aur darr
-### Court cases
+@sec Court cases
 | Kahan dekhein | Aap 1, 6, 10 aur 11 hain. Doosri side 7 hai. Mangal aur Shani natural rulers hain. |
 | Support | House 6 mein strong malefic hai, ya Guru use dekhta hai. |
 | Settlement | Dono sides barabar hain, ya house 7 par Guru ya Shukra ka asar hai. |
 | Kya poochein | Aapke lawyer kya kehte hain? Agli date kab hai? |
 | Kahan bhejein | Lawyer, 15100 (free help) |
 | **Kabhi nahi** | Jeet ya haar ka promise mat kijiye. |
-### Jadu tona, buri nazar aur darr
+%guide ch=29
+====
+@sec Jadu tona, buri nazar aur darr
 | Kahan dekhein | Chandra aur Budh dekhiye. Protection ke liye house 1 ka lord, Guru, Surya, aur houses 5 aur 9 dekhiye. |
 | Darr kyon hai | Chandra 6, 8 ya 12 mein hai, ya Rahu ya Shani uske saath hai. |
 | Protection dikhaiye | House 1 ka lord strong hai, ya Guru Chandra ko dekhta hai. |
@@ -233,48 +309,49 @@ Shani Chandra se 12, 1 ya 2 mein ho, to [[Sade Sati|Shani ke saadhe saat saal]] 
 | Kahan bhejein | Doctor, 14416, 1930 (online fraud), 112 (khatra) |
 | **Kabhi nahi** | "Haan, kisi ne kiya hai" mat kahiye. Kisi ka naam mat lijiye. Remedy ke liye paisa mat lijiye. |
 !example **Pehle yeh kahiye:** "Aap bahut dare hue hain, aur main yeh samajhta hoon. Chart se koi nahi bata sakta ki kisi ne aap par kuch kiya hai. Chart yeh dikha sakta hai ki aapki protection kahan hai."
+%guide ch=30
 ====
-@sec Ghar, padhai, foreign
-### Ghar, zameen aur vehicle
+@sec Ghar, zameen aur vehicle
 | Kahan dekhein | House 4 aur uska lord, paise ke liye 2 aur 11, zameen ke liye Mangal, aur vehicle ke liye Shukra dekhiye. |
 | Achhe signals | 4 ya 1 ka lord house 4 mein hai, ya Guru use dekhta hai. |
 | Slow signals | House 4 par Shani ka asar hai, ya lord 6, 8 ya 12 mein hai. |
 | Kya poochein | Kitni savings hai? Monthly payment kitna hai? Papers kisne dekhe hain? |
 | Kahan bhejein | Lawyer, RERA, bank |
 | **Kabhi nahi** | Kisi plot ya builder ka naam mat lijiye. |
-### Padhai aur exams
+%guide ch=31
+====
+@sec Padhai aur exams
 | Kahan dekhein | Houses 4 aur 5, higher study ke liye 9, exams ke liye 6 aur 11, Budh, Guru aur Chandra dekhiye. |
 | Kab | Guru house 5 ko support karta hai, ya Shani Chandra se 3, 6 ya 11 mein hai. |
 | Slow signals | 5 ke Shani ko roz thoda chahiye. 5 ke Rahu ko kam phone chahiye. |
 | Kya poochein | Bachche ko kya pasand hai? Neend kaisi hai? |
 | Kahan bhejein | School counsellor, 14416 |
 | **Kabhi nahi** | Result ka promise mat kijiye. Bachche ko doosron se compare mat kijiye. |
-### Foreign
+%guide ch=32
+====
+@sec Foreign
 | Kahan dekhein | Houses 12, 9, 7 aur 3, jad ke liye house 4, aur Rahu dekhiye. |
 | Achhe signals | 12 ya 7 ka lord house 9 mein hai, ya 10 ka lord house 12 mein hai. |
 | Kab | Dasha Rahu ki hai ya 12, 9 ya 7 ki hai, aur Guru support karta hai. |
 | Kya poochein | Purpose kya hai? Kya receipt hai? Kya teen mahine ka paisa hai? |
 | Kahan bhejein | Embassy website, eMigrate |
 | **Kabhi nahi** | Visa ka promise mat kijiye. Kisi agent ka naam mat lijiye. |
+%guide ch=33
 ====
-@sec Remedies aur doshas
-| Planet | Roz ki habit | Seva ya daan |
-| Surya | Subah 10 minute dhoop lijiye. | Kisi boodhe insaan ka ek kaam kijiye. |
-| Chandra | Raat ko phone room ke bahar rakhiye. | Maa ko call kijiye. |
-| Mangal | 20 minute exercise kijiye. | Bhai ka ek kaam kijiye. |
-| Budh | Roz ek page likhiye. | Kisi bachche ko padhaiye. |
-| Guru | Hafte mein 20 pages padhiye. | Kisi teacher ko thank you kahiye. |
-| Shukra | Roz ek sachchi tareef kijiye. | Saaf clothes dijiye. |
-| Shani | Ek routine rakhiye. | Worker ko time par paisa dijiye. |
-| Rahu | Do ghante phone switch off rakhiye. | Blanket dijiye. |
-| Ketu | 5 minute apni saans par dhyan dijiye. | Street dog ko thoda door se roti dijiye. |
-!remember Ek planet, 40 din aur ek naap lijiye. Fast, gemstone ya mehengi puja mat dijiye.
-| Dosh ka naam | Sach |
-| [[Mangal dosh|Mangal house 1, 4, 7, 8 ya 12 mein ho]] | Lagbhag 100 mein se 42 logon ko yeh hota hai. Bahut saare rules ise cancel karte hain. Jaise Guru ya Chandra Mangal ke saath baithe ho, ya partner ko bhi yeh ho. |
-| [[Nadi dosh|dono logon ki nadi same ho]] | [[Nakshatra|aasman ke 27 parts mein se ek]] same ho aur pada alag, ya sign same ho aur nakshatra alag, to yeh cancel hota hai. |
-| [[Kaal Sarp|saaton planets Rahu aur Ketu ke ek taraf hon]] | Humne jo purani books padhi, unme yeh nahi mila. |
-| Sade Sati | Yeh har insaan ko lagbhag 30 saal mein ek baar aati hai. Yeh responsibility ka time hai, barbaadi nahi. |
-^ Jyotishsar p.90; B. V. Raman, How to Judge a Horoscope 2, p.70; Phalit Rajendra p.171
+@sec Session, words aur privacy
+%guide ch=34,35,36
+====
+@sec Remedy kaise chunein
+%steps **Planet** :: Woh question se juda ho, aur weak ho. || **Kaam** :: Woh client ki health, paise aur din par fit ho. || **Time** :: Ek planet lijiye, teen se zyada kaam mat dijiye, aur 40 din dijiye. || **Naap** :: Ek number chuniye, jaise kitni raatein 7 ghante ki neend mili.
+!caution Fast, gemstone ya costly ritual mat dijiye. Remedy kabhi doctor, lawyer ya counsellor ki jagah nahi leti.
+%guide ch=37 skip=remedies
+====
+@sec Remedies ka poora set
+%remedyset
+====
+@sec Course ke clients
+Book mein gyarah poore consultations hain. Yahan aapko questions, answers aur remedies dikhte hain. Har client ka chart, dashas, transits aur weighing poore lesson mein hain.
+%clientguide
 ====
 @sec Ready sentences aur helplines
 | Kab | Kya kehna hai |

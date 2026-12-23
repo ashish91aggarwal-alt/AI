@@ -34,8 +34,32 @@ The books do not agree on every number. The 1952 book clearly gives half strengt
 | Moon in 3 | Jupiter, Venus in 11 | Both are equals for the Moon. His income gains a little from his good contacts. |
 | Ketu in 4 | Rahu in 10 | Rahu calls Ketu a friend, and Ketu calls Rahu a friend. Advice from the home helps him at work. |
 | Mercury in 8 | House 2, empty | Nobody receives the look. House 2 stays free of a direct clash. |
+%% cond
+## If this is present, it means this
+%list looks-between-houses | Looks between houses
+!if A planet in house 1 looks at house 7, or one in house 4 looks at house 10 :: The look is full, and the two results mix like sugar in milk. ~n An empty house receives nothing. ^ Lal Kitab 1952, pages 98 to 104, and Lal Kitab, third part (1941), the chapter on looks =+2
+!if A planet in house 5 looks at house 9, or one in house 3 looks at house 11 :: The look has half strength. ~n Say it softly in a reading. ^ Lal Kitab 1952, pages 98 to 104, and Lal Kitab, third part (1941), the chapter on looks =~2
+!if A planet in house 2 looks at house 6, or one in house 6 looks at house 12 :: The look has a quarter of the strength. ~n It supports a reading and never carries it alone. ^ Lal Kitab 1952, pages 98 to 104, and Lal Kitab, third part (1941), the chapter on looks =~2
+!if A bad planet is in house 8 :: It looks back at house 2. ~n House 8 is the only house that looks back. ^ Lal Kitab 1952, pages 98 to 104, and Lal Kitab, third part (1941), the chapter on looks =-2
+!if A planet sits in the later house of a pair :: It does not look back. ~n House 9 receives from house 3 and gives nothing to it. ^ Lal Kitab 1952, pages 98 to 104, and Lal Kitab, third part (1941), the chapter on looks =~2
+!if A planet looks at an empty house :: The look has no effect and goes no further. ~n The house itself may still need waking. ^ Lal Kitab 1952, pages 98 to 104, and Lal Kitab, third part (1941), the chapter on looks =+2
+!if Three planets look at one planet :: Friends are not spoiled, and enemies are spoiled. ~n The house of that planet is protected in both cases. ^ Lal Kitab 1952, pages 98 to 104, and Lal Kitab, third part (1941), the chapter on looks =~2
+%list looks-between-houses-combinations | Special combinations
+!combo The earlier house is bad, and the later house is good :: The good result waits until the bad one ends. ~n The yearly chart shows when. ^ Lal Kitab 1952, pages 98 to 104, and Lal Kitab, third part (1941), the chapter on looks =-3
+%% end cond
 ?? Which house looks backwards? :: House 8 looks backwards at house 2.
 ?? Does a planet in house 9 look at house 3? :: No. House 3 looks at house 9, and the look goes only one way.
 ?? Where does a planet in house 3 look? :: It looks at houses 9 and 11.
 ?? Meera has Saturn in house 6, and the Sun and Mercury in house 12. Which one acts on the other? :: Saturn acts on the Sun and Mercury, because house 6 looks at house 12.
 ?? Which houses send no look? :: Houses 7, 9, 10, 11 and 12 send no look.
+%% recap
+!together A planet in house 1 looks at house 7, or one in house 4 looks at house 10. A planet looks at an empty house :: The look of house 1 is strong, but it ends when house 7 is empty. ^ Modern practice
+!together A bad planet is in house 8. A planet in house 2 looks at house 6, or one in house 6 looks at house 12 :: House 8 presses on the savings of house 2, and house 2 passes a small part of it to house 6. ^ Modern practice
+!together The earlier house is bad, and the later house is good. Three planets look at one planet :: Count the friends among the three. The good result comes when the bad period of the earlier house ends. ^ Modern practice
+!mistake You let a planet look back at the earlier house. :: A look goes one way. Only house 8 looks back, at house 2.
+!mistake You look for an aspect from house 7, 9, 10, 11 or 12. :: These houses receive a look and send none.
+!mistake You give every look the same weight. :: House 1 to 7 and 4 to 10 are full, 5 to 9 and 3 to 11 are half, 2 to 6 and 6 to 12 are a quarter.
+!point House 8 does not look at house 2 when the Sun, Jupiter or the Moon sits in house 8.
+!point A friend lifts the later planet, and an enemy spoils it.
+!point An empty house receives nothing.
+%% end recap

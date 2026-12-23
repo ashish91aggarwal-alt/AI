@@ -1,0 +1,58 @@
+@ch 12 | Dono lords barah houses mein | Ek lord dikhata hai ki insaan kahan hai, aur doosra dikhata hai ki baat kahan jaati hai.
+>> Lord jahan baithta hai, apne house ko wahin saath le jaata hai. Jab aapko dono lords ke houses pata hon, to aadhi story aap bata sakte hain.
+@can House 1 ke lord ko har house mein padhna.; Baat ke lord ko har house mein padhna.; Dono ko jodkar ek line banana.
+## House 1 ka lord: insaan kahan hai
+%list lordone | House 1 ka lord barah houses mein
+!if House 1 ka lord house 1 mein hai. :: Baat client ke apne haath mein hai. ^ Prasna Marga 14.3 =+3
+!if House 1 ka lord house 2 mein hai. :: Client paise aur family ke baare mein sochta hai. ^ Prasna Marga 14.4 =+2
+!if House 1 ka lord house 3 mein hai. :: Client ko mehnat ya chhoti trip karni padti hai. ^ Prasna Marga 14.5 =+1
+!if House 1 ka lord house 4 mein hai. :: Mind ghar, zameen ya mother par hai. ^ Prasna Marga 14.6 =+2
+!if House 1 ka lord house 5 mein hai. :: Client ke paas plan hai, aur woh achha hai. ^ Prasna Marga 14.7 =+2
+!if House 1 ka lord house 6 mein hai. :: Tension, loan ya opponent client ki strength le leta hai. ^ Prasna Marga 14.28 =-3
+!if House 1 ka lord house 7 mein hai. :: Result ke liye client doosri side par depend karta hai. ^ Prasna Marga 14.9 =+2
+!if House 1 ka lord house 8 mein hai. :: Client ek dar chhupata hai, isliye baat atki hui hai. ^ Prasna Marga 14.28 =-3
+!if House 1 ka lord house 9 mein hai. :: Luck aur achhi salah client ko support karte hain. ^ Prasna Marga 14.11 =+2
+!if House 1 ka lord house 10 mein hai. :: Client khulkar is par kaam karta hai. ^ Prasna Marga 14.12 =+2
+!if House 1 ka lord house 11 mein hai. :: Client fayde ke paas hai. ^ Prasna Marga 14.13 =+3
+!if House 1 ka lord house 12 mein hai. :: Client paisa ya energy lagata hai, par result nahi milta. ^ Prasna Marga 14.28 =-3
+
+## Baat ka lord: baat kahan jaati hai
+%list lordmatter | Baat ka lord barah houses mein
+!if Baat ka lord house 1 mein hai. :: Baat jaldi client tak aati hai. ^ Prashna Tantra 2.10-12 (general) =+3
+!if Baat ka lord house 2 mein hai. :: Baat paisa laati hai, ya family decide karti hai. ^ Prasna Marga 14.4 =+2
+!if Baat ka lord house 3 mein hai. :: Pehle ek call, letter ya mehnat chahiye. ^ Prasna Marga 14.5 =+1
+!if Baat ka lord house 4 mein hai. :: Baat ghar par set hoti hai, ya property uska hissa hai. ^ Prasna Marga 14.6 =+2
+!if Baat ka lord house 5 mein hai. :: Saaf plan se baat paas aati hai. ^ Prasna Marga 14.7 =+2
+!if Baat ka lord house 6 mein hai. :: Opponent, loan ya tension baat ko rokti hai. ^ Prashna Tantra 2.16 (house 3) =-3
+!if Baat ka lord house 7 mein hai. :: Doosra insaan baat aage badhata hai. ^ Prasna Marga 14.9 =+2
+!if Baat ka lord house 8 mein hai. :: Baat kisi aisi cheez mein atki hai jo dikhti nahi. ^ Prashna Tantra 2.16 (house 3) =-3
+!if Baat ka lord house 9 mein hai. :: Luck, koi bada ya travel baat mein help karta hai. ^ Prasna Marga 14.11 =+2
+!if Baat ka lord house 10 mein hai. :: Office ya senior insaan baat mein help karta hai. ^ Prasna Marga 14.12 =+2
+!if Baat ka lord house 11 mein hai. :: Baat fayde par khatam hoti hai. ^ Prasna Marga 14.13 =+3
+!if Baat ka lord house 12 mein hai. :: Baat door chali jaati hai, ya jitna deti hai usse zyada leti hai. ^ Prashna Tantra 2.16 (house 3) =-3
+
+## Do lords se ek line
+Pehle lord ko "insaan" aur doosre lord ko "baat" boliye.
+| House 1 ka lord | Baat ka lord | Line |
+| house 11 | house 1 | Insaan gain ke paas hai, aur baat jaldi banti hai. |
+| house 6 | house 10 | Insaan jhagde se thaka hua hai, par office baat mein help kar sakta hai. |
+| house 1 | house 12 | Insaan bahut try karta hai, par baat jitna deti hai usse zyada kharch karati hai. |
+| house 7 | house 7 | Dono doosre insaan ki side par milte hain, isliye doosre insaan ki baat se decision hota hai. |
+!example Nitin ke chart mein Shani house 1 ka lord hai aur house 3 mein hai. Unhe mehnat karni padegi. Chandra house 7 ka lord hai aur house 8 mein hai, isliye proposal kisi aisi baat mein atka hai jo dikhti nahi. Aap keh sakte hain, "Aap baar baar call karte hain, par ek baat hai jo doosri family ne aapko nahi batayi."
+## Teen special pairs
+%cards 3 || {g} Dono ek doosre ke house mein :: House 1 ka lord baat ke house mein hai, aur baat ka lord house 1 mein hai. Dono sides ek doosre ki taraf haath badhati hain. || {b} Dono ek house mein :: Insaan aur baat pehle se ek hi jagah hain. Dekhiye ki yeh house easy hai ya difficult. || {r} Dono house 6, 8 ya 12 mein :: Dono sides thaki hui hain. Bataiye ki strong hone ke liye insaan pehle kya kar sakta hai.
+^ Prashna Tantra 2.10 se 2.16
+
+!together House 1 ka lord house 12 mein hai. Baat ka lord house 11 mein hai. :: Baat mein gain hai, par wahan tak pahunchne se pehle client ki energy kam ho jaati hai. ^ Modern practice
+!together House 1 ka lord house 9 mein hai. Baat ka lord house 6 mein hai. :: Luck client ke saath hai, par opponent, loan ya tension pehle baat ko rokti hai. ^ Modern practice
+!together House 1 ka lord house 5 mein hai. Baat ka lord house 3 mein hai. :: Plan achha hai, aur ek call ya letter se kaam shuru hota hai. ^ Modern practice
+!mistake Aap sirf baat ka lord padhte hain. :: Dono lords padhiye aur ek sentence mein boliye.
+!mistake House 8 dekhkar aap baat ko khatam maan lete hain. :: Yeh dikhata hai ki baat ruki hui ya chhupi hui hai.
+!point Pehla lord client ki jagah dikhata hai, aur doosra baat ka rasta.
+!point Houses 6, 8 aur 12 dono lords ke liye thakaane wali jagah hain.
+
+?? House 1 ka lord house 12 mein hai. Yeh insaan ke baare mein kya dikhata hai? :: Insaan bina result ke paisa ya energy kharch karta hai.
+?? Baat ka lord house 1 mein hai. Yeh baat ke baare mein kya dikhata hai? :: Baat jaldi insaan tak aati hai.
+?? Question flat ka hai, aur house 4 ka lord house 8 mein hai. Aap kya kahenge? :: Aap kahenge ki khareedna kisi aisi baat mein atka hai jo dikhti nahi, isliye papers check karne chahiye.
+?? House 1 ka lord house 9 mein hai aur baat ka lord house 11 mein. Ek line banaiye. :: Ek achhi line hai, "Luck insaan ko support karta hai, aur baat gain par khatam hoti hai."
+?? Lord ke liye kaun se houses difficult hain? :: House 6, 8 aur 12 lord ke liye difficult hain.

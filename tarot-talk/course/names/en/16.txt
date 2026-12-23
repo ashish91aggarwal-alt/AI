@@ -1,0 +1,56 @@
+@ch 16 | The naming day | A quiet forenoon with a kind star is enough for the naming ceremony.
+@can count the usual days after the birth; check a date with a short list; choose the hour
+>> The name is ready. Now the family asks for a day on which everyone can come. You need a calendar with tithi and star for the town.
+The naming ceremony is held on the tenth, eleventh or twelfth day in most families. The birth day is counted as day 1. If these days are missed, any later good day is right.
+!rule Paraskara Grihya Sutra 1.17 :: On the tenth day after the birth the father gives the name.
+!rule Muhurta Chintamani 5.11 :: The eleventh and the twelfth day are good, on a kind weekday, with a soft, fixed, light or movable star.
+### The list for the day
+%list nameday | The day of the naming
+!if The day is the 10th, 11th or 12th after the birth :: The naming is in its proper time. ^ Muhurta Chintamani 5.11 =+3
+!if The proper days have passed :: A later good day is chosen, and nothing is lost. ^ Kalaprakasika 3 =~1
+!if The star is Ashwini, Rohini, Mrigashira, Ardra, Punarvasu, Pushya, Uttara Phalguni, Hasta, Swati, Anuradha, Shravana, Dhanishta, Shatabhisha or Revati :: The star supports the name. ^ Kalaprakasika 3 =+3
+!if The star is one of the others :: Another day is better when the family is free to choose. ^ Kalaprakasika 3 =-2
+!if The day is Monday, Wednesday, Thursday or Friday :: The weekday is kind to the child. ^ Kalaprakasika 3 =+2
+!if The tithi is 4, 6, 8, 9, 10, 14, the full Moon or the new Moon :: The naming moves to a neighbouring day. ^ Kalaprakasika 3 =-2
+!if The Sun enters a new sign on this day :: The family takes another day. ^ Muhurta Chintamani 5.11 =-2
+!if A fixed sign rises :: The rising sign is the best kind for a name that stays. ^ Kalaprakasika 3 =+3
+!if A dual sign rises, and house 8 of the hour is empty :: The rising sign is good, and the chart is clean. ^ Kalaprakasika 3 =+2
+!if The ceremony is held in the afternoon :: The hour is moved, because naming belongs to the forenoon. ^ Kalaprakasika 3 =-2
+!if The mother or the child is not well :: The ceremony waits, and the doctor comes first. ^ Modern practice =-4
+### Special combinations
+!combo The star of the day is good, the weekday is kind, and the count from the birth star is good :: Day and child belong together. ^ Kalaprakasika 3 =+4
+!combo Jupiter stands in house 1, 4, 5, 7, 9 or 10 of the hour, and Mercury stands in house 1, 4, 7 or 10 :: The hour is very good for a name. ^ Kalaprakasika 3 =+5
+!combo The tithi is weak, the star is not in the list, and half of the family is travelling :: Wait for a calmer day. ^ Modern practice =-4
+===
+### How to count from the birth star
+%steps Count. :: Count from the birth star to the star of the day. The birth star is 1. || Take away nines. :: If the number is bigger than 9, take away 9 until 9 or less is left. || Read the rest. :: The rests 2, 4, 6, 8 and 9 are good. The rests 3, 5 and 7 are avoided, and 1 is mixed.
+^ Common tradition
+### A worked example: the naming of Tejal
+Tejal was born on Wednesday, 2 December 2026, in Jaipur with the star Uttara Phalguni.
+| Date{24} | Day after birth{16} | Tithi and star | Result |
+| 11 December, Friday | 10 | The bright tithi 2 runs until 11:25, and the star is Purva Ashadha. | The star is not in the list. |
+| 12 December, Saturday | 11 | The bright tithi 3 runs until 14:10, and the star is Uttara Ashadha. | Saturday is not a kind weekday, and the star is not in the list. |
+| 13 December, Sunday | 12 | The bright tithi 4 runs until 16:50, and the star is Shravana. | The tithi 4 is avoided. |
+| 14 December, Monday | 13 | The bright tithi 5 runs until 19:20, and the star is Shravana until 09:15. | Tithi, star and weekday are good. |
+From Uttara Phalguni, star 12, to Shravana, star 22, you count 11 stars. 11 less 9 is 2, and this is a good rest.
+On 14 December Sagittarius rises from 07:25 to 09:30. It is a dual sign, and house 8 of this hour, Cancer, is empty. In Jaipur the Rahu Kaal of this Monday begins at about 08:25. So the family gives the name between 07:35 and 08:20.
+%reading list=nameday rows=2,3,5,9
+===
+### A simple ceremony at home
+1. The family sits together after a bath, and a lamp is lit.
+2. An elder says a short prayer.
+3. The father, the mother or an aunt says the name softly into the ear of the child, usually three times.
+4. Everybody says the name aloud once.
+5. The family shares something sweet, and the baby goes back to sleep.
+!tip Customs are different in every family and in every faith. Ask the elders first. Your calendar only helps with the day.
+!remember The birth must be registered within 21 days. The certificate can be made without the name. In India the name can be added later, without a fee in the first year. Ask the local office, because rules change.
+!together The star, the weekday and the tithi are good :: The support is much bigger. Fix the day and send the invitations. ^ Modern practice
+!together The day fits the family, but the star, the tithi and the weekday are all weak :: The pressure is much bigger. Hold a small prayer on this day and the ceremony on a better day. ^ Modern practice
+!together The day is the proper twelfth day, but the tithi is weak :: Both are close. Some families keep the proper day. Others wait for two days. Both ways are right. ^ Kalaprakasika 3
+!mistake Bringing a tired mother into a crowded hall because of a date. :: Health comes first. A small ceremony at home is complete.
+!mistake Delaying the birth papers until the naming day. :: Register the birth in time, and add the name later.
+!point The usual days are 10, 11 and 12, and a later good day is also right.
+!point Star, weekday and tithi are checked first, and the hour comes after them.
+!point The ceremony belongs to the forenoon.
+?? A child was born on 3 March. On which date is the twelfth day? :: The birth day is day 1, so 14 March is the twelfth day.
+?? The naming star is number 16 from the birth star. Is it good? :: 16 less 9 is 7. The rest 7 is avoided, so another day is better.

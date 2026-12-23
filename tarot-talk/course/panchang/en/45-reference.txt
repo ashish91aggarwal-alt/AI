@@ -1,0 +1,51 @@
+@ch 45 | Ready reference | Keep these pages open during a session. They bring the numbers and the lists of the whole course together.
+@can find a star, a tithi or an hour in less than one minute
+>> Print these pages and fold them into your notebook.
+## The formulas
+| Part | Formula | Step |
+| Tithi | Moon minus Sun, divided by 12 | Add 1 to the whole number. |
+| Karana | Moon minus Sun, divided by 6 | Add 1 to the whole number. |
+| Nakshatra | Moon, divided by 13.333 | Add 1 to the whole number. |
+| Yoga | Sun plus Moon, divided by 13.333 | Add 1 to the whole number. |
+| Quarter of a star | Rest divided by 3.333 | Add 1 to the whole number. |
+| Tara | Star of the day minus birth star plus 1 | Add 27 when needed, and then take away 9 or 18. |
+| Place of the Moon | Sign of the day minus birth sign plus 1 | Add 12 when needed. |
+| Rahu Kaal | Length of the day divided by 8 | Take the part of the weekday. |
+| One muhurta | Length of the day divided by 15 | Abhijit is the eighth part. |
+| Planetary hour | Length of the day divided by 12 | The first hour belongs to the lord of the weekday. |
+| Choghadiya | Length of the day divided by 8 | The first part depends on the weekday. |
+If a difference is below zero, add 360 degrees. If a sum is above 360, take 360 away.
+====
+@sec The degrees of the stars
+%data stardeg
+====
+@sec Which star for which event
+%data eventstar
+"Yes" means that the star stands in the main list of the event. "Fair" means that one book accepts it, or that the person must be well supported. An empty box means that the event waits for another star. For Kabir's journey use the column "Travel", and for a treatment use the column "Care".
+^ Kalaprakasika 8, 14, 21, 26, 27, 29 and 31, Muhurta Chintamani 11.9 and 13.1, Jyotishsar, page 31
+====
+@sec Tithi, weekday and rising sign for each event
+| Event{16} | Good tithis | Good weekdays | Good rising signs |
+| Wedding | 2, 3, 5, 7, 10, 11, 13 | Monday, Wednesday, Thursday, Friday | Gemini, Virgo, Libra |
+| New home | 2, 3, 5, 7, 10, 11, 13 | Monday, Wednesday, Thursday, Friday | Taurus, Leo, Scorpio, Aquarius |
+| First stone | 2, 3, 5, 6, 7, 10, 11, 13 | Monday, Wednesday, Thursday, Friday, Saturday | Taurus, Leo, Scorpio, Aquarius |
+| Travel | 2, 3, 5, 7, 10, 11, 13 | The direction decides. | Taurus, Leo, Libra |
+| Shop | 2, 3, 5, 7, 10, 11, 13, 15 | Friday, Wednesday, Thursday, Monday | Taurus, Gemini, Leo, Libra, Scorpio |
+| Study | 2, 3, 5, 6, 10, 11 | Wednesday, Thursday, Friday | Gemini, Virgo, Sagittarius, Pisces |
+| Gold | not 4, 9, 14, 15 | Monday, Wednesday, Thursday, Friday | Taurus, Leo, Scorpio, Aquarius |
+| Vehicle | not 1, 6, 11, 15 | Monday, Wednesday, Thursday, Friday | The chart of the hour decides. |
+| Naming | 1, 2, 3, 5, 7, 11, 12, 13 | Monday, Wednesday, Thursday, Friday | Taurus, Leo, Scorpio, Aquarius |
+| First haircut | 2, 3, 5, 7, 10, 11, 13 | Monday, Wednesday, Thursday, Friday | Taurus, Gemini, Cancer, Virgo, Libra, Capricorn, Pisces |
+^ The books named in the chapter of each event
+====
+@sec What ends a search and what covers a fault
+%listtop list=stoplist,coverlist n=16
+====
+@sec The hours of the day
+%data parts8
+The day is divided into eight equal parts from sunrise to sunset, and the number names the part. The table of the parts in the course uses the same count.
+%data chogday
+%data chognight
+===
+%data horaday
+%data taras

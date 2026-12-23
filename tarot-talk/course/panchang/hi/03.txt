@@ -1,0 +1,65 @@
+@ch 3 | End time, khoyi hui tithi aur repeat hui tithi | Tithi 24 ghante ki nahi hoti. Aap uska aakhri minute nikaalna seekhte hain, aur yeh bhi ki calendar se ek date kaise gayab ho sakti hai.
+@can har part ka end time nikaalna; khoyi hui tithi samjhana; repeat hui tithi samjhana; kaam ke liye sahi tithi chunna
+>> Aapki grandmother kehti hain, "Ekadashi khatam ho gayi, ab hum kha sakte hain." Unhone end time padha hai. Aap ise chaar chhote steps mein calculate kar sakte hain.
+## Idea
+Chandra ek din mein lagbhag 12 se 15 degrees chalta hai, aur Surya lagbhag 1 degree. Tithi ke liye dono speeds ka farak chahiye. Yoga ke liye dono ka total chahiye.
+| Part | Length | Kaun si speed |
+| Tithi | 12 degrees | Chandra ki speed mein se Surya ki speed ghataiye. |
+| Karana | 6 degrees | Chandra ki speed mein se Surya ki speed ghataiye. |
+| Nakshatra | 13.333 degrees | Sirf Chandra ki speed lijiye. |
+| Yoga | 13.333 degrees | Chandra ki speed mein Surya ki speed jodiye. |
+## 19 February 2027 ko tithi ka end
+%data deg_a
+%steps Speed nikaliye :: 14.88 - 1.01 = 13.87 degrees, 24 ghante mein. || Kitna bacha hai :: Terahvi tithi 13 × 12 = 156 degrees par khatam hoti hai. 156 - 153.51 = 2.49 degrees bache hain. || Ise hours mein badliye :: 2.49 ÷ 13.87 × 24 = 4.31 hours. Yeh 4 ghante aur 19 minute hain. || Sunrise mein jodiye :: 06:56 + 4:19 = 11:15.
+App bhi 11:15 deta hai. Kuch minute ka farak normal hai, kyunki Chandra ek jaisi speed se nahi chalta.
+===
+## Baaki teen end times
+%steps Karana :: Sattaeesvan karana 27 × 6 = 162 degrees par khatam hota hai. 162 - 153.51 = 8.49 bache hain. 8.49 ÷ 13.87 × 24 = 14.69 hours, yani 14 ghante 41 minute. Yeh 21:37 par khatam hota hai. || Nakshatra :: Pushya 8 × 13.333 = 106.67 par khatam hota hai. 106.67 - 99.43 = 7.24 bache hain. 7.24 ÷ 14.88 × 24 = 11.68 hours, yani 11 ghante 41 minute. Yeh 18:37 par khatam hota hai. || Yoga :: Saubhagya 4 × 13.333 = 53.33 par khatam hota hai. 53.33 - 45.35 = 7.98 bache hain. Speed 14.88 + 1.01 = 15.89 hai. 7.98 ÷ 15.89 × 24 = 12.05 hours, yani 12 ghante 3 minute. Yeh 18:59 par khatam hota hai.
+!tip Wedding ya naye ghar mein jaane ke liye app ka time lijiye aur 10 minute ka margin rakhiye. Aapka apna calculation galat city ya galat date se bachata hai.
+===
+## Date ki tithi kaun si hai?
+Sunrise ki tithi calendar par poore din ko apna naam deti hai. Event ke liye us asli hour ki tithi dekhi jaati hai. Fast ke liye har festival ka apna rule hai, aur Chapter 35 woh rules samjhata hai.
+### Khoyi hui tithi
+19 January 2027 ko Delhi mein sunrise par gyarahvi tithi chal rahi hai. Yeh 07:50 par khatam hoti hai. Barahvi 07:50 par shuru hoti hai aur raat 12 ke baad 04:42 par, agle sunrise se pehle, khatam ho jaati hai. Agla sunrise terahvi tithi dekhta hai.
+%line day=lost show=tithi || **Barahvi tithi kisi sunrise ko nahi chhooti.** Calendar 11 se seedha 13 par jaata hai. Ise [[kshaya tithi|tithi jo kisi sunrise ko nahi chhooti, isliye calendar uska number chhod deta hai]] kehte hain.
+### Repeat hui tithi
+10 January 2027 ko Delhi mein sunrise par teesri tithi chal rahi hai. 11 January ke sunrise par bhi wahi chal rahi hai, aur 09:29 par khatam hoti hai. Calendar dono dates par teesri tithi chhapta hai. Ise [[vriddhi tithi|tithi jo do sunrise ko chhooti hai, isliye calendar use do baar chhapta hai]] kehte hain.
+%line day=rep2 show=tithi,karana || **11 January 2027.** Teesri tithi 09:29 par khatam hoti hai. // Red part dekhiye. Yeh Vishti hai, ek karana jise Chapter 11 samjhata hai.
+===
+## Aisa kyun hota hai
+%flow Chandra tez hai::Woh 12 degrees lagbhag 20 ghante mein poore karta hai. > Tithi chhoti hai::Woh do sunrise ke beech aa sakti hai. > Number kho jaata hai::Calendar use chhod deta hai.
+%flow Chandra slow hai::Use 12 degrees ke liye 26 ghante tak lagte hain. > Tithi lambi hai::Woh do sunrise ko chhoo sakti hai. > Number repeat hota hai::Calendar use do baar chhapta hai.
+!rule Kalaprakasika 33 :: Jo din teen tithis ya teen nakshatras ko chhoota hai, woh achha result nahi deta, aur us par important kaam shuru nahi hota.
+Khoyi hui tithi wala din bilkul aisa hi din hai. 19 January ko gyarahvi, barahvi aur terahvi, teenon ek hi din ko chhooti hain.
+===
+## Badlaav ki conditions
+%list change | Jab part khatam ya repeat hota hai
+!if Achhi tithi planned start ke ek ghante baad khatam hoti hai :: Start phir bhi cover hai, kyunki kaam ki shuruaat hi decide karti hai. ^ Common tradition =+1
+!if Achhi tithi planned start se pehle khatam ho jaati hai :: Nayi tithi kaam ko rule karti hai, isliye use padhiye aur calendar ka naam bhool jaaiye. ^ Common tradition =-2
+!if Din mein khoyi hui tithi hai :: Din teen tithis ko chhoota hai, isliye wedding ya naye ghar mein jaana us din nahi rakha jaata. ^ Kalaprakasika 33 =-3
+!if Tithi do dates par repeat hoti hai :: Kaam ke liye woh hours lijiye jinme tithi sach mein chal rahi hai, aur baaki parts dono dates par check kijiye. ^ Common tradition =~1
+!if Planned hour nakshatra ke aakhri 48 minute mein hai :: Star lagbhag khatam hai, isliye start agle star mein ya thoda pehle rakha jaata hai. ^ Kalaprakasika 33 =-2
+!if Planned hour tithi aur nakshatra, dono ke beech mein hai :: Dono parts steady hain, aur chhoti deri se time kharab nahi hota. ^ Modern practice =+2
+!combo Nakshatra aur tithi dono start wale ghante mein hi khatam hote hain :: Do parts saath badalte hain, isliye time ka base pakka nahi hai. ^ Kalaprakasika 33 =-4
+!combo Tithi, nakshatra aur yoga, teenon agle chhe ghante chalte hain :: Poora event pehle step se aakhri step tak ek hi nature mein ho sakta hai. ^ Modern practice =+4
+48 minute ka time ek purani unit se aata hai. Ek [[ghati|time ki purani unit, 24 minute lambi]] 24 minute ki hoti hai, aur book do ghati maangti hai.
+### 19 January 2027 ko weigh karna
+Ek client is din 08:15 par dukaan ka paper sign karna chahta hai. Uski wajah gyarahvi tithi thi, kyunki uske calendar par "11" likha hai.
+%reading list=change rows=2,3
+Answer nahi hai. 08:15 par gyarahvi tithi khatam ho chuki hai, aur din teen tithis ko chhoota hai.
+!together Tithi sunrise par achhi hai, aur plan kiye hue hour se pehle khatam ho jaati hai :: Kaam par agli tithi ka asar hota hai, isliye uski apni line padhte hain. ^ Modern practice
+!together Tithi steady hai, aur nakshatra 48 minute ke andar khatam hota hai :: Star lagbhag khatam hai, isliye start pehle ke hour mein ya agle star mein hota hai. ^ Kalaprakasika 33
+!together Tithi do dates par repeat hoti hai, aur sirf ek date par star achha hai :: Achhe star wali date chunte hain, aur us time mein jab tithi sach mein chal rahi ho. ^ Modern practice
+!together Support kam se kam pressure ka double hai :: Parts steady hain, isliye thodi der se hour kharab nahi hota. ^ Modern practice
+!together Pressure kam se kam support ka double hai :: Parts start ke paas badalte hain, isliye pehle ka ya baad ka hour chunte hain. ^ Modern practice
+!together Support aur pressure ek doosre ke paas hain :: Hour chhote kaam ke liye use ho sakta hai, aur client ko change ke baare mein batate hain. ^ Modern practice
+!mistake Shaam ke event ke liye bhi din ka calendar name use karte hain. :: Event ke liye us hour ki tithi dekhte hain.
+!mistake Tithi ke liye sirf Chandra ki speed use karte hain. :: Tithi ke liye Surya ki speed minus karte hain, aur yoga ke liye jodte hain.
+!mistake Khoyi hui tithi ko printing ki mistake samajhte hain. :: Khoyi hui tithi ek sunrise ke baad shuru hoti hai aur agle sunrise se pehle khatam ho jaati hai.
+!point Part ka jo hissa baaki hai, use ek din ki speed se divide karke 24 ghante se multiply karte hain.
+!point Khoyi hui tithi wala din teen tithis ko touch karta hai, isliye us din shaadi ya ghar mein entry nahi rakhte.
+!point Bade event ke liye app ka time lete hain, 10 minute ke margin ke saath.
+?? Chandra ki speed 13 degrees hai aur Surya 1 degree chalta hai. Ek tithi kitni lambi hai? :: Farak wali speed 24 ghante mein 12 degrees hai, isliye ek tithi 24 ghante leti hai.
+?? Tithi ke 3 degrees bache hain, aur farak wali speed din mein 12 degrees hai. Yeh kab khatam hogi? :: 3 ÷ 12 × 24 = 6 ghante, isliye yeh sunrise ke 6 ghante baad khatam hogi.
+?? Calendar Tuesday ko 11 aur Wednesday ko 13 dikhata hai. 12 ka kya hua? :: Yeh Tuesday ke sunrise ke baad shuru hui aur Wednesday ke sunrise se pehle khatam ho gayi, isliye isne koi sunrise nahi chhua.
+?? Yoga ke liye kaun si speed lete hain? :: Aap Chandra ki speed aur Surya ki speed jodte hain.

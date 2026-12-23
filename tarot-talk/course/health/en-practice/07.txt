@@ -1,23 +1,55 @@
-@level 3 | Build it by hand | An app gives a table in one second. When you have built the table once with your own hand, you know what the app is showing you. | count Saturn's bindus; draw D3, D30 and D27; write the coming years of a client with votes and habits
-@ch 7 | Bindus, zoom charts and years | These sheets need patience. Take one sheet a day.
+@level 3 | Conditions and weighing | You will learn the lists of the course by heart, find their lines in new charts and weigh them. | give the meaning of a condition at once; find the lines that are true in a chart; weigh support and pressure and say one answer
+@ch 7 | What does this condition mean? | Each sheet takes eight lines from the lists of the course. Write the meaning from memory first, and look at the answer after that.
 %sheets
-%sheet hard | 15 | 40 | Saturn's bindus: Devika
-%drill binduwork chart=devika
-%sheet hard | 15 | 40 | Saturn's bindus: Vimla
-%drill binduwork chart=vimla
-%sheet medium | 17 | 25 | The D3 chart of Usha
-%drill zoomchart d=3 chart=usha
-%sheet hard | 17 | 30 | The D30 chart of Rukmini
-%drill zoomchart d=30 chart=rukmini
-%sheet hard | 17 | 30 | The D30 chart of Satish
-%drill zoomchart d=30 chart=satish
-%sheet hard | 17 | 40 | The D27 chart of Aarti
-%drill zoomchart d=27 chart=aarti
-%sheet medium | 29 | 20 | Saturn's journey for two people
-%drill saturnyears chart=paresh
-====
-%drill saturnyears chart=nalini
-%sheet medium | 28 | 25 | The coming periods of Devika
-%drill periodhabits chart=devika
-%sheet medium | 28 | 25 | The coming periods of Bharat
-%drill periodhabits chart=bharat
+%sheet easy | 2 | 10 | The meaning: The first vote
+%drill condmean list=first-vote,first-vote-combinations n=8 seed=700
+%sheet easy | 3 | 10 | The meaning: Harsh planets and body parts
+%drill condmean list=harsh-in-house,house-and-lord n=8 seed=701
+%sheet easy | 5 | 10 | The meaning: Thirds and nakshatras
+%drill condmean list=birth-nakshatra,planet-in-third n=8 seed=702
+%sheet easy | 6 | 10 | The meaning: Weak and strong planets
+%drill condmean list=planet-weak-strong n=8 seed=703
+%sheet easy | 6 | 10 | The meaning: The lord of house 6 with a planet
+%drill condmean list=lord-6-with-planet,lords-1-6-with-planet n=8 seed=704
+%sheet easy | 7 | 10 | The meaning: The constitution
+%drill condmean list=constitution,constitution-combinations n=8 seed=705
+%sheet easy | 8 | 10 | The meaning: House 1 and its lord
+%drill condmean list=lord-1,lord-1-combinations n=8 seed=706
+%sheet easy | 9 | 10 | The meaning: House 6
+%drill condmean list=planet-in-6,house-6,house-6-combinations n=8 seed=707
+%sheet easy | 10 | 10 | The meaning: Rest, house 8 and house 12
+%drill condmean list=lord-8-in-houses,lord-12-in-houses,rest,houses-8-12-combinations n=8 seed=708
+%sheet easy | 11 | 10 | The meaning: Protection
+%drill condmean list=protection,protection-combinations n=8 seed=709
+%sheet easy | 12 | 10 | The meaning: Planets in the other houses
+%drill condmean list=planets-in-2,planets-in-3,planets-in-4,planets-in-5,planets-in-7,planets-in-9,planets-in-10,planets-in-11 n=8 seed=710
+%sheet easy | 12 | 10 | The meaning: Planets together
+%drill condmean list=pairs-seven,pairs-nodes,three-planets n=8 seed=711
+%sheet easy | 13 | 10 | The meaning: The mind
+%drill condmean list=mind,mind-combinations n=8 seed=712
+%sheet easy | 15 | 10 | The meaning: Bindus and strength
+%drill condmean list=bindus-planet,bindus-house,bindu-combinations,shadbala-combinations n=8 seed=713
+%sheet easy | 16 | 10 | The meaning: The state of a planet
+%drill condmean list=combust,retrograde,ages,state-combinations n=8 seed=714
+%sheet easy | 17 | 10 | The meaning: Zoom charts
+%drill condmean list=lord-1-in-d9,d9-pointers,d3-d30,d27,zoom-combinations n=8 seed=715
+%sheet easy | 21 | 10 | The meaning: Head, eyes, ears and teeth
+%drill condmean list=head-eyes-ears,nose-throat-teeth,head-combinations n=8 seed=716
+%sheet easy | 22 | 10 | The meaning: Chest and breath
+%drill condmean list=chest,chest-combinations n=8 seed=717
+%sheet easy | 23 | 10 | The meaning: Digestion and lower back
+%drill condmean list=digestion,lower-back,belly-combinations n=8 seed=718
+%sheet easy | 24 | 10 | The meaning: Joints, skin and nerves
+%drill condmean list=bones-joints,skin-nerves-blood,joints-skin-combinations n=8 seed=719
+%sheet easy | 26 | 10 | The meaning: Children and older people
+%drill condmean list=child,older-person,age-combinations n=8 seed=720
+%sheet easy | 27 | 10 | The meaning: Safety and recovery
+%drill condmean list=safety,recovery,safety-combinations n=8 seed=721
+%sheet easy | 28 | 10 | The meaning: Periods
+%drill condmean list=period-planet,period-lord,period-place,period-combinations n=8 seed=722
+%sheet easy | 29 | 10 | The meaning: Transits
+%drill condmean list=saturn-transit,saturn-from-moon,other-transits,transit-combinations n=8 seed=723
+%sheet easy | 30 | 10 | The meaning: The yearly chart
+%drill condmean list=muntha-house,year-lord,year-combinations n=8 seed=724
+%sheet easy | 31 | 10 | The meaning: The question chart and the day
+%drill condmean list=question-chart,question-combinations,day-combinations n=8 seed=725

@@ -27,3 +27,26 @@
 **Ab aap kis planet ko alag tarah se padhte hain, aur kaise?**
 %blank 2
 @@ Sign, lord aur yogas birth chart ke hi rehte hain. Sirf result ki jagah badalti hai.
+%sheet medium | 5 | 25 | Agar yeh, to yeh: Planet ki states
+%drill condmean ch=5 n=10 seed=5
+%drill condboth ch=5 n=4 seed=5
+%drill condrows ch=5 rows=3,10,18
+%sheet medium | 6 | 25 | Agar yeh, to yeh: Shadbala: pehli teen strengths
+%drill condmean ch=6 n=10 seed=6
+%drill condboth ch=6 n=4 seed=6
+%drill condrows ch=6 rows=5,9,16
+%sheet medium | 7 | 25 | Agar yeh, to yeh: Shadbala: total, achhi side aur mushkil side
+%drill condmean ch=7 n=10 seed=7
+%drill condboth ch=7 n=4 seed=7
+%drill condrows ch=7 rows=2,5,13
+%sheet medium | 8 | 25 | Agar yeh, to yeh: House ki strength
+%drill condmean ch=8 n=10 seed=8
+%drill condboth ch=8 n=4 seed=8
+%drill condrows ch=8 rows=2,9,13
+%sheet medium | 9 | 25 | Agar yeh, to yeh: Chalit chart
+%drill condmean ch=9 n=10 seed=9
+%drill condboth ch=9 n=4 seed=9
+%drill condrows ch=9 rows=5,10
+%sheet medium | 14 | 25 | Agar yeh, to yeh: Sab charts mein strength
+%drill condmean ch=14 n=10 seed=14
+%drill condrows ch=14 rows=3,8,18

@@ -24,7 +24,7 @@ You know these words already. Read the list once before you begin.
 | Hora | A [[hora|one twelfth of the day or of the night]] is led by one planet. |
 @sec Contents
 %toc
-@level 1 | Small drills | Every drill repeats one skill ten to twenty times. Do them quickly, with a pencil. | find houses and planets for work; do the sums of Navamsha and D10 without a table; count the points of time
+@level 1 | Small drills | Every drill repeats one skill ten to twenty times. Do them quickly, with a pencil. | find houses and planets for work; do the sums of Navamsha and D10 without a table; count the points of time; remember the meaning of a condition
 @ch 1 | Houses, planets and lords | These sheets warm up your hand. They use Chapters 2 to 5 of the course.
 %sheets
 %sheet easy | 2 | 10 | Which house does the client mean?
@@ -110,8 +110,39 @@ Set a timer for ten minutes.
 %sheet hard | 30 | 25 | A joining day: third client
 %drill joinday n=6 seed=73
 %answers
-@level 2 | One chart, one question | Every sheet has one new person and one question. The method is named, so you can give all your attention to the steps. | find the livelihood planet of fifteen people; fill in the evidence page; decide between a job and own work; read the time of work
-@ch 5 | Fifteen livelihood sheets | You find the first livelihood planet of fifteen people. Chapters 5 and 6 teach the method.
+@ch 5 | Conditions and their meanings | Every line gives one condition from the lists of the course. You write its meaning from memory, and then compare it with the answer.
+%sheets
+%sheet easy | 2 | 15 | Houses that touch house 10
+%drill condmean list=ch2 n=8 seed=3
+%sheet easy | 7 | 15 | One planet in house 10
+%drill condmean list=ch7-one n=9 seed=4
+%sheet easy | 8 | 15 | The lord of house 10 in a house
+%drill condmean list=ch8-houses n=9 seed=5
+%sheet medium | 4, 5, 6 | 15 | Strength and starting points
+%drill condmean list=ch4,ch5,ch5-special,ch6 n=9 seed=6
+%sheet medium | 7, 11 | 15 | Two planets together
+%drill condmean list=ch7,ch11 n=9 seed=7
+%sheet medium | 8 | 15 | The lord with a companion
+%drill condmean list=ch8 n=9 seed=8
+%sheet medium | 9, 10 | 15 | Signs and nakshatras
+%drill condmean list=ch9,ch9-special,ch10,ch10-special n=9 seed=9
+%sheet medium | 13 | 15 | Job or own work
+%drill condmean list=ch13,ch13-special n=9 seed=10
+%sheet medium | 14, 16 | 15 | Public service and the D10
+%drill condmean list=ch14,ch16,ch16-special n=9 seed=11
+%sheet medium | 18, 19 | 15 | Jaimini and the sub lord
+%drill condmean list=ch18,ch19 n=9 seed=12
+%sheet medium | 20, 21, 22 | 15 | Study and fields
+%drill condmean list=ch20,ch21,ch21-special,ch22,ch22-special n=9 seed=13
+%sheet medium | 24, 25 | 15 | Dasha and transit
+%drill condmean list=ch24,ch25,ch25-special n=9 seed=14
+%sheet hard | 26, 27, 28 | 15 | Steps, trouble and the year
+%drill condmean list=ch26,ch27,ch28 n=9 seed=15
+%sheet hard | 2 to 28 | 15 | Special combinations only
+%drill condmean list=ch2-special,ch3-special,ch4-special,ch7-special,ch8-special,ch11-special,ch13-special,ch14-special,ch24-special,ch26-special,ch28-special n=9 seed=16
+%answers
+@level 2 | One chart, one question | Every sheet has one new person and one question. The method is named, so you can give all your attention to the steps. | find the livelihood planet of fifteen people; fill in the evidence page; decide between a job and own work; read the time of work; find and weigh the conditions of a chart
+@ch 6 | Fifteen livelihood sheets | You find the first livelihood planet of fifteen people. Chapters 5 and 6 teach the method.
 %sheets
 !tip The answer always begins with the same table. Compare your Navamsha signs first. One wrong sign changes everything after it.
 %sheet easy | 5, 6 | 20 | Livelihood planet of Aditi
@@ -145,7 +176,7 @@ Set a timer for ten minutes.
 %sheet hard | 5, 6 | 20 | Livelihood planet of Ojas
 %drill live chart=ojas
 %answers
-@ch 6 | The evidence page | Here the livelihood planets are given. You collect all marks and write three lines of work, as in Chapter 12.
+@ch 7 | The evidence page | Here the livelihood planets are given. You collect all marks and write three lines of work, as in Chapter 12.
 %sheets
 %sheet medium | 12 | 20 | Evidence page of Bhaskar
 %drill evidence chart=bhaskar
@@ -160,7 +191,7 @@ Set a timer for ten minutes.
 %sheet hard | 12 | 20 | Evidence page of Naveen
 %drill evidence chart=naveen
 %answers
-@ch 7 | Job or own work | You use the six steps of Chapter 13. The advice needs both the wish and the money gate.
+@ch 8 | Job or own work | You use the six steps of Chapter 13. The advice needs both the wish and the money gate.
 %sheets
 %sheet easy | 13 | 25 | Job or own work: Aditi
 %drill six chart=aditi
@@ -175,7 +206,7 @@ Set a timer for ten minutes.
 %sheet hard | 13 | 25 | Job or own work: Ojas
 %drill six chart=ojas
 %answers
-@ch 8 | Government work | You check the seven signs of Chapter 14 and say the result without a promise.
+@ch 9 | Government work | You check the seven signs of Chapter 14 and say the result without a promise.
 %sheets
 %sheet easy | 14 | 20 | Seven signs: Daksh
 %drill gov chart=daksh
@@ -186,7 +217,7 @@ Set a timer for ten minutes.
 %sheet hard | 14 | 20 | Seven signs: Ira
 %drill gov chart=ira
 %answers
-@ch 9 | Periods and windows | You mark the periods of work and find the months when Saturn and Jupiter both help. Chapters 24 and 25 teach the method.
+@ch 10 | Periods and windows | You mark the periods of work and find the months when Saturn and Jupiter both help. Chapters 24 and 25 teach the method.
 %sheets
 %sheet easy | 24 | 25 | Work periods of Esha
 %drill period chart=esha
@@ -207,8 +238,96 @@ Set a timer for ten minutes.
 %sheet hard | 25 | 25 | The window of Ojas
 %drill window chart=ojas
 %answers
+@ch 11 | Is the condition present? | A meaning counts only when its condition is really in the chart. Check every line with your finger on the house.
+%sheets
+%sheet easy | 7, 8 | 20 | Is it in the chart of Chitra?
+%drill condfind chart=chitra list=ch7-one,ch8-houses n=8 seed=2
+%sheet easy | 2 | 20 | Is it in the chart of Hari?
+%drill condfind chart=hari list=ch2,ch2-special n=8 seed=2
+%sheet easy | 7 | 20 | Is it in the chart of Daksh?
+%drill condfind chart=daksh list=ch7-one,ch7 n=8 seed=2
+%sheet medium | 8 | 20 | Is it in the chart of Komal?
+%drill condfind chart=komal list=ch8-houses,ch8 n=8 seed=2
+%sheet medium | 11 | 20 | Is it in the chart of Aditi?
+%drill condfind chart=aditi list=ch11,ch11-special n=8 seed=2
+%sheet medium | 9 | 20 | Is it in the chart of Faisal?
+%drill condfind chart=faisal list=ch9,ch9-special n=8 seed=2
+%sheet medium | 13 | 20 | Is it in the chart of Esha?
+%drill condfind chart=esha list=ch13,ch13-special n=8 seed=2
+%sheet medium | 14 | 20 | Is it in the chart of Yamini?
+%drill condfind chart=yamini list=ch14,ch14-special n=8 seed=2
+%sheet hard | 20, 21, 22 | 20 | Is it in the chart of Jatin?
+%drill condfind chart=jatin list=ch20,ch21,ch21-special,ch22,ch22-special n=8 seed=2
+%sheet hard | 4, 5 | 20 | Is it in the chart of Gauri?
+%drill condfind chart=gauri list=ch4,ch4-special,ch5,ch5-special n=7 seed=2
+%sheet hard | 23, 26, 27 | 20 | Is it in the chart of Bhaskar?
+%drill condfind chart=bhaskar list=ch23,ch23-special,ch26,ch26-special,ch27,ch27-special n=8 seed=2
+%answers
+@ch 12 | Weigh the lines of a chart | You find all lines of the named chapters in one chart, give them points and answer in two sentences. The five steps are in Chapter 1.
+%sheets
+%sheet easy | 2 | 25 | Weigh the chart of Rakesh
+%drill condweigh chart=rakesh list=ch2,ch2-special rows=5
+@@ !example "Rakesh, your work can bring you a good position through travel and customers. Watch your expenses and keep your name clean when quick money is offered."
+%sheet easy | 8 | 25 | Weigh the chart of Bhaskar
+%drill condweigh chart=bhaskar list=ch8-houses,ch8 rows=5
+@@ !example "Bhaskar, your work and your savings support each other, and trade suits you. Your own effort and your network open the best periods."
+%sheet medium | 7, 8 | 25 | Weigh the chart of Gauri
+%drill condweigh chart=gauri list=ch7-one,ch7,ch8-houses,ch8 rows=6
+@@ !example "Gauri, people trust your character, so a responsible post suits you. Rivals and tight money are part of the road, and written records will help you."
+%sheet medium | 11, 13 | 25 | Weigh the chart of Daksh
+%drill condweigh chart=daksh list=ch13,ch13-special,ch11 rows=7
+@@ !example "Daksh, your chart leans clearly towards your own work, above all trade or a skill of the hands. Begin small, because the first money can be lost easily."
+%sheet medium | 11, 13 | 25 | Weigh the chart of Jatin
+%drill condweigh chart=jatin list=ch13,ch13-special,ch11 rows=6
+@@ !example "Jatin, you can build your own work with the help of a good teacher. Take a salaried job first, and learn the trade there."
+%sheet medium | 14, 16 | 25 | Weigh the chart of Chitra
+%drill condweigh chart=chitra list=ch14,ch14-special,ch16,ch16-special rows=6
+@@ !example "Chitra, you are comfortable when you give orders and take responsibility. A post in administration suits this chart."
+%sheet medium | 20, 21, 22 | 25 | Weigh the chart of Simran
+%drill condweigh chart=simran list=ch20,ch21,ch21-special,ch22,ch22-special rows=7
+@@ !example "Simran, the subject that you study can become your work. Technical work is the first choice, and speaking or trade is a smaller second line."
+%sheet hard | 11, 13 | 25 | Weigh the chart of Ojas
+%drill condweigh chart=ojas list=ch13,ch13-special,ch11 rows=6
+@@ !example "Ojas, your skill can stand alone, but your savings cannot carry the risk yet. Keep the job and start with a few weekend customers."
+%sheet hard | 4, 5 | 25 | Weigh the chart of Vinay
+%drill condweigh chart=vinay list=ch4,ch4-special,ch5,ch5-special rows=7
+@@ !example "Vinay, your work needs more time and a fixed plan. You also have courage and a quick mind, so keep one goal for a full year."
+%sheet hard | 2, 4, 7, 8 | 25 | Weigh the chart of Zubin
+%drill condweigh chart=zubin list=ch2,ch2-special,ch4,ch4-special,ch7-one,ch7,ch8-houses,ch8 rows=7
+@@ !example "Zubin, your network can lift you, and knowledge brings you respect. There can be breaks on the way, so keep some savings and speak calmly with rivals."
+%sheet hard | 2, 4, 7, 8 | 25 | Weigh the chart of Maya
+%drill condweigh chart=maya list=ch2,ch2-special,ch4,ch4-special,ch7-one,ch7,ch8-houses,ch8 rows=6
+@@ !example "Maya, you can reach a good rank through knowledge. The road is slow and the results are moderate, so give yourself extra time."
+%sheet hard | 2, 4, 7, 8 | 25 | Weigh the chart of Hari
+%drill condweigh chart=hari list=ch2,ch2-special,ch4,ch4-special,ch7-one,ch7,ch8-houses,ch8 rows=8
+@@ !example "Hari, you can work close to people in charge, because you speak well and have courage. Success comes and goes, so keep a steady routine and calm words."
+%answers
+@ch 13 | Weigh lines without a drawn chart | Some methods work with points, sub lords or dates. The lines are given here, and you write the meanings and the sum.
+%sheets
+%sheet easy | 6, 17 | 20 | Livelihood planet and house points
+%drill condgiven part=A list=ch6 rows=7,9,12
+%drill condgiven part=B list=ch17,ch17-special rows=1,4,5,9
+%sheet medium | 16, 18 | 20 | The D10 and Jaimini
+%drill condgiven part=A list=ch16,ch16-special rows=1,4,9
+%drill condgiven part=B list=ch18 rows=1,11,16
+%sheet medium | 19 | 20 | Two sub lords
+%drill condgiven part=A list=ch19,ch19-special rows=9,17,21
+%drill condgiven part=B list=ch19,ch19-special rows=1,16,20
+%sheet medium | 24 | 20 | Two periods
+%drill condgiven part=A list=ch24 rows=4,10,16
+%drill condgiven part=B list=ch24 rows=13,16
+%sheet medium | 25 | 20 | Two months of transits
+%drill condgiven part=A list=ch25,ch25-special rows=3,8,10
+%drill condgiven part=B list=ch25,ch25-special rows=2,5,12
+%sheet hard | 28 | 20 | Two yearly charts
+%drill condgiven part=A list=ch28 rows=4,14,15
+%drill condgiven part=B list=ch28 rows=7,10,12
+%sheet hard | 29, 30 | 20 | A question and a joining day
+%drill condgiven part=A list=ch29,ch29-special rows=3,4
+%drill condgiven part=B list=ch30,ch30-special rows=5,6,8
+%answers
 @level 3 | Build it by hand | You draw charts and tables yourself. An app does this in a second, and that is why a mistake in an app is easy to miss. | draw a D10 chart and read it; arrange the planets for the Jaimini method; compare points; choose the lord of a year
-@ch 10 | Ten D10 charts | Every sheet has two pages. You build the chart on the first page and read it on the second. Chapters 15, 16 and 18 teach the steps.
+@ch 14 | Ten D10 charts | Every sheet has two pages. You build the chart on the first page and read it on the second. Chapters 15, 16 and 18 teach the steps.
 %sheets
 %sheet easy | 15, 16, 18 | 45 | The D10 of Aditi
 %drill d10sheet chart=aditi
@@ -251,7 +370,7 @@ Set a timer for ten minutes.
 ====
 %drill d10read chart=ojas
 %answers
-@ch 11 | Points, Jaimini, sub lords and the year | These sheets use Chapters 17, 18, 19 and 28.
+@ch 15 | Points, Jaimini, sub lords and the year | These sheets use Chapters 17, 18, 19 and 28.
 %sheets
 %sheet easy | 17 | 15 | Service or market: six people
 %drill points k=aditi,bhaskar,chitra,daksh,esha,faisal
@@ -278,7 +397,7 @@ Set a timer for ten minutes.
 %answers
 
 @level 4 | Mixed cases | Nobody tells you the method now. You listen to the question, choose the chapters and speak to the person. | choose the right method for a question; join strength, form and time in one answer; answer a question without a birth chart
-@ch 12 | Nine people, nine questions | Every case has two pages. The first page gives the chart, and the second page is for your reading. Use any chapter of the course.
+@ch 16 | Nine people, nine questions | Every case has two pages. The first page gives the chart, and the second page is for your reading. Use any chapter of the course.
 %sheets
 ===
 ## The transits for all nine cases
@@ -297,61 +416,61 @@ Priya is 18 and has finished school. She says, "My mother wants engineering. I l
 %sheet medium | 14, 24, 25, 33 | 45 | Case 2: the third attempt
 Rakesh is 21. He says, "I have written the state exam twice and missed it by a few marks. Should I give it one more year?"
 %drill case chart=rakesh
-@@ %steps Method :: The question behind the words is, "Does public service suit me, and how long should I try?" Use the seven signs of Chapter 14 and then the time. || Support :: Six of the seven signs say yes. Only Jupiter does not help. This is clear support. || Work planets :: Saturn owns house 10 and is Strong. Mars sits in house 10. Mercury is the livelihood planet from all three starting points and is Weak, so writing practice needs the most care. || Money :: The money gate is weak. A regular salary suits him more than a risk. || Time :: Rahu runs with its own Antardasha until 15 April 2028. Saturn and Jupiter both touch his work from 27 June to 21 October 2027 and from 29 February to 25 July 2028. || Limit :: Do not promise selection. Set the number of attempts and a second plan.
+@@ %steps Method :: The question behind the words is, "Does public service suit me, and how long should I try?" Use the seven signs of Chapter 14 and then the time. || Support :: Six of the seven signs say yes. Only Jupiter does not help. This is clear support. || Work planets :: Saturn owns house 10 and is Strong. Mars sits in house 10. Mercury is the livelihood planet from all three starting points and is Weak, so writing practice needs the most care. || Money :: The money gate is weak. A regular salary suits him more than a risk. || Time :: Rahu runs with its own Antardasha until 15 April 2028. Saturn and Jupiter both touch his work from 26 June to 20 October 2027 and from 28 February to 24 July 2028. || Limit :: Do not promise selection. Set the number of attempts and a second plan.
 @@ !example "Rakesh, public work suits you, and one more planned year is reasonable. Your weak point is written speed, so write one full answer paper every Sunday. Decide today that this is the last full time attempt. Learn accounts or office software beside it, so that a salary can start in any case."
 @@
 %drill casetables chart=rakesh tools=seven,live
 %sheet medium | 6, 12, 25, 26 | 45 | Case 3: the first job
 Sana is 24. She says, "I finished my degree last year. I apply everywhere and hear nothing. What work should I look for, and when will it move?"
 %drill case chart=sana
-@@ %steps Method :: There are two questions. The kind of work comes from Chapters 6 and 12. The time comes from the test for a first job in Chapter 26. || Kind of work :: Mercury is the first livelihood planet and is Strong in house 1. The Sun gives Mercury too. Venus, the lord of house 10, sits beside it. Writing, accounts, software or sales with a pleasant style fit well. || Birth chart :: House 10 is supported by Mars, which is Strong and looks at it. Jupiter in house 6 has −3, so rules and long forms tire her. This vote is a careful yes. || Dasha :: Mercury owns house 6 and runs until 14 January 2027. Ketu then runs alone until 12 June 2027. After that Venus, the lord of house 10, runs inside Ketu until 11 August 2028. || Transit :: Saturn and Jupiter both touch her work from 4 to 27 June 2027. || Answer :: Mercury helps applications for three more weeks. June 2027 brings all three votes together.
+@@ %steps Method :: There are two questions. The kind of work comes from Chapters 6 and 12. The time comes from the test for a first job in Chapter 26. || Kind of work :: Mercury is the first livelihood planet and is Strong in house 1. The Sun gives Mercury too. Venus, the lord of house 10, sits beside it. Writing, accounts, software or sales with a pleasant style fit well. || Birth chart :: House 10 is supported by Mars, which is Strong and looks at it. Jupiter in house 6 has −3, so rules and long forms tire her. This vote is a careful yes. || Dasha :: Mercury owns house 6 and runs until 14 January 2027. Ketu then runs alone until 12 June 2027. After that Venus, the lord of house 10, runs inside Ketu until 11 August 2028. || Transit :: Saturn and Jupiter both touch her work from 3 to 26 June 2027. || Answer :: Mercury helps applications for three more weeks. June 2027 brings all three votes together.
 @@ !example "Sana, your strength is clear writing and quick learning. Send ten careful applications before 14 January, each with one sample of your work. If the answer takes time, use the months until June for a short internship or a course with a certificate. From June 2027 your chart supports a proper start much better."
 @@
 %drill casetables chart=sana tools=live
 %sheet hard | 14, 21, 24, 25 | 45 | Case 4: an election
 Tushar is 30 and works in a state office. He says, "People ask me to stand for the local election. Will I win?"
 %drill case chart=tushar
-@@ %steps Method :: You never answer the question about winning. You can test public service with Chapter 14 and public life with Chapter 21. || Public service :: All seven signs say yes. This is as clear as the method can be. || Public life :: The Sun owns house 10, has +3 and sits in house 10 of a reliable D10. The Moon sits in birth house 10, so people feel close to him. Saturn has +4 and looks at house 10. Workers can support him. || Weak point :: Mercury has −1 and owns house 11. Papers, accounts and promises to friends need a second pair of eyes. || Time :: Rahu runs with its own Antardasha until 25 July 2028. The transits touch his work until 26 January 2027 and from 21 October to 27 November 2027. || Limit :: Service rules may stop a government employee from taking part in an election. He must ask his office or a lawyer in writing first.
+@@ %steps Method :: You never answer the question about winning. You can test public service with Chapter 14 and public life with Chapter 21. || Public service :: All seven signs say yes. This is as clear as the method can be. || Public life :: The Sun owns house 10, has +3 and sits in house 10 of a reliable D10. The Moon sits in birth house 10, so people feel close to him. Saturn has +4 and looks at house 10. Workers can support him. || Weak point :: Mercury has −1 and owns house 11. Papers, accounts and promises to friends need a second pair of eyes. || Time :: Rahu runs with its own Antardasha until 25 July 2028. The transits touch his work until 25 January 2027 and from 20 October to 26 November 2027. || Limit :: Service rules may stop a government employee from taking part in an election. He must ask his office or a lawyer in writing first.
 @@ !example "Tushar, nobody can tell you from a chart who wins an election. Your chart shows a real gift for public work, and people trust you. First ask your office in writing what the service rules allow. Then do one year of local work without any title. After that year you will know better whether you want this life."
 @@
 %drill casetables chart=tushar tools=seven
 %sheet medium | 13, 24, 25, 34 | 45 | Case 5: leaving the office
 Usha is 34. She says, "I want to resign next week and open a catering service. My savings will last two months."
 %drill case chart=usha
-@@ %steps Method :: Use the six steps of Chapter 13. The savings matter as much as the chart. || Form :: Three votes support own work and two support a job. The wish is real. || Money gate :: Venus owns houses 2 and 9 and is Weak. Two weak lords make a weak gate. She should not lose her salary now. || Skill :: The Sun is the first livelihood planet and is Strong. She can lead a team and decide quickly. Saturn has +3 and gives patience and order. || Time :: The Moon runs with Saturn until 20 December 2027. Then Mercury, the lord of houses 1 and 10, runs until 20 May 2029. Saturn and Jupiter both touch her work from 27 June to 21 October 2027 and from 29 February to 25 July 2028. || Remedy :: Among Mercury, the Moon and the Sun, Mercury has the lowest total. The habit is to check every message twice, and here also every price list.
+@@ %steps Method :: Use the six steps of Chapter 13. The savings matter as much as the chart. || Form :: Three votes support own work and two support a job. The wish is real. || Money gate :: Venus owns houses 2 and 9 and is Weak. Two weak lords make a weak gate. She should not lose her salary now. || Skill :: The Sun is the first livelihood planet and is Strong. She can lead a team and decide quickly. Saturn has +3 and gives patience and order. || Time :: The Moon runs with Saturn until 20 December 2027. Then Mercury, the lord of houses 1 and 10, runs until 20 May 2029. Saturn and Jupiter both touch her work from 26 June to 20 October 2027 and from 28 February to 24 July 2028. || Remedy :: Among Mercury, the Moon and the Sun, Mercury has the lowest total. The habit is to check every message twice, and here also every price list.
 @@ !example "Usha, you can lead your own kitchen, and your chart supports the wish. It does not show a cushion for losses, and two months of savings are not enough. Keep the salary and take one order every weekend. Write down the cost and the profit of each order. When the savings cover six months and the weekends are full, we can talk about the resignation again."
 @@
 %drill casetables chart=usha tools=six
 %sheet hard | 17, 24, 25, 26 | 45 | Case 6: the delayed promotion
 Vinay is 37. He says, "My promotion was delayed twice. Will it come in 2027?" His chart has 30 points in house 10 and 35 points in house 11.
 %drill case chart=vinay
-@@ %steps Method :: Use the promotion line of Chapter 26 with its three votes. || Birth chart :: Saturn is Strong in house 10 and owns house 11. House 11 has 35 points. The Amatyakaraka is the Sun, and it is Strong. This is a yes. Jupiter, the lord of house 10, is Weak, so recognition comes late. || Dasha :: Ketu runs with Mars until 9 March 2027 and with Rahu until 27 March 2028. Neither is a work planet. Jupiter, the lord of house 10, runs from 27 March 2028 to 3 March 2029. This is a yes only from that date. || Transit :: Saturn and Jupiter both touch his work until 26 January 2027, from 27 June to 27 November 2027 and from 29 February to 25 July 2028. || Count :: In the second half of 2027 there are two votes. From 27 March to 25 July 2028 there are three. || Limit :: The company also needs an open post and a budget. The chart knows nothing about them.
+@@ %steps Method :: Use the promotion line of Chapter 26 with its three votes. || Birth chart :: Saturn is Strong in house 10 and owns house 11. House 11 has 35 points. The Amatyakaraka is the Sun, and it is Strong. This is a yes. Jupiter, the lord of house 10, is Weak, so recognition comes late. || Dasha :: Ketu runs with Mars until 9 March 2027 and with Rahu until 27 March 2028. Neither is a work planet. Jupiter, the lord of house 10, runs from 27 March 2028 to 3 March 2029. This is a yes only from that date. || Transit :: Saturn and Jupiter both touch his work until 25 January 2027, from 26 June to 26 November 2027 and from 28 February to 24 July 2028. || Count :: In the second half of 2027 there are two votes. From 27 March to 24 July 2028 there are three. || Limit :: The company also needs an open post and a budget. The chart knows nothing about them.
 @@ !example "Vinay, your work is solid and your seniors use it, but they may not see it. Ask for a review meeting between July and November 2027, and bring three results with numbers. The support is even better from the end of March to July 2028. If nothing moves by then, prepare one application outside."
 @@
 %drill casetables chart=vinay tools=
 %sheet hard | 24, 25, 26, 33 | 45 | Case 7: the transfer
 Yamini is 43. She says, "My company offers me a transfer to another city from March 2027. My daughter is in class 9. Should I accept?"
 %drill case chart=yamini
-@@ %steps Method :: Use the transfer line of Chapter 26. The family decides with her, so the chart is only one voice. || Birth chart :: House 10 is Scorpio and its lord Mars sits in Taurus. Both are fixed signs. The lord of house 12 does not touch house 10. She likes to stay where she knows people. This vote is a no. || Dasha :: Saturn begins on 10 January 2027. It owns houses 1 and 12 and sits in house 9. This vote is a yes for a change of place. || Transit :: Saturn in Pisces looks at house 4 until 4 June 2027. This vote is a yes. || Count :: Two votes support the transfer in these months. The missing vote says that she will need time to feel at home. || Strength :: Saturn has +3, so she carries new duties calmly. || Limit :: School, rent and care for elders are real facts, and they weigh more than the chart.
+@@ %steps Method :: Use the transfer line of Chapter 26. The family decides with her, so the chart is only one voice. || Birth chart :: House 10 is Scorpio and its lord Mars sits in Taurus. Both are fixed signs. The lord of house 12 does not touch house 10. She likes to stay where she knows people. This vote is a no. || Dasha :: Saturn begins on 10 January 2027. It owns houses 1 and 12 and sits in house 9. This vote is a yes for a change of place. || Transit :: Saturn in Pisces looks at house 4 until 3 June 2027. This vote is a yes. || Count :: Two votes support the transfer in these months. The missing vote says that she will need time to feel at home. || Strength :: Saturn has +3, so she carries new duties calmly. || Limit :: School, rent and care for elders are real facts, and they weigh more than the chart.
 @@ !example "Yamini, the months from January to June 2027 support a change of place, and you can carry the new duties. You also need familiar people around you. Ask the company three things in writing: how long the post lasts, whether you can return, and whether the move can wait until the school year ends. Then decide together with your daughter."
 @@
 %drill casetables chart=yamini tools=
 %sheet medium | 6, 12, 13, 25, 33 | 45 | Case 8: a closed department
 Zubin is 51. He says, "My department was closed after twenty four years. I sent sixty applications. Is my working life over?"
 %drill case chart=zubin
-@@ %steps First words :: Begin with respect. The post was closed, and his skill was not. Ask how he sleeps and who supports him. || Method :: Use the livelihood planet, the six steps and the window. || Skill :: Mars is the first livelihood planet and is Strong in house 4 beside Jupiter, which has +2. He knows machines, safety, buildings or vehicles, and he can teach it. The Sun has +3, so he can lead. || Form :: Three votes support own work and two support a job. The gate is open, because no lord of houses 2, 5, 9 and 11 is Weak. Contract work joins the two. || Time :: Saturn runs with Mars until 23 October 2027, and Mars is a work planet. Saturn and Jupiter both touch his work from 27 November 2027 to 24 February 2028. || Limit :: Do not name a month for the new post. If he speaks of being useless, give him 14416 before you go on.
+@@ %steps First words :: Begin with respect. The post was closed, and his skill was not. Ask how he sleeps and who supports him. || Method :: Use the livelihood planet, the six steps and the window. || Skill :: Mars is the first livelihood planet and is Strong in house 4 beside Jupiter, which has +2. He knows machines, safety, buildings or vehicles, and he can teach it. The Sun has +3, so he can lead. || Form :: Three votes support own work and two support a job. The gate is open, because no lord of houses 2, 5, 9 and 11 is Weak. Contract work joins the two. || Time :: Saturn runs with Mars until 23 October 2027, and Mars is a work planet. Saturn and Jupiter both touch his work from 26 November 2027 to 23 February 2028. || Limit :: Do not name a month for the new post. If he speaks of being useless, give him 14416 before you go on.
 @@ !example "Zubin, twenty four years of skill did not close with that department. Your chart shows technical knowledge and the gift to train others. This week call ten people who worked with you, and offer a safety check or two days of training. The present period supports this kind of work until October 2027, and the next good stretch begins at the end of November 2027."
 @@
 %drill casetables chart=zubin tools=live,six
 %sheet hard | 6, 13, 26, 34 | 45 | Case 9: work after retirement
 Simran is 61. She says, "I ran a school office for thirty years. I want to teach young office workers. Will anybody pay me, and should I put my savings in it?"
 %drill case chart=simran
-@@ %steps Method :: Use the second career lines of Chapter 26, the livelihood planet, the money gate and one remedy. || Skill :: Jupiter is the first livelihood planet, so teaching and advice are the right line. It is Weak, so income starts small. Saturn owns house 10, sits in house 11 and is Strong. Thirty years of order and old contacts are her capital. || Form :: Four votes support own work. The gate is weak, because Venus and Jupiter are Weak. She should not invest her savings. || Time :: Saturn runs with Jupiter until 16 July 2027. Then Mercury begins and runs alone until 12 December 2029. Mercury has −4 and sits in house 12, so written work and online tools need a helper. Saturn and Jupiter both touch her work from 4 June to 21 October 2027. || Remedy :: Until 16 July 2027 Jupiter has the lowest total of the three planets, so she reads ten pages about teaching every day. After that date Mercury is the lowest, so she checks every message twice.
+@@ %steps Method :: Use the second career lines of Chapter 26, the livelihood planet, the money gate and one remedy. || Skill :: Jupiter is the first livelihood planet, so teaching and advice are the right line. It is Weak, so income starts small. Saturn owns house 10, sits in house 11 and is Strong. Thirty years of order and old contacts are her capital. || Form :: Four votes support own work. The gate is weak, because Venus and Jupiter are Weak. She should not invest her savings. || Time :: Saturn runs with Jupiter until 16 July 2027. Then Mercury begins and runs alone until 12 December 2029. Mercury has −4 and sits in house 12, so written work and online tools need a helper. Saturn and Jupiter both touch her work from 3 June to 20 October 2027. || Remedy :: Until 16 July 2027 Jupiter has the lowest total of the three planets, so she reads ten pages about teaching every day. After that date Mercury is the lowest, so she checks every message twice.
 @@ !example "Simran, teaching suits you, and your old contacts are your best start. Do not put your savings in it. Offer one free hour to a school that knows you, and then a paid course for five people in June 2027. Ask a younger relative to help you with messages and online payments. Let the fees of the first group pay for the second one."
 @@
 %drill casetables chart=simran tools=live,six
 %answers
-@ch 13 | Four question charts | The birth time is missing here. You use the moment of the question, as in Chapter 29.
+@ch 17 | Four question charts | The birth time is missing here. You use the moment of the question, as in Chapter 29.
 %sheets
 %sheet easy | 29 | 20 | The hospital post
 A nurse asks in Delhi on 20 May 2027 at 10:30 in the morning: "Will this hospital give me the post?"
@@ -375,7 +494,7 @@ A teacher asks in Delhi on 9 June 2027 at 9:20 in the morning: "Will this school
 @@ !example "This school may keep the matter open for long. Your chart of this moment looks better for another employer. Keep teaching here, and send your papers to three other schools before the new term."
 %answers
 @level 5 | With the client | A correct chart can still hurt when the words are careless. Here you practise the words. | change a harsh sentence into a kind and honest one; refuse an unsafe request; send a serious case to the right help
-@ch 14 | Words, limits and help | These sheets use Chapters 27 and 32 to 34. Speak your answers aloud before you write them.
+@ch 18 | Words, limits and help | These sheets use Chapters 27 and 32 to 34. Speak your answers aloud before you write them.
 %sheets
 %sheet easy | 27 | 10 | Which help comes first?
 Write the place or the number that you give to each person. Close the chart first when a person is in danger.
@@ -550,7 +669,7 @@ The client is upset. Write only your first two sentences. Do not name a planet.
 Rahu and Ketu have no total on the score card. When one of them rules the Mahadasha, compare the other two planets.
 %drill remedy k=aditi,faisal,gauri,hari,ira,maya,sana,vinay
 %sheet hard | 12, 25, 33 | 30 | Two client notes
-Write the one page note of Chapter 33 for Sana (sheet on {s99}) and for Zubin (sheet on {s104}). Use words that a person without any astrology understands.
+Write the one page note of Chapter 33 for Sana (sheet on {s143}) and for Zubin (sheet on {s148}). Use words that a person without any astrology understands.
 | Part{22} | Sana | Zubin |
 | Your strength<br> <br>  | | |
 | Your form of work<br> <br>  | | |
@@ -563,12 +682,12 @@ Write the one page note of Chapter 33 for Sana (sheet on {s99}) and for Zubin (s
 @@ | Your strength | You write clearly and learn quickly. | You know technical work, and you can train others. |
 @@ | Your form of work | Begin with a job in a small team. | Take contract work, and accept a job if the right one comes. |
 @@ | Your three lines | Your lines are content writing, accounts support, and sales with a pleasant style. | Your lines are safety checks, technical training, and care of buildings or vehicles. |
-@@ | Your time | Apply until 14 January 2027, and make a fresh start from June 2027. | The time until 23 October 2027 supports technical work, and 27 November 2027 to 24 February 2028 is the next good stretch. |
+@@ | Your time | Apply until 14 January 2027, and make a fresh start from June 2027. | The time until 23 October 2027 supports technical work, and 26 November 2027 to 23 February 2028 is the next good stretch. |
 @@ | This week | Make one sample of your work and send ten applications. | Call ten people who worked with you. |
 @@ | This month | Ask two people in the field to read your sample. | Offer one paid safety check or one training day. |
 %answers
 @level 6 | Tests and forms | Three timed tests show you which chapters are firm. The forms at the end are blank, so you can copy them for real clients. | answer sixty new questions against the clock; find the chapters that need another reading; use one clean form for every step
-@ch 15 | Three timed tests | Each test has twenty questions. Keep the course closed and use only paper and a pencil.
+@ch 19 | Three timed tests | Each test has twenty questions. Keep the course closed and use only paper and a pencil.
 %sheets
 ## What your result says
 | Correct answers | What to do next |
@@ -708,7 +827,7 @@ Write the one page note of Chapter 33 for Sana (sheet on {s99}) and for Zubin (s
 @@ | 19 | The lord of the period gets it, because it is the weakest of the three. | 34 |
 @@ | 20 | Say that no stone brings a promotion. Offer one free practice and one work habit for forty days. | 34 |
 %answers
-@ch 16 | Forms to copy | These forms are blank. Copy them for your practice and for your clients, and keep client papers in a safe place.
+@ch 20 | Forms to copy | These forms are blank. Copy them for your practice and for your clients, and keep client papers in a safe place.
 %sheets
 %sheet form |  |  | Birth chart and score card
 Name: .............................. Birth date, time and place: ................................................................
@@ -842,6 +961,21 @@ Client: .............................. Date: .................... Quality of the
 | Step for this month<br> <br>  |  |
 | Help number, if needed<br> <br>  |  |
 
+%sheet form |  |  | Condition page
+Name: .............................. Date: .................... Question: ....................................
+| The chart has this{34} | It means | Points{12} | Correction{14} |
+| <br> <br>  | | | |
+| <br> <br>  | | | |
+| <br> <br>  | | | |
+| <br> <br>  | | | |
+| <br> <br>  | | | |
+| <br> <br>  | | | |
+| <br> <br>  | | | |
+| <br> <br>  | | | |
+| <br> <br>  | | | |
+**Support:** __________ **Pressure:** __________ **Which side is bigger:** ____________________
+**My two sentences for the client:**
+%blank 2
 %sheet form |  |  | Note for the client
 For: .............................. From: .............................. Date: ....................
 | Part{26} | In simple words |

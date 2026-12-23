@@ -80,6 +80,40 @@ Kuch rows mein agla sign paas wala nahi hota. In jagahon ko jumps kehte hain. Ye
 | Special dasha ki condition poori hoti hai | Vimshottari | Wahi special dasha use hoti hai. |
 | Koi khaas saal | Vimshottari | {c36} ka ek saal ka chart use hota hai. |
 !remember Zyada systems se date pakki nahi ho jaati. Lagbhag 10,000 dated events ke ek test mein koi bhi timing method chance se saaf behtar nahi nikla. Timing taiyaari karne aur chunne ke liye use kijiye. Isse kisi ko mat daraiye aur koi promise mat kijiye.
+// conditions start
+===
+## Agar yeh dikhe, to iska matlab yeh hai
+Har line mein ek condition aur uska matlab hai. Points batate hain ki uska asar kitna bada hai. Uske baad special combinations ki list aur ek case ki weighing hai.
+%list l2-32-a | Is kundli ke liye kaun si dasha
+!if {L10@10} :: Chaturashiti-sama is kundli ko fit hoti hai. ~n Ise kaam ke liye Vimshottari ke saath use kijiye. ^ Brihat Parashara Hora Shastra 46.35-36 =~1
+!if {L1@1,7} :: Dwisaptati-sama is kundli ko fit hoti hai. ~n Yeh eight lords mein har ek ko nine saal deti hai. ^ Brihat Parashara Hora Shastra 46.37-39 =~1
+!if {Sun@1} :: Shashtihayani is kundli ko fit hoti hai. ~n Yeh 60 saal chalti hai. ^ Brihat Parashara Hora Shastra 46.40-41 =~1
+!if Lagna vargottama hai. :: Shatabdika is kundli ko fit hoti hai. ~n Yeh 100 saal chalti hai. ^ Brihat Parashara Hora Shastra 46.32-34 =~1
+!if Lagna ki degree Shukra ke navamsha mein hai. :: Dwadashottari is kundli ko fit hoti hai. ~n Yeh 112 saal chalti hai. ^ Brihat Parashara Hora Shastra 46.27-28 =~1
+!if Koi condition fit nahi hoti. :: Vimshottari ke saath rahiye. ~n Yeh har kundli mein kaam karti hai. ^ Brihat Parashara Hora Shastra 46.2-5 =~1
+%list l2-32-b | Kalachakra dasha mein signs
+!if Period ke sign mein benefic ya uska apna lord hai. :: Is sign ke topics achhe chalte hain. ~n Ginye ki yeh sign kaun sa house hai. ^ Brihat Parashara Hora Shastra 51.7-12 =+2
+!if Period ke sign mein malefics hain. :: Period aaram aur simple plans maangta hai. ~n Apne sign ka malefic kam maangta hai. ^ Brihat Parashara Hora Shastra 51.7-12 =-2
+!if Do signs ke beech jump aata hai. :: Life apni direction jaldi badalti hai. ~n Usse pehle papers, ghar aur savings ready kijiye. ^ Modern practice =-1
+%list l2-32-c | Special combinations
+!combo Vimshottari aur conditional dasha ek hi planet ka naam leti hain. :: Yeh planet period ko lead karta hai. ~n Uske houses ko sabse zyada weight dijiye. ^ Modern practice =+4
+!combo Three systems aise three planets ka naam lete hain jo ek hi house ke lord hain ya usme baithe hain. :: House ka topic ab aata hai. ~n Planet par agree karne se zyada important house par agree karna hai. ^ Modern practice =+5
+### Ek case: step by step weighing
+Ek kundli mein is table ki lines milti hain. Support jodiye, pressure jodiye aur dono totals ko compare kijiye.
+%reading list=l2-32-a,l2-32-b,l2-32-c rows=1,8,10
+**Aap yeh kahiye:** Yeh planet period ko lead karta hai, aur do systems iska naam lete hain. Plans simple rakhiye.
+!together Support bahut zyada hai, aur pressure kam hai. :: Special dasha chart par fit hoti hai aur planet ko support karti hai. Woh Vimshottari ko confirm karti hai. ^ Modern practice
+!together Pressure bahut zyada hai, aur support kam hai. :: Special dasha pressure dikhati hai. In saalon mein plans simple rakhiye. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain. :: Special dasha kuch saaf nahi kehti. Vimshottari par rahiye. ^ Modern practice
+!together Conditional dasha Vimshottari se agree nahi karti. :: Vimshottari ki jagah pehli hai. Conditional dasha sirf second witness hai. ^ Brihat Parashara Hora Shastra 46.2-5
+!together Do conditional dashas ek hi kundli ko fit hoti hain. :: Woh lijiye jo do known past events ko samjhati hai. Calculate karne se pehle dates likh lijiye. ^ Modern practice
+!mistake Aap conditional dasha uski condition dekhe bina calculate karte hain. :: Pehle condition test kijiye. Poori na ho to system ko chhod dijiye.
+!mistake Kalachakra jump karta hai aur aap client ko girne ki warning dete hain. :: Kahiye ki nayi direction shuru hoti hai, aur un months mein jaldi mein step na lene ko kahiye.
+!mistake Aap maante hain ki zyada systems se date sure ho jaati hai. :: Aisa nahi hota. Timing taiyaari ke liye use kijiye, promise ke liye nahi.
+!point Sabke liye pehla system Vimshottari hai.
+!point In conditions mein hora ka matlab D2 chart ka aadha sign hai.
+!point Kalachakra dasha signs se chalti hai, isliye sign ka lord aur usme baithe planets padhiye.
+// conditions end
 ## Practice
 Chandra Aries ke 5 degrees par hai. Group, pada, row aur pehla Kalachakra period nikaaliye.
 **Answer.** Aries ke 5 degrees Ashwini ka pada 2 hai, kyunki har pada 3°20' ka hai. Ashwini group A mein hai. Doosri row 10, 11, 12, 8, 7, 6, 4, 5, 3 hai, total 85 saal. Pada 2 3°20' se shuru hota hai. Chandra 1°40' paar kar chuka hai, yaani aadha. 85 ka aadha 42.5 saal hai. Capricorn 4, Aquarius 4, Pisces 10, Scorpio 7 aur Libra 16 milkar 41 saal hain. Isliye Virgo ke 1.5 saal guzar chuke hain. Virgo ke 9 saal hain, aur birth par 7.5 saal bache hain.

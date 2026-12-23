@@ -1,0 +1,52 @@
+@level 6 | Tests and forms | Three tests show you what is ready. | finish a test without help; find your weak chapter; use clean forms with a client
+@ch 14 | Three tests | Take one test in one sitting. Use the tables of the quick notes, and keep the course closed.
+| Marks | What you do next |
+| 43 to 50 | You are ready for real sessions with a careful second look. |
+| 33 to 42 | Repeat the sheets of the part in which you lost marks. |
+| below 33 | Take one more week for Set 1, Set 7 and Set 8, and repeat the test. |
+The three tests have the same parts, but every question is different.
+%sheets
+%sheet hard | 1 to 38 | 90 | Test 1
+%marks Date || Marks out of 50
+**Part A. Four parts from two positions.** Each line gives four marks.
+%drill five n=3 seed=101
+**Part B. The day by eight.** Each line gives four marks.
+%drill rahu days=h2,h7
+===
+**Part C. The person.** Each line gives two marks.
+%drill tara n=5 seed=102
+**Part D. Pairs.** Each line gives two marks.
+%drill pairs n=5 seed=103
+===
+**Part E. Meaning.** Each line gives two marks.
+%drill condmean list=weekwork,karanawork,taralist n=5 seed=104
+%sheet hard | 1 to 38 | 90 | Test 2
+%marks Date || Marks out of 50
+**Part A. Four parts from two positions.** Each line gives four marks.
+%drill five n=3 seed=201
+**Part B. The day by eight.** Each line gives four marks.
+%drill rahu days=h5,h11
+===
+**Part C. The person.** Each line gives two marks.
+%drill tara n=5 seed=202
+**Part D. Pairs.** Each line gives two marks.
+%drill pairs n=5 seed=203
+===
+**Part E. Meaning.** Each line gives two marks.
+%drill condmean list=starwork,yogawork,lagnahouse n=5 seed=204
+%sheet hard | 1 to 38 | 90 | Test 3
+%marks Date || Marks out of 50
+**Part A. Four parts from two positions.** Each line gives four marks.
+%drill five n=3 seed=301
+**Part B. The day by eight.** Each line gives four marks.
+%drill rahu days=h9,h10
+===
+**Part C. The person.** Each line gives two marks.
+%drill tara n=5 seed=302
+**Part D. Pairs.** Each line gives two marks.
+%drill pairs n=5 seed=303
+===
+**Part E. Meaning.** Each line gives two marks.
+%drill condmean list=homelist,coverlist,moonmore n=5 seed=304
+====
+%answers

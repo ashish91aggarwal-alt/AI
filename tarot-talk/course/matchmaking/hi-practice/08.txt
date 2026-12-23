@@ -35,3 +35,15 @@
 %drill fill t=c19_facts
 %drill fill t=c19_points wide=22,14
 %drill zeros id=c19
+%sheet medium | 5 se 12 | 20 | Kaun si conditions present hain? Aman aur Aditi ke stars
+%drill moons id=c1
+%drill pairfind id=c1 list=varna-vashya,tara,yoni,maitri,gana,bhakoot,nadi n=10 seed=212
+%sheet medium | 5 se 14 | 20 | Kaun si conditions present hain? Kunal aur Kriti ke stars
+%drill moons id=c11
+%drill pairfind id=c11 list=maitri,gana,bhakoot,nadi,ten,rajju-vedha n=10 seed=213
+%sheet hard | 8 se 14 | 30 | Daksh aur Deepika ke stars ka weighing
+%drill moons id=c4
+%drill pairweigh id=c4 list=maitri,maitri-special,gana,gana-special,bhakoot,bhakoot-special,nadi,nadi-special,rajju-vedha,rajju-special
+%sheet hard | 8 se 14 | 30 | Tushar aur Trisha ke stars ka weighing
+%drill moons id=c19
+%drill pairweigh id=c19 list=maitri,maitri-special,gana,gana-special,bhakoot,bhakoot-special,nadi,nadi-special,rajju-vedha,rajju-special

@@ -1,0 +1,12 @@
+@ch 7 | Chandra | Chandra ke contacts, haalat aur combinations.
+%sheets
+%sheet easy | 10 | 15 | Chandra: uski direction ke aur aage ke planets
+%drill condmean list=moon-group,moon-next n=9 seed=1037 high=62
+%sheet easy | 10 | 15 | Chandra: saamne ki side, sign aur haalat
+%drill condmean list=moon-side,moon-state n=9 seed=1038 high=62
+%sheet medium | 10 | 15 | Chandra: exchanges aur special combinations
+%drill condmean list=moon-combo n=6 seed=1039 high=84
+%sheet medium | 10 | 15 | Dinkar ke chart mein Chandra dhoondhiye
+%drill condfind chart=dinkar list=moon-group,moon-next,moon-side,moon-state,moon-combo n=9 seed=1040
+%sheet hard | 10 | 20 | Lopa ke chart mein Chandra ki weighing kijiye
+%drill condweigh chart=lopa list=moon-group,moon-next,moon-side,moon-state,moon-combo rows=7

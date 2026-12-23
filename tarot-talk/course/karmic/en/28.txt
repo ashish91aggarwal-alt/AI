@@ -1,0 +1,78 @@
+@ch 28 | The first nine stars: learning to begin | From Ashwini to Ashlesha the path is about starting, growing and finding a home.
+@can name the deity and the lesson of the first nine nakshatras; read the Moon in them; use the same lesson for other points of the chart
+You know the 27 nakshatras from the basic course. The old books give each one a deity and describe a person whose Moon stands there. Teachers of karmic astrology add one more idea. They read the 27 stars as a path with 27 lessons, from the first quick step in Ashwini to the safe arrival in Revati.
+!caution The idea of a path is modern. A person with the Moon in Revati is not "older" or "wiser" than a person with the Moon in Ashwini. Each star is a subject, and every subject is worth learning.
+## Which point stands in the star?
+| The point in the star | What the lesson speaks about |
+| The Moon | It speaks about the heart and about habits. |
+| The rising sign | It speaks about the way the person enters life. |
+| The Atmakaraka | It speaks about the main lesson of the life. |
+| Rahu | It speaks about a lesson that is new and exciting. |
+| Ketu | It speaks about a lesson that is already known. |
+| Saturn | It speaks about a lesson that comes slowly, through duty. |
+===
+## The deity, the lesson and the habit
+| Star | Deity | The lesson | What helps |
+| Ashwini | The Ashwini twins, healers of the gods | The person learns to begin quickly and to heal. | They finish one small thing before starting the next. |
+| Bharani | Yama, lord of order | The person learns to carry something until it is ready to be born. | They decide each month what must end. |
+| Krittika | Agni, the fire | The person learns to separate truth from comfort without burning others. | They say hard things in a soft voice. |
+| Rohini | Brahma, the maker | The person learns to grow things and to share them. | They give away one good thing each month. |
+| Mrigashira | Soma, the Moon god | The person learns to search and also to arrive. | They choose one question and stay with it for a season. |
+| Ardra | Rudra, the storm | The person learns that a storm clears the air. | They wait until the storm has passed and then decide. |
+| Punarvasu | Aditi, mother of gods | The person learns to begin again after a loss. | They return to one place that gives them peace. |
+| Pushya | Brihaspati, teacher of gods | The person learns to feed others with food, care or knowledge. | They let someone else care for them once a week. |
+| Ashlesha | The Nagas, the serpents | The person learns to use a deep insight without holding others. | They say openly what they have noticed. |
+^ The deities follow Brihat Samhita 98. The lessons and habits are modern practice.
+===
+## Condition list: the Moon in these stars
+%list stars-1-9
+!if {Moon@Ashwini} :: The person is clever, liked by all and pleasant to look at. ^ Brihat Jataka 16.1 =+1
+!if {Moon@Bharani} :: The person is truthful and completes what they begin. ^ Brihat Jataka 16.1 =+1
+!if {Moon@Krittika} :: The person has a bright presence and becomes known. ^ Brihat Jataka 16.2 =+1
+!if {Moon@Rohini} :: The person is truthful, clean, sweet in speech and steady. ^ Brihat Jataka 16.2 =+1
+!if {Moon@Mrigashira} :: The person is quick, speaks well, works hard and enjoys life. ^ Brihat Jataka 16.3 =+1
+!if {Moon@Ardra} :: The person is adventurous and skilled in trade. ^ Hora Ratnam 2.493 =+1
+!if {Moon@Punarvasu} :: The person is self-controlled, friendly and content with little. ^ Brihat Jataka 16.4 =+1
+!if {Moon@Pushya} :: The person is calm, learned and liked by all and does good. ^ Brihat Jataka 16.5 =+1
+!if {Moon@Ashlesha} :: The person sees what others hide and can guide them through it. ^ Modern practice =+1
+## Condition list: when the Moon is weak there
+%list stars-1-9-weak
+!if {Moon@Ashwini & Moon=weak} :: The person starts often and leaves before the end. ~~ {Jupiter>Moon} ^ Modern practice =-2
+!if {Moon@Bharani & Moon=weak} :: The person carries too much and speaks too late. ~~ {Jupiter>Moon} ^ Modern practice =-2
+!if {Moon@Krittika & Moon=weak} :: The person criticises first and feels sorry later. ~~ {Jupiter>Moon} ^ Modern practice =-2
+!if {Moon@Rohini & Moon=weak} :: The person holds on to people and things. ~~ {Jupiter>Moon} ^ Modern practice =-2
+!if {Moon@Mrigashira & Moon=weak} :: The person is restless and doubts what they have found. ~~ {Jupiter>Moon} ^ Modern practice =-2
+!if {Moon@Ardra & Moon=weak} :: The person says things in anger that cannot be taken back. ~~ {Jupiter>Moon} ^ Modern practice =-2
+!if {Moon@Punarvasu & Moon=weak} :: The person waits for the old time to come back. ~~ {Jupiter>Moon} ^ Modern practice =-2
+!if {Moon@Pushya & Moon=weak} :: The person cares for everyone and becomes bitter in silence. ~~ {Jupiter>Moon} ^ Modern practice =-2
+!if {Moon@Ashlesha & Moon=weak} :: The person keeps secrets and trusts nobody. ~~ {Jupiter>Moon} ^ Modern practice =-2
+===
+## Special combinations
+%list star-combinations-1
+!combo {Moon@Ashwini & Moon+Ketu} :: The gift of healing is old and natural, and the person must learn to stay. ^ Modern practice =~3
+!combo {Moon@Rohini & Venus=strong} :: Beauty and growth come easily, and the person shares them. ^ Brihat Jataka 16.2, extended =+4
+!combo {Moon@Pushya & Jupiter=strong} :: The person is a born teacher and feeds many. ^ Brihat Jataka 16.5, extended =+4
+!combo {Moon@Ardra & Moon+Rahu} :: Storms of feeling are strong, so big decisions wait for three nights. ^ Modern practice =-4
+!combo {Moon@Punarvasu & Jupiter>Moon} :: The person always finds the way back, and shows it to others. ^ Modern practice =+4
+!combo {Moon@Ashlesha & Mercury=strong} :: Deep insight and clear words make a good counsellor. ^ Modern practice =+4
+## Worked example: Mitali
+Mitali's Moon stands in Ashwini, in house 12, and it is weak on the score card.
+%reading chart=mitali list=stars-1-9,stars-1-9-weak,star-combinations-1
+%steps The lesson :: Ashwini teaches her to begin quickly and to heal. || The weak side :: She starts often and leaves before the end. || The house :: House 12 makes this quiet. She helps people in private. || The habit :: She finishes one small thing before starting the next.
+!example "You are the first who comes when someone is hurt. People remember that. Your own projects need the same love in the last ten metres."
+!together {Moon@Ashwini,Magha,Mula & Moon=weak} :: The person starts strongly and loses heart soon. A small finish each day helps. ^ Modern practice
+!together {Moon@Bharani & Saturn>Moon} :: The person carries a lot and finds it hard to put it down. They need a clear end for every duty. ^ Modern practice
+!together {Moon@Rohini & Moon+Saturn} :: The person wants beauty and allows themselves little. One small joy each day is a good practice. ^ Modern practice
+!together The star gives a gift and the Moon is strong :: Say the gift as a daily skill, and ask where the person uses it. ^ Modern practice
+!together The star gives a gift and the Moon is weak :: Say the lesson together with its habit, because the weak side is active first. ^ Modern practice
+!together The star of the Moon and the star of the Atmakaraka teach different things :: The Moon shows the habit of the heart, and the Atmakaraka shows the main lesson. Both are true. ^ Modern practice
+!mistake You say that one star is higher or older than another. :: The path of the stars is a teaching picture. Every star is one subject.
+!mistake You read the star of the Moon as the whole character. :: The star gives the habit, the house gives the place, and the strength shows the easy or the blocked side.
+!mistake You frighten a client because of Bharani, Ardra or Ashlesha. :: Name the gift: Bharani carries, Ardra clears, and Ashlesha has insight.
+!point The first nine stars teach how to begin.
+!point A strong Moon shows the gift of the star, and a weak Moon shows the blocked side.
+!point Rahu makes the lesson of a star new, and Ketu makes it familiar.
+?? Which deity belongs to Pushya? :: Brihaspati, the teacher of the gods, belongs to Pushya.
+?? Rahu stands in Bharani. How do you use the lesson? :: Carrying something until it is ready is a new and exciting lesson for this person.
+?? Is a person with the Moon in Ashwini a beginner in spiritual life? :: No. The path is a teaching picture, and no star is higher than another.
+?? The Moon is in Punarvasu and weak. What do you advise? :: You advise the person to stop waiting for the old time and to begin again in one small thing.

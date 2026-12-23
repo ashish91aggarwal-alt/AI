@@ -57,6 +57,41 @@ Lagna lagbhag do ghante mein 30 degrees chalta hai. Yaani lagbhag chaar minute m
 | D40, D45 aur D60 | 2 se 3 minutes | Jab time minute tak likha ho aur life events match karein. |
 **Planets Lagna se zyada safe hain.** Chandra ko D9 ka ek part paar karne mein lagbhag six ghante lagte hain. Baaki planets ko din lagte hain. Isliye D9 ka Lagna pakka na ho, tab bhi aap planet ka D9 sign padh sakte hain.
 !tip Pehle kinare check kijiye. Lagna ki degree part ke border ke paas ho, to do minute pehle aur do minute baad ke time ka chart banaiye. Agar divisional chart ka Lagna badal jaata hai, to uske houses mat padhiye.
+// conditions start
+===
+## Agar yeh dikhe, to iska matlab yeh hai
+Har line mein ek condition aur uska matlab hai. Points batate hain ki uska asar kitna bada hai. Uske baad special combinations ki list aur ek case ki weighing hai.
+%list l2-10-a | Planet ka naya sign kya batata hai
+!if Planet ka sign D1 aur divisional chart mein ek hi hai. :: Us chart ke subject mein woh apni baat nibhata hai. ~n D1 mein uska house dekhiye. Achha house steady growth deta hai. ^ Saral Jyotish, V. P. Goel, Part II, p.195; Hora Ratnam 1.64c =+2
+!if Planet divisional chart mein apne, exalted ya friend ke sign mein hai. :: Us chart ka subject is planet se achha chalta hai. ~n D1 poora result deta hai, aur baaki charts aadha. D10, D16 aur D60 ek chauthai dete hain. ^ Phaladeepika 3.3, 3.7 =+2
+!if Planet divisional chart mein debilitated hai. :: Us subject mein woh kam deta hai. ~n Uska naya sign D1 wale sign se angle ya trikona ho to result behtar hota hai. ^ Saral Jyotish, V. P. Goel, Part II, p.8 =-2
+!if Planet divisional chart mein Surya ke saath hai. :: Is subject mein woh chhupa rehta hai, chahe D1 mein free ho. ~n Ulta bhi sach hai. Combust planet divisional chart mein free ho sakta hai. ^ Saral Jyotish, V. P. Goel, Part I, p.40 =-1
+!if Divisional chart ke Lagna ka lord benefic hai, ya benefic use dekhta hai. :: Insaan ko yeh subject aasaani se milta hai. ~n Malefic lord effort maangta hai. ^ Hora Ratnam 2.680-681 =+1
+!if D9 mein Lagna ka lord strong hai. :: Insaan khush rehta hai. ~n D3 mein Lagna ke part ka strong lord rank deta hai. ^ Phaladeepika 3.11 =+2
+%list l2-10-b | D2 aur D12 mein Lagna ka part
+!if Sign ka Chandra wala half rise ho raha hai. :: Insaan peaceful aur steady hai, aur friends ke saath achha hai. ~n Surya wala half benefic ki nazar ke saath insaan ko apni zameen se jodta hai. ^ Hora Ratnam 2.670, 2.671-672a =+1
+!if Rise hone wale half ka lord angle mein hai aur benefic se juda hai. :: Paisa saaf aur pleasant tareeke se badhta hai. ~n Malefic ke saath paisa heavy kaam se aata hai. ^ Hora Ratnam 2.671-672b =+2
+!if D12 mein Lagna ka part Chandra ka hai. :: Insaan family ki help karta hai, achha seekhta hai aur artistic taste rakhta hai. ~n Yahan Budh achha student banata hai. Yahan Shukra achha speaker banata hai. ^ Hora Ratnam 2.701, 2.703, 2.705 =+1
+!if Malefics odd signs ke Surya wale half mein hain. :: Insaan famous aur strong hai, aur bade projects ke liye ready hai. ~n Even signs ke Chandra wale half mein benefics insaan ko soft aur lucky banate hain. ^ Brihat Jataka 21.4 =+1
+%list l2-10-c | Special combinations
+!combo Planet D1, D3 aur D9 mein Lagna ke saath hai ya use dekhta hai. :: Yeh life ke sabse important planets mein se ek hai. ~n Woh sabse pehle apne topics deta hai. ^ Saral Jyotish, V. P. Goel, Part V, p.112 =+4
+!combo Planet sign ke fifth navamsha mein hai, yaani 13° 20′ se 16° 40′ tak. :: Uski dasha achhi hai. ~n Wahan kai planets hon to poori kundli upar uthti hai. ^ Saral Jyotish, V. P. Goel, Part V, p.176 =+3
+### Ek case: step by step weighing
+Ek kundli mein is table ki lines milti hain. Support jodiye, pressure jodiye aur dono totals ko compare kijiye.
+%reading list=l2-10-a,l2-10-b,l2-10-c rows=2,4,11
+**Aap yeh kahiye:** Yeh planet aapki life ka main helper hai. Ek subject mein iski help chhupi rehti hai.
+!together Support bahut zyada hai, aur pressure kam hai. :: Planet kai charts mein achhe signs repeat karta hai. Woh life ka main helper hai. ^ Modern practice
+!together Pressure bahut zyada hai, aur support kam hai. :: Planet mushkil signs repeat karta hai. Uske topic ko ek se zyada subjects mein care chahiye. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain. :: Planet kuch subjects mein help karta hai aur kuch mein nahi. Bolne se pehle subject ka naam lijiye. ^ Modern practice
+!together Planet D1 mein achha hai, aur ek divisional chart mein weak hai. :: Insaan general mein capable hai, lekin is ek subject ko care chahiye. D1 ka weight kisi bhi doosre chart se double hai. ^ Phaladeepika 3.3
+!together Birth time exact nahi hai, aur chart ka Lagna edge ke paas hai. :: Us chart ke houses sure nahi hain. Sirf planets ke signs use kijiye, kyunki woh dheere chalte hain. ^ Vedic Astrology lessons of P. V. R. Narasimha Rao, Volume II p.14
+!mistake Aap ginti agle sign se shuru karte hain. :: Pehle sign ko one giniye.
+!mistake Aap odd aur even signs ke liye ek hi pehla sign use karte hain. :: Table mein dekhiye ki ginti kahan se shuru hoti hai. Kai charts mein do ya three alag starts hain.
+!mistake Lagna ka degree border par hai, phir bhi aap chart ke houses padhte hain. :: Do minutes pehle aur do minutes baad ka chart banaiye. Lagna badle to sirf planets padhiye.
+!point Degree ko ek part ke size se divide kijiye aur agla poora number lijiye.
+!point Divisional chart mein planets uske Lagna se zyada safe hain.
+!point Chart jitna fine hai, birth time utna exact chahiye.
+// conditions end
 ## Practice: Meera ke Lagna ki degree
 Meera ka Lagna Leo ke 7° 11′ par hai. Unke D9, D10 aur D12 ka Lagna nikaaliye.
 %data vone_meera_Lagna

@@ -45,10 +45,10 @@ def votes(sc,ch,h,kar="Jupiter"):
     moon=P["Moon"]["sign"]; j=(SIGNS.index(SKY["Jupiter"])-moon)%12+1; st=(SIGNS.index(SKY["Saturn"])-moon)%12+1; tr=j in(2,5,7,9,11) or st in(3,6,11); dl=bool(link(md) or link(ad))
     v1=[house,l,k].count("yes")>=2; v3=dl and tr
     return dict(h=h,lord=lo,kar=kar,helps=helps,hurts=hurts,house=house,ex=ex,lordok=l,karok=k,v1=v1,d9=d9,g9=g9,v2=v2,md=md,ad=ad,mdl=link(md),adl=link(ad),j=j,st=st,tr=tr,v3=v3,n=v1+v2+v3)
-def ingress(y0,y1):
+def ingress(y0,y1):                    # the date in India: the sky at the end of each day (18:30 universal time is midnight in India)
     out=[];d=datetime(y0,1,1);last={}
     while d<datetime(y1,1,1):
-        lo=_planet_longitudes(swe.julday(d.year,d.month,d.day,0.0),swe.SIDM_LAHIRI,False)
+        lo=_planet_longitudes(swe.julday(d.year,d.month,d.day,18.5),swe.SIDM_LAHIRI,False)
         for p in("Jupiter","Saturn","Rahu"):
             g=int(lo[p][0]//30)
             if last.get(p)!=g: out.append([p,SIGNS[g],d.date().isoformat() if p in last else "start"]);last[p]=g

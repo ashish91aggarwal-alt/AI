@@ -1,0 +1,12 @@
+@ch 21 | Faith, art aur talents | Conditions, combinations, aur do naye charts.
+%sheets
+%sheet easy | 25 | 15 | Faith, art aur talents: conditions
+%drill condmean list=talent n=9 seed=1095 high=62
+%sheet easy | 25 | 15 | Faith, art aur talents: conditions ek baar phir
+%drill condmean list=talent n=9 seed=1096 high=62
+%sheet medium | 25 | 12 | Faith, art aur talents: special combinations
+%drill condmean list=talent-combo n=5 seed=1097 high=92
+%sheet medium | 25 | 15 | Faith, art aur talents: Sangeeta ke chart mein dhoondhiye
+%drill condfind chart=sangeeta list=talent,talent-combo n=9 seed=1098
+%sheet hard | 25 | 20 | Faith, art aur talents: Sohail ke chart ki weighing kijiye
+%drill condweigh chart=sohail list=talent,talent-combo rows=7

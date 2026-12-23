@@ -1,0 +1,86 @@
+@ch 30 | The spread of the twelve houses | Twelve cards lie on the twelve houses of the client. This is the natural spread for an astrologer.
+@can lay a card on every house; read a suit in a house; compare the card with the planets in the same house
+## Lay the spread
+Lay card 1 on house 1 and continue in the order of the houses, against the direction of a clock. The picture has the shape of a North Indian chart.
+%spread houses W2,P9,SN,C10,P8,S5,M11,M18,W3,M4,C3,C8
+%steps House :: Read the topic of the house. || Card :: Read the card for this topic. || Chart :: Look at the sign, the lord and the planets of the same house in the birth chart. || Difference :: Where card and chart agree, speak clearly. Where they disagree, separate the present mood from the long pattern.
+!tip Never read all twelve houses with the same length. Ask the client for the three most important topics, and give the other houses one sentence each.
+### Wands in the twelve houses
+%list suit-W
+!if Wands card in house 1, myself :: The client has energy and wants to start. ^ Modern practice =+2
+!if Wands card in house 2, money and family :: Money is earned quickly and spent quickly. ^ Modern practice =~2
+!if Wands card in house 3, courage and siblings :: Courage is high, so a call or a trip works well. ^ Modern practice =+2
+!if Wands card in house 4, home and mother :: The home is hot with arguments or repairs. ^ Modern practice =-2
+!if Wands card in house 5, children and intellect :: Ideas, sport and love are lively. ^ Modern practice =+2
+!if Wands card in house 6, contest and service :: The client can fight a problem and win. ^ Modern practice =+2
+!if Wands card in house 7, spouse :: Two strong egos stand in the relationship. ^ Modern practice =-2
+!if Wands card in house 8, change and secrets :: Haste brings a sudden problem. Slow down. ^ Modern practice =-2
+!if Wands card in house 9, luck and dharma :: The client follows a belief with full heart. ^ Modern practice =+2
+!if Wands card in house 10, work and name :: Leadership and visible action are possible at work. ^ Modern practice =+2
+!if Wands card in house 11, gains and friends :: A bold plan can bring gain through friends. ^ Modern practice =+2
+!if Wands card in house 12, spending and release :: Energy is wasted, and sleep is short. ^ Modern practice =-2
+### Cups in the twelve houses
+%list suit-C
+!if Cups card in house 1, myself :: The client feels deeply and is easily hurt. ^ Modern practice =~2
+!if Cups card in house 2, money and family :: The family is affectionate, and money is shared. ^ Modern practice =+2
+!if Cups card in house 3, courage and siblings :: A kind message or a warm talk comes. ^ Modern practice =+2
+!if Cups card in house 4, home and mother :: The home is loving and calm. ^ Modern practice =+2
+!if Cups card in house 5, children and intellect :: Love, children or art bring happiness. ^ Modern practice =+2
+!if Cups card in house 6, contest and service :: Feelings are drained by daily problems. ^ Modern practice =-2
+!if Cups card in house 7, spouse :: The relationship has tenderness. ^ Modern practice =+2
+!if Cups card in house 8, change and secrets :: An old hurt is hidden here. ^ Modern practice =-2
+!if Cups card in house 9, luck and dharma :: Faith and a kind teacher give comfort. ^ Modern practice =+2
+!if Cups card in house 10, work and name :: The person works with care but takes criticism to heart. ^ Modern practice =~2
+!if Cups card in house 11, gains and friends :: Good friends and a pleasant wish are shown. ^ Modern practice =+2
+!if Cups card in house 12, spending and release :: The person needs quiet time, and may be crying alone. ^ Modern practice =~2
+### Swords in the twelve houses
+%list suit-S
+!if Swords card in house 1, myself :: The client thinks too much, but can see clearly. ^ Modern practice =~2
+!if Swords card in house 2, money and family :: Sharp words or worry about money are shown. ^ Modern practice =-2
+!if Swords card in house 3, courage and siblings :: Papers, exams and honest talk go well with preparation. ^ Modern practice =+2
+!if Swords card in house 4, home and mother :: There is tension or silence at home. ^ Modern practice =-2
+!if Swords card in house 5, children and intellect :: The mind works well, but love is judged too much. ^ Modern practice =~2
+!if Swords card in house 6, contest and service :: Facts and a clear plan solve the dispute. ^ Modern practice =+2
+!if Swords card in house 7, spouse :: Arguments or distance are present between the partners. ^ Modern practice =-2
+!if Swords card in house 8, change and secrets :: Fear grows because facts are missing. ^ Modern practice =-2
+!if Swords card in house 9, luck and dharma :: The client questions an old belief. ^ Modern practice =~2
+!if Swords card in house 10, work and name :: Work needs a hard decision or an expert. ^ Modern practice =~2
+!if Swords card in house 11, gains and friends :: A friend tells an uncomfortable truth. ^ Modern practice =~2
+!if Swords card in house 12, spending and release :: Worry comes at night. A written list helps. ^ Modern practice =-2
+### Pentacles in the twelve houses
+%list suit-P
+!if Pentacles card in house 1, myself :: The client is practical and patient. ^ Modern practice =+2
+!if Pentacles card in house 2, money and family :: Income and savings are stable. ^ Modern practice =+2
+!if Pentacles card in house 3, courage and siblings :: A skill or steady effort brings a result. ^ Modern practice =+2
+!if Pentacles card in house 4, home and mother :: Property or a comfortable home is the subject. ^ Modern practice =+2
+!if Pentacles card in house 5, children and intellect :: The person invests carefully and enjoys little. ^ Modern practice =~2
+!if Pentacles card in house 6, contest and service :: Daily work and loans can be handled with a plan. ^ Modern practice =+2
+!if Pentacles card in house 7, spouse :: The partner is dependable, and money is shared fairly. ^ Modern practice =+2
+!if Pentacles card in house 8, change and secrets :: Joint money, tax or insurance needs attention. ^ Modern practice =~2
+!if Pentacles card in house 9, luck and dharma :: Useful learning brings a practical chance. ^ Modern practice =+2
+!if Pentacles card in house 10, work and name :: Work gives a stable position. ^ Modern practice =+2
+!if Pentacles card in house 11, gains and friends :: Regular income and helpful contacts are shown. ^ Modern practice =+2
+!if Pentacles card in house 12, spending and release :: Expenses are high. A budget is needed. ^ Modern practice =-2
+%list ch30-majors | Other cards in the houses
+!if A major card falls in a house :: This house has the strongest subject of the spread. ^ Modern practice =~3
+!if A court card falls in a house :: A person influences this part of life. ^ Modern practice =~2
+!if An ace falls in a house :: Something begins in this part of life. ^ Modern practice =+2
+!if The planet of the card sits in the same house in the birth chart :: Card and chart repeat the same message. ^ Modern practice =+3
+!if The birth chart has no planet in this house, and the card is a major card :: The topic is active now, although it is quiet in the long run. ^ Modern practice =~2
+%list ch30-special | Special combinations in the house spread
+!combo Good cards fall in houses 2, 6 and 10 :: Money, daily work and position support each other. ^ Modern practice =+4
+!combo Good cards fall in houses 1, 5 and 9 :: The person, the learning and the luck support each other. ^ Modern practice =+4
+!combo Hard cards fall in houses 1 and 7 :: The client and the partner need a calm talk before any decision. ^ Modern practice =-4
+!combo Hard cards fall in houses 6, 8 and 12 :: The problems are in the places of problems, so the other houses stay free. ^ Modern practice =~4
+!combo Hard cards fall in houses 4 and 10 :: Home and work press the client at the same time. ^ Modern practice =-4
+!together A pleasant card falls in a house, and the lord of this house is strong :: The present mood and the long pattern agree. This part of life can grow. ^ Modern practice
+!together A hard card falls in a house, and the lord of this house is weak :: This part of life needs attention first. ^ Modern practice
+!together A hard card falls in a house with a strong lord :: The difficulty is temporary, and the house can carry it. ^ Modern practice
+!mistake You read all twelve houses with the same length. :: Choose the three topics that the client needs.
+!mistake You count the houses with the clock. :: Count against the direction of a clock, as in the North Indian chart.
+!mistake You use a card in house 6 or 8 to predict an illness. :: Speak about routine and stress, and send health questions to a doctor.
+!point Card 1 lies on house 1 and speaks about the client.
+!point Compare the card with the sign, the lord and the planets of the same house.
+!point Where card and chart disagree, the card is the mood, and the chart is the long pattern.
+?? The Six of Swords falls in house 4. What can it show? :: It can show a move, or a home that slowly becomes calmer after tension.
+?? The Emperor falls in house 10, and the chart has a weak lord of house 10. What do you say? :: A chance to lead is present now. The client needs support and preparation to keep it.

@@ -1,0 +1,44 @@
+@ch 27 | Cards ko chart ke saath weigh kijiye | Kai conditions ek hi time par sach hoti hain. Paanch steps unse ek fair answer banate hain.
+@can cards, pairs aur chart ke hints ko points dena; support aur pressure jodna; mixed answer ko saaf bolna
+## Points
+| Aap kya dekhte hain{44} | Points | Kyun |
+| Question ka main card | 3 | Yeh question ka seedha answer deta hai. |
+| Koi bhi doosra card | 2 | Yeh matter ki ek side batata hai. |
+| Neighbours ka special pair | 4 | Do cards ek strong sentence banate hain. |
+| Main card ka planet strong ya weak hai | 1 | Yeh birth chart ka hint hai. |
+| Main card ka planet dasha ko lead karta hai | 1 | Yeh time ka hint hai. |
+## Paanch steps
+%steps Likhiye :: Har card ko is question ke matlab ke saath likhiye. Us par support, pressure ya dono ka mark lagaiye. || Pairs jodiye :: Jab do neighbours special pair banayein, tab pair likhiye aur dono single cards hata dijiye. || Ek se correct kijiye :: Neighbour ka element same ho to 1 jodiye. Neighbour ka element opposite ho aur doosri side par friend na ho, to 1 ghataiye. Kisi card ko 1 se zyada kabhi mat badaliye. || Jodiye :: Support aur pressure ko jodiye. Mixed line dono sides mein gini jaati hai. || Answer :: Ek side doosri ki double ya zyada ho, to wahi answer hai. Warna dono sides boliye, badi wali pehle.
+!remember Saare points milkar 3 se kam hon, to cards bahut kam bol rahe hain. Baar baar cards mat nikaaliye. Behtar question poochhiye.
+%list ch27-verdict | Total se answer tak
+!if Support pressure ka double ya zyada hai :: Direction ko haan kahiye, aur chhoti side ko "lekin" ke saath jodiye. ^ Modern practice =+3
+!if Pressure support ka double ya zyada hai :: Kahiye ki time mushkil hai, aur jo help maujood hai use jodiye. ^ Modern practice =-3
+!if Dono sides paas paas hain :: Kahiye ki dono sach hain, aur client ko bataiye ki matter kis cheez se decide hoga. ^ Modern practice =~3
+!if Cards support karte hain, aur chart ke hints against hain :: Chance maujood hai, lekin use karne ke liye client ko help chahiye. ^ Modern practice =~2
+!if Cards pressure dete hain, aur chart ke hints support karte hain :: Phase mushkil hai, aur client uske liye kaafi strong hai. ^ Modern practice =~2
+!if Saare points milkar 3 se kam hain :: Bolne ke liye bahut kam hai. ^ Modern practice =~1
+%list ch27-special | Weighing ke special combinations
+!combo Cards, house aur dasha ek hi side dikhate hain :: Teen alag signs agree karte hain, isliye aap confidence se bol sakte hain. ^ Modern practice =+5
+!combo Bas cards ek side dikhate hain, aur house aur dasha nahi :: Yeh aaj ka mood hai. Isse bada plan mat banaiye. ^ Modern practice =~4
+## Example ek: love, bina chart ke
+%spread line M3,C2,S3r,W5
+Question love ka hai. Main card Empress hai, aur Three of Swords reversed hai.
+%%gen weigh love | M3*,C2,S3r,W5
+Pehle do cards special pair banate hain, isliye saath mein unke 4 points hain. Purani chot chhoti ho rahi hai, aur dono log ab bhi behas karte hain. Aap keh sakte hain: "Pyaar asli hai, aur jhagde se zyada strong hai. Jab agree na karein tab bhi pyaar se boliye, kyunki purana dard abhi yaad hai."
+## Example do: kaam, chart ke saath
+Kunal ka Lagna Virgo hai. Budh ki mahadasha chal rahi hai. Woh apne kaam ke baare mein poochhta hai.
+%kundli s=290 chart=kunal hl=10b || **Kunal.** // Budh mahadasha ko lead karta hai, house 6 mein baitha hai aur weak hai. // Chandra antardasha ko lead karta hai aur woh bhi house 6 mein baitha hai. // Uska main card Magician hai, jo Budh ka card hai.
+%spread line M1,P8,W10
+%%gen weigh work | M1*,P8,W10 | chart=kunal
+Special pair aisi skill dikhata hai jo practice se badhti hai. Aakhri card dikhata hai ki ek insaan par bahut zyada kaam hai. Chart do aur hints deta hai. Budh weak hai, isliye details mix ho jaati hain, aur uski dasha padhai aur papers ko abhi important banati hai. Aap keh sakte hain: "Aapki skill achha kama sakti hai. Load kam kijiye, aur sab kuch likhiye."
+## Teen votes
+Basic course mein aapne teen votes use kiye: birth chart, zoom chart aur time. Points batate hain ki kya bolna hai. Votes batate hain ki aap kitne sure ho sakte hain.
+| Vote{28} | Yeh poochhiye | Achha hint |
+| Cards | Kis side ke points zyada hain? | Ek side doosri ki double hai. |
+| Birth chart | Kya question ka house agree karta hai? | Uska lord strong ya achhi jagah par hai. |
+| Time | Kya dasha is house ko touch karti hai? | Ek dasha planet usmein baitha hai, uska lord hai ya use dekhta hai. |
+!caution Teen votes message ko saaf karte hain, phir bhi guarantee nahi dete. Life mein choice, mehnat aur doosre log bhi hote hain.
+%%gen guide 27
+?? Support 9 hai aur pressure 4. Answer kya hai? :: 9, 4 ke double se zyada hai, isliye support answer hai. Pressure "lekin" hai.
+?? Support 6 hai aur pressure 5. Pehle kya bolenge? :: Pehle support boliye aur phir pressure, kyunki dono sach hain.
+?? Do neighbours special pair banate hain. Kya aap unhe alag se bhi ginenge? :: Nahi. Pair ke 4 points hain, aur uske do cards dobara nahi gine jaate.

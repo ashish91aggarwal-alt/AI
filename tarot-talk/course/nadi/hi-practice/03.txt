@@ -1,0 +1,30 @@
+@ch 3 | Strength, exchange aur points | Chaar quick checks, aur end mein total.
+%sheets
+%sheet medium | 5 | 12 | Kya yeh exchange hai? Pehla round
+%drill swap n=10 seed=1011
+%sheet medium | 5 | 12 | Kya yeh exchange hai? Doosra round
+%drill swap n=10 seed=1012
+%sheet medium | 5 | 12 | Kya yeh exchange hai? Teesra round
+%drill swap n=10 seed=1013
+%sheet easy | 5 | 8 | Retrograde planet ki doosri jagah
+%drill retro n=10 seed=1014
+%sheet easy | 4 | 15 | Planet ke aas paas ke planets: pehla round
+%drill condmean list=contact n=8 seed=1015 high=66
+%sheet easy | 4 | 15 | Planet ke aas paas ke planets: doosra round
+%drill condmean list=contact n=8 seed=1016 high=66
+%sheet easy | 5 | 15 | Planet ki strength: pehla round
+%drill condmean list=strength n=8 seed=1017 high=66
+%sheet easy | 5 | 15 | Planet ki strength: doosra round
+%drill condmean list=strength n=8 seed=1018 high=66
+%sheet easy | 6 | 10 | Support, pressure aur answer: pehla round
+%drill verdict n=10 seed=1019
+%sheet easy | 6 | 10 | Support, pressure aur answer: doosra round
+%drill verdict n=10 seed=1020
+%sheet easy | 6 | 10 | Support, pressure aur answer: teesra round
+%drill verdict n=10 seed=1021
+%sheet medium | 1 to 6 | 15 | Part 1 mein mistake dhoondhiye: pehla round
+%drill wrong ch=1,2,3,4,5,6 n=7 seed=1022
+%sheet medium | 1 to 6 | 15 | Part 1 mein mistake dhoondhiye: doosra round
+%drill wrong ch=1,2,3,4,5,6 n=7 seed=1023
+%sheet medium | 4, 5, 6 | 15 | Yeh baatein milkar kya kehti hain?
+%drill together ch=4,5,6 n=7 seed=1024

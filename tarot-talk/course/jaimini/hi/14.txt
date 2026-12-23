@@ -41,6 +41,57 @@ Scorpio aur Aquarius ko chhodkar har sign ka ek lord hai. In do signs ke liye wa
 %kundli s=290 chart=meera || Meera ka Lagna Leo hai. // House 1, house 4, house 7 aur house 10 ka Arudha nikaaliye. // Uske Scorpio ke liye Mangal lijiye, aur Aquarius ke liye Shani lijiye. // Table se apne answers check kijiye.
 %data arudha_meera
 !example **House 1.** Leo se Cancer mein baithe Surya tak ginti 12 hai. Cancer se 12 giniye, to Gemini aata hai. // **House 4.** Scorpio se Taurus mein baithe Mangal tak ginti 7 hai, aur aap phir Scorpio par aate hain. Scorpio se tenth sign lijiye, jo Leo hai. // **House 7.** Aquarius se Capricorn mein baithe Shani tak ginti 12 hai. Capricorn se 12 giniye, to Sagittarius aata hai. // **House 10.** Taurus se Leo mein baithe Shukra tak ginti 4 hai, aur aap Scorpio par pahunchte hain. Yeh Taurus se seventh hai, isliye Taurus se fourth sign lijiye, jo Leo hai.
+%% conditions
+===
+## Condition se matlab tak
+Pehli table se aap apni counting check kar sakte hain. Uske baad ki do lists matlab batati hain.
+### Lord kahan baitha hai, aur Arudha kahan aata hai
+| Agar{40} | To |
+| Lord usi house mein hai. | Correction ke baad Arudha house se tenth hai. |
+| Lord house se second mein hai. | Arudha house se third hai. |
+| Lord house se third mein hai. | Arudha house se fifth hai. |
+| Lord house se fourth mein hai. | Correction ke baad Arudha house se fourth hai. |
+| Lord house se fifth mein hai. | Arudha house se ninth hai. |
+| Lord house se sixth mein hai. | Arudha house se eleventh hai. |
+| Lord house se seventh mein hai. | Correction ke baad Arudha house se tenth hai. |
+| Lord house se eighth mein hai. | Arudha house se third hai. |
+| Lord house se ninth mein hai. | Arudha house se fifth hai. |
+| Lord house se tenth mein hai. | Correction ke baad Arudha house se fourth hai. |
+| Lord house se eleventh mein hai. | Arudha house se ninth hai. |
+| Lord house se twelfth mein hai. | Arudha house se eleventh hai. |
+^ Brihat Parashara Hora Shastra 29.2-5 se nikala gaya hai
+%list arudha-place | Arudha apne house se kis jagah hai
+!if Arudha apne house se third hai :: Image mehnat, writing aur contact se badhti hai. ^ Modern practice =~2
+!if Arudha apne house se fourth hai :: Image ghar, property aur comfort par tiki hai. ^ Modern practice =+2
+!if Arudha apne house se fifth hai :: Image talent aur achhi judgement par tiki hai. ^ Modern practice =+2
+!if Arudha apne house se ninth hai :: Image luck, teachers aur trust par tiki hai. ^ Modern practice =+2
+!if Arudha apne house se tenth hai :: Image public mein aur kaam ke through dikhti hai. ^ Modern practice =+3
+!if Arudha apne house se eleventh hai :: Image income, friends aur success par tiki hai. ^ Modern practice =+3
+%list arudha-combo | Special combinations
+!combo Arudha mein benefic baitha hai :: Logon ko topic achha dikhta hai. ^ Modern practice =+2
+!combo Arudha mein malefic baitha hai :: Logon ko topic mein mehnat, pressure ya problem dikhti hai. ~~ Koi benefic Arudha ko dekhta hai. ^ Modern practice =-2
+!combo House ka lord Arudha mein baitha hai ya use dekhta hai :: Image sach ke kareeb hai. ^ Modern practice =+3
+!combo Arudha khaali hai, aur koi planet use nahi dekhta :: Log topic par zyada dhyan nahi dete. ^ Modern practice =-1
+!combo Arudha mein exalted planets hain :: Log topic ko insaan ki ummeed se zyada achha maante hain. ^ Modern practice =+3
+## Arudha ka weight kaise dekhein
+- Kuch bhi padhne se pehle counting poori kijiye. Ek galat step poora answer badal deta hai.
+- Arudha mein baithe planets ka weight use dekhne wale planets se zyada hai.
+- House batata hai ki sach kya hai. Arudha sach ko kabhi nahi badalta. Woh batata hai ki doosre log kaise behave karte hain.
+### Meera ke kaam ki image
+House 10 ka Arudha Leo hai, aur Guru aur Shukra usme hain.
+%data weigh_meera_arudha10
+!example Log uske kaam ko achhi nazar se dekhte hain, aur image sach ke kareeb hai.
+!together Support pressure se kam se kam double hai :: Log topic ko achhi nazar se dekhte hain. Insaan is naam ko confidence se use kar sakta hai. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain :: Log success aur pressure dono dekhte hain. Insaan ko kahiye ki facts aur results dikhaye. ^ Modern practice
+!together Pressure support se kam se kam double hai :: Logon ko trouble dikhti hai, ya kuch nahi dikhta. House se compare kijiye, kyunki sach isse achha ho sakta hai. ^ Modern practice
+!together Benefic aur malefic dono Arudha mein baithe hain :: Log mehnat ki respect karte hain aur problems ki baat bhi karte hain. ^ Modern practice
+!mistake Aap ginti 0 se shuru karte hain :: Dono baar pehle sign ko 1 giniye.
+!mistake Aap do corrections bhool jaate hain :: Same house aaye, to tenth lijiye. Seventh aaye, to fourth lijiye.
+!mistake Aap Scorpio ya Aquarius ka galat lord use karte hain :: Chapter 3 ke steps se lord chuniye.
+!point Arudha kabhi apne hi house mein ya usse seventh mein nahi aata.
+!point House sach hai, aur Arudha image hai.
+!point House ka lord apne Arudha mein ho, to image aur sach paas aa jaate hain.
+%% end of conditions
 ===
 ## Chapter 14 ki quick guide
 | Step | Question |

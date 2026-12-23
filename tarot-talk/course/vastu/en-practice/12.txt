@@ -95,5 +95,11 @@ Write what you tell the client when two sources give two answers.
 @@ | Kitchen | "Books differ. Keep the kitchen, and place the stove in its south-east corner." |
 @@ | Phalguna | "One old book accepts this month and one does not. Your family can decide, and we can also look for another day." |
 @@ | Stairs | "The older book accepts them. We will check the rail, the light and the steps." |
+%sheet medium | 26 | 20 | When the signs disagree
+%drill condmean list=weigh-home n=10 seed=59
+%sheet medium | 27 | 15 | How much weight has a rule?
+%drill condmean list=sources,sources-combos n=10 seed=60
+%sheet medium | 28 | 15 | Read the client with the same care
+%drill condmean list=session n=8 seed=61
 ====
 %answers

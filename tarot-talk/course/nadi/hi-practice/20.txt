@@ -1,0 +1,12 @@
+@ch 20 | Travel aur foreign mein rehna | Conditions, combinations, aur do naye charts.
+%sheets
+%sheet easy | 24 | 15 | Travel aur foreign mein rehna: conditions
+%drill condmean list=travel n=9 seed=1091 high=62
+%sheet easy | 24 | 15 | Travel aur foreign mein rehna: conditions ek baar phir
+%drill condmean list=travel n=9 seed=1092 high=62
+%sheet medium | 24 | 12 | Travel aur foreign mein rehna: special combinations
+%drill condmean list=travel-combo n=5 seed=1093 high=92
+%sheet medium | 24 | 15 | Travel aur foreign mein rehna: Bhupesh ke chart mein dhoondhiye
+%drill condfind chart=bhupesh list=travel,travel-combo n=9 seed=1094
+%sheet hard | 24 | 20 | Travel aur foreign mein rehna: Sharmila ke chart ki weighing kijiye
+%drill condweigh chart=sharmila list=travel,travel-combo rows=7

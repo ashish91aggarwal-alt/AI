@@ -1,5 +1,5 @@
 @ch 33 | Foreign lands | The dream of a foreign land is the favourite market of cheats. Tell the client about the time, and do not promise a visa.
-@can separate the signals for going abroad and for settling there; find the window of time; protect the client from a dishonest agent
+@can separate the signals for going abroad and for settling there; find the window of time; protect the client from a dishonest agent; weigh the signals of going abroad and of settling with exact condition lists
 !caution **Never** say, "You will surely get a visa." The embassy decides about a visa. Ask the client to check a job agent's registration on the government website **eMigrate**. They should never leave their passport with anybody.
 ## What the client asks
 %cards 3 || {b}"Can I go abroad?" :: Look at houses 12, 9 and 7. || {g}"When will I go?" :: Look at Rahu and the dasha of house 12. || {y}"Should I settle there or come back?" :: Compare house 4 with house 12.
@@ -12,20 +12,20 @@
 !picture House 4 is the root, and house 12 is the soil of a distant place. A plant grows well when the new soil is good and the root comes out slowly. If the root is very deep, the plant wants to go back.
 ====
 ## Where the lord of house 12 sits
-| House | How foreign lands come into life |
-| 1 | The person has a strong wish of their own. |
-| 2 | Money comes from outside to the family. |
-| 3 | There are many short trips. |
-| 4 | The mind is pulled between home and outside. |
-| 5 | It is because of study or children. |
-| 6 | It is because of a job or service. Take care of the papers. |
-| 7 | It is because of the spouse or a partner. |
-| 8 | There is a sudden chance. Check it twice. |
-| 9 | There is progress in a foreign land. |
-| 10 | The person goes far because of work. |
-| 11 | It comes through friends and a network. |
-| 12 | It is quiet work alone, such as in an ashram, a hospital or a laboratory. |
-^ B. V. Raman, How to Judge a Horoscope 2, p.420 for house 9. Brihat Parashara Hora Shastra 11.4, 11.8 and 11.11 connect houses 3, 7 and 10 with travel. The others join the topics of two houses, as in Brihat Parashara Hora Shastra 24.
+%list foreign-lord | The lord of house 12 in each house
+!if {L12@1} :: The wish to go comes from the person. They should also plan the budget and the rest. ~~ {benefic>L12} ^ Common tradition =-3
+!if {L12@2} :: Money comes from outside to the family, or family money pays for the journey. ^ Common tradition =~3
+!if {L12@3} :: There are many short trips. The person travels alone. ~~ {benefic>L12} ^ Common tradition =-3
+!if {L12@4} :: The mind is pulled between home and outside. ~~ {benefic>L12} ^ Common tradition =-3
+!if {L12@5} :: The person goes because of study or children, and the result comes late. ~~ {benefic>L12} ^ Common tradition =-3
+!if {L12@6} :: The person goes because of a job or service. The papers need care. ^ Common tradition =~3
+!if {L12@7} :: The person goes because of the spouse or a partner. ~~ {benefic>L12} ^ Common tradition =-3
+!if {L12@8} :: There is a sudden chance, and it should be checked twice. ^ Common tradition =+3
+!if {L12@9} :: The person makes progress in a foreign land. ^ B. V. Raman, How to Judge a Horoscope 2, p.420 =+3
+!if {L12@10} :: The person goes far because of work, and the journeys are tiring. ^ B. V. Raman, How to Judge a Horoscope 2, p.420 =~3
+!if {L12@11} :: The chance comes through friends and a network. The person should not pay with borrowed money. ~~ {benefic>L12} ^ Common tradition =-3
+!if {L12@12} :: The life abroad is quiet, such as in an ashram, a hospital or a laboratory. ^ Common tradition =~3
+!example A minus in this list does not mean that the person cannot go. It means that the journey costs more money, more rest or more patience.
 !remember This table is a direction, and it is not a passport. Many people go abroad without such yogas.
 ====
 ## For every rising sign: the lord of house 12
@@ -47,6 +47,45 @@ Find the client's rising sign and take that line. Then look for that planet in t
 !rule Chamatkar Chintamani 1.5 and 9.4 :: **8.** If the Sun or Ketu is in house 4, the person often lives far from home. ~+ If Ketu is in Sagittarius or Pisces, there is still happiness from loved ones.
 !rule Bhavartha Ratnakara 4.9 :: **9.** If Saturn is in house 4, the person lives outside, in an old house. ~+ If Saturn is exalted or is the lord of house 1, they have their own house later.
 !rule Brihat Parashara Hora Shastra 23.11-12 :: **10.** If only malefics affect house 12 and its lord, the person moves from country to country. If benefics affect them, the person travels in their own country. ~~ If both affect them, the person goes and comes back.
+===
+## Condition list: travel and settling abroad
+%list foreign-signals | Signals of houses 3, 4, 7, 9 and 12
+!if {L7@9} :: There is luck in a distant land. ^ B. V. Raman, How to Judge a Horoscope 2, p.11 =+3
+!if {L7@10} :: The work has travel or a foreign connection. ^ B. V. Raman, How to Judge a Horoscope 2, p.11 =+3
+!if {L9@7} :: The person does well abroad. ^ B. V. Raman, How to Judge a Horoscope 2, p.189 =+3
+!if {L9@9} :: The person gains money and a good name through foreign travel. ^ B. V. Raman, How to Judge a Horoscope 2, p.189 =+3
+!if {L10@12} :: The work is far from home, with less comfort in the beginning. ~~ {Jupiter>L10} ^ B. V. Raman, How to Judge a Horoscope 2, p.248 =-3
+!if {L11@7} :: There are gains in a foreign land. ^ B. V. Raman, How to Judge a Horoscope 2, p.371 =+3
+!if {L6@10} :: The person is happy away from home and speaks well. ^ Brihat Parashara Hora Shastra 24.70 =~3
+!if {Moon@12} :: The person lives far from home, and the mind misses the family. ^ Jataka Parijata 8.97 =~2
+!if {Moon@9} :: The person visits foreign countries. ^ B. V. Raman, How to Judge a Horoscope 2, p.193 =+2
+!if {Rahu@12 or Rahu@9} Rahu is in house 12 or in house 9 :: Foreign lands attract the person. ^ Common tradition =~1
+!if {Sun@4 or Ketu@4} The Sun or Ketu is in house 4 :: The person often lives far from home. ^ Chamatkar Chintamani 1.5 and 9.4 =-2
+!if {Saturn@4} :: The person lives outside, in an old house. ~~ {Saturn=exalted or Saturn=own} ^ Bhavartha Ratnakara 4.9 =-2
+!if {benefic@12} :: The stay abroad is comfortable. ^ Brihat Parashara Hora Shastra 23.11-12 =+2
+!if {malefic@12} :: The person moves from place to place and spends more. ~~ {Jupiter>12 or Jupiter@12} ^ Brihat Parashara Hora Shastra 23.11-12 =-2
+!if {L12=strong} :: The person can settle far from home. ^ Phaladeepika 15.1 =+1
+!if {L9=strong} :: Luck supports long journeys. ^ Phaladeepika 15.1 =+1
+!if {L4=weak} :: It is easier for the person to leave home. ^ Common tradition =~1
+!if {L4=strong} :: The person wants to come back home one day. ^ Common tradition =~1
+!if {Jupiter>9 or Jupiter>12} Jupiter looks at house 9 or at house 12 :: A good guide or a good institute helps. ^ Phaladeepika 15.1 =+1
+===
+## Special combinations for foreign lands
+%list foreign-combinations | Combinations for travel and settling
+!combo {L9+L10 or L9<>L10} The lords of houses 9 and 10 sit together or in each other's houses :: The person travels abroad for their career. ^ B. V. Raman, How to Judge a Horoscope 2, p.225 =+4
+!combo {L4+L9 or L4<>L9} The lords of houses 4 and 9 sit together or in each other's houses :: The person goes abroad for higher study or teaching. ^ B. V. Raman, How to Judge a Horoscope 2, p.225 =+4
+!combo {L6+L9 & L9+L10} The lords of houses 6, 9 and 10 sit together :: The employer sends the person abroad. ^ B. V. Raman, How to Judge a Horoscope 2, p.225 =+5
+!combo {L7@9 & L7=strong} The lord of house 7 is strong in house 9 :: The person earns well in a foreign land. ^ B. V. Raman, How to Judge a Horoscope 2, p.11 =+5
+!combo {L12@9 & L12=strong} The lord of house 12 is strong in house 9 :: The person settles abroad and does well there. ^ B. V. Raman, How to Judge a Horoscope 2, p.420 =+5
+!combo {Moon@12 & benefic>12 & rising=Taurus or Moon@12 & benefic>12 & rising=Leo or Moon@12 & benefic>12 & rising=Scorpio or Moon@12 & benefic>12 & rising=Aquarius or Mercury@12 & benefic>12 & rising=Taurus or Mercury@12 & benefic>12 & rising=Leo or Mercury@12 & benefic>12 & rising=Scorpio or Mercury@12 & benefic>12 & rising=Aquarius} The Moon or Mercury is in house 12 in a movable sign, and a benefic looks at it :: The person has a good home abroad and pleasant journeys. ^ B. V. Raman, How to Judge a Horoscope 2, p.421 =+5
+!combo {Venus+L7 & Venus@9,12} Venus and the lord of house 7 are together in house 9 or 12 :: The person goes abroad after the marriage. ^ B. V. Raman, How to Judge a Horoscope 2, p.226 =+4
+!combo {L11+L9 or L11+L12} The lord of house 11 sits with the lord of house 9 or 12 :: The journeys are mostly for gain or business. ^ B. V. Raman, How to Judge a Horoscope 2, p.226 =+4
+!combo {Mercury+L9 or Mercury+L12} Mercury sits with the lord of house 9 or 12 :: The person goes for study, research or writing. ^ B. V. Raman, How to Judge a Horoscope 2, p.226 =+4
+!combo {L10@12 & Jupiter@12 or L10@12 & Jupiter>L10} The lord of house 10 is in house 12, and Jupiter supports it :: The person settles well after a difficult start. ^ B. V. Raman, How to Judge a Horoscope 2, p.248 =+4
+!combo {malefic@12 & benefic@12} :: The person goes and comes back. ^ Brihat Parashara Hora Shastra 23.11-12 =~4
+!combo {malefic@12 & L12=weak} :: The first journey is difficult. All papers, the job offer and the money for three months should be ready. ~~ {benefic>L12 or benefic>12} ^ Brihat Parashara Hora Shastra 23.11-12 =-4
+!combo {L9=weak & L12=weak} The lords of houses 9 and 12 are both weak :: The person should check every agent and every paper, because the danger of cheating is bigger. ^ B. V. Raman, How to Judge a Horoscope 2, p.226 =-4
+!combo {dasha=Rahu & Rahu@3,7,9,12 or dasha=L12 or dasha=L9} The dasha of Rahu, of the lord of house 12 or of the lord of house 9 is running :: The matter of going abroad comes up in this time. ^ Brihat Parashara Hora Shastra 54.9-10 =+4
 ===
 ## Timing
 %steps It is the dasha of Rahu, or is connected with house 12, 9 or 7 :: The matter of going abroad comes up in this time. || Jupiter's transit is in house 9, 12 or 7, or looks at them :: There is an admission, an offer or a good guide. || Saturn's transit is in house 12 :: There is a long distance, loneliness and hard work. Go only with full preparation. || It is Dhaiya, with Saturn in house 4 from the Moon :: The person misses home a lot, so arrange support first.
@@ -71,22 +110,61 @@ Find the client's rising sign and take that line. Then look for that planet in t
 | Dasha | Rahu is in house 3, and the Sun is in house 7. | Good |
 | Transit | Jupiter is exalted in Cancer from 25 January to 26 June 2027. It looks at houses 7 and 9. | Good |
 | **Vote 3** | Time | **Yes** |
+===
+### Arjun's journey on the scales
+%reading chart=arjun list=foreign-lord,foreign-signals,foreign-combinations
 ====
 ### The answer for Arjun
 %steps Until January 2027 :: Prepare the resume, the passport and the language test. || **From 25 January to 3 June 2027** :: This is the best window for applications and interviews. Jupiter supports it, and Saturn is in house 3 from the Moon, which is good. || From 3 June to 20 October 2027 :: Saturn is in Aries. This is house 12, and it is house 4 from the Moon (Dhaiya). He can go, but he may feel lonely, so he should arrange support first.
 !example "Arjun, the signal for work abroad is **Medium**, and the part of the birth chart is very strong. Mars, the lord of the house of foreign lands, is exalted in the house of luck. Please apply from the end of January to the beginning of June. If you leave after June, keep the number of a friend or a relative there, and money for three months, because you will miss home a lot in the beginning. I cannot tell you about the visa. Before you pay any agent, check the registration and take a receipt."
 ## Three short cases
 %cards 1 || {r}Case 1: "An agent wants 3 lakh rupees in cash." :: **What we saw:** We kept the chart for later. // **What we said:** "Do not pay without a receipt and a registration. First look for the name on eMigrate." || {b}Case 2: "My daughter is alone in Canada. Should she come back?" :: **What we saw:** The Moon is in house 4, and it is Dhaiya. // **What we said:** "This year is heavy, but it will not stay forever. First ask about her sleep and her friends. Let her decide. Make one video call every day, without complaints." || {g}Case 3: "My visa was refused twice." :: **What we saw:** It is the antardasha of Rahu, and Mercury is combust. // **What we said:** "The chart shows a mistake in the papers. Read the letter of refusal, because it gives the reason. Let a good advisor correct the file. Jupiter's transit is better from next month, so try again then."
-====
-## Safe remedies and their reasons
-| What is weak | What to do | The reason |
-| Rahu | Make a list of the papers, and tick each one. | Rahu is confusion, and a list makes things clear. |
-| House 12 | Give food or water to a traveller or a worker once a week. | House 12 is giving and distance. |
-| Moon | Learn one recipe from your mother before you go. | The Moon is the memory of home. |
-| Jupiter | Take the blessing of an elder before the journey. | Jupiter is protection, by tradition. |
-^ The topics come from Phaladeepika 15.15-16
 ## What to say and what never to say
 %cards 2 || {g}Say this :: "This is a good time to try." "First keep money for three months." "It is not a defeat to come back." || {r}Never say this :: "You will surely get the visa." "I know an agent." "Your life will be ruined here." "Leave your job and go."
+===
+## Safe remedies and their reasons
+Give a remedy only from this table. The number shows the chapter and the place in the table, so you can find it again in the quick guide.
+!rem rahu-papers | {Rahu@9 or Rahu@12 or Rahu@7} Rahu is in house 7, 9 or 12 :: Make a list of the papers, and tick each one. ~w Rahu is confusion, and a list makes things clear. ~d Do it once a week until every paper is ready. ^ Common tradition
+!rem house12-give | {L12=weak} :: Give food or water to a traveller or a worker once a week. ~w House 12 is the house of giving and distance. ~d Do it for 6 weeks. ^ Common tradition
+!rem moon-recipe | {Moon=weak or L4=weak} The Moon or the lord of house 4 is weak :: Learn one recipe from your mother or your family before you go. ~w The Moon is the memory of home. ~d Learn one recipe every week for 6 weeks. ^ Phaladeepika 15.15
+!rem jupiter-elder | {Jupiter=weak} :: Take the blessing of an elder before the journey, and ask for one piece of advice. ~w Jupiter is protection by tradition. ~d Do it on six Thursdays. ^ Phaladeepika 15.16
+@client jasmeet | Jasmeet, 27, nurse | A hospital abroad has offered me a job. Will I be able to go, and will I settle there?
+%step ask
+Jasmeet has worked in a hospital for four years. An agent sent an offer, and he asks for a large payment in cash so that the visa comes fast. Jasmeet's mother lives alone. The questions are about the visa, the time and the life there.
+!caution First look at the offer and then at the chart. A real employer gives a written contract. In India, an agent who sends people abroad to work needs a licence of the government. Jasmeet can check the agent on the eMigrate website.
+%step make
+%make chart=jasmeet
+%step read
+Read house 12 for foreign places, house 9 for long journeys, house 10 for work, house 4 for home, and Rahu.
+| Where we look | What we see | What it means |
+| House 9 | The Moon and Rahu sit here. Jupiter looks at it. | The wish for a foreign land is strong, and good advice protects the journey. |
+| Lord of house 12 | Mars is in house 10. | Work is the reason for the journey. |
+| House 10 | Its lord, Mercury, sits in house 1 with the Sun, the lord of house 9. | The career itself leads abroad. |
+| House 4 | Its lord, Jupiter, is weak in house 3. | It is easy to leave home, and difficult to feel at home quickly. |
+| Natural ruler | Rahu sits in house 9. | Foreign places attract, and papers can confuse. |
+| **Vote 1** | House 9 and the natural ruler support the journey. | **Yes** |
+| **Vote 2** | In D9, Mars is in Virgo. It is not exalted there and not in its own sign. | **No** |
+%step dasha
+%dashas chart=jasmeet
+The Moon sits in house 9, and Mars is the lord of house 12. After Mars comes Rahu, which also sits in house 9. So the topic of a foreign country stays active until 4 December 2028.
+%step gochar
+%gochar chart=jasmeet
+It is Dhaiya until 3 June 2027, so every paper needs time. From 26 June to 26 November 2027, Jupiter passes through house 9 itself. This is the best time for the journey.
+| **Vote 3** | What we see | Result |
+| Time | The dasha is connected with houses 9 and 12, and Jupiter passes through house 9 from the end of June 2027. | **Yes** |
+%step weigh
+%reading chart=jasmeet list=foreign-lord,foreign-signals,foreign-combinations
+**There are 2 votes, so the confidence is Medium.** The support is much bigger than the pressure. The pressure is small, but it is about home and feelings, so do not leave it out of the answer.
+%step answer
+!ask Medium | Will I be able to go? :: The chart gives a good signal for work abroad. The time from the end of June to November 2027 supports the journey. The visa office decides about the visa, so I cannot promise it.
+!ask Medium | Will I settle there? :: Your work can settle well. Your heart will need more time, because the planet of home is weak. Find two people from your own language before you go, and plan the first visit home.
+!ask The agent wants a large payment in cash for a fast visa. Should I pay? :: No. Nobody can sell a fast visa. Check his licence on the eMigrate website, and ask the hospital directly by email. If money was already taken online, call 1930.
+!ask Should I resign now? :: No. Resign only when you have the visa and the signed contract in your hand.
+%step remedy
+Jupiter is the lord of house 1 and of house 4, and it is weak. So Jupiter comes first. The task of Rahu runs next to the papers, because Rahu sits in house 9.
+%pick jupiter-elder :: Jupiter is weak in this chart, and the advice of a senior nurse who works abroad is worth more than ten videos. || rahu-papers :: Rahu sits in house 9, and its antardasha begins in June 2027, so a clear list keeps the journey safe.
+%step close
+!example "Jasmeet, the chart supports work abroad, and the best time is from the end of June 2027. Do not pay the agent in cash. Check his licence, and write to the hospital yourself. Make a list of the papers, and tick each one. Do not resign before the visa is in your hand. Sit with your mother this month, and plan who will be near her and when you will visit. Then both of you will be calm."
 ====
 ## Your turn
 %kundli s=235 chart=om hl=4b,12r f=13 || **Om** is the person from Chapter 31. Virgo is rising. // The root is house 4. // The distant soil is house 12.
@@ -95,6 +173,25 @@ Om asks for himself, "Should I settle abroad?" Four planets are in house 4, and 
 2. What is your answer?
 %blank 2
 **Compare your answers:** 1. House 4 is very strong, and even the lord of house 12 comes back to house 4. 2. "You can go and come back, but your mind and your comfort are here. Live there for two months before you decide to settle."
+!together {L12@9 & L4=strong} :: The person makes progress abroad and also keeps a strong bond with home, so they may return. ^ Modern practice
+!together {L12=strong & L4=weak} :: Living far away is easier than staying at the birthplace, and the person must build a new home with care. ^ Modern practice
+!together {L9=strong & L12=weak} :: Journeys and study abroad go well, and settling there takes longer. ^ Modern practice
+!together {L10@12 & Jupiter>12} :: The work is far from home, and good people help the person to settle. ^ B. V. Raman, How to Judge a Horoscope 2, p.248
+!together Benefics and malefics both affect house 12 :: The person goes away and comes back, perhaps more than once. ^ Brihat Parashara Hora Shastra 23.11-12
+!together The chart shows a foreign land, but the money is not ready :: The direction is right, and the plan is not complete. Money for three months comes first. ^ Modern practice
+!together The support is at least two times the pressure :: Say, "The signal for a foreign land is good." Do not promise a visa. ^ Modern practice
+!together The pressure is at least two times the support :: Say, "Wait, and make the papers and the savings stronger." ^ Modern practice
+!together The support and the pressure are close to each other :: Say that a short journey is easier than settling, and suggest one safe trial. ^ Modern practice
+!mistake "You will surely get a visa." :: The embassy decides. You speak only about the time for an effort.
+!mistake "Give your passport to the agent." :: Nobody should leave a passport with an agent. Check the agent on eMigrate.
+!mistake You see Rahu and speak of a foreign land at once. :: You need houses 12, 9 or 7 too, and a dasha that is connected with them.
+!mistake You forget house 4. :: House 4 is the root. It shows how strongly the person is tied to home.
+!mistake You do not ask for the purpose. :: Study, work, marriage and a holiday use different houses.
+!point House 12 is a distant land, house 9 is a long journey, house 7 is life away from home and house 3 is a short journey.
+!point The lord of house 12 or 7 in house 9 is a good sign.
+!point The time comes in the dasha of Rahu or of the lords of houses 12, 9 or 7.
+!point Always ask, "Do you have a receipt?"
+!point Many people go abroad without a special yoga.
 ====
 ## Quick guide: foreign lands
 | Topic | Remember this |

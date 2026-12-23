@@ -35,6 +35,39 @@ The verse also names the person or the group through whom income comes. It count
 %kundli s=280 chart=riya hl=10b || Riya has a Virgo rising sign, the Moon in Libra and the Sun in Leo. // Find the tenth sign from each starting point. // Then choose the strongest starting point from the table.
 %data starts_riya
 **Answer.** From the rising sign the tenth is Gemini. From the Moon in Libra it is 7 plus 9, which is 16, minus 12, which is 4: Cancer. From the Sun in Leo it is 5 plus 9, which is 14, minus 12, which is 2: Taurus. Mercury, the lord of her rising sign, is Strong with +3, so the rising sign leads.
+## Conditions and their meanings
+Count to the tenth sign from the Moon and from the strongest starting point, and then check these lines.
+%list ch5 | Reading the tenth sign from each starting point
+!if {Sun@Moon10} :: The person succeeds in what they begin. ^ Jataka Parijata 15.55 =+2
+!if {Mars@Moon10} :: The person is daring and must slow down before acting. ^ Jataka Parijata 15.55 =+2
+!if {Mercury@Moon10} :: The person is learned. ^ Jataka Parijata 15.55 =+2
+!if {Jupiter@Moon10} :: The person stands equal to people of rank. ^ Jataka Parijata 15.55 =+2
+!if {Venus@Moon10} :: The person enjoys comfort and good things through work. ^ Jataka Parijata 15.55 =+2
+!if {Saturn@Moon10} :: Work feels heavy, and rest must be planned. ^ Jataka Parijata 15.55 =-2
+!if The lord of the tenth sign from the Moon is strong in house 1, 4, 7, 10, 9 or 2 :: The person can become an adviser to people in power. ^ Jataka Tattva N.169 =+2
+!if The tenth sign is a water sign :: The work deals with water, liquids or places near water. ^ Saravali 33.3; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 269 =+1
+!if The tenth sign is a human sign such as Gemini, Virgo, Libra or Aquarius :: The work deals with people, speech and ideas. ^ Saravali 33.3 =+1
+!if The tenth sign is an animal sign such as Aries, Taurus, Leo or Capricorn :: The work deals with land, animals, forests or open places. ^ Saravali 33.3 =+1
+%list ch5-special | Special combinations of the tenth sign
+!combo {benefic@Moon10 & !malefic@Moon10} A strong benefic is in the tenth sign from the Moon and no malefic touches it :: The good name lasts and reaches the family too. ^ Hora Sara 22.17 =+3
+!combo Mars and the lord of house 4 are strong in good houses, and Venus and the Moon touch the lord of house 10 :: The person earns through land, farming and cattle. ^ Jataka Parijata 15.66 =+3
+!combo {Moon@3 & Moon@Cancer,Scorpio,Pisces} The Moon is in house 3 in a water sign :: The person repairs or restores old public works such as water tanks and old buildings. ^ Jataka Parijata 15.14 =+2
+## One weighing
+Arjun has Venus in the tenth sign from the Moon.
+%reading chart=arjun list=ch5,ch5-special
+**What you say:** "People remember your work in a pleasant way, and this good name will help you."
+!together Support is much bigger from the strongest starting point :: Its planet gives the main line of work with ease. ^ Modern practice
+!together Pressure is much bigger from the strongest starting point :: The main line stays, but rest and patience must be planned. ^ Modern practice
+!together Support and pressure from the starting points are close :: Give the main line from the strongest point and a second line from the next one. ^ Modern practice
+!together All three tenth signs or their lords repeat one planet :: That planet is the main work planet. Begin your answer with it. ^ Saravali 33.2; Jataka Parijata 15.53; Modern practice
+!together The tenth from the rising sign is weak and the tenth from the Moon is strong :: Public work suits the person better than a formal post. Follow the Moon. ^ Saravali 33.2; Jataka Parijata 15.53; Modern practice
+!together Benefics are in the tenth from one starting point and malefics in the tenth from another :: The person does good work under hard conditions. Say both parts. ^ Saravali 33.2; Jataka Parijata 15.53; Modern practice
+!mistake You use only the rising sign. :: Count the tenth sign from the Moon and the Sun too.
+!mistake You count the wrong number of signs. :: The starting sign is number one, and the tenth is the answer.
+!mistake You throw away the two weaker starting points. :: Keep them for a second line of work.
+!point The strongest starting point gives the main line of work.
+!point When two starting points name the same planet, speak with more confidence.
+!point The Moon and the Sun help you when the birth time is not known.
 ?? The Moon is in Pisces. Which sign is the tenth from it? :: Pisces is 12. Twelve plus 9 is 21, and 21 minus 12 is 9. The tenth is Sagittarius.
 ?? Do the old books explain how to choose the strongest starting point? :: No. This course uses the score card for that step.
 ?? The tenth from the Moon is empty. What do you look at? :: Look at the lord of that sign.
@@ -78,6 +111,41 @@ Mercury appears twice, once from the Moon and once from the Sun. The Moon is als
 %data tenths_imran
 **Answer.** From the rising sign the tenth is Gemini. Its lord Mercury is at 6.2 degrees of Cancer. That is part 2. The row of Cancer starts with 4, so part 2 is 5, which is Leo. The lord of Leo is the Sun. From the Moon the answer is Jupiter. From the Sun it is Mercury. Three different planets appear, so Imran has several talents and must choose one to train first.
 !caution A wrong birth time changes the rising sign and sometimes the Navamsha. The Navamsha of slow planets stays the same for days, but the tenth sign from the rising sign can change within two hours. When the time is uncertain, trust the views from the Moon and the Sun more.
+## Conditions and their meanings
+You have found the livelihood planet. Its state decides how the work looks in real life.
+%list ch6 | The state of the livelihood planet
+!if The livelihood planet is the Sun and it is strong :: Medicine, gold, grain, administration or work as a go between suits the person. ^ Brihat Jataka 10.2; Jataka Parijata 15.44 =+3
+!if The livelihood planet is the Moon and it is strong :: Farming, water products, pearls, clothes or work with the public suits the person. ^ Brihat Jataka 10.2; Jataka Parijata 15.45 =+3
+!if The livelihood planet is Mars and it is strong :: Metals, fire, tools, defence or settling disputes suits the person. ^ Brihat Jataka 10.2; Jataka Parijata 15.46 =+3
+!if The livelihood planet is Mercury and it is strong :: Writing, accounts, craft, astrology or study of texts suits the person. ^ Brihat Jataka 10.2; Jataka Parijata 15.47 =+3
+!if The livelihood planet is Jupiter and it is strong :: Teaching, learning, religious work or mines suits the person. ^ Brihat Jataka 10.3; Jataka Parijata 15.48 =+3
+!if The livelihood planet is Venus and it is strong :: Gems, silver, vehicles, food or cattle suits the person. ^ Brihat Jataka 10.3; Jataka Parijata 15.49 =+3
+!if The livelihood planet is Saturn and it is strong :: Wood, stone, transport, law enforcement or labour management suits the person. ^ Brihat Jataka 10.3; Jataka Parijata 15.50 =+3
+!if The livelihood planet is debilitated or combust :: The same field stays, but the person begins at a low step in it. ^ Phaladeepika 5.9 =-3
+!if The lord of house 10 is in a movable Navamsha sign :: The work keeps the person travelling. ^ Sarvartha Chintamani 8.29 =+1
+!if The lord of house 10 is in a fixed Navamsha sign :: The person works in one place. ^ Sarvartha Chintamani 8.29 =+1
+!if The lord of house 10 is in a dual Navamsha sign :: The person goes out to work daily and returns home. ^ Sarvartha Chintamani 8.29 =+1
+!if Saturn is the livelihood planet and has a link with the lord of house 6 :: The person manages many workers. ^ Jataka Tattva E.46 =+2
+%list ch6-special | Special combinations for income
+!if Jupiter, Mercury or Venus sits in house 10 from the rising sign or the Moon :: Money comes through the friend, teacher or partner that the planet stands for. ^ Brihat Jataka 10.1 =+2
+!if The livelihood planet also sits in house 10 or owns it :: The field is clear and the person need not search widely. ^ Modern practice =+3
+!if The livelihood planet joins or is looked at by a second strong planet :: Mix the two fields, for example Mercury with Mars for software in engineering. ^ Modern practice =+2
+## One weighing
+Suppose a client has a strong Mercury as the livelihood planet. Mercury also owns house 10, and the lord of house 10 is in a movable Navamsha sign.
+%reading list=ch6,ch6-special rows=4,9,14
+**What you say:** "Writing, accounts or craft is your clear line, and the work will involve travel."
+!together Support is much bigger for the livelihood planet :: Name its field clearly. The person can earn in it soon. ^ Modern practice
+!together Pressure is much bigger for the livelihood planet :: Keep the field, and begin with training or a small post in it. ^ Modern practice
+!together Support and pressure of the livelihood planet are close :: The field suits the person, but the income grows slowly. ^ Modern practice
+!together The livelihood planet is strong and the lord of house 10 is weak :: The field is right. The first workplace is hard. ^ Modern practice
+!together The livelihood planet is weak and the lord of house 10 is strong :: Rank comes first, and the person learns the field later. ^ Modern practice
+!together The birth time is uncertain, and the livelihood planet changes :: Use the planets that stay the same. Tell the client which part is uncertain. ^ Modern practice
+!mistake You use the Navamsha sign and forget its lord. :: The lord of that Navamsha sign is the livelihood planet.
+!mistake You take the lord of house 10 as the livelihood planet. :: Go one step further, to its Navamsha.
+!mistake You work with a birth time that is only a guess. :: Use the Moon and the Sun when the time is not sure.
+!point The path is tenth sign, its lord, the Navamsha of the lord, and the lord of that sign.
+!point The livelihood planet names the field, and its strength shows how easily the money comes.
+!point Fire signs start from sign 1, earth from 10, air from 7 and water from 4.
 ?? A planet is at 24 degrees of Virgo. What is its Navamsha sign? :: 24 degrees falls between 23°20′ and 26°40′, which is part 8. The row of Virgo starts with 10. The eighth part is 5, which is Leo.
 ?? The same livelihood planet appears from two starting points. What does it mean? :: It becomes the first choice, because two views agree.
 ?? The livelihood planet is weak. Is the line of work wrong? :: No. The kind of work stays the same. It needs more training, and income grows slowly.
@@ -85,17 +153,16 @@ Mercury appears twice, once from the Moon and once from the Sun. The Moon is als
 @can read each planet in house 10; read two planets together there; decide when several planets sit in house 10
 >> First look at house 10 from the rising sign. Then look at the tenth from the Moon, because the old books treat both as places of work.
 ## One planet in house 10
-| Planet | When it is strong | When it is weak |
-| Sun | The person succeeds in what they start, gains a name and suits government service. | Pride costs them a position. |
-| Moon | The person is helpful, skilled in many arts and liked by the public. | The mood changes the work every few months. |
-| Mars | The person is bold, earns well and leads by action. | They speak harshly and rush. |
-| Mercury | The person is a many sided learner who does well with numbers. | They copy and correct instead of creating. |
-| Jupiter | The person holds a good post, acts on principle and is respected. | They promise more than they deliver. |
-| Venus | The person is social, well known and works well with women. | They avoid hard decisions. |
-| Saturn | The person works for ordinary people and rises by patience. | The career goes up and down. |
-| Rahu | The person is an artist, writer, traveller or trader with daring ideas. | They take a short cut. |
-| Ketu | The person is clever and can go deep into one subject. | They meet obstacles and leave too early. |
-^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 255 onward; Phaladeepika chapter 8
+%list ch7-one
+!if {Sun@10} :: The person succeeds in what they start, gains a name and suits government service. When it is weak, pride costs them a position. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 255 onward; Phaladeepika chapter 8 =+2
+!if {Moon@10} :: The person is helpful, skilled in many arts and liked by the public. When it is weak, the mood changes the work every few months. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 255 onward; Phaladeepika chapter 8 =+2
+!if {Mars@10} :: The person is bold, earns well and leads by action. When it is weak, they speak harshly and rush. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 255 onward; Phaladeepika chapter 8 =+2
+!if {Mercury@10} :: The person is a many sided learner who does well with numbers. When it is weak, they copy and correct instead of creating. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 255 onward; Phaladeepika chapter 8 =+2
+!if {Jupiter@10} :: The person holds a good post, acts on principle and is respected. When it is weak, they promise more than they deliver. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 255 onward; Phaladeepika chapter 8 =+2
+!if {Venus@10} :: The person is social, well known and works well with women. When it is weak, they avoid hard decisions. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 255 onward; Phaladeepika chapter 8 =+2
+!if {Saturn@10} :: The person works for ordinary people and rises by patience. When it is weak, the career goes up and down. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 255 onward; Phaladeepika chapter 8 =+2
+!if {Rahu@10} :: The person is an artist, writer, traveller or trader with daring ideas. When it is weak, they take a short cut. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 255 onward; Phaladeepika chapter 8 =+2
+!if {Ketu@10} :: The person is clever and can go deep into one subject. When it is weak, they meet obstacles and leave too early. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 256 onward; Phaladeepika chapter 8 =+2
 !rule Brihat Jataka 2.19 :: The Sun and Mars have directional strength in house 10. ~n This is an extra strength for authority and action. Add it in words. The score card has no separate mark for it.
 ===
 ## Two planets together in the tenth from the Moon
@@ -124,26 +191,73 @@ Mercury appears twice, once from the Moon and once from the Sun. The Moon is als
 | Riya | None | Mercury, Strong | Venus, Weak | Mercury speaks first. |
 For Meera, Mars and Venus score close to each other. Mars gives targets and repair. Venus gives people, taste and agreement. Her livelihood planet Mercury adds records and writing. Keep all three. Chapter 12 will turn them into a shortlist.
 !caution A malefic planet in house 10 is not a curse. Saturn, Mars and the Sun carry pressure well when they are strong. Jataka Parijata 15.64 reserves the hard result for a house 10 that is joined and looked at by malefic planets while its lord is also weak.
+## Conditions and their meanings
+When two planets sit in house 10, read the pair after the single planets.
+%list ch7 | One planet in house 10 with a companion
+!if {Sun@10 & Moon@10} :: The person leads a team and defeats rivals, but must learn warmth. ^ Saravali 31.5 =~2
+!if {Sun@10 & Mars@10} :: The person becomes a senior worker for the state, with much stress. ^ Saravali 31.9 =~2
+!if {Sun@10 & Mercury@10 & !Sun=debilitated & !Mercury=debilitated} The Sun and Mercury are in house 10, and neither is debilitated :: The person becomes widely known. ^ Saravali 31.13 =+2
+!if {Sun@10 & Jupiter@10} :: The person rises from a simple family to a place of honour. ^ Saravali 31.17 =+2
+!if {Sun@10 & Venus@10} :: The person trades, or advises people in power, and has skill in the arts. ^ Saravali 31.21 =+2
+!if {Sun@10 & Saturn@10} :: The person begins with low paid work away from home and must protect savings. ^ Saravali 31.25 =-2
+!if {Moon@10 & Mars@10} :: The person commands people and machines and is brave. ^ Saravali 31.29 =+2
+!if {Moon@10 & Mercury@10} :: The person becomes famous and advises leaders. Writing also suits them. ^ Saravali 31.33; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 269 =+2
+!if {Moon@10 & Jupiter@10} :: The person gains learning, wealth and wide respect. ^ Saravali 31.37 =+2
+!if {Moon@10 & Venus@10} :: The person holds a post with authority, or trades in fine clothes and goods. ^ Saravali 31.41; Hora Sara 23.13 =+2
+!if {Moon@10 & Saturn@10} :: The person leads others and wins over rivals. ^ Saravali 31.45 =+2
+!if {Mars@10 & Mercury@10} :: The person leads a force or a technical team with official support. ^ Saravali 31.50; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 256 =+2
+!if {Mars@10 & Jupiter@10} :: The person becomes widely known and has great skill at work. ^ Saravali 31.54 =+2
+!if {Mars@10 & Venus@10} :: The person is learned, famous and advises leaders. Foreign trade also suits them. ^ Saravali 31.58; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 256 =+2
+!if {Mars@10 & Saturn@10} :: The state pays the person, but every rule must be followed strictly. ^ Saravali 31.62 =~2
+!if {Mercury@10 & Jupiter@10} :: The person becomes a minister, which means a respected and modest senior officer. ^ Saravali 31.66 =+2
+!if {Mercury@10 & Venus@10} :: The person knows policy and ethics, begins work well and earns well. ^ Saravali 31.70 =+2
+!if {Mercury@10 & Saturn@10} :: The person defeats rivals and gains friends, vehicles and wealth. ^ Saravali 31.74 =+2
+!if {Jupiter@10 & Venus@10} :: The person has wide authority, honour and many staff. ^ Saravali 31.78 =+2
+!if {Venus@10 & Saturn@10} :: The person does excellent work and becomes a known adviser. ^ Saravali 31.86 =+2
+%list ch7-special | Three planets in the tenth from the Moon
+!combo {Mercury@Moon10 & Jupiter@Moon10 & Saturn@Moon10} Mercury, Jupiter and Saturn are in the tenth sign from the Moon :: The person writes, travels and is a modest worker with money. ^ Saravali 33.29 =+4
+!combo {Mars@Moon10 & Mercury@Moon10 & Venus@Moon10} Mars, Mercury and Venus are in the tenth sign from the Moon :: Fine arts, flowers or gold work suits the person. ^ Saravali 33.29 =+4
+!combo {Mars@Moon10 & Venus@Moon10 & Saturn@Moon10} Mars, Venus and Saturn are in the tenth sign from the Moon :: The person holds many occupations and reaches an eminent place. ^ Saravali 33.29 =+4
+!combo {Sun@Moon10 & Venus@Moon10 & Jupiter@Moon10} The Sun, Venus and Jupiter are in the tenth sign from the Moon :: The person earns through learning. ^ Saravali 33.29 =+4
+!combo {Sun@Moon10 & Mars@Moon10 & Mercury@Moon10} The Sun, Mars and Mercury are in the tenth sign from the Moon :: The person is honoured like a ruler. ^ Saravali 33.29 =+4
+!combo {Saturn@Moon10 & Mercury@Moon10 & Venus@Moon10} Saturn, Mercury and Venus are in the tenth sign from the Moon :: The person is disciplined, diligent and likes living abroad. ^ Saravali 33.29 =+4
+!combo {Saturn@Moon10 & Jupiter@Moon10 & Venus@Moon10} Saturn, Jupiter and Venus are in the tenth sign from the Moon :: The person is learned, fair and truthful at work. ^ Saravali 33.29 =+4
+## One weighing
+Suresh has three planets in house 10, so singles and pairs both count.
+%reading chart=suresh list=ch7-one,ch7,ch7-special
+**What you say:** "People trust you with responsibility, and you lead with patience. Jupiter is weak, so promise only what you can deliver."
+!together Support is much bigger among the planets of house 10 :: People see the good qualities first, and a responsible post suits the person. ^ Modern practice
+!together Pressure is much bigger among the planets of house 10 :: The work is heavy. Advise clear duties and fixed hours of rest. ^ Modern practice
+!together Support and pressure in house 10 are close :: The person is respected and also tired. Let the strongest planet choose the main duty. ^ Modern practice
+!together A malefic is in house 10 and a benefic looks at it :: The person works under pressure and uses it well. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 250; Jataka Tattva E.42; Jataka Parijata 15.66
+!together Three malefics are in house 10 and no benefic looks at it :: The person works for wages under others for a long time. Build a certified skill first. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 250; Jataka Tattva E.42; Jataka Parijata 15.66
+!together A benefic and a malefic are both in house 10 :: The work has good days and hard days. Name the stronger planet first. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 250; Jataka Tattva E.42; Jataka Parijata 15.66
+!together A strong planet looks at house 10, but a weak planet sits in it :: Success comes in the line of the planet that looks. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 250; Jataka Tattva E.42; Jataka Parijata 15.66
+!mistake You call Saturn or Mars in house 10 bad luck. :: Check the strength, because a strong malefic carries heavy work well.
+!mistake You read three planets as three separate careers. :: Let the strongest planet lead and use the others as helpers.
+!mistake You count a pair and also its two single lines without a check. :: Weigh them as the five steps say.
+!point A planet in house 10 shows what colleagues notice first.
+!point The words about three planets are counted from the Moon.
+!point If the house is empty, its lord speaks.
 ?? Mercury and Saturn sit in the tenth from the Moon. Which skill do you name? :: Name checking, editing and careful copying of records.
 ?? House 10 is empty. Which two planets do you compare? :: Compare the lord of house 10 and the livelihood planet.
 ?? Three planets sit in house 10 with equal strength. What do you advise? :: Advise one main line of work and one small line.
 @ch 8 | The lord of house 10 in the twelve houses | The lord of house 10 is the person's career on the move. The house it sits in shows the road that work takes.
 @can read the lord of house 10 in each house; use both the classic and the modern result; give the weak version kindly
 >> You learned house lords in the basic course. Here each placement gets three parts: the verse, the road of work, and what to do when the lord is weak.
-| Lord of house 10 in | The verse | The road of work |
-| House 1 | The person is learned and famous, and wealth grows day by day. | Self made work and independent practice suit them. |
-| House 2 | The person is wealthy, generous and honoured by the ruler. | Family business, food, speech or finance opens the way. |
-| House 3 | The person is brave, truthful and a good speaker. | Writing, media, sales and short trips open the way. |
-| House 4 | The person is happy, with land, vehicles and care for the mother. | Property, farming, education or work from home suits them. |
-| House 5 | The person has all kinds of learning and is cheerful. | Advice, brokerage, creative work or teaching suits them. |
-| House 6 | The person is skilful but short of money and troubled by rivals. | Hospitals, courts, service and competitive jobs suit them. |
-| House 7 | The person is intelligent, truthful and a good speaker. | Partnership, customers, diplomacy and travel open the way. |
-| House 8 | The verse speaks of missing good deeds and of long life. | Research, insurance and repair work suit them, with breaks. |
-| House 9 | The person lives like a king, with wealth and children. | Teaching, law, religion or the father's line of work suits them. |
-| House 10 | The person is skilful in all work and devoted to elders. | Steady rise in one field suits them. |
-| House 11 | The person has wealth, happiness and a cheerful mind. | Large networks and big organisations open the way. |
-| House 12 | The person spends through officials and worries in spite of skill. | Foreign places, hospitals and work behind the scenes suit them. |
-^ Verses: Brihat Parashara Hora Shastra 24.109 to 24.120. Roads: How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 onward; Astrology of Professions, by A.K. Gour, pages 16 and 17
+%list ch8-houses
+!if {L10@1} :: The person is learned and famous, and wealth grows day by day. Self made work and independent practice suit them. ^ Brihat Parashara Hora Shastra 24.109; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 onward; Astrology of Professions, by A.K. Gour, page 16 =+3
+!if {L10@2} :: The person is wealthy, generous and honoured by the ruler. Family business, food, speech or finance opens the way. ^ Brihat Parashara Hora Shastra 24.110; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 onward; Astrology of Professions, by A.K. Gour, page 16 =+3
+!if {L10@3} :: The person is brave, truthful and a good speaker. Writing, media, sales and short trips open the way. ^ Brihat Parashara Hora Shastra 24.111; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 onward; Astrology of Professions, by A.K. Gour, page 16 =+3
+!if {L10@4} :: The person is happy, with land, vehicles and care for the mother. Property, farming, education or work from home suits them. ^ Brihat Parashara Hora Shastra 24.112; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 onward; Astrology of Professions, by A.K. Gour, page 16 =+3
+!if {L10@5} :: The person has all kinds of learning and is cheerful. Advice, brokerage, creative work or teaching suits them. ^ Brihat Parashara Hora Shastra 24.113; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 onward; Astrology of Professions, by A.K. Gour, page 16 =+3
+!if {L10@6} :: The person is skilful but short of money and troubled by rivals. Hospitals, courts, service and competitive jobs suit them. ^ Brihat Parashara Hora Shastra 24.114; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 onward; Astrology of Professions, by A.K. Gour, page 16 =~3
+!if {L10@7} :: The person is intelligent, truthful and a good speaker. Partnership, customers, diplomacy and travel open the way. ^ Brihat Parashara Hora Shastra 24.115; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 onward; Astrology of Professions, by A.K. Gour, page 16 =+3
+!if {L10@8} :: Research, insurance and repair work suit them, with breaks. The verse speaks of missing good deeds and of long life. ^ Brihat Parashara Hora Shastra 24.116; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 onward; Astrology of Professions, by A.K. Gour, page 16 =-3
+!if {L10@9} :: The person lives like a king, with wealth and children. Teaching, law, religion or the father's line of work suits them. ^ Brihat Parashara Hora Shastra 24.117; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 onward; Astrology of Professions, by A.K. Gour, page 17 =+3
+!if {L10@10} :: The person is skilful in all work and devoted to elders. Steady rise in one field suits them. ^ Brihat Parashara Hora Shastra 24.118; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 onward; Astrology of Professions, by A.K. Gour, page 17 =+3
+!if {L10@11} :: The person has wealth, happiness and a cheerful mind. Large networks and big organisations open the way. ^ Brihat Parashara Hora Shastra 24.119; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 onward; Astrology of Professions, by A.K. Gour, page 17 =+3
+!if {L10@12} :: The person spends through officials and worries in spite of skill. Foreign places, hospitals and work behind the scenes suit them. ^ Brihat Parashara Hora Shastra 24.120; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 onward; Astrology of Professions, by A.K. Gour, page 17 =~3
 ===
 ## When the lord is strong or weak
 !rule Brihat Parashara Hora Shastra 21.2 and 21.3 :: A strong lord of house 10, exalted or in its own sign, gives fame and good work. A weak lord brings obstacles in work. ~+ A benefic beside it or a good house softens the trouble.
@@ -166,6 +280,53 @@ For Meera, Mars and Venus score close to each other. Mars gives targets and repa
 %kundli s=280 chart=imran hl=10b,11y || **Imran.** The rising sign is Virgo. House 10 is Gemini. // Its lord Mercury sits in house 11. Large networks and big organisations open the way. // Mercury scores 0, which is Middle. He needs time to build the network before he depends on it.
 %kundli s=280 chart=arjun hl=10b,12r || **Arjun.** The rising sign is Taurus. House 10 is Aquarius. // Its lord Saturn sits in house 12, debilitated and Weak with −3. // His road goes through distance, patience and work behind the scenes. A posting far from home fits this picture.
 !example To Arjun: "Do not measure yourself against friends who found work quickly. Your chart shows a long road that starts away from home. A field where seniority counts will reward you."
+## Conditions and their meanings
+The house of the lord is only the first half. A companion or a look from another planet completes the meaning.
+%list ch8 | The lord of house 10 with a condition
+!if {L10@1 & L10+L1} The lord of house 10 is in house 1 with the lord of house 1 :: The person starts something new and becomes famous for it. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 =+3
+!if {L10@2 & malefic+L10 or L10@2 & malefic>L10} The lord of house 10 is in house 2 and malefics afflict it :: The family business loses money, so records need care. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246; Astrology of Professions, by A.K. Gour, page 16 =-3
+!if {L10@3 & L10=weak} The lord of house 10 is in house 3 and weak :: The person rises slowly. Regular writing or speaking practice helps. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 =-3
+!if {L10@4 & L10=strong} The lord of house 10 is in house 4 and strong :: Officials favour the person, and land or property brings income. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 =+3
+!if {L10@4 & L4@4 & L9@4} The lord of house 10 is in house 4 with the lords of houses 4 and 9 :: The person can head a public body. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 =+3
+!if {L10@5 & L10+Jupiter or L10@5 & L10+Venus} The lord of house 10 is in house 5 with Jupiter or Venus :: The person prefers a simple and honest working life. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 247 =+3
+!if {L10@6 & Jupiter>L10 or L10@6 & Venus>L10} The lord of house 10 is in house 6 and Jupiter or Venus looks at it :: The person holds a post of authority and is trusted for character. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 247 =+3
+!if {L10@6 & Saturn>L10} The lord of house 10 is in house 6 and Saturn looks at it :: The pay stays low for long. A new certificate is the way out. ^ Astrology of Professions, by A.K. Gour, page 16 =-3
+!if {L10@6 & L10+Sun or L10@6 & L10+Mars} The lord of house 10 is in house 6 with the Sun or Mars :: Medicine or surgery can suit the person. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 263 =+3
+!if {L10@7 & L10+L7} The lord of house 10 is in house 7 with the lord of house 7 :: The person wins respect in a distant place, and the partner helps the work. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 264 =+3
+!if {L10@8 & L10+Jupiter} The lord of house 10 is in house 8 with Jupiter :: The person teaches or studies deep and spiritual subjects. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 247; Astrology of Professions, by A.K. Gour, page 17 =+3
+!if {L10@9 & Jupiter>L10} The lord of house 10 is in house 9 and Jupiter looks at it :: Others come to the person for guidance. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 248 =+3
+!if {L10@9 & L10+Sun} The lord of house 10 is in house 9 with the Sun :: Government service or medicine suits the person. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 264 =+3
+!if {L10@9 & L10+Mercury & Mercury=strong} The lord of house 10 is in house 9 with a strong Mercury :: The person goes far away for study and research. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 265 =+3
+!if {L10@9 & L10+Saturn} The lord of house 10 is in house 9 with Saturn :: The person heads an industry or a labour office. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 265 =+3
+!if {L10@10 & L10=weak} The lord of house 10 is in house 10 and weak :: The person depends on others and must build self respect through skill. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 248 =-3
+!if {L10@11 & L10+L11} The lord of house 10 is in house 11 with the lord of house 11 :: The person runs more than one successful business and employs many people. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 265; Astrology of Professions, by A.K. Gour, page 17 =+3
+!if {L10@11 & malefic+L10 or L10@11 & malefic>11} The lord of house 10 is in house 11, and malefics afflict that house :: Friends become rivals, so agreements must be written. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 248 =-3
+!if {L10@12 & benefic>L10} The lord of house 10 is in house 12 and benefics look at it :: The person heads a hospital, a home or a closed institution. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 266 =+3
+!if {L10@12 & L10+Rahu} The lord of house 10 is in house 12 with Rahu :: Offers of fast money can come. The person must refuse unclear work. ^ Astrology of Professions, by A.K. Gour, page 17 =-3
+!if {L10@1,4,7,10,11} :: Government or public work is supported. ^ Jataka Tattva N.43 =+3
+!if {L1+L10} The lords of houses 1 and 10 are together :: Trade suits the person. ^ Jataka Tattva N.3 =+3
+!if Several benefics look at house 10 :: Trade suits the person, and customers trust them. ^ Jataka Tattva N.1 =+1
+!if {L10+L3 or L10<>L3 or L10>L3 or L3>L10} The lords of houses 10 and 3 have a link :: The period of the lord of house 3 helps more than the period of the lord of house 10. ^ Bhavartha Ratnakara 12.4 =~2
+!if {L10+L11 or L10<>L11 or L10>L11 or L11>L10} The lords of houses 10 and 11 have a link :: The period of the lord of house 11 brings the rise. The period of the lord of house 10 gives mixed results. ^ Bhavartha Ratnakara 9.11; Bhavartha Ratnakara 9.12 =+4
+%list ch8-special | Special combinations of the lord of house 10
+!combo The lord of house 10 is in house 5 and the lord of house 4 is in house 10, with help from the lord of house 5 or 9 :: The person reaches the highest level of their field. ^ Jataka Tattva N.96 =+4
+!combo The lords of houses 1, 4 and 9 are in house 10, and none is debilitated or combust :: The person holds a high seat of authority. ^ Sarvartha Chintamani 4.156 =+4
+## One weighing
+Arjun has Saturn, the lord of house 10, in house 12.
+%reading chart=arjun list=ch8-houses,ch8,ch8-special
+**What you say:** "Work away from your home town or inside a large institution suits you. Watch your expenses and keep good company around you."
+!together Support is much bigger for the lord of house 10 :: The road of its house is open, so name the work of that house first. ^ Modern practice
+!together Pressure is much bigger for the lord of house 10 :: The road is right but slow. Advise savings and one extra skill. ^ Modern practice
+!together Support and pressure of the lord are close :: The good result comes in its better period, and the hard one in the other. ^ Modern practice
+!together The lord is in a good house but weak :: The road is right, and the person walks it slowly. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 248; Modern practice
+!together The lord is in house 6, 8 or 12 but strong :: The person becomes an expert in service, crisis or distant work. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 248; Modern practice
+!together Benefics and malefics both look at the lord in house 9 :: The person earns well through teaching, healing or the family's work, with some disputes. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 248; Modern practice
+!mistake You say that the lord in house 6, 8 or 12 spoils the career. :: Name the kind of work that belongs to that house.
+!mistake You read the house of the lord without its strength. :: Read the road first and the ease second.
+!mistake You promise a Raja Yoga when the lords of houses 9 and 10 meet. :: Check first if either of them owns house 8 or 11.
+!point The house of the lord shows the road that work takes.
+!point A companion or a look from another planet completes the meaning.
+!point The result shows most clearly in the period of the planet that is named.
 ?? The lord of house 10 is in house 3. Which roads do you name? :: Name writing, media, sales and work with short trips.
 ?? The lord of house 10 is in house 8. What practical advice do you add? :: Keep savings for the gaps, and choose a field where change is normal.
 ?? When does the link between the lords of houses 9 and 10 lose force? :: It loses force when one of them also owns house 8 or house 11.

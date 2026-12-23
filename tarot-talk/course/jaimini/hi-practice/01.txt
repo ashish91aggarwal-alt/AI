@@ -43,6 +43,17 @@
 House 11 ko jo help milti hai, us par Lalit ke liye ek sentence likhiye.
 %blank 2
 @@ **Lalit ke liye ek sentence:** Aapki income doosre logon se judi hai, isliye har shared kharcha writing mein rakhiye.
+%% new sheets
+%sheet easy | 2 | 15 | Is nazar ka kya matlab hai?
+%drill condmean list=aspects-planet,aspects-group,aspects-combo n=10 seed=11
+%sheet easy | 4 | 15 | Is argala ka kya matlab hai?
+%drill condmean list=argala-planet,argala-size,argala-combo n=10 seed=12
+%sheet medium | 4 | 25 | Lalit ke house 10 par kaun si argala hai?
+%drill find chart=lalit set=help10 n=8 seed=21
+%sheet hard | 2, 4 | 30 | Yamini ke house 7 ki argala ka weight
+%drill weigh chart=yamini set=help7
+@@ !example Yamini ki shaadi ko kai taraf se support hai, aur koi cheez use nahi rokti. Woh family aur friends ki help le sakti hai.
+%% end of new sheets
 ====
 %answers
 @ch 3 | Seven karakas | Yahan sab kuch degrees se decide hota hai. Unhe dhyan se padhiye.
@@ -107,5 +118,26 @@ Karaka aur uska main house likhiye.
 %sheet medium | 26 | 25 | Insaan aur uska kaam kitne paas hain?
 %drill amatya chart=alka,bharat,daksha,firoz,girish,heena
 @@ Jis jagah par mehnat likha hai, uska matlab failure kabhi nahi hota. Aap keh sakte hain, "Pehli position mein patience chahiye, aur time ke saath aapka kaam aasaan hota jaata hai."
+%% new sheets
+%sheet easy | 6 | 15 | Yeh Atmakaraka ke baare mein kya kehta hai?
+%drill condmean list=ak-company,ak-combo n=10 seed=13
+%sheet easy | 7 | 15 | Houses mein kaam aur life partner ke karaka
+%drill condmean list=amk-house,dk-house n=10 seed=14
+%sheet medium | 7 | 15 | Baaki karakas kya kehte hain?
+%drill condmean list=family-karaka,gk,karaka-combo n=10 seed=15
+%sheet medium | 8 | 15 | Is link ka kya matlab hai?
+%drill condmean list=karaka-links,lord-links,links-combo n=10 seed=16
+%sheet medium | 7 | 25 | Karakas ki conditions dhoondhiye: Firoz
+%drill find chart=firoz set=karakas n=8 seed=22
+%sheet hard | 2, 6 | 30 | Heena ke Atmakaraka ka weight
+%drill weigh chart=heena set=self
+@@ !example Pyaar, art aur achhe teachers Heena ko aage badhate hain. Use nayi cheezein chahiye aur gussa bhi aa sakta hai, isliye ek clear goal uski help karta hai.
+%sheet hard | 2, 7 | 30 | Tejas ke karakas ka weight
+%drill weigh chart=tejas set=karakas
+@@ !example Kaam Tejas ki strong side hai, aur authority wale log use notice karte hain. Use bhai-behen ke saath paise ki baat likhkar rakhni chahiye aur kam jhagde chunne chahiye.
+%sheet hard | 2, 8 | 30 | Lalit ke chart ke links ka weight
+%drill weigh chart=lalit set=links
+@@ !example Lalit partner, teachers aur ghar ke through aage badhta hai. Thodi mehnat ke baad kaam se santosh milta hai, aur use rest karna seekhna hai.
+%% end of new sheets
 ====
 %answers

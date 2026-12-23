@@ -1,0 +1,74 @@
+@ch 15 | Star ke saath tithi, triads aur Anandadi | Ek din par teen parts mil sakte hain. Aap achhe triads, nuksan wale triads aur 28 Anandadi names seekhte hain.
+@can star ke saath tithi check karna; triad nikaalna; Anandadi naam ginna; Tripushkara samjhana
+>> Aapne ek baar mein do parts check kiye hain. Ab aap teen dekhte hain. Search chhoti ho jaati hai, kyunki achha triad zyada tar tests pehle hi pass kar chuka hota hai.
+## Star ke saath tithi
+!rule Kalaprakasika 35 :: Important shuruaat se bachte hain jab Anuradha doosri tithi par ho, teenon Uttara stars teesri par hon, Magha ya Hasta paanchvi par ho, Rohini aathvi par ho, aur Chitra ya Swati terahvi par ho.
+%list tithistar | Star ke saath tithi
+!if Anuradha tithi 2 par hai :: Achha star shuruaat ke liye apna support kho deta hai. ^ Kalaprakasika 35 =-2
+!if Uttara Phalguni, Uttara Ashadha ya Uttara Bhadrapada tithi 3 par hai :: Foundation ya wedding aage badhayi jaati hai. ^ Kalaprakasika 35 =-2
+!if Magha ya Hasta tithi 5 par hai :: Paanchvi tithi akeli achhi hai, lekin yeh pair achha nahi hai. ^ Kalaprakasika 35 =-2
+!if Rohini tithi 8 par hai :: Important shuruaat ke liye is pair se bachte hain. ^ Kalaprakasika 35 =-2
+!if Chitra ya Swati tithi 13 par hai :: Important shuruaat ke liye is pair se bachte hain. ^ Kalaprakasika 35 =-2
+!if Tithi aur star ki deity same hai :: Is deity ki worship khaas taur par theek hai. ^ Brihat Samhita 99.3 =+2
+===
+## Nuksan wale triads
+%list triadbad | Weekday, tithi aur star
+!combo Sunday, tithi 5 aur Krittika milte hain :: Is triad ko Visha kehte hain, isliye din chhod diya jaata hai. ^ Kalaprakasika 35 =-5
+!combo Monday, tithi 2 aur Chitra milte hain :: Is triad ko Visha kehte hain, isliye din chhod diya jaata hai. ^ Kalaprakasika 35 =-5
+!combo Tuesday, Purnima aur Rohini milte hain :: Is triad ko Visha kehte hain, isliye din chhod diya jaata hai. ^ Kalaprakasika 35 =-5
+!combo Wednesday, tithi 7 aur Bharani milte hain :: Is triad ko Visha kehte hain, isliye din chhod diya jaata hai. ^ Kalaprakasika 35 =-5
+!combo Thursday, tithi 13 aur Anuradha milte hain :: Is triad ko Visha kehte hain, isliye din chhod diya jaata hai. ^ Kalaprakasika 35 =-5
+!combo Friday, tithi 6 aur Shravana milte hain :: Is triad ko Visha kehte hain, isliye din chhod diya jaata hai. ^ Kalaprakasika 35 =-5
+!combo Saturday, tithi 8 aur Revati milte hain :: Is triad ko Visha kehte hain, isliye din chhod diya jaata hai. ^ Kalaprakasika 35 =-5
+## Help karne wale triads
+%list triadgood | Weekday, tithi aur star
+!combo Sunday ko tithi 5 ya 7 aur Pushya, Hasta ya Mula hai :: Teenon parts agree karte hain, aur start ko blessing milti hai. ^ Kalaprakasika 35 =+5
+!combo Monday ko tithi 5 ya 7 aur Mrigashira, Swati ya Shravana hai :: Teenon parts agree karte hain, aur start ko blessing milti hai. ^ Kalaprakasika 35 =+5
+!combo Tuesday ko tithi 5 ya 7 aur Ashwini, Rohini, Uttara Phalguni, Uttara Ashadha, Purva Bhadrapada ya Uttara Bhadrapada hai :: Teenon parts agree karte hain, jabki Tuesday ko sirf paanchvi tithi ho to pair jala hua hota hai. ^ Kalaprakasika 35 =+4
+!combo Wednesday ko tithi 5 ya 7 aur Ashwini, Purva Phalguni, Purva Ashadha ya Purva Bhadrapada hai :: Teenon parts agree karte hain, aur start ko blessing milti hai. ^ Kalaprakasika 35 =+4
+!combo Thursday ko tithi 13 aur Punarvasu, Purva Ashadha ya Revati hai :: Teenon parts agree karte hain, aur start ko blessing milti hai. ^ Kalaprakasika 35 =+5
+!combo Friday ko tithi 1, 6 ya 11 aur Uttara Phalguni, Swati ya Shatabhisha hai :: Teenon parts agree karte hain, aur start ko blessing milti hai. ^ Kalaprakasika 35 =+5
+!combo Saturday ko tithi 2, 7 ya 12 aur Rohini, Swati ya Dhanishta hai :: Teenon parts agree karte hain, aur start ko blessing milti hai. ^ Kalaprakasika 35 =+5
+===
+## Tripushkara: result jo repeat hota hai
+Jab tithi 2, 7 ya 12 Sunday, Tuesday ya Saturday ko ho aur chhe stars mein se ek ho, to us din ko [[Tripushkara|din jisme maana jaata hai ki gain ya loss teen baar repeat hota hai]] kehte hain. Chhe stars Krittika, Punarvasu, Uttara Phalguni, Vishakha, Uttara Ashadha aur Purva Bhadrapada hain.
+%list pushkara | Repeat hone wale din
+!combo Tripushkara chal raha hai, aur insaan savings, gold ya zameen khareedta hai :: Maana jaata hai ki gain phir se aata hai. ^ Jyotish Sarva Sangrah, page 130 =+4
+!combo Tripushkara chal raha hai, aur insaan loan leta hai ya family ki zameen bechta hai :: Maana jaata hai ki loss phir se aata hai, isliye paper doosre din sign hota hai. ^ Jyotish Sarva Sangrah, page 130 =-4
+!combo Wahi weekday aur tithi Mrigashira, Chitra ya Dhanishta ke saath hain :: Is din ko Dvipushkara kehte hain, aur maana jaata hai ki result do baar aata hai. ^ Common tradition =~3
+!caution Treatment ya padhai ka loan calendar ka wait nahi karta. Doctor ya school ko usi din pay kijiye jis din zaroorat ho.
+===
+## Anandadi: har din ka ek naam
+[[Anandadi|28 naamon ka set, weekday aur star ke har pair ke liye ek]] har din ko 28 mein se ek naam deta hai. Ginti 28 stars se hoti hai, kyunki Uttara Ashadha aur Shravana ke beech Abhijit rakha jaata hai.
+%data anandadi
+%steps Pehla star dhoondhiye :: Friday ki ginti Uttara Ashadha se shuru hoti hai. || Din ke star tak giniye :: 21 May 2027 ko star Anuradha hai. Uttara Ashadha 1 hai, Abhijit 2, Shravana 3, aur ginti aage chalti hai. Revati 8 hai, Ashwini 9 aur Anuradha 25. || Naam padhiye :: Number 25 Rakshasa hai.
+%data ananames
+^ Jyotishsar, pages 166 aur 167. Har naam apne matlab jaisa result deta hai. Bold letters wale naamon se bachte hain.
+%list ananda | Anandadi naam
+!if Naam Ananda, Prajapati, Saumya, Dhwaja, Shrivatsa, Chhatra, Mitra ya Manasa hai :: Naamon ka matlab khushi, order, gentleness, honour aur friendship hai, aur din inhe support karta hai. ^ Jyotishsar, pages 166 aur 167 =+1
+!if Naam Siddhi, Shubha, Amrita, Matanga, Sthira ya Vardhamana hai :: Naamon ka matlab success, nectar, firmness aur growth hai, aur din inhe support karta hai. ^ Jyotishsar, pages 166 aur 167 =+1
+!if Naam Dhwanksha, Padma, Musala ya Chara hai :: In chaaron par books agree nahi karti, isliye naam nahi gina jaata. ^ Jyotishsar, pages 166 aur 167 =~1
+!if Naam Kaladanda, Dhumra, Vajra, Mudgara ya Lumbaka hai :: Naam harsh hai, isliye baaki parts saaf achhe hone chahiye. ^ Jyotishsar, pages 166 aur 167 =-1
+!if Naam Utpata, Mrityu, Kana, Gada ya Rakshasa hai :: Naam harsh hai, isliye baaki parts saaf achhe hone chahiye. ^ Jyotishsar, pages 166 aur 167 =-1
+===
+### Weighing ka example: Friday aur Anuradha
+Chapter 14 ka bada table is pair ko Siddha kehta hai. Anandadi naam Rakshasa hai. Pehla naam direct list se aata hai aur uske 3 points hain. Ginti wale naam ka 1 point hai.
+%reading list=pairstar,ananda rows=2,21
+Support pressure se teen guna hai. Din use hota hai, aur rising sign care se chuna jaata hai.
+!remember Ek harsh naam kabhi date decide nahi karta. Saare parts jodiye, aur client ko total bataiye.
+!together Triad achha hai, aur weekday aur tithi ka pair burnt hai :: Triad count hota hai, kyunki teen parts agree karte hain aur pair ki jagah lete hain. ^ Modern practice
+!together Pairs ki table Siddha kehti hai, aur Anandadi naam harsh hai :: Pair ke 3 points hain aur naam ka 1, isliye din care ke saath use ho sakta hai. ^ Modern practice
+!together Din Tripushkara hai, aur kaam achha hai :: Maana jaata hai ki achha result repeat hota hai, isliye savings aur zameen suit karte hain. ^ Jyotish Sarva Sangrah, page 130
+!together Support kam se kam pressure ka double hai :: Teeno parts agree karte hain, isliye sirf insaan aur hour check karna baaki hai. ^ Modern practice
+!together Pressure kam se kam support ka double hai :: Hour search kiye bina hi din chhod dete hain. ^ Modern practice
+!together Support aur pressure ek doosre ke paas hain :: Harsh naam ko chhote weak point ki tarah batate hain, aur hour care ke saath chunte hain. ^ Modern practice
+!mistake Ek harsh Anandadi naam ki wajah se date chhod dete hain. :: Is naam ka sirf 1 point hai, isliye pehle saare parts jodte hain.
+!mistake Tripushkara ko special din maan kar us din loan sign karte hain. :: Maana jaata hai ki loss bhi repeat hota hai, isliye paper wait karta hai.
+!mistake Anandadi ki counting mein 27 stars lete hain. :: Isme 28 stars hain, kyunki Abhijit joda jaata hai.
+!point Visha triad us din ki search khatam kar deta hai.
+!point Achha triad din ke zyada tar tests pehle hi pass kar chuka hota hai.
+!point Treatment ya school ki fee usi din dete hain jis din zaroorat ho.
+?? Monday ko paanchvi tithi aur Swati hai. Yeh kya hai? :: Yeh achha triad hai, aur 5 points ka support deta hai.
+?? Anandadi ki ginti mein 28 stars kyun hain? :: Uttara Ashadha aur Shravana ke beech Abhijit joda jaata hai.
+?? Client Tripushkara ke din loan lena chahta hai. Aap kya kahenge? :: Aap doosra din suggest karenge, kyunki maana jaata hai ki loss repeat hota hai. Treatment ka loan wait nahi karta.
+?? Star Rohini hai aur tithi aathvi. Book kya kehti hai? :: Book important shuruaat se bachne ko kehti hai.

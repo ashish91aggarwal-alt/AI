@@ -39,7 +39,47 @@ Do checks alag baat kahein, to bolne se pehle yeh table dekhiye. Check 9 ka nahi
 %data main_sheet
 %data main_result
 Teeno votes haan kehte hain, isliye support High hai. Yeh koi promise nahi hai. Iska matlab hai ki zyada tar checks match ko support karte hain.
-!remember Support ko High, Medium ya Low likhiye. Use kabhi khushi ke percentage mein mat badliye.
+## Condition aur matlab: das checks aur teen votes
+%list sheet
+!if Stars, Charts aur Time, teeno haan kehte hain :: Support High hai. ^ Modern practice =+5
+!if Charts aur ek aur vote haan kehte hain :: Support Medium hai, aur woh strong vote par tika hai. ^ Modern practice =+3
+!if Stars aur Time haan kehte hain, aur Charts nahi kehta hai :: Paper par support Medium hai. Couple ko bataiye ki bada vote nahi mila hai. ^ How to Judge a Horoscope, Volume 2, page 66 =~3
+!if Ek hi vote haan kehta hai :: Support Low hai. Decision phir bhi couple ka hai. ^ Modern practice =-3
+!if Koi vote haan nahi kehta :: Har taraf se support Low hai. Do sabse mushkil topics bataiye aur har ek ke liye ek agreement dijiye. ^ Modern practice =-5
+!if Check 1 ka answer nahi hai, aur check 2 ka haan :: Total kam hai, aur koi bada zero nahi rehta. Kai chhote kutas weak hain. ^ Jyotish Sarva Sangrah, page 49 =~1
+!if Check 1 ka answer haan hai, aur check 2 ka nahi :: Pandrah points na milne par bhi total pass hota hai. Aaram aur paise ki baat kijiye. ^ Jyotish Sarva Sangrah, page 49 =-2
+!if Check 4 ka answer nahi hai :: Ek insaan mein dosha hai, aur doosra chart support nahi deta. Jhagde ka rule pehla agreement hai. ^ Jyotishsar, page 90 =-3
+!if Checks 5 aur 6 dono ka answer haan hai :: Har insaan apni taraf se shaadi nibha sakta hai, isliye couple strong jagah se shuru karta hai. ^ How to Judge a Horoscope, Volume 2, page 66 =+4
+!if Checks 5 aur 6 dono ka answer nahi hai :: Support doosre checks se aur saath bitaye hue time se aana chahiye. ^ How to Judge a Horoscope, Volume 2, page 66 =-4
+!if Check 7 ka answer haan hai :: Dono ek doosre ke paas achhe se aaram karte hain. ^ Prasna Marga 21.52 =+2
+!if Check 7 ka answer nahi hai :: Dono ko ek doosre se thoda shaant time chahiye. ^ Prasna Marga 21.52 =-2
+!if Check 8 ka answer haan hai :: Lords, Moon link aur houses, sab dikhate hain ki dono ek doosre ki life mein fit hote hain. ^ Prasna Marga 20.34 and 20.47 =+3
+!if Check 8 ka answer nahi hai :: Dono alag tareeke se rehte hain, isliye unhe andaaza lagane ki jagah poochna chahiye. ^ Prasna Marga 20.34 =-2
+!if Check 9 ka answer nahi hai :: Shaadi ki picture dono ke mann mein alag hai. Dono ko apni wishes likhni chahiye. ^ Modern practice =-2
+!if Check 10 ka answer nahi ya aadha hai :: Aane wale saalon ke liye plan chahiye. Match khud nahi badalta. ^ KP Reader 4, chapter on the meeting of two dashas =-1
+### Sheet par special combinations
+%list sheet-special
+!combo Charts ko theek 4 points milte hain, aur unme se kam se kam do points aadhe answers se aate hain :: Haan halka hai, isliye un aadhe answers ke naam bataiye jin par woh tika hai. ^ Modern practice =~3
+!combo Gana 0 ya 1 deta hai, aur check 4 ka answer nahi hai :: Baat mein sabse zyada time gusse ko dijiye, kyunki stars aur charts dono isi ko topic batate hain. ^ Modern practice =-4
+!combo Bhakoot bina cancellation ke 0 hai, aur ek chart mein house 2 ka lord Weak hai :: Baat mein sabse zyada time paise ko dijiye, kyunki stars aur charts dono isi ko topic batate hain. ^ Modern practice =-4
+!combo Graha Maitri 3 se kam hai, aur check 8 ka answer nahi hai :: Ek doosre ko samajhna mann mein bhi mushkil hai aur roz ki life mein bhi. Couple ko har din ek khula question poochna sikhaiye. ^ Modern practice =-4
+!combo Graha Maitri 4 ya 5 hai, aur check 8 ka answer haan hai :: Ek doosre ko samajhna mann mein bhi aasan hai aur roz ki life mein bhi. Yeh couple lagbhag har jhagda sulajha sakta hai. ^ Jyotish Sarva Sangrah, page 59, and Prasna Marga 20.34 =+4
+### Aarav aur Ishita ka weighing
+%reading couple=main list=sheet,sheet-special rows=1,11,14,17
+!together Stars, Charts aur Time teeno haan kehte hain. :: Support High hai. Phir bhi woh ek check bataiye jise dhyan chahiye. ^ Modern practice
+!together Teen votes mein se koi nahi, ya ek hi haan kehta hai. :: Support Low hai. Couple ko zyada mehnat aur zyada baat chahiye, aur decision unka hi hai. ^ Modern practice
+!together Do votes haan kehte hain. :: Support Medium hai. Bataiye ki kaun sa vote missing hai aur wahan kya help karega. ^ Modern practice
+!together Purana verse aur aaj ki practice alag baat kehti hain. :: Verse ka weight zyada hai. ^ Modern practice
+!together Weight 3 ki ek condition ek taraf hai aur weight 1 ki teen conditions doosri taraf. :: Badi condition se decision hota hai. Chhoti conditions se aapke words tay hote hain. ^ Modern practice
+!together Weight 2 ki do conditions ek hi topic ke baare mein hain. :: Unhe weight 4 ki ek condition ki tarah maaniye. ^ Modern practice
+!together Weights support dikhate hain, aur teen votes Low dikhate hain. :: Pehle achhi baat bataiye, aur honestly bataiye ki kam checks use support karte hain. Votes batate hain ki aap kitne sure hain. ^ Modern practice
+!together Couple ek doosre se pyaar karta hai, aur sheet Low hai. :: Prasna Marga 21.54 pyaar ko doosre agreements se upar rakhti hai. Mushkil topics mein unki help kijiye. ^ Modern practice
+!mistake Aap das checks ke bahar ke remarks ke liye extra points de dete hain. :: Unhe apne words ke liye rakhiye aur votes waise hi rehne dijiye.
+!mistake Aap support ko percentage bana dete hain. :: High, Medium ya Low boliye, aur reasons bataiye.
+!mistake Jo check judge nahi ho sakta, use aap andaaze se bhar dete hain. :: Use khaali chhodiye aur reason likhiye.
+!point Stars mein teen checks hain, Charts mein chhe aur Time mein ek.
+!point Stars ko 2 points chahiye, aur Charts ko 4.
+!point Haan ka 1, aadhe ka ½ aur nahi ka 0 ginte hain.
 ## Ek sheet jo aap copy kar sakte hain
 | Check | Vote | Aapka answer |
 | <span style="white-space:nowrap">**1.** 36 points</span> | Stars | |

@@ -21,10 +21,10 @@ Ise dekh kar udaas mat hoiye. Age sirf batati hai ki kaun sa planet apne aap cha
 ## Health mein combust aur retrograde planets
 Dono words basic course mein aa chuke hain. Yahan unka health wala use hai.
 | State | Kaisa lagta hai | Kya help karta hai |
-| **Combust** | Planet ki baat kaam ya ego ke neeche chhup jati hai, isliye der se pata chalti hai. | Us baat par seedha question poochhiye. |
+| **Combust** | Planet ki baat kaam ya ego ke neeche chhup jati hai, isliye der se pata chalti hai. | Us baat par seedha question poochiye. |
 | **Retrograde** | Baat wapas aati hai, ya use dobara dekhna padta hai. | Purani reports rakhiye aur compare kijiye. |
 ^ Baar baar aane wali takleef ke liye retrograde planet ka use Prashna Tantra se hai, jo ek moment par pooche gaye questions ki book hai. Birth chart ke liye yeh practical reading hai.
-Harish ke Mangal aur Budh combust hain. Isliye thakan, chhoti chot ya chinta unhe der se pata chal sakti hai. Seedha poochh kar aap unki help karte hain.
+Harish ke Mangal aur Budh combust hain. Isliye thakan, chhoti chot ya chinta unhe der se pata chal sakti hai. Seedha pooch kar aap unki help karte hain.
 !example "Aapne last time blood pressure aur aankhein kab check karwayi thi? Bahut kaam karne walon ko yeh baatein aksar der se dikhti hain."
 ## Border degrees
 Jahan water sign khatam hota hai, wahan fire sign shuru hota hai. Yeh Cancer aur Leo ke beech, Scorpio aur Sagittarius ke beech, aur Pisces aur Aries ke beech hota hai. Is border ka naam hai [[gandanta|woh border jahan water sign khatam aur fire sign shuru hota hai]].
@@ -32,9 +32,61 @@ Jahan water sign khatam hota hai, wahan fire sign shuru hota hai. Yeh Cancer aur
 %kundli s=280 chart=om hl=1g,4b || **Om** ka Lagna Virgo hai. House 1 ka lord Budh Sagittarius mein 1.4 degree par hai. // Usne abhi Scorpio se border cross kiya hai. Bade modern border se woh border par hai. Patle purane border se woh bahar hai. // Score card par Budh Strong hai.
 Border cross karke aaya strong planet us insaan jaisa hai jo abhi naye sheher mein aaya ho. Woh kaam kar sakta hai, par use set routine chahiye. Hum iska itna hi use karte hain.
 !caution Is word se parents ko kabhi mat daraiye. Kuch purani books mein father ko mahino tak aise bachche se door rehne ko kaha gaya hai. Isse nuksan hota hai, aur kisi astrologer ko yeh nahi bolna chahiye. Bachche ko pyaar, doodh, vaccines aur bachchon ka doctor chahiye.
+## Planet combust ho to
+
+%list combust
+!if {Moon=combust} :: Feelings aur neend duty ke peeche chhup jaate hain. Poochiye: "Aap rest karte hain, ya sirf rukte hain?" ~~ {Moon=own or Moon=exalted} ^ Horasara 10.33 =-1
+!if {Mars=combust} :: Gussa aur chhoti chot der se dikhte hain. Poochiye: "Kya aapko aise neel dikhte hain jo yaad nahi kaise lage?" ~~ {Mars=own or Mars=exalted} ^ Horasara 11.22 =-1
+!if {Mercury=combust} :: Kaam ke beech nerves aur skin ignore ho jaate hain. Poochiye: "Aapne bina screen ka din last time kab rakha tha?" ~~ {Mercury=own or Mercury=exalted} ^ Horasara 12.22 =-1
+!if {Jupiter=combust} :: Weight, sugar aur advice ignore ho jaate hain. Poochiye: "Aapne blood sugar last time kab test kiya tha?" ~~ {Jupiter=own or Jupiter=exalted} ^ Horasara 13.23 =-1
+!if {Venus=combust} :: Private health aur khushi peeche reh jaate hain. Poochiye: "Kya koi private baat hai jo doctor ko dikhani chahiye?" ~~ {Venus=own or Venus=exalted} ^ Modern practice =-1
+!if {Saturn=combust} :: Joint pain aur age ko ego ki wajah se ignore kiya jata hai. Poochiye: "Kya aap apna dard family se chhupate hain?" ~~ {Saturn=own or Saturn=exalted} ^ Horasara 15.18 =-1
+## Planet retrograde ho to
+
+%list retrograde
+!if {Mars=retrograde} :: Purani chot aur purana gussa wapas aate hain. ^ Modern practice =-1
+!if {Mercury=retrograde} :: Skin ki takleef, nerves aur adhoore tests wapas aate hain. ^ Modern practice =-1
+!if {Jupiter=retrograde} :: Weight aur digestion baar baar badalte hain. ^ Modern practice =-1
+!if {Venus=retrograde} :: Private takleef aur sweets wapas aate hain. ^ Modern practice =-1
+!if {Saturn=retrograde} :: Joint pain aur purani thakan wapas aate hain. ^ Modern practice =-1
+!if {L6=retrograde} :: Jis takleef ka treatment ho chuka hai, use dobara check karwana hai. ^ Modern practice =-1
+!if {L1=retrograde} :: Insaan purani habits mein wapas chala jata hai. ^ Modern practice =-1
+## Planet ki age yeh ho to
+
+%list ages
+!if House 1 ke lord ki age Adult hai. :: Body apne aap poori strength deti hai. ^ Brihat Parashara Hora Shastra 45.3 se 45.4 =+3
+!if House 1 ke lord ki age Youth hai. :: Strength aadhi ready hai, aur training use poora karti hai. ^ Brihat Parashara Hora Shastra 45.3 se 45.4 =+2
+!if House 1 ke lord ki age Infant hai. :: Strength hai, par use protection chahiye. ^ Brihat Parashara Hora Shastra 45.3 se 45.4 =~1
+!if House 1 ke lord ki age Old hai. :: Strength kam hai, isliye use bachaiye. ^ Brihat Parashara Hora Shastra 45.3 se 45.4 =-2
+!if House 1 ke lord ki age Worn out hai. :: Mehnat se zyada roz ka support zaroori hai. ^ Brihat Parashara Hora Shastra 45.3 se 45.4 =-3
+!if House 6 ke lord ki age Old ya Worn out hai. :: Takleef mein force kam hai. Yeh achhi khabar hai. ^ Brihat Parashara Hora Shastra 45.3 se 45.4 =+2
+!if Helper planet ki age Infant ya Worn out hai. :: Helper achha hai, par slow hai. Ise ek habit se strong kijiye. ^ Brihat Parashara Hora Shastra 45.3 se 45.4 =~1
+### State ke special combinations
+
+%list state-combinations
+!combo Planet combust hai, par apne ya exalted sign mein hai :: Planet ki zyada tar force bani rehti hai. ^ Modern practice =~3
+!combo Planet combust bhi hai aur debilitated bhi :: Yeh hissa weak bhi hai aur chhupa hua bhi. Seedha poochiye. ^ Modern practice =-4
+!combo Planet retrograde bhi hai aur debilitated bhi :: Kai books ise phir se strong maanti hain. Ise strong par irregular padhiye. ^ Uttara Kalamrita 2.6 =~3
+!combo Planet retrograde bhi hai aur exalted bhi :: Planet strong hai, par ek jaisa kaam nahi karta. ^ Uttara Kalamrita 2.6 =~3
+!combo Planet ki age Adult hai, aur woh apne sign mein hai :: Helper ke liye isse achhi state nahi hai. ^ Brihat Parashara Hora Shastra 45.3 se 45.4 =+4
+!combo Planet Weak hai, aur border degree par hai :: Planet ko settled routine chahiye. ^ Modern practice =-3
+!combo Planet border degree par hai, aur Guru use dekhta hai :: Border ka danger hat jata hai. ^ Modern practice =~1
+**States ko weigh kaise karein.** Sign pehle aata hai, combust hona doosre number par, aur age aur chaal sabse baad mein. Apne sign mein baitha Old planet bhi achha planet hai.
 ## Practice
 %data ages_kavita
 ?? Kavita ka Chandra Cancer mein 11.4 degree par hai. Uski age haath se check kijiye. :: Cancer even sign hai. Even sign mein 6 se 12 degree Old hai. Yaani table sahi hai.
 ?? Wahi Chandra apne sign mein hai. Woh jaaga hai ya soya? :: Jaaga hua hai, kyunki apne sign mein hai. Do methods se do answer mile, isliye score card main rahega, jisme woh Strong hai.
 ?? Kavita ka kaun sa planet Adult hai? :: Budh, Gemini mein 17.0 degree par. Woh apne sign mein bhi hai, isliye dono methods se yeh unka sabse achha planet hai.
-?? Client ke house 6 ka lord retrograde hai. Kya poochhenge? :: "Kya koi purani takleef beech beech mein wapas aati hai? Purani reports rakhiye aur doctor ko dikhaiye."
+?? Client ke house 6 ka lord retrograde hai. Kya poochenge? :: "Kya koi purani takleef beech beech mein wapas aati hai? Purani reports rakhiye aur doctor ko dikhaiye."
+!together Planet ki states ka support kaafi zyada hai :: Planet khud kaam karta hai, isliye uski habit mein mehnat kam lagti hai. ^ Modern practice
+!together Planet ki states ka pressure kaafi zyada hai :: Planet ko roz support chahiye, aur uski baat ka seedha question poochiye. ^ Modern practice
+!together Planet ki do states opposite results deti hain :: Pehle sign ko maaniye, aur doosri state ko note samjhiye. ^ Modern practice
+!together Planet apne sign mein hai, par uski age Old hai :: Woh phir bhi achha planet hai, kyunki sign pehle aata hai. ^ Modern practice
+!together Planet combust hai aur debilitated bhi :: Baat weak bhi hai aur chhupi hui bhi, isliye seedha poochiye. ^ Modern practice
+!together Planet retrograde hai aur debilitated bhi :: Woh strong hai, par regular nahi. ^ Uttara Kalamrita 2.6
+!mistake Har sign mein age ka ek hi order lena. :: Even signs mein order ulta kijiye.
+!mistake Gandanta bolkar parents ko darana. :: Settled routine, pyaar, vaccines aur bachchon ke doctor ki baat kijiye.
+!mistake Age ko score card se upar rakhna. :: Score card hi main measure hai.
+!point 12 se 18 degree har sign mein Adult hai.
+!point Combust planet ki baat der se dikhti hai, aur retrograde planet ki baat wapas aati hai.
+!point Pehle sign aata hai, phir combust, aur aakhir mein age aur motion.

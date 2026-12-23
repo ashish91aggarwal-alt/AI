@@ -1,0 +1,35 @@
+@level 4 | Events aur dates | Aap pandrah date questions solve karte hain. | season open ya band batana; event ke stars batana; teen starts compare karna; weak point batana
+@ch 10 | Events ki lists | Client ke liye list use karne se pehle uski lines seekhiye.
+%sheets
+%sheet medium | 25 | 20 | Kya season open hai?
+%drill season
+%sheet easy | 26 to 34 | 15 | Ek star aur kai events
+%drill starevent n=10 seed=1
+%sheet medium | 26 to 34 | 15 | Event ko kaun se stars suit karte hain?
+%drill eventstar n=8 seed=2
+%sheet medium | 26 | 20 | Wedding ka din
+%drill condmean list=wedstar,wedday n=10 seed=1
+%sheet hard | 26 | 20 | Couple
+%drill condmean list=wedperson n=10 seed=2
+%sheet hard | 26 | 20 | Ceremony ka chart
+%drill condmean list=wedchart n=10 seed=3
+%sheet medium | 28 | 20 | Naye ghar mein entry
+%drill condmean list=homelist n=10 seed=4
+%sheet medium | 28 | 20 | Pehla stone
+%drill condmean list=foundlist n=10 seed=5
+%sheet medium | 29 | 20 | Journey ki shuruaat
+%drill condmean list=travellist,travelway n=10 seed=6
+%sheet medium | 30 | 20 | Business ka pehla din
+%drill condmean list=shoplist n=10 seed=7
+%sheet medium | 30 | 20 | Job ka pehla din
+%drill condmean list=joblist n=10 seed=8
+%sheet medium | 31 | 20 | Loans
+%drill condmean list=loanlist n=8 seed=9
+%sheet medium | 31 | 20 | Vehicle
+%drill condmean list=carlist n=8 seed=10
+%sheet medium | 32 | 20 | Padhai ki shuruaat
+%drill condmean list=studylist n=10 seed=11
+%sheet medium | 33 | 20 | Baby ka naming
+%drill condmean list=naminglist n=10 seed=12
+====
+%answers

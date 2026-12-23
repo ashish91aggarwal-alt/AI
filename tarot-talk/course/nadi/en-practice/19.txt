@@ -1,0 +1,12 @@
+@ch 19 | Children and parenting | Conditions, combinations, and two new charts.
+%sheets
+%sheet easy | 23 | 15 | Children and parenting: the conditions
+%drill condmean list=children n=9 seed=1087 high=62
+%sheet easy | 23 | 15 | Children and parenting: the conditions once more
+%drill condmean list=children n=9 seed=1088 high=62
+%sheet medium | 23 | 12 | Children and parenting: the special combinations
+%drill condmean list=children-combo n=5 seed=1089 high=92
+%sheet medium | 23 | 15 | Children and parenting: search in the chart of Naresh
+%drill condfind chart=naresh list=children,children-combo n=9 seed=1090
+%sheet hard | 23 | 20 | Children and parenting: weigh the chart of Kusum
+%drill condweigh chart=kusum list=children,children-combo rows=7

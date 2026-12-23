@@ -1,0 +1,173 @@
+@ch 4 | House 5 ke planets aur us par nazar daalne wale planets | House ka guest apna mood laata hai, aur nazar daalne wala planet yahi kaam door se karta hai.
+@can house 5 ke har planet ka achha aur mushkil roop padh sakenge; teen sabse strong nazar padh sakenge; ulte mood wale do guests ko tol sakenge
+
+>> Guest ko teen steps mein padhiye. Pehle planet ka nature lijiye, phir uski strength, aur phir is Lagna ke liye uske houses.
+
+## House 5 mein nau planets
+%list guests
+!if {Sun@5} :: Parent proud, warm aur saaf guide hota hai. ~~ {malefic>5} ~n Pressure mein aaya Surya zyada expect karta hai. ^ Bhrigu Sutras 1.51 =+2
+!if {Moon@5} :: Parent soft hai aur bachche ke paas rehta hai. ~~ {moon=shrinking} ~n Mood aur chinta aati jaati rehti hai. ^ Brihat Jataka 20.4 =+2
+!if {Mars@5} :: Parent himmat wala aur playful hai, par jaldbaazi aur gusse ko ek pause chahiye. ~~ {Jupiter>5} ^ Jataka Parijata 8.72 =-2
+!if {Mercury@5} :: Parent aur bachche ke beech baat-cheet, padhai aur mazaak hota hai. ~~ {malefic>5} ^ Jataka Parijata 8.72 =+2
+!if {Jupiter@5} :: Yahan samajh, trust aur achhi advice hai, aur ummeedein badi hain. ~~ {Jupiter=debilitated or Jupiter=combust} ^ Bhrigu Sutras 5.24 =+2
+!if {Venus@5} :: Yahan pyaar, art aur achha ghar hai, aur bachche ko zyada comfort mil sakta hai. ~~ {Venus=combust} ^ Jataka Parijata 8.73 =+2
+!if {Saturn@5} :: Speed slow hai, aur parent patient aur responsible hai. ~~ {benefic>5} ~x {Saturn=own or Saturn=exalted} ^ Chamatkar Chintamani 7.5 =-2
+!if {Rahu@5} :: Rasta naya ya modern hai, aur mind is par restless rehta hai. ~~ {benefic>5} ~x {rising=Sagittarius,Capricorn,Pisces} ~n Tab house 5 Aries, Taurus ya Cancer hota hai. ^ Jataka Tattva G.156 =-2
+!if {Ketu@5} :: Rishta shaant aur spiritual hai, aur parent ko apne upar doubt ho sakta hai. ~~ {benefic>5} ~x {rising=Sagittarius,Capricorn,Pisces} ~n Tab house 5 Aries, Taurus ya Cancer hota hai. ^ Chamatkar Chintamani 9.5 =-2
+!if {Rahu@11} :: Bachchon ki khushi aage ki life mein badhti hai. ^ Jataka Tattva G.182 =+1
+
+!caution Purani books mein is house ke Surya, Mangal, Shani, Rahu aur Ketu ke liye kaafi hard lines hain. Kuch mein loss ki baat hai. Woh lines clients ke liye nahi hain, aur Chapter 15 mein dikhaya gaya hai ki unka proof bhi weak kyun hai.
+
+===
+## Guru apne hi topic mein: purani debate
+Kuch books kehti hain ki natural ruler apne house mein baith kar use nuksan deta hai. Kuch iski taareef karti hain. Students pehla group padh kar aksar dar jaate hain.
+
+| Kahan likha hai{34} | Kya likha hai{42} | Kaise use karein{24} |
+| Phaladeepika 15.26 | Doosre logon ki raay hai ki house 5 ka Guru is house ko pareshan karta hai. | Author ne doosron ki raay likhi hai. |
+| Jataka Parijata 13.30 aur 13.31 | House 5 mein Cancer, Sagittarius, Aquarius ya Pisces ka Guru kam bachche de sakta hai. | Yeh chaar signs tak limited hai. |
+| Bhrigu Sutras 5.24 | House 5 ka Guru samajhdaari aur family ka pyaar deta hai. | Bachche achha karte hain. |
+| Jataka Tattva G.159 | House 5 mein strong Guru ho aur house 1 ke lord ki nazar ho, to bachche milte hain. | Strength hi condition hai. |
+| Saral Jyotish Part 1, page 172 | Doosre benefics ki help ke bina is house ki achhai halki feel hoti hai. | Doosra helper dhoondhiye. |
+
+%steps Guru ki strength dekhiye :: Strong Guru house ko support karta hai. || Doosra helper dhoondhiye :: Shukra, Chandra ya house 5 ke lord ki nazar doubt hata deti hai. || Mushkil side ko translate kijiye :: "Aap bahut badi ummeed rakhte hain, isliye chhoti khushiyon ko bhi giniye."
+
+===
+## House 5 par nazar daalne wale planets
+Har planet ki normal nazar apne se seventh house par hoti hai. Mangal apne se house 4 aur 8 ko bhi dekhta hai, Guru 5 aur 9 ko, aur Shani 3 aur 10 ko.
+
+%list lookers
+!if {Jupiter>5} :: Yahan achha support, trust aur sahi advice hai. ^ Jataka Parijata 13.16 =+1
+!if {Venus>5} :: Is topic ke aas paas pyaar aur comfort hai. ~~ {Venus=combust} ^ Brihat Parashara Hora Shastra 16.12 =+1
+!if {Mercury>5} :: Saaf baat-cheet aur sahi information help karti hai. ^ Brihat Parashara Hora Shastra 16.12 =+1
+!if {L5>5} :: Lord apne hi house ko dekh raha hai, isliye house apna dhyan khud rakh leta hai. ~n Yeh hard planet ke liye bhi sach hai. ^ Phaladeepika 15.1 =+3
+!if {Saturn>5} :: Speed slow hai, aur duty ki feeling strong hai. ~~ {Jupiter>5 or Venus>5} ~x {L5=own} ^ Modern practice =-1
+!if {Mars>5} :: Yahan energy aur jaldbaazi hai, aur kabhi kabhi medical help raste ka hissa hoti hai. ~~ {Jupiter>5} ~x {rising=Aries,Scorpio,Sagittarius,Cancer} ~n Tab Mangal house 1 ya house 5 ka lord hota hai. ^ Phaladeepika 15.10 =-1
+### Special combinations
+%list guests-combinations
+!combo {Mercury>5 & Jupiter>5 & Venus>5} :: Teen helpers saath mein house ko dekhte hain, isliye bachchon ko bahut achha support hai. ~+ {L5=strong} ^ Brihat Parashara Hora Shastra 16.12 =+4
+!combo {Jupiter@5 & L1>5} :: Guru ke saath client ki apni mehnat bhi judi hai, aur yeh bachchon ko support karta hai. ^ Jataka Tattva G.159 =+4
+!combo {Jupiter@5 & Rahu@5} :: Trust aur bechaini saath rehte hain, isliye client ek hi din mein believe bhi karta hai aur doubt bhi. ~~ {Venus>5 or Mercury>5} ^ Modern practice =-3
+!combo {Mars@5 & Saturn>5} :: Mind ka ek hissa jaldi karta hai aur doosra delay. Dates ke saath likha hua plan couple ki help karta hai. ~~ {Jupiter>5} ^ Modern practice =-3
+!combo {malefic@5 & benefic@10} :: Bachchon ki khushi late aati hai, aur kaam ya achha naam pehle aata hai. ^ Jataka Tattva G.172 =-3
+
+!tip Mangal ke liye "medical help" wali baat modern practice hai. Mangal cuts aur operations ka planet hai, isliye kai astrologers ise treatment se jodte hain. Client ko kabhi na kahein ki operation hoga.
+
+====
+## Ulte mood wale do guests
+%kundli s=245 chart=pooja hl=5g,11y || **Pooja** ka birth 18 June 1994 ko 7:20 AM par Delhi mein hua. // Lagna Gemini hai, aur house 5 Libra hai. // Wahan Guru aur Rahu baithe hain. Mangal house 11 se, apne sign Aries se, is house ko dekhta hai.
+
+%reading chart=pooja list=guests,lookers,guests-combinations
+
+%steps Helper ka naam likhiye :: Guru trust aur achhi advice laata hai. Woh enemy ke sign mein hai, aur retrograde hai. || Hard planets ke naam likhiye :: Rahu naya rasta aur bechaini laata hai. Mangal energy aur jaldbaazi laata hai. || Mark likhiye :: Ek helper aur do hard planets house ko touch karte hain, isliye mark mixed hai. || Ek sentence mein kahiye :: "Aapko trust hai ki yeh hoga, aur saath hi aapka mind ek plan se doosre plan par bhaagta hai."
+
+## Practice
+%kundli s=225 chart=joel hl=5g || **Joel** ka Lagna Taurus hai, aur house 5 Virgo hai.
+
+?? Joel ke chart mein kaun se planets house 5 ko touch karte hain? :: Wahan koi planet nahi baitha. Guru house 11 mein Pisces se use dekhta hai, kyunki house 5 Guru se seventh hai.
+?? House ko kaun sa mark milta hai? :: Ise achha mark milta hai, kyunki ek helper hi ise touch karta hai.
+?? Joel aage chal kar kaise parent honge? :: Woh patience aur achhe principles se sikhayenge. Virgo isme chhoti baaton ki care jodta hai.
+?? Client ke house 5 mein Shani hai aur use dar lag raha hai. Aap kya kahenge? :: Shani slow speed aur duty ki strong feeling se juda hai. Bahut se careful aur pyaar karne wale parents ke chart mein yeh hota hai. Body ke baare mein yeh kuch nahi batata.
+
+===
+## Yeh chapter short mein
+!together Helpers ka weight hard planets se bahut zyada hai. :: Bachchon ke saath roz ka mood warm aur aasaan hai. ^ Modern practice
+!together Hard planets ka weight helpers se bahut zyada hai. :: Roz ka mood tight hai, isliye shaanti laane wali ek habit bataiye. ^ Modern practice
+!together Helpers aur hard planets ka weight lagbhag barabar hai. :: Client ek hi hafte mein khushi aur thakan dono feel karta hai. ^ Modern practice
+!together House mein helper aur hard planet saath baithe hain. :: Dono baatein sach hain, isliye pehle help aur phir mushkil bataiye. ^ Modern practice
+!together House mein hard planet hai, aur Guru ya Shukra use dekhte hain. :: Pressure rehta hai, aur woh kam ho jaata hai. ^ Modern practice
+!together Shani house ko dekhta hai, aur house ka lord bhi wahi hai. :: Woh house ko protect bhi karta hai aur slow bhi karta hai. ^ Modern practice
+!mistake Aap purani hard verses client ko padh kar sunate hain. :: "Slow", "naya" ya "restless" kahiye, aur loss ki baat kabhi na karein.
+!mistake Aapko lagta hai ki house 5 ka Guru hamesha bachchon ko nuksan deta hai. :: Guru ki strength dekhiye, aur doosra helper dhoondhiye.
+!mistake Mangal house ko dekhta hai, isliye aap operation bata dete hain. :: Itna hi kahiye ki kabhi kabhi medical help raste ka hissa hoti hai.
+!point Guest ko teen steps mein padhiye: nature, strength aur uske apne houses.
+!point Guest ke 2 points hain, aur nazar ka 1 point hai.
+!point Jo lord apne house ko dekhta hai, woh use protect karta hai, chahe woh hard planet ho.
+@ch 5 | Barah houses mein house 5 ka lord | Lord bachchon ke topic ko life ke kisi aur hisse mein le jaata hai.
+@can lord ka house dhoondh sakenge; barah jagah padh sakenge; ek hi jagah par strong aur weak lord ka farq bata sakenge
+
+>> Poore topic mein yeh sabse important line hai. Jab aap chart ke saare signs jodte hain, to iska weight sabse zyada hota hai.
+
+## Barah jagah
+%list lord-places
+!if {L5@1} :: Bachche aur padhai client ki pehchaan ka hissa hain. ~~ {L5=combust} ^ Brihat Parashara Hora Shastra 24.49 =+3
+!if {L5@2} :: Family badhti hai, aur bachche ghar ko proud karte hain. Weak lord relatives ka pressure laata hai. ~~ {L5=combust} ^ Brihat Parashara Hora Shastra 24.50 =+3
+!if {L5@3} :: Client is wish mein himmat aur mehnat lagata hai, aur busy life iske liye kam time chhodti hai. ~+ {Jupiter>L5} ^ Brihat Parashara Hora Shastra 24.51 =~3
+!if {L5@4} :: Ghar khush hai, aur naani ya daadi ki side help karti hai. ~~ {L5=combust} ^ Brihat Parashara Hora Shastra 24.52 =+3
+!if {L5@5} :: House ka lord apne ghar mein hai, aur khushi bachchon se aati hai. ~~ {malefic@5} ^ Brihat Parashara Hora Shastra 24.53 =+3
+!if {L5@6} :: Rasta roz ki care, treatment ya service se guzarta hai, aur thodi takraar ho sakti hai. ~~ {benefic>L5} ~x {L5=own} ^ Brihat Parashara Hora Shastra 24.54 =-3
+!if {L5@7} :: Couple is wish ko saath mein uthata hai, aur bachche respect laate hain. ~~ {L5=combust} ^ Brihat Parashara Hora Shastra 24.55 =+3
+!if {L5@8} :: Raste mein chinta aur intezaar hai, aur client is time se bahut kuch seekhta hai. ~~ {benefic>L5} ~x {L5=own} ^ Brihat Parashara Hora Shastra 24.56 =-3
+!if {L5@9} :: Bade log, teachers aur faith support dete hain. ~~ {L5=combust} ^ B. V. Raman, How to Judge a Horoscope 1, p.216 =+3
+!if {L5@10} :: Bachche active kaam ke aas paas bade hote hain aur respect laate hain. ~~ {L5=combust} ^ Brihat Parashara Hora Shastra 24.58 =+3
+!if {L5@11} :: Wish poori hoti hai, aur friends aur padhai help karte hain. ~~ {L5=combust} ^ Brihat Parashara Hora Shastra 24.59 =+3
+!if {L5@12} :: Rasta doori, hospital ya adoption se hokar jaata hai, aur kharche hote hain. ~~ {benefic>L5} ~x {L5=own} ^ Brihat Parashara Hora Shastra 24.60 =-3
+
+!caution House 6, 8 aur 12 ke liye purane verses mein kaafi hard words hain. Unhe "alag ya slow rasta" ki tarah translate kijiye. Random ginti mein 100 mein se 24 charts mein lord in teen houses mein se ek mein tha. Har chautha insaan bina bachchon ka nahi hota.
+
+===
+## Lord ki conditions aur unka weight
+%list lord-state
+!if {L5=exalted} :: Promise achha hai, aur bachche proud feeling se jude hain. ~~ {L5=combust} ^ Brihat Parashara Hora Shastra 16.16 =+3
+!if {L5=own} :: Lord apne sign mein hai, isliye bachchon se khushi hai. ~~ {L5=combust} ^ Brihat Parashara Hora Shastra 16.1 =+3
+!if {Jupiter+L5} :: Help aur achhi advice milti hai, chahe shuruaat mushkil ho. ~~ {Jupiter=combust} ^ Brihat Parashara Hora Shastra 16.16 =+3
+!if {Jupiter>L5} :: Teacher, bade insaan ya doctor se help milti hai. ^ Brihat Parashara Hora Shastra 16.16 =+3
+!if {L5=combust} :: Wish kaam ya ego ke peeche chhupi hai, isliye use bol kar kehna zaroori hai. ~x {L5=own or L5=exalted} ^ Phaladeepika 15.3 =-3
+!if {L5=debilitated} :: Zyada mehnat aur zyada support chahiye. ~x {Jupiter>L5} ~n Cancel hua debilitation bhi ise kaafi theek kar deta hai. ^ Phaladeepika 15.3 =-3
+!if {L5=retrograde} :: Bachchon ki khushi client ki soch se late aati hai. ^ Saral Jyotish Part 2, p.170 =-3
+### Special combinations
+%list lord-combinations
+!combo {L5+benefic & L5@angle or L5+benefic & L5@trine} :: Yeh topic jaldi khulta hai, aur doosron ki help milti hai. ~~ {L5+malefic} ^ Jataka Parijata 13.14 =+4
+!combo {L5@6,8,12 & benefic>5} :: Rasta slow hai, aur house khud protected hai. ^ Phaladeepika 15.5 =~3
+!combo {L5@6,8,12 & L5=own & !L5=combust} House 5 ka lord house 6, 8 ya 12 mein hai, apne sign mein hai, aur combust nahi hai :: Planet house 5 ke achhe results deta hai, aur mushkil house ka asar khatam ho jaata hai. ~n Virgo Lagna ke liye Aquarius ya Capricorn ka Shani iska example hai. ^ Phaladeepika 15.29 =+4
+!combo {L5@6,8,12 & L5=weak & !L5=own} House 5 ka lord house 6, 8 ya 12 mein hai, aur doosre planet ke sign mein weak hai :: Delay ke do signs saath hain, isliye support aur medical advice dates se zyada matter karte hain. ~~ {Jupiter>L5} ^ Phaladeepika 15.5 =-4
+
+## Jagah aur strength ko kaise tolein
+%steps Pehle strength dekhiye :: Basic course ka score card use kijiye. Strong lord ko +1, middle ko 0 aur weak ko −1 milta hai. || Phir jagah padhiye :: House rasta dikhata hai, aur strength batati hai ki rasta kitna aasaan hai. || Repair dhoondhiye :: Guru ki nazar, cancel hua debilitation ya saatve hisse ke chart mein achhi jagah weak lord ko theek kar sakti hai. || Raste ki baat kijiye :: "Rasta clinic se hokar jaata hai", yeh ek rasta hai. Yeh faisla nahi hai.
+
+====
+## Example: ek hi lord ke do mood
+%grid 2 s=215 chart=pooja hl=5g,2y :: **Pooja:** Shukra Libra ka lord hai aur house 2 mein Cancer mein baitha hai. || s=215 chart=manoj hl=5g :: **Manoj:** Surya Leo ka lord hai aur Leo mein hi baitha hai.
+
+| Question | Pooja | Manoj |
+| Lord kaun sa planet hai? | Shukra | Surya |
+| Woh kis house mein baitha hai? | House 2 | House 5 |
+| Woh kitna strong hai? | Weak hai, kyunki woh enemy ke sign mein hai. | Strong hai, kyunki woh apne sign mein hai. |
+| Jagah se kya pata chalta hai? | Family is wish ke bahut paas hai. | House ka lord apne ghar mein hai. |
+| Strength se kya pata chalta hai? | Family ki baatein Pooja par pressure banati hain. | Manoj ko bachchon ke saath aasaani se khushi milti hai. |
+
+Brihat Parashara Hora Shastra 16.16 mein house 2 achhi jagah hai, aur Pooja ka lord wahan weak hai. Dono baatein sach hain. Family is bachche ko bahut chahti hai, aur yahi pyaar pressure ban gaya hai.
+
+!example "Pooja, aapki family asli support hai, aur unke questions aapko thaka bhi dete hain. Ek insaan chuniye jo baaki sabko khabar de. Phir aapko ek hi baar answer dena padega."
+
+===
+## Example: mushkil house mein strong lord
+%kundli s=235 lagna=6 t=6:Shani;7:Guru hl=5g,6r || Is practice drawing mein **Lagna Virgo hai.** // House 5 Capricorn hai, aur uska lord Shani hai. // Shani house 6 mein Aquarius mein baitha hai. Yeh bhi uska apna sign hai.
+
+%steps Jagah :: House 6 service, treatment aur roz ki care ka house hai. || Strength :: Shani apne sign mein hai, isliye strong hai. || Dono ko jodiye :: Rasta slow ho sakta hai, aur steady hai. Regular appointments aur fix routine is chart ko suit karte hain.
+
+## Points kaise jodein: Manoj ka chart
+%reading chart=manoj list=lord-places,lord-state,lord-combinations
+
+## Practice
+%kundli s=225 chart=rahul hl=5g,8r || **Rahul** ka Lagna Aquarius hai. House 5 Gemini hai, aur uska lord Budh house 8 mein Virgo mein, Surya aur Mangal ke saath hai.
+
+?? Budh Virgo mein hai. Ismein achha kya hai? :: Virgo mein Budh exalted hota hai, aur yeh uska apna sign bhi hai.
+?? Phir score card ise weak kyun kehta hai? :: Yeh combust hai, house 8 mein hai, aur Mangal iske saath baitha hai. Yeh teen baatein sign ka diya hua fayda le leti hain.
+?? Raste ke baare mein aap kya kahenge? :: Raste mein chinta aur intezaar hai, aur Rahul akele hi iske baare mein sochte hain. Unhe apna plan wife aur doctor ke saath share karna chahiye.
+?? Is lord ko kya theek kar sakta hai? :: Aap saatve hisse ka chart dekhte hain. Agar wahi Budh wahan strong hai, to andar ka support bahar ki picture se behtar hai.
+
+===
+## Yeh chapter short mein
+!together Lord ki jagah aur strength dono support karte hain. :: Rasta khula hai, aur client us par aasaani se chalta hai. ^ Modern practice
+!together Lord ki jagah aur strength dono pressure laate hain. :: Rasta slow hai, isliye client ko plan, doctor aur achhi company chahiye. ^ Modern practice
+!together Jagah support karti hai, aur strength nahi karti. :: Rasta achha hai, aur client us par thak jaata hai. ^ Modern practice
+!together Lord house 6, 8 ya 12 mein hai, aur apne sign mein hai. :: Mushkil house ka asar kam ho jaata hai, aur planet achhe results deta hai. ^ Modern practice
+!together Lord achhe house mein hai, aur weak hai. :: Jagah friendly hai, aur client ko zyada mehnat aur help chahiye. ^ Modern practice
+!together Lord house 6, 8 ya 12 mein hai, aur weak hai. :: Delay ke do signs saath hain, isliye date se zyada doctor ki advice matter karti hai. ^ Modern practice
+!together Lord weak hai, aur Guru use dekhte hain. :: Help aati hai aur weakness ka ek hissa theek karti hai. ^ Modern practice
+!mistake Aap house 6, 8 ya 12 ko "bachcha nahi" padhte hain. :: Har chauthe chart mein lord wahan hota hai, isliye "alag ya slow rasta" kahiye.
+!mistake Aap jagah padhte hain aur strength bhool jaate hain. :: Pehle strength dekhiye, aur phir house padhiye.
+!mistake Aap repair bhool jaate hain. :: Guru ki nazar, cancel hui debilitation aur D7 mein achhi jagah dhoondhiye.
+!point Birth chart mein house 5 ke lord ka weight sabse zyada hai.
+!point House rasta dikhata hai, aur strength dikhati hai ki rasta kitna aasaan hai.
+!point Rasta aakhri faisla nahi hota.

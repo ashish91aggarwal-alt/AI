@@ -1,0 +1,188 @@
+@ch 38 | Clients: kaam, vehicles aur towns | Chaar log occupation, shop, car aur naye town ke baare mein poochhte hain, aur har case pehle question se remedy tak padha jaata hai.
+@can occupation ke question ka answer numbers aur chart se de payenge; business name, car aur town ko weigh kar payenge; bata payenge ki number kya decide nahi kar sakta
+>> Yeh chaar questions har week aate hain. Client lucky number maangta hai, aur uske peeche ek bada decision hota hai. Aap number padhte hain, aur phir dikhate hain ki asal mein kya zaroori hai.
+@client nikhil | Nikhil, 22, commerce ki padhai poori ki hai | Main kaun sa occupation choose karoon?
+%step ask
+Pune ke Nikhil Kale ne May 2026 mein commerce ki degree poori ki. Unke father chahte hain ki woh family ki clothes ki shop mein aa jaayein. Ek friend unke saath café kholna chahta hai. Unhe khud accounts aur taxes pasand hain. Woh chaar questions poochhte hain. Kaun sa kaam unhe suit karta hai? Kya unhe café kholna chahiye? Baad mein apne office ke liye kaun sa naam suit karta hai? Achha time kab shuru hota hai?
+!tip Young insaan se poochhiye ki woh bina kahe kya karta hai. Aksar occupation ka answer yahi hota hai.
+%step make
+%make chart=nikhil
+### Unke numbers
+%data bd_12_3_2004
+%data nw_NIKHIL_KALE
+%data nw_NIKHIL_KALE_ACCOUNTS
+%step read
+House 10 kaam dikhata hai, house 2 woh paisa dikhata hai jo tikta hai, aur house 6 roz ki duties wali job dikhata hai. Mulank ek chhota hint deta hai.
+| Hum kahan dekhte hain{24} | Hum kya dekhte hain | Iska matlab |
+| Mulank 3 aur Bhagyank 3 | Dono numbers Guru ke hain. | {p4} mein iske fields teaching, law, finance aur writing hain. Log unse advice lena pasand karte hain. |
+| House 10 | Surya house 10 mein hai. | Woh responsibility utha sakte hain, aur chahte hain ki log unhe dekhein. |
+| House 10 ka lord | Shani house 9 aur house 10 ka lord hai. Woh house 2 mein strong hai, jo paise ka house hai. | Paise, order aur patience wala kaam unhe bahut suit karta hai. |
+| House 2 ka lord | Budh house 11 mein debilitated hai, aur combust bhi hai. | Unhe income ki samajh hai, lekin calculation ko training aur checking chahiye. |
+| Guru | Guru house 4 mein hai aur house 10 ko dekhta hai. | Koi teacher ya bada adviser pehla rasta kholta hai. |
+| Shukra, comfort aur café ka ruler | Shukra house 12 mein Rahu ke saath weak hai. | Beauty aur comfort par paisa jaldi kharch hota hai. Café unke liye risk hai. |
+%step dasha
+%dashas chart=nikhil
+Budh ki mahadasha April 2036 tak hai. Budh house 2 ka lord hai, aur house 11 mein baitha hai. Isliye unke saamne accounts, trade aur income ke das saal hain, aur training weak Budh ko useful banati hai. Chandra ki antardasha 19 October 2027 tak hai. Chandra weak hai, isliye mood badalta hai, aur unhe bure din par decision nahi lena chahiye.
+%step gochar
+%gochar chart=nikhil
+Shani rising sign se house 11 mein hai, jo income ka house hai. Yeh steady kaam ka reward deta hai. Guru 25 January 2027 ko Chandra se house 9 mein jaata hai aur 26 June 2027 tak wahan rehta hai. Course, teacher ya pehli job ke liye yeh saal ka best time hai.
+%step weigh
+Hum unke kaam ke liye chart ko weigh karte hain.
+%reading chart=nikhil list=clientwork
+Phir hum saal ka theme weigh karte hain. Unka personal year 2026 mein 7 hai, yaani padhai ka saal. Personal year 2027 mein 8 hai, yaani paise aur career ka saal.
+%reading list=yearlist rows=8
+Phir hum Nikhil Kale Accounts naam ko weigh karte hain. Number 6 unhe suit karta hai, aur is trade ka planet Budh unke chart mein weak hai.
+%reading list=tradefit rows=2,5
+Chart accounts ko haan kehta hai, aur yeh bhi kehta hai ki pehle training aati hai.
+%step answer
+!ask High | Kaun sa kaam mujhe suit karta hai? :: Accounts, tax aur financial advice aapko suit karte hain. Aapke kaam ke house ka lord paise ke house mein strong hai, aur aapke number 3 ko advice dena pasand hai. Kisi achhe senior ke saath job se shuru kijiye.
+!ask Medium | Kya main apne friend ke saath café kholoon? :: Abhi nahi. Shukra kharche ke house mein weak hai, aur aapke paas iski training nahi hai. Har week ek ghanta accounts mein apne friend ki help kijiye.
+!ask Medium | Baad mein mere apne office ke liye kaun sa naam suit karta hai? :: Nikhil Kale Accounts se 15 aur 6 aata hai, jo aapke 3 ka friend hai, aur 15 easy hai. Pehle teen saal ka experience lijiye.
+!ask Medium | Achha time kab shuru hota hai? :: January ke end aur June 2027 ke beech course ya job dhoondhiye. Personal year 8 bhi kaam aur paise ko support karta hai.
+%step remedy
+%pick twohours :: Woh tax forms ki practice karte hain aur unhe ek tax adviser ko dikhate hain. || num5 :: Unka Budh weak hai, aur likhne se mann clear hota hai. || num2 :: Weak Chandra ki antardasha chal rahi hai, isliye neend pehle aati hai.
+%step close
+!example "Nikhil, aapke chart aur aapke number dono ko paise ka kaam aur achhi advice pasand hai. June se pehle ek accounts office mein training lijiye. Apne father se khulkar baat kijiye. Aap Sunday ko unki shop ke accounts dekh sakte hain, aur isse kisi ka nuksan nahi hota."
+@client mahesh | Mahesh, 47, bees saal baad job chhod rahe hain | Kya Vyas Masala meri masala shop ke liye achha naam hai?
+%step ask
+Mahesh Vyas bees saal se Jodhpur ki ek masala factory mein kaam kar rahe hain. Ab woh apni shop kholna chahte hain. Unhe teen names pasand hain: Vyas Masala, Marwar Masala aur Desi Masala. Unka cousin partner banna chahta hai, lekin unhone kuch likha nahi hai. Woh teen questions poochhte hain. Kaun sa naam achha hai? Shop kab kholni chahiye? Kya cousin ke saath shuru karna sahi hai?
+!tip Shop ke case mein ek bhi letter ginne se pehle savings, papers aur partner ke baare mein poochhiye.
+%step make
+%make chart=mahesh
+### Unke numbers aur teen names
+%data bd_23_8_1979
+%data pd_VYAS_MASALA__MARWAR_MASALA__DESI_MASALA
+%step read
+| Hum kahan dekhte hain{24} | Hum kya dekhte hain | Iska matlab |
+| Vyas Masala | Isse 6 aata hai. | Yeh Mulank 5 ke liye easy hai, aur Bhagyank 3 ka friend hai. Shukra number 6 aur achhe khaane ka ruler hai. |
+| Marwar Masala | Isse 11 aur 2 aata hai. | Yeh Mulank 5 ke liye easy hai, lekin 11 kehta hai ki promises check kijiye. |
+| Desi Masala | Isse 8 aata hai. | Yeh Mulank 5 ke liye easy hai, lekin bahut si shops yeh word use karti hain. |
+| House 1 | Surya house 1 mein apne sign mein hai. Wahan chaar aur planets bhi hain. | Woh strong insaan hain, aur apne pairon par khade hona chahte hain. |
+| House 10 ka lord | Shukra house 10 ka lord hai, aur house 1 mein hai. | Unke kaam par unka apna naam aur apna face hota hai. |
+| House 2 aur house 11 ka lord | Budh house 12 mein weak hai. | Paisa jaldi ja sakta hai, isliye accounts ko roz ki care chahiye. |
+| House 7 | House 7 ka lord Shani hai. Woh house 1 mein Rahu ke saath hai. | Partner se duty aur confusion aata hai, isliye sab kuch likha jaata hai. |
+%step dasha
+%dashas chart=mahesh
+Rahu ki mahadasha 2024 se hai, aur uski apni antardasha 12 June 2027 tak chalti hai. Rahu tez chalna aur bada shuru karna chahta hai. Uske baad Guru ki antardasha aati hai. Guru unke chart mein exalted hai aur house 5 ka lord hai, isliye tab achhi advice zyada strong hoti hai. Behtar order yeh hai ki abhi taiyaari kijiye aur June 2027 ke baad shop kholiye.
+%step gochar
+%gochar chart=mahesh
+Shani 3 June 2027 tak unke Chandra se house 8 mein hai. Yeh Dhaiya hai, yaani patience ka time. Shani 20 October 2027 se 23 February 2028 tak ek baar phir is jagah par aata hai. Isliye opening June 2027 ke middle aur October 2027 ki shuruaat ke beech achhi rehti hai, aur pehla bada kharcha March 2028 tak ruk sakta hai.
+%step weigh
+Hum Vyas Masala naam ko weigh karte hain. Ise bolna easy hai, yeh kaam dikhata hai, number unke liye easy hai aur Bhagyank ko suit karta hai, 6 food ko suit karta hai, aur isme unka family name hai.
+%reading list=bizname rows=2,3,4,6,9,11
+Phir hum cousin ko partner ki tarah weigh karte hain. Cousin ke numbers pata nahi hain, isliye sirf paper ginta hai.
+%reading list=partners rows=9
+Phir hum chart ko weigh karte hain.
+%reading chart=mahesh list=clientwork
+Naam ke liye saaf haan hai. Missing paper ke liye saaf nahi hai. Chart unke apne kaam ko support karta hai aur paise ke baare mein warning deta hai.
+%step answer
+!ask High | Kaun sa naam achha hai? :: Register mein free ho, to Vyas Masala lijiye. Log ise turant bol sakte hain, yeh aapka kaam dikhata hai, aur number 6 food aur aapke dono birth numbers ko suit karta hai.
+!ask Medium | Mujhe shop kab kholni chahiye? :: June 2027 tak taiyaari kijiye, aur June ke middle aur October ki shuruaat ke beech kholiye. Ho sake to tab tak apni job rakhiye. Phir opening ke dinon ki list se exact din choose kijiye.
+!ask High | Kya cousin ke saath shuru karna sahi hai? :: Sirf likhe hue agreement ke saath. Likhiye ki paisa kaun dega, decision kaun lega aur aap mein se ek kaise alag ho sakta hai. Cousin sign nahi karna chahta, to akele aur chhota shuru kijiye.
+%step remedy
+%pick register :: Board ke paise dene se pehle woh naam check karte hain. || agreement :: Unke partner wale house ka lord Shani, Rahu ke saath hai. || accountbook :: Paise ka lord Budh house 12 mein weak hai.
+%step close
+!example "Mahesh, board par aapka naam achha idea hai. Vyas Masala chhota hai, aur log is par trust karenge. Agle chhah months register, agreement aur accounts mein lagaiye. June ke middle ke baad kholiye, chhota shuru kijiye, aur ek poore saal ka paisa alag rakhiye."
+@client farida | Farida, 41, school teacher | Main apni pehli car ke liye kaun sa number loon?
+%step ask
+Farida Khan Hyderabad mein rehti hain aur apne do bachchon ke saath school jaati hain. Unhone chhoti car ke liye savings ki hain. Dealer 1004, 3210 aur 7000 numbers offer karta hai. 5005 ke liye woh badi fees maangta hai. Farida chaar questions poochhti hain. Kaun sa number unhe suit karta hai? Kya 5005 itne paise ke layak hai? Kya khareedne ka yeh achha time hai? Kaun sa colour achha hai?
+!tip Number ginne se pehle har month ki payment aur insurance ke baare mein poochhiye.
+%step make
+%make chart=farida
+### Unke numbers
+%data bd_14_1_1985
+| Last digits | Total | Mulank 5 ke liye | Bhagyank 2 ke liye |
+| 1004 | Isse 5 aata hai. | Yeh unka apna number hai. | Yeh easy hai. |
+| 3210 | Isse 6 aata hai. | Yeh easy hai. | Iska koi khaas link nahi hai. |
+| 7000 | Isse 7 aata hai. | Yeh easy hai. | Yeh friend hai. |
+| 5005 | Isse 10 aur phir 1 aata hai. | Yeh easy hai. | Yeh friend hai. |
+%step read
+| Hum kahan dekhte hain{24} | Hum kya dekhte hain | Iska matlab |
+| House 4 aur uska lord | Chandra house 4 ka lord hai, aur house 7 mein hai. | Car poori family ke kaam aati hai, sirf unke nahi. |
+| Shukra, vehicles ka ruler | Shukra house 11 mein hai, jo gains ka house hai. | Comfort unki apni income se aata hai. |
+| Shani | Shani house 10 ka lord hai. Woh house 8 mein weak hai. | Paisa dheere aata hai, isliye lamba loan bhaari hoga. |
+| Mangal | Mangal house 1 ka lord hai aur house 11 mein strong hai. | Woh active hain aur jaldi decision leti hain. Road par woh shaant rehti hain. |
+%step dasha
+%dashas chart=farida
+Shukra ki antardasha 30 August 2026 ko shuru hui aur October 2029 tak hai. Shukra vehicles ka ruler hai aur gains ke house mein hai, isliye car ki wish sahi time par aayi hai. Shani ki mahadasha simple car aur chhota loan maangti hai.
+%step gochar
+%gochar chart=farida
+Guru 25 January 2027 tak unke Chandra se house 11 mein hai aur khareedne ko support karta hai. Shani rising sign se house 12 mein hai, isliye roz ka kharcha mehsoos hota hai. Budget clear ho, to woh January mein khareed sakti hain. Woh Guru ke wapas aane tak bhi ruk sakti hain, yaani 26 June se 26 November 2027 tak ka time.
+%step weigh
+Hum number 1004 ko weigh karte hain. Yeh unka apna number hai, aur yeh 5 hai.
+%reading list=carfit,carnumber rows=1,5,15
+Phir hum 5005 ko weigh karte hain. Yeh unke Bhagyank ko suit karta hai, aur iski fees badi hai.
+%reading list=carfit rows=6,10
+Phir hum unke chart mein vehicle ko weigh karte hain.
+%reading chart=farida list=carchart
+Time car ko support karta hai. Free number unke liye mehnge number se behtar hai.
+%step answer
+!ask High | Kaun sa number mujhe suit karta hai? :: 1004 lijiye. Isse 5 aata hai, jo aapka apna number hai, aur iska koi extra kharcha nahi hai.
+!ask High | Kya 5005 itne paise ke layak hai? :: Nahi. Isse 1 aata hai, aur yeh aapke liye sirf easy hai. Fees ka paisa insurance aur achhe tyres mein lagaiye.
+!ask Medium | Kya khareedne ka yeh achha time hai? :: Haan, Shukra ki antardasha October 2029 tak vehicle ko support karti hai. Tab khareediye jab har month ki payment aapki income ke fifth part se kam ho. 25 January se pehle ke weeks ko extra support hai.
+!ask Medium | Kaun sa colour achha hai? :: White aur light grey number 5 ke colours hain, aur raat mein doosre drivers inhe achhe se dekh paate hain. Aapko koi aur colour pasand hai, to wahi lijiye.
+%step remedy
+%pick papersfirst :: Payment se pehle loan, insurance aur registration padhe jaate hain. || safedrive :: Dono bachche har din unke saath jaate hain. || accountbook :: Unka Shani weak hai, isliye roz ka kharcha notebook mein likha jaata hai.
+%step close
+!example "Farida, number 1004 aur light colour lijiye. Time achha hai, aur aapka apna number free hai. Sign karne se pehle loan ke papers ghar par aaram se padhiye. Car mein har insaan belt lagata hai, school ke chhote raste par bhi."
+@client ananya | Ananya, 27, software test karti hain | Main Gurugram ki job loon ya Pune ki?
+%step ask
+Ananya Mohanty Bhubaneswar mein apne parents ke saath rehti hain. Unke paas lagbhag same salary wali do job offers hain, ek Gurugram mein aur ek Pune mein. Parents ko dono ki chinta hai. Gurugram ka ek cousin unhe flat bhi bechna chahta hai. Woh teen questions poochhti hain. Kaun sa town unhe suit karta hai? Kya unhe flat khareedna chahiye? Woh parents ko kaise samjhaayein?
+!tip Town ko name sign se padhte hain. Dasha aur transit ko birth chart se padhte hain.
+%step make
+%make chart=ananya
+### Unke numbers aur do towns
+%data bd_20_6_1999
+%data nw_ANANYA_MOHANTY
+%data pd_GURUGRAM__PUNE
+%step read
+Unke naam ki pehli sound A hai. Yeh Krittika ke quarter 1 ki sound hai, isliye unka name sign Aries hai.
+| Count{30} | Gurugram | Pune |
+| Town ka star aur sign | Gu Dhanishta aur Aquarius ka hai. | Pu Hasta aur Virgo ka hai. |
+| Sign ka count | Aquarius, Aries se number 11 hai. | Virgo, Aries se number 6 hai. |
+| Letter groups | Group 1 aur group 2 ka koi khaas link nahi hai. | Group 1 aur group 6 ka koi khaas link nahi hai. |
+| Kakini | Unka rest 4 hai aur town ka 5. | Unka rest 0 hai aur town ka 5. |
+| 28 stars ke saath star count | Dhanishta se Krittika tak 8 hai. | Hasta se Krittika tak 19 hai. |
+| Town ka number | 27 se 9 aata hai, aur iska 2 se koi khaas link nahi hai. | 24 se 6 aata hai, aur iska 2 se koi khaas link nahi hai. |
+Ab aap birth chart dekhte hain.
+| Hum kahan dekhte hain{24} | Hum kya dekhte hain | Iska matlab |
+| House 1 | Budh house 1 mein apne sign mein hai. | Woh jaldi seekhti hain, aur nayi jagah par apna khayal rakh sakti hain. |
+| House 10 ka lord | Guru house 10 ka lord hai. Woh house 11 mein hai. | Kaam se income aur achhe contacts milte hain. |
+| House 4 ka lord | Budh house 4 ka bhi lord hai, aur house 1 mein hai. | Ghar unke mann mein saath chalta hai, aur mother ke saath rishta strong rehta hai. |
+| Shani | Shani house 11 mein Guru ke saath debilitated hai. | Shuruaat mein income dheere badhti hai. Overtime ki limit honi chahiye. |
+| Rahu | Rahu house 2 mein hai, jo paise ka house hai. | Bade offers mann ko kheenchte hain. Woh har promise check karti hain. |
+%step dasha
+%dashas chart=ananya
+Rahu ki mahadasha hai, aur Guru ki antardasha August 2026 se January 2029 tak hai. Guru house 10 ka lord hai aur house 11 mein baitha hai. Isliye zyada income wali nayi job is time ko suit karti hai. House 2 ka Rahu jaldi mein khareedne ke baare mein warning deta hai.
+%step gochar
+%gochar chart=ananya
+Shani rising sign se house 10 mein hai, isliye kaam bahut hai. Chandra se woh house 8 mein hai, yaani Dhaiya mein, aur 3 June 2027 tak patience maangta hai. Woh 20 October 2027 se 23 February 2028 tak ek baar wapas aata hai. Isliye pehla saal seekhne ka saal hai, flat ka saal nahi.
+%step weigh
+Hum pehle Gurugram ko weigh karte hain. Numbers pehli list se doosri list mein aage badhte hain.
+%reading list=townlist,townnumber rows=1,6,9,15
+Ab hum Pune ko weigh karte hain.
+%reading list=townlist,townnumber rows=3,6,10,15
+Phir hum nayi job ke liye chart ko weigh karte hain.
+%reading chart=ananya list=clientwork,clienthome
+Gurugram aage hai, lekin difference sirf chhota hint hai. Chart dono towns mein job ko support karta hai.
+%step answer
+!ask Medium | Kaun sa town mujhe suit karta hai? :: Purane counts mein Gurugram ko zyada support hai, aur Pune comfortable hai lekin shuruaat mein slow hai. Team, kaam tak ka rasta aur working hours compare kijiye. Dono barabar hon, to Gurugram lijiye.
+!ask High | Kya main apne cousin ka flat khareedoon? :: Abhi nahi. Shani patience maangta hai, aur paise ke house ka Rahu jaldi wale promises pasand karta hai. Pehle saal rent par rahiye, aur har paper ek lawyer ko padhne dijiye.
+!ask High | Main apne parents ko kaise samjhaaoon? :: Unhe job letter, address aur ek colleague ka phone number dikhaiye. Phir call ka ek fixed time rakhiye. Plan parents ko chart se zyada shaanti deta hai.
+%step remedy
+%pick trialstay :: Woh pehle months rent par rehti hain, aur kuch bada nahi khareedti. || quietphone :: Rahu ki mahadasha hai, aur kaam ke messages unki neend na le jaayein. || talk15 :: Har Sunday woh bina doosri screen ke parents se baat karti hain.
+%step close
+!example "Ananya, aapka chart nayi job ko support karta hai. Purane counts Gurugram ki taraf hain. Ho sake to dono offices dekhiye, aur shaam ko ghar ka rasta bhi dekhiye. Pehle ek room rent par lijiye, flat ko mana kijiye, aur har Sunday parents ko call kijiye."
+===
+!together Number, time aur practical side agree karte hain, jaise Farida ki car mein :: Support bahut bada hai. Haan boliye, aur safety ki baat kijiye. ^ Modern practice
+!together Naam achha hai, lekin agreement missing hai, jaise Mahesh ke case mein :: Pressure bahut bada hai. Paper sign hone se pehle kuch shuru nahi hota. ^ Modern practice
+!together Do towns ya do jobs lagbhag barabar hain :: Dono kareeb hain. Salary, team aur kaam tak ka rasta decide karte hain, aur counts chhota hint hain. ^ Modern practice
+!mistake Sirf Mulank se occupation choose karna. :: House 10, uska lord aur dasha padhiye. Mulank chhota hint hai.
+!mistake Success ki date dena. :: Bataiye ki period kise support karta hai, aur insaan usme kya kar sakta hai.
+!mistake Achhi dasha ki wajah se client ko job chhodne ko kehna. :: Savings aur pehli asli income din decide karti hain.
+!point Number chhote question ka answer deta hai, aur chart bade question ka.
+!point House 10 kaam dikhata hai, house 2 paisa, house 4 ghar aur vehicles, aur house 7 partners.
+!point Har client set mein se do se chaar remedies lekar jaata hai, aur kabhi zyada nahi.
+?? Nikhil ka Shani house 2 mein strong hai aur house 10 ka lord hai. Yeh kya dikhata hai? :: Paise, order aur patience wala kaam unhe suit karta hai.
+?? Mahesh June 2027 ke middle tak kyun rukte hain? :: Rahu ki antardasha aur Dhaiya June 2027 mein khatam hote hain, aur Guru help karna shuru karta hai.
+?? Farida badi fees dekar 5005 le sakti hain. Woh 1004 kyun leti hain? :: Isse 5 aata hai, jo unka apna number hai, aur yeh free hai.

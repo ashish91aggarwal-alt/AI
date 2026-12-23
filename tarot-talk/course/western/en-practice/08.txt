@@ -1,0 +1,49 @@
+@level 4 | Time | You fill transit sheets, and you read progressions, returns and eclipses. | find the house of a transit; read exact dates; explain a progressed Moon and a solar return
+@ch 8 | Transits | You use Chapters 29, 30 and 33.
+%sheets
+%sheet medium | 29 | 20 | Transits in the houses: Pooja
+%drill transithouse chart=pooja n=8 seed=101
+%sheet medium | 29 | 20 | Transits in the houses: Harish
+%drill transithouse chart=harish n=8 seed=102
+%sheet medium | 29 | 20 | Transits in the houses: Yash
+%drill transithouse chart=yash n=8 seed=103
+%sheet hard | 30 | 25 | Transits to birth planets: Bhavesh
+%drill transitasp chart=bhavesh n=8 seed=104
+%sheet hard | 30 | 25 | Transits to birth planets: Kavya
+%drill transitasp chart=kavya n=8 seed=105
+%sheet hard | 30 | 25 | Transits to birth planets: Suresh
+%drill transitasp chart=suresh n=8 seed=106
+%sheet hard | 30 | 30 | Transit sheet for 2027 and 2028: Aarti
+%drill dates chart=aarti
+%sheet hard | 30 | 30 | Transit sheet for 2027 and 2028: Deepak
+%drill dates chart=deepak
+%sheet hard | 30 | 30 | Transit sheet for 2027 and 2028: Manju
+%drill dates chart=manju
+%sheet hard | 30 | 30 | Transit sheet for 2027 and 2028: Zoya
+%drill dates chart=zoya
+%sheet easy | 29, 30 | 20 | How important is a transit?
+%drill condmean list=transit-house,transit-planets n=9 seed=107
+%sheet medium | 30 | 20 | Transit meanings
+%drill table ch=30 n=11 seed=108
+%sheet medium | 33 | 25 | Eclipses in a chart: Naveen
+%drill eclipse chart=naveen n=7
+%sheet medium | 33 | 25 | Eclipses in a chart: Esha
+%drill eclipse chart=esha n=7
+%sheet easy | 33 | 20 | Eclipses and fast planets: the meanings
+%drill condmean list=fast-transits n=8 seed=109
+%sheet easy | 30 | 10 | Cycles of age
+Write which cycle belongs to each client.
+| No.{7} | The client says{50} | Cycle |
+| 1 | I am 29, and I must decide what I want to be. | |
+| 2 | I am 41, and my old dream feels empty. | |
+| 3 | I am 50, and I want to help people with the pain that I know. | |
+| 4 | I am 58, and I want to put my life in order. | |
+| 5 | I am 36, and a new time of growth begins. | |
+| 6 | I am 21, and I want to leave my parents' house. | |
+@@ | No.{7} | Cycle{34} | Reason |
+@@ | 1 | First Saturn return | It comes between 28 and 30 and asks for a form of life. |
+@@ | 2 | Neptune square Neptune | It comes at about 41, and old dreams fade. |
+@@ | 3 | The Chiron return | It comes at about 50 and turns an old hurt into help. |
+@@ | 4 | Second Saturn return | It comes between 57 and 60. |
+@@ | 5 | The Jupiter return | Jupiter returns about every twelve years. |
+@@ | 6 | Uranus square Uranus | It comes at about 21 and asks for freedom. |

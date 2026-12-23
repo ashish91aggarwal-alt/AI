@@ -1,0 +1,74 @@
+@ch 34 | Bade ho chuke bachche | Ab kaam guide karna nahi, saath chalna hai.
+@can bade bachche ke saath rishta padh sakenge; shaadi, paise aur doori ke questions ke answer de sakenge; bade bachche ki privacy ka dhyan rakh sakenge
+
+>> Bachchon ke baare mein poochhne wale kai clients pachaas se upar ke hote hain. Woh us bete ke baare mein poochhte hain jo call nahi karta, us beti ke baare mein jiski shaadi late ho rahi hai, ya loan diye paise ke baare mein.
+
+## Pehle privacy ka ek rule
+Bade bachche ka apna chart hai, aur use privacy ka haq hai. Parent ka chart padhiye. Bade bachche ka chart tabhi padhiye jab woh khud haan kahe.
+
+%steps "Aap is rishte se kya chahte hain?" :: Parent ko shikayat nahi, ek wish batane dijiye. || "Aapke apne haath mein kya hai?" :: Reading mein sirf yahi hissa aata hai. || "Pichhli baar aapne kya kaha tha?" :: Pichhli call ke aakhri words aksar chup ka reason bata dete hain.
+
+## Kaun se houses bade bachche ki life dikhate hain?
+| Pehle bachche ke baare mein question | Parent ka house | Reason |
+| Bachche ki shaadi | 11 | Yeh house 5 se house 7 hai. |
+| Bachche ka kaam | 2 | Yeh house 5 se house 10 hai. |
+| Bachche ka paisa | 6 | Yeh house 5 se house 2 hai. |
+| Grandchildren | 9 | Yeh house 5 se house 5 hai. |
+| Doosre desh mein life | 4 | Yeh house 5 se house 12 hai. |
+
+===
+## Baad ke saalon ki conditions
+%list adult-child
+!if {L5@1,2,4} :: Bada bachcha paas rehta hai, ya aksar ghar aata hai. ^ Brihat Parashara Hora Shastra 24.52 =+3
+!if {L5@9,10,11} :: Bada bachcha achha karta hai aur parent ko proud feel karata hai, door se bhi. ^ Brihat Parashara Hora Shastra 24.59 =+3
+!if {L5@12} :: Bada bachcha door reh sakta hai, aur regular calls rishte ko warm rakhti hain. ^ Brihat Parashara Hora Shastra 24.60 =-3
+!if {L5@6,8} :: Paise aur purane jhagdon ke liye clear words aur likhe hue agreement chahiye. ^ Brihat Parashara Hora Shastra 24.54 =-3
+!if {benefic@9 or benefic>9} :: Grandchildren aur students khushi laate hain. ^ Phaladeepika 15.1 =+2
+!if {L11=strong} :: Bade bachche ko achha partner milta hai, aur family badhti hai. ^ Jataka Parijata 13.11 =+1
+!if {Saturn>1 or Saturn@1} :: Jab koi kaam na ho to parent strict ya lonely ho jaata hai, isliye apna ek kaam hona zaroori hai. ^ Modern practice =-1
+!if {Moon=strong} :: Parent ka dil warm rehta hai, aur sab unka swagat karte hain. ^ Phaladeepika 19.7 =+1
+!if {L4>L5 or L5>L4} :: Ghar hi sabke milne ki jagah rehta hai. ^ Modern practice =+1
+### Special combinations
+%list adult-child-combinations
+!combo {L5@12 & Jupiter>L5} :: Bachcha door rehta hai, aur respect bani rehti hai. ^ Phaladeepika 15.1 =+4
+!combo {L5@6,8 & L2=weak} :: Parent aur bachche ke beech paisa problem laata hai, isliye loan se gift behtar hai. ^ Phaladeepika 15.5 =-4
+!combo {L5@9,10,11 & Jupiter>L5} :: Bada bachcha success paata hai aur parent se advice maangta hai. ^ Brihat Parashara Hora Shastra 16.16 =+5
+
+====
+## Example: Grace aur Joel
+%grid 2 s=205 chart=grace hl=5g :: **Grace:** house 5 ka lord Chandra house 10 mein hai. || s=205 chart=joel hl=1g :: **Joel:** Lagna Taurus hai, aur Chandra Scorpio mein hai.
+
+%data bond_grace_joel
+
+### Points kaise jodein: Grace ka chart
+%reading chart=grace list=adult-child,adult-child-combinations
+
+### Points kaise jodein: dono charts
+Joel ka Lagna Grace ke Lagna se house 3 hai. Chandra signs 2 aur 12 door hain. Joel ka star Grace ke star se number 27 hai, aur yeh pyaare numbers mein se ek hai.
+%reading list=two-rising,two-moon rows=3,15,17
+
+Rishta strong hai. Chhoti takraar dono ke Chandra se aati hai: Grace ko ideas par baat karna pasand hai, aur Joel gehri feelings ke baare mein kam bolta hai.
+
+!example "Grace, Joel aapke paas hai, aur woh yeh words mein nahi kahega. Jab woh aapke ghar mein kuch repair karta hai, to yeh uska kehne ka tareeka hai. Hafte mein ek baar usse help maangiye, aur apni raay dene se pehle uski raay poochhiye."
+
+===
+## Practice
+?? Mother ka kaun sa house unke pehle bachche ki shaadi dikhata hai? :: House 11, kyunki yeh house 5 se house 7 hai.
+?? Father apni beti ke chart ki poori reading maangte hain. Beti 30 saal ki hai aur use pata nahi hai. Aap kya karenge? :: Aap sirf father ka chart padhte hain. Beti haan kahe, to aap uske liye bhi reading offer karte hain.
+?? House 5 ka lord house 12 mein hai, aur Guru use dekhte hain. Aap kya kahenge? :: Bachcha door reh sakta hai, aur respect bani rehti hai. Regular calls rishte ko warm rakhti hain.
+?? Client apne bete ko badi rakam loan dena chahta hai. Uske house 5 ka lord house 6 mein hai, aur house 2 ka lord weak hai. Aap kya advice denge? :: Aap clear words aur likhe hue agreement ki advice dete hain, aur kehte hain ki apni capacity ke andar diya gift loan se behtar hai.
+
+===
+## Yeh chapter short mein
+!together Baad ke saalon ka support bahut bada hai. :: Bachcha dil se paas rehta hai aur advice maangta hai. ^ Modern practice
+!together Baad ke saalon ka pressure bahut bada hai. :: Parent paise ki baat saaf karta hai, aur bina complaint ke call karta hai. ^ Modern practice
+!together Baad ke saalon ka support aur pressure paas paas hain. :: Parent advice dene mein ruk jaaye, to contact achha rehta hai. ^ Modern practice
+!together Parent ka chart doori dikhata hai, aur calls regular hain. :: Doori jagah ki hai, pyaar ki kami nahi. ^ Modern practice
+!together Rishta strong hai, aur Chandra signs 2 aur 12 door hain. :: Khatpat chhoti hai, aur baat karne ke do tareekon se aati hai. ^ Modern practice
+!together Bachche ka house mushkil hai, aur lord strong hai. :: Rishte mein mushkil din aate hain, aur rishta tikta hai. ^ Modern practice
+!mistake Aap bade bachche ka chart bina permission kholte hain. :: Sirf parent ka chart padhiye.
+!mistake Aap parent ko complaints ginane dete hain. :: Wish poochhiye, aur poochhiye ki parent ke apne haath mein kya hai.
+!mistake Aap bachche ka kaam house 1 se ginte hain. :: House 5 se giniye, isliye kaam house 2 hai aur shaadi house 11 hai.
+!point Kaam ab guide karne se saath chalne mein badalta hai.
+!point Bade bachche ko privacy ka right hai.
+!point Pichhli call ke aakhri words aksar khamoshi samjhate hain.

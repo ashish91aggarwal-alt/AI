@@ -41,6 +41,27 @@ Aarav has 2 and Ishita has 5. The rule would like the groom's number to be highe
 !rule How to Judge a Horoscope, Volume 2, page 70 :: The dosha grows in this order of houses: 2, 12, 4, 7 and 8.
 These two rules help you to choose your words. Mars in house 8 from the Moon needs a longer talk than Mars in house 2 from the rising sign. They do not change the answer on the sheet.
 !tip Some authors say that certain houses of Mars matter only for a man and others only for a woman. Use the same houses for both people. The two verses from Brihat Parashara Hora Shastra in this chapter also treat both charts in the same way.
+## Condition and meaning: Mars in the two charts
+%list mars-pair
+!if Neither person has the dosha :: The pair is balanced. ^ Jyotishsar, page 90 =+3
+!if Both have the dosha, and nothing cancels it :: The pair is balanced, because the same heat is on both sides. ^ Brihat Parashara Hora Shastra 80.48 and 80.49 =+3
+!if One or both have a cancelled dosha, and no dosha stays :: The pair is balanced. ^ Manglik Dosh: Karan aur Nivaran, page 3 =+3
+!if One has the dosha, and Saturn is in house 1, 4, 7, 8 or 12 of the other chart :: The other person can hold the heat with patience. Check 4 is a half. ^ Jyotish Sarva Sangrah, page 59 =+2
+!if One has the dosha, and Mars is in such a house of the other chart but is cancelled :: The other person knows this energy and can answer it. Check 4 is a half. ^ Phalit Rajendra, page 171 =+2
+!if One has the dosha, and Saturn, Rahu, Ketu or the Sun is in the same house of the other chart :: The house is under pressure on both sides, so the dosha is offset. ^ Manglik Dosh: Karan aur Nivaran, pages 2 and 9 =+2
+!if One has the dosha, and the other chart has no support :: The calmer partner needs a clear way to say stop. Check 4 is a no. ^ Jyotishsar, page 90 =-3
+!if Mars is in the same house in both charts :: One author calls this the best balance. ^ Manglik Dosh: Karan aur Nivaran, page 2 =+1
+!if Both have units, and they are equal or his are higher by up to one quarter :: The unit method accepts the match. ^ How to Judge a Horoscope, Volume 2, page 71 =+2
+!if Both have units, and they differ by more than this :: The unit method does not favour the match. Compare it with check 4 before you speak. ^ How to Judge a Horoscope, Volume 2, page 71 =-2
+### Special combinations
+%list mars-pair-special
+!combo One person has Mars in house 7, and the other has Saturn in house 7 :: One is hot and the other is cool. They balance each other when both know it. ^ Manglik Dosh: Karan aur Nivaran, pages 2 and 9 =+4
+!combo One has the dosha without support, and the two Mars signs are at a weak distance :: Anger is named twice, so agree on a pause word before the wedding. ^ How to Judge a Horoscope, Volume 2, page 69 =-4
+!combo One has the dosha, and the other gets 5 or more Moon points from the partner :: The calmer person truly feels calm beside the fast one, so the heat does less harm. ^ Prasna Marga 21.52 =+3
+### Weighed for two couples
+%reading couple=mars list=mars-pair,mars-pair-special rows=12,13
+%reading couple=p4 list=mars-pair,mars-pair-special rows=4,6,13
+The first table is for Karan and Divya. The second table is for Rahul and Lata, whose charts you check in the practice at the end of this chapter.
 ## Three couples, three answers
 ### Aarav and Ishita
 He has no dosha and hers is cancelled. The pair is balanced, so you write a yes.
@@ -55,6 +76,19 @@ Both have the dosha and neither is cancelled. The pair is balanced, so you write
 %steps Give the fact :: "Mars in your chart is linked with the house of marriage. Half of all people have such a placement." || Give the meaning :: "You act fast, and you may sound harsher than you intend." || Give the task :: "When you are angry, take twenty minutes alone. Then come back and finish the talk." || Give the limit :: "This is one check. It cannot decide the match."
 !rule Manglik Dosh: Karan aur Nivaran, page 16 :: The author advises Manglik people to work on their own temper and to be patient with their partner.
 !caution Never sell a symbolic marriage with a pot, a tree or an idol. Never sell a costly ritual or a coral. No old rule of matching needs them, and they make a person feel guilty for a birth time.
+!together Neither person has the dosha, or both have it. :: The pair is balanced. Check 4 is a yes. ^ Modern practice
+!together One person has the dosha, and the other chart has no support. :: Check 4 is a no. Give one agreement about anger and read the other nine checks. ^ Modern practice
+!together One person has the dosha, and Saturn or Mars supports it in the other chart. :: Check 4 is a half. One partner is fast, and the other can hold steady. ^ Modern practice
+!together The old rule says no, and the unit method says yes. :: Write the result of the old rule on the sheet, and tell the couple what the units show. ^ Modern practice
+!together The dosha stays, and the total is 27 or more. :: One modern book then drops the dosha. Keep check 4 as it is, and mention the book as a remark. ^ Modern practice
+!together Both have the dosha, and the family is still worried. :: Show them that the old rule itself calls this pair balanced. ^ Modern practice
+!mistake You reject a match because one person is Manglik. :: Look for support in the other chart and write a yes, a half or a no.
+!mistake You compare the two charts before you check the cancellations. :: Finish each chart first, and then compare the two results.
+!mistake You change the answer on the sheet because of the units. :: Keep the basic rule on the sheet and use the units for your words.
+!point The pair is balanced when both have the dosha or when neither has it.
+!point Mars or Saturn in house 1, 4, 7, 8 or 12 of the other chart gives a half.
+!point This is one check out of ten.
+## Practice
 %data p4_mangal
 %kundli s=280 chart=lata hl=1g,4b,7b,8r,12r || This is Lata's chart. // Rahul has the dosha from the rising sign and from the Moon. Find out whether her chart gives support.
 ?? Is Rahul's dosha cancelled? :: No. Mars is in Gemini in house 7. It is not in a sign that cancels the dosha, and Jupiter does not look at it.

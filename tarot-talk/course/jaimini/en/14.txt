@@ -41,6 +41,57 @@ The column "First answer" shows the sign before the correction. The column "Fina
 %kundli s=290 chart=meera || Meera's rising sign is Leo. // Find the Arudha of house 1, house 4, house 7 and house 10. // Her Scorpio uses Mars, and her Aquarius uses Saturn. // Check your answers with the table.
 %data arudha_meera
 !example **House 1.** From Leo to the Sun in Cancer you count 12. Count 12 from Cancer and you reach Gemini. // **House 4.** From Scorpio to Mars in Taurus you count 7, and you come back to Scorpio. Take the tenth sign from Scorpio, which is Leo. // **House 7.** From Aquarius to Saturn in Capricorn you count 12. Count 12 from Capricorn and you reach Sagittarius. // **House 10.** From Taurus to Venus in Leo you count 4, and you reach Scorpio. This is the seventh from Taurus, so take the fourth sign from Taurus, which is Leo.
+%% conditions
+===
+## From a condition to its meaning
+The first table helps you to check your count. The two lists after it give the meaning.
+### Where the lord sits and where the Arudha falls
+| If{40} | Then |
+| The lord is in the house itself. | The Arudha is the tenth from the house, after the correction. |
+| The lord is in the second from the house. | The Arudha is the third from the house. |
+| The lord is in the third. | The Arudha is the fifth from the house. |
+| The lord is in the fourth. | The Arudha is the fourth from the house, after the correction. |
+| The lord is in the fifth. | The Arudha is the ninth from the house. |
+| The lord is in the sixth. | The Arudha is the eleventh from the house. |
+| The lord is in the seventh. | The Arudha is the tenth from the house, after the correction. |
+| The lord is in the eighth. | The Arudha is the third from the house. |
+| The lord is in the ninth. | The Arudha is the fifth from the house. |
+| The lord is in the tenth. | The Arudha is the fourth from the house, after the correction. |
+| The lord is in the eleventh. | The Arudha is the ninth from the house. |
+| The lord is in the twelfth. | The Arudha is the eleventh from the house. |
+^ Worked out from Brihat Parashara Hora Shastra 29.2-5
+%list arudha-place | What the place of an Arudha from its own house means
+!if The Arudha is the third from its house :: The image grows through effort, writing and contact. ^ Modern practice =~2
+!if The Arudha is the fourth from its house :: The image rests on home, property and comfort. ^ Modern practice =+2
+!if The Arudha is the fifth from its house :: The image rests on talent and good judgement. ^ Modern practice =+2
+!if The Arudha is the ninth from its house :: The image rests on luck, teachers and trust. ^ Modern practice =+2
+!if The Arudha is the tenth from its house :: The image is visible in public and through work. ^ Modern practice =+3
+!if The Arudha is the eleventh from its house :: The image rests on income, friends and success. ^ Modern practice =+3
+%list arudha-combo | Special combinations
+!combo A benefic sits in the Arudha :: People see the topic in a good light. ^ Modern practice =+2
+!combo A malefic sits in the Arudha :: People see effort, pressure or trouble in the topic. ~~ A benefic looks at the Arudha. ^ Modern practice =-2
+!combo The lord of the house sits in the Arudha or looks at it :: The image is close to the truth. ^ Modern practice =+3
+!combo The Arudha is empty, and no planet looks at it :: People do not notice the topic much. ^ Modern practice =-1
+!combo Exalted planets are in the Arudha :: People think more of the topic than the person expects. ^ Modern practice =+3
+## How to weigh an Arudha
+- Do the count before you read anything. One wrong step changes the whole answer.
+- Planets in the Arudha weigh more than planets that look at it.
+- The house tells you what is true. The Arudha never overrules it, but it explains how others behave.
+### The image of Meera's work
+The Arudha of house 10 is Leo, and Jupiter and Venus sit in it.
+%data weigh_meera_arudha10
+!example People see her work in a good light, and the image is close to the truth.
+!together Support is at least double the pressure :: People see the topic in a good light. The person can use this name with confidence. ^ Modern practice
+!together Support and pressure are close to each other :: People see success and pressure together. Tell the person to show facts and results. ^ Modern practice
+!together Pressure is at least double the support :: People see trouble, or they see nothing. Compare with the house, because the truth can be better. ^ Modern practice
+!together A benefic and a malefic sit in the Arudha together :: People respect the effort and also talk about the problems. ^ Modern practice
+!mistake You count from 0 :: Count the first sign as 1 in both counts.
+!mistake You forget the two corrections :: The same house becomes the tenth, and the seventh becomes the fourth.
+!mistake You use the wrong lord for Scorpio or Aquarius :: Choose the lord with the steps of Chapter 3.
+!point The Arudha never falls in its own house or in the seventh from it.
+!point The house is the truth, and the Arudha is the image.
+!point The lord of the house in its Arudha brings image and truth together.
+%% end of conditions
 ===
 ## Quick guide to Chapter 14
 | Step | Question |

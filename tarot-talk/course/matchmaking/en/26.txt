@@ -39,7 +39,47 @@ When two checks disagree, look at this table before you speak. A no in check 9 i
 %data main_sheet
 %data main_result
 All three votes say yes, so the support is High. This is no promise. It means that most of the checks agree with the match.
-!remember Write the support as High, Medium or Low. Never turn it into a percentage of happiness.
+## Condition and meaning: the ten checks and the three votes
+%list sheet
+!if Stars, Charts and Time say yes :: The support is High. ^ Modern practice =+5
+!if Charts and one other vote say yes :: The support is Medium, and it rests on the stronger vote. ^ Modern practice =+3
+!if Stars and Time say yes, and Charts says no :: The support is Medium on paper. Tell the couple that the larger vote is missing. ^ How to Judge a Horoscope, Volume 2, page 66 =~3
+!if Only one vote says yes :: The support is Low. The couple still decides. ^ Modern practice =-3
+!if No vote says yes :: The support is Low from every side. Name the two hardest subjects and one agreement for each. ^ Modern practice =-5
+!if Check 1 is a no, and check 2 is a yes :: The total is low, and none of the large zeros stays. Many small kutas are weak. ^ Jyotish Sarva Sangrah, page 49 =~1
+!if Check 1 is a yes, and check 2 is a no :: The total passes although fifteen points are missing. Speak about rest and money. ^ Jyotish Sarva Sangrah, page 49 =-2
+!if Check 4 is a no :: One person has the dosha, and the other chart gives no support. A rule for quarrels is the first agreement. ^ Jyotishsar, page 90 =-3
+!if Checks 5 and 6 are both a yes :: Each person can hold a marriage alone, so the pair starts from a strong place. ^ How to Judge a Horoscope, Volume 2, page 66 =+4
+!if Checks 5 and 6 are both a no :: The support has to come from the other checks and from time spent together. ^ How to Judge a Horoscope, Volume 2, page 66 =-4
+!if Check 7 is a yes :: The two rest well beside each other. ^ Prasna Marga 21.52 =+2
+!if Check 7 is a no :: Both need quiet time from each other. ^ Prasna Marga 21.52 =-2
+!if Check 8 is a yes :: The lords, the Moon link and the houses all say that the two fit into each other's lives. ^ Prasna Marga 20.34 and 20.47 =+3
+!if Check 8 is a no :: They live in different ways, so they must ask and not guess. ^ Prasna Marga 20.34 =-2
+!if Check 9 is a no :: Each has another picture of marriage. They should write down their wishes. ^ Modern practice =-2
+!if Check 10 is a no or a half :: The coming years need a plan. The match itself does not change. ^ KP Reader 4, chapter on the meeting of two dashas =-1
+### Special combinations on the sheet
+%list sheet-special
+!combo Charts reaches exactly 4 points, and at least two of them come from halves :: The yes is thin, so name the halves that carry it. ^ Modern practice =~3
+!combo Gana gives 0 or 1, and check 4 is a no :: Anger needs the most time in the talk, because the stars and the charts both name it. ^ Modern practice =-4
+!combo Bhakoot is 0 without a cancellation, and the lord of house 2 is Weak in one chart :: Money needs the most time in the talk, because the stars and the charts both name it. ^ Modern practice =-4
+!combo Graha Maitri is below 3, and check 8 is a no :: Understanding is hard in the mind and in daily life. Teach the couple to ask one open question every day. ^ Modern practice =-4
+!combo Graha Maitri is 4 or 5, and check 8 is a yes :: Understanding is easy in the mind and in daily life. This couple can repair almost any quarrel. ^ Jyotish Sarva Sangrah, page 59, and Prasna Marga 20.34 =+4
+### Weighed for Aarav and Ishita
+%reading couple=main list=sheet,sheet-special rows=1,11,14,17
+!together Stars, Charts and Time all say yes. :: The support is High. Still name the one check that needs care. ^ Modern practice
+!together None or only one of the three votes says yes. :: The support is Low. The couple needs more effort and more talk, and the decision is still theirs. ^ Modern practice
+!together Exactly two votes say yes. :: The support is Medium. Say which vote is missing and what helps there. ^ Modern practice
+!together An old verse and a working practice disagree. :: The verse carries more weight. ^ Modern practice
+!together One condition with weight 3 stands against three conditions with weight 1. :: The large condition decides. The small ones choose your words. ^ Modern practice
+!together Two conditions with weight 2 speak about one subject. :: Treat them like one condition with weight 4. ^ Modern practice
+!together The weights say support, and the three votes say Low. :: Say what is good first, and say honestly that few checks support it. The votes tell you how sure you are. ^ Modern practice
+!together The couple loves each other, and the sheet is Low. :: Prasna Marga 21.54 puts love above the other agreements. Help them with the hard subjects. ^ Modern practice
+!mistake You add extra points for remarks outside the ten checks. :: Keep them for your words and leave the votes as they are.
+!mistake You turn the support into a percentage. :: Say High, Medium or Low, and name the reasons.
+!mistake You guess a check that you cannot judge. :: Leave it empty and write why.
+!point Stars has three checks, Charts has six and Time has one.
+!point Stars needs 2 points, and Charts needs 4.
+!point A yes counts 1, a half counts ½ and a no counts 0.
 ## A sheet you can copy
 | Check | Vote | Your answer |
 | <span style="white-space:nowrap">**1.** 36 points</span> | Stars | |

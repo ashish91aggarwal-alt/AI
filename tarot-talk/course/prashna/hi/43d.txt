@@ -1,0 +1,74 @@
+@client farida | Farida, 29, pharmacist | Yeh rishta aage badhega kya?
+%step ask
+Farida 29 saal ki hain aur pharmacist hain. Doosri city ki ek family unse do baar mil chuki hai. 2 February 2026 ko woh apni maa ke saath aati hain. Maa shaadi ki date poochti hain, aur Farida neeche dekhti hain.
+
+Aap Farida se das minutes akele baat karte hain, kyunki question unka hai. Aap poochte hain ki kya woh yeh rishta chahti hain. Woh kehti hain ki ladka achha hai, par sab kuch bahut fast ho raha hai. Question hai, "Yeh rishta aage badhega kya?" Agar woh nahi chahti, to aap unki na ke baare mein baat karte aur chart nahi kholte.
+%step make
+%make chart=b_farida
+%step read
+
+- House 7 shaadi dikhata hai. Yahan Taurus hai, aur iska lord Shukra house 11 mein debilitated sign mein hai. Woh jitna maangti hain, usse zyada deti hain.
+- Shani house 5 se house 7 ko dekhta hai. Thodi slow aur late shaadi unhe behtar suit karti hai.
+- Guru family ke house 2 mein apne own sign mein hai, isliye unhe apni family ka support hai.
+- Surya score card se weak hai aur house 12 mein hai. Jo woh chahti hain, use khulkar bolna unhe mushkil lagta hai.
+
+%step dasha
+
+| Dasha{22} | Lord{13} | Dates | Kis house ka lord{16} | Kis house mein{13} |
+| Mahadasha | Rahu | 29 January 2010 se 30 January 2028 | koi nahi | 11 |
+| Antardasha | Chandra | 12 July 2025 se 11 January 2027 | 9 | 11 |
+| Agli antardasha | Mangal | 11 January 2027 se 30 January 2028 | 1, 6 | 10 |
+| Agli mahadasha | Guru | shuru: 30 January 2028 | 2, 5 | 2 |
+
+Rahu aur Chandra dono house 11 mein hain, aur dono mein se koi house 7 se linked nahi hai. Chandra ki antardasha 11 January 2027 tak hai. Guru ki mahadasha 30 January 2028 se shuru hoti hai.
+%step gochar
+%gochar chart=b_farida date=2026-02-02
+Question ke time Shani house 5 se unke house 7 ko dekhta hai. Guru unke Chandra se house 10 mein hai, jahan koi point nahi milta. Transit is shaadi ko jaldi nahi karta.
+%step question | Question chart
+%kundli s=265 chart=q_farida hl=1g,7b || **Question:** Farida poochti hain: Yeh rishta aage badhega kya? // **Kab poocha:** 2 February 2026, 11:07 AM, Delhi. // **Lagna (rising sign):** Aries 8°51′, movable sign. // **Chandra:** ghatta hua, house 4. // **Baat ka house:** 7. Iska lord hai Shukra.
+
+| Test{22} | Chart kya dikhata hai | Point{10} |
+| 1. Lagna aur house 1 | (−) Aries ug raha hai, aur yeh back-first sign hai. (+) House 1 ka lord Mangal house 1 ko dekhta hai. | ½ |
+| 2. Chandra | (−) Chandra ghatta hua hai. (+) Chandra house 4 mein hai, jo difficult house nahi hai. (+) Chandra ko Shukra aur Budh ka support milta hai. (−) Chandra par Surya aur Mangal ka pressure hai. | ½ |
+| 3. House 7 aur uska lord | (+) House 7 ko Guru ka support milta hai. (+) House 7 ka lord Shukra house 10 mein hai, jo difficult house nahi hai. (−) Shukra combust hai. | 1 |
+| 4. Dono lords ka milna | Shukra Mangal se faster hai. Shukra se Mangal tak count 1 hai. Shukra 25°30′ par hai aur Mangal 13°28′ par, isliye gap 12°01′ hai, aur is pair ki limit 7.5° hai. Dono ek doosre ko dekhte hain, par gap limit se bada hai. Chandra dono se faster hai, Mangal ko chhodkar Shukra ki taraf aa raha hai, isliye yeh light le jaata hai. Ek messenger dono sides ko milata hai. | 1 |
+
+| Chart mein yeh hai{33} | Iska matlab | Points{12} |
+| House 7 ka lord house 1 ke lord ya Chandra ke paas aa raha hai. | Rishta bina zyada dhoondhe milta hai. | <b class="pt up">+3</b> |
+| Chandra ke alawa koi benefic angle ya trine house mein hai. | Shaadi ko support milta hai. | <b class="pt up">+2</b> |
+| Shani even house mein hai. | Rishta pakka hota hai. | <b class="pt up">+2</b> |
+| Shukra aur house 7 ka lord dono house 3, 6, 10 aur 11 mein hain. | Shaadi ke baad couple khush rehta hai. | <b class="pt up">+2</b> |
+| House 8 ka lord Surya, Mangal ya Shani hai, aur woh weak hai ya house 6, 8 ya 12 mein hai. | Rukawat aati hai. | <b class="pt dn">−3</b> |
+| Chandra ghatta hai, even house mein hai, aur malefic uske saath hai ya use dekhta hai. | Is time shaadi nahi dikhti. | <b class="pt dn">−4</b> |
+
+**Support: 3 + 2 + 2 + 2 = 9. Pressure: 3 + 4 = 7.**
+
+Chaaron tests ½ + ½ + 1 + 1 = 3 dete hain, jo **High** hai. List ki koi side doosri se double nahi hai, isliye answer nahi badalta. Answer **High** hai.
+
+**Kab:** House 7 se uske lord Shukra tak count 4 hai. Shukra movable sign mein hai, isliye 4 × 1 = 4. Yeh house 10 mein hai, isliye lagbhag 4 days sochiye.
+
+!example Aap yeh keh sakte hain :: Rishte ko support hai. Families ke decision se pehle dono ko khulkar baat karne dijiye.
+
+%step weigh
+### Birth layer ke points
+| Birth layer mein yeh hai{42} | Iska matlab | Points{12} |
+| Birth chart mein baat ke house mein sirf malefics hain, ya sirf woh use dekhte hain. | Is topic mein patience chahiye. | <b class="pt dn">−2</b> |
+| Birth chart mein baat ka lord score card se weak hai. | Topic ko extra care chahiye. | <b class="pt dn">−2</b> |
+| Transit mein Shani baat ke house mein hai, ya use dekhta hai. | Topic dheere chalta hai, aur saaf kaam chahiye. | <b class="pt dn">−1</b> |
+| Question ka Lagna birth ke Lagna ya birth ke Chandra se house 2, 3, 6, 10 ya 11 hai. | Mehnat aur fayde ko support hai. | <b class="pt up">+2</b> |
+| Question ka Lagna birth ke Lagna se house 6, 8 ya 12 hai. | Client thaka dene wale time mein pooch raha hai. | <b class="pt dn">−2</b> |
+
+**Support: 2. Pressure: 2 + 2 + 1 + 2 = 7.** Pressure support se double ya zyada hai, isliye birth layer **slow** hai.
+
+!rule Dono charts saath mein :: Question chart **High** deta hai, aur birth layer **slow** hai. Aap kehte hain: "Yeh step kaam kar sakta hai. Bade goal mein zyada time lagta hai."
+
+%step answer
+!ask High | Kya woh haan kahenge? :: Signs achhe hain, kyunki question chart High deta hai. Woh lagbhag chaar din bhi deta hai, isliye unka answer jaldi sochiye.
+!ask Low | Shaadi agle month ho sakti hai kya? :: Aapki birth layer slow hai, isliye ek doosre ko jaanne ke liye zyada time lijiye. Unki haan ek step hai, aur date doosra question hai.
+!ask Kya woh mujhse kuch chhupa raha hai? :: Yeh chart mein nahi dikhta. Unse kaam, paisa aur kahan rehna hai, yeh khulkar poochiye. Unse akele kisi public jagah par miliye.
+!ask Maa kehti hain ki isse achha rishta nahi aayega. Sach hai kya? :: Koi chart aisa nahi kehta. Aap haan bhi keh sakti hain aur na bhi. Dono answers aapke hain.
+%step remedy
+%pick venus-habit :: Question chart High deta hai, isliye rishte ke liye remedy nahi chahiye. Birth chart mein shaadi ka lord Shukra debilitated hai. Roz ek kind line, apne baare mein bhi, unki zaroorat bolna aasaan karti hai. || sun-habit :: Birth chart mein Surya ka score sabse kam hai aur woh house 12 mein hai. Seedhe khade hokar Surya ko greet karna khulkar bolne ki chhoti roz ki practice hai. || step-marriage :: Baat se pehle Farida apne teen questions likhti hain.
+%step close
+!example "Farida, unki taraf se haan ke signs achhe hain, aur answer kuch dinon mein aa sakta hai. Aapki apni haan bhi utni hi important hai. Shaadi ki date se pehle zyada time lijiye, aur unse apne teen questions poochiye. Aap haan ya na bolne ke liye free hain."
+

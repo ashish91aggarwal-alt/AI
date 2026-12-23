@@ -1,0 +1,65 @@
+@ch 3 | End times, lost tithis and repeated tithis | A tithi does not last 24 hours. You learn to find its last minute, and you learn why a date can be missing from the calendar.
+@can find the end time of each part; explain a lost tithi; explain a repeated tithi; choose the correct one for a work
+>> Your grandmother says, "Ekadashi is finished, we can eat now." She has read an end time. You can calculate it with four short steps.
+## The idea
+The Moon moves about 12 to 15 degrees in a day, and the Sun moves about 1 degree. For the tithi you need the difference of the two speeds. For the yoga you need their sum.
+| Part | Length | Speed to use |
+| Tithi | 12 degrees | Use the speed of the Moon minus the speed of the Sun. |
+| Karana | 6 degrees | Use the speed of the Moon minus the speed of the Sun. |
+| Nakshatra | 13.333 degrees | Use the speed of the Moon alone. |
+| Yoga | 13.333 degrees | Use the speed of the Moon plus the speed of the Sun. |
+## The end of the tithi on 19 February 2027
+%data deg_a
+%steps Find the speed :: 14.88 - 1.01 = 13.87 degrees in 24 hours. || Find what is left :: The thirteenth tithi ends at 13 × 12 = 156 degrees. 156 - 153.51 = 2.49 degrees are left. || Change it into hours :: 2.49 ÷ 13.87 × 24 = 4.31 hours. This is 4 hours and 19 minutes. || Add it to sunrise :: 06:56 + 4:19 = 11:15.
+The app also gives 11:15. A difference of a few minutes is normal, because the Moon does not move with an even speed.
+===
+## The other three end times
+%steps Karana :: The twenty-seventh karana ends at 27 × 6 = 162 degrees. 162 - 153.51 = 8.49 are left. 8.49 ÷ 13.87 × 24 = 14.69 hours, which is 14 hours 41 minutes. It ends at 21:37. || Nakshatra :: Pushya ends at 8 × 13.333 = 106.67. 106.67 - 99.43 = 7.24 are left. 7.24 ÷ 14.88 × 24 = 11.68 hours, which is 11 hours 41 minutes. It ends at 18:37. || Yoga :: Saubhagya ends at 4 × 13.333 = 53.33. 53.33 - 45.35 = 7.98 are left. The speed is 14.88 + 1.01 = 15.89. 7.98 ÷ 15.89 × 24 = 12.05 hours, which is 12 hours 3 minutes. It ends at 18:59.
+!tip For a wedding or a home entry use the app time and leave a margin of 10 minutes. Your own calculation protects you from a wrong city or a wrong date.
+===
+## Which tithi belongs to the date?
+The tithi at sunrise gives its name to the whole day on a calendar. For an event, the tithi of the actual hour matters. For a fast, each festival has its own rule, and Chapter 35 explains those rules.
+### A lost tithi
+On 19 January 2027 in Delhi the eleventh tithi is running at sunrise. It ends at 07:50. The twelfth begins at 07:50 and ends at 04:42 after midnight, before the next sunrise. The next sunrise sees the thirteenth.
+%line day=lost show=tithi || **The twelfth tithi touches no sunrise.** The calendar jumps from 11 to 13. This is called a [[kshaya tithi|a tithi that touches no sunrise, so the calendar skips its number]].
+### A repeated tithi
+On 10 January 2027 in Delhi the third tithi is running at sunrise. It is still running at sunrise on 11 January, and it ends at 09:29. The calendar prints the third tithi on both dates. This is called a [[vriddhi tithi|a tithi that touches two sunrises, so the calendar prints it twice]].
+%line day=rep2 show=tithi,karana || **11 January 2027.** The third tithi ends at 09:29. // Watch the red part. It is Vishti, a karana that Chapter 11 explains.
+===
+## Why this happens
+%flow The Moon is fast::It finishes 12 degrees in about 20 hours. > The tithi is short::It can fit between two sunrises. > The number is lost::The calendar skips it.
+%flow The Moon is slow::It needs up to 26 hours for 12 degrees. > The tithi is long::It can touch two sunrises. > The number repeats::The calendar prints it twice.
+!rule Kalaprakasika 33 :: A day that touches three tithis or three nakshatras gives no good, and an important work is not begun on it.
+The day with the lost tithi is exactly such a day. On 19 January the eleventh, the twelfth and the thirteenth all touch the same day.
+===
+## Conditions of change
+%list change | When a part ends or repeats
+!if The good tithi ends one hour after the planned start :: The start itself is still covered, because the beginning of the work decides. ^ Common tradition =+1
+!if The good tithi ends before the planned start :: The new tithi rules the work, so read that one and forget the calendar name. ^ Common tradition =-2
+!if The day has a lost tithi :: The day touches three tithis, so a wedding or a home entry is not placed on it. ^ Kalaprakasika 33 =-3
+!if The tithi repeats on two dates :: For a work, use the hours in which the tithi really runs, and check the other parts on both dates. ^ Common tradition =~1
+!if The planned hour lies in the last 48 minutes of the nakshatra :: The star is almost finished, so the start is moved to the next star or to an earlier hour. ^ Kalaprakasika 33 =-2
+!if The planned hour lies in the middle of the tithi and of the nakshatra :: Both parts are steady, and a small delay does not spoil the time. ^ Modern practice =+2
+!combo The nakshatra and the tithi end within the same hour as the start :: Two parts change together, so the time has no firm base. ^ Kalaprakasika 33 =-4
+!combo The tithi, the nakshatra and the yoga all run for the next six hours :: The whole event can take place under one nature, from the first step to the last. ^ Modern practice =+4
+The time of 48 minutes comes from an old unit. One [[ghati|an old unit of time, 24 minutes long]] is 24 minutes, and the book asks for two of them.
+### Weighing 19 January 2027
+A client wants to sign a shop paper at 08:15 on this day. The eleventh tithi was his reason, because his calendar says "11".
+%reading list=change rows=2,3
+The answer is no. The eleventh is finished at 08:15, and the day touches three tithis.
+!together The tithi is good at sunrise, and it ends before the planned hour :: The next tithi rules the work, so its own line is read. ^ Modern practice
+!together The tithi is steady, and the nakshatra ends within 48 minutes :: The star is almost finished, so the start moves to an earlier hour or to the next star. ^ Kalaprakasika 33
+!together The tithi repeats on two dates, and only one of them has a good star :: The date with the good star is chosen, in the hours in which the tithi really runs. ^ Modern practice
+!together The support is at least double the pressure :: The parts are steady, so a small delay does not spoil the hour. ^ Modern practice
+!together The pressure is at least double the support :: The parts change near the start, so an earlier or later hour is chosen. ^ Modern practice
+!together Support and pressure are close to each other :: The hour can be used for a small work, and the change is named to the client. ^ Modern practice
+!mistake The calendar name of the day is used for an event in the evening. :: The tithi of the actual hour is used for an event.
+!mistake The speed of the Moon alone is used for the tithi. :: The speed of the Sun is subtracted for the tithi and added for the yoga.
+!mistake A lost tithi is taken for a printing mistake. :: A lost tithi begins after one sunrise and ends before the next one.
+!point What is left of a part is divided by the speed of one day and multiplied by 24 hours.
+!point A day with a lost tithi touches three tithis, so a wedding or a home entry is not placed on it.
+!point For a large event the app time is used, with a margin of 10 minutes.
+?? The speed of the Moon is 13 degrees and the Sun moves 1 degree. How long is one tithi? :: The relative speed is 12 degrees in 24 hours, so one tithi takes 24 hours.
+?? 3 degrees of a tithi are left, and the relative speed is 12 degrees a day. When does it end? :: 3 ÷ 12 × 24 = 6 hours, so it ends 6 hours after sunrise.
+?? The calendar shows 11 on Tuesday and 13 on Wednesday. What happened to 12? :: It began after the Tuesday sunrise and ended before the Wednesday sunrise, so it touched no sunrise.
+?? Which speed do you use for the yoga? :: You add the speed of the Moon and the speed of the Sun.

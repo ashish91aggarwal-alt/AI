@@ -72,6 +72,41 @@ Din ko 15 parts mein bhi baanta jaata hai. Noon ke aas-paas wale eighth part ko 
 Zyada systems zyada answer dete hain. Ek fixed order use kijiye.
 %flow Pehle::Rahu Kaal aur Yamaganda hataiye. > Phir::Achhi choghadiya lijiye. > Uske baad::Kaam ko suit karne wali hora chuniye. > Kuch fit na ho::Abhijit lijiye.
 **Example.** Client 22 December ko job application bhejna chahta hai. Rahu Kaal aur Yamaganda hata dijiye. Labh 11:02 se 12:20 tak aur Amrit 12:20 se 13:37 tak hai. Guru ki hora 12:20 par shuru hoti hai. **Answer:** 12:20 se 13:11.
+// conditions start
+===
+## Agar yeh dikhe, to iska matlab yeh hai
+Har line mein ek condition aur uska matlab hai. Points batate hain ki uska asar kitna bada hai. Uske baad special combinations ki list aur ek case ki weighing hai.
+%list l2-39-a | Kaun sa hour use karein
+!if Hour Rahu Kaal mein hai. :: Kuch naya shuru mat kijiye. ~n Jo kaam pehle se shuru hai, woh chalta rehta hai. ^ Modern practice =-2
+!if Hour Yamaganda mein hai. :: Travel ya pehla step avoid kijiye. ~n Yeh Rahu Kaal se chhoti warning hai. ^ Modern practice =-1
+!if Hour Gulika Kaal mein hai. :: Jo aap repeat nahi karna chahte, use avoid kijiye. ~n Achhi habit yahan shuru ho sakti hai. ^ Modern practice =~1
+!if Choghadiya Amrit, Shubh ya Labh hai. :: Shaant mind se shuru kijiye. ~n Paise ke liye Labh sabse achha hai, aur family ke liye Shubh. ^ Modern practice =+2
+!if Choghadiya Char hai. :: Travel shuru kijiye. ~n Baaki kaam ke liye yeh normal hai. ^ Modern practice =~1
+!if Choghadiya Udveg, Rog ya Kaal hai. :: Agle ka wait kijiye. ~n Yeh lagbhag dedh hour chalta hai. ^ Modern practice =-1
+!if Hora usi planet ki hai jiska kaam hai. :: Hour is kaam ki help karta hai. ~n Budh papers ki help karta hai, aur Guru advice ki. ^ Saravali 7.5-6 =+2
+!if Hora Mangal ya Shani ki hai. :: Ise exercise, repair ya heavy kaam ke liye use kijiye. ~n Soft baat cheet yahan mat shuru kijiye. ^ Saravali 7.5-6 =~1
+!if Time midday ke aas paas Abhijit mein hai. :: Zyada kaam shuru ho sakte hain. ~n Wednesday ko ise chhod dete hain. ^ Modern practice; Jyotishsar p.35 =+2
+!if Sunset ka time hai, aur aadha Surya horizon ke neeche hai. :: Family events ke liye achha hai. ~n Is time ko Godhuli kehte hain. ^ Jyotish Sarva Sangrah p.83, p.93 =+2
+%list l2-39-b | Special combinations
+!combo Amrit ya Shubh, sahi planet ki hora aur achhi tara saath milte hain. :: Yeh din ka sabse achha hour hai. ~n Roz ki cheezon ke liye yeh kaafi se zyada hai. ^ Saravali 7.5-6; Muhurta Chintamani 4.12 =+5
+!combo Hora, weekday aur Lagna teeno us matter ke lord ke hain. :: Hour matter ko strong support deta hai. ~n Three mein hora sabse zyada deti hai. ^ Saravali 7.5-6 =+5
+!combo Rahu Kaal aur Rog ya Kaal saath aate hain. :: Chai peejiye aur wait kijiye. ~n Agla achha hour jaldi aata hai. ^ Modern practice =-4
+### Ek case: step by step weighing
+Ek kundli mein is table ki lines milti hain. Support jodiye, pressure jodiye aur dono totals ko compare kijiye.
+%reading list=l2-39-a,l2-39-b rows=1,5,7
+**Aap yeh kahiye:** Hora aur choghadiya achhi hain. Rahu Kaal ke turant baad shuru kijiye.
+!together Support bahut zyada hai, aur pressure kam hai. :: Hour do systems mein achha hai. Isi mein shuru kijiye. ^ Modern practice
+!together Pressure bahut zyada hai, aur support kam hai. :: Hour mushkil hai. Matter urgent na ho to agle achhe part ka wait kijiye. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain. :: Hour roz ke chhote kaam ke liye kaafi hai. Bade event ke liye behtar hour dhoondhiye. ^ Modern practice
+!together Choghadiya achhi hai, aur Rahu Kaal chal raha hai. :: Chhote kaam ke liye wait kijiye. Urgent kaam ke liye jaaiye. Doctor, train ya exam kisi hour ka wait nahi karte. ^ Modern practice
+!together Hora achhi hai, aur choghadiya kadi hai. :: Family ka custom follow kijiye. Dono chhoti helps hain. ^ Modern practice
+!mistake Aap Rahu Kaal ke liye fixed clock time use karte hain. :: Ise us jagah aur din ke sunrise aur sunset se calculate kijiye.
+!mistake Aap Rahu Kaal ki wajah se hospital visit rokte hain. :: Health aur khatre mein help hamesha pehle aate hain.
+!mistake Aap har season mein 60 minutes ki hora use karte hain. :: Din ki asli length ko barah se divide kijiye.
+!point Pehle Rahu Kaal aur Yamaganda chhodiye, phir achha choghadiya chuniye, aur phir hora.
+!point Amrit, Shubh aur Labh achhe hain, aur Char travel ke liye achha hai.
+!point Kehte hain ki Gulika Kaal mein kiya kaam phir se hota hai, isliye usme loan mat lijiye.
+// conditions end
 ## Practice
 Friday ko sunrise 6:00 par aur sunset 18:00 par hai. Rahu Kaal, pehli three choghadiyas aur pehli three horas nikaaliye.
 **Answer.** Din 720 minutes ka hai. Eighth part 90 minutes ka hai. Rahu Kaal part 4 hai: 10:30 se 12:00. Choghadiyas hain: 6:00 se Char, 7:30 se Labh aur 9:00 se Amrit. Horas hain: 6:00 se Shukra, 7:00 se Budh aur 8:00 se Chandra.

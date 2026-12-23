@@ -15,8 +15,8 @@ In a minor chart each of the first twelve years is read from one house. If that 
 A [[blind chart|a chart with planets in house 10 that are enemies of each other, called andha teva]] shows a person who works hard but does not see the effect of the work on others. The books say that all planets act like blind people in it. The word is about judgement at work. It has nothing to do with eyesight.
 %teva who=suresh s=270 hl=10b || Suresh has the Moon, Jupiter and Saturn in house 10. Saturn calls the Moon an enemy, so the chart is blind. // Saturn is in its own house, so the work itself does not stop. His problem is the choice of the right direction.
 !rule Lal Kitab 1952, page 42 :: In a blind chart the final result depends on the Moon.
-!remedy Lal Kitab 1952, pages 79 and 229 :: Give a meal to blind people, or help a school for blind children. The books ask for a meal for ten people at one time. Food is given, not cash. A small share in a meal at a registered school is enough.
-!tip Tell such a client to ask one trusted person before every large decision at work. This habit does what the remedy is meant to do.
+!rem blind-meal | Enemies sit in house 10, and the chart is blind :: Give a small share for a meal at a registered school for blind children, or serve a meal there. ~w The books help the blind chart through people who cannot see. ~d Do it once, and repeat it once a year if you wish. ~! Food is given and not cash. ^ Lal Kitab 1952, pages 79 and 229
+!rem trusted-person | A blind chart must take a large decision at work :: Ask one trusted person before you say yes, and write the answer down. ~w The second pair of eyes sees what house 10 hides. ~d Do it before every large decision. ^ Modern practice
 ## The half-blind chart
 %teva t=4:Sun;7:Saturn s=250 hl=4b,7b || A [[half-blind chart|a chart with the Sun in house 4 and Saturn in house 7, called ratandha]] sees by day and not by night. // The person is wise in open matters and careless in private ones.
 !rule Lal Kitab 1952, page 229 :: In a half-blind chart do the work of the good planets at night, and do the work of the troubled planets by day.
@@ -30,9 +30,33 @@ When both are present, the chart is pious. When only one is present, only that p
 ## The adult chart
 !rule Lal Kitab ke Arman (1940), section 12 :: All planets count as adult from the year in which the Sun first reaches house 1 in the yearly chart. When the Sun sits in house 1, 5 or 11 at birth, they are adult from birth.
 You will learn how to find that year in Chapter 28.
+%% cond
+## If this is present, it means this
+%list the-whole-chart | The whole chart
+!if Enemies sit together in house 10 :: The chart is blind. Judgement is weak in big decisions. ~n The Moon decides how the person copes. ^ Lal Kitab 1952, pages 42 to 47, 169, 229 and 230 =-2
+!if Houses 1, 4, 7 and 10 are empty, or hold only Saturn, Rahu, Ketu or a lone Mercury :: The chart is minor, and luck is not sure until 12. ~n Help from others is useful for the whole life. ^ Lal Kitab 1952, pages 42 to 47, 169, 229 and 230 =~2
+!if {Sun@1,5,11} The Sun is in house 1, 5 or 11 :: The chart is adult from birth. ~n In other charts this starts when the Sun reaches house 1. ^ Lal Kitab 1952, pages 42 to 47, 169, 229 and 230 =+2
+!if All planets are weak in the birth chart :: The person has the courage to face many, and the results are excellent. ~n Do not frighten a client with a weak chart. ^ Lal Kitab 1952, pages 42 to 47, 169, 229 and 230 =+2
+!if The Sun is alone :: The person becomes rich through own work. ~n Jupiter alone never harms the person. ^ Lal Kitab 1952, pages 42 to 47, 169, 229 and 230 =+2
+%list the-whole-chart-combinations | Special combinations
+!combo {Sun@4 & Saturn@7} The Sun is in house 4, and Saturn is in house 7 :: The chart is half-blind. ~n Good work at night and hard work by day help. ^ Lal Kitab 1952, pages 42 to 47, 169, 229 and 230 =~4
+!combo Saturn sits with Jupiter or in house 11, and Rahu or Ketu is in house 4 or with the Moon :: The chart is pious, and Saturn, Rahu and Ketu do no harm. ~n It is a promise not to harm and no promise of riches. ^ Lal Kitab 1952, pages 42 to 47, 169, 229 and 230 =+3
+%% end cond
 ## Practice
 %teva who=harish s=260 || This is Harish's chart. Look at house 10 first, and then look at house 4.
 ?? What type is Harish's chart? :: Jupiter and Venus sit in house 10. Jupiter calls Venus an enemy, so the chart is blind.
 ?? Rohan has Rahu with the Moon in house 4, and Saturn with Ketu in house 10. Is his chart pious? :: Only the first condition is present. Rahu keeps its promise, but the whole chart is not pious.
 ?? A chart has only Rahu in 1 and Ketu in 7. Houses 4 and 10 are empty. What type is it? :: It is a minor chart, because the closed fist houses hold only stern planets.
 ?? A client is afraid of the words "blind chart". What do you say? :: You say that the word is about choices at work and that advice from a trusted person solves most of it.
+%% recap
+!together Enemies sit together in house 10. Saturn sits with Jupiter or in house 11, and Rahu or Ketu is in house 4 or with the Moon :: Judgement at work is weak, and Saturn, Rahu and Ketu still do no harm. One trusted adviser is enough. ^ Modern practice
+!together The Sun is in house 4, and Saturn is in house 7. All planets are weak in the birth chart :: The person sees one side of a matter, and has the courage to try again. Good work at night helps. ^ Modern practice
+!together The Sun is in house 1, 5 or 11. The Sun is alone :: The person starts early and grows through own work. ^ Modern practice
+!mistake You speak about eyesight when the chart is blind. :: The word is about decisions at work.
+!mistake You promise riches to a pious chart. :: It is a promise not to harm and no promise of success.
+!mistake You call a chart pious when only one condition is present. :: Both conditions must be there.
+!mistake You frighten a client with a minor chart. :: Luck is not sure until 12, and help from others is useful.
+!point Name the type of the chart before you read a single planet.
+!point The Moon decides how a person copes with a blind chart.
+!point In a chart that is not adult at birth, wait for the year in which the Sun reaches house 1.
+%% end recap

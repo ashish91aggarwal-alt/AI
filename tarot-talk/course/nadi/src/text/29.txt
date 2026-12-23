@@ -1,0 +1,68 @@
+@ch 29 | The mahadasha and the antardasha in the Nadi way | You read a dasha from its lord, as if this planet were the rising sign.
+@can count from the lord of the dasha; read the pair of two dasha lords; join dasha, gochar and the yearly round
+>> The yearly round changes every year, and gochar changes with the months. The mahadasha is the long season behind them. It can last for twenty years, so it deserves a careful look.
+## Three questions for every dasha
+%steps Which subject? :: Take the planet and its meaning from {p2}. Venus brings love and money, and Saturn brings work. || Which partners? :: Look at the planets that act on this planet. They speak in its dasha too. || Which houses? :: Look at the house where it stands and the houses that it owns, as in the basic course.
+!rule S8.10-12 :: Treat the sign of the dasha lord as a temporary rising sign. Good planets in its second, fourth, fifth and ninth sign support the dasha. Difficult planets in the third and sixth sign from it do little harm.
+!rule S8.12 :: This count becomes weaker when the dasha lord is in an exchange, is retrograde, or is Rahu or Ketu with other planets.
+!rule J187 :: The lord of the antardasha always acts on the lord of the mahadasha, wherever the two planets stand.
+===
+## Reading Vandana by her dashas
+%kundli s=240 chart=vandana || Vandana wants to return to work. // Look at the planet of the running mahadasha first. Then look from this planet to the planet of the antardasha.
+%dashas chart=vandana
+%data allsub_vandana
+!tip Read the last column like this. "It is in the same sign" or "in the same direction" means that both planets work together. "It is opposite" means that other people are involved. "There is no contact" means that the two subjects run side by side.
+===
+## Conditions and their meaning
+%list dasha-lord | The lord of the mahadasha
+!if The dasha lord is exalted or in its own sign :: The dasha brings the good side of this planet with strength. ^ CT+R50 =+3
+!if The dasha lord is debilitated :: The dasha asks for training and patience in the subject of this planet. ~x It is in an exchange. ^ CT+R50 =-3
+!if Good planets stand in sign 2 or 4 from the dasha lord :: Money and comfort are supported in this dasha. ^ S8.11 =+2
+!if Good planets stand in sign 5 or 9 from the dasha lord :: Openings and success come in this dasha. ^ S8.11 =+2
+!if Difficult planets stand in sign 5 or 9 from the dasha lord :: The dasha has a steady pressure that asks for order. ^ S8.10 =-2
+!if Difficult planets stand in sign 3 or 6 from the dasha lord :: The person can win against obstacles in this dasha. ^ S8.10 =+1
+!if The dasha lord is retrograde :: An old subject returns in this dasha. ^ S8.12+R51 =~1
+!if The dasha lord is Rahu or Ketu :: The dasha speaks through the planets with it and through the lord of its sign. ^ J19+S8.144 =~2
+!if In gochar the dasha lord passes over its birth sign :: The results of the dasha are felt more clearly in this time. ^ D3.2512 =+1
+%list dasha-pair | The two lords together
+!if The antardasha lord is in the same sign as the mahadasha lord :: Both subjects come together, and events are clear. ^ MP+R53 =+2
+!if The antardasha lord is in the same direction :: The antardasha supports the main subject. ^ MP+R53 =+2
+!if The antardasha lord is in the next sign :: Something new begins in this antardasha. ^ MP+R51 =+2
+!if The antardasha lord is opposite :: Other people play a large part, and a decision between two sides is needed. ^ MP+R53 =~1
+!if The antardasha lord is behind :: An old matter is finished in this antardasha. ^ MP+P6 =~1
+!if The antardasha lord is in sign 6 or 8 from the mahadasha lord :: The two subjects disturb each other, and plans need more time. ^ D2.1818+D3.3141 =-2
+!if The antardasha lord is a friend of the mahadasha lord :: The time feels easier. ^ D2.3189-3191 =+2
+!if The antardasha lord is an enemy of the mahadasha lord :: The time brings inner conflict between two wishes. ^ D2.3189-3191 =-2
+!if Jupiter or Venus stands in sign 2 or 7 from the antardasha lord :: Marriage and family life are supported in this antardasha. ^ S8.19 =+2
+!if Both dasha lords act on the planet of the question :: The question becomes active in this time. ^ J193+MP =+3
+%list dasha-combo | Special combinations of dasha and gochar
+!combo The dasha lord is the planet of the question, and Jupiter in gochar touches it :: The time clearly supports the question. ^ S8.30+D3.2512 =+5
+!combo The antardasha lord is exalted and stands with the mahadasha lord :: This is one of the best antardashas of the whole dasha. ^ R50+MP =+5
+!combo The antardasha lord is debilitated and an enemy of the mahadasha lord :: Keep the plan small in this antardasha and avoid loans. ^ D2.3189-3191+R50 =-4
+!combo Mars or Saturn is the dasha lord, and it acts on Venus :: A house or land can come in this dasha. ^ J118,194 =+4
+===
+## Three clocks, one answer
+| Clock{25} | What it shows | Its vote |
+| The dasha | It shows the season. | It says yes when a dasha lord is the planet of the question or acts on it. |
+| Gochar | It shows the months. | It says yes when Jupiter or Saturn touches the planet of the question. |
+| The yearly round | It shows the year. | It says yes when the round comes to the planet of the question or to its direction. |
+^ MP
+!remember Three votes give high confidence, two votes give medium confidence, and one vote gives low confidence. Without a vote you say that the time is quiet for this question.
+!example Harbir asks about marriage. Jupiter and Saturn touch his Venus in 2027, so gochar votes yes. You check the dasha and the yearly round in {p39}. Only then do you name a confidence.
+!together The mahadasha supports, and the antardasha presses :: The large direction is right, and this part of it is tiring. Name its last month. ^ MP
+!together The mahadasha presses, and the antardasha supports :: Use the helpful antardasha for one clear step. ^ MP
+!together The dasha supports, and the birth chart is weak in this subject :: The time brings a chance, and the person needs help to use it. ^ MP
+!together The support is much bigger than the pressure :: Tell the client that this season can be used actively. ^ MP
+!together The pressure is much bigger than the support :: Advise order, savings and rest, and name the next change. ^ MP
+!together Support and pressure are close to each other :: Name the subject that grows and the subject that needs protection. ^ MP
+!mistake "Your Saturn dasha has begun, so nineteen bad years follow." :: Read the partners of Saturn. For many people Saturn brings a stable career.
+!mistake You read the antardasha without the mahadasha. :: The mahadasha gives the season, and the antardasha gives the part of it.
+!mistake You name an exact day for an event. :: Name a period of some months.
+!point The dasha lord is read like a temporary rising sign.
+!point The antardasha lord acts on the mahadasha lord.
+!point Dasha, gochar and the yearly round give three votes.
+## Practice
+%data allsub_chaitali
+?? Which antardasha of Chaitali runs on 23 December 2026? :: The antardasha of Jupiter runs in the mahadasha of Jupiter. It ends on 18 March 2027.
+?? What does the last column say about the antardasha of Ketu? :: Ketu is in the next sign from Jupiter, so something new can begin in that antardasha.
+?? Two of three clocks support a question. Which confidence do you name? :: You name medium confidence.

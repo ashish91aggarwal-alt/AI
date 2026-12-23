@@ -16,9 +16,25 @@ Inme se kuch bhi kachcha lage, to Volume 1 phir se kholiye aur us chapter ki qui
 ====
 @sec Contents
 %toc
+====
+@sec Gyarah poore consultations
+Is volume ke har client topic ka ek poora consultation hai. Woh client ke pehle sentence se shuru hota hai, aur un words par khatam hota hai jo client ghar le jaata hai. Sabhi gyarah log imaginary hain, aur har ek ka Lagna alag hai.
+%clientlist
+### Consultation ke nau parts
+| Part | Aap kya karte hain |
+| 1. Client kya poochta hai | Aap client ke hi words mein uski kahani aur questions likhte hain. |
+| 2. Chart banana | Aap birth details app mein type karte hain, aur har planet ka house haath se check karte hain. |
+| 3. Chart padhna | Aap sirf wahi houses padhte hain jo question se jude hain, aur pehle do votes lete hain. |
+| 4. Mahadasha aur antardasha | Aap padhte hain ki abhi kaun se topics active hain. Mahadasha main dasha hai, aur antardasha internal dasha hai. |
+| 5. Transits | Aap us din ka sky padhte hain, aur teesra vote lete hain. |
+| 6. Weighing | Aap condition lists ke points jodte hain, aur unhe votes se compare karte hain. |
+| 7. Questions ke answers | Aap client ke har question ka answer simple words mein dete hain. |
+| 8. Remedies | Aap ek planet chunte hain, aur remedies sirf is book ki numbers wali tables se lete hain. |
+| 9. Client kya lekar jaata hai | Aap sabse zaroori baatein ek baar phir dheere se kehte hain. |
+!picture Consultation ko ek play ki tarah padhiye. Answers ko paper se dhak dijiye, apna answer zor se boliye, aur phir dono ko compare kijiye.
 @level 5 | Consultation | Yeh asli kaam hai. Is level mein woh subjects hain jo clients aapke paas laate hain. Har chapter ka structure same hai, isliye client se baat karte time bhi aap page jaldi dhoondh lenge. | life ke har main subject par baat karna; har subject par sahi questions poochna; safe remedies dena; jaanna ki client ko doctor, lawyer ya counsellor ke paas kab bhejna hai
 @ch 23 | Health | Aap doctor nahi hain, aur banne ki koshish bhi mat kijiye. Aapka kaam client ko care yaad dilana hai, aur time par doctor ke paas bhejna hai.
-@can chart mein body ki general strength dekhna; client ko soft words mein batana ki kahan dhyan rakhna hai; kisi illness ka naam kabhi na lena
+@can chart mein body ki general strength dekhna; client ko soft words mein batana ki kahan careful rehna hai; kabhi kisi illness ka naam na lena; exact condition list se strength aur care ko weigh karna
 !caution **Teen cheezein kabhi nahi karni hain.** 1. Illness ka naam mat lijiye aur test ka result guess mat kijiye. // 2. "Apni medicine band kar dijiye" mat kahiye. // 3. Death ya life kitni lambi hai, is par baat mat kijiye, chahe client pooche. // Phaladeepika 14.11 ke translator ne bhi likha hai ki health par bolne se pehle bahut care aur samajh chahiye.
 ## Client kya poochta hai
 %cards 3 || {b}"Main hamesha thaka rehta hoon." :: House 1, Surya aur daily routine dekhiye. || {p}"Mujhe neend nahi aati." :: Chandra, house 4 aur house 12 dekhiye. || {r}"Kya mujhe koi serious illness hai?" :: **Chart iska answer nahi de sakta.** Client ko doctor ke paas bhejiye.
@@ -66,6 +82,56 @@ Houses ka order bhi yahi hai. House 1 head hai, aur house 12 feet.
 !rule Phaladeepika 15.18 aur Uttara Kalamrita 4.16 :: **9.** House 6 mein malefic takleef se **ladne ki achhi power** deta hai. ~~ Woh planet debilitated ya combust ho, to yeh power kam hoti hai.
 !rule Phaladeepika 15.10 :: **10.** House 1 ka lord malefic ho, tab bhi insaan ko protect karta hai. ~! Isliye Shani ya Mangal house 1 ka lord ho, to dariye mat.
 ===
+## Condition list: strength aur care
+Har line strength, rest aur habits ke baare mein hai. Koi line kisi illness ke baare mein nahi hai, aur aapko use illness mein kabhi nahi badalna chahiye.
+%list health
+!if {L1@1} :: Body strong hoti hai, aur insaan jaldi recover karta hai. ^ Brihat Parashara Hora Shastra 24.1 =+3
+!if {L1@4,5,7,9,10} :: Body ko support milta hai, aur comfort aasaani se aata hai. ^ Brihat Parashara Hora Shastra 12.1 =+3
+!if {L1@2,3,11} :: Energy kaam, family aur gains mein jaati hai, isliye insaan ko exercise ke liye bhi time rakhna chahiye. ^ Phaladeepika 15.1 =~3
+!if {L1@6} :: Insaan ladne mein strong hota hai, lekin bahut energy kharch karta hai. Fixed routine zaroori hai. ~~ {benefic>L1} ^ Brihat Parashara Hora Shastra 12.1 =-3
+!if {L1@8} :: Energy upar neeche hoti hai. Regular check-up se shaanti milti hai. ~~ {benefic>L1} ^ Brihat Parashara Hora Shastra 12.1 =-3
+!if {L1@12} :: Insaan doosron ko bahut energy deta hai, aur khud bahut kam rest karta hai. ~~ {benefic>L1} ^ Brihat Parashara Hora Shastra 12.1 =-3
+!if {L6@1} :: Insaan bahut mehnat karta hai, aur use pata nahi chalta ki woh kab thak gaya. ~~ {Jupiter>1} ^ Brihat Parashara Hora Shastra 24.61 =-2
+!if {L6@6} :: Pareshani se ladne ki power achhi hoti hai. ^ Phaladeepika 15.18 =+2
+!if {L8@1} :: Body ko regular care chahiye, aur insaan ko chhote signs ko ignore nahi karna chahiye. ~~ {Jupiter>1} ^ Brihat Parashara Hora Shastra 24.85 =-2
+!if {L12@1} :: Neend aur energy ke kharch par dhyan dena chahiye. ^ Brihat Parashara Hora Shastra 24.133 =-2
+!if {Jupiter@1} :: Bahut si mushkilein halki ho jaati hain. ~x {Jupiter=debilitated or Jupiter=combust} ^ Phaladeepika 13.22 =+2
+!if {Venus@1 or Mercury@1} Shukra ya Budh house 1 mein hai :: Body aur chehra fresh dikhta hai. ^ Brihat Parashara Hora Shastra 12.4 =+2
+!if {Sun@1} :: Energy zyada hoti hai, lekin heat aur gussa insaan ko thakate hain. ^ Jataka Parijata 8.56 =~2
+!if {Mars@1} :: Insaan active hota hai aur jaldi karta hai, isliye chhoti chot lag sakti hai. Use slow hona chahiye. ^ Phaladeepika 8.8 =~2
+!if {Saturn@1} :: Body jaldi thakti hai, isliye neend, garmahat aur stretching help karte hain. ~x {Saturn=own or Saturn=exalted} ^ Hora Sara 21.39-40 =-2
+!if {Rahu@1 or Ketu@1} Rahu ya Ketu house 1 mein hai :: Insaan body ke baare mein zyada sochta hai. Kam screen aur zyada taazi hawa help karti hai. ~~ {Jupiter>1} ^ Modern practice =-2
+!if {Sun@6} :: Insaan discipline se recover karta hai aur pareshani se jeetta hai. ^ Hora Ratnam 3.18 =+2
+!if {Mars@6} :: Ladne ki power strong hoti hai. ~~ {Mars=debilitated} ^ Bhrigu Sutras 3.46-53 =+2
+!if {Saturn@6} :: Insaan routine se strong banta hai. ^ Hora Ratnam 3.90 =+2
+!if {Rahu@6} :: Insaan pareshani se nikalne ka naya rasta dhoondh leta hai. ^ Mansagari 2.Ra6 =+2
+!if {Moon@6} :: Khana aur digestion mood ke saath chalte hain, isliye khane ka time fixed hona chahiye. ~~ {Jupiter>Moon} ^ Brihat Jataka 20.4 =-2
+!if {Moon@8} :: Insaan chinta chhupata hai. Kisi se jaldi baat karna help karta hai. ~~ {Jupiter>Moon} ^ Brihat Jataka 20.5 =-2
+!if {Moon@12} :: Neend halki hoti hai, aur mind ko raat mein shaant time chahiye. ~~ {Jupiter>Moon} ^ Phaladeepika 15.15 =-2
+!if {Moon+Saturn} :: Insaan ka mind bhaari rehta hai, isliye rest aur friends zaroori hain. ~~ {Jupiter>Moon} ^ Phaladeepika 15.15 =-2
+!if {Moon+Rahu} :: Raat ko thoughts nahi rukte. Sone se pehle ek shaant ghanta help karta hai. ~~ {Jupiter>Moon} ^ Phaladeepika 15.15 =-2
+!if {Jupiter>1} :: Body ko protection milta hai, aur sahi time par achhi advice aati hai. ^ Saravali 34.1-7 =+1
+!if {Venus>1} :: Insaan achha khana aur rest enjoy karta hai. ^ Brihat Parashara Hora Shastra 12.4 =+1
+!if {Saturn>1} :: Bhaari kaam aur kam rest insaan ko thaka dete hain. ^ Saravali 34.1-7 =-1
+!if {Mars>1} :: Insaan bahut tez chalta hai, isliye use warm up karna chahiye aur dhyan se drive karna chahiye. ^ Hora Ratnam 7.8 =-1
+!if {Sun=strong} :: Subah ki energy achhi hoti hai. ^ Phaladeepika 15.15 =+1
+!if {Sun=weak} :: Energy din mein jaldi girti hai, isliye dhoop aur neend help karte hain. ^ Phaladeepika 15.15 =-1
+!if {Moon=strong} :: Neend aur mood jaldi theek ho jaate hain. ^ Phaladeepika 15.15 =+1
+!if {Moon=weak} :: Neend aur mood ka zyada dhyan rakhna chahiye. ^ Phaladeepika 15.15 =-1
+!if {L1=vargottama} :: Health ko root se support milta hai. ^ Brihat Parashara Hora Shastra 36.38 =+1
+!if {D9:birthL1=strong} :: Andar ki strength achhi hoti hai. ^ Saravali 5.31-33 =+1
+### Special combinations
+%list health-combinations
+!combo {L1=strong & benefic@1} :: Insaan mein achhi strength hoti hai, aur woh jaldi theek hota hai. ^ Brihat Parashara Hora Shastra 12.4 =+5
+!combo {L1=strong & Sun=strong & Moon=strong} :: Body, energy aur mind saath kaam karte hain. ^ Phaladeepika 15.6 =+5
+!combo {L1=weak & Sun=weak} :: Insaan ko energy dhyan se kharch karni chahiye aur routine rakhna chahiye. ~~ {Jupiter>1} ~~ {Jupiter>L1} ^ Phaladeepika 15.6 =-4
+!combo {L1@6,8,12 & Saturn>L1} House 1 ka lord house 6, 8 ya 12 mein hai, aur Shani use dekhta hai :: Recovery mein time lagta hai, isliye insaan ko treatment beech mein nahi rokna chahiye. ~~ {Jupiter>L1} ^ Brihat Parashara Hora Shastra 12.1 =-4
+!combo {L1@6,8,12 & Jupiter>L1} House 1 ka lord house 6, 8 ya 12 mein hai, aur Guru use dekhta hai :: Insaan thak jaata hai, aur sahi help aa jaati hai. ^ Phaladeepika 15.5 =~4
+!combo {Moon@6,8,12 & Moon+Saturn or Moon@6,8,12 & Moon+Rahu} Chandra house 6, 8 ya 12 mein hai, aur Shani ya Rahu uske saath hai :: Neend aur chinta par sach mein dhyan dena chahiye. Do hafte tak aisa rahe, to insaan ko doctor ya counsellor se milna chahiye. ~~ {Jupiter>Moon} ^ Phaladeepika 15.15 =-4
+!combo {L1+Jupiter & L1@1,4,5,7,9,10} House 1 ka lord aur Guru angle ya trine mein saath baithe hain :: Insaan khush rehta hai, sabse zyada life ke beech ke hisse mein. ^ Hora Sara 16.14 =+5
+!combo {malefic@6 & L1=strong} :: Pareshani aati hai, aur insaan usse jeetta hai. ^ Phaladeepika 15.18 =+4
+!combo {dasha=L6 & L1=weak or dasha=L8 & L1=weak} House 6 ya 8 ke lord ki dasha chal rahi hai, aur house 1 ka lord weak hai :: Yeh check-up aur jaldi sone ka time hai. ^ Brihat Parashara Hora Shastra 47.2 =-4
+===
 ## Kab zyada care chahiye
 | Time | Kya kehna hai |
 | House 6, 8 ya 12 ke lord ki dasha hai. | "Apna routine check-up time par karwaiye." |
@@ -90,6 +156,10 @@ Houses ka order bhi yahi hai. House 1 head hai, aur house 12 feet.
 | 6. Transit | Shani Pisces mein hai. Yeh Chandra se house 11 hai aur Lagna se house 6. | Good |
 | **Vote 3** | Time | **Haan** |
 ===
+### Anita ki strength taraazu par
+%reading chart=anita list=health,health-combinations
+Total ko aur teen votes ko saath dekhiye. Total batata hai ki kya bolna hai, aur votes batate hain ki aap kitne sure hain.
+===
 ### Anita ke liye answer
 **1 vote hai, isliye confidence Low hai.** Dhyan dijiye ki yahan "Low" ka matlab kharab health **nahi** hai. Iska matlab hai ki chart koi pakki baat nahi keh sakta. Isiliye Anita ko doctor ki zaroorat hai.
 !example "Anita, aapki energy ka planet rest ke house mein baitha hai. Aap sabke liye bahut karti hain aur apne liye bahut kam. Achhi baat yeh hai ki time aapko support kar raha hai, aur Shani routine follow karne walon ka dhyan rakhta hai. Aapki thakan ki asli wajah chart nahi bata sakta. Isliye pehla kaam full blood test aur doctor se baat hai. Doosra kaam jaldi dinner aur saat ghante ki neend hai. Agle mahine mujhe bataiye ki aap kaisa feel karti hain."
@@ -98,18 +168,18 @@ Dekhiye ki yeh answer kya karta hai.
 - Doctor **pehla** kaam hai, aakhri nahi.
 - Yeh zyada responsibility ki baat karta hai, aur use blame nahi karta.
 - Yeh agli baat ka time fix karta hai.
-===
-## Safe remedies aur unke reasons
-| Kya weak hai | Kya karna hai | Kyon |
-| House 1 ka lord | Us planet ke din ek ghanta sirf apne liye rakhiye. | House 1 aap khud hain. |
-| Surya | 10 minute subah ki halki dhoop mein baithiye, aur Surya ko jal dijiye. | Surya energy ka ruler hai. |
-| Chandra | Monday ki raat phone band rakhiye, aur maa se baat kijiye. | Chandra mind ka ruler hai. |
-| Shani | Roz same time par soiye, aur Saturday ko kisi boodhe insaan ki help kijiye. | Shani time aur discipline ka ruler hai. |
-| House 1 mein Rahu | Ghar saaf rakhiye, screen kam use kijiye aur paper par likhiye. | Rahu mind ko bhatkata hai. |
-^ Subjects Phaladeepika 2.1-2.7 se aate hain, aur method tradition se aata hai
-!caution Diabetes, blood pressure, pregnancy, kisi medicine ya eating disorder wale insaan ko, ya 18 se kam age ke kisi bhi insaan ko fast ya khane mein badlaav kabhi suggest mat kijiye. Remedy treatment ki jagah nahi leti.
 ## Kya kehna hai aur kya kabhi nahi kehna
 %cards 2 || {g}Yeh boliye :: "Is time apna thoda zyada dhyan rakhiye." "Check-up karwa lijiye, mind ko shaanti milegi." "Doctor jo kahe, woh pehle aata hai." || {r}Yeh kabhi mat boliye :: "Aapko yeh illness hogi." "Operation mat karwaiye." "Aapki life chhoti hai." "Yeh pehniye aur medicine band kar dijiye."
+===
+## Safe remedies aur unke reasons
+Remedy sirf is table se dijiye. Number se chapter aur table mein jagah pata chalti hai, isliye aap use quick guide mein phir se dhoondh sakte hain.
+!rem self-hour | {L1=weak} :: House 1 ke lord ke din ek ghanta sirf apne liye rakhiye. ~w House 1 insaan khud hai, aur yeh ghanta body ko time wapas deta hai. ~d Yeh 6 hafte tak hafte mein ek baar kijiye. ^ Modern practice
+!rem sun-water | {Sun=weak} :: 10 minute subah ki halki dhoop mein baithiye, aur Surya ko jal dijiye. ~w Surya energy ka natural ruler hai. ~d Yeh 40 din tak har subah kijiye. ~! Surya ko seedhe kabhi mat dekhiye. ^ Phaladeepika 2.1
+!rem moon-evening | {Moon=weak} :: Monday ki raat phone band rakhiye, aur maa se ya kisi badi woman se baat kijiye jin par aapko trust hai. ~w Chandra mind aur maa ka natural ruler hai. ~d Yeh chhah Mondays ko kijiye. ~! Agar do hafte tak neend na aaye, to doctor se miliye. ^ Phaladeepika 2.2
+!rem saturn-sleep | {Saturn=weak} :: Roz same time par soiye, aur Saturday ko kisi boodhe insaan ki help kijiye. ~w Shani time aur discipline ka natural ruler hai. ~d Yeh 40 din tak kijiye. ^ Phaladeepika 2.7
+!rem rahu-clean | {Rahu@1} :: Apna room saaf rakhiye, screen kam use kijiye aur paper par likhiye. ~w Rahu mind ko bhatkata hai, aur saaf jagah aur pen use wapas laate hain. ~d Yeh 40 din tak roz kijiye. ^ Common tradition
+!rem dinner-tea | Din mein khane aur rest ka koi fixed time nahi hai :: Dinner fixed time par kijiye, aur dopahar mein 20 minute apni chai ke saath baithiye. ~w Jo body sabke liye kaam karti hai, use ek fixed rest chahiye. ~d Yeh 40 din tak roz kijiye. ^ Modern practice
+!caution Diabetes, blood pressure, pregnancy, kisi medicine ya eating disorder wale insaan ko, ya 18 se kam age ke kisi bhi insaan ko fast ya khane mein badlaav kabhi suggest mat kijiye. Remedy treatment ki jagah nahi leti.
 ====
 ## Har Lagna ke liye ek habit
 Client ka Lagna dekhiye aur yeh ek line boliye. Yeh ek friendly reminder hai, treatment nahi.
@@ -130,6 +200,42 @@ Client ka Lagna dekhiye aur yeh ek line boliye. Yeh ek friendly reminder hai, tr
 ====
 ## Teen chhote cases
 %cards 1 || {b}Case 1: "Mujhe raat ko neend nahi aati." (Rohan) :: **Kya dekha:** Chandra house 4 mein Rahu ke saath hai, aur Shani use dekhta hai. Chandra vargottama hai. // **Kya kaha:** "Raat ko aapka mind switch off nahi hota. Sone se ek ghanta pehle phone band kijiye, aur teen cheezein paper par likhiye. Do hafte mein behtar na ho, to doctor se miliye." || {g}Case 2: "Mujhe operation karwana hai. Chart dekhkar bataiye ki karwaun ya nahi." :: **Kya dekha:** Humne chart khola hi nahi. // **Kya kaha:** "Yeh decision aapke doctor ka hai. Doctor ne jo din diya hai, wahi sahi din hai. Main aapki himmat ke liye pray karta hoon." || {y}Case 3: "Mera beta hamesha beemar rehta hai." :: **Kya dekha:** Pehle humne poocha, "Doctor kya kehte hain?" // **Kya kaha:** "Doctor ka treatment poora kijiye. Uske chart mein house 1 ka lord achha hai, isliye himmat rakhiye. Uske saamne yeh mat kahiye ki woh hamesha beemar rehta hai."
+@client vimala | Vimala, 47, tailoring shop chalati hain | Main thaki hui uthti hoon, aur neend achhi nahi aati. Kya mujhe kuch hua hai?
+%step ask
+Vimala subah nau baje se der shaam tak kaam karti hain. Raat ko woh agle din ke orders ke baare mein sochti hain. Unka pichhla blood test chaar saal pehle hua tha. Ek neighbour ne kaha ki Rahu unhe beemar karta hai, aur yeh sentence unhe thakan se zyada darata hai.
+!tip Pehle poochiye, "Aap pichhli baar doctor se kab mili thin?" Chart sirf answer ke baad kholiye.
+%step make
+%make chart=vimala
+%step read
+House 1, uska lord, Surya aur Chandra padhiye. Yeh chaaron strength aur rest dikhate hain.
+| Kahan dekhte hain | Kya dikhta hai | Iska matlab |
+| House 1 | Chandra yahan baitha hai, aur Shukra ise dekhta hai. Dono strong hain. | Unka mood jaldi theek hota hai, aur log unki help karna pasand karte hain. |
+| House 1 ka lord | Budh house 8 mein hai. Woh combust aur weak hai. | Unki energy upar neeche hoti hai, aur raat ko thoughts nahi rukte. |
+| Surya | Woh house 8 mein weak hai. | Subah bhaari lagti hai. |
+| Guru | Woh house 2 mein exalted hai, aur house 8 ko dekhta hai. | Jab woh help maangti hain, to sahi help milti hai. |
+| **Vote 1** | House 1 achha hai. Uska lord weak hai, aur do natural rulers mein se sirf Chandra strong hai. | **Half, count nahi hua** |
+| **Vote 2** | D9 mein Budh Leo mein hai. Woh wahan exalted nahi hai, aur apne sign mein bhi nahi hai. | **Nahi** |
+%step dasha
+%dashas chart=vimala
+Shani house 8 ka lord hai, aur house 1 ka lord house 8 mein baitha hai. Isliye yeh time check-up, fixed routine aur jaldi sone ka hai. Yeh darne ka time **nahi** hai.
+%step gochar
+%gochar chart=vimala
+25 January se 26 June 2027 tak Guru unhe support karta hai. Yeh mahine routine banane ke liye achhe hain.
+| **Vote 3** | Kya dikhta hai | Result |
+| Time | Antardasha house 8 se judi hai, jo care maangta hai. January se Guru ka transit help karta hai. | **Half, count nahi hua** |
+%step weigh
+%reading chart=vimala list=health,health-combinations
+**Ek bhi poora vote nahi hai, isliye confidence Low hai.** Pressure support se zyada hai. Health ke question mein iska sirf ek matlab hai. Chart sure nahi hai, aur doctor pehle aata hai. Jo client health se pareshan hai, uske saamne yeh numbers kabhi mat padhiye.
+%step answer
+!ask Low | Kya mujhe kuch hua hai? :: Chart iska answer nahi de sakta, doctor de sakta hai. Is hafte full check-up book kijiye, aur doctor ko apni neend ke baare mein bhi bataiye.
+!ask Low | Kya meri energy wapas aayegi? :: Aapka chart dikhata hai ki aapka mood jaldi theek hota hai aur achhi help aap tak pahunchti hai. January se June 2027 ke mahine nayi routine ko support karte hain. Energy kitni jaldi wapas aayegi, yeh check-up aur neend par depend karta hai.
+!ask Mera neighbour kehta hai ki Rahu mujhe beemar karta hai. Kya yeh sach hai? :: Koi planet kisi ko beemar nahi karta, aur chart se koi yeh nahi keh sakta. Aap din mein barah ghante kaam karti hain aur theek se nahi soti. Aise mein koi bhi thak jaata hai.
+!ask Kya main abhi remedy karoon aur medicine baad mein loon? :: Nahi. Remedy kabhi medicine ya test ki jagah nahi leti. Medicine doctor ke hisaab se lijiye, aur chhota sa kaam uske saath kijiye.
+%step remedy
+Budh house 1 ka lord hai, aur woh weak hai. Isliye remedy Budh ko milti hai. Dono kaam isi planet se ya unke din se jude hain, aur dono free hain.
+%pick self-hour :: Budh unke house 1 ka lord hai, isliye unka ghanta Wednesday ko hai. Us din shop ek ghanta pehle band ho sakti hai. || mercury-habit :: Agle din ke orders dimaag se paper par aa jaate hain, aur woh so sakti hain.
+%step close
+!example "Vimala ji, is hafte doctor se miliye. Yeh pehla step hai. Aapka chart ek aisi insaan ka hai jo jaldi theek hoti hai, aur jise maangne par help milti hai. Har shaam agle din ke orders ek page par likhiye. Wednesday ko ek ghanta sirf aapka hai. 40 din baad mujhe ek number bataiye. Kitni raaton ko aap 7 ghante soyin?"
 ====
 ## Ab aapki baari
 %kundli s=235 chart=dev hl=1p f=13 || **Dev** ek imaginary insaan hai, aur uski age 33 hai. // Lagna Sagittarius hai, isliye house 1 ka lord Guru hai. // Dekhiye ki Guru kahan hai, Chandra kahan hai aur house 6 mein kaun sa planet hai.
@@ -138,6 +244,24 @@ Dev ke chart mein Guru house 10 mein retrograde hai. Chandra aur exalted Shukra 
 2. Dev se ek line kahiye.
 %blank 3
 **Apne answers compare kijiye:** 1. Rule 1 lagta hai, kyunki lord angle mein hai. Rule 5 lagta hai, kyunki Shani Chandra se house 12 mein hai. Rule 9 lagta hai, kyunki house 6 ka Surya ladne ki power deta hai. Rule 8 nahi lagta, kyunki Guru Chandra ko dekhta hai. 2. "Aapki strength achhi hai. Aap kaam (house 10) mein khud ko bhool jaate hain, isliye khane ka time fix kijiye."
+!together {L1=strong & Moon=weak} :: Body mein achhi strength hai, lekin chinta aur kam neend use kharch kar deti hai. Neend se shuru kijiye. ^ Modern practice
+!together {L1=weak & Jupiter>1} :: Insaan jaldi thakta hai aur achhi advice se theek bhi hota hai, isliye regular check-ups help karte hain. ^ Brihat Parashara Hora Shastra 12.4
+!together {L1@6,8,12 & malefic@6} :: Body ko zyada care chahiye, aur insaan mein uske liye ladne ki himmat bhi hai. ^ Brihat Parashara Hora Shastra 12.1; Uttara Kalamrita 4.16
+!together {Sun=strong & Moon=weak} :: Din ki energy achhi hai, lekin raat ka rest kaafi nahi hai. ^ Modern practice
+!together Chart achhi strength dikhata hai, lekin client ko tabiyat kharab lagti hai :: Chart par nahi, client par trust kijiye. Use doctor ke paas bhejiye. ^ Modern practice
+!together Support pressure se kam se kam do guna hai :: Kahiye, "Aapka base achha hai, isliye use neend, exercise aur saal mein ek check-up se protect kijiye." ^ Modern practice
+!together Pressure support se kam se kam do guna hai :: Kahiye, "Is saal aapki body ko zyada care chahiye, isliye doctor se full check-up karwaiye." Illness ka naam mat lijiye. ^ Modern practice
+!together Support aur pressure ek doosre ke paas hain :: Kahiye, "Aapmein strength hai, aur aap use bahut kharch bhi karte hain." Phir neend aur kaam ke time ke baare mein poochiye. ^ Modern practice
+!mistake "Aapko heart ki illness hai." :: Chart kabhi illness ka naam nahi batata. Kahiye, "Ek check-up karwa lijiye."
+!mistake "Yeh medicine aapke planets ko suit nahi karti." :: Medicine shuru karna, badalna ya band karna sirf doctor ka kaam hai.
+!mistake Aap life kitni lambi hai, is question ka answer dete hain. :: Iska answer kabhi mat dijiye. Question ke peeche ka darr suniye.
+!mistake Aap diabetes wale ya pregnant client ko fast batate hain. :: Jo ill ho, pregnant ho, medicine leta ho ya 18 se kam ho, use fast ya khaane mein change kabhi mat bataiye.
+!mistake Client chest pain ki baat karta hai, aur aap reading chalu rakhte hain. :: Chart band kijiye, aur use turant doctor ke paas ya 112 par bhejiye.
+!point House 1, uska lord, Surya, Chandra aur house 6 dekhiye.
+!point House 1 ka lord insaan ko protect karta hai, chahe woh malefic ho.
+!point Chandra mind aur neend dikhata hai, aur Guru ki nazar use steady karti hai.
+!point Body ka map batata hai ki kahan dhyan rakhna hai. Woh illness kabhi nahi dikhata.
+!point Remedy se pehle hamesha doctor aata hai.
 ====
 ## Quick guide: health
 | Subject | Kya yaad rakhna hai |

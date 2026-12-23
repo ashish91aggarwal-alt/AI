@@ -1,0 +1,12 @@
+@ch 16 | Shaadi | Conditions, combinations, aur do naye charts.
+%sheets
+%sheet easy | 20 | 15 | Shaadi: conditions
+%drill condmean list=marriage,husband n=9 seed=1075 high=62
+%sheet easy | 20 | 15 | Shaadi: conditions ek baar phir
+%drill condmean list=marriage,husband n=9 seed=1076 high=62
+%sheet medium | 20 | 12 | Shaadi: special combinations
+%drill condmean list=marriage-combo n=5 seed=1077 high=92
+%sheet medium | 20 | 15 | Shaadi: Sharmila ke chart mein dhoondhiye
+%drill condfind chart=sharmila list=marriage,husband,marriage-combo n=9 seed=1078
+%sheet hard | 20 | 20 | Shaadi: Sangeeta ke chart ki weighing kijiye
+%drill condweigh chart=sangeeta list=marriage,husband,marriage-combo rows=7

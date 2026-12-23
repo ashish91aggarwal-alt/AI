@@ -48,8 +48,8 @@ H: | Hora | [[hora|din ya raat ka barahva part]] ek planet lead karta hai. |
 E: @sec Contents
 H: @sec Contents
 %toc
-E: @level 1 | Small drills | Every drill repeats one skill ten to twenty times. Do them quickly, with a pencil. | find houses and planets for work; do the sums of Navamsha and D10 without a table; count the points of time
-H: @level 1 | Chhote drills | Har drill ek skill ko das se bees baar repeat karti hai. Pencil se jaldi jaldi kijiye. | kaam ke houses aur planets pehchanna; Navamsha aur D10 ke hisaab bina table ke karna; time ke counts nikalna
+E: @level 1 | Small drills | Every drill repeats one skill ten to twenty times. Do them quickly, with a pencil. | find houses and planets for work; do the sums of Navamsha and D10 without a table; count the points of time; remember the meaning of a condition
+H: @level 1 | Chhote drills | Har drill ek skill ko das se bees baar repeat karti hai. Pencil se jaldi jaldi kijiye. | kaam ke houses aur planets pehchanna; Navamsha aur D10 ke hisaab bina table ke karna; time ke counts nikalna; condition ka matlab yaad rakhna
 E: @ch 1 | Houses, planets and lords | These sheets warm up your hand. They use Chapters 2 to 5 of the course.
 H: @ch 1 | Houses, planets aur lords | Yeh sheets haath ko warm up karti hain. Ismein course ke Chapters 2 se 5 hain.
 %sheets
@@ -141,10 +141,42 @@ H: @ch 4 | Time ke counts | Yahan Chapters 24, 28 aur 30 se dasha distance, Munt
 %sheet hard | 30 | 25 | A joining day: third client ## Joining day: teesra client
 %drill joinday n=6 seed=73
 %answers
-E: @level 2 | One chart, one question | Every sheet has one new person and one question. The method is named, so you can give all your attention to the steps. | find the livelihood planet of fifteen people; fill in the evidence page; decide between a job and own work; read the time of work
-H: @level 2 | Ek chart, ek question | Har sheet mein ek naya insaan aur ek question hai. Method bata diya gaya hai, isliye poora dhyan steps par rakhiye. | pandrah logon ka livelihood planet nikalna; evidence page bharna; job aur apne kaam mein faisla karna; kaam ka time padhna
-E: @ch 5 | Fifteen livelihood sheets | You find the first livelihood planet of fifteen people. Chapters 5 and 6 teach the method.
-H: @ch 5 | Livelihood ki pandrah sheets | Aap pandrah logon ka pehla livelihood planet nikalenge. Method Chapters 5 aur 6 mein hai.
+E: @ch 5 | Conditions and their meanings | Every line gives one condition from the lists of the course. You write its meaning from memory, and then compare it with the answer.
+H: @ch 5 | Conditions aur unke matlab | Har line mein course ki list ki ek condition hai. Aap uska matlab yaad se likhenge, phir answer se compare karenge.
+%sheets
+%sheet easy | 2 | 15 | Houses that touch house 10 ## House 10 se jude houses
+%drill condmean list=ch2 n=8 seed=3
+%sheet easy | 7 | 15 | One planet in house 10 ## House 10 mein ek planet
+%drill condmean list=ch7-one n=9 seed=4
+%sheet easy | 8 | 15 | The lord of house 10 in a house ## House 10 ka lord kis house mein
+%drill condmean list=ch8-houses n=9 seed=5
+%sheet medium | 4, 5, 6 | 15 | Strength and starting points ## Strength aur starting points
+%drill condmean list=ch4,ch5,ch5-special,ch6 n=9 seed=6
+%sheet medium | 7, 11 | 15 | Two planets together ## Do planets saath mein
+%drill condmean list=ch7,ch11 n=9 seed=7
+%sheet medium | 8 | 15 | The lord with a companion ## Lord ke saath doosra planet
+%drill condmean list=ch8 n=9 seed=8
+%sheet medium | 9, 10 | 15 | Signs and nakshatras ## Signs aur nakshatras
+%drill condmean list=ch9,ch9-special,ch10,ch10-special n=9 seed=9
+%sheet medium | 13 | 15 | Job or own work ## Job ya apna kaam
+%drill condmean list=ch13,ch13-special n=9 seed=10
+%sheet medium | 14, 16 | 15 | Public service and the D10 ## Public service aur D10
+%drill condmean list=ch14,ch16,ch16-special n=9 seed=11
+%sheet medium | 18, 19 | 15 | Jaimini and the sub lord ## Jaimini aur sub lord
+%drill condmean list=ch18,ch19 n=9 seed=12
+%sheet medium | 20, 21, 22 | 15 | Study and fields ## Padhai aur fields
+%drill condmean list=ch20,ch21,ch21-special,ch22,ch22-special n=9 seed=13
+%sheet medium | 24, 25 | 15 | Dasha and transit ## Dasha aur transit
+%drill condmean list=ch24,ch25,ch25-special n=9 seed=14
+%sheet hard | 26, 27, 28 | 15 | Steps, trouble and the year ## Steps, problem aur saal
+%drill condmean list=ch26,ch27,ch28 n=9 seed=15
+%sheet hard | 2 to 28 | 15 | Special combinations only ## Sirf special combinations
+%drill condmean list=ch2-special,ch3-special,ch4-special,ch7-special,ch8-special,ch11-special,ch13-special,ch14-special,ch24-special,ch26-special,ch28-special n=9 seed=16
+%answers
+E: @level 2 | One chart, one question | Every sheet has one new person and one question. The method is named, so you can give all your attention to the steps. | find the livelihood planet of fifteen people; fill in the evidence page; decide between a job and own work; read the time of work; find and weigh the conditions of a chart
+H: @level 2 | Ek chart, ek question | Har sheet mein ek naya insaan aur ek question hai. Method bata diya gaya hai, isliye poora dhyan steps par rakhiye. | pandrah logon ka livelihood planet nikalna; evidence page bharna; job aur apne kaam mein faisla karna; kaam ka time padhna; chart ki conditions dhoondhna aur tolna
+E: @ch 6 | Fifteen livelihood sheets | You find the first livelihood planet of fifteen people. Chapters 5 and 6 teach the method.
+H: @ch 6 | Livelihood ki pandrah sheets | Aap pandrah logon ka pehla livelihood planet nikalenge. Method Chapters 5 aur 6 mein hai.
 %sheets
 E: !tip The answer always begins with the same table. Compare your Navamsha signs first. One wrong sign changes everything after it.
 H: !tip Answer hamesha isi table se shuru hota hai. Pehle apne Navamsha signs compare kijiye. Ek galat sign ke baad sab badal jaata hai.
@@ -179,8 +211,8 @@ H: !tip Answer hamesha isi table se shuru hota hai. Pehle apne Navamsha signs co
 %sheet hard | 5, 6 | 20 | Livelihood planet of Ojas ## Ojas ka livelihood planet
 %drill live chart=ojas
 %answers
-E: @ch 6 | The evidence page | Here the livelihood planets are given. You collect all marks and write three lines of work, as in Chapter 12.
-H: @ch 6 | Evidence page | Yahan livelihood planets diye hue hain. Aap saare marks jodkar kaam ki teen lines likhenge, jaise Chapter 12 mein.
+E: @ch 7 | The evidence page | Here the livelihood planets are given. You collect all marks and write three lines of work, as in Chapter 12.
+H: @ch 7 | Evidence page | Yahan livelihood planets diye hue hain. Aap saare marks jodkar kaam ki teen lines likhenge, jaise Chapter 12 mein.
 %sheets
 %sheet medium | 12 | 20 | Evidence page of Bhaskar ## Bhaskar ka evidence page
 %drill evidence chart=bhaskar
@@ -195,8 +227,8 @@ H: @ch 6 | Evidence page | Yahan livelihood planets diye hue hain. Aap saare mar
 %sheet hard | 12 | 20 | Evidence page of Naveen ## Naveen ka evidence page
 %drill evidence chart=naveen
 %answers
-E: @ch 7 | Job or own work | You use the six steps of Chapter 13. The advice needs both the wish and the money gate.
-H: @ch 7 | Job ya apna kaam | Aap Chapter 13 ke chhe steps use karenge. Salah ke liye wish aur money gate dono chahiye.
+E: @ch 8 | Job or own work | You use the six steps of Chapter 13. The advice needs both the wish and the money gate.
+H: @ch 8 | Job ya apna kaam | Aap Chapter 13 ke chhe steps use karenge. Salah ke liye wish aur money gate dono chahiye.
 %sheets
 %sheet easy | 13 | 25 | Job or own work: Aditi ## Job ya apna kaam: Aditi
 %drill six chart=aditi
@@ -211,8 +243,8 @@ H: @ch 7 | Job ya apna kaam | Aap Chapter 13 ke chhe steps use karenge. Salah ke
 %sheet hard | 13 | 25 | Job or own work: Ojas ## Job ya apna kaam: Ojas
 %drill six chart=ojas
 %answers
-E: @ch 8 | Government work | You check the seven signs of Chapter 14 and say the result without a promise.
-H: @ch 8 | Government job | Aap Chapter 14 ke saat signs check karenge aur result bina promise ke bolenge.
+E: @ch 9 | Government work | You check the seven signs of Chapter 14 and say the result without a promise.
+H: @ch 9 | Government job | Aap Chapter 14 ke saat signs check karenge aur result bina promise ke bolenge.
 %sheets
 %sheet easy | 14 | 20 | Seven signs: Daksh ## Saat signs: Daksh
 %drill gov chart=daksh
@@ -223,8 +255,8 @@ H: @ch 8 | Government job | Aap Chapter 14 ke saat signs check karenge aur resul
 %sheet hard | 14 | 20 | Seven signs: Ira ## Saat signs: Ira
 %drill gov chart=ira
 %answers
-E: @ch 9 | Periods and windows | You mark the periods of work and find the months when Saturn and Jupiter both help. Chapters 24 and 25 teach the method.
-H: @ch 9 | Periods aur windows | Aap kaam ke periods mark karenge aur woh months nikalenge jab Shani aur Guru dono help karte hain. Method Chapters 24 aur 25 mein hai.
+E: @ch 10 | Periods and windows | You mark the periods of work and find the months when Saturn and Jupiter both help. Chapters 24 and 25 teach the method.
+H: @ch 10 | Periods aur windows | Aap kaam ke periods mark karenge aur woh months nikalenge jab Shani aur Guru dono help karte hain. Method Chapters 24 aur 25 mein hai.
 %sheets
 %sheet easy | 24 | 25 | Work periods of Esha ## Esha ke kaam ke periods
 %drill period chart=esha
@@ -245,10 +277,113 @@ H: @ch 9 | Periods aur windows | Aap kaam ke periods mark karenge aur woh months
 %sheet hard | 25 | 25 | The window of Ojas ## Ojas ki window
 %drill window chart=ojas
 %answers
+E: @ch 11 | Is the condition present? | A meaning counts only when its condition is really in the chart. Check every line with your finger on the house.
+H: @ch 11 | Kya condition chart mein hai? | Matlab tabhi count hota hai jab condition chart mein sach mein ho. House par finger rakhkar har line check kijiye.
+%sheets
+%sheet easy | 7, 8 | 20 | Is it in the chart of Chitra? ## Kya yeh Chitra ke chart mein hai?
+%drill condfind chart=chitra list=ch7-one,ch8-houses n=8 seed=2
+%sheet easy | 2 | 20 | Is it in the chart of Hari? ## Kya yeh Hari ke chart mein hai?
+%drill condfind chart=hari list=ch2,ch2-special n=8 seed=2
+%sheet easy | 7 | 20 | Is it in the chart of Daksh? ## Kya yeh Daksh ke chart mein hai?
+%drill condfind chart=daksh list=ch7-one,ch7 n=8 seed=2
+%sheet medium | 8 | 20 | Is it in the chart of Komal? ## Kya yeh Komal ke chart mein hai?
+%drill condfind chart=komal list=ch8-houses,ch8 n=8 seed=2
+%sheet medium | 11 | 20 | Is it in the chart of Aditi? ## Kya yeh Aditi ke chart mein hai?
+%drill condfind chart=aditi list=ch11,ch11-special n=8 seed=2
+%sheet medium | 9 | 20 | Is it in the chart of Faisal? ## Kya yeh Faisal ke chart mein hai?
+%drill condfind chart=faisal list=ch9,ch9-special n=8 seed=2
+%sheet medium | 13 | 20 | Is it in the chart of Esha? ## Kya yeh Esha ke chart mein hai?
+%drill condfind chart=esha list=ch13,ch13-special n=8 seed=2
+%sheet medium | 14 | 20 | Is it in the chart of Yamini? ## Kya yeh Yamini ke chart mein hai?
+%drill condfind chart=yamini list=ch14,ch14-special n=8 seed=2
+%sheet hard | 20, 21, 22 | 20 | Is it in the chart of Jatin? ## Kya yeh Jatin ke chart mein hai?
+%drill condfind chart=jatin list=ch20,ch21,ch21-special,ch22,ch22-special n=8 seed=2
+%sheet hard | 4, 5 | 20 | Is it in the chart of Gauri? ## Kya yeh Gauri ke chart mein hai?
+%drill condfind chart=gauri list=ch4,ch4-special,ch5,ch5-special n=7 seed=2
+%sheet hard | 23, 26, 27 | 20 | Is it in the chart of Bhaskar? ## Kya yeh Bhaskar ke chart mein hai?
+%drill condfind chart=bhaskar list=ch23,ch23-special,ch26,ch26-special,ch27,ch27-special n=8 seed=2
+%answers
+E: @ch 12 | Weigh the lines of a chart | You find all lines of the named chapters in one chart, give them points and answer in two sentences. The five steps are in Chapter 1.
+H: @ch 12 | Chart ki lines ko toliye | Aap ek chart mein diye gaye chapters ki saari lines dhoondhenge, points denge aur do sentences mein answer denge. Paanch steps Chapter 1 mein hain.
+%sheets
+%sheet easy | 2 | 25 | Weigh the chart of Rakesh ## Rakesh ke chart ko toliye
+%drill condweigh chart=rakesh list=ch2,ch2-special rows=5
+E: @@ !example "Rakesh, your work can bring you a good position through travel and customers. Watch your expenses and keep your name clean when quick money is offered."
+H: @@ !example "Rakesh, travel aur customers ke through aapko achhi position mil sakti hai. Kharche par dhyan rakhiye, aur koi jaldi paisa offer kare to apna naam saaf rakhiye."
+%sheet easy | 8 | 25 | Weigh the chart of Bhaskar ## Bhaskar ke chart ko toliye
+%drill condweigh chart=bhaskar list=ch8-houses,ch8 rows=5
+E: @@ !example "Bhaskar, your work and your savings support each other, and trade suits you. Your own effort and your network open the best periods."
+H: @@ !example "Bhaskar, aapka kaam aur aapki savings ek doosre ko support karte hain, aur trade aapko suit karta hai. Aapki apni mehnat aur network se best periods khulte hain."
+%sheet medium | 7, 8 | 25 | Weigh the chart of Gauri ## Gauri ke chart ko toliye
+%drill condweigh chart=gauri list=ch7-one,ch7,ch8-houses,ch8 rows=6
+E: @@ !example "Gauri, people trust your character, so a responsible post suits you. Rivals and tight money are part of the road, and written records will help you."
+H: @@ !example "Gauri, log aapke character par trust karte hain, isliye zimmedari wali post aapko suit karti hai. Raste mein rivals aur paise ki tension bhi hai, isliye written records rakhiye."
+%sheet medium | 11, 13 | 25 | Weigh the chart of Daksh ## Daksh ke chart ko toliye
+%drill condweigh chart=daksh list=ch13,ch13-special,ch11 rows=7
+E: @@ !example "Daksh, your chart leans clearly towards your own work, above all trade or a skill of the hands. Begin small, because the first money can be lost easily."
+H: @@ !example "Daksh, aapka chart saaf taur par apne kaam ki taraf jaata hai, khaas kar trade ya haath ki skill. Chhota start kijiye, kyunki pehla paisa aasaani se doob sakta hai."
+%sheet medium | 11, 13 | 25 | Weigh the chart of Jatin ## Jatin ke chart ko toliye
+%drill condweigh chart=jatin list=ch13,ch13-special,ch11 rows=6
+E: @@ !example "Jatin, you can build your own work with the help of a good teacher. Take a salaried job first, and learn the trade there."
+H: @@ !example "Jatin, achhe teacher ki help se aap apna kaam bana sakte hain. Pehle salary wali job lijiye, aur wahin kaam seekhiye."
+%sheet medium | 14, 16 | 25 | Weigh the chart of Chitra ## Chitra ke chart ko toliye
+%drill condweigh chart=chitra list=ch14,ch14-special,ch16,ch16-special rows=6
+E: @@ !example "Chitra, you are comfortable when you give orders and take responsibility. A post in administration suits this chart."
+H: @@ !example "Chitra, order dena aur responsibility lena aapke liye aasaan hai. Administration ki post is chart ko suit karti hai."
+%sheet medium | 20, 21, 22 | 25 | Weigh the chart of Simran ## Simran ke chart ko toliye
+%drill condweigh chart=simran list=ch20,ch21,ch21-special,ch22,ch22-special rows=7
+E: @@ !example "Simran, the subject that you study can become your work. Technical work is the first choice, and speaking or trade is a smaller second line."
+H: @@ !example "Simran, jo subject aap padhte hain, wohi aapka kaam ban sakta hai. Technical kaam pehli choice hai, aur bolne ka kaam ya trade chhoti doosri line hai."
+%sheet hard | 11, 13 | 25 | Weigh the chart of Ojas ## Ojas ke chart ko toliye
+%drill condweigh chart=ojas list=ch13,ch13-special,ch11 rows=6
+E: @@ !example "Ojas, your skill can stand alone, but your savings cannot carry the risk yet. Keep the job and start with a few weekend customers."
+H: @@ !example "Ojas, aapki skill akele chal sakti hai, lekin aapki savings abhi risk nahi utha sakti. Job rakhiye aur weekend par thode customers se start kijiye."
+%sheet hard | 4, 5 | 25 | Weigh the chart of Vinay ## Vinay ke chart ko toliye
+%drill condweigh chart=vinay list=ch4,ch4-special,ch5,ch5-special rows=7
+E: @@ !example "Vinay, your work needs more time and a fixed plan. You also have courage and a quick mind, so keep one goal for a full year."
+H: @@ !example "Vinay, aapke kaam ko zyada time aur ek fixed plan chahiye. Aapmein himmat aur tez dimaag bhi hai, isliye poore saal ek hi goal rakhiye."
+%sheet hard | 2, 4, 7, 8 | 25 | Weigh the chart of Zubin ## Zubin ke chart ko toliye
+%drill condweigh chart=zubin list=ch2,ch2-special,ch4,ch4-special,ch7-one,ch7,ch8-houses,ch8 rows=7
+E: @@ !example "Zubin, your network can lift you, and knowledge brings you respect. There can be breaks on the way, so keep some savings and speak calmly with rivals."
+H: @@ !example "Zubin, aapka network aapko aage le ja sakta hai, aur knowledge se respect milti hai. Beech mein breaks aa sakte hain, isliye savings rakhiye aur rivals se calm hokar baat kijiye."
+%sheet hard | 2, 4, 7, 8 | 25 | Weigh the chart of Maya ## Maya ke chart ko toliye
+%drill condweigh chart=maya list=ch2,ch2-special,ch4,ch4-special,ch7-one,ch7,ch8-houses,ch8 rows=6
+E: @@ !example "Maya, you can reach a good rank through knowledge. The road is slow and the results are moderate, so give yourself extra time."
+H: @@ !example "Maya, knowledge ke through aap achhi rank tak pahunch sakti hain. Rasta slow hai aur results average hain, isliye khud ko zyada time dijiye."
+%sheet hard | 2, 4, 7, 8 | 25 | Weigh the chart of Hari ## Hari ke chart ko toliye
+%drill condweigh chart=hari list=ch2,ch2-special,ch4,ch4-special,ch7-one,ch7,ch8-houses,ch8 rows=8
+E: @@ !example "Hari, you can work close to people in charge, because you speak well and have courage. Success comes and goes, so keep a steady routine and calm words."
+H: @@ !example "Hari, aap bade officials ke close kaam kar sakte hain, kyunki aap achha bolte hain aur himmat rakhte hain. Success aati jaati rehti hai, isliye regular routine aur calm words rakhiye."
+%answers
+E: @ch 13 | Weigh lines without a drawn chart | Some methods work with points, sub lords or dates. The lines are given here, and you write the meanings and the sum.
+H: @ch 13 | Bina chart ke lines ko toliye | Kuch methods points, sub lords ya dates se chalte hain. Yahan lines di gayi hain, aap matlab aur total likhenge.
+%sheets
+%sheet easy | 6, 17 | 20 | Livelihood planet and house points ## Livelihood planet aur house points
+%drill condgiven part=A list=ch6 rows=7,9,12
+%drill condgiven part=B list=ch17,ch17-special rows=1,4,5,9
+%sheet medium | 16, 18 | 20 | The D10 and Jaimini ## D10 aur Jaimini
+%drill condgiven part=A list=ch16,ch16-special rows=1,4,9
+%drill condgiven part=B list=ch18 rows=1,11,16
+%sheet medium | 19 | 20 | Two sub lords ## Do sub lords
+%drill condgiven part=A list=ch19,ch19-special rows=9,17,21
+%drill condgiven part=B list=ch19,ch19-special rows=1,16,20
+%sheet medium | 24 | 20 | Two periods ## Do periods
+%drill condgiven part=A list=ch24 rows=4,10,16
+%drill condgiven part=B list=ch24 rows=13,16
+%sheet medium | 25 | 20 | Two months of transits ## Transits ke do mahine
+%drill condgiven part=A list=ch25,ch25-special rows=3,8,10
+%drill condgiven part=B list=ch25,ch25-special rows=2,5,12
+%sheet hard | 28 | 20 | Two yearly charts ## Do yearly charts
+%drill condgiven part=A list=ch28 rows=4,14,15
+%drill condgiven part=B list=ch28 rows=7,10,12
+%sheet hard | 29, 30 | 20 | A question and a joining day ## Ek question aur ek joining day
+%drill condgiven part=A list=ch29,ch29-special rows=3,4
+%drill condgiven part=B list=ch30,ch30-special rows=5,6,8
+%answers
 E: @level 3 | Build it by hand | You draw charts and tables yourself. An app does this in a second, and that is why a mistake in an app is easy to miss. | draw a D10 chart and read it; arrange the planets for the Jaimini method; compare points; choose the lord of a year
 H: @level 3 | Haath se banaiye | Aap charts aur tables khud banayenge. App yeh ek second mein karti hai, isliye app ki mistake pakadna mushkil hota hai. | D10 chart banana aur padhna; Jaimini method ke liye planets ko order mein lagana; points compare karna; saal ka lord choose karna
-E: @ch 10 | Ten D10 charts | Every sheet has two pages. You build the chart on the first page and read it on the second. Chapters 15, 16 and 18 teach the steps.
-H: @ch 10 | Das D10 charts | Har sheet ke do pages hain. Pehle page par chart banaiye aur doosre par padhiye. Steps Chapters 15, 16 aur 18 mein hain.
+E: @ch 14 | Ten D10 charts | Every sheet has two pages. You build the chart on the first page and read it on the second. Chapters 15, 16 and 18 teach the steps.
+H: @ch 14 | Das D10 charts | Har sheet ke do pages hain. Pehle page par chart banaiye aur doosre par padhiye. Steps Chapters 15, 16 aur 18 mein hain.
 %sheets
 %sheet easy | 15, 16, 18 | 45 | The D10 of Aditi ## Aditi ka D10
 %drill d10sheet chart=aditi
@@ -291,8 +426,8 @@ H: @ch 10 | Das D10 charts | Har sheet ke do pages hain. Pehle page par chart ba
 ====
 %drill d10read chart=ojas
 %answers
-E: @ch 11 | Points, Jaimini, sub lords and the year | These sheets use Chapters 17, 18, 19 and 28.
-H: @ch 11 | Points, Jaimini, sub lords aur saal | In sheets mein Chapters 17, 18, 19 aur 28 use hote hain.
+E: @ch 15 | Points, Jaimini, sub lords and the year | These sheets use Chapters 17, 18, 19 and 28.
+H: @ch 15 | Points, Jaimini, sub lords aur saal | In sheets mein Chapters 17, 18, 19 aur 28 use hote hain.
 %sheets
 %sheet easy | 17 | 15 | Service or market: six people ## Service ya market: chhe log
 %drill points k=aditi,bhaskar,chitra,daksh,esha,faisal
@@ -320,8 +455,8 @@ H: @ch 11 | Points, Jaimini, sub lords aur saal | In sheets mein Chapters 17, 18
 
 E: @level 4 | Mixed cases | Nobody tells you the method now. You listen to the question, choose the chapters and speak to the person. | choose the right method for a question; join strength, form and time in one answer; answer a question without a birth chart
 H: @level 4 | Mixed cases | Ab method koi nahi batayega. Aap question sunenge, chapters choose karenge aur insaan se baat karenge. | question ke liye sahi method choose karna; strength, form aur time ko ek answer mein jodna; birth chart ke bina question ka answer dena
-E: @ch 12 | Nine people, nine questions | Every case has two pages. The first page gives the chart, and the second page is for your reading. Use any chapter of the course.
-H: @ch 12 | Nau log, nau questions | Har case ke do pages hain. Pehle page par chart hai, aur doosra page aapki reading ke liye hai. Course ka koi bhi chapter use kijiye.
+E: @ch 16 | Nine people, nine questions | Every case has two pages. The first page gives the chart, and the second page is for your reading. Use any chapter of the course.
+H: @ch 16 | Nau log, nau questions | Har case ke do pages hain. Pehle page par chart hai, aur doosra page aapki reading ke liye hai. Course ka koi bhi chapter use kijiye.
 %sheets
 ===
 E: ## The transits for all nine cases
@@ -348,8 +483,8 @@ H: @@ !example "Priya, aapka chart design aur haath ke precise kaam ko jodta hai
 E: Rakesh is 21. He says, "I have written the state exam twice and missed it by a few marks. Should I give it one more year?"
 H: Rakesh 21 saal ke hain. Woh bolte hain, "Maine state exam do baar diya aur kuch marks se reh gaya. Kya main ek saal aur doon?"
 %drill case chart=rakesh
-E: @@ %steps Method :: The question behind the words is, "Does public service suit me, and how long should I try?" Use the seven signs of Chapter 14 and then the time. || Support :: Six of the seven signs say yes. Only Jupiter does not help. This is clear support. || Work planets :: Saturn owns house 10 and is Strong. Mars sits in house 10. Mercury is the livelihood planet from all three starting points and is Weak, so writing practice needs the most care. || Money :: The money gate is weak. A regular salary suits him more than a risk. || Time :: Rahu runs with its own Antardasha until 15 April 2028. Saturn and Jupiter both touch his work from 27 June to 21 October 2027 and from 29 February to 25 July 2028. || Limit :: Do not promise selection. Set the number of attempts and a second plan.
-H: @@ %steps Method :: Asli question yeh hai, "Kya government job mujhe suit karti hai, aur kitna try karoon?" Pehle Chapter 14 ke saat signs dekhiye, phir time. || Support :: Saat mein se chhe signs yes bolte hain. Sirf Guru help nahi karta. Yeh clear support hai. || Work planets :: House 10 ka lord Shani Strong hai. Mangal house 10 mein hai. Teeno starting points se livelihood planet Budh hai aur woh Weak hai, isliye writing practice par sabse zyada dhyan chahiye. || Paisa :: Money gate weak hai. Risk se zyada regular salary suit karti hai. || Time :: Rahu apni hi Antardasha ke saath 15 April 2028 tak chalta hai. Shani aur Guru dono 27 June se 21 October 2027 tak aur 29 February se 25 July 2028 tak kaam ko touch karte hain. || Limit :: Selection ka promise mat kijiye. Attempts ka number aur doosra plan tay kijiye.
+E: @@ %steps Method :: The question behind the words is, "Does public service suit me, and how long should I try?" Use the seven signs of Chapter 14 and then the time. || Support :: Six of the seven signs say yes. Only Jupiter does not help. This is clear support. || Work planets :: Saturn owns house 10 and is Strong. Mars sits in house 10. Mercury is the livelihood planet from all three starting points and is Weak, so writing practice needs the most care. || Money :: The money gate is weak. A regular salary suits him more than a risk. || Time :: Rahu runs with its own Antardasha until 15 April 2028. Saturn and Jupiter both touch his work from 26 June to 20 October 2027 and from 28 February to 24 July 2028. || Limit :: Do not promise selection. Set the number of attempts and a second plan.
+H: @@ %steps Method :: Asli question yeh hai, "Kya government job mujhe suit karti hai, aur kitna try karoon?" Pehle Chapter 14 ke saat signs dekhiye, phir time. || Support :: Saat mein se chhe signs yes bolte hain. Sirf Guru help nahi karta. Yeh clear support hai. || Work planets :: House 10 ka lord Shani Strong hai. Mangal house 10 mein hai. Teeno starting points se livelihood planet Budh hai aur woh Weak hai, isliye writing practice par sabse zyada dhyan chahiye. || Paisa :: Money gate weak hai. Risk se zyada regular salary suit karti hai. || Time :: Rahu apni hi Antardasha ke saath 15 April 2028 tak chalta hai. Shani aur Guru dono 26 June se 20 October 2027 tak aur 28 February se 24 July 2028 tak kaam ko touch karte hain. || Limit :: Selection ka promise mat kijiye. Attempts ka number aur doosra plan tay kijiye.
 E: @@ !example "Rakesh, public work suits you, and one more planned year is reasonable. Your weak point is written speed, so write one full answer paper every Sunday. Decide today that this is the last full time attempt. Learn accounts or office software beside it, so that a salary can start in any case."
 H: @@ !example "Rakesh, government ka kaam aapko suit karta hai, aur ek aur planned saal theek hai. Aapka weak point likhne ki speed hai, isliye har Sunday ek poora answer paper likhiye. Aaj tay kijiye ki yeh aakhri full time attempt hai. Saath mein accounts ya office software seekhiye, taaki salary har haal mein shuru ho sake."
 @@
@@ -358,8 +493,8 @@ H: @@ !example "Rakesh, government ka kaam aapko suit karta hai, aur ek aur plan
 E: Sana is 24. She says, "I finished my degree last year. I apply everywhere and hear nothing. What work should I look for, and when will it move?"
 H: Sana 24 saal ki hain. Woh bolti hain, "Maine pichhle saal degree poori ki. Har jagah apply karti hoon aur koi answer nahi aata. Main kaun sa kaam dhoondhoon, aur baat kab aage badhegi?"
 %drill case chart=sana
-E: @@ %steps Method :: There are two questions. The kind of work comes from Chapters 6 and 12. The time comes from the test for a first job in Chapter 26. || Kind of work :: Mercury is the first livelihood planet and is Strong in house 1. The Sun gives Mercury too. Venus, the lord of house 10, sits beside it. Writing, accounts, software or sales with a pleasant style fit well. || Birth chart :: House 10 is supported by Mars, which is Strong and looks at it. Jupiter in house 6 has −3, so rules and long forms tire her. This vote is a careful yes. || Dasha :: Mercury owns house 6 and runs until 14 January 2027. Ketu then runs alone until 12 June 2027. After that Venus, the lord of house 10, runs inside Ketu until 11 August 2028. || Transit :: Saturn and Jupiter both touch her work from 4 to 27 June 2027. || Answer :: Mercury helps applications for three more weeks. June 2027 brings all three votes together.
-H: @@ %steps Method :: Yahan do questions hain. Kaam ka type Chapters 6 aur 12 se aata hai. Time Chapter 26 ke pehli job wale test se aata hai. || Kaam ka type :: Pehla livelihood planet Budh hai, aur woh house 1 mein Strong hai. Surya se bhi Budh hi aata hai. House 10 ka lord Shukra uske saath hai. Writing, accounts, software ya achhe style wali sales suit karti hai. || Birth chart :: Mangal Strong hai aur house 10 ko dekhta hai, isliye house 10 ko support hai. House 6 ka Guru −3 par hai, isliye rules aur lambe forms se woh thak jaati hain. Yeh vote care ke saath yes hai. || Dasha :: House 6 ka lord Budh 14 January 2027 tak chalta hai. Phir Ketu akela 12 June 2027 tak chalta hai. Uske baad Ketu mein Shukra, jo house 10 ka lord hai, 11 August 2028 tak chalta hai. || Transit :: Shani aur Guru dono 4 se 27 June 2027 tak kaam ko touch karte hain. || Answer :: Budh agle teen hafte applications ko support karta hai. June 2027 mein teeno votes saath aate hain.
+E: @@ %steps Method :: There are two questions. The kind of work comes from Chapters 6 and 12. The time comes from the test for a first job in Chapter 26. || Kind of work :: Mercury is the first livelihood planet and is Strong in house 1. The Sun gives Mercury too. Venus, the lord of house 10, sits beside it. Writing, accounts, software or sales with a pleasant style fit well. || Birth chart :: House 10 is supported by Mars, which is Strong and looks at it. Jupiter in house 6 has −3, so rules and long forms tire her. This vote is a careful yes. || Dasha :: Mercury owns house 6 and runs until 14 January 2027. Ketu then runs alone until 12 June 2027. After that Venus, the lord of house 10, runs inside Ketu until 11 August 2028. || Transit :: Saturn and Jupiter both touch her work from 3 to 26 June 2027. || Answer :: Mercury helps applications for three more weeks. June 2027 brings all three votes together.
+H: @@ %steps Method :: Yahan do questions hain. Kaam ka type Chapters 6 aur 12 se aata hai. Time Chapter 26 ke pehli job wale test se aata hai. || Kaam ka type :: Pehla livelihood planet Budh hai, aur woh house 1 mein Strong hai. Surya se bhi Budh hi aata hai. House 10 ka lord Shukra uske saath hai. Writing, accounts, software ya achhe style wali sales suit karti hai. || Birth chart :: Mangal Strong hai aur house 10 ko dekhta hai, isliye house 10 ko support hai. House 6 ka Guru −3 par hai, isliye rules aur lambe forms se woh thak jaati hain. Yeh vote care ke saath yes hai. || Dasha :: House 6 ka lord Budh 14 January 2027 tak chalta hai. Phir Ketu akela 12 June 2027 tak chalta hai. Uske baad Ketu mein Shukra, jo house 10 ka lord hai, 11 August 2028 tak chalta hai. || Transit :: Shani aur Guru dono 3 se 26 June 2027 tak kaam ko touch karte hain. || Answer :: Budh agle teen hafte applications ko support karta hai. June 2027 mein teeno votes saath aate hain.
 E: @@ !example "Sana, your strength is clear writing and quick learning. Send ten careful applications before 14 January, each with one sample of your work. If the answer takes time, use the months until June for a short internship or a course with a certificate. From June 2027 your chart supports a proper start much better."
 H: @@ !example "Sana, clear writing aur jaldi seekhna aapki strength hai. 14 January se pehle das careful applications bhejiye, aur har ek ke saath apne kaam ka ek sample dijiye. Answer mein time lage to June tak chhoti internship ya certificate wala course kijiye. June 2027 se aapka chart proper start ko zyada support karta hai."
 @@
@@ -368,8 +503,8 @@ H: @@ !example "Sana, clear writing aur jaldi seekhna aapki strength hai. 14 Jan
 E: Tushar is 30 and works in a state office. He says, "People ask me to stand for the local election. Will I win?"
 H: Tushar 30 saal ke hain aur state office mein kaam karte hain. Woh bolte hain, "Log bolte hain ki main local election mein khada ho jaoon. Kya main jeetunga?"
 %drill case chart=tushar
-E: @@ %steps Method :: You never answer the question about winning. You can test public service with Chapter 14 and public life with Chapter 21. || Public service :: All seven signs say yes. This is as clear as the method can be. || Public life :: The Sun owns house 10, has +3 and sits in house 10 of a reliable D10. The Moon sits in birth house 10, so people feel close to him. Saturn has +4 and looks at house 10. Workers can support him. || Weak point :: Mercury has −1 and owns house 11. Papers, accounts and promises to friends need a second pair of eyes. || Time :: Rahu runs with its own Antardasha until 25 July 2028. The transits touch his work until 26 January 2027 and from 21 October to 27 November 2027. || Limit :: Service rules may stop a government employee from taking part in an election. He must ask his office or a lawyer in writing first.
-H: @@ %steps Method :: Jeetne wale question ka answer aap kabhi nahi dete. Public service ko Chapter 14 se aur public life ko Chapter 21 se test kar sakte hain. || Public service :: Saaton signs yes bolte hain. Is method mein isse clear support nahi hota. || Public life :: House 10 ka lord Surya +3 par hai aur reliable D10 ke house 10 mein hai. Chandra birth chart ke house 10 mein hai, isliye log unse judte hain. Shani +4 par hai aur house 10 ko dekhta hai. Workers ka support mil sakta hai. || Weak point :: House 11 ka lord Budh −1 par hai. Papers, accounts aur doston se kiye promise kisi aur se bhi check karwane chahiye. || Time :: Rahu apni hi Antardasha ke saath 25 July 2028 tak chalta hai. Transits 26 January 2027 tak aur 21 October se 27 November 2027 tak kaam ko touch karte hain. || Limit :: Service rules government employee ko election mein hissa lene se rok sakte hain. Pehle office ya lawyer se likhit mein poochna zaroori hai.
+E: @@ %steps Method :: You never answer the question about winning. You can test public service with Chapter 14 and public life with Chapter 21. || Public service :: All seven signs say yes. This is as clear as the method can be. || Public life :: The Sun owns house 10, has +3 and sits in house 10 of a reliable D10. The Moon sits in birth house 10, so people feel close to him. Saturn has +4 and looks at house 10. Workers can support him. || Weak point :: Mercury has −1 and owns house 11. Papers, accounts and promises to friends need a second pair of eyes. || Time :: Rahu runs with its own Antardasha until 25 July 2028. The transits touch his work until 25 January 2027 and from 20 October to 26 November 2027. || Limit :: Service rules may stop a government employee from taking part in an election. He must ask his office or a lawyer in writing first.
+H: @@ %steps Method :: Jeetne wale question ka answer aap kabhi nahi dete. Public service ko Chapter 14 se aur public life ko Chapter 21 se test kar sakte hain. || Public service :: Saaton signs yes bolte hain. Is method mein isse clear support nahi hota. || Public life :: House 10 ka lord Surya +3 par hai aur reliable D10 ke house 10 mein hai. Chandra birth chart ke house 10 mein hai, isliye log unse judte hain. Shani +4 par hai aur house 10 ko dekhta hai. Workers ka support mil sakta hai. || Weak point :: House 11 ka lord Budh −1 par hai. Papers, accounts aur doston se kiye promise kisi aur se bhi check karwane chahiye. || Time :: Rahu apni hi Antardasha ke saath 25 July 2028 tak chalta hai. Transits 25 January 2027 tak aur 20 October se 26 November 2027 tak kaam ko touch karte hain. || Limit :: Service rules government employee ko election mein hissa lene se rok sakte hain. Pehle office ya lawyer se likhit mein poochna zaroori hai.
 E: @@ !example "Tushar, nobody can tell you from a chart who wins an election. Your chart shows a real gift for public work, and people trust you. First ask your office in writing what the service rules allow. Then do one year of local work without any title. After that year you will know better whether you want this life."
 H: @@ !example "Tushar, chart se koi nahi bata sakta ki election kaun jeetega. Aapka chart public work ka asli talent dikhata hai, aur log aap par trust karte hain. Pehle office se likhit mein poochiye ki service rules kya allow karte hain. Phir ek saal bina kisi title ke local kaam kijiye. Us saal ke baad aapko better pata chalega ki yeh life aapko chahiye ya nahi."
 @@
@@ -378,8 +513,8 @@ H: @@ !example "Tushar, chart se koi nahi bata sakta ki election kaun jeetega. A
 E: Usha is 34. She says, "I want to resign next week and open a catering service. My savings will last two months."
 H: Usha 34 saal ki hain. Woh bolti hain, "Main agle hafte resign karke catering service kholna chahti hoon. Meri savings do mahine chalegi."
 %drill case chart=usha
-E: @@ %steps Method :: Use the six steps of Chapter 13. The savings matter as much as the chart. || Form :: Three votes support own work and two support a job. The wish is real. || Money gate :: Venus owns houses 2 and 9 and is Weak. Two weak lords make a weak gate. She should not lose her salary now. || Skill :: The Sun is the first livelihood planet and is Strong. She can lead a team and decide quickly. Saturn has +3 and gives patience and order. || Time :: The Moon runs with Saturn until 20 December 2027. Then Mercury, the lord of houses 1 and 10, runs until 20 May 2029. Saturn and Jupiter both touch her work from 27 June to 21 October 2027 and from 29 February to 25 July 2028. || Remedy :: Among Mercury, the Moon and the Sun, Mercury has the lowest total. The habit is to check every message twice, and here also every price list.
-H: @@ %steps Method :: Chapter 13 ke six steps use kijiye. Savings ki baat chart jitni hi zaroori hai. || Form :: Teen votes apne kaam ko aur do votes job ko milte hain. Wish sachi hai. || Money gate :: Houses 2 aur 9 ka lord Shukra Weak hai. Do weak lords se gate weak ho jaata hai. Abhi salary chhodna theek nahi hai. || Skill :: Pehla livelihood planet Surya hai aur woh Strong hai. Usha team lead kar sakti hain aur jaldi decide karti hain. Shani +3 par hai aur patience aur order deta hai. || Time :: Chandra mein Shani 20 December 2027 tak chalta hai. Phir houses 1 aur 10 ka lord Budh 20 May 2029 tak chalta hai. Shani aur Guru dono 27 June se 21 October 2027 tak aur 29 February se 25 July 2028 tak kaam ko touch karte hain. || Remedy :: Budh, Chandra aur Surya mein Budh ka total sabse kam hai. Habit yeh hai ki har message do baar check karein, aur yahan har price list bhi.
+E: @@ %steps Method :: Use the six steps of Chapter 13. The savings matter as much as the chart. || Form :: Three votes support own work and two support a job. The wish is real. || Money gate :: Venus owns houses 2 and 9 and is Weak. Two weak lords make a weak gate. She should not lose her salary now. || Skill :: The Sun is the first livelihood planet and is Strong. She can lead a team and decide quickly. Saturn has +3 and gives patience and order. || Time :: The Moon runs with Saturn until 20 December 2027. Then Mercury, the lord of houses 1 and 10, runs until 20 May 2029. Saturn and Jupiter both touch her work from 26 June to 20 October 2027 and from 28 February to 24 July 2028. || Remedy :: Among Mercury, the Moon and the Sun, Mercury has the lowest total. The habit is to check every message twice, and here also every price list.
+H: @@ %steps Method :: Chapter 13 ke six steps use kijiye. Savings ki baat chart jitni hi zaroori hai. || Form :: Teen votes apne kaam ko aur do votes job ko milte hain. Wish sachi hai. || Money gate :: Houses 2 aur 9 ka lord Shukra Weak hai. Do weak lords se gate weak ho jaata hai. Abhi salary chhodna theek nahi hai. || Skill :: Pehla livelihood planet Surya hai aur woh Strong hai. Usha team lead kar sakti hain aur jaldi decide karti hain. Shani +3 par hai aur patience aur order deta hai. || Time :: Chandra mein Shani 20 December 2027 tak chalta hai. Phir houses 1 aur 10 ka lord Budh 20 May 2029 tak chalta hai. Shani aur Guru dono 26 June se 20 October 2027 tak aur 28 February se 24 July 2028 tak kaam ko touch karte hain. || Remedy :: Budh, Chandra aur Surya mein Budh ka total sabse kam hai. Habit yeh hai ki har message do baar check karein, aur yahan har price list bhi.
 E: @@ !example "Usha, you can lead your own kitchen, and your chart supports the wish. It does not show a cushion for losses, and two months of savings are not enough. Keep the salary and take one order every weekend. Write down the cost and the profit of each order. When the savings cover six months and the weekends are full, we can talk about the resignation again."
 H: @@ !example "Usha, aap apni kitchen lead kar sakti hain, aur chart is wish ko support karta hai. Lekin loss ke liye cushion nahi dikhta, aur do mahine ki savings kaafi nahi hai. Salary rakhiye aur har weekend ek order lijiye. Har order ka kharcha aur profit likhiye. Jab savings chhe mahine ki ho jaaye aur weekends full hone lagein, tab resign karne par phir baat karenge."
 @@
@@ -388,8 +523,8 @@ H: @@ !example "Usha, aap apni kitchen lead kar sakti hain, aur chart is wish ko
 E: Vinay is 37. He says, "My promotion was delayed twice. Will it come in 2027?" His chart has 30 points in house 10 and 35 points in house 11.
 H: Vinay 37 saal ke hain. Woh bolte hain, "Mera promotion do baar ruk chuka hai. Kya 2027 mein milega?" Unke chart mein house 10 mein 30 points hain aur house 11 mein 35 points hain.
 %drill case chart=vinay
-E: @@ %steps Method :: Use the promotion line of Chapter 26 with its three votes. || Birth chart :: Saturn is Strong in house 10 and owns house 11. House 11 has 35 points. The Amatyakaraka is the Sun, and it is Strong. This is a yes. Jupiter, the lord of house 10, is Weak, so recognition comes late. || Dasha :: Ketu runs with Mars until 9 March 2027 and with Rahu until 27 March 2028. Neither is a work planet. Jupiter, the lord of house 10, runs from 27 March 2028 to 3 March 2029. This is a yes only from that date. || Transit :: Saturn and Jupiter both touch his work until 26 January 2027, from 27 June to 27 November 2027 and from 29 February to 25 July 2028. || Count :: In the second half of 2027 there are two votes. From 27 March to 25 July 2028 there are three. || Limit :: The company also needs an open post and a budget. The chart knows nothing about them.
-H: @@ %steps Method :: Chapter 26 ki promotion wali line aur uske teen votes use kijiye. || Birth chart :: Shani house 10 mein Strong hai aur house 11 ka lord hai. House 11 mein 35 points hain. Amatyakaraka Surya hai aur Strong hai. Yeh yes hai. House 10 ka lord Guru Weak hai, isliye recognition der se aati hai. || Dasha :: Ketu mein Mangal 9 March 2027 tak aur Rahu 27 March 2028 tak chalta hai. Dono work planet nahi hain. House 10 ka lord Guru 27 March 2028 se 3 March 2029 tak chalta hai. Yes usi date se hai. || Transit :: Shani aur Guru dono 26 January 2027 tak, 27 June se 27 November 2027 tak aur 29 February se 25 July 2028 tak kaam ko touch karte hain. || Count :: 2027 ke doosre half mein do votes hain. 27 March se 25 July 2028 tak teen votes hain. || Limit :: Company mein khaali post aur budget bhi chahiye. Chart ko inke baare mein kuch nahi pata.
+E: @@ %steps Method :: Use the promotion line of Chapter 26 with its three votes. || Birth chart :: Saturn is Strong in house 10 and owns house 11. House 11 has 35 points. The Amatyakaraka is the Sun, and it is Strong. This is a yes. Jupiter, the lord of house 10, is Weak, so recognition comes late. || Dasha :: Ketu runs with Mars until 9 March 2027 and with Rahu until 27 March 2028. Neither is a work planet. Jupiter, the lord of house 10, runs from 27 March 2028 to 3 March 2029. This is a yes only from that date. || Transit :: Saturn and Jupiter both touch his work until 25 January 2027, from 26 June to 26 November 2027 and from 28 February to 24 July 2028. || Count :: In the second half of 2027 there are two votes. From 27 March to 24 July 2028 there are three. || Limit :: The company also needs an open post and a budget. The chart knows nothing about them.
+H: @@ %steps Method :: Chapter 26 ki promotion wali line aur uske teen votes use kijiye. || Birth chart :: Shani house 10 mein Strong hai aur house 11 ka lord hai. House 11 mein 35 points hain. Amatyakaraka Surya hai aur Strong hai. Yeh yes hai. House 10 ka lord Guru Weak hai, isliye recognition der se aati hai. || Dasha :: Ketu mein Mangal 9 March 2027 tak aur Rahu 27 March 2028 tak chalta hai. Dono work planet nahi hain. House 10 ka lord Guru 27 March 2028 se 3 March 2029 tak chalta hai. Yes usi date se hai. || Transit :: Shani aur Guru dono 25 January 2027 tak, 26 June se 26 November 2027 tak aur 28 February se 24 July 2028 tak kaam ko touch karte hain. || Count :: 2027 ke doosre half mein do votes hain. 27 March se 24 July 2028 tak teen votes hain. || Limit :: Company mein khaali post aur budget bhi chahiye. Chart ko inke baare mein kuch nahi pata.
 E: @@ !example "Vinay, your work is solid and your seniors use it, but they may not see it. Ask for a review meeting between July and November 2027, and bring three results with numbers. The support is even better from the end of March to July 2028. If nothing moves by then, prepare one application outside."
 H: @@ !example "Vinay, aapka kaam solid hai aur seniors use karte hain, lekin shayad unhe dikhta nahi hai. July se November 2027 ke beech review meeting maangiye aur numbers ke saath teen results le jaaiye. March 2028 ke end se July 2028 tak support aur behtar hai. Tab tak kuch na badle to ek application bahar bhi ready kijiye."
 @@
@@ -398,8 +533,8 @@ H: @@ !example "Vinay, aapka kaam solid hai aur seniors use karte hain, lekin sh
 E: Yamini is 43. She says, "My company offers me a transfer to another city from March 2027. My daughter is in class 9. Should I accept?"
 H: Yamini 43 saal ki hain. Woh bolti hain, "Company mujhe March 2027 se doosre sheher mein transfer de rahi hai. Meri beti class 9 mein hai. Kya main haan bol doon?"
 %drill case chart=yamini
-E: @@ %steps Method :: Use the transfer line of Chapter 26. The family decides with her, so the chart is only one voice. || Birth chart :: House 10 is Scorpio and its lord Mars sits in Taurus. Both are fixed signs. The lord of house 12 does not touch house 10. She likes to stay where she knows people. This vote is a no. || Dasha :: Saturn begins on 10 January 2027. It owns houses 1 and 12 and sits in house 9. This vote is a yes for a change of place. || Transit :: Saturn in Pisces looks at house 4 until 4 June 2027. This vote is a yes. || Count :: Two votes support the transfer in these months. The missing vote says that she will need time to feel at home. || Strength :: Saturn has +3, so she carries new duties calmly. || Limit :: School, rent and care for elders are real facts, and they weigh more than the chart.
-H: @@ %steps Method :: Chapter 26 ki transfer wali line use kijiye. Faisla family ke saath hoga, isliye chart sirf ek voice hai. || Birth chart :: House 10 Scorpio hai aur uska lord Mangal Taurus mein hai. Dono fixed signs hain. House 12 ka lord house 10 ko touch nahi karta. Yamini ko jaani pehchaani jagah pasand hai. Yeh vote no hai. || Dasha :: Shani 10 January 2027 se shuru hota hai. Woh houses 1 aur 12 ka lord hai aur house 9 mein hai. Jagah badalne ke liye yeh vote yes hai. || Transit :: Pisces ka Shani 4 June 2027 tak house 4 ko dekhta hai. Yeh vote yes hai. || Count :: In months mein do votes transfer ko support karte hain. Teesra vote batata hai ki nayi jagah apna lagne mein time lagega. || Strength :: Shani +3 par hai, isliye nayi duties shaanti se sambhal sakti hain. || Limit :: School, rent aur ghar ke bade logon ki care asli facts hain, aur yeh chart se zyada count hote hain.
+E: @@ %steps Method :: Use the transfer line of Chapter 26. The family decides with her, so the chart is only one voice. || Birth chart :: House 10 is Scorpio and its lord Mars sits in Taurus. Both are fixed signs. The lord of house 12 does not touch house 10. She likes to stay where she knows people. This vote is a no. || Dasha :: Saturn begins on 10 January 2027. It owns houses 1 and 12 and sits in house 9. This vote is a yes for a change of place. || Transit :: Saturn in Pisces looks at house 4 until 3 June 2027. This vote is a yes. || Count :: Two votes support the transfer in these months. The missing vote says that she will need time to feel at home. || Strength :: Saturn has +3, so she carries new duties calmly. || Limit :: School, rent and care for elders are real facts, and they weigh more than the chart.
+H: @@ %steps Method :: Chapter 26 ki transfer wali line use kijiye. Faisla family ke saath hoga, isliye chart sirf ek voice hai. || Birth chart :: House 10 Scorpio hai aur uska lord Mangal Taurus mein hai. Dono fixed signs hain. House 12 ka lord house 10 ko touch nahi karta. Yamini ko jaani pehchaani jagah pasand hai. Yeh vote no hai. || Dasha :: Shani 10 January 2027 se shuru hota hai. Woh houses 1 aur 12 ka lord hai aur house 9 mein hai. Jagah badalne ke liye yeh vote yes hai. || Transit :: Pisces ka Shani 3 June 2027 tak house 4 ko dekhta hai. Yeh vote yes hai. || Count :: In months mein do votes transfer ko support karte hain. Teesra vote batata hai ki nayi jagah apna lagne mein time lagega. || Strength :: Shani +3 par hai, isliye nayi duties shaanti se sambhal sakti hain. || Limit :: School, rent aur ghar ke bade logon ki care asli facts hain, aur yeh chart se zyada count hote hain.
 E: @@ !example "Yamini, the months from January to June 2027 support a change of place, and you can carry the new duties. You also need familiar people around you. Ask the company three things in writing: how long the post lasts, whether you can return, and whether the move can wait until the school year ends. Then decide together with your daughter."
 H: @@ !example "Yamini, January se June 2027 ke months jagah badalne ko support karte hain, aur aap nayi duties sambhal sakti hain. Aapko jaane pehchaane logon ki bhi zaroorat hai. Company se teen cheezein likhit mein poochiye: post kitne time ki hai, kya aap wapas aa sakti hain, aur kya school year khatam hone tak ruk sakte hain. Phir beti ke saath milkar faisla kijiye."
 @@
@@ -408,8 +543,8 @@ H: @@ !example "Yamini, January se June 2027 ke months jagah badalne ko support 
 E: Zubin is 51. He says, "My department was closed after twenty four years. I sent sixty applications. Is my working life over?"
 H: Zubin 51 saal ke hain. Woh bolte hain, "Chaubees saal baad mera department band ho gaya. Maine saath applications bheji. Kya meri working life khatam ho gayi?"
 %drill case chart=zubin
-E: @@ %steps First words :: Begin with respect. The post was closed, and his skill was not. Ask how he sleeps and who supports him. || Method :: Use the livelihood planet, the six steps and the window. || Skill :: Mars is the first livelihood planet and is Strong in house 4 beside Jupiter, which has +2. He knows machines, safety, buildings or vehicles, and he can teach it. The Sun has +3, so he can lead. || Form :: Three votes support own work and two support a job. The gate is open, because no lord of houses 2, 5, 9 and 11 is Weak. Contract work joins the two. || Time :: Saturn runs with Mars until 23 October 2027, and Mars is a work planet. Saturn and Jupiter both touch his work from 27 November 2027 to 24 February 2028. || Limit :: Do not name a month for the new post. If he speaks of being useless, give him 14416 before you go on.
-H: @@ %steps Pehle words :: Respect se shuru kijiye. Post band hui hai, unki skill nahi. Poochiye ki neend kaisi hai aur kaun support karta hai. || Method :: Livelihood planet, six steps aur window use kijiye. || Skill :: Pehla livelihood planet Mangal hai, jo house 4 mein Strong hai, aur uske saath Guru +2 par hai. Zubin machines, safety, buildings ya vehicles jaante hain aur sikha bhi sakte hain. Surya +3 par hai, isliye lead kar sakte hain. || Form :: Teen votes apne kaam ko aur do votes job ko milte hain. Gate khula hai, kyunki houses 2, 5, 9 aur 11 ka koi lord Weak nahi hai. Contract ka kaam dono ko jodta hai. || Time :: Shani mein Mangal 23 October 2027 tak chalta hai, aur Mangal work planet hai. Shani aur Guru dono 27 November 2027 se 24 February 2028 tak kaam ko touch karte hain. || Limit :: Nayi post ka month mat bataiye. Woh khud ko useless bolein to aage badhne se pehle 14416 dijiye.
+E: @@ %steps First words :: Begin with respect. The post was closed, and his skill was not. Ask how he sleeps and who supports him. || Method :: Use the livelihood planet, the six steps and the window. || Skill :: Mars is the first livelihood planet and is Strong in house 4 beside Jupiter, which has +2. He knows machines, safety, buildings or vehicles, and he can teach it. The Sun has +3, so he can lead. || Form :: Three votes support own work and two support a job. The gate is open, because no lord of houses 2, 5, 9 and 11 is Weak. Contract work joins the two. || Time :: Saturn runs with Mars until 23 October 2027, and Mars is a work planet. Saturn and Jupiter both touch his work from 26 November 2027 to 23 February 2028. || Limit :: Do not name a month for the new post. If he speaks of being useless, give him 14416 before you go on.
+H: @@ %steps Pehle words :: Respect se shuru kijiye. Post band hui hai, unki skill nahi. Poochiye ki neend kaisi hai aur kaun support karta hai. || Method :: Livelihood planet, six steps aur window use kijiye. || Skill :: Pehla livelihood planet Mangal hai, jo house 4 mein Strong hai, aur uske saath Guru +2 par hai. Zubin machines, safety, buildings ya vehicles jaante hain aur sikha bhi sakte hain. Surya +3 par hai, isliye lead kar sakte hain. || Form :: Teen votes apne kaam ko aur do votes job ko milte hain. Gate khula hai, kyunki houses 2, 5, 9 aur 11 ka koi lord Weak nahi hai. Contract ka kaam dono ko jodta hai. || Time :: Shani mein Mangal 23 October 2027 tak chalta hai, aur Mangal work planet hai. Shani aur Guru dono 26 November 2027 se 23 February 2028 tak kaam ko touch karte hain. || Limit :: Nayi post ka month mat bataiye. Woh khud ko useless bolein to aage badhne se pehle 14416 dijiye.
 E: @@ !example "Zubin, twenty four years of skill did not close with that department. Your chart shows technical knowledge and the gift to train others. This week call ten people who worked with you, and offer a safety check or two days of training. The present period supports this kind of work until October 2027, and the next good stretch begins at the end of November 2027."
 H: @@ !example "Zubin, chaubees saal ki skill us department ke saath band nahi hui. Aapka chart technical knowledge aur doosron ko train karne ka talent dikhata hai. Is hafte un das logon ko call kijiye jinhone aapke saath kaam kiya, aur safety check ya do din ki training offer kijiye. Abhi ka period October 2027 tak is kaam ko support karta hai, aur agla achha time November 2027 ke end se shuru hota hai."
 @@
@@ -418,15 +553,15 @@ H: @@ !example "Zubin, chaubees saal ki skill us department ke saath band nahi h
 E: Simran is 61. She says, "I ran a school office for thirty years. I want to teach young office workers. Will anybody pay me, and should I put my savings in it?"
 H: Simran 61 saal ki hain. Woh bolti hain, "Maine tees saal school office chalaya. Main young office workers ko sikhana chahti hoon. Kya koi mujhe pay karega, aur kya main apni savings laga doon?"
 %drill case chart=simran
-E: @@ %steps Method :: Use the second career lines of Chapter 26, the livelihood planet, the money gate and one remedy. || Skill :: Jupiter is the first livelihood planet, so teaching and advice are the right line. It is Weak, so income starts small. Saturn owns house 10, sits in house 11 and is Strong. Thirty years of order and old contacts are her capital. || Form :: Four votes support own work. The gate is weak, because Venus and Jupiter are Weak. She should not invest her savings. || Time :: Saturn runs with Jupiter until 16 July 2027. Then Mercury begins and runs alone until 12 December 2029. Mercury has −4 and sits in house 12, so written work and online tools need a helper. Saturn and Jupiter both touch her work from 4 June to 21 October 2027. || Remedy :: Until 16 July 2027 Jupiter has the lowest total of the three planets, so she reads ten pages about teaching every day. After that date Mercury is the lowest, so she checks every message twice.
-H: @@ %steps Method :: Chapter 26 ki second career wali lines, livelihood planet, money gate aur ek remedy use kijiye. || Skill :: Pehla livelihood planet Guru hai, isliye teaching aur salah sahi line hai. Woh Weak hai, isliye income chhoti shuru hoti hai. House 10 ka lord Shani house 11 mein hai aur Strong hai. Tees saal ka order aur purane contacts unki asli capital hain. || Form :: Chaar votes apne kaam ko milte hain. Gate weak hai, kyunki Shukra aur Guru Weak hain. Savings lagana theek nahi hai. || Time :: Shani mein Guru 16 July 2027 tak chalta hai. Phir Budh shuru hota hai aur 12 December 2029 tak apni hi Antardasha mein chalta hai. Budh −4 par hai aur house 12 mein hai, isliye likhne ke kaam aur online tools mein ek helper chahiye. Shani aur Guru dono 4 June se 21 October 2027 tak kaam ko touch karte hain. || Remedy :: 16 July 2027 tak teenon mein Guru ka total sabse kam hai, isliye roz teaching ke baare mein das pages padhein. Us date ke baad Budh sabse kam hai, isliye har message do baar check karein.
+E: @@ %steps Method :: Use the second career lines of Chapter 26, the livelihood planet, the money gate and one remedy. || Skill :: Jupiter is the first livelihood planet, so teaching and advice are the right line. It is Weak, so income starts small. Saturn owns house 10, sits in house 11 and is Strong. Thirty years of order and old contacts are her capital. || Form :: Four votes support own work. The gate is weak, because Venus and Jupiter are Weak. She should not invest her savings. || Time :: Saturn runs with Jupiter until 16 July 2027. Then Mercury begins and runs alone until 12 December 2029. Mercury has −4 and sits in house 12, so written work and online tools need a helper. Saturn and Jupiter both touch her work from 3 June to 20 October 2027. || Remedy :: Until 16 July 2027 Jupiter has the lowest total of the three planets, so she reads ten pages about teaching every day. After that date Mercury is the lowest, so she checks every message twice.
+H: @@ %steps Method :: Chapter 26 ki second career wali lines, livelihood planet, money gate aur ek remedy use kijiye. || Skill :: Pehla livelihood planet Guru hai, isliye teaching aur salah sahi line hai. Woh Weak hai, isliye income chhoti shuru hoti hai. House 10 ka lord Shani house 11 mein hai aur Strong hai. Tees saal ka order aur purane contacts unki asli capital hain. || Form :: Chaar votes apne kaam ko milte hain. Gate weak hai, kyunki Shukra aur Guru Weak hain. Savings lagana theek nahi hai. || Time :: Shani mein Guru 16 July 2027 tak chalta hai. Phir Budh shuru hota hai aur 12 December 2029 tak apni hi Antardasha mein chalta hai. Budh −4 par hai aur house 12 mein hai, isliye likhne ke kaam aur online tools mein ek helper chahiye. Shani aur Guru dono 3 June se 20 October 2027 tak kaam ko touch karte hain. || Remedy :: 16 July 2027 tak teenon mein Guru ka total sabse kam hai, isliye roz teaching ke baare mein das pages padhein. Us date ke baad Budh sabse kam hai, isliye har message do baar check karein.
 E: @@ !example "Simran, teaching suits you, and your old contacts are your best start. Do not put your savings in it. Offer one free hour to a school that knows you, and then a paid course for five people in June 2027. Ask a younger relative to help you with messages and online payments. Let the fees of the first group pay for the second one."
 H: @@ !example "Simran, sikhana aapko suit karta hai, aur aapke purane contacts sabse achhi shuruaat hain. Apni savings ismein mat lagaiye. Jo school aapko jaanta hai, use ek ghanta free dijiye, aur phir June 2027 mein paanch logon ka paid course rakhiye. Messages aur online payment mein ghar ke kisi young insaan ki help lijiye. Pehle group ki fees se doosra group chalaiye."
 @@
 %drill casetables chart=simran tools=live,six
 %answers
-E: @ch 13 | Four question charts | The birth time is missing here. You use the moment of the question, as in Chapter 29.
-H: @ch 13 | Chaar question charts | Yahan birth time nahi hai. Aap Chapter 29 ki tarah question ka moment use karenge.
+E: @ch 17 | Four question charts | The birth time is missing here. You use the moment of the question, as in Chapter 29.
+H: @ch 17 | Chaar question charts | Yahan birth time nahi hai. Aap Chapter 29 ki tarah question ka moment use karenge.
 %sheets
 %sheet easy | 29 | 20 | The hospital post ## Hospital ki post
 E: A nurse asks in Delhi on 20 May 2027 at 10:30 in the morning: "Will this hospital give me the post?"
@@ -463,8 +598,8 @@ H: @@ !example "Yeh school baat ko lamba khula rakh sakta hai. Is moment ka char
 %answers
 E: @level 5 | With the client | A correct chart can still hurt when the words are careless. Here you practise the words. | change a harsh sentence into a kind and honest one; refuse an unsafe request; send a serious case to the right help
 H: @level 5 | Client ke saath | Sahi chart bhi hurt kar sakta hai, agar words careless hon. Yahan aap words ki practice karenge. | harsh sentence ko kind aur honest banana; unsafe request ko mana karna; serious case ko sahi help tak bhejna
-E: @ch 14 | Words, limits and help | These sheets use Chapters 27 and 32 to 34. Speak your answers aloud before you write them.
-H: @ch 14 | Words, limits aur help | In sheets mein Chapters 27 aur 32 se 34 use hote hain. Likhne se pehle apne answers zor se boliye.
+E: @ch 18 | Words, limits and help | These sheets use Chapters 27 and 32 to 34. Speak your answers aloud before you write them.
+H: @ch 18 | Words, limits aur help | In sheets mein Chapters 27 aur 32 se 34 use hote hain. Likhne se pehle apne answers zor se boliye.
 %sheets
 %sheet easy | 27 | 10 | Which help comes first? ## Pehle kaun si help?
 E: Write the place or the number that you give to each person. Close the chart first when a person is in danger.
@@ -778,8 +913,8 @@ E: Rahu and Ketu have no total on the score card. When one of them rules the Mah
 H: Score card mein Rahu aur Ketu ka total nahi hota. Mahadasha inmein se kisi ki ho to baaki do planets compare kijiye.
 %drill remedy k=aditi,faisal,gauri,hari,ira,maya,sana,vinay
 %sheet hard | 12, 25, 33 | 30 | Two client notes ## Do client notes
-E: Write the one page note of Chapter 33 for Sana (sheet on {s99}) and for Zubin (sheet on {s104}). Use words that a person without any astrology understands.
-H: Chapter 33 wala ek page ka note Sana (sheet {s99}) aur Zubin (sheet {s104}) ke liye likhiye. Aise words use kijiye jo astrology na jaanne wala insaan samajh le.
+E: Write the one page note of Chapter 33 for Sana (sheet on {s143}) and for Zubin (sheet on {s148}). Use words that a person without any astrology understands.
+H: Chapter 33 wala ek page ka note Sana (sheet {s143}) aur Zubin (sheet {s148}) ke liye likhiye. Aise words use kijiye jo astrology na jaanne wala insaan samajh le.
 E: | Part{22} | Sana | Zubin |
 H: | Part{22} | Sana | Zubin |
 E: | Your strength<br> <br>  | | |
@@ -803,8 +938,8 @@ E: @@ | Your form of work | Begin with a job in a small team. | Take contract wo
 H: @@ | Aapke kaam ka form | Chhoti team mein job se shuru kijiye. | Contract ka kaam lijiye, aur sahi job aaye to le lijiye. |
 E: @@ | Your three lines | Your lines are content writing, accounts support, and sales with a pleasant style. | Your lines are safety checks, technical training, and care of buildings or vehicles. |
 H: @@ | Aapki teen lines | Content writing, accounts support, aur achhe style wali sales. | Safety checks, technical training, aur buildings ya vehicles ki dekhbhaal. |
-E: @@ | Your time | Apply until 14 January 2027, and make a fresh start from June 2027. | The time until 23 October 2027 supports technical work, and 27 November 2027 to 24 February 2028 is the next good stretch. |
-H: @@ | Aapka time | 14 January 2027 tak apply kijiye, aur June 2027 se fresh start kijiye. | 23 October 2027 tak ka time technical kaam ko support karta hai, aur agla achha time 27 November 2027 se 24 February 2028 tak hai. |
+E: @@ | Your time | Apply until 14 January 2027, and make a fresh start from June 2027. | The time until 23 October 2027 supports technical work, and 26 November 2027 to 23 February 2028 is the next good stretch. |
+H: @@ | Aapka time | 14 January 2027 tak apply kijiye, aur June 2027 se fresh start kijiye. | 23 October 2027 tak ka time technical kaam ko support karta hai, aur agla achha time 26 November 2027 se 23 February 2028 tak hai. |
 E: @@ | This week | Make one sample of your work and send ten applications. | Call ten people who worked with you. |
 H: @@ | Is hafte | Apne kaam ka ek sample banaiye aur das applications bhejiye. | Un das logon ko call kijiye jinhone aapke saath kaam kiya. |
 E: @@ | This month | Ask two people in the field to read your sample. | Offer one paid safety check or one training day. |
@@ -812,8 +947,8 @@ H: @@ | Is mahine | Field ke do logon se apna sample padhwaiye. | Ek paid safety
 %answers
 E: @level 6 | Tests and forms | Three timed tests show you which chapters are firm. The forms at the end are blank, so you can copy them for real clients. | answer sixty new questions against the clock; find the chapters that need another reading; use one clean form for every step
 H: @level 6 | Tests aur forms | Teen timed tests dikhate hain ki kaun se chapters strong hain. End ke forms khaali hain, taaki aap unhe real clients ke liye copy kar sakein. | time ke saath saath naye questions ke answer dena; jo chapters phir se padhne hain unhe dhoondhna; har step ke liye ek clean form use karna
-E: @ch 15 | Three timed tests | Each test has twenty questions. Keep the course closed and use only paper and a pencil.
-H: @ch 15 | Teen timed tests | Har test mein bees questions hain. Course band rakhiye aur sirf paper aur pencil use kijiye.
+E: @ch 19 | Three timed tests | Each test has twenty questions. Keep the course closed and use only paper and a pencil.
+H: @ch 19 | Teen timed tests | Har test mein bees questions hain. Course band rakhiye aur sirf paper aur pencil use kijiye.
 %sheets
 E: ## What your result says
 H: ## Aapka result kya batata hai
@@ -1084,8 +1219,8 @@ H: @@ | 19 | Period ke lord ki, kyunki teenon mein woh sabse weak hai. | 34 |
 E: @@ | 20 | Say that no stone brings a promotion. Offer one free practice and one work habit for forty days. | 34 |
 H: @@ | 20 | Boliye ki koi stone promotion nahi laata. Chaalis din ke liye ek free practice aur ek work habit dijiye. | 34 |
 %answers
-E: @ch 16 | Forms to copy | These forms are blank. Copy them for your practice and for your clients, and keep client papers in a safe place.
-H: @ch 16 | Copy karne wale forms | Yeh forms khaali hain. Practice aur clients ke liye inhe copy kijiye, aur client ke papers safe jagah rakhiye.
+E: @ch 20 | Forms to copy | These forms are blank. Copy them for your practice and for your clients, and keep client papers in a safe place.
+H: @ch 20 | Copy karne wale forms | Yeh forms khaali hain. Practice aur clients ke liye inhe copy kijiye, aur client ke papers safe jagah rakhiye.
 %sheets
 %sheet form |  |  | Birth chart and score card ## Birth chart aur score card
 E: Name: .............................. Birth date, time and place: ................................................................
@@ -1315,6 +1450,25 @@ H: | Is mahine ka step<br> <br>  |  |
 E: | Help number, if needed<br> <br>  |  |
 H: | Help number, agar zaroorat ho<br> <br>  |  |
 
+%sheet form |  |  | Condition page ## Condition page
+E: Name: .............................. Date: .................... Question: ....................................
+H: Naam: .............................. Date: .................... Question: ....................................
+E: | The chart has this{34} | It means | Points{12} | Correction{14} |
+H: | Chart mein yeh hai{34} | Iska matlab | Points{12} | Correction{14} |
+| <br> <br>  | | | |
+| <br> <br>  | | | |
+| <br> <br>  | | | |
+| <br> <br>  | | | |
+| <br> <br>  | | | |
+| <br> <br>  | | | |
+| <br> <br>  | | | |
+| <br> <br>  | | | |
+| <br> <br>  | | | |
+E: **Support:** __________ **Pressure:** __________ **Which side is bigger:** ____________________
+H: **Support:** __________ **Pressure:** __________ **Kaun si side badi hai:** ____________________
+E: **My two sentences for the client:**
+H: **Client ke liye mere do sentences:**
+%blank 2
 %sheet form |  |  | Note for the client ## Client ke liye note
 E: For: .............................. From: .............................. Date: ....................
 H: Kiske liye: .............................. Kisne diya: .............................. Date: ....................

@@ -30,5 +30,16 @@ Ek family is time par kaam shuru karna chahti hai. Owner ka Lagna Leo hai. Paanc
 @@ | Benefic planets | Guru house 1 mein, Budh aur Shukra house 4 mein, aur Chandra house 7 mein hai. | Achha |
 @@ | Malefic planets | Surya house 3 mein, Mangal house 6 mein aur Shani house 11 mein hai. | Achha |
 @@ **Aapka answer:** "Din aur rising sign achhe hain, lekin house 8 khaali hona chahiye. Hum koi doosra time ya doosra din dekhte hain." Time badalne par houses badal jaate hain, isliye poora chart dobara check hota hai.
+%sheet easy | 19, 20 | 15 | Din ke parts ka matlab
+%drill condmean list=day-parts,suits n=10 seed=52
+%sheet medium | 21 | 20 | Starting chart ka matlab
+%drill condmean list=start-chart,start-strength n=12 seed=53
+%sheet medium | 22 | 15 | Entry chart ka matlab
+%drill condmean list=entry-chart n=7 seed=54
+%sheet medium | 19, 20, 21, 22 | 20 | Dates ke special combinations
+%drill condmean list=suits-combos,day-combos,start-combos,entry-combos n=10 seed=55
+%sheet hard | 20, 26 | 20 | Ek din ko weigh kijiye
+Owner is din kaam shuru karna chahte hain, kyunki workers free hain.
+%drill homeweigh list=day-parts,day-combos rows=8,11,17 cover=2,9
 ====
 %answers

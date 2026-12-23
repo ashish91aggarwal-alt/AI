@@ -1,0 +1,23 @@
+@level 4 | Chains and days | You follow the star lord to a house, and you choose a day for a person. | read the star of a house lord; say where a topic grows; choose a day with two checks; answer small questions with the lists
+@ch 13 | Follow the star lord | A planet hands its result to the house of its star lord.
+%sheets
+%sheet medium | 37 | 30 | The chain in the chart of Brinda
+%drill chain chart=brinda houses=10,2,7,4
+%sheet medium | 37 | 30 | The chain in the chart of Jahnvi
+%drill chain chart=jahnvi houses=7,2,4,11
+%sheet medium | 37 | 30 | The chain in the chart of Medha
+%drill chain chart=medha houses=10,6,2,11
+%sheet hard | 37 | 30 | The chain in the chart of Palak
+%drill chain chart=palak houses=5,9,10,3
+%sheet hard | 37 | 30 | The chain in the chart of Riddhi
+%drill chain chart=riddhi houses=4,7,9,11
+%sheet hard | 37 | 30 | The chain in the chart of Sumedh
+%drill chain chart=sumedh houses=10,2,5,7
+%sheet hard | 36 | 25 | The lord of the birth star in a house
+%drill condmean list=star-lord-house,star-lord-strength,star-lord-meets n=11 seed=131
+%sheet hard | 37 | 25 | What does the chain mean?
+%drill condmean list=chain-work,chain-money,chain-marriage,chain-study n=11 seed=132
+%sheet hard | 36, 37 | 25 | True or not true for Eshani?
+%drill condfind chart=eshani list=star-lord-house,star-lord-meets,chain-work,chain-money,chain-marriage n=10 seed=133
+%sheet hard | 36, 37 | 25 | True or not true for Udit?
+%drill condfind chart=udit list=star-lord-house,star-lord-meets,chain-work,chain-money,chain-marriage n=10 seed=134

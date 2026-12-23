@@ -1,0 +1,89 @@
+@level 7 | Parents aur bachcha saath mein | Do charts compare kijiye, purani takraar samjhaiye aur ghar ke liye simple steps dijiye. | Ek chart mein rishta padhna; Do charts mein parent aur bachche ko compare karna; Purane karz par bina dar ke baat karna; Bade bachchon ke parents ki help karna; Ceremonies ke din chunna aur safe remedies dena
+@ch 31 | Ek chart mein rishta | Ek hi chart dikha deta hai ki insaan apne parents aur bachchon se kaise milta hai.
+@can house 1 aur house 5 ke lords ko judge kar sakenge; mother aur father ko padh sakenge; takraar ki line aur use jodne ka tareeka dhoondh sakenge
+
+>> Rishte ka sabse simple test do planets se hota hai: house 1 ka lord, yani aap, aur house 5 ka lord, yani aapka bachcha.
+
+## Friends, neutral ya enemies?
+Do planets ke rishte ki do sides hoti hain. Surya Shani ko enemy maan sakta hai, aur Shani ki apni alag raay ho sakti hai. Dono sides padhiye.
+
+%steps Dono lords dhoondhiye :: House 1 ka lord aur house 5 ka lord lijiye. || Dono taraf se poochhiye :: Basic course ki friends wali table use kijiye. || Doori dekhiye :: Ek lord se doosre tak giniye. || Helper dhoondhiye :: Unke beech ya unke saath baitha benefic dono ko jodta hai.
+
+===
+## Rishte ki conditions
+%list bond
+!if {L1+L5} :: Parent aur bachcha paas hain aur ek hi raste par chalte hain. ^ Jataka Tattva G.163 =+3
+!if {L1<>L5} :: Dono ek doosre ki help karte hain, aur aage chal kar bachcha parent ko support karta hai. ^ Sarvartha Chintamani 5.59 =+3
+!if {L5>L1} :: Bachcha parent ki taraf dekhta hai aur advice maangta hai, bada hone par bhi. ^ Sarvartha Chintamani 5.59 =+3
+!if {L1@5} :: Parent bahut deta hai, aur use lena bhi seekhna hai. ^ Brihat Parashara Hora Shastra 24.5 =+3
+!if {L5@6} :: Parent aur bachche mein competition hai, isliye dono ko do alag fields chahiye. ~x {L5=own} ^ Jataka Tattva H.1 =-3
+!if {L5@12} :: Dono ke beech doori ya chup hai, isliye regular contact dono ko jodta hai. ~x {L5=own} ^ Jataka Tattva H.1 =-3
+!if {Jupiter>L1 & Jupiter>L5} Guru dono lords ko dekhte hain :: Ek samajhdaar teesra insaan shaanti banaye rakhta hai. ^ Phaladeepika 15.1 =+2
+!if {Saturn>L5} :: Respect pyaar se pehle aati hai, aur pyaar saalon ke saath badhta hai. ~~ {Jupiter>L5} ^ Modern practice =-1
+!if {Mars>L5} :: Jaldi mein bole words dukh dete hain, isliye zaroori baatein walk par hoti hain. ~~ {Jupiter>L5} ^ Modern practice =-1
+### Special combinations
+%list bond-combinations
+!combo {L5@6,8,12 & L1>L5} :: Bachcha sabke saamne parent ke khilaaf bolta hai. Akele mein ki gayi baat ise badal deti hai. ~~ {Jupiter>L5} ^ Jataka Tattva H.8 =-5
+!combo {L5@6,8,12 & Rahu>L5} :: Relatives ke beech baatein ghoomti hain, isliye parent aur bachcha seedha ek doosre se poochhein. ^ Jataka Tattva H.9 =-5
+!combo {L5@6,8,12 & Mars>L5} :: Dono chhoti baaton par ladte hain. Jhagde ke liye ek fix rule dono ki help karta hai. ~~ {Jupiter>L5} ^ Sarvartha Chintamani 5.61 =-5
+!combo {L1=strong & L5=strong} :: Do strong log ek doosre se pyaar karte hain, aur unhe do alag kamre bhi chahiye. ^ Phaladeepika 15.25 =+4
+
+===
+## Client khud bachcha: mother aur father
+| Mother ke liye dekhiye | Father ke liye dekhiye |
+| House 4 aur uska lord padhiye. | House 9 aur uska lord padhiye. |
+| Chandra padhiye. | Surya padhiye. |
+| Chandra se chautha house padhiye. | Surya se nauva house padhiye. |
+
+!rule Phaladeepika 15.17 :: Surya father ka natural ruler hai, aur Chandra mother ka natural ruler hai. ~n South ke kuch schools father ko house 9 se padhte hain, aur baaki house 10 se. Yeh book house 9 use karti hai.
+
+%list mother-father
+!if {L4@angle & benefic>L4} House 4 ka lord angle house mein hai, aur benefic use dekhta hai :: Insaan ko mother ka pyaar milta hai. ^ Sarvartha Chintamani 4.148 =+3
+!if {L4+malefic} :: Insaan ki mother se bahas hoti thi, ya use mother ki chinta rehti thi. ~~ {benefic>L4} ^ Jataka Tattva H.5 =-3
+!if {L4@6} :: Mother busy, thaki hui ya strict thin, isliye insaan ne jaldi independent hona seekha. ^ Jataka Tattva H.6 =-3
+!if {L9=strong} :: Father ne, ya father jaise kisi insaan ne, achha support diya. ^ Phaladeepika 15.17 =+3
+!if {L10@6} :: Bachche ko father aksar apne khilaaf lagte the. ^ Jataka Tattva H.7 =-2
+!if {L4=strong} :: Naani ke ghar se safety mili. ^ Sarvartha Chintamani 4.148 =+3
+### Special combinations
+%list mother-father-combinations
+!combo {L4=strong & L9=strong} :: Dono parents ne strength di, aur client yeh apne bachche ko de sakta hai. ^ Phaladeepika 15.25 =+5
+!combo {L4=weak & L9=weak} :: Client ko doosre models dhoondhne pade, isliye parenting step by step seekhni padti hai. Yeh har age mein ho sakta hai. ^ Phaladeepika 15.6 =-4
+
+====
+## Example: Manoj aur Sunita
+%grid 2 s=205 chart=manoj hl=1g,5g :: **Manoj:** Mangal house 1 ka lord hai, aur Surya house 5 ka. || s=205 chart=sunita hl=1g,5g :: **Sunita:** Shukra house 1 ka lord hai, aur Budh house 5 ka.
+
+### Points kaise jodein: Manoj
+%reading chart=manoj list=bond,bond-combinations,mother-father,mother-father-combinations
+
+### Points kaise jodein: Sunita
+%reading chart=sunita list=bond,bond-combinations,mother-father,mother-father-combinations
+
+| Question | Manoj | Sunita |
+| Do lords kaun hain? | Mangal, Surya | Shukra, Budh |
+| Kya woh friends hain? | Dono ek doosre ke friends hain. | Dono ek doosre ke friends hain. |
+| Iska kya matlab hai? | Manoj aur unka bachcha same cheez chahte hain. | Sunita aur unka bachcha words mein ek doosre ko samajhte hain. |
+
+===
+## Practice
+%kundli s=225 chart=grace hl=1g,5g || **Grace** ka Lagna Pisces hai. // Guru house 1 ke lord hain aur house 6 mein Leo mein baithe hain. // Chandra house 5 ka lord hai aur house 10 mein Sagittarius mein baitha hai.
+?? Aap kin do planets ko compare karenge? :: House 1 ke lord Guru ko house 5 ke lord Chandra se.
+?? Guru Chandra ko kaise dekhte hain? :: Guru Chandra ko friend maante hain. Chandra Guru ke liye neutral hai.
+?? Kya inmein se ek doosre ko dekhta hai? :: Haan. Guru Leo mein hain aur apni paanchvi nazar se Sagittarius ko dekhte hain, isliye parent achhi advice ke saath bachche ka dhyan rakhta hai.
+?? Is rishte mein risk kya hai? :: Guru baar baar advice dete hain. Grace ko tab tak rukna chahiye jab tak Joel khud na maange.
+
+===
+## Yeh chapter short mein
+!together Rishte ka support bahut bada hai. :: Rishta strong hai, isliye advice se pehle yahi bataiye. ^ Modern practice
+!together Rishte ka pressure bahut bada hai. :: Dono ko ek fix rule aur akele mein baat chahiye. ^ Modern practice
+!together Rishte ka support aur pressure paas paas hain. :: Dono pyaar bhi karte hain aur behas bhi, isliye behas ka topic dhoondhiye. ^ Modern practice
+!together Dono lords friends hain, aur dono strong hain. :: Dono pyaar karte hain, aur dono ko apna kamra bhi chahiye. ^ Modern practice
+!together Bachche ka lord house 6, 8 ya 12 mein hai, aur Mangal use dekhta hai. :: Chhoti baaton par jhagda hota hai, isliye jhagde ka ek fix rule help karta hai. ^ Modern practice
+!together Bachche ka lord house 6, 8 ya 12 mein hai, aur Guru bhi use dekhte hain. :: Khatpat rehti hai, aur achhi advice use soft banati hai. ^ Modern practice
+!together House 4 aur house 9 ke lords dono weak hain. :: Client parenting step by step seekhta hai. ^ Modern practice
+!mistake Aap sirf ek lord ka view dekhte hain. :: Dono taraf se dekhiye.
+!mistake Aap bachche ka rishta aur client ke parents ka rishta mila dete hain. :: House 5 bachcha hai, house 4 mother hai, aur house 9 father hai.
+!mistake Lords enemy hain, aur aap rishta khatam samajh lete hain. :: Bridge aur ghar ka ek rule bataiye.
+!point House 1 ke lord ko house 5 ke lord se compare kijiye.
+!point Surya father hai, aur Chandra mother hai.
+!point Lords ke saath baitha helper bridge hai.

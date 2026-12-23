@@ -99,5 +99,18 @@ Ek student ne yeh lines likhi hain. Har line mein ek mistake hai. Use theek kiji
 @@ | 4 | Six saal mein 72 mahine hote hain. Inka twelfth part 6 mahine hai. |
 @@ | 5 | Period sign last mein aata hai. Taurus se ninth sign Capricorn hai, isliye order peeche chalta hai aur pehla part Aries ka hai. |
 @@ | 6 | Shani apne ghar mein hai, isliye use chhod dijiye. Aquarius se Rahu tak giniye. |
+%% new sheets
+%sheet easy | 19, 20 | 15 | Is period ka topic kya hai?
+%drill condmean list=period-house,period-length n=10 seed=25
+%sheet easy | 21 | 15 | Yeh sub-period kya laata hai?
+%drill condmean list=sub-place,sub-combo n=10 seed=26
+%sheet medium | 22 | 20 | Yeh period ke baare mein kya kehta hai?
+%drill condmean list=ps-planet,ps-count,ps-sign,ps-combo n=10 seed=27
+%sheet medium | 22 | 25 | Chal rahe period ki conditions dhoondhiye: Vinod
+%drill find chart=vinod set=period n=8 seed=28
+%sheet hard | 2, 22 | 30 | Alka ke chal rahe period ka weight
+%drill weigh chart=alka set=period
+@@ !example Dono sides barabar hain. Period Alka ko upar le ja sakta hai, lekin lord weak hai. Isliye use steady mehnat aur ghar aur land ke clear papers chahiye.
+%% end of new sheets
 ====
 %answers

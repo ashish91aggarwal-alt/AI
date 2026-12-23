@@ -17,10 +17,24 @@
 | Family mein respect weak hai. | 9 | Guru |
 | Confidence kam hai. | 1 | Surya |
 | Bhai aur padosi mushkil hain. | 3 | Mangal, Budh |
+%% cond
+## Agar yeh ho, to yeh matlab
+%list which-planet-receives-the-remedy
+!if Problem wala planet doubtful hai :: Isi planet ki remedy kijiye. ~n 40 se 43 din tak kijiye. ^ Lal Kitab ke Arman (1940), sections 9, 10 and 144, and Lal Kitab 1952, pages 151 to 160 =+2
+!if Problem wala planet fixed hai :: Uske house ke helper planet ki remedy kijiye. ~n Dekhiye ki helper bhi fixed na ho. ^ Lal Kitab ke Arman (1940), sections 9, 10 and 144, and Lal Kitab 1952, pages 151 to 160 =~2
+!if Problem wala planet companions ke saath hai :: Har companion ki remedy alag kijiye. ~n Do remedies ke beech 40 din rakhiye. ^ Lal Kitab ke Arman (1940), sections 9, 10 and 144, and Lal Kitab 1952, pages 151 to 160 =~2
+!if Pareshani Rahu se hai :: Ketu ka kaam kijiye. ~n Pareshani Ketu se ho, to Rahu ka kaam kijiye. ^ Lal Kitab ke Arman (1940), sections 9, 10 and 144, and Lal Kitab 1952, pages 151 to 160 =-2
+!if Chandra ya Shukra pareshan hai :: Budh ki strength use kijiye. ~n Budh house 3, 6, 7 ya 9 mein ho, to Guru use kijiye. ^ Lal Kitab ke Arman (1940), sections 9, 10 and 144, and Lal Kitab 1952, pages 151 to 160 =-2
+!if Surya aur Shani ladte hain :: Guru use kijiye. ~n Guru house 2 mein ho, to Mangal use kijiye. ^ Lal Kitab ke Arman (1940), sections 9, 10 and 144, and Lal Kitab 1952, pages 151 to 160 =-2
+!if Shani, Rahu aur Ketu mein se do milkar pareshan karte hain :: Mangal use kijiye. ~n Mangal house 1, 3 ya 8 mein ho, to Budh use kijiye. ^ Lal Kitab ke Arman (1940), sections 9, 10 and 144, and Lal Kitab 1952, pages 151 to 160 =-2
+!if Luck ka planet soya hai :: Pehle khaali house ke owner ki help kijiye. ~n Phir Surya ko theek kijiye, aur Budh ko sabse aakhir mein. ^ Lal Kitab ke Arman (1940), sections 9, 10 and 144, and Lal Kitab 1952, pages 151 to 160 =~2
+!if Ek female planet aur ek male planet, dono ko help chahiye :: Male planet se shuru kijiye. ~n Budh sabse aakhir mein aata hai. ^ Lal Kitab ke Arman (1940), sections 9, 10 and 144, and Lal Kitab 1952, pages 151 to 160 =~2
+!if Remedy ka ek din chhoot gaya :: Phir se shuru kijiye aur day 1 se giniye. ~n Beech mein rukne se koi nuksan nahi hota. ^ Lal Kitab ke Arman (1940), sections 9, 10 and 144, and Lal Kitab 1952, pages 151 to 160 =-2
+%% end cond
 ## Example 1: Rohan paisa save nahi kar pata
 %teva who=rohan s=260 hl=2y || House 2 khaali hai. // House 8 bhi khaali hai, isliye house 2 ko koi planet nahi dekhta. Savings ka house soya hai.
 %steps Problem :: Rohan achha kamata hai, par bank mein kuch nahi tikta. || House :: House 2 khaali hai aur soya hai. || Planet :: Chandra house 2 ko jagata hai. Uska Chandra house 4 mein Rahu ke saath hai. || Kya yeh badal sakta hai? :: Chandra ka result remedy ke liye hamesha khula hota hai. || Tareeka :: Woh Chandra ka kaam karta hai. Disturb karne wala saathi Rahu hai, jo clear soch ko weak karta hai. || Reason :: Savings ka house soya hai, Chandra use jagata hai, aur Chandra ko khud shanti chahiye kyunki Rahu uske saath hai.
-!remedy Lal Kitab 1952, page 95. Lal Kitab ke Arman (1940), sections 62 and 94 :: Rohan 43 din tak har subah maa ya kisi buzurg ka blessing leta hai. Salary ke din woh kharch se pehle ek fixed chhota part save karta hai. Isme kharch nahi hai.
+!remedy Lal Kitab 1952, page 95. Lal Kitab ke Arman (1940), sections 62 and 94 :: Rohan 43 din tak har subah maa ya kisi buzurg ka blessing leta hai. Salary ke din woh kharch se pehle ek fixed chhota part save karta hai. Isme kharch nahi hai. Yeh set ke remedies {r:moon-service} aur {r:save-first} hain.
 !example Rohan ke page par likha hai: "Aapke chart mein savings ka house khaali hai, aur koi planet use nahi dekhta. Chandra use jagata hai. Aapka Chandra Rahu ke saath hai, isliye chinta aur achanak ideas aapki pocket khaali karte hain. 43 din tak subah maa ke blessing se shuru kijiye, aur salary ke din savings pehle nikaliye."
 ## Example 2: Tara ko steady income chahiye
 %teva who=tara s=260 hl=11y,3y || House 11 khaali hai, aur koi planet use nahi dekhta kyunki house 3 bhi khaali hai. // Guru house 11 ko jagata hai.
@@ -46,3 +60,14 @@ Books har insaan ke liye ek aur helper deti hain. Yeh weekday aur birth time se 
 ?? Use kaun disturb karta hai? :: House 4 ki nazar house 10 ke Guru par jaati hai, par Guru wapas nahi dekhta. Usi house ka Shukra Chandra ko enemy maanta hai, isliye comfort aur care do taraf kheenchte hain.
 ?? Chandra aur Shukra ke pair ki help kaun sa planet karta hai? :: 1941 ki book mein Budh ka naam hai. House 6 mein Budh ka result fixed hai, isliye 1940 ki book ke rule se aap Guru par jaate hain.
 ?? Aap kaun sa kaam chunenge? :: Aap buzurg ki respect aur har shaam ghar mein ek shant, fixed hour chunenge, 43 din ke liye.
+%% recap
+!together Problem wala planet fixed hai. Surya aur Shani ladte hain :: Fixed planet par zor mat dijiye. Guru ko laaiye, ya Guru house 2 mein ho to Mangal ko. ^ Modern practice
+!together Problem wala planet doubtful hai. Problem wala planet companions ke saath hai :: Usi planet se shuru kijiye, aur har companion ki remedy 40 din ke gap ke baad kijiye. ^ Modern practice
+!together Luck ka planet soya hai. Ek female planet aur ek male planet, dono ko help chahiye :: Pehle khaali house ke owner ki help kijiye. Uske baad male planet female planet se pehle aata hai. ^ Modern practice
+!mistake Aap list kholkar remedy copy kar lete hain. :: Pehle problem, house, planet aur rule dhoondhiye.
+!mistake Aap fixed planet ki remedy karte hain. :: Uske helper par jaaiye, aur dekhiye ki helper bhi fixed na ho.
+!mistake Aap remedy ka reason nahi samjha paate. :: Problem, planet, rule aur kaam do sentences mein likhiye.
+!point Rukne wala paisa house 2 hai, income house 11 hai, kaam house 10 hai aur shaadi house 7 hai.
+!point Rahu ke liye Ketu ka kaam kijiye, aur Ketu ke liye Rahu ka kaam.
+!point Male planet pehle aata hai, aur Budh sabse aakhir mein.
+%% end recap

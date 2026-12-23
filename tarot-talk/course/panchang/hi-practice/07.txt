@@ -1,0 +1,25 @@
+@level 3 | Hour aur insaan | Aap asli dinon ko baantte hain aur insaan ko check karte hain. | kisi bhi city mein Rahu Kaal nikaalna; hora aur choghadiya nikaalna; tara aur Chandra ginna; rising sign chunna
+@ch 7 | Din ke hours | Sunrise aur sunset print kiye gaye hain. Baaki sab aapki pencil se aata hai.
+%sheets
+%sheet easy | 20 | 20 | Paanch cities mein Rahu Kaal
+%drill rahu days=h1,h2,h3,h4,h5
+%sheet medium | 20 | 20 | Paanch aur cities mein Rahu Kaal
+%drill rahu days=h6,h7,h8,h9,h10
+%sheet medium | 17 | 20 | Abhijit aur Brahma Muhurta
+%drill noon days=h1,h4,h6,h8,h11
+%sheet medium | 18 | 20 | Kaun sa planet is hour ko rule karta hai?
+%drill hora days=h2,h5,h9 n=9 seed=1
+%sheet medium | 18 | 20 | Hora ek baar aur
+%drill hora days=h7,h10,h12 n=9 seed=2
+%sheet medium | 19 | 20 | Kaun sa choghadiya chal raha hai?
+%drill chog days=h3,h6,h8 n=9 seed=3
+%sheet medium | 19 | 20 | Choghadiya ek baar aur
+%drill chog days=h4,h11,h12 n=9 seed=4
+%sheet medium | 18 | 15 | Hora aur kaam
+%drill condmean list=horawork n=10 seed=1
+%sheet medium | 19 | 15 | Choghadiya mein nayi shuruaat
+%drill condmean list=choglist n=8 seed=2
+%sheet medium | 17, 20 | 15 | Special hours aur care wale hours
+%drill condmean list=goodhours,rahulist n=10 seed=3
+====
+%answers

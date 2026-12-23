@@ -1,0 +1,56 @@
+@ch 7 | Nakshatra ko kaise weigh karein | Ek star se 10 sach sentences nikal sakte hain. Weighing se pata chalta hai ki pehle kaun sa bolna hai.
+@can condition list ke points use karna; 5 steps lagana; star ko houses ke saath jodna; chart kam bataye to rukna
+>> Har chapter mein kuch lines support ki hain aur kuch lines dhyan rakhne ki. Jo line pasand aaye, use mat chuniye. Points giniye, aur ginti se decide kijiye ki pehle kya bolna hai.
+## Points ka matlab
+| Points | Is course mein yeh points kise milte hain |
+| 1 | Ek pada mein ek planet, ya Surya ya Lagna degree ka star. |
+| 2 | Khud birth star, star mein house lord, ya star ke planet par nazar. |
+| 3 | Star lord ki strength, ya star mein Chandra ke saath benefic ya malefic. |
+| 4 ya 5 | Special combination. |
+Green points support dete hain. Red points pressure hain. Brown points mixed hain aur dono sides mein gine jaate hain.
+## 5 steps
+%steps Jo present hai woh likhiye :: Lists dekhiye aur sirf woh lines likhiye jo is chart mein sahi hain. || Combination ko single lines ki jagah dijiye :: Combination aur single line mein same parts hon to sirf combination giniye. || 1 point se theek kijiye :: Strong planet support mein 1 point badhata hai ya pressure mein 1 point ghatata hai. Weak planet iska ulta karta hai. || Dono sides jodiye :: Support aur pressure alag jodiye. Ek hi planet dono de to sirf difference bachta hai. || Compare kijiye :: Ek side kam se kam double ho to wahi answer hai, aur doosri side "par" ke baad aati hai. Warna dono sach hain, aur badi side pehle boliye.
+!rule Brihat Jataka 8.23 :: Jab ek planet do opposite results dikhata hai, to jitna barabar hai utna cancel ho jaata hai. Do alag planets apne-apne results dete hain, har ek apni dasha mein.
+Total 3 points se kam ho to chart bahut kam batata hai. Yeh saaf kahiye. "Mujhe yahan zyada nahi dikh raha" kehne se guess ke comparison mein zyada trust banta hai.
+===
+## Star kabhi akela nahi hota
+Star ki lists se result ka style dikhta hai. Houses se life ka area dikhta hai, aur strength se yeh ki result kitni aasani se aata hai. Inhe isi order mein padhiye.
+%flow House::Life ka kaun sa area hai? > Sign aur strength::Kitni aasani se aata hai? > Nakshatra::Kis style mein aata hai? > Dasha::Kab active hai?
+!example House 10 mein Shani lamba aur responsible kaam dikhata hai. Pushya mein style care aur teaching ka hai. Mula mein style research ka hai. Dono mein house 10 ka Shani hi hai, aur star se pata chalta hai ki kaam kis tarah ka hai.
+## Conditions: star reading par kitna trust karein
+%list trust
+!if {Moon=strong} :: Mind steady hai, isliye nature ki lines aam taur par dikhti hain. ^ Modern practice =+2
+!if {Moon=weak} :: Mind surroundings ke saath badalta hai, isliye nature batane se pehle poochhiye. ^ Modern practice =-2
+!if {Moon=combust} :: Chandra Surya ke paas hai, aur insaan feelings ko duty ke peeche chhupa sakta hai. ^ Modern practice =-2
+!if {Moon=vargottama} :: Navamsha mein Chandra same sign mein hai, isliye birth star bahut saaf hai. ^ Modern practice =+2
+!if {rising=movable,fixed,dual & Moon@Ashwini,Magha,Mula & Ketu=strong or rising=movable,fixed,dual & Moon@Bharani,Purva Phalguni,Purva Ashadha & Venus=strong or rising=movable,fixed,dual & Moon@Krittika,Uttara Phalguni,Uttara Ashadha & Sun=strong or rising=movable,fixed,dual & Moon@Rohini,Hasta,Shravana & Moon=strong or rising=movable,fixed,dual & Moon@Mrigashira,Chitra,Dhanishta & Mars=strong or rising=movable,fixed,dual & Moon@Ardra,Swati,Shatabhisha & Rahu=strong or rising=movable,fixed,dual & Moon@Punarvasu,Vishakha,Purva Bhadrapada & Jupiter=strong or rising=movable,fixed,dual & Moon@Pushya,Anuradha,Uttara Bhadrapada & Saturn=strong or rising=movable,fixed,dual & Moon@Ashlesha,Jyeshtha,Revati & Mercury=strong} Birth star ka lord strong hai :: Birth star ke gifts achhe se use hote hain. ^ Modern practice =+3
+!if {rising=movable,fixed,dual & Moon@Ashwini,Magha,Mula & Ketu=weak or rising=movable,fixed,dual & Moon@Bharani,Purva Phalguni,Purva Ashadha & Venus=weak or rising=movable,fixed,dual & Moon@Krittika,Uttara Phalguni,Uttara Ashadha & Sun=weak or rising=movable,fixed,dual & Moon@Rohini,Hasta,Shravana & Moon=weak or rising=movable,fixed,dual & Moon@Mrigashira,Chitra,Dhanishta & Mars=weak or rising=movable,fixed,dual & Moon@Ardra,Swati,Shatabhisha & Rahu=weak or rising=movable,fixed,dual & Moon@Punarvasu,Vishakha,Purva Bhadrapada & Jupiter=weak or rising=movable,fixed,dual & Moon@Pushya,Anuradha,Uttara Bhadrapada & Saturn=weak or rising=movable,fixed,dual & Moon@Ashlesha,Jyeshtha,Revati & Mercury=weak} Birth star ka lord weak hai :: Birth star ki careful side pehle saamne aati hai. ^ Modern practice =-3
+!tip Birth star ka lord Rahu ya Ketu ho to us sign ka lord dekhiye jisme Rahu ya Ketu hai. In dono shadow planets ka apna koi sign nahi hai, isliye inki strength us planet se aati hai.
+### Special combinations
+%list trust-combos
+!combo {rising=movable,fixed,dual & Moon@Ashwini,Magha,Mula & Moon=strong & Ketu=strong or rising=movable,fixed,dual & Moon@Bharani,Purva Phalguni,Purva Ashadha & Moon=strong & Venus=strong or rising=movable,fixed,dual & Moon@Krittika,Uttara Phalguni,Uttara Ashadha & Moon=strong & Sun=strong or rising=movable,fixed,dual & Moon@Rohini,Hasta,Shravana & Moon=strong & Moon=strong or rising=movable,fixed,dual & Moon@Mrigashira,Chitra,Dhanishta & Moon=strong & Mars=strong or rising=movable,fixed,dual & Moon@Ardra,Swati,Shatabhisha & Moon=strong & Rahu=strong or rising=movable,fixed,dual & Moon@Punarvasu,Vishakha,Purva Bhadrapada & Moon=strong & Jupiter=strong or rising=movable,fixed,dual & Moon@Pushya,Anuradha,Uttara Bhadrapada & Moon=strong & Saturn=strong or rising=movable,fixed,dual & Moon@Ashlesha,Jyeshtha,Revati & Moon=strong & Mercury=strong} Chandra aur birth star ka lord dono strong hain :: Birth star poori life ek achhe friend ki tarah kaam karta hai. ^ Modern practice =+5
+!combo {rising=movable,fixed,dual & Moon@Ashwini,Magha,Mula & Moon=weak & Ketu=weak or rising=movable,fixed,dual & Moon@Bharani,Purva Phalguni,Purva Ashadha & Moon=weak & Venus=weak or rising=movable,fixed,dual & Moon@Krittika,Uttara Phalguni,Uttara Ashadha & Moon=weak & Sun=weak or rising=movable,fixed,dual & Moon@Rohini,Hasta,Shravana & Moon=weak & Moon=weak or rising=movable,fixed,dual & Moon@Mrigashira,Chitra,Dhanishta & Moon=weak & Mars=weak or rising=movable,fixed,dual & Moon@Ardra,Swati,Shatabhisha & Moon=weak & Rahu=weak or rising=movable,fixed,dual & Moon@Punarvasu,Vishakha,Purva Bhadrapada & Moon=weak & Jupiter=weak or rising=movable,fixed,dual & Moon@Pushya,Anuradha,Uttara Bhadrapada & Moon=weak & Saturn=weak or rising=movable,fixed,dual & Moon@Ashlesha,Jyeshtha,Revati & Moon=weak & Mercury=weak} Chandra aur birth star ka lord dono weak hain :: Gifts use karne se pehle insaan ko routine, neend aur kind company chahiye. ^ Modern practice =-5
+!combo {rising=movable,fixed,dual & Moon@Ashwini,Magha,Mula & Moon=strong & Ketu=weak or rising=movable,fixed,dual & Moon@Bharani,Purva Phalguni,Purva Ashadha & Moon=strong & Venus=weak or rising=movable,fixed,dual & Moon@Krittika,Uttara Phalguni,Uttara Ashadha & Moon=strong & Sun=weak or rising=movable,fixed,dual & Moon@Rohini,Hasta,Shravana & Moon=strong & Moon=weak or rising=movable,fixed,dual & Moon@Mrigashira,Chitra,Dhanishta & Moon=strong & Mars=weak or rising=movable,fixed,dual & Moon@Ardra,Swati,Shatabhisha & Moon=strong & Rahu=weak or rising=movable,fixed,dual & Moon@Punarvasu,Vishakha,Purva Bhadrapada & Moon=strong & Jupiter=weak or rising=movable,fixed,dual & Moon@Pushya,Anuradha,Uttara Bhadrapada & Moon=strong & Saturn=weak or rising=movable,fixed,dual & Moon@Ashlesha,Jyeshtha,Revati & Moon=strong & Mercury=weak} Chandra strong hai, aur birth star ka lord weak hai :: Insaan andar se theek feel karta hai, par pehli dasha aur uske topics mein delay milta hai. ^ Modern practice =~4
+!combo {rising=movable,fixed,dual & Moon@Ashwini,Magha,Mula & Moon=weak & Ketu=strong or rising=movable,fixed,dual & Moon@Bharani,Purva Phalguni,Purva Ashadha & Moon=weak & Venus=strong or rising=movable,fixed,dual & Moon@Krittika,Uttara Phalguni,Uttara Ashadha & Moon=weak & Sun=strong or rising=movable,fixed,dual & Moon@Rohini,Hasta,Shravana & Moon=weak & Moon=strong or rising=movable,fixed,dual & Moon@Mrigashira,Chitra,Dhanishta & Moon=weak & Mars=strong or rising=movable,fixed,dual & Moon@Ardra,Swati,Shatabhisha & Moon=weak & Rahu=strong or rising=movable,fixed,dual & Moon@Punarvasu,Vishakha,Purva Bhadrapada & Moon=weak & Jupiter=strong or rising=movable,fixed,dual & Moon@Pushya,Anuradha,Uttara Bhadrapada & Moon=weak & Saturn=strong or rising=movable,fixed,dual & Moon@Ashlesha,Jyeshtha,Revati & Moon=weak & Mercury=strong} Chandra weak hai, aur birth star ka lord strong hai :: Insaan chinta karta hai, phir bhi life sahi time par help bhejti hai. ^ Modern practice =~4
+===
+## Ek poori weighing, step by step
+%kundli s=250 chart=siddharth || Siddharth ka Chandra Vishakha ke pada 3 mein hai. Star lord Guru hai. // Combination "dono strong hain" yahan hai, isliye dono single lines phir se nahi gini jaati.
+%reading chart=siddharth list=trust-combos
+Ab Vishakha ka chapter jodiye, {p23}. Uski weighing mein yahi chart hai. Upar ki table se pata chalta hai ki star par kitna trust kar sakte hain, aur us chapter se pata chalta hai ki kya kehna hai.
+!tip Apni sheet par support green mein aur pressure red mein likhiye. 10 charts ke baad aap numbers jodne se pehle hi answer dekh lenge.
+===
+!together Chandra aur uska star lord strong hain, aur Chandra vargottama hai :: Support bahut bada hai. Star ke gifts confidence se batiye. ^ Modern practice
+!together Chandra aur uska star lord weak hain, aur ek malefic Chandra ko dekhta hai :: Pressure bahut bada hai. Pehle care batiye, aur ek chhota safe step dijiye. ^ Modern practice
+!together Star lord weak hai, aur Chandra vargottama hai :: Dono paas paas hain. Nature bahut saaf hai, aur gifts ko time aur practice chahiye. ^ Modern practice
+!together Support 5 hai aur pressure 4 hai :: Dono sach hain. Pehle support aur phir pressure boliye, aur dasha se batiye ki kaun kab feel hoga. ^ Modern practice
+!together Support aur pressure milakar 3 se kam hain :: Is question par chart mein bahut kam signals hain. Client ko yeh batiye, aur doosra planet ya house dekhiye. ^ Modern practice
+!mistake Koi combination aur uske single parts dono ginta hai. :: Combination apne parts ki jagah leta hai, isliye ek hi baar giniye.
+!mistake Koi sabse dramatic line chunta hai. :: Pehle saare points jodiye. Badi side pehle boli jaati hai.
+!mistake Koi kaam aur shaadi ke points ek saath jodta hai. :: Ek time par ek question weigh kijiye. Har question ki apni table hoti hai.
+!point Sirf woh likhiye jo chart mein present hai.
+!point Strength se line zyada se zyada 1 point badalti hai.
+!point Ek side double ho tabhi woh akela answer banti hai.
+!point Sides paas paas hon to dono boliye aur badi wali se shuru kijiye.
+?? Support 9 hai aur pressure 4 hai. Aap kya kahenge? :: Support double se zyada hai, isliye wahi answer hai, aur pressure "par" ke baad aata hai.
+?? Support 5 hai aur pressure 4 hai. Aap kya kahenge? :: Dono sach hain. Pehle support boliye, phir pressure.
+?? Dono sides ka total 2 hai. Aap kya kahenge? :: Kahiye ki is question par chart bahut kam batata hai.

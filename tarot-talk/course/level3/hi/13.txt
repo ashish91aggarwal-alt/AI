@@ -33,6 +33,55 @@ Maan lijiye Meera isi moment poochti hain ki nayi job kab shuru ho sakti hai. Bu
 !caution Is school ki books din aur ghanta tak batati hain. Real birth data ke bade tests mein yeh dates chance se behtar nahi nikli. Numbers Chapter 40 mein hain. Client ko kuch mahino ka season dijiye aur uske liye ek plan dijiye.
 ## Aap yeh bol sakte hain
 !example "Aapka chart service wale kaam ko support karta hai. October 2027 mein naya lamba period shuru hota hai aur woh bhi kaam ko support karta hai. Usse pehle ke mahino mein ek course poora kijiye aur do seniors se baat kijiye. Yeh ek season hai, koi pakki date nahi hai."
+## Conditions aur unka matlab
+### Periods aur unke houses
+%list c13-a
+!if Chalte hue periods ke lords house 2, 6, 10 aur 11 dete hain :: Kaam aur paisa badhta hai. ~+ Inme se ek lord ruling planet bhi hai. ^ Books neeche =+3
+!if Chalte hue periods ke lords house 5, 8 aur 12 dete hain :: Kaam aur paise mein dhyan chahiye. ^ Books neeche =-3
+!if Chalte hue periods ke lords house 2, 7 aur 11 dete hain :: Shaadi ho sakti hai. ~+ Inme se ek lord ruling planet bhi hai. ~~ Period ke lord ka sub lord house 6 ya 12 deta hai. ^ Books neeche =+3
+!if Chalte hue periods ke lords house 4, 11 aur 12 dete hain :: Ghar khareedne ka time aa sakta hai. ^ Books neeche =+3
+!if Chalte hue periods ke lords house 4, 9 aur 11 dete hain :: Padhai mein success milti hai. ^ Books neeche =+3
+!if Chalte hue periods ke lords house 3, 9 aur 12 dete hain :: Travel ho sakta hai ya insaan videsh ja sakta hai. ^ Books neeche =+3
+!if Chalte hue periods ke lords house 3, 10 aur 12 dete hain :: Transfer aa sakta hai. ^ Books neeche =~3
+!if Chalte hue periods ke lords house 8 aur 12 dete hain :: Loan chuk sakta hai. ^ Books neeche =+3
+!if Chalte hue periods ke lords house 1, 5 aur 9 dete hain :: Job mein break aa sakta hai. ^ Books neeche =-3
+^ K. S. Krishnamurti, Krishnamurti Paddhati Reader 3, aur Rahul Kaushik, KP Astrology, page 35
+### Lords ek doosre se kahan hain
+%list c13-b
+!if Sub-period ka lord main period ke lord se house 2 mein hai :: Us hisse mein paisa aata hai. ^ Rahul Kaushik, KP Astrology, page 33 se =+1
+!if Agla main lord abhi ke main lord se house 12 mein hai :: Period badalne par kaam ka type badalta hai. ^ Rahul Kaushik, KP Astrology, page 33 se =~1
+!if Period ka lord house 9 se juda hai :: Kaam bade market tak pahunchta hai. ^ Rahul Kaushik, KP Astrology, page 33 se =+1
+!if Period ka lord house 3 se juda hai :: Bahut customers aate hain. ^ Rahul Kaushik, KP Astrology, page 33 se =+1
+### Ruling planets
+| Condition{36} | Matlab |
+| Help karne wala planet ruling planet bhi hai. | Pehle isi planet ko chuniye. |
+| Help karne wala planet ruling planet nahi hai. | Use doosri choice rakhiye. |
+| Ruling planet kisi retrograde planet ke nakshatra mein hai. | Use chhod dijiye. |
+| Ruling planet khud retrograde hai aur uska star lord direct hai. | Result uske direct hone ke baad aata hai. |
+| Rahu ya Ketu kisi ruling planet ke sign mein hai. | Use list mein jodiye. |
+^ K. S. Krishnamurti, Krishnamurti Paddhati Reader 6
+### Special combinations
+%list c13-p
+!combo Shani birth Chandra se sign 12, 1 aur 2 mein chal raha hai, par help karne wale planet ke nakshatra mein hai :: Yeh time shaadi, promotion ya ghar la sakta hai, chahe log isse darte hon. ^ Books neeche =+4
+!combo Guru us planet ke nakshatra mein chal raha hai jo question ke houses deta hai :: Slow transit event ko support karta hai, chahe woh kisi bhi sign mein ho. ^ Books neeche =+4
+^ K. S. Krishnamurti, Krishnamurti Paddhati Reader 5, aur M. P. Shanmugam, Astro Secrets, page 266
+!together Support pressure se bahut bada hai :: Yeh season event ko support karta hai, isliye insaan ab asli steps le sakta hai. ^ Aaj ki practice
+!together Pressure support se bahut bada hai :: Yeh season taiyari ke liye hai, aur baad ka sub-period dekhna chahiye. ^ Aaj ki practice
+!together Support aur pressure paas paas hain :: Is season mein steps ho sakte hain, lekin results dheere aate hain. ^ Aaj ki practice
+!together Main period help karta hai aur sub-period rokta hai :: Aise sub-period ka wait kijiye jo khud bhi help kare. ^ Suresh Shahasane, Krishnamurti Phaladesh Pranali part 2, page 14 aur K. S. Krishnamurti, Krishnamurti Paddhati Reader 5
+!together Main period rokta hai aur sub-period help karta hai :: Chhota ya thode time ka result maaniye. ^ Suresh Shahasane, Krishnamurti Phaladesh Pranali part 2, page 14 aur K. S. Krishnamurti, Krishnamurti Paddhati Reader 5
+!together Period ka lord help karta hai, par uska apna sub lord nahi karta :: Is lord se event ki expectation mat rakhiye. ^ Suresh Shahasane, Krishnamurti Phaladesh Pranali part 2, page 14 aur K. S. Krishnamurti, Krishnamurti Paddhati Reader 5
+!together Period help karta hai aur transit nahi karta :: Period ka season batayiye, aur transit se sirf months chuniye. ^ Suresh Shahasane, Krishnamurti Phaladesh Pranali part 2, page 14 aur K. S. Krishnamurti, Krishnamurti Paddhati Reader 5
+!together Do sub-periods dono help karte hain :: Use chuniye jiska lord ruling planet bhi hai. ^ Suresh Shahasane, Krishnamurti Phaladesh Pranali part 2, page 14 aur K. S. Krishnamurti, Krishnamurti Paddhati Reader 5
+!mistake Doosri ayanamsha ki period dates use karna. :: Dates app ke Krishnamurti menu se lijiye.
+!mistake Weekday ko midnight par badalna. :: Use sunrise par badaliye.
+!mistake Sirf transit se season chunna. :: Pehle help karne wala period dhoondhiye, phir transit se mahine chuniye.
+!mistake Event ka din ya ghanta batana. :: Kuch mahino ka season aur uske liye ek plan dijiye.
+!point Main period, sub-period aur usse chhota period, teeno ko question mein help karni chahiye.
+!point Help karne wale planets kai hon to ruling planets unme se chunte hain.
+!point Is school ki books mein slow planet season dikhata hai, Surya mahina dikhata hai aur Chandra din dikhata hai.
+!point Jise main cusp support nahi karta, use period bhi nahi la sakta.
+===
 ## Practice
 %data sig_kavita
 ?? Kavita poochti hain ki shaadi kab active hoti hai. Help karne wale houses 2, 7 aur 11 hain. Kin planets ki strong list mein inme se koi house hai? :: Chandra aur Shani mein house 11 aur 2 hain. Guru aur Shukra mein house 2 hai. Surya aur Ketu mein house 11 hai, kyunki unka star lord Mangal uska lord hai.

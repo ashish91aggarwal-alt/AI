@@ -57,6 +57,27 @@ Call or write once after three or four weeks. Ask what was done and how the home
 ## Your fee
 Tell the client your fee before the session. Say what is included, such as one plan, one chart and one report. Do not take a commission from a builder, an object seller or a priest. Free advice about safety is given to everyone.
 ===
+## If this is present, it means this
+People also give you conditions. Read them as carefully as you read a plan.
+%list session
+!if The client brings a long list of faults :: The client is afraid. Begin with two good points of the home. ^ Modern practice =~2
+!if The client asks only about money :: Look at the north, the door, house 2 and house 4, and give no promise. ^ Modern practice =~1
+!if The client owns the home :: Repairs and moving heavy things are possible. ^ Modern practice =+2
+!if The client rents the home :: Only cleaning, moving and light are possible. ^ Modern practice =~1
+!if Family members disagree during the visit :: Choose a task that everyone accepts. ^ Modern practice =~2
+!if You smell gas or see a loose wire :: Stop the reading and make the place safe. ^ Modern practice =-5
+!if The client did the last three tasks :: Praise the work, and give only one new task. ^ Modern practice =+2
+!if The client did none of the last tasks :: The tasks were too many or too hard. Give one easy task. ^ Modern practice =-1
+!together The client owns the home (+2). The client did the last three tasks (+2) :: The client can act and follows your advice. Give one new task. **Support is 4, and pressure is 0.** ^ Modern practice
+!together The client did the last three tasks (+2). The client brings a long list of faults (±2) :: The client works well but is still afraid. Praise the work and shorten the list. **Support is 4, and pressure is 2.** ^ Modern practice
+!together You smell gas or see a loose wire (−5). The client did none of the last tasks (−1) :: Danger comes first. Stop the reading, make the place safe and call the right worker. **Support is 0, and pressure is 6.** ^ Modern practice
+!mistake You speak about faults in the first five minutes :: Hear the main question and name two good things first.
+!mistake You give ten tasks :: Give three tasks and write a date beside each.
+!mistake You share the plan or photos of the home :: They are private, so ask for permission.
+!point Listen first, measure second and speak last.
+!point If you see violence or fear at home, do not discuss rooms. The women's helpline is 181, and the emergency number is 112.
+!point The client should leave with less fear and three clear steps.
+===
 ?? What do you ask for before a session? :: You ask for the floor plan, photos, the birth details and the main question.
 ?? How many tasks do you give at the end? :: You give three tasks.
 ?? How does a report begin? :: It begins with two things that are already right.

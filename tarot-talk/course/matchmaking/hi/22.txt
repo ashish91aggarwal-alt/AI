@@ -67,6 +67,54 @@ Verse mein paanch links se lambi list hai. Sheet par aap chhoti list use karte h
 | Kya dono Lagna opposite hain? | Nahi. Libra aur Cancer 4 aur 10 par hain. |
 Koi Moon link nahi hai, isliye is chhote check ka answer nahi hai.
 %kundli s=280 chart=gagan hl=8r || Gagan ka Chandra Capricorn mein hai. // Simran ka Lagna Taurus hai, isliye uske house 7 ka lord Mangal hai.
+## Condition aur matlab: planet se planet
+%list pairs
+!if Dono Surya 2 aur 12 par hain :: Dono ke goals alag hain. Ek doosre ke kaam ki tareef bolkar kijiye. ^ How to Judge a Horoscope, Volume 2, page 69 =-2
+!if Dono Surya same sign mein ya kisi aur doori par hain :: Dono ke goals saath mein chal sakte hain. Same sign mein dono ko ek hi baat par respect chahiye. ^ How to Judge a Horoscope, Volume 2, page 69 =+1
+!if Dono Chandra 2 aur 12 par hain :: Moods alag speed se chalte hain. ^ How to Judge a Horoscope, Volume 2, page 69 =-2
+!if Dono Chandra kisi aur doori par hain :: Lagaav aasani se badhta hai. ^ How to Judge a Horoscope, Volume 2, page 69 =+2
+!if Dono Shukra same sign mein, 5 aur 9 par, ya 3 aur 11 par hain :: Dono ko ek hi tarah ka pyaar aur khushi pasand hai. ^ How to Judge a Horoscope, Volume 2, page 69 =+2
+!if Dono Shukra kisi aur doori par hain :: Dono pyaar alag tareeke se dikhate hain. ^ How to Judge a Horoscope, Volume 2, page 69 =-2
+!if Dono Mangal same sign mein, 5 aur 9 par, ya 3 aur 11 par hain :: Energy aur speed milti hai. ^ How to Judge a Horoscope, Volume 2, page 69 =+2
+!if Dono Mangal kisi aur doori par hain :: Ek ko gussa aata hai jab doosra shaant ho chuka hota hai. ^ How to Judge a Horoscope, Volume 2, page 69 =-2
+!if Dono Guru same sign mein, 5 aur 9 par, ya 3 aur 11 par hain :: Dono ek hi tarah ki advice par trust karte hain. ^ How to Judge a Horoscope, Volume 2, page 69 =+2
+!if Dono Guru kisi aur doori par hain :: Beliefs aur teachers alag hain. Respect kaafi hai, ek raay hona zaroori nahi hai. ^ How to Judge a Horoscope, Volume 2, page 69 =-1
+### Ek chart se doosre chart tak
+%list across
+!if Ek insaan ka Mangal doosre ke Shukra se barahve sign mein hai :: Lagaav hai, aur private life mein comfort kam hai. ^ How to Judge a Horoscope, Volume 2, page 69 =-2
+!if Ek insaan ka Shukra usi sign mein hai jisme doosre ka Shani hai :: Partner serious aur mehnati hai, isliye pyaar duty ke through dikhta hai. ^ How to Judge a Horoscope, Volume 2, page 69 =~2
+!if Ek insaan ka Shukra usi sign mein hai jisme doosre ka Mangal hai :: Attraction strong hai. ^ Modern practice =+2
+!if Ek insaan ka Shukra usi sign mein hai jisme doosre ka Rahu hai :: Wishes strong hain aur jhagde achanak aate hain. ^ Modern practice =~2
+!if Dono Lagna opposite hain :: Har ek waisa hi partner hai jaisa doosre ka chart batata hai. ^ Modern practice =+2
+!if Ek insaan ka Moon sign doosre ka Lagna hai :: Shaadi stable rehti hai. ^ How to Judge a Horoscope, Volume 2, page 70 =+3
+!if Ek insaan ke Moon sign mein doosre ke house 7 ka lord baitha hai :: Couple mil julkar rehta hai. ^ Prasna Marga 20.47 =+3
+!if Ek insaan ka Moon sign woh sign hai jisme doosre ke house 7 ka lord exalted hota hai :: Couple mil julkar rehta hai, aur pyaar gehra hota jaata hai. ^ Prasna Marga 20.47, and Bharatiya Jyotish, page 407 =+3
+!if Ek insaan ke Moon sign mein doosre ka Shukra hai :: Is insaan ko jaisa pyaar chahiye, partner waisa hi hai. ^ Prasna Marga 20.47 =+3
+!if Ek insaan ke Moon sign mein doosre ke Lagna ka lord hai :: Married life khush hai. ^ Prasna Marga 20.48 =+3
+!if Ek insaan ka Moon sign woh sign hai jisme doosre ke house 7 ka lord debilitated hota hai :: Ek book iski bhi tareef karti hai, halanki us planet ke liye woh sign weak hai. Ise ek remark ki tarah use kijiye. ^ Bharatiya Jyotish, page 407 =+1
+### Special combinations
+%list pairs-special
+!combo Shukra, Mangal aur Guru, teeno achhi doori par hain :: Is rishte ko achha maana jaata hai. Aisa kam hota hai aur yeh couple ko batana chahiye. ^ How to Judge a Horoscope, Volume 2, page 69 =+4
+!combo Moon link dono taraf se hai :: Dono ko lagta hai ki doosre ne use dil se chuna hai. ^ Prasna Marga 20.47 and 20.48 =+5
+!combo Moon link present hai, aur 36 points 18 se kam hain :: Link poore charts se aata hai aur uska matlab points se zyada hai. ^ How to Judge a Horoscope, Volume 2, page 66 =+4
+!combo Ek ka Shukra aur doosre ka Mangal ek sign mein hain, aur dono mein se kisi ka Guru bhi wahin hai :: Attraction ke saath ek steady support bhi hai. ^ How to Judge a Horoscope, Volume 2, page 64 =+4
+!combo Shukra, Mangal aur Chandra, teeno weak doori par hain :: Mood, pyaar aur gussa, teeno alag speed se chalte hain. Is couple ko weekly baat ki zaroorat doosron se zyada hai. ^ How to Judge a Horoscope, Volume 2, page 69 =-4
+### Do couples ka weighing
+%reading couple=main list=pairs,across,pairs-special rows=2,9,21,26
+%reading couple=high list=pairs,across,pairs-special rows=2,4,6,8,9,14,17,20
+Doosra table Nikhil aur Sneha ka hai.
+!together Shukra, Mangal aur Guru teeno achhi doori par hain. :: Romance, energy aur values milte hain. Yeh strong support hai. ^ Modern practice
+!together Shukra, Mangal aur Guru teeno weak doori par hain, aur Moon link nahi hai. :: Planets kam help karte hain. Couple ko shuru se saaf rules chahiye. ^ Modern practice
+!together Shukra achhi doori par hai, aur Mangal weak doori par. :: Pyaar aasan hai, aur jhagde mushkil hain. Dono par baat kijiye. ^ Modern practice
+!together Dono Chandra achhi doori par hain, aur dono Mangal weak doori par. :: Couple kareeb hai, aur jhagdon ke liye rules chahiye. Chandra ko zyada importance dijiye. ^ Modern practice
+!together Attraction strong hai, aur house 7 ke lords weak hain. :: Attraction shaadi shuru karta hai, aur house 7 ke lords use chalate hain. Prasna Marga 20.3 pehle house 7 aur uska lord dekhti hai. ^ Modern practice
+!together Moon link present hai, aur paanchon pairs weak hain. :: Link kehta hai ki dono ek doosre ko sahi lagte hain. Pairs batate hain ki rules kahan chahiye. ^ Modern practice
+!mistake Aap yahan dono Surya ya dono Chandra ke liye Bhakoot ka rule laga dete hain. :: Is chapter mein unke liye 2 aur 12 hi weak hai.
+!mistake Aap har strong attraction ko achhi shaadi maan lete hain. :: Aisa bolne se pehle house 7 ke lords check kijiye.
+!mistake Moon link milne tak aap bahut lambi list dekhte rehte hain. :: Sheet wale paanch links hi use kijiye.
+!point Shukra, Mangal aur Guru same sign mein, 5 aur 9 par, ya 3 aur 11 par aasan hain.
+!point Moon link poore charts se aata hai aur points se zyada batata hai.
+!point Jin pairs mein Lagna ya houses nahi lagte, woh birth time uncertain hone par bhi use ho sakte hain.
 ?? Mangal kis sign mein exalted hota hai? :: Mangal Capricorn mein exalted hota hai.
 ?? Kya Gagan aur Simran ka Moon link hai? :: Haan. Gagan ka Chandra Capricorn mein hai, jahan Simran ke house 7 ka lord exalted hota hai.
 ?? Do logon ke Surya Gemini aur Cancer mein hain. Kya yeh doori achhi hai? :: Nahi. Dono Surya 2 aur 12 par hain.

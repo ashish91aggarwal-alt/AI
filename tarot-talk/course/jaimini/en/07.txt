@@ -124,6 +124,91 @@ The Jaimini method also keeps a small list of karakas that never change. You use
 %kundli s=290 chart=kavita || Kavita was born on 11 June 1986 at 20:40 in Nagpur. Her rising sign is Sagittarius. // **1.** Which planet stands for her work, and how does it sit? // **2.** Which planet stands for her spouse, and how does it sit?
 %data karakas_kavita
 !example **Answer 1.** Jupiter is the Amatyakaraka in Aquarius in house 3. Teaching, writing and advice suit her, and she has to use her own courage to grow. Jupiter is not in an angle or a trine, so support from people in authority is not automatic. // **Answer 2.** Venus is the Darakaraka in Cancer in house 8, with the Moon. The spouse is caring and fond of comfort. House 8 asks both partners to be open about money and in-laws.
+%% conditions
+===
+## From a condition to its meaning
+There is one list for each karaka. A line counts only when you can see it in the chart.
+%list amk-house | The Amatyakaraka in each house
+!if The Amatyakaraka is in house 1 :: The person builds work around their own name. ^ Brihat Parashara Hora Shastra 40.6 =+3
+!if The Amatyakaraka is in house 2 :: Work brings savings and uses speech, food, finance or the family line. ^ Modern practice =+3
+!if The Amatyakaraka is in house 3 :: Work uses writing, media, sales, travel or skill of the hands. ^ Modern practice =~3
+!if The Amatyakaraka is in house 4 :: Work suits home, land, vehicles, schools or a place near home. ^ Brihat Parashara Hora Shastra 40.6 =+3
+!if The Amatyakaraka is in house 5 :: Work uses intelligence, teaching, advice or creative skill. ^ Brihat Parashara Hora Shastra 40.6 =+3
+!if The Amatyakaraka is in house 6 :: Work suits service, law, health care, loans or a job with daily contests. ^ Modern practice =~3
+!if The Amatyakaraka is in house 7 :: Work grows through clients, partners and trade. ^ Brihat Parashara Hora Shastra 40.6 =+3
+!if The Amatyakaraka is in house 8 :: Work suits research, insurance, taxes, repair or sudden projects, and it changes more often. ~~ Jupiter looks at it. ^ Modern practice =-3
+!if The Amatyakaraka is in house 9 :: Work suits higher teaching, law, faith, travel or publishing, and teachers help. ^ Brihat Parashara Hora Shastra 40.6 =+3
+!if The Amatyakaraka is in house 10 :: Work and position are central, and people in authority notice the person. ~+ The lord of house 10 sits with it. ^ Brihat Parashara Hora Shastra 40.6 =+3
+!if The Amatyakaraka is in house 11 :: Work brings good income through networks and friends. ^ Modern practice =+3
+!if The Amatyakaraka is in house 12 :: Work suits foreign places, hospitals, charities or a role away from public view. ~~ The person already works for a foreign company or a hospital. ^ Modern practice =-3
+%list dk-house | The Darakaraka in each house
+!if The Darakaraka is in house 1 :: The partner is close to the person's daily life and choices. ^ Modern practice =+3
+!if The Darakaraka is in house 2 :: The partner matters for savings, food and family life. ^ Modern practice =+3
+!if The Darakaraka is in house 3 :: The partner can be met through neighbours, media, short trips or shared hobbies. ^ Modern practice =~3
+!if The Darakaraka is in house 4 :: The partner loves home, and home decides the peace of the couple. ^ Modern practice =+3
+!if The Darakaraka is in house 5 :: Romance, study or creative work brings the two together. ^ Modern practice =+3
+!if The Darakaraka is in house 6 :: Work or service brings them together, and daily duties need a fair division. ~~ Jupiter looks at it. ^ Modern practice =-3
+!if The Darakaraka is in house 7 :: Marriage is a central topic, and the partner has a strong voice. ^ Modern practice =+3
+!if The Darakaraka is in house 8 :: The bond changes the person deeply, and the couple must be open about money. ~~ Jupiter looks at it. ^ Modern practice =-3
+!if The Darakaraka is in house 9 :: Faith, study, travel or elders bring them together. ^ Modern practice =+3
+!if The Darakaraka is in house 10 :: Work brings them together, or the partner has a visible career. ^ Modern practice =+3
+!if The Darakaraka is in house 11 :: Friends bring them together, and the partner helps with income. ^ Modern practice =+3
+!if The Darakaraka is in house 12 :: The partner may come from far away, or the couple needs private time. ^ Modern practice =~3
+%list family-karaka | The Matrikaraka, Putrakaraka and Bhratrikaraka
+!if The Matrikaraka is strong in house 4 :: Home, property and the mother's support are steady. ^ Modern practice =+3
+!if The Matrikaraka is in house 12 :: The person may live far from the birthplace. ^ Modern practice =~3
+!if The Matrikaraka is in house 6 or 8 :: Home needs repairs, clear papers and patience. ^ Modern practice =-3
+!if The Matrikaraka is in house 10 :: The mother or the home supports the career. ^ Modern practice =+3
+!if The Putrakaraka is strong in house 5 or 9 :: Study, teaching and good judgement are main strengths. ^ Modern practice =+3
+!if The Putrakaraka is in house 10 or 11 :: Ideas and teaching turn into work or income. ^ Modern practice =+3
+!if The Putrakaraka is in house 6, 8 or 12 :: Study or children need more time, a plan and good advice. ^ Modern practice =-3
+!if The Bhratrikaraka is in house 3 or 9 :: Brothers, sisters or teachers push the person forward. ^ Modern practice =+3
+!if The Bhratrikaraka is in house 11 :: An older friend, brother or sister helps the income. ^ Modern practice =+3
+!if The Bhratrikaraka is in house 6, 8 or 12 :: Money between brothers and sisters must stay in writing. ^ Modern practice =-3
+%list gk | The Gnatikaraka
+!if The Gnatikaraka is strong :: The person wins contests and pays back loans. ^ Modern practice =+3
+!if The Gnatikaraka is weak :: The person does better when they choose fewer fights. ^ Modern practice =-3
+!if The Gnatikaraka is in house 3, 6 or 11 :: Effort against rivals brings a result. ^ Modern practice =+3
+!if The Gnatikaraka is in house 1 :: The person competes mostly with themselves. ^ Modern practice =~3
+!if The Gnatikaraka is in house 7 :: Contracts and partners need clear papers. ^ Modern practice =-3
+!if The Gnatikaraka is in house 10 :: The workplace has rivals, so records matter. ^ Modern practice =-3
+!if The Gnatikaraka is in house 12 :: Old loans close, and hidden rivals lose interest. ^ Modern practice =+3
+%list karaka-combo | Special combinations
+!combo The Amatyakaraka is strong and sits with a benefic, or it is exalted or in its own sign :: The person reaches a senior and trusted role. ^ Brihat Parashara Hora Shastra 40.4 =+5
+!combo The Amatyakaraka is in house 1, 5 or 9 :: The person becomes known as an adviser. ^ Brihat Parashara Hora Shastra 40.5 =+4
+!combo The lord of house 10 sits with the Amatyakaraka, or the Amatyakaraka looks at it :: The person becomes a leader at work. ^ Sahasra Jyotish Yoga, page 153 =+5
+!combo The Darakaraka and the Amatyakaraka are together :: A partner takes part in the work, or work brings the partner. ~~ Saturn or Rahu sits with them. ^ Modern practice =+4
+!combo The Darakaraka and the Gnatikaraka are together :: The couple needs a fair way to settle daily arguments. ~~ Jupiter looks at them. ^ Modern practice =-4
+!combo The Matrikaraka and the Darakaraka are together :: The mother and the partner both have a voice in the home. ^ Modern practice =~4
+!combo The Putrakaraka and the Amatyakaraka are together :: Teaching, advice or new ideas become work. ^ Modern practice =+4
+!combo The Atmakaraka and the Bhratrikaraka are together :: A teacher or a brother or sister shapes the person's path. ^ Modern practice =+4
+## How to weigh the witnesses of one topic
+- The house and its lord have the first vote. The natural ruler has the second vote and the karaka has the third.
+- Two votes against one decide the direction. The weak vote names the place that needs care.
+- A strong karaka in a weak house means that the relative or the topic is good, and the situation around it is hard.
+- A weak karaka in a strong house means that the situation is good, and the relative needs help.
+- For a missing or doubtful karaka, use the fixed karaka and count from it.
+### Rohan's other karakas
+Jupiter, Saturn, the Sun, Mars and Mercury each have a job here.
+%data weigh_rohan_karakas
+!example Work and partners are strong. Students and contracts need more time and clear papers.
+### Meera's other karakas
+Look at the four lines in which Jupiter appears.
+%data weigh_meera_karakas
+!example Jupiter carries her work, and the marks of Saturn and Mercury ask her to avoid fights and to keep family money in writing.
+!together Support is at least double the pressure :: The relative or the topic supports the person. Say who helps and in which part of life. ^ Modern practice
+!together Support and pressure are close to each other :: The bond is good, and one part of it needs a rule or a plan. ^ Modern practice
+!together Pressure is at least double the support :: The topic needs patience, clear papers and outside advice. ^ Modern practice
+!together The Darakaraka is strong, and house 7 is weak :: The partner is good, and the shared life around them is hard. ^ Modern practice
+!together The Amatyakaraka is weak, and house 10 is strong :: The post is good, and the person needs training or a helpful senior. ^ Modern practice
+!mistake You read the karaka without the house :: The house and its lord have the first vote.
+!mistake You blame the relative when the karaka is weak :: Say what the relative needs.
+!mistake You read the Darakaraka and forget Venus and house 7 :: Count all three votes for the partner.
+!mistake You speak about the sex of a child from the Putrakaraka :: Never do this. Speak about study and the bond.
+!point Check strength, house, company and the Navamsha for every karaka.
+!point Two votes against one decide the direction.
+!point The Gnatikaraka gives victory when the person works hard and keeps records.
+%% end of conditions
 ## Quick guide to Chapter 7
 | Karaka | Read it beside |
 | Amatyakaraka | House 10, Saturn and the Dashamsha. |

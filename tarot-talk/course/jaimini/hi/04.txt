@@ -57,6 +57,62 @@ Benefic aur malefic dono planets argala dete hain. Fark is baat mein hai ki help
 %kundli s=290 chart=meera hl=10b || House 10 Taurus hai. // **1.** Kaun se houses iski help kar sakte hain? // **2.** Kaun se houses us help ko rok sakte hain? // **3.** Kya house 10 tak koi help pahunchti hai?
 %data argala_meera_10
 !example **Answer.** Help karne wali jagah houses 11, 1, 8 aur 2 hain. House 11 ke Ketu ko house 9 se koi nahi rokta, isliye uski help kaam karti hai. House 1 ke Guru aur Shukra ko house 7 se sirf ek planet, Chandra, rokta hai, isliye unki help bhi kaam karti hai. Houses 8 aur 2 khaali hain. Meera ke career house ko uski apni personality aur friends se help milti hai.
+%% conditions
+===
+## Condition se matlab tak
+Pehle ek house chuniye. Phir dekhiye ki use kaun help karta hai, kitni help milti hai aur kaun sa special combination bana hai.
+%list argala-planet | Kaun sa planet help de raha hai
+!if Surya clear argala deta hai :: Government, seniors ya father house ki help karte hain. ^ Modern practice =+2
+!if Chandra clear argala deta hai :: Mother, public ya women house ki help karti hain. ^ Modern practice =+2
+!if Mangal clear argala deta hai :: Himmat, land, bhai ya kadi mehnat house ki help karti hai. ^ Modern practice =+1
+!if Budh clear argala deta hai :: Papers, trade, friends ya achhi baat-cheet house ki help karti hai. ^ Modern practice =+2
+!if Guru clear argala deta hai :: Teachers, ghar ke bade log, salah ya savings house ki help karte hain. ^ Modern practice =+2
+!if Shukra clear argala deta hai :: Partner, comfort, art ya vehicles house ki help karte hain. ^ Modern practice =+2
+!if Shani clear argala deta hai :: Workers, buzurg log, discipline ya time house ki help karte hain. ^ Modern practice =+1
+!if Rahu ya Ketu clear argala deta hai :: Alag type ke log, technology ya door ki jagah house ki help karti hai. ^ Modern practice =+1
+%list argala-size | House tak kitni help pahunchti hai
+!if Ek planet clear argala deta hai :: Result chhota hota hai. ^ Brihat Parashara Hora Shastra 31.7 =+1
+!if Do planets clear argala dete hain :: Result medium hota hai. ^ Brihat Parashara Hora Shastra 31.7 =+2
+!if Teen ya zyada planets clear argala dete hain :: Result bahut achha hota hai. ^ Brihat Parashara Hora Shastra 31.7 =+3
+!if Benefics argala dete hain :: Help kai tarah ki khushi laati hai. ^ Brihat Parashara Hora Shastra 31.17 =+2
+!if Malefics argala dete hain :: Help medium hoti hai aur mehnat maangti hai. ^ Brihat Parashara Hora Shastra 31.17 =+1
+!if Rokne wale planets zyada hain ya zyada strong hain :: Help house tak nahi pahunchti. ~x Rokne wale third jagah mein hain, aur unme teen ya zyada malefic hain. ^ Brihat Parashara Hora Shastra 31.4 =-2
+!if Help karne wali jagah khaali hai :: Wahan se help nahi aati, aur rokne wale planets se fark nahi padta. ^ Modern practice =~1
+%list argala-combo | Special combinations
+!combo Lagna par aur uske lord par clear argala hai :: Insaan famous hota hai. ^ Brihat Parashara Hora Shastra 31.12-16 =+4
+!combo Third jagah mein teen ya zyada malefics hain :: Woh strong help karte hain aur rokte nahi. ^ Brihat Parashara Hora Shastra 31.5 =+4
+!combo Teen malefics ek house mein hain, aur unke saath koi benefic nahi hai :: Unse eleventh house achha karta hai. ^ V. P. Goel, Saral Jyotish, Part 5, page 195 =+3
+!combo House 2 par aur house 11 par clear argala hai :: Savings aur income saath mein badhte hain. ^ Brihat Parashara Hora Shastra 31.12-16 =+4
+!combo House 7 par aur house 2 par clear argala hai :: Shaadi aur paisa ek doosre ko support karte hain. ^ Brihat Parashara Hora Shastra 31.12-16 =+4
+!combo House 9 par aur house 10 par clear argala hai :: Luck aur seniors ki respect kaam mein help karte hain. ^ Brihat Parashara Hora Shastra 31.12-16 =+4
+!combo House 12 par clear argala hai, aur house 11 par nahi hai :: Kharcha income se tez badhta hai, isliye budget chahiye. ^ Brihat Parashara Hora Shastra 31.12-16 =-4
+## Argala ka weight kaise dekhein
+- Pehle dekhiye ki house khud strong hai ya nahi. Argala house ko support karta hai, uske lord ki jagah nahi leta.
+- Jagah 2, 4 aur 11 main helpers hain. Jagah 5 second helper hai, isliye use kam giniye.
+- Pehle numbers compare kijiye aur baad mein strength.
+- Barabar size ki help mein benefic ki help ka weight malefic ki help se zyada hai.
+- Result us sign ya planet ki dasha mein aata hai jo help deta hai.
+### Rohan ka house 7
+Shukra, Shani aur Ketu Sagittarius ki help karte hain.
+%data weigh_rohan_help7
+!example Partners aur clients ko sachchi help milti hai. Sabse achhi help Shukra deta hai, isliye achha behaviour aur comfort use clients dilate hain.
+### Meera ka house 10
+Guru, Shukra aur Ketu Taurus ki help karte hain.
+%data weigh_meera_help10
+!example Use kaam mein teachers, partners aur alag tarah ke logon se bahut achhi help milti hai. Use bas help maangni hai.
+!together Support pressure se kam se kam double hai :: House ko asli help milti hai. Help karne wale logon ke naam bataiye, aur client ko unse help maangne ke liye kahiye. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain :: Help aati hai, aur koi use slow karta hai. Is baat par khulkar baat karni chahiye. ^ Modern practice
+!together Pressure support se kam se kam double hai :: Help nahi pahunchti. Insaan ko pehle apni mehnat se yeh kaam banana chahiye. ^ Modern practice
+!together Benefics help karte hain, aur malefics barabar numbers mein rokte hain :: Strength compare kijiye. Benefics zyada strong hon, to help deri se aati hai. ^ Modern practice
+!together House weak hai, aur use teen planets se clear help milti hai :: Doosre log kaam sambhalte hain, isliye insaan ko apni skill bhi banani chahiye. ^ Modern practice
+!mistake Aap galat jagah ko rokne wali maan lete hain :: Fixed pairs use kijiye: 2 aur 12, 4 aur 10, 11 aur 3, 5 aur 9.
+!mistake Aap kehte hain ki ek rokne wala planet sab rok deta hai :: Pehle numbers compare kijiye, phir strength.
+!mistake Rahu aur Ketu ke liye aap aage ginte hain :: In dono ke liye peeche giniye.
+!mistake Aap har help ko achha maante hain :: House 12 ki help se kharcha badhta hai.
+!point Jagah 2, 4 aur 11 main helpers hain, aur jagah 5 second helper hai.
+!point Third jagah mein teen ya zyada malefics help karte hain.
+!point Argala topic ko bada karta hai. Uski quality house ka lord dikhata hai.
+%% end of conditions
 ## Chapter 4 ki quick guide
 | Help karne wali jagah | Rokne wali jagah |
 | Jagah 2 | Jagah 12 |

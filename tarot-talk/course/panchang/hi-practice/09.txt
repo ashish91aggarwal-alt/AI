@@ -1,0 +1,22 @@
+@ch 9 | Start ka rising sign | Rising sign achhe din ko exact hour mein badalta hai.
+%sheets
+%sheet easy | 23 | 15 | Rising sign ka kind
+%drill risekind day=t1
+%sheet medium | 20, 23 | 15 | Bina Rahu Kaal wala fixed sign
+%drill window day=t1 kind=fixed
+%sheet medium | 20, 23 | 15 | Padhai ke din ke liye dual sign
+%drill window day=t2 kind=dual
+%sheet medium | 20, 23 | 15 | Journey ke liye movable sign
+%drill window day=t3 kind=movable
+%sheet hard | 23 | 30 | Start ke teen charts
+%drill startchart n=3 seed=1
+%sheet hard | 23 | 30 | Start ke teen charts aur
+%drill startchart n=3 seed=5
+%sheet medium | 23 | 15 | Sign ka kind aur kaam
+%drill condmean list=lagnakind n=8 seed=2
+%sheet hard | 23 | 20 | Start ke chart mein planets
+%drill condmean list=lagnahouse n=10 seed=3
+%sheet hard | 24 | 20 | Kya search ko khatam karta hai, aur kya kami ko dhakta hai?
+%drill condmean list=stoplist,coverlist n=10 seed=4
+====
+%answers

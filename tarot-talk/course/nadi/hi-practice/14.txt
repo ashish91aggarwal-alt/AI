@@ -1,0 +1,12 @@
+@ch 14 | Paisa, saving aur loan | Conditions, combinations, aur do naye charts.
+%sheets
+%sheet easy | 18 | 15 | Paisa, saving aur loan: conditions
+%drill condmean list=money n=9 seed=1067 high=62
+%sheet easy | 18 | 15 | Paisa, saving aur loan: conditions ek baar phir
+%drill condmean list=money n=9 seed=1068 high=62
+%sheet medium | 18 | 12 | Paisa, saving aur loan: special combinations
+%drill condmean list=money-combo n=5 seed=1069 high=92
+%sheet medium | 18 | 15 | Paisa, saving aur loan: Kusum ke chart mein dhoondhiye
+%drill condfind chart=kusum list=money,money-combo n=9 seed=1070
+%sheet hard | 18 | 20 | Paisa, saving aur loan: Naresh ke chart ki weighing kijiye
+%drill condweigh chart=naresh list=money,money-combo rows=7

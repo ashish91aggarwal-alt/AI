@@ -1,0 +1,22 @@
+@ch 2 | Lords aur groups | Star ka group pata ho to star se zyada pata chalta hai.
+!tip 9 lords ko gaane ki tarah yaad kijiye: Ketu, Shukra, Surya, Chandra, Mangal, Rahu, Guru, Shani, Budh. Yeh order 3 baar repeat hota hai.
+%sheets
+%sheet easy | 3, 5 | 20 | Stars 1 se 9 ke facts
+Table yaad se bhariye. Jo cells dekhne pade, un par mark lagaiye.
+%drill factsof from=1
+%sheet medium | 3, 5 | 20 | Stars 10 se 18 ke facts
+Table yaad se bhariye. Jo cells dekhne pade, un par mark lagaiye.
+%drill factsof from=10
+%sheet medium | 3, 5 | 20 | Stars 19 se 27 ke facts
+Table yaad se bhariye. Jo cells dekhne pade, un par mark lagaiye.
+%drill factsof from=19
+%sheet medium | 1, 8 to 34 | 15 | Deity aur symbol: pehla round
+%drill deityof seed=21
+%sheet medium | 1, 8 to 34 | 15 | Deity aur symbol: doosra round
+%drill deityof seed=29
+%sheet medium | 5 | 25 | Star ke type ka kya matlab hai?
+%drill condmean list=kind n=7 seed=23
+%sheet medium | 5 | 25 | Gana aur yoni ka kya matlab hai?
+%drill condmean list=gana-yoni n=11 seed=24
+%sheet medium | 3, 6 | 25 | Star ke lord ka kya matlab hai?
+%drill condmean list=birth-lords,rising-lords,sun-lords n=11 seed=25

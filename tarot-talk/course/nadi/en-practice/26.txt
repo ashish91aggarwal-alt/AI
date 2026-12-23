@@ -1,0 +1,44 @@
+@ch 26 | Small parts and house rules | One division, one rule and a second opinion.
+%sheets
+%sheet easy | 30 | 8 | The houses that Jupiter and Saturn wake: first round
+%drill bsp n=10 seed=1120
+%sheet easy | 30 | 8 | The houses that Jupiter and Saturn wake: second round
+%drill bsp n=10 seed=1121
+%sheet easy | 30 | 15 | The meaning of Jupiter and Saturn in the houses
+%drill condmean list=bsp n=9 seed=1122 high=62
+%sheet medium | 30 | 15 | The quick second look for Naresh
+%drill condweigh chart=naresh list=bsp,bsp-combo rows=4
+%sheet easy | 32 | 15 | The nadiamsha in movable signs
+%drill parts n=7 seed=1123 kind=1
+%sheet easy | 32 | 15 | The nadiamsha in fixed signs
+%drill parts n=7 seed=1124 kind=2
+%sheet easy | 32 | 15 | The nadiamsha in dual signs
+%drill parts n=7 seed=1125 kind=3
+%sheet medium | 32 | 18 | The nadiamsha in all signs: first round
+%drill parts n=8 seed=1126
+%sheet medium | 32 | 18 | The nadiamsha in all signs: second round
+%drill parts n=8 seed=1127
+%sheet easy | 33 | 8 | Look up the name
+%drill partname n=10 seed=1128
+%sheet medium | 32, 33 | 12 | The two small parts of Naresh
+%drill chartpart chart=naresh
+%sheet medium | 32, 33 | 12 | The two small parts of Sharmila
+%drill chartpart chart=sharmila
+%sheet medium | 32, 33 | 12 | The two small parts of Kusum
+%drill chartpart chart=kusum
+%sheet easy | 34 | 10 | The nine names of the dashas
+%drill ninecount n=10 seed=1129
+%sheet easy | 34 | 15 | The combinations of Deva Keralam
+%drill condmean list=dk n=9 seed=1130 high=62
+%sheet medium | 34 | 15 | The dasha rules of Deva Keralam
+%drill condmean list=dk-dasha n=7 seed=1131 high=70
+%sheet hard | 34 | 20 | Weigh the combinations in the chart of Bhupesh
+%drill condweigh chart=bhupesh list=dk,dk-combo rows=6
+%sheet easy | 35 | 15 | The house rules of Sapta Rishi Nadi
+%drill condmean list=sr n=9 seed=1132 high=62
+%sheet medium | 35 | 15 | Search the house rules in the chart of Sohail
+%drill condfind chart=sohail list=sr,sr-combo n=9 seed=1133
+%sheet hard | 35 | 20 | Weigh the house rules in the chart of Sangeeta
+%drill condweigh chart=sangeeta list=sr,sr-combo rows=6
+%sheet medium | 32 to 36 | 15 | Find the mistake about small parts and remedies
+%drill wrong ch=32,33,34,35,36 n=7 seed=1134

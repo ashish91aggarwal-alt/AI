@@ -1,0 +1,97 @@
+@level 3 | Promise aur weighing | Saare signs ko ek card par rakhiye, unhe toliye aur answer sambhal kar dijiye. | Children card bharna; Special combinations dhoondhna; Hard verses weak proof kyun hain, yeh samjhana; Signs alag baat kahein to faisla karna
+@ch 12 | Children card | Birth chart ki chaar lines aur D7 ki chaar lines aapko do clear votes deti hain.
+@can kisi bhi adult ke liye card bhar sakenge; points jod sakenge; do votes ko ek honest sentence mein badal sakenge
+
+>> List batati hai ki har condition ka kya matlab hai. [[Children card|birth chart ki chaar lines aur D7 ki chaar lines wali ek chhoti table, jo har chart ko ek vote deti hai]] batata hai ki aap kitne sure ho sakte hain.
+
+## Pehla hissa: birth chart
+| Line | Mark +1 | Mark 0 | Mark −1 | Weight |
+| House 5 ka lord | Strong hai. | Middle hai. | Weak hai. | ×3 |
+| House 5 | Sirf helpers touch karte hain. | Koi nahi ya dono groups touch karte hain. | Sirf hard planets touch karte hain. | ×2 |
+| Guru | Strong hai. | Middle hai. | Weak hai. | ×2 |
+| Chandra se house 5 | Sirf helpers touch karte hain. | Koi nahi ya dono groups touch karte hain. | Sirf hard planets touch karte hain. | ×1 |
+
+Planet kisi house ko tab touch karta hai jab woh wahan baitha ho ya us par nazar daale. Helpers hain Guru, Shukra, Budh aur badhta hua Chandra. Strong, middle aur weak words basic course ke score card se aate hain.
+
+## Doosra hissa: D7
+| Line | Mark +1 | Mark −1 | Weight |
+| D7 ka Lagna | Wahan helper baitha hai. | Wahan hard planet baitha hai. | ×1 |
+| Uska lord | Exalted hai, apne sign mein hai ya achhe house mein hai. | Debilitated hai, ya house 6, 8 ya 12 mein hai. | ×2 |
+| D7 ka house 5 | Wahan helper baitha hai. | Wahan hard planet baitha hai. | ×1 |
+| Uska lord | Exalted hai, apne sign mein hai ya achhe house mein hai. | Debilitated hai, ya house 6, 8 ya 12 mein hai. | ×2 |
+
+Achhe houses 1, 4, 5, 7, 9, 10 aur 11 hain. Jab ek hi line mein ek achhi aur ek hard baat mile, to mark 0 hota hai.
+
+!remember Chart ka vote Yes tab hota hai jab uska total +2 ya usse zyada ho. "Yes" ka matlab hai "yeh chart is topic ko support karta hai". Iska matlab "bachcha aayega" kabhi nahi hota.
+
+!tip Yeh weights students ke liye working practice hain. Yeh wahi order rakhte hain jo zyada tar teachers use karte hain: pehle lord, phir house, phir natural ruler.
+
+===
+## Example: Pooja ka card
+%data card_pooja
+
+%data d7card_pooja
+
+Pehla vote No hai, aur doosra vote Yes. Dono votes sach hain, aur dono alag cheezon ke baare mein hain.
+
+%list votes || Votes ka matlab
+!if Dono charts ka vote Yes hai :: Topic ko achha support hai, aur main question time ka hai. ^ Modern practice =+3
+!if Birth chart ka vote Yes hai, aur D7 ka No :: Bahar ki conditions achhi hain, aur client ko andar se shaanti aur support chahiye. ^ Modern practice =~3
+!if Birth chart ka vote No hai, aur D7 ka Yes :: Rasta doosron se slow hai, aur andar ka support achha hai. ^ Modern practice =~3
+!if Dono charts ka vote No hai :: Aap dates par baat nahi karte. Aap support, doctors aur doosre raston par baat karte hain. ^ Modern practice =-3
+### Special combinations
+%list votes-combinations
+!combo Ek partner ke dono votes No hain, aur doosre partner ka ek vote Yes hai :: Couple ke paas phir bhi support hai, isliye aap ek insaan ko nahi, couple ko padhte hain. ^ Prasna Marga 19.18 =+4
+!combo Dono partners ke dono votes No hain :: Card itna kam support dikhata hai ki time ke baare mein kuch nahi keh sakte. ~! Bahut se parents ka card aisa hi hota hai. ^ Modern practice =-5
+!combo Dono partners ke charts mein dono votes Yes hain :: Aap seedha time sheet par ja sakte hain. ^ Modern practice =+5
+
+====
+## Card par kitna trust karein?
+Humne 2,000 random charts ke liye card gina. Yeh asli clients nahi hain. Ginti sirf yeh dikhati hai ki har result kitna common hai.
+
+| Card ka result | 100 charts mein se |
+| Birth chart ka vote Yes hai. | 36 |
+| D7 ka vote Yes hai. | 50 |
+| Dono ka vote Yes hai. | 18 |
+| Dono mein se kisi ka vote Yes nahi hai. | 32 |
+
+Har teesre chart mein ek bhi Yes nahi hai. Zyada tar adults life mein kabhi na kabhi parents bante hain, isliye bina Yes wale card ka matlab "bachche nahi" ho hi nahi sakta.
+
+%kundli s=225 chart=sunita hl=5g || **Sunita** ke do bachche hain. // House 5 ka lord middle hai, Guru debilitated hain, aur unka birth chart No vote deta hai. // Unka D7 paanch points ke saath Yes vote deta hai.
+%data card_sunita
+
+!remember Card aasaani aur support naapta hai. Yeh fertility nahi naapta, aur yeh bhi nahi naapta ki koi kitna achha parent hai.
+
+===
+## Card aur lists ek hi method par chalte hain
+%steps Pehle lists :: Jo conditions chart mein hain, sab dhoondhiye, aur special combination ko uske hisson ki jagah rakhiye. Lists aapko words deti hain. || Phir card :: Dono hisse bhariye. Card aapko confidence deta hai. || Dono ko compare kijiye :: Jab lists aur card ek hi taraf ishaara karein, to clear boliye. Jab alag hon, to dono sides kahiye.
+
+### Points kaise jodein: Rahul
+%data card_rahul
+
+%data d7card_rahul
+
+Unka birth chart No vote deta hai, aur unka D7 Yes. Isliye list ki line 3 lagti hai.
+%reading list=votes rows=3
+
+!example "Rahul, aapka chart aisa insaan dikhata hai jo is baare mein akele sochta hai aur bahut pressure uthata hai. Chart andar ka achha support bhi dikhata hai. Plan Pooja ke saath share kijiye, aur medical hisse ka answer doctor ko dene dijiye."
+
+## Practice
+%kundli s=225 chart=joel hl=5g || **Joel** ke liye card ka pehla hissa bhariye. // Lagna Taurus hai. // Budh weak hai, aur Guru strong hain. // Guru house 5 ko dekhte hain. // Chandra se house 5 mein bhi Guru baithe hain.
+?? Chaar marks kya hain? :: Lord Budh ko −1 milta hai. House 5 ko +1 milta hai. Guru ko +1 milta hai. Chandra se house 5 ko +1 milta hai.
+?? Total kya hai? :: −3 + 2 + 2 + 1, yani +2. Isliye vote Yes hai.
+?? Client ke card mein dono votes No hain. Kya aap keh sakte hain, "Aapko bachcha nahi hoga"? :: Nahi. Har teesre chart ka yahi result hota hai. Aap support, doctors aur doosre raston par baat karte hain, aur koi date nahi dete.
+?? Dono votes Yes hain. Kya aap bachche ka promise kar sakte hain? :: Nahi. Aap kehte hain ki chart ke is hisse ko achha support hai, aur medical question ka answer doctor deta hai.
+
+===
+## Yeh chapter short mein
+!together Dono partners ke dono votes Yes hain. :: Aap seedhe time sheet par ja sakte hain. ^ Modern practice
+!together Ek partner ke dono votes No hain, aur doosre ka ek Yes hai. :: Couple ke paas phir bhi support hai. ^ Modern practice
+!together Birth chart ka vote No hai, aur D7 ka vote Yes hai. :: Bahar slow hai, aur andar support hai. ^ Modern practice
+!together Kisi ka bhi Yes nahi hai. :: Time ke baare mein bolne ke liye card mein bahut kam support hai. ^ Modern practice
+!mistake Aap "No" ko "bachcha nahi" padhte hain. :: Har teesre chart mein ek bhi Yes nahi hota, aur zyada tar adults parents bante hain.
+!mistake Aap dono hisson ko ek total mein jod dete hain. :: Har hissa apna vote deta hai.
+!mistake Dono votes Yes hain, isliye aap bachche ka promise dete hain. :: Kahiye ki topic ko achha support hai, aur medical question ka answer doctor dete hain.
+!point Total +2 ya usse zyada ho, to vote Yes hai.
+!point Lists aapko words deti hain, aur card confidence deta hai.
+!point Card support naapta hai. Woh fertility nahi naapta.

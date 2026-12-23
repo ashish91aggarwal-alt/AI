@@ -1,0 +1,88 @@
+@ch 11 | Gyarah karanas aur Vishti | Ek karana lagbhag aadha din chalta hai. Das karanas help karte hain ya neutral rehte hain, aur ek, Vishti, achhi shuruaat ko rokta hai.
+@can gyarah karanas ke naam lena; birth ka karana padhna; kaam ke liye karana chunna; Vishti ke hours nikaalna
+>> Log kehte hain, "Ruko, Bhadra chal rahi hai." Unka matlab Vishti naam ka ek karana hai. Yeh har lunar month mein lagbhag aath baar aata hai, aur aap ise sirf tithi se nikaal sakte hain.
+## Saat jo repeat hote hain aur chaar jo fixed hain
+%cards 2 || {b}Saat movable karanas :: Bava, Balava, Kaulava, Taitila, Gara, Vanija aur Vishti month mein aath baar repeat hote hain. || {n}Chaar fixed karanas :: Shakuni, Chatushpada, Naga aur Kimstughna sirf ek baar aate hain, new moon ke aas-paas.
+!rule Atharvana Jyotisha 4.4-12 :: Fixed karanas dark half ki chaudahvi tithi ke doosre half par, new moon ke dono halves par aur bright half ki pehli tithi ke pehle half par aate hain.
+## Vishti kahan aata hai
+| Bright half | Dark half |
+| 4, doosra half | 3, doosra half |
+| 8, pehla half | 7, pehla half |
+| 11, doosra half | 10, doosra half |
+| Purnima, pehla half | 14, pehla half |
+^ Kalaprakasika 33
+Pattern mein ek rhythm hai: bright half mein 4, 8, 11 aur 15, aur dark half mein 3, 7, 10 aur 14. Vishti ka doosra naam Bhadra hai.
+===
+## Hours haath se nikaliye
+11 January 2027 ko Delhi mein bright half ki chauthi tithi 09:29 par shuru hoti hai aur agle din 11:30 par khatam hoti hai.
+%line day=rep2 show=tithi,karana
+%steps Tithi ki length likhiye :: 09:29 se agle din 11:30 tak 26 ghante aur 1 minute hain. || Aadha kijiye :: Iska aadha lagbhag 13 ghante hai. || Vishti wala half dhoondhiye :: Bright half ki chauthi tithi mein yeh doosra half hai. || Jodiye :: 09:29 + 13:00 = 22:29. Vishti lagbhag 22:30 par shuru hota hai aur 12 January ko 11:30 par khatam hota hai.
+App 22:32 deta hai. Yani 11 January ko 09:29 ke baad ka poora din Vishti se free hai, aur agli subah free nahi hai.
+===
+## Kaam ke liye karana
+%list karanawork | Har karana mein kaam
+!if Karana Bava hai :: Achhe kaam, journey aur kisi jagah mein entry ko support milta hai. ^ Atharvana Jyotisha 5.2 =+2
+!if Karana Balava hai :: Padhai, family ceremonies aur wedding ko support milta hai. ^ Atharvana Jyotisha 5.3 =+2
+!if Karana Kaulava hai :: Friendship aur tikne wale kaam ko support milta hai. ^ Atharvana Jyotisha 5.5 =+2
+!if Karana Taitila hai :: Ornaments, achhe clothes, gifts aur office ke matters ko support milta hai. ^ Atharvana Jyotisha 5.6-7 =+2
+!if Karana Gara hai :: Farming, building, animals aur ghar mein entry ko support milta hai. ^ Atharvana Jyotisha 5.8-9 =+2
+!if Karana Vanija hai :: Har tarah ki sale aur purchase ko support milta hai. ^ Atharvana Jyotisha 5.10 =+2
+!if Karana Vishti hai :: Kaam kharab hota hai ya kam deta hai, isliye koi achha kaam shuru nahi hota. ^ Atharvana Jyotisha 5.11-14 =-3
+!if Karana Shakuni hai :: Treatment, medicine aur mantra ki padhai possible hai. Celebration theek nahi hai. ^ Brihat Samhita 99.8 =~1
+!if Karana Chatushpada hai :: Animals ki care aur ancestors ke liye offerings theek hain. ^ Brihat Samhita 99.8 =~1
+!if Karana Naga hai :: Mehnat ka kaam aur paani ka kaam theek hai. Achhi ceremony theek nahi hai. ^ Atharvana Jyotisha 5.11-13 =-1
+!if Karana Kimstughna hai :: Do books achhe kaam ke liye iski tareef karti hain, aur ek book isse bachti hai. Is time Chandra patla hota hai. ^ Brihat Samhita 99.8 =~1
+!combo Karana Vanija hai, din Wednesday ya Friday hai, aur kaam trade hai :: Karana aur weekday, dono khareedne aur bechne ke hain. ^ Atharvana Jyotisha 5.10 =+4
+!combo Karana Balava hai, aur star wedding list mein hai :: Karana aur star, dono wedding ko support karte hain. ^ Atharvana Jyotisha 5.3 =+4
+===
+## Vishti detail mein
+%list vishti | Vishti kitna strong hai?
+!if Vishti ka pehla part chal raha hai :: Naye kaam mein paise ka loss hota hai. ^ Atharvana Jyotisha 5.11-14 =-3
+!if Vishti ka beech ka part chal raha hai :: Yeh part sabse harsh hai, aur isse hamesha bachte hain. ^ Atharvana Jyotisha 5.11-14 =-4
+!if Vishti ka aakhri part chal raha hai :: Sirf yahi part accept hota hai, aur sirf us kaam ke liye jo wait nahi kar sakta. ^ Atharvana Jyotisha 5.11-14 =+1
+!if Vishti chal raha hai, aur Chandra Aries, Taurus, Gemini ya Scorpio mein hai :: Maana jaata hai ki Vishti heaven mein hai, aur woh earth ke kaam ko nuksan nahi deta. ^ Jyotish Sarva Sangrah, pages 60 aur 61 =-1
+!if Vishti chal raha hai, aur start dopahar ke baad hai :: Din ke doosre half mein kami halki ho jaati hai. ^ Kalaprakasika 34 =-2
+!if Vishti chal raha hai, aur kaam roz ka hai jo pehle shuru ho chuka tha :: Roz ka kaam normal chalta hai, kyunki sirf nayi shuruaat se bachte hain. ^ Common tradition =~1
+!combo Vishti chal raha hai, aur Guru ya Shukra start ke house 1, 4, 7 ya 10 mein strong hai :: Benefic planet Vishti ki kami ko cancel karta hai. ^ Kalaprakasika 34 =+4
+!combo Vishti chal raha hai, aur star Pushya hai :: Wedding ke alawa doosre kaam ke liye Pushya Vishti ki kami hata deta hai. ^ Jyotish Sarva Sangrah, page 97 =+3
+Baaki aath signs par teachers agree nahi karte. Kai log kehte hain ki jab Chandra Cancer, Leo, Aquarius ya Pisces mein ho, tab Vishti earth par hota hai aur nuksan deta hai. Doosri lists earth ke liye Virgo, Libra, Sagittarius aur Capricorn batati hain. Jab doosra achha hour mil raha ho, to use lijiye, phir is question se farak nahi padta.
+### Rakhi aur Holi
+Roz ki life mein do festivals Vishti par depend karte hain. Behen rakhi Vishti khatam hone ke baad baandhti hai. Holi ki aag tab jalti hai jab Vishti khatam ho jaaye, ya shaam ke un hours mein jo local calendar batata hai. Chapter 35 mein 2027 ka calculation hai.
+===
+## Birth ka karana
+%list karanabirth | Is karana mein birth
+!if Birth karana Bava hai :: Insaan kaam mein steady hai aur achhe kaam karta hai. Pride mein care chahiye. ^ Mansagari, results of the birth karana =+2
+!if Birth karana Balava hai :: Insaan ke paas faith, padhai aur respect hai. ^ Mansagari, results of the birth karana =+2
+!if Birth karana Kaulava hai :: Insaan sabke saath ghul-mil jaata hai aur achhe friends rakhta hai. ^ Mansagari, results of the birth karana =+2
+!if Birth karana Taitila hai :: Insaan lucky hai aur sab use pyaar karte hain. ^ Mansagari, results of the birth karana =+2
+!if Birth karana Gara hai :: Insaan ghar aur zameen par mehnat karta hai. Result mehnat se aata hai. ^ Mansagari, results of the birth karana =+1
+!if Birth karana Vanija hai :: Insaan ka mind trader ka hai, aur travel se gain hota hai. ^ Mansagari, results of the birth karana =+2
+!if Birth karana Vishti hai :: Insaan jaldi shuru karta hai, isliye plan aur loyalty par dhyan chahiye. Zaroorat ho to insaan akela khada reh sakta hai. ^ Mansagari, results of the birth karana =-2
+!if Birth karana Shakuni hai :: Insaan mein healing aur care ki skill hai. ^ Mansagari, results of the birth karana =+2
+!if Birth karana Chatushpada hai :: Insaan devoted hai aur animals ke saath kind hai. ^ Mansagari, results of the birth karana =+1
+!if Birth karana Naga hai :: Insaan mushkil kaam kar sakta hai. Achhi company se bahut farak padta hai. ^ Mansagari, results of the birth karana =-1
+!if Birth karana Kimstughna hai :: Insaan achhe kaam karta hai, khush rehta hai aur success paata hai. ^ Mansagari, results of the birth karana =+2
+!caution Vishti mein birth koi curse nahi hai. Kavita ka birth isi mein hua. Unke Pushya birth star aur Wednesday birth, dono ki lines achhi hain.
+### Weighing ka example: 16:30 baje khareedna
+Karana Vishti hai, uska beech ka part chal raha hai, aur dopahar ke baad ka time hai. Vishti ke time wali do lines ek hi kami batati hain, isliye zyada harsh line lijiye aur use 1 se weaker kijiye.
+%reading list=vishti rows=2 down=2
+Answer hai, wait kijiye. Purchase Vishti ke baad ke time par jaata hai.
+## Date weak karana mein aati hai
+Weak karana sirf aadhi tithi tak rehta hai, isliye pehla answer wait karna hai. Gift us start ke liye hai jo wait nahi kar sakta.
+!rem karana-grain | Vishti ya koi aur weak karana chal raha hai, aur start wait nahi kar sakta :: Ek kilogram gehun ya koi aur anaaj zaroorat wale insaan ko dijiye. ~w Karana dikhata hai ki kaam khud kaise chalta hai. Gift mushkil kaam se pehle ek useful kaam rakh deta hai, isliye kaam jaldbaazi mein shuru nahi hota. ~d Pehle kaam se pehle ek baar kijiye. ~! Agar start kuch hours wait kar sakta hai, to wait kijiye aur koi remedy mat dijiye. ^ Muhurta Chintamani 4.18
+!together Vishti chal rahi hai, aur kaam pehle shuru ho chuka tha :: Daily kaam chalta rehta hai, kyunki sirf naye start se bachte hain. ^ Common tradition
+!together Vishti chal rahi hai, aur Guru rising sign mein strong hai :: Purana rule kami ko cancel karta hai, lekin doosra free hour phir bhi zyada simple choice hai. ^ Kalaprakasika 34
+!together Karana Vanija hai, aur star trade ke liye weak hai :: Karana sirf thodi help karta hai, isliye badi deal behtar star ka wait karti hai. ^ Modern practice
+!together Support kam se kam pressure ka double hai :: Karana kaam ko uske end tak pahunchne mein help karta hai. ^ Modern practice
+!together Pressure kam se kam support ka double hai :: Start agle karana ka wait karta hai, jo lagbhag aadhe din baad aata hai. ^ Modern practice
+!together Support aur pressure ek doosre ke paas hain :: Karana neutral hai, isliye star aur rising sign decide karte hain. ^ Modern practice
+!mistake Vishti ki wajah se poora din chhod dete hain. :: Vishti lagbhag aadhe din chalti hai, isliye uska end time check karte hain.
+!mistake Har fourth aur eighth tithi par kisi bhi hour mein Vishti maan lete hain. :: Yeh kuch tithis ke sirf ek half mein chalti hai.
+!mistake Vishti mein born bachche ko unlucky kehte hain. :: Insaan jaldi shuru karta hai aur akela khada ho sakta hai, aur plan se help milti hai.
+!point Bright half mein Vishti 4, 8, 11 aur 15 par aati hai, aur dark half mein 3, 7, 10 aur 14 par.
+!point Vishti ka beech ka part sabse harsh hai.
+!point Vanija trade ka karana hai.
+?? Bright half ki gyarahvi tithi ke kis half mein Vishti chalta hai? :: Yeh bright half ki gyarahvi tithi ke doosre half mein chalta hai.
+?? Khareedne aur bechne ko sabse zyada kaun sa karana support karta hai? :: Vanija sabse zyada support karta hai.
+?? Kaun se chaar karanas month mein sirf ek baar aate hain? :: Shakuni, Chatushpada, Naga aur Kimstughna sirf ek baar aate hain.
+?? Bus driver poochta hai ki kya Vishti mein use ghar par rehna chahiye. Aap kya kahenge? :: Aap kahenge ki roz ka kaam chalta rehta hai. Sirf nayi aur important shuruaat aage badhayi jaati hai.

@@ -1,0 +1,22 @@
+@ch 9 | The rising sign of the start | The rising sign turns a good day into an exact hour.
+%sheets
+%sheet easy | 23 | 15 | The kind of the rising sign
+%drill risekind day=t1
+%sheet medium | 20, 23 | 15 | A fixed sign without a watched hour
+%drill window day=t1 kind=fixed
+%sheet medium | 20, 23 | 15 | A dual sign for a study day
+%drill window day=t2 kind=dual
+%sheet medium | 20, 23 | 15 | A movable sign for a journey
+%drill window day=t3 kind=movable
+%sheet hard | 23 | 30 | Three charts of a start
+%drill startchart n=3 seed=1
+%sheet hard | 23 | 30 | Three more charts of a start
+%drill startchart n=3 seed=5
+%sheet medium | 23 | 15 | The kind of the sign and the work
+%drill condmean list=lagnakind n=8 seed=2
+%sheet hard | 23 | 20 | Planets in the chart of the start
+%drill condmean list=lagnahouse n=10 seed=3
+%sheet hard | 24 | 20 | What ends the search, and what covers a fault?
+%drill condmean list=stoplist,coverlist n=10 seed=4
+====
+%answers

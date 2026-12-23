@@ -1,0 +1,226 @@
+@ch 39 | One complete example: Sanjana | One client is followed from the birth time to the remedies.
+@can make a chart by hand with tables; read the long period, the inner period and the transits together; answer four questions and choose the remedies
+
+>> Nine parts lead from the birth details to the remedies. Every client of this course is read in the same nine parts.
+
+%clientlist
+
+@client sanjana | Sanjana, 28, support engineer | Should I change my job, and is this a good time for marriage?
+%step ask
+Sanjana is a made-up person. She is unmarried and lives in Delhi. It is the first week of January 2027. She was born on 16 October 1998 at 3:20 PM in Delhi, and the time comes from the hospital paper.
+
+She has four questions. She thinks about a new job. She and a friend from college speak about marriage, and his family does not know her yet. She also dreams of working abroad.
+
+%step make
+### Step 1: the time
+Tables of the planets are printed for the time of Greenwich in England. Indian Standard Time is 5 hours and 30 minutes ahead of it.
+
+| Step | Calculation | Result |
+| Birth time in India | It is 3:20 PM. | 15:20 |
+| Time in Greenwich | 15:20 less 5:30 | 09:50 |
+| Share of the day that has passed | 9 hours 50 minutes of 24 hours | 0.41 |
+
+### Step 2: the planets
+An [[ephemeris|a table that gives the places of the planets for every day]] shows the places at the start of 16 October and of 17 October. Multiply the movement of the day by 0.41 and add it to the first place.
+
+| Planet | Start of 16 October | Start of 17 October | Movement in a day | At birth |
+| Sun | 22° 25′ Libra | 23° 24′ Libra | 59′ | 22° 49′ Libra |
+| Moon | 3° 49′ Virgo | 15° 58′ Virgo | 12° 09′ | 8° 48′ Virgo |
+| Mercury | 6° 02′ Scorpio | 7° 34′ Scorpio | 1° 32′ | 6° 40′ Scorpio |
+| Venus | 18° 46′ Libra | 20° 01′ Libra | 1° 15′ | 19° 17′ Libra |
+| Mars | 5° 09′ Virgo | 5° 46′ Virgo | 36′ | 5° 24′ Virgo |
+| Jupiter | 19° 30′ Pisces | 19° 25′ Pisces | 5′ back | 19° 28′ Pisces |
+
+!example The Moon moves 12° 09′ in the day. 0.41 of this is about 4° 59′. The first place was 3° 49′ Virgo, so the Moon is at 8° 48′ Virgo at birth.
+
+Saturn, Uranus, Neptune and Pluto move only a few minutes in a day, so you can copy their places from the table. Jupiter and Saturn move back on this day, so they are retrograde.
+
+===
+### Step 3: the angles
+The angles need the [[sidereal time|the clock of the stars, which tells which degree of the zodiac stands at the highest point]] of the birth place.
+
+| Part | Time |
+| Sidereal time in Greenwich at the start of 16 October 1998 | 1h 37m 14s |
+| Time that has passed in Greenwich | 9h 50m 00s |
+| Correction of about 10 seconds for each of these hours | 0h 01m 37s |
+| Longitude of Delhi, 77.2° east, divided by 15 | 5h 08m 50s |
+| **Sum: sidereal time in Delhi at birth** | **16h 37m 41s** |
+
+A table of houses for the latitude of Delhi, 28.6° north, turns this time into the Ascendant and the Midheaven.
+
+| Sidereal time | Ascendant in Delhi |
+| 16h 21m 41s | 26° 01′ Aquarius |
+| **16h 37m 41s** | **1° 17′ Pisces** |
+| 16h 53m 41s | 6° 41′ Pisces |
+
+The Midheaven for the same time is 10° 59′ Sagittarius. The table also shows why the birth time matters. Sixteen minutes earlier the Ascendant would be in another sign.
+
+===
+### Step 4: the houses
+The same table of houses gives the cusps between the angles.
+
+%data cu_sanjana
+
+Now place every planet behind the last cusp that it has passed.
+
+| Planet | Check | House |
+| Moon, 8° 48′ Virgo | House 7 begins at 1° 17′ Virgo, and house 8 begins at 12° 08′ Libra. | 7 |
+| Sun, 22° 49′ Libra | House 8 begins at 12° 08′ Libra, and house 9 begins at 14° 56′ Scorpio. | 8 |
+| Jupiter, 19° 28′ Pisces | House 1 begins at 1° 17′ Pisces, and house 2 begins at 12° 08′ Aries. | 1 |
+
+!tip Do this by hand two or three times in your life, so that you know what the app does. After that let the app calculate, and check only the date, the place, the time and the tropical setting.
+
+===
+### The finished chart
+%west chart=sanjana s=420 mark=7,10 || **The Ascendant** is in Pisces, and Jupiter stands in house 1 in its own sign. // **House 7** holds the Moon and Mars. // **House 8** holds the Sun, Mercury and Venus.
+
+%data ten_sanjana
+
+===
+%step read
+### The core
+| Part | Place | It means |
+| Sun | Libra, house 8, in fall | She looks for fairness, and she finds it hard to put herself first. |
+| Moon | Virgo, house 7 | She feels safe when she can help a partner in a practical way. |
+| Ascendant | Pisces, with Jupiter | People meet a gentle, hopeful and generous person. |
+
+%data el_sanjana
+
+Earth is the strongest element, and fire has only Pluto. She works with care, and she waits too long before she asks for something.
+
+===
+### The weights
+%data wt_sanjana
+
+Mars and Jupiter lead with 3. Mars in house 7 shows open words and quarrels in partnership. Jupiter in house 1 shows trust and growth. No planet reaches 4, so there is no single main theme.
+
+### The closest aspects
+| Aspect | It means |
+| Mars square Pluto, 0.9° | Her will is great, and a fight for control is possible. |
+| Mercury sextile Mars, 1.3° | She thinks fast and speaks directly. |
+| Saturn square Neptune, 1.4° | Duty and dreams disturb each other. |
+| Moon sextile Mercury, 2.1° | Feelings can be put into words. |
+
+^ C. E. O. Carter, The Astrological Aspects
+
+===
+### The house rulers
+%data rl_sanjana
+
+Four rulers matter for her questions. Jupiter rules house 10 and stands in house 1. Mercury rules house 7 and stands in house 8. Mars rules house 9 and stands in house 7. Venus rules house 8 and stands there in her own sign.
+
+===
+%step dasha | The long period and the inner period
+Western astrology has no dasha. Progressions do the same work. The progressed Sun is the long period, and the progressed Moon is the inner period.
+
+| You know from the basic course | Western clock | Sanjana in January 2027 |
+| The main dasha | The progressed Sun does this work. It stays about 30 years in a sign. | It is in Scorpio in house 9 until December 2035. |
+| The inner dasha | The progressed Moon does this work. It stays about two and a half years in a sign. | It is in Virgo in house 7. |
+| The transits, or gochar | The transits of the slow planets show it. | Saturn and Uranus touch houses 7 and 8. |
+| Varshaphal | The solar return | The year from October 2027 begins with Pisces rising. |
+
+### The long period
+The progressed Sun is at 21° Scorpio in birth house 9. In this long period she goes deeper, and her horizon grows through study, travel and belief. The progressed Moon is about 300° ahead of the progressed Sun, so a cycle of 30 years is in its last part. She questions the old form of her life and prepares a new one.
+
+### The inner period
+%data pe_sanjana
+
+The progressed Moon has been in house 7 since June 2025 and stays there until October 2028, so partnership is the subject of her heart. She changes from Virgo to Libra in October 2027. From duty and correction the mood turns to harmony.
+
+%step gochar
+### The transits of the slow planets
+%data th_sanjana
+
+### How to read this table
+%steps Saturn and the birth Sun and Venus :: From April 2027 to February 2028 Saturn opposes both in house 8. Love, money and trust are tested. || Uranus and the birth Mars and Moon :: From May 2027 to May 2028 Uranus makes a square to house 7. Feelings change suddenly, and haste brings quarrels. || Saturn returns :: In April 2028 Saturn stands on its birth place in house 2. She becomes fully adult about money and duty. || Uranus and the Midheaven :: In June 2028 Uranus stands opposite the Midheaven. The career turns.
+
+===
+### The transits of Jupiter
+%data tj_sanjana
+
+Jupiter shows where help comes. He passes the Descendant on 1 August 2027 and the birth Moon in house 7 on 5 September 2027. These weeks are the best time to talk about marriage. Saturn presses in the same year, so help and test come together.
+
+### The year from October 2027
+| In the return chart | It means | Points |
+| Pisces rises, as in the birth chart. | The year is personal and important. | +3 |
+| Jupiter rules the return Ascendant and stands in house 7. | She can steer the year. | +2 |
+| Jupiter stands on the Descendant of the return. | Help and joy are near. | +3 |
+| Sun, Mercury and Venus stand in house 8. | Shared money and trust lead the year. | +4 |
+
+%step weigh
+Each question gets its own three votes: the house, the natural planet and the time.
+
+### Question 1: Should I change my job?
+%data rd_work_sanjana
+
+%steps Vote 1, the house :: The support is much larger. This vote is yes for growth. || Vote 2, the natural planet :: Saturn is in fall with one easy and three hard aspects. This vote is no. || Vote 3, the time :: Saturn makes a trine to the Midheaven on 9 February 2027, and a position becomes secure. This vote is yes. || Count the votes :: Two of three votes are yes, so the confidence is medium.
+
+===
+### Question 2: Is this a good time for marriage?
+%data rd_love_sanjana
+
+%steps Vote 1, the house :: Support has 7 points and pressure has 5. This vote is yes, and both sides are true. || Vote 2, the natural planet :: Venus is in her own sign and has no hard aspect. This vote is yes. || Vote 3, the time :: The inner period is in house 7, and Jupiter passes there in August and September 2027. Saturn tests Venus in the same year. This vote is yes, with a test. || Count the votes :: All three votes are yes. The house has pressure too, so you say medium to high.
+
+===
+### Question 3: Will his family accept me?
+%data rd_inlaws_sanjana
+
+%steps Vote 1, the house :: Jupiter rules house 10 and is in its own sign. This vote is yes. || Vote 2, the natural planet :: Venus and Jupiter are both in their own signs. This vote is yes. || Vote 3, the time :: Jupiter makes a square to the Midheaven on 15 September 2027, so talks need the right measure. This vote is open. || Count the votes :: Two votes are yes, so the confidence is medium.
+
+### Question 4: Can I work abroad one day?
+%data rd_travel_sanjana
+
+%steps Vote 1, the house :: Mars rules house 9 and stands in house 7. This vote is yes. || Vote 2, the natural planet :: Jupiter is in its own sign in house 1. This vote is yes. || Vote 3, the time :: The long period is in house 9. Saturn makes a trine to Mars on 26 May 2028 and on 3 December 2028. This vote is yes from May 2028. || Count the votes :: All three votes are yes for the subject, and the time begins in May 2028.
+
+%step answer
+!ask Medium | Should I change my job? :: Yes, your work can grow through your own effort, and technology suits you. But a sudden resignation is risky, because money and duty are tested until April 2028. So ask for a better role in your present company in February 2027. Look outside with a signed offer in your hand, and keep June 2028 in mind as a time of change.
+!ask Medium | Is this a good time for marriage? :: Yes, partnership is the subject of these years, and love can grow into marriage. But money and trust need honest talks until February 2028, and quarrels start quickly. So use August and September 2027 to talk about marriage, home and money. Decide the date only when you both agree on these points.
+!ask Medium | Will his family accept me? :: Yes, the chart describes a firm and reliable family. But nobody can read their feelings from your chart. So let him speak with them first, and then go with one clear wish and not with ten.
+!ask High | Can I work abroad one day? :: Yes, distant places belong to your life. But no chart can promise a visa. So use 2027 for a certificate and for language, and apply through official websites from May 2028.
+
+### Join the four answers
+| Time | What comes first |
+| February 2027 | Ask for the better role. |
+| April to July 2027 | Speak calmly, and sign nothing in haste. |
+| August and September 2027 | Talk about marriage, home and money. |
+| October 2027 to April 2028 | Build savings, and test the shared plan. |
+| From May 2028 | Look at the career and at work abroad again. |
+
+%step remedy
+### Weigh the remedies
+Three planets press her questions. Give them points with the list of Chapter 38.
+
+| Planet | Reasons | Points |
+| Saturn | He opposes the birth Sun, and he touches the Sun, Venus and his own birth place in 2027 and 2028. | +5 |
+| Mercury | He rules house 7 and stands in house 8. | +3 |
+| Mars | He stands in house 7 and brings quarrels. | +2 |
+
+Saturn has the most points, so his remedy is the main one. The single hard aspect to the Sun is already part of the special combination, so you do not count it again.
+
+### The three remedies
+%pick saturn :: Saturn presses in the birth chart and in the transits. Order in the day answers his test. || h7 :: Partnership is the subject of the inner period. A fixed talk keeps Mars from turning every talk into a quarrel. || turanus :: Uranus touches the Moon and Mars until May 2028. The waiting time protects her job and her relationship.
+
+%step close
+!example "You carry much duty and you doubt yourself. In your chart Saturn stands opposite the Sun, and he comes back to this place in 2027 and 2028. For forty days do your hardest task first for twenty-five minutes, and stop work at a fixed hour. On Saturday give time to an older person. Saturn stands for order and age, so you practise his good side. After forty days we look at your calendar together."
+
+### After forty days
+| Ask this | If the answer is yes | If the answer is no |
+| Did you do the habits on most days? | Keep the one that helped most. | Make the habit smaller. |
+| Did one talk with your partner go better? | Hold it every week. | Ask what stopped it. |
+| Did you ask for the better role? | Write down the answer and the date. | Choose a new date together. |
+
+!together The inner period is in the house of the question, and Jupiter passes the same house. :: The subject is open, and these weeks are the best time to act. ^ Modern practice
+!together Jupiter helps the subject, and Saturn tests it in the same year. :: The answer is yes with a condition. Name the condition. ^ Modern practice
+!together Two questions of one client want action in the same month. :: Put the steps in order of time, and give each month one main step. ^ Modern practice
+
+!mistake You use Indian time directly with the tables of Greenwich. :: Subtract 5 hours and 30 minutes first.
+!mistake You look for a Western dasha. :: Use the progressed Sun for the long period and the progressed Moon for the inner period.
+!mistake You answer four questions with one general speech. :: Give each question its own three votes.
+
+!point The order is always chart, person, time, question, answer and remedy.
+!point The long period gives the background, the inner period gives the mood, and the transit gives the month.
+!point Every remedy is tied to a planet, a house or a time signal of this chart.
+
+?? What is the first step before you use tables made for Greenwich? :: You subtract 5 hours and 30 minutes from the Indian time.
+?? Which Western clock does the work of the inner dasha? :: The progressed Moon does it.
+?? Why does Sanjana get the Saturn remedy and not the Mars remedy? :: Saturn presses in the birth chart and in the transits, so he has more points.

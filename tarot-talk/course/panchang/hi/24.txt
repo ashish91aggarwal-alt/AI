@@ -1,0 +1,72 @@
+@ch 24 | Kamiyan aur cancellations weigh karna | Koi date perfect nahi hoti. Aap seekhte hain ki kaun si kami search khatam karti hai, kaun si kami dhak sakti hai, aur do dates ko numbers se kaise compare karte hain.
+@can parts ko strength ke order mein rakhna; cancellations use karna; date ko turant chhodna; do dates compare karna
+>> Kalaprakasika ise pyaar se kehti hai: perfect din kai saalon mein bhi nahi aata. Woh din chuniye jisme kamiyan chhoti aur strengths badi hon.
+## Strength ka order
+!rule Kalaprakasika 34 :: Rising sign star se strong hai, star weekday se strong hai, aur weekday tithi se strong hai.
+!rule Atharvana Jyotisha 7.21-23 :: Tithi ka 1 part hai, star ke 4, weekday ke 8, karana ke 16, yoga ke 32 aur Chandra ke 100. Isliye Chandra ki strength pehle dekhi jaati hai.
+| Level | Isme kya hai | Points |
+| Pehla | Is level mein rising sign, Chandra aur kaam ka star hain. | 3 |
+| Doosra | Is level mein weekday, tithi aur tara hain. | 2 ya 3 |
+| Teesra | Is level mein hora, choghadiya aur doosre chhote helpers hain. | 1 |
+Is book ke points isi order par chalte hain. Yeh aapke liye ek working tool hain, aur kisi purani book se nahi aate.
+!caution Choghadiya se shuru karna common mistake hai. Yeh aakhri helper hai, pehla check nahi.
+===
+## Kamiyan jo search khatam karti hain
+%list stoplist | Kamiyan jo search khatam karti hain
+!if Wedding, ghar mein entry ya journey ke start par Vishti karana chal raha hai :: Start doosre hour par le jaate hain. ^ Atharvana Jyotisha 5.11-14 =-4
+!if Yoga Vyatipata ya Vaidhriti hai :: Is yoga ka poora time chhod dete hain. ^ Brihat Samhita 100.1 =-4
+!if Surya is din naye sign mein jaata hai :: Wedding aur ghar mein entry agle din tak wait karte hain. ^ Jyotishsar, page 103 =-3
+!if Is din city mein eclipse dikhta hai :: Naya kaam wait karta hai. ^ Kalaprakasika 33 =-4
+!if Guru ya Shukra combust hai, aur kaam wedding hai :: Wedding planet ke phir se dikhne tak wait karti hai. ^ Jyotish Sarva Sangrah, page 99 =-4
+!if Tithi Amavasya hai, aur kaam duniya ka hai :: Din ancestors aur prayer ke liye rakha jaata hai. ^ Brihat Samhita 99.2 =-4
+!if Din khoyi hui tithi ya repeat hui tithi ka hai :: Wedding ke liye doosra din chuna jaata hai. ^ Kalaprakasika 33 =-3
+!if Chandra insaan ke Moon sign se sign 8 mein hai, aur kuch bhi ise cancel nahi karta :: Din is insaan ka nahi hai. ^ Kalaprakasika 33 =-4
+===
+## Kami ko kya dhak sakta hai
+%list coverlist | Kami ko kya dhakta hai
+!if Guru start ke house 1, 4, 7 ya 10 mein hai :: Guru akela doosre planets ki kamiyon ko hara deta hai, jaise ek sher kai haathiyon ko. ^ Jyotish Sarva Sangrah, page 84 =+4
+!if Chandra ya Surya start ke house 11 mein hai :: Kai chhoti kamiyan apna force kho deti hain. ^ Kalaprakasika 34 =+3
+!if Rising sign Guru, Shukra ya Budh ka hai, aur usme koi harsh planet nahi hai :: Kind lord chhoti kamiyon ko achhi side par le aata hai. ^ Kalaprakasika 34 =+2
+!if Kaam Abhijit mein shuru hota hai, aur din Wednesday nahi hai :: Jab kuch behtar free na ho, to Abhijit chhoti kamiyan dhak deta hai. ^ Atharvana Jyotisha 2.8-9 =+2
+!if Kami birth star ya paanchve tara ki hai, aur dopahar nikal chuki hai :: Kami dopahar par khatam ho jaati hai. ^ Kalaprakasika 34 =+2
+!if Weekday pair weak hai, aur Chandra insaan ke liye strong hai :: Chandra ke sau parts hain aur weekday ke aath, isliye Chandra lead karta hai. ^ Atharvana Jyotisha 7.21-23 =+2
+!combo Weekday weak hai, aur star is kaam ke liye strong hai :: Star jeetta hai, kyunki woh weekday se upar hai. ^ Kalaprakasika 34 =+3
+!combo Tithi weak hai, aur rising sign mein Guru ya Shukra hai :: Rising sign jeetta hai. ^ Kalaprakasika 34 =+4
+!combo Pair ek table mein achha hai aur doosre mein kharab :: Siddha pair kai chhoti kamiyan dhak deta hai, isliye Chandra insaan ko support kare to achha pair jeetta hai. ^ Kalaprakasika 34 =+3
+!combo Star, tithi aur Chandra, teenon weak hain :: Koi rising sign teen kamiyan theek nahi karta, isliye din chhod diya jaata hai. ^ Modern practice =-5
+!caution Apni pasand ki date bachane ke liye chhote covers jama mat kijiye. Ek strong kami ke liye ek strong cover chahiye.
+===
+## Har date ke liye saat steps
+%flow Season::Kya season khula hai? > Din::Kya tithi, star, weekday aur yoga theek hain? > Insaan::Kya tara aur Chandra support karte hain? > Hour::Kaun sa rising sign sabse achha hai?
+%steps Band seasons chhodiye :: Extra month, combust planets aur eclipses pehle aate hain. || Achhe star aur tithi wale din rakhiye :: Kaam ki list use kijiye. || Vishti aur hard yogas chhodiye :: Exact minutes check kijiye. || Tara aur Chandra check kijiye :: Har main insaan ke liye yeh kijiye. || Rising sign chuniye :: Window ke beech ka chart banaiye. || Rahu Kaal chhodiye :: City ka table use kijiye. || Weak point bataiye :: Har achha answer honestly ek weak point batata hai.
+===
+### Weighing ka example: do journeys
+Kabir Mumbai se east ki taraf travel karna chahte hain. Woh Sunday 9 May aur Tuesday 25 May 2027 offer karte hain. Unka birth Purva Phalguni mein hua, aur Chandra Leo mein hai.
+| Kya check karte hain | 9 May | 25 May |
+| Star aur tara | Mrigashira unke liye chautha tara hai, aur yeh support karta hai. | Uttara Ashadha unke liye doosra tara hai, aur yeh support karta hai. |
+| Chandra | Chandra lagbhag 08:55 par Taurus, sign 10, se Gemini, sign 11, mein jaata hai. Dono signs achhe hain. | Capricorn Leo se sign 6 hai, aur yeh achha hai. |
+| Tithi | Bright half ki teesri tithi 09:04 par khatam hoti hai, aur travel ko support karti hai. | Dark half ki paanchvi tithi travel ko support karti hai. |
+| Yoga | Sukarma achha yoga hai. | Shukla achha yoga hai. |
+| Pair | Sunday aur Mrigashira 28 yogas ki row mein Saumya dete hain. | Tuesday aur Uttara Ashadha Kalaprakasika 35 mein kharab pair hai. |
+| Vishti | Yeh 19:43 par hi shuru hota hai. | Yeh subah ko nahi chhoota. |
+Sunday ke do achhe personal checks hain aur koi kharab pair nahi. Tuesday ke wahi personal checks hain aur ek kharab pair. Kabir Sunday ko travel karte hain, aur 07:00 se 08:30 ke beech nikalte hain, jab Taurus rise ho raha hai.
+!remember Compare karna judge karne se aasaan hai. Jab bhi ho sake, do ya teen dates offer kijiye.
+## Jab do parts weak hon aur date fix ho
+Koi remedy teen kami wale din ko repair nahi karti. Do kami aur fixed date ho, to behtar din par chhoti shuruaat kijiye.
+!rem small-start | Fixed din ke do parts weak hain :: Kuch din pehle ek achha hour chuniye, aur usmein kaam ka ek chhota asli step lijiye, jaise pehla page, pehli payment ya pehla call. ~w Books journey se pehle ek chhota pehla departure allow karti hain. Isi tarah chhota step kaam ko achhi shuruaat deta hai, aur fixed din aage badhne ka din ban jaata hai. ~d Ek baar kijiye, zyada se zyada paanch din pehle. ^ Muhurta Chintamani 11.92 aur 11.95
+!together Teen strong parts achhe hain, aur ek chhota helper bura hai :: Date use hoti hai, aur chhota weak point batate hain. ^ Modern practice
+!together Search khatam karne wali kami hai, aur bahut se chhote helpers achhe hain :: Date chhod dete hain, kyunki chhote helpers aisi kami ko nahi dhak sakte. ^ Modern practice
+!together Do dates ka support barabar hai, aur ek ka pressure kam hai :: Kam pressure wali date chunte hain. ^ Modern practice
+!together Support kam se kam pressure ka double hai :: Date dete hain, uske ek weak point ke saath. ^ Modern practice
+!together Pressure kam se kam support ka double hai :: Date chhod dete hain, aur agli date ko weigh karte hain. ^ Modern practice
+!together Support aur pressure ek doosre ke paas hain :: Date ko second choice rakhte hain, aur ek aur date search karte hain. ^ Modern practice
+!mistake Badi kamiyan dekhe bina points jodte hain. :: Pehle search khatam karne wali kamiyan check karte hain.
+!mistake Family ko date pasand hai, isliye uski kami dhakne wali cheez search karte hain. :: Ek strong kami ke liye ek strong cover chahiye.
+!mistake Combination ke single parts dobara count karte hain. :: Combination apne parts ki jagah leta hai.
+!point Order hai rising sign, star, weekday aur tithi, aur Chandra har insaan ke liye check karte hain.
+!point Jis side ke points double ya zyada hon, wahi answer hai.
+!point Har achha answer ek weak point honestly batata hai.
+?? Sabse strong part kaun sa hai? :: Rising sign sabse strong hai, aur uske baad star, weekday aur tithi aate hain.
+?? Date mein Vishti aur achha choghadiya hai. Kya aap ise use karenge? :: Nahi, kyunki choghadiya chhota helper hai, aur Vishti is hour ki search khatam kar deta hai.
+?? Date mein teen weak parts hain aur Guru house 1 mein hai. Kya aap ise use karenge? :: Jab star, tithi aur Chandra teenon weak hon, to aap ise chhod dete hain.
+?? Har date ke end mein aap kya kehte hain? :: Aap honestly ek weak point batate hain, aur yeh bhi ki family uske baare mein kya kar sakti hai.

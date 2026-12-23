@@ -1,0 +1,84 @@
+@ch 40 | Planets passing through the stars | Slow planets walk through the same 27 stars. When they reach your star, their lesson becomes personal.
+@can read the tables of slow planets; find the tara of a passing planet; read which lesson is active; say it with a date and without fear
+>> The basic course showed you transits through signs. A sign is large. A star is less than half as long, so it tells you more exactly when a theme is felt.
+## The tables of the slow planets
+The dates are calculated for India with the Lahiri setting. When a planet turns back, the same star appears twice.
+### Jupiter
+%data transit_Jupiter
+### Saturn
+%data transit_Saturn
+### Rahu
+%data transit_Rahu
+Ketu is always exactly opposite Rahu.
+===
+## The method
+%steps Choose the planet and the date :: Take Saturn on 1 July 2027. || Find its star in the table :: From 3 June 2027 Saturn is in Ashwini. || Count from the birth star :: For the birth star Vishakha (16): 1 + 27 − 16 + 1 = 13. || Take away 9 until the number is 9 or less :: 13 − 9 = 4, so it is Comfort. || Check the special stars :: The 13th star is not one of the seven. || Say the lesson :: Saturn builds order at home during these months.
+!rule Deva Keralam 3.2614 :: The results of slow planets are read by the nine groups of stars from the birth star.
+!rule Phaladeepika 26.28 :: The birth star, the 10th, the 19th and the 23rd star are the most sensitive points.
+!rule K. S. Krishnamurti, KP Reader 3 :: A passing planet gives results that belong to the lord of the star in which it moves. ~n This is a third layer, so use it only after the first two.
+## Conditions: Saturn in the nine taras
+%list transit-saturn
+!if Saturn passes through tara 1 :: The person is asked to care for health, order and honest work. ^ Deva Keralam 3.2614 =-1
+!if Saturn passes through tara 2 :: Income grows slowly through steady work. ^ Deva Keralam 3.2614 =+1
+!if Saturn passes through tara 3 :: Small delays teach the person to plan. ^ Deva Keralam 3.2614 =-1
+!if Saturn passes through tara 4 :: Duties at home bring order and a repaired house. ^ Deva Keralam 3.2614 =+1
+!if Saturn passes through tara 5 :: Seniors say no more often, so patience is the best answer. ^ Deva Keralam 3.2614 =-1
+!if Saturn passes through tara 6 :: Hard work reaches its goal. ^ Deva Keralam 3.2614 =+1
+!if Saturn passes through tara 7 :: Energy is low, so duties should be shared. ^ Deva Keralam 3.2614 =-1
+!if Saturn passes through tara 8 :: Old and reliable friends help. ^ Deva Keralam 3.2614 =+1
+!if Saturn passes through tara 9 :: Loyal people stay close, and a promise becomes firm. ^ Deva Keralam 3.2614 =+1
+===
+## Conditions: Jupiter in the nine taras
+%list transit-jupiter
+!if Jupiter passes through tara 1 :: Learning and self-respect grow. ^ Deva Keralam 3.2614 =+1
+!if Jupiter passes through tara 2 :: Money and family receive support. ^ Deva Keralam 3.2614 =+1
+!if Jupiter passes through tara 3 :: Hope is bigger than the facts, so check every plan. ^ Deva Keralam 3.2614 =~1
+!if Jupiter passes through tara 4 :: The home becomes peaceful, and property matters improve. ^ Deva Keralam 3.2614 =+1
+!if Jupiter passes through tara 5 :: Advice from others does not fit, so take time before you agree. ^ Deva Keralam 3.2614 =~1
+!if Jupiter passes through tara 6 :: Study, exams and projects receive support. ^ Deva Keralam 3.2614 =+1
+!if Jupiter passes through tara 7 :: Growth is slow, so keep promises small. ^ Deva Keralam 3.2614 =-1
+!if Jupiter passes through tara 8 :: New and helpful people arrive. ^ Deva Keralam 3.2614 =+1
+!if Jupiter passes through tara 9 :: Close bonds become warm, and a wish can be fulfilled. ^ Deva Keralam 3.2614 =+1
+## Conditions: Rahu in the nine taras
+%list transit-rahu
+!if Rahu passes through tara 1 :: The person wants to change everything at once, so one change at a time is better. ^ Modern practice =~1
+!if Rahu passes through tara 2 :: Money comes in unusual ways, and records must be clean. ^ Modern practice =~1
+!if Rahu passes through tara 3 :: Rumours and wrong facts cause trouble. ^ Modern practice =-1
+!if Rahu passes through tara 4 :: The home changes, for example through a move or new people. ^ Modern practice =~1
+!if Rahu passes through tara 5 :: Plans are blocked by confusion, so ask for facts in writing. ^ Modern practice =-1
+!if Rahu passes through tara 6 :: Technology and new methods bring success. ^ Modern practice =+1
+!if Rahu passes through tara 7 :: Stress grows with too many tasks, so use screens less at night. ^ Modern practice =-1
+!if Rahu passes through tara 8 :: Contacts from other places help. ^ Modern practice =+1
+!if Rahu passes through tara 9 :: A strong attraction appears, so give it time before a promise. ^ Modern practice =~1
+===
+### Special combinations
+%list transit-combos
+!combo Jupiter and Saturn both pass through taras 2, 4, 6, 8 or 9 :: Steady growth and good chances come together. ^ Modern practice =+4
+!combo Saturn passes through tara 7, and the running dasha lord is weak :: The plan must be small, with much rest. ^ Modern practice =-4
+!combo Saturn passes over the star of the lord of house 10, and Jupiter passes through tara 6 :: A heavy project ends in success. ^ Modern practice =+4
+!combo Jupiter passes over the star of the lord of house 7, and the dasha of house 7 is running :: Talks about marriage receive support. ^ Modern practice =+5
+!combo Rahu passes over the birth star, and Saturn passes through tara 3, 5 or 7 :: Big and risky decisions can wait for a few months. ^ Modern practice =-4
+!combo Saturn passes over the birth star, and Jupiter looks at the birth Moon :: A demanding time comes with good support. ^ Modern practice =~4
+## One worked weighing
+%kundli s=220 chart=sagar || Sagar asks about July 2027. // The birth star is Vishakha, number 16. Saturn is in Ashwini, Jupiter is in Magha and Rahu is in Shravana.
+| Planet | Count | Tara |
+| Saturn in Ashwini (1) | 1 + 27 − 16 + 1 = 13 | 4 Comfort |
+| Jupiter in Magha (10) | 10 + 27 − 16 + 1 = 22 | 4 Comfort |
+| Rahu in Shravana (22) | 22 − 16 + 1 = 7 | 7 Harm |
+%reading list=transit-saturn,transit-jupiter,transit-rahu rows=4,13,25
+!example **Words for the client:** "July supports home and property matters. Keep your evenings quiet and use screens less at night, because Rahu passes through a tiring star."
+!tip Transits are the smallest hint. First read the birth chart, then the dasha, and only then the sky of today.
+!together Jupiter and Saturn both pass through supportive taras, and the dasha lord is strong :: Support is much bigger. This is a good time for a long plan. ^ Modern practice
+!together Rahu passes over the birth star, and Saturn passes through tara 7 :: Pressure is much bigger. Big and risky decisions wait for some months, and sleep becomes a duty. ^ Modern practice
+!together Saturn passes over the birth star, and Jupiter looks at the birth Moon :: Both are equal. The time is demanding, and the right help is present. Tell the person where to find it. ^ Modern practice
+!together The transit is supportive, but the dasha is about another topic :: The transit gives a small push only. The dasha shows the main subject of the year. ^ Modern practice
+!mistake Someone predicts a big event from one transit. :: A transit counts 1 or 2 points. A big event needs the birth chart and the dasha to agree.
+!mistake Someone uses the table without a look at the backward movement. :: A slow planet can enter a star twice or three times. Use all the dates in the table.
+!mistake Someone frightens a client with the words "Saturn is on your star". :: Give the dates, one lesson and one helpful habit, and also name the support.
+!point Find the star of the slow planet, count from the birth star and read the tara.
+!point Saturn teaches, Jupiter helps, and Rahu brings strong wishes.
+!point Give one lesson, one date and one helpful habit.
+!point The birth chart comes first, the dasha second and the transit third.
+?? Jupiter is in Magha, and the birth star is Rohini (4). Which tara is it? :: 10 − 4 + 1 = 7, so it is Harm. Growth is slow, and promises should stay small.
+?? Why can the same star appear twice in the table? :: The planet turns back and then goes forward again.
+?? Which layer is the smallest hint: birth chart, dasha or transit? :: The transit is the smallest hint.

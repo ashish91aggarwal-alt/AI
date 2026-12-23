@@ -1,33 +1,47 @@
-@level 3 | Build it by hand | You draw every chart yourself, from the birth chart to the chart of one month. | make a Lal Kitab chart without help; move the planets with the yearly table; turn the wheel for a month
-@ch 5 | Build it by hand | Use a pencil. Check the finished chart twice before you open the answer.
+@level 3 | Condition and meaning | If this is present, it means this. You train the long lists of the course until the meaning comes at once. | say the meaning of a condition at once; find the conditions of a chart; weigh good and hard lines and give one answer
+@ch 5 | Condition and meaning | Cover the lists of the course while you work. Open them only to mark your answers.
 %sheets
-%sheet easy | 3 | 12 | From the birth chart: Komal
-%drill birthlk chart=komal
-%sheet easy | 3 | 12 | From the birth chart: Qadir
-%drill birthlk chart=qadir
-%sheet easy | 3 | 15 | From a list of signs: Lalit
-%drill listlk chart=lalit
-%sheet easy | 3 | 15 | From a list of signs: Himani
-%drill listlk chart=himani
-%sheet medium | 3 | 15 | From a list of signs: Uday
-%drill listlk chart=uday
-%sheet medium | 28 | 25 | The yearly chart: Charu
-%drill yearhand chart=charu
-%sheet medium | 28 | 25 | The yearly chart: Farid
-%drill yearhand chart=farid
-%sheet medium | 28 | 25 | The yearly chart: Madhuri
-%drill yearhand chart=madhuri
-%sheet hard | 28 | 25 | The yearly chart: Ojas
-%drill yearhand chart=ojas
-%sheet hard | 28 | 25 | The yearly chart: Jagdish
-%drill yearhand chart=jagdish
-%sheet medium | 29 | 15 | The chart of one month: Gauri
-%drill monthhand chart=gauri month=3
-%sheet hard | 29 | 15 | The chart of one month: Wasim
-%drill monthhand chart=wasim month=9
-%sheet hard | 29 | 15 | The chart of one month: Irfan
-%drill monthhand chart=irfan month=12
-%sheet hard | 29 | 15 | The Moon chart: Lalit
-%drill moonhand chart=lalit
-%sheet hard | 29 | 15 | The Moon chart: Varsha
-%drill moonhand chart=varsha
+%sheet easy | 15, 16 | 12 | Condition and meaning: The Sun and the Moon
+%drill condmean list=sun,moon n=9 seed=3
+%sheet easy | 17, 18 | 12 | Condition and meaning: Mars and Mercury
+%drill condmean list=mars,mercury n=10 seed=4
+%sheet easy | 19, 20 | 12 | Condition and meaning: Jupiter and Venus
+%drill condmean list=jupiter,venus n=10 seed=5
+%sheet easy | 21, 22, 23 | 12 | Condition and meaning: Saturn, Rahu and Ketu
+%drill condmean list=saturn,rahu,ketu n=10 seed=6
+%sheet medium | 15 to 19 | 12 | Condition and meaning: Special combinations
+%drill condmean list=sun-combinations,moon-combinations,mars-combinations,mercury-combinations,jupiter-combinations n=9 seed=7
+%sheet medium | 24 | 12 | Condition and meaning: Two planets together
+%drill condmean list=pairs-with-jupiter,pairs-with-the-sun,pairs-with-the-moon,pairs-with-venus-and-mars,pairs-with-mercury-saturn-rahu-and-ketu,pairs-with-jupiter-combinations,pairs-with-the-sun-combinations,pairs-with-the-moon-combinations,pairs-with-venus-and-mars-combinations n=9 seed=8
+%sheet medium | 25 | 12 | Condition and meaning: Three and more planets
+%drill condmean list=three-planets,four-and-more-planets n=10 seed=9
+%sheet medium | 4, 8, 9 | 12 | Condition and meaning: Houses, looks and sleep
+%drill condmean list=houses-that-decide-for-other-houses,looks-between-houses,asleep-or-awake n=9 seed=10
+%sheet medium | 37, 38 | 12 | Condition and meaning: Marriage, work and money
+%drill condmean list=marriage,marriage-combinations,work-and-money,work-and-money-combinations n=9 seed=11
+%sheet medium | 32, 34 | 12 | Condition and meaning: Remedies and gifts
+%drill condmean list=remedies-who-gives-what,which-kind-of-act-fits n=9 seed=12
+%sheet medium | 15 to 25 | 15 | Which lines belong to this chart: Charu
+%drill lkfind chart=charu n=8
+%sheet medium | 15 to 25 | 15 | Which lines belong to this chart: Gauri
+%drill lkfind chart=gauri n=8
+%sheet medium | 15 to 25 | 15 | Which lines belong to this chart: Sanjay
+%drill lkfind chart=sanjay n=8
+%sheet medium | 15 to 25 | 15 | Which lines belong to this chart: Trisha
+%drill lkfind chart=trisha n=8
+%sheet medium | 25 | 15 | Weigh one question: Himani
+%drill lkweigh chart=himani house=7
+%sheet medium | 25 | 15 | Weigh one question: Aditi
+%drill lkweigh chart=aditi house=7
+%sheet medium | 25 | 20 | Weigh one question: Wasim
+%drill lkweigh chart=wasim house=2
+%sheet medium | 25 | 20 | Weigh one question: Komal
+%drill lkweigh chart=komal house=10
+%sheet hard | 25 | 20 | Weigh one question: Farid
+%drill lkweigh chart=farid house=2
+%sheet hard | 25 | 20 | Weigh one question: Ojas
+%drill lkweigh chart=ojas house=2
+%sheet hard | 25 | 20 | Weigh one question: Uday
+%drill lkweigh chart=uday house=10
+%sheet hard | 25 | 25 | Weigh one question: Madhuri
+%drill lkweigh chart=madhuri house=11

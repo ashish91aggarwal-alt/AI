@@ -23,6 +23,37 @@ Ashwini Pada group mein hai aur Uttara Bhadrapada Ooru group mein hai, isliye Ra
 Dono ka star Revati hai, isliye dono Pada group mein hain aur Rajju nahi milta. Ab exception lagaiye. Dono ka Moon sign Pisces hai, isliye dono ka lord Guru hai. Lord ek hi hai, isliye yeh weakness chhod di jaati hai. Vedha milta hai, kyunki Revati ka opposed star Magha hi hai.
 !example Aap Dev aur Tara se aise keh sakte hain. "Aap dono ke stars ek hi Rajju mein hain. Jis book mein yeh rule hai, usi mein likha hai ki dono Moon signs ka lord ek hi planet ho to ise chhod dete hain. Aapke case mein aisa hi hai."
 %data p2_people
+## Condition aur matlab: Rajju aur Vedha
+%list rajju-vedha
+!if Dono stars alag groups mein hain :: Rajju milta hai. Rishta steady hai. ^ Kalaprakasika, Chapter 13, and Prasna Marga 21.44 =+3
+!if Dono stars Pada mein hain :: Rajju nahi milta, aur topic travel aur alag alag jagah rehna hai. ~x Moon signs ke lords friends ya same hain, ya Moon signs opposite hain. ^ Kalaprakasika, Chapter 13 =-3
+!if Dono stars Ooru mein hain :: Rajju nahi milta, aur topic paisa hai. Saving ka joint plan rakhiye. ~x Moon signs ke lords friends ya same hain, ya Moon signs opposite hain. ^ Kalaprakasika, Chapter 13 =-3
+!if Dono stars Nabhi mein hain :: Rajju nahi milta, aur topic family life hai. Dono ki wishes par baat kijiye. ~x Moon signs ke lords friends ya same hain, ya Moon signs opposite hain. ^ Kalaprakasika, Chapter 13 =-3
+!if Dono stars Kantha mein hain :: Rajju nahi milta, aur topic wife ki well-being ka dhyan rakhna hai. Isse koi prediction mat kijiye. ~x Moon signs ke lords friends ya same hain, ya Moon signs opposite hain. ^ Kalaprakasika, Chapter 13 =-3
+!if Dono stars Siro mein hain :: Rajju nahi milta, aur topic husband ki well-being ka dhyan rakhna hai. Isse koi prediction mat kijiye. ~x Moon signs ke lords friends ya same hain, ya Moon signs opposite hain. ^ Kalaprakasika, Chapter 13 =-3
+!if Dono stars opposed pair mein nahi hain :: Vedha milta hai. Ek star doosre ke raste mein nahi aata. ^ Prasna Marga 21.45 =+1
+!if Dono stars opposed pair mein hain :: Vedha nahi milta. Dono bina chaahe ek doosre ke weak point ko chhoo dete hain. ~~ Moon signs ke lords friends ya same hain. ^ Prasna Marga 21.45 and 21.46, and Kalaprakasika, Chapter 13 =-3
+### Special combinations
+%list rajju-special
+!combo Mrigashira, Chitra aur Dhanishta mein se do stars saath aate hain :: Yeh pair Rajju aur Vedha dono mein nahi milta, kyunki teeno stars Siro mein hain aur ek doosre ke opposed hain. ~~ Moon signs ke lords friends ya same hain, ya Moon signs opposite hain. ^ Kalaprakasika, Chapter 13 =-4
+!combo Rajju bina exception ke nahi milta, aur Bhakoot bina cancellation ke 0 hai :: Rishta aur ghar, dono topic bante hain. Pehle saal couple ko kisi helpful family member ke paas rehna chahiye. ^ Modern practice =-4
+!combo Rajju aur Vedha dono milte hain, aur lords friends hain :: South India ki families yahi dekhna chahti hain. Rishta steady hai, aur baat aasani se hoti hai. ^ Kalaprakasika, Chapter 13 =+4
+### Do couples ka weighing
+%reading couple=main list=rajju-vedha,rajju-special rows=11
+%reading couple=same list=rajju-vedha,rajju-special rows=2,7 off=2
+Doosra table Dev aur Tara ka hai. Dono ka Rajju same hai, aur woh maaf hai kyunki dono Moon signs ka lord ek hi planet hai.
+!together Rajju aur Vedha dono milte hain. :: Check 3 haan hai. Ek sentence kaafi hai. ^ Modern practice
+!together Rajju fail hai, aur Moon signs ke lords same ya friends hain. :: Fault maaf ho jaata hai. Rule ke saath exception bhi samjhaiye. ^ Modern practice
+!together Rajju milta hai, aur Vedha fail hai. :: Do mein se ek check weak hai. Result likhne se pehle lords dekhiye. ^ Modern practice
+!together Kalaprakasika Vedha ko maaf karti hai, aur Prasna Marga use doosre agreements se zyada zaroori maanti hai. :: Sheet par "maaf" likhiye aur ek sentence mein bataiye. ^ Modern practice
+!together Rajju aur Vedha dono bina exception ke nahi milte. :: Check 3 ka answer nahi hai. Baaki nau checks phir bhi gine jaate hain. ^ Modern practice
+!together Rajju maaf hai, aur family phir bhi dari hui hai. :: Unhe usi book ka wahi page dikhaiye. Rule aur uska exception saath mein likhe hain. ^ Modern practice
+!mistake Aap family ko group ka purana darawna result bata dete hain. :: Itna hi boliye ki dono stars ek group mein hain aur aap exception check karenge.
+!mistake Aap exception bhool jaate hain. :: Nahi likhne se pehle dono lords aur opposite Moon signs dekhiye.
+!mistake Aap same Rajju ko achha maan lete hain. :: Yahan alag groups milte hain, aur same group nahi milta.
+!point Rajju ke paanch groups hain, aur Vedha mein opposed stars ki fixed list hai.
+!point Exception tab lagta hai jab lord ek ho, lords friends hon, ya Moon signs opposite hon.
+!point Yeh do checks final sheet par jaate hain, kyunki 36 points mein yeh nahi hain.
 ?? Ab Joseph aur Maria ko dekhiye. Kya unka Rajju milta hai? :: Nahi. Ardra aur Shravana dono Kantha group mein hain.
 ?? Kya unka Vedha milta hai? :: Nahi. Ardra aur Shravana opposed pair hain.
 ?? Kya exception Joseph aur Maria ki help karta hai? :: Lords Budh aur Shani hain. Shani Budh ko friend maanta hai, lekin Budh Shani ko neutral maanta hai. Moon signs Gemini aur Capricorn hain, jo aamne saamne nahi hain. Isliye exception help nahi karta.

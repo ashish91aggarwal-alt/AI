@@ -32,16 +32,63 @@ Answer ki shape dekhiye. Pehle haan hai, phir condition hai, aur aakhir mein ek 
 ## Result Low ya Medium ho to
 %cards 2 || {y}Medium :: Batayiye ki kaun sa hissa nahi bolta hai. Bas time ka vote kam ho to bataiye ki agla helpful period kab shuru hota hai. || {r}Low :: Growth ka promise mat kijiye. Jo income aa rahi hai use bachaiye, aur ek skill par kaam karaiye. Phir agli antardasha dekhiye.
 ===
+## Income ke houses ka matlab
+%list income-a
+!if {L10+benefic or L10@1,2,4,5,7,9,10,11} House 10 ka lord benefic ke saath hai ya achhe house mein hai :: Kaam se income steady rehti hai. ^ Brihat Parashara Hora Shastra 21.4 =+3
+!if {L11=exalted} House 11 ka lord exalted hai, chahe combust ho :: Kai gains aate hain. ^ Brihat Parashara Hora Shastra 22.2 =+3
+!if House 11 par malefics se zyada benefics ki nazar hai :: Gain bada hota hai. ^ Jataka Tattva P.2 =+1
+!if {benefic@11} House 11 mein benefics hain :: Gains sahi tareeke se aate hain. ^ Jataka Tattva P.1 =+2
+!if {L2+L10} House 2 ka lord house 10 ke lord ke saath hai :: Kaam se paisa jaldi aata hai. ^ Sarvartha Chintamani 3.89 =+3
+!if {L1>L2} Lagna ke lord ki nazar house 2 ke lord par hai :: Insaan apni ability se kamaata hai. ^ Sarvartha Chintamani 3.62 =+3
+!if {L1@2,9} Lagna ka lord house 2 ya 9 mein hai :: Keemti gain aa sakta hai. ~~ {malefic>L1} ^ Jataka Tattva D.44 =+3
+## Paisa kahan se aata hai: Lagna ya Chandra se house 10 mein baitha planet
+%list income-b
+!if {Sun@10 or Sun@Moon10} Surya Lagna ya Chandra se house 10 mein hai :: Paisa pita ke through aata hai. ^ Jataka Parijata 15.43 =+2
+!if {Moon@10} Chandra house 10 mein hai :: Paisa maa ke through aata hai. ^ Jataka Parijata 15.43 =+2
+!if {Mars@10 or Mars@Moon10} Mangal Lagna ya Chandra se house 10 mein hai :: Paisa competition se aata hai. ^ Jataka Parijata 15.43 =+2
+!if {Mercury@10 or Mercury@Moon10} Budh Lagna ya Chandra se house 10 mein hai :: Paisa friends ke through aata hai. ^ Jataka Parijata 15.43 =+2
+!if {Jupiter@10 or Jupiter@Moon10} Guru Lagna ya Chandra se house 10 mein hai :: Paisa bhaiyon ke through aata hai. ^ Jataka Parijata 15.43 =+2
+!if {Venus@10 or Venus@Moon10} Shukra Lagna ya Chandra se house 10 mein hai :: Paisa spouse ke through aata hai. ^ Jataka Parijata 15.43 =+2
+!if {Saturn@10 or Saturn@Moon10} Shani Lagna ya Chandra se house 10 mein hai :: Paisa workers aur service ke through aata hai. ^ Jataka Parijata 15.43 =+2
+## Special combinations
+%list income-combos
+!combo {L10@6,8,12 & L10+malefic} House 10 ka lord house 6, 8 ya 12 mein malefic ke saath hai :: Kaam se income aati jaati rehti hai. ^ Brihat Parashara Hora Shastra 21.4 =-4
+!combo {L11+benefic & L11@1,4,5,7,9,10} House 11 ka lord benefic ke saath angle ya trine house mein hai :: Beech ki age mein income ko support milta hai. ^ Brihat Parashara Hora Shastra 22.5 =+4
+!combo {benefic@11 & malefic@11} House 11 mein benefics aur malefics dono hain :: Kuch gains aasaani se aate hain, aur kuch sakht bargaining se. ^ Jataka Tattva P.1 =~3
+!combo {Jupiter@11 & Moon@2 & Venus@9} Guru house 11 mein, Chandra house 2 mein aur Shukra house 9 mein hai :: Income aur savings badi hoti hain. ^ Brihat Parashara Hora Shastra 22.6 =+4
+!combo {Jupiter@9 & Mercury@9 & Moon@9} Guru, Budh aur Chandra house 9 mein hain :: Paisa, luck aur keemti cheezein aati hain. ^ Brihat Parashara Hora Shastra 22.7 =+3
+!combo {L1+L2 & L1+L11 & L1@1,4,5,7,9,10 & benefic>L1} Lagna, house 2 aur house 11 ke lord angle ya trine house mein saath hain, aur un par benefic ki nazar hai :: Beech ki age mein apni mehnat se kamaai badhti hai. ^ Sarvartha Chintamani 3.57 =+4
+## In lines ko kaise tolein
+- House 10 achha ho aur house 11 weak ho, to insaan achha kaam karta hai par paisa der se ya kam milta hai. Price aur contract dekhiye.
+- House 11 achha ho aur house 10 weak ho, to paisa aata hai, par kaam ka type badalta rehta hai.
+### Ek kundli par karke dekhte hain
+%kundli s=250 chart=farida hl=10b,11y || **Farida.** // Surya house 10 ka lord hai, aur house 2 mein baitha hai. // Chandra house 10 mein hai. // Guru aur Shani house 11 mein hain.
+%reading chart=farida ch=13
+!example "Farida ji, aapki income ko achha support hai, aur kaam tika hua hai. Kuch gains aasani se aayenge. Baaki ke liye price par baat karni hogi, aur aapki kundli mein yeh normal hai."
+===
 ## Practice: Farida
 %kundli s=280 chart=farida hl=11y || Lagna Scorpio hai, aur house 11 Virgo hai. // Wahan Guru aur Shani hain. // Uska lord Budh house 2 mein hai. // Income ka result **Medium** hai, kyunki Vote 1 aur 2 haan hain aur Vote 3 nahi.
 %data jup_farida
 ?? Farida ki income ke do source kaun se hain? :: Guru knowledge aur salah se gain deta hai. Shani industry, labour aur kheti se gain deta hai.
 ?? Kaun sa vote nahi mila, aur kyun? :: Vote 3 nahi mila. Shani antardasha ka house 11 se link hai, par unke Chandra ke sign Leo se na Guru helpful transit mein hai, na Shani.
-?? Guru ka agla helpful transit kab shuru hota hai? :: Guru 27 November 2027 ko Virgo mein aata hai. Virgo unke Chandra se 2nd sign hai.
-?? Guru February 2028 mein Virgo se Leo mein laut jaata hai. Aap unhe kya kahenge? :: Help hisson mein aati hai. Guru 25 July 2028 ko Virgo mein laut aata hai, tab help phir milti hai. Isliye beech ke mahino mein woh apni price list aur clients taiyaar karein.
+?? Guru ka agla helpful transit kab shuru hota hai? :: Guru 26 November 2027 ko Virgo mein aata hai. Virgo unke Chandra se 2nd sign hai.
+?? Guru February 2028 mein Virgo se Leo mein laut jaata hai. Aap unhe kya kahenge? :: Help hisson mein aati hai. Guru 24 July 2028 ko Virgo mein laut aata hai, tab help phir milti hai. Isliye beech ke mahino mein woh apni price list aur clients taiyaar karein.
 ===
 ## Quick guide: Chapter 13
 %flow House 10::Kaam kitna steady hai. > House 11::Gains kahan se aate hain. > Dasha aur transit::Mehnat ka sahi time. > Ek kaam::Client is mahine kya karega.
-- House 11 ka strong lord apne house mein ho to bahut gains deta hai.
-- House 11 ka lord combust ya debilitated ho to dheeraj aur doosra source chahiye.
-- Bas time nahi bol raha ho to agle helpful transit ki date bataiye.
+===
+## Is topic ki remedies
+Yeh lines is course ke fixed set ka hissa hain. Inhi mein se chuniye, aur client ko reason bhi bataiye.
+!rem uneven-income | Income upar neeche hoti hai. House 10 ya 11 ka lord Weak hai, ya house 6, 8 ya 12 mein hai :: Saari income ek account mein aaye. Client har mahine usme se ek fixed amount lein, jo teen sabse kam mahino ka average ho. Jis din kaam khatam ho, usi din bill bhejiye. Client chahe to Friday ko kaam ki jagah par Lakshmi ki chhoti prayer bhi kar sakte hain. ~w Achhe mahine khaali mahino ko sambhaal lete hain. Bill jaldi jaata hai to paisa bhi jaldi aata hai. ~d Yeh ek saal kijiye, kyunki mahino ko ek doosre ko balance karna hai. ~! Fixed amount asli average se kam hona chahiye. ^ Brihat Parashara Hora Shastra 24.114 se 24.132; Common tradition; Modern practice
+!together House 2 ka lord house 10 ke lord ke saath hai. Budh Lagna ya Chandra se house 10 mein hai :: Kaam se paisa jaldi aata hai, aur friends se aur aata hai. ^ Sarvartha Chintamani 3.89; Jataka Parijata 15.43
+!together House 11 ka lord exalted hai, chahe combust ho. House 11 mein benefics aur malefics dono hain :: Gain bahut hain. Kuch aasani se aate hain, aur kuch ke liye bargaining karni padti hai. ^ Brihat Parashara Hora Shastra 22.2; Jataka Tattva P.1
+!together House 11 ka lord benefic ke saath angle ya trine house mein hai. House 10 ka lord house 6, 8 ya 12 mein malefic ke saath hai :: Beech ki age mein gain ko support hai, par kaam ki income aati jaati rehti hai. Isliye reserve rakhiye. ^ Brihat Parashara Hora Shastra 22.5; Brihat Parashara Hora Shastra 21.4
+!together Support pressure se kam se kam double hai :: Boliye ki income badh sakti hai. Pressure ko chhoti warning ki tarah boliye. ^ Modern practice
+!together Pressure support se kam se kam double hai :: Boliye ki income ko patience aur doosra source chahiye. Phir jo support bacha hai, use bhi bataiye. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain :: Dono sach hain. Badi side pehle boliye, aur dasha se dekhiye ki kaun si side kab aayegi. ^ Modern practice
+!mistake House 10 aur house 11 ko ek hi cheez maan lete hain. :: Kaam ke liye house 10 aur reward ke liye house 11 padhiye.
+!mistake Achhe transit ko salary badhne ka promise bana dete hain. :: Use mehnat ka achha time boliye, aur amount ka promise mat kijiye.
+!mistake Sirf time ka vote na kahe, to answer wahin rok dete hain. :: Agle helpful transit ki date dijiye.
+!point House 11 ka strong lord apne house mein ho to bahut gains deta hai.
+!point House 11 ka lord combust ya debilitated ho to dheeraj aur doosra source chahiye.
+!point Bas time nahi bol raha ho to agle helpful transit ki date bataiye.
