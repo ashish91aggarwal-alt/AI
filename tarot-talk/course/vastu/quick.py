@@ -3,7 +3,7 @@
 #        python3 quick.py pages en             (after a build of the notes: finds the page of every topic; then run the first line and build again)
 import glob,json,os,re,subprocess,sys
 if sys.argv[1]=="pages":
-    lang=sys.argv[2];src=open(f"{lang}-quick/00.src").read();topics=re.findall(r"@sec (.+)\n%guide ch=(\d+)",src)
+    lang=sys.argv[2];src=open(f"{lang}-quick/00.src").read();topics=re.findall(r"@sec (.+)\n%(?:guide ch=|data (?:remedies|clients)_)(\d+)",src)
     pdf=max(glob.glob(f"out/vastu-quick-notes-{lang}*.pdf"),key=os.path.getmtime)
     P=[" ".join(p.split()).lower() for p in subprocess.run(["pdftotext",pdf,"-"],capture_output=True,text=True).stdout.split("\f")];n=19;at={}
     for title,ch in topics:n=next(i for i in range(n,len(P)) if P[i].startswith(title.lower()));at[ch]=n+1;n+=1

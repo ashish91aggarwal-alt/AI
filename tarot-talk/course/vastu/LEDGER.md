@@ -23,3 +23,6 @@
 | The quick notes left out combinations, combined results, mistakes and points of many chapters. | Every topic is printed from the main book with `%guide`. | Never write the notes by hand beside the course. |
 | Nine small notes beside conditions (`~n`) were in the course but not in the quick notes. | They are now `~!`, "Please note", which both books print. | Use `~!` in a condition line, and compare the notes with the course by script. |
 | Hinglish lines said "ka lord ko" and "ka lord ki". | They now say "ke lord ko" and "ke lord ki". | Before ko, ki, ke, se and par, write "ke lord". |
+| Free corrections stood in several chapters without numbers, so a student could not see where the set ends. | Chapter 29 holds one fixed set of 40 numbered remedies, and the notes print it. | A remedy outside the numbers is never advised. |
+| Two transit dates of Saturn were wrong in chapters 17 and 29 (now 30). | They are 20 October 2027 and 23 February 2028. | Take transit dates from the kit or from `clients.py`. |
+| The row numbers of a shop reading followed the order in the line, but the kit counts lists in the order of the book. | The rows were counted again. | After a new `%reading rows=`, read the printed table. |
