@@ -1,0 +1,109 @@
+@level 2 | The seventh part chart | Make the special chart of children by hand and read it for each child. | Make D7 with a pencil; Read its rising sign, its house 5 and their lords; Count the first, the second and the third child; Look at both partners together
+@ch 8 | Make the seventh part chart by hand | Each sign is cut into seven small parts, and every part belongs to a sign.
+@can find the part of any planet; find its sign in the seventh part chart; draw the chart; check if the birth time is safe
+
+>> You already know the ninth part chart from the basic course. The chart for children is made in the same way, but the sign is cut into seven parts.
+
+The [[Saptamsha|the chart that you get when each sign is cut into seven equal parts, used for children and grandchildren]] is written as **D7** in most apps. This book uses the short name D7 from here on.
+
+## The seven parts
+A sign has 30 degrees. Each part has 4 degrees, 17 minutes and about 9 seconds.
+
+| Part | From | To |
+| 1 | 0° 00′ | 4° 17′ |
+| 2 | 4° 17′ | 8° 34′ |
+| 3 | 8° 34′ | 12° 51′ |
+| 4 | 12° 51′ | 17° 09′ |
+| 5 | 17° 09′ | 21° 26′ |
+| 6 | 21° 26′ | 25° 43′ |
+| 7 | 25° 43′ | 30° 00′ |
+
+!rule Phaladeepika 3.6 and Saravali 3.16 :: In an odd sign the count starts from the sign itself. In an even sign it starts from the seventh sign. ~n The odd signs are Aries, Gemini, Leo, Libra, Sagittarius and Aquarius. The even signs are the other six.
+
+===
+## Four steps for every planet
+%steps Find the part :: Take the degrees inside the sign and find the line in the table. || Find the starting sign :: For an odd sign, start from the same sign. For an even sign, start from the opposite sign. || Count forward :: Count as many signs as the number of the part, and count the starting sign as 1. || Write it down :: This is the sign of the planet in D7.
+
+### Two worked examples from Pooja's chart
+**Venus is at 9° 27′ in Cancer.** This lies between 8° 34′ and 12° 51′, so it is part 3. Cancer is an even sign, so the count starts from Capricorn, the opposite sign. Capricorn is 1, Aquarius is 2 and Pisces is 3. **Venus is in Pisces in D7.**
+
+**Mars is at 24° 48′ in Aries.** This is part 6. Aries is an odd sign, so the count starts from Aries. Aries, Taurus, Gemini, Cancer, Leo and Virgo make six. **Mars is in Virgo in D7.**
+
+## Check yourself with the full table
+| Sign{20} | Part 1{20} | Part 2{20} | Part 3{20} | Part 4{20} |
+| Aries | Aries | Taurus | Gemini | Cancer |
+| Taurus | Scorpio | Sagittarius | Capricorn | Aquarius |
+| Gemini | Gemini | Cancer | Leo | Virgo |
+| Cancer | Capricorn | Aquarius | Pisces | Aries |
+| Leo | Leo | Virgo | Libra | Scorpio |
+| Virgo | Pisces | Aries | Taurus | Gemini |
+| Libra | Libra | Scorpio | Sagittarius | Capricorn |
+| Scorpio | Taurus | Gemini | Cancer | Leo |
+| Sagittarius | Sagittarius | Capricorn | Aquarius | Pisces |
+| Capricorn | Cancer | Leo | Virgo | Libra |
+| Aquarius | Aquarius | Pisces | Aries | Taurus |
+| Pisces | Virgo | Libra | Scorpio | Sagittarius |
+
+| Sign{25} | Part 5{25} | Part 6{25} | Part 7{25} |
+| Aries | Leo | Virgo | Libra |
+| Taurus | Pisces | Aries | Taurus |
+| Gemini | Libra | Scorpio | Sagittarius |
+| Cancer | Taurus | Gemini | Cancer |
+| Leo | Sagittarius | Capricorn | Aquarius |
+| Virgo | Cancer | Leo | Virgo |
+| Libra | Aquarius | Pisces | Aries |
+| Scorpio | Virgo | Libra | Scorpio |
+| Sagittarius | Aries | Taurus | Gemini |
+| Capricorn | Scorpio | Sagittarius | Capricorn |
+| Aquarius | Gemini | Cancer | Leo |
+| Pisces | Capricorn | Aquarius | Pisces |
+
+^ Calculated from the rule above. Find the row of the sign in the birth chart and the column of the part
+
+====
+## Pooja's whole D7
+Do the four steps for the rising sign and for all nine planets. The rising sign must have its degrees too.
+
+%data d7_pooja
+
+%grid 2 s=215 chart=pooja hl=5g :: **The birth chart:** Gemini is rising. || s=215 chart=pooja zoom=D7 hl=5g :: **D7:** Sagittarius is rising.
+
+The sign of the rising degree becomes house 1 of D7. After this you count the houses in the usual way.
+
+===
+## Is the birth time good enough?
+The rising degree moves through one part in about 17 minutes. So a birth time that is wrong by a quarter of an hour can change the whole D7. The planets hardly move in this time, except the Moon.
+
+%list time-check
+!if The rising degree is in the middle of a part :: The rising sign of D7 is safe, and you can use its houses. ^ Modern practice =+3
+!if The rising degree is less than one degree from the edge of a part :: The rising sign of D7 may change with an error of four minutes, so you check the time first. ~x the time comes from a hospital record with minutes ^ Modern practice =-3
+!if The birth time is rounded, for example "about 8 o'clock" :: The houses of D7 are not reliable, and you read only the signs of the planets in it. ^ Modern practice =-2
+!if The birth time is not known at all :: You use neither the houses of the birth chart nor those of D7. You read from the Moon and from Jupiter. ^ Modern practice =-4
+### Special combinations
+%list time-check-combinations
+!combo The time is rounded, and the rising degree is near an edge :: You make both charts, for the sign before and the sign after. You speak only about the lines that both charts share. ^ Modern practice =-4
+!combo The time is exact, and two known events of the parents' life fit the chart :: You can use the houses of D7 with confidence. ^ Modern practice =+4
+
+### How to weigh them: Diya
+%kundli s=215 chart=diya zoom=D7 hl=5g || **Diya** has 0° 42′ of Pisces rising. // This is part 1, and it is less than one degree from the edge of the sign. // Her mother has the hospital card with the exact minute.
+%reading list=time-check rows=2 off=2
+
+The hospital card removes the doubt. Without the card, you would first ask for a better time.
+
+## Practice
+?? A planet is at 18° 20′ in Leo. What is its sign in D7? :: It is in part 5. Leo is an odd sign, so you count from Leo: Leo, Virgo, Libra, Scorpio, Sagittarius. It is in Sagittarius.
+?? A planet is at 18° 20′ in Virgo. What is its sign in D7? :: It is in part 5. Virgo is an even sign, so you count from Pisces: Pisces, Aries, Taurus, Gemini, Cancer. It is in Cancer.
+?? Rahul's Mercury is at 14° in Virgo. What is its sign in D7, and what is special about it? :: It is in part 4. The count from Pisces gives Gemini. Mercury owns Gemini, so it is in its own sign.
+?? A client says, "I was born in the evening, around seven." Do you read the houses of D7? :: No. You explain that the houses of this chart need an exact time. You read the planets in the signs and use the birth chart.
+
+===
+## This chapter in short
+!together The time is exact, and known events fit. :: You can use the houses of D7. ^ Modern practice
+!together The time is rounded, and the rising degree is near an edge. :: You make both charts and use only the lines that they share. ^ Modern practice
+!together The time is unknown. :: You read the planets in the signs, and you stay with the birth chart. ^ Modern practice
+!mistake You start an even sign from itself. :: An even sign starts from the opposite sign.
+!mistake You begin to count after the starting sign. :: The starting sign is number 1.
+!mistake You use the houses of D7 with a time like "around seven". :: Ask for the hospital card first.
+!point Each part has 4 degrees and about 17 minutes.
+!point The rising degree stays in one part for about 17 minutes of time.
+!point The four steps are part, starting sign, count and write.

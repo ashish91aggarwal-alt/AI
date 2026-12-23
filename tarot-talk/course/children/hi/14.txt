@@ -1,0 +1,76 @@
+@ch 14 | Patience maangne wale combinations | Yeh lines slow ya alag raste ke baare mein hain, band raste ke baare mein kabhi nahi.
+@can delay ki lines dhoondh sakenge; delay aur pressure ka farq bata sakenge; har line ka repair bata sakenge
+
+>> Delay ki line tabhi kaam ki hai jab aap uska repair bhi jaante hon. Dono saath seekhiye.
+
+## Single lines
+%list patience
+!if {Saturn+L5} :: Lord dheere chalta hai, isliye client achha plan karta hai aur late shuru karta hai. ~~ {Jupiter>L5} ^ Sarvartha Chintamani 5.30 =-2
+!if {Saturn>L5} :: Duty khushi se pehle aati hai, aur bachche doosre kaamon ke baad aate hain. ~~ {Jupiter>L5} ^ Modern practice =-1
+!if {L5+Rahu or L5+Ketu} :: Normal rasta poora fit nahi hota, isliye client naya rasta dhoondhta hai. ~~ {benefic>L5} ^ Jataka Parijata 13.14 =-2
+!if {L5=enemy} :: Lord aise house mein hai jo friendly nahi hai, isliye relatives bahut raay dete hain. ~~ {benefic>L5} ^ Brihat Parashara Hora Shastra 16.8 =-1
+!if {Jupiter@6,8,12} :: Trust ka test hota hai, aur achhi advice dhoondhni padti hai. ~x {Jupiter=own or Jupiter=exalted} ^ Modern practice =-1
+!if {Jupiter=debilitated} :: Client teachers aur luck se kam ummeed rakhta hai, aur chhoti success help karti hai. ~~ {Jupiter@angle} ^ Phaladeepika 15.6 =-1
+!if {L1@6,8,12} :: Client kaam ya chinta se thaka hua hai, isliye aaraam plan ka hissa hai. ~x {L1=own} ^ Jataka Tattva G.154 =-1
+!if {malefic+L5} :: Lord ki company mushkil hai, isliye pehle bahar ka pressure kam hona chahiye. ~~ {benefic>L5} ^ Phaladeepika 15.3 =-2
+
+===
+## Special combinations
+%list patience-combinations
+!combo {L5=debilitated & L9@1 & Mercury@5 & Ketu@5} :: Bachche badi mehnat ke baad aate hain. ~~ {Jupiter>5} ^ Brihat Parashara Hora Shastra 16.7 =-5
+!combo {L1@6,8,12 & L5@6,8,12 & L9@6,8,12} :: Achhi luck ke teeno lords mushkil houses mein hain, aur bachche lambe delay ke baad aate hain. ~~ {benefic+L5} ^ Jataka Tattva G.154 =-5
+!combo {Saturn@1 & Jupiter@8 & Mars@12 & L5=weak} :: Bachche ki khushi life mein late aati hai. ^ Jataka Parijata 13.45 =-4
+!combo {malefic@4 & Moon@5,6} :: Bachche thirty ki age ke baad aate hain. ~n Aaj sheher mein yeh kaafi normal hai. ^ Jataka Tattva G.174 =-3
+!combo {rising=Aries,Leo,Aquarius & malefic@1 & Sun=weak & Mars@Gemini,Virgo,Sagittarius,Pisces} :: Bachche thirty ki age ke baad aate hain. ^ Jataka Tattva G.175 =-3
+!combo {L5@6,8,12 & Saturn>5} :: Do alag planets "dheere" kehte hain, isliye client ko hafton ka nahi, saalon ka plan chahiye. ~~ {Jupiter>5 or Jupiter>L5} ^ Modern practice =-4
+!combo {L5=combust & malefic+L5} :: Lord chhupa hua hai aur uski company hard hai. Client apni chinta chhupa kar rakhta hai, aur us par baat karna pehli help hai. ~~ {benefic>L5} ^ Phaladeepika 15.3 =-4
+!combo {Jupiter=weak & L5=weak} :: Lord aur natural ruler dono thake hue hain, isliye teachers, doctors aur friends ko bojh ka ek hissa uthana chahiye. ~~ {L9=strong} ^ Phaladeepika 15.6 =-4
+
+!caution Inmein se kai verses original books mein zyada hard hain. Kuch mein loss ki baat hai. Client ko woh hard words na sunaayein, aur unka ishaara bhi na karein.
+
+====
+## Har line ka ek repair hai
+| Delay ki line | Chart mein use kya theek karta hai | Life mein kya help karta hai |
+| Lord weak hai. | Guru ya Shukra use dekhte hain, ya woh D7 mein strong hai. | Doctor, likha hua plan aur ek trusted friend help karte hain. |
+| Lord house 6 mein hai. | Woh apne sign mein hai, ya benefic use dekhta hai. | Neend, khaane aur appointments ka fix routine help karta hai. |
+| Lord house 8 mein hai. | Guru use dekhte hain. | Dar par khul kar baat karna help karta hai, shayad counsellor ke saath. |
+| Lord house 12 mein hai. | Woh wahan strong hai. | Achha insurance aur treatment ka budget help karte hain. |
+| Shani house ko touch karta hai. | Guru ya Shukra bhi use dekhte hain. | Chhote steps wala saalon ka plan help karta hai. |
+| Rahu ya Ketu wahan baitha hai. | House 5 Aries, Taurus ya Cancer hai. | Modern rasta aur sahi information help karte hain. |
+| Guru weak hain. | House 9 ya uska lord strong hai. | Bade insaan, teacher ya support group se help milti hai. |
+
+^ Pehla column upar ki lists se aata hai. Aakhri column modern practice hai
+
+## Delay, pressure ya alag rasta?
+%cards 3 || {y}Delay :: Shani, retrograde lord aur house 8 ka lord "baad mein" kehte hain. || {r}Pressure :: Mangal, Surya aur house 6 mein lord "kam jaldbaazi aur kam jhagda" kehte hain. || {b}Alag rasta :: Rahu, Ketu aur house 12 mein lord "treatment ya adoption bhi dekhiye" kehte hain.
+
+===
+### Points kaise jodein: Rahul
+%kundli s=235 chart=rahul hl=5g,8r || **Rahul** ka house 5 Gemini hai, aur wahan Ketu baitha hai. // Uska lord Budh house 8 mein Surya aur Mangal ke saath hai.
+%reading chart=rahul list=patience,patience-combinations
+
+Birth chart mein pressure saaf dikhta hai. Ab repairs ki table use kijiye. D7 mein Budh apne sign mein hai, isliye pehli line ka repair mil gaya. Guru house 7 mein strong hain, isliye wife aur achhe advisers bojh ka ek hissa uthate hain.
+
+!example "Rahul, aap yeh akele solve karna chahte hain, aur kisi ko nahi batate ki yeh kitna bhaari hai. Aapka chart aapko do helpers deta hai: aapki wife aur ek achha adviser. Dono ki help lijiye."
+
+## Practice
+?? Shani house 5 ko dekhta hai, aur Shukra bhi use dekhta hai. Aap kya kahenge? :: Speed slow hai, aur raste mein pyaar hai. Shukra ki nazar is line ko weak kar deti hai.
+?? House 5 ka lord house 12 mein apne sign mein hai. Kya yeh delay ki line hai? :: Nahi. Line cancel ho jaati hai, kyunki planet apne sign mein hai. Phir bhi yeh hospital, travel ya adoption ko raste ki tarah dikha sakta hai.
+?? Alag raste ki baat kaun se planets karte hain? :: Rahu, Ketu aur house 12 mein baitha lord.
+?? Client ka chart "thirty ke baad" kehta hai, aur woh 27 saal ki hai. Aap kya kahenge? :: "Aapke chart ko thodi late shuruaat suit karti hai. Agar aap pehle bachcha chahti hain, to apne doctor ke saath plan kijiye. Chart ismein rukaavat nahi hai."
+
+===
+## Yeh chapter short mein
+!together Delay ki lines kam hain, aur har ek ka repair hai. :: Rasta aam raste se thoda hi slow hai. ^ Modern practice
+!together Delay ki lines bahut hain, aur koi repair nahi hai. :: Saalon ke plan, help aur doosre raston ki baat kijiye. ^ Modern practice
+!together Delay aur repair ka weight lagbhag barabar hai. :: Rasta slow hai, aur help se aasaan hota hai. ^ Modern practice
+!together Delay ki line hai, aur uska repair bhi hai. :: Line weak ho jaati hai ya cancel ho jaati hai. ^ Modern practice
+!together Shani aur lord ki mushkil jagah saath aate hain. :: Do planets slow speed dikhate hain, isliye client ko saalon ka plan chahiye. ^ Modern practice
+!together Lord weak hai, aur Guru weak hain. :: Teachers, doctors aur friends ko bojh ka ek hissa uthana chahiye. ^ Modern practice
+!together Rahu ya Ketu hai, aur lord house 12 mein hai. :: Treatment ya adoption par khul kar baat karni chahiye. ^ Modern practice
+!mistake Aap delay batate hain aur repair bhool jaate hain. :: Dono saath seekhiye aur saath bataiye.
+!mistake Aap loss wali hard verse ka ishaara dete hain. :: Use poori tarah chhod dijiye.
+!mistake Aap 27 saal ki client se kehte hain ki tees tak rukna hoga. :: Kahiye ki chart baad ki shuruaat ko suit karta hai, aur kuch mana nahi karta.
+!point Shani "baad mein" dikhata hai, Mangal "kam jaldbaazi", aur Rahu "doosra rasta bhi dekhiye".
+!point Delay ka matlab band rasta nahi hai.
+!point Lord apne sign mein ho, to mushkil house ki line cancel ho jaati hai.

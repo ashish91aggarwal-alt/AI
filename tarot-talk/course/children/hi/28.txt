@@ -1,0 +1,96 @@
+@ch 28 | Padhai aur school | Chart dikhata hai ki bachcha kaise seekhta hai, aur parents ise roz use kar sakte hain.
+@can bachche ke seekhne ka tareeka dhoondh sakenge; focus, memory aur exams padh sakenge; chart ke hisaab se padhai ki teen habits de sakenge
+
+>> Parents marks ke baare mein poochhte hain, aur bachchon ko seekhne ka tareeka chahiye. Pehle tareeka padhiye. Marks baad mein aate hain.
+
+## Padhai ke houses aur planets
+%cards 2 || {b}House 4 :: Yeh school, ghar ki study table aur shaanti dikhata hai. || {g}House 5 :: Yeh samajh, judgement aur soch wale exams dikhata hai. || {y}House 2 :: Yeh memory, bolna aur padhai ke pehle saal dikhata hai. || {g}House 9 :: Yeh higher studies, teachers aur luck dikhata hai. || {n}Budh :: Yeh language, numbers aur jaldi seekhna dikhata hai. || {n}Guru :: Yeh gehri samajh aur achhe teachers dikhata hai.
+
+===
+## Seekhne ki conditions
+%list study
+!if {benefic@5 or benefic>5} :: Bachcha jaldi samajhta hai. ^ Jataka Tattva G.1 =+2
+!if {L5=strong} :: Judgement achha hai, aur bachcha khud soch sakta hai. ^ Jataka Tattva G.2 =+3
+!if {L5=weak} :: Bachcha achha samajhta hai aur apne answer par doubt karta hai, isliye practice tests help karte hain. ~~ {Jupiter>L5} ^ Jataka Tattva G.2 =-3
+!if {L5@10,11} :: Padhai achha naam laati hai, aur bachche ko apni knowledge dikhana pasand hai. ^ Jataka Tattva G.54 =+3
+!if {Mercury@5} :: Language aur numbers aasaan hain. ^ Jataka Tattva G.5 =+2
+!if {Mercury=strong} :: Bachcha padh kar, likh kar aur baat karke jaldi seekhta hai. ^ Jataka Tattva G.5 =+1
+!if {Mercury=weak} :: Padhne aur copy karne mein zyada time lagta hai, isliye roz das minute bachche ke saath zor se padhiye. ~~ {Jupiter>Mercury} ^ Jataka Tattva G.5 =-1
+!if {Jupiter@angle or Jupiter@trine} :: Bachcha words ke peeche ka matlab samajhta hai. ^ Jataka Tattva G.3 =+2
+!if {Jupiter@2} :: Bachcha kahaniyan, songs aur lambe texts yaad rakhta hai. ^ Bhavartha Ratnakara 2.E7 =+2
+!if {L4=strong} :: Bachcha ghar par ek fix jagah par achha padhta hai. ^ Modern practice =+1
+!if {L4=weak} :: Ghar ka shor aur badlaav padhai ko disturb karte hain. ~~ {benefic>4} ^ Modern practice =-1
+!if {Saturn>4 or Saturn@4} :: Bachcha slow aur thorough hai, aur kam bhoolta hai. ^ Modern practice =~1
+!if {Mars@5 or Mars>5} :: Bachcha kar ke seekhta hai, aur der tak baithna mushkil hai. ^ Modern practice =~1
+!if {Rahu@5 or Rahu@4} :: Interest ek topic se doosre par bhaagta hai, aur screens aasaani se jeet jaati hain. ~~ {Jupiter>5 or Jupiter>4} ^ Modern practice =-2
+!if {Moon=weak} :: Exam se pehle chinta memory ko rok deti hai. ~~ {benefic>Moon} ^ Phaladeepika 19.7 =-1
+### Special combinations
+%list study-combinations
+!combo {L2@angle & Jupiter@angle or L2@trine & Jupiter@trine} House 2 ka lord aur Guru dono angle houses mein hain, ya dono trine houses mein hain :: Bachcha kai subjects seekh sakta hai, aur isse use respect milti hai. ^ Bhavartha Ratnakara 2.E8 =+5
+!combo {L5@1,4,5,7,9,10 & L5=strong} House 5 ka lord strong hai, aur angle house ya trine house mein hai :: Bachcha padhai mein achha hai aur door tak jaata hai. ^ Jataka Tattva G.52 =+5
+!combo {Jupiter@5 & L5@Cancer,Taurus,Gemini,Virgo,Libra,Sagittarius,Pisces} Guru house 5 mein hain, aur uska lord benefic ke sign mein hai :: Samajh gehri hai, aur achhe teachers bachche par dhyan dete hain. ^ Jataka Tattva G.4 =+4
+!combo {L5+benefic & L5@angle} :: Bachcha pehle din hi samajh jaata hai. ^ Jataka Tattva G.6 =+4
+!combo {Moon@Jupiter5,9 & Mercury@Mars5,9} Chandra Guru se trine house mein hai, aur Budh Mangal se trine house mein :: Bachcha ek saath kai cheezon mein achha hai. ^ Jataka Tattva G.58 =+4
+!combo {Mercury=weak & Moon=weak} :: Padhna slow hai, aur chinta zyada. School se support ke baare mein jaldi poochhiye, aur kharab marks ka intezaar na karein. ~~ {Jupiter>Moon or Jupiter>Mercury} ^ Phaladeepika 15.6 =-4
+
+!caution Slow reading, letters ka mix hona, ya mahinon tak focus na hona, iska koi aisa reason ho sakta hai jismein specialist help kar sakta hai. Kabhi na kahein ki iski wajah planet hai. Family ko school counsellor ya bachchon ke doctor ke paas bhejiye.
+
+====
+## Example: exams se pehle Ishaan
+%kundli s=235 chart=ishaan hl=4b,5g || **Ishaan** 14 saal ka hai, aur do saal mein uske important exams hain. // House 5 ka lord Surya house 1 mein exalted hai. // Mangal house 5 mein hai, aur Guru use dekhte hain.
+
+### Points kaise jodein: Ishaan
+%reading chart=ishaan list=study,study-combinations
+
+Support bahut bada hai. Sirf Mangal ka dhyan rakhna hai: woh kar ke seekhta hai, aur der tak baithna mushkil hai.
+
+| Chart kya dikhata hai | Hafte ke liye ek habit |
+| Surya strong hai, aur woh lead karna chahta hai. | Har Saturday woh apni behen ko ek topic samjhata hai. |
+| Mangal house 5 mein hai. | Woh 25 minute padhta hai aur phir paanch minute chalta phirta hai. |
+| Shani house 4 ko dekhta hai. | Woh roz same table aur same time rakhta hai. |
+
+===
+### Points kaise jodein: Diya
+%reading chart=diya list=study,study-combinations
+
+Pressure zyada hai, aur iska matlab yeh nahi ki Diya kam intelligent hai. Angle house ka Guru asli samajh deta hai. Chinta, shor aur slow start use chhupa dete hain. Isliye family zyada ghanton par nahi, shaanti par kaam karti hai.
+
+!example "Diya utna samajhti hai jitna uske marks nahi dikhate. Chinta exam se pehle wali shaam ko aati hai. Revision do din pehle khatam karwa dijiye, aur aakhri shaam kahani aur jaldi sone ke liye rakhiye."
+
+## Exams ka time
+%list exam-time
+!if {dasha=Mercury} :: Practice aur language results laate hain. ~~ {Mercury=weak} ^ Phaladeepika 21.33 =+2
+!if {dasha=Jupiter} :: Teachers help karte hain, aur samajh badhti hai. ~~ {Jupiter=weak} ^ Phaladeepika 19.11 =+2
+!if {dasha=Venus} :: Comfort aur friends bulaate hain, isliye padhai ko achhi jagah aur fix time chahiye. ^ Jataka Parijata 18.158 =~1
+!if {dasha=Rahu} :: Interest bhaagta hai, isliye phone doosre kamre mein rehta hai. ^ Phaladeepika 19.14 =-2
+!if {dasha=Saturn} :: Success kai chhote steps se aati hai. ^ Phaladeepika 19.13 =~2
+!if {dasha=L5} :: Mind fresh hai, aur naye subject ke liye yeh achha time hai. ^ How to Judge a Horoscope 1, page 223 =+3
+### Special combinations
+%list exam-combinations
+!combo {dasha=Venus & dasha=Rahu} :: Fun aur screens is time sabse strong hain, isliye family shaam ke liye ek clear rule banati hai. ^ Modern practice =-4
+!combo {dasha=Venus & dasha=Jupiter} :: Khushi aur guidance milte hain, isliye ek achha teacher poora saal badal sakta hai. ^ Phaladeepika 21.43 =+4
+
+Ishaan ke liye 9 January 2027 tak Shukra mein Rahu chal raha hai. Phir Shukra mein Guru shuru hota hai aur September 2029 tak chalta hai, aur uske exams isi behtar time mein aate hain.
+
+===
+## Practice
+%kundli s=225 chart=kiaan hl=4b,5g || **Kiaan** ka Lagna Virgo hai. // Budh house 10 mein apne sign mein hai. // House 4 ke lord Guru house 7 mein apne sign mein hain.
+?? Kiaan kaise seekhega? :: Woh padh kar, likh kar aur baat karke jaldi seekhta hai, kyunki Budh strong hai.
+?? House 4 ka lord kya batata hai? :: Guru strong hain, isliye woh ghar par ek fix jagah par achha padhta hai.
+?? Bachche ke house 4 mein Rahu hai aur Guru use dekhte hain. Screens ke baare mein aap kya kahenge? :: Interest bhaagta hai, aur screens aasaani se jeet jaati hain. Guru ki nazar help karti hai, isliye kisi respected adult ka clear rule kaam karta hai.
+?? Mother kehti hain, "Meri beti letters mix kar deti hai. Kya yeh uska Budh hai?" Aap kya kahenge? :: "School counsellor ya bachchon ke doctor se poochhiye. Iske liye achhe methods hain, aur jaldi help milne se yeh aasaan ho jaata hai."
+
+===
+## Yeh chapter short mein
+!together Padhai ka support bahut bada hai. :: Bachcha achhe se seekh sakta hai, isliye seekhne ki khushi bachaiye. ^ Modern practice
+!together Padhai ka pressure bahut bada hai. :: Bachche ko shaanti aur school ki help chahiye, aur uski samajh kam nahi hai. ^ Modern practice
+!together Padhai ka support aur pressure paas paas hain. :: Samajh achhi hai, aur ek habit ki kami hai. ^ Modern practice
+!together House 5 ka lord angle ya trine mein strong hai. :: Bachcha padhai mein door tak jaata hai. ^ Modern practice
+!together Guru angle mein hain, aur Budh aur Chandra weak hain. :: Samajh asli hai, aur chinta use chhupa deti hai. ^ Modern practice
+!together Mangal house 5 ko touch karta hai, aur support bahut hai. :: Bachcha kar ke seekhta hai, isliye padhai chhote blocks mein hoti hai. ^ Modern practice
+!mistake Aap slow reading ka reason Budh ko batate hain. :: Family ko school counsellor ya bachchon ke doctor ke paas bhejiye.
+!mistake Aap marks ka promise dete hain. :: Seekhne ka tareeka aur ek habit bataiye.
+!mistake Kam marks par aap padhai ke hours badha dete hain. :: Pehle shaanti, neend aur fix jagah par kaam kijiye.
+!point House 4 school hai, house 5 samajh hai, house 2 memory hai, aur house 9 higher study hai.
+!point Pehle seekhne ka tareeka padhiye, marks baad mein aate hain.
+!point Har line ko hafte ki ek habit mein badliye.

@@ -1,0 +1,109 @@
+@level 2 | Seventh part chart | Bachchon ka special chart haath se banaiye aur use har bachche ke liye padhiye. | Pencil se D7 banana; Uska Lagna, house 5 aur dono ke lords padhna; Pehle, doosre aur teesre bachche ko ginna; Dono partners ko saath mein dekhna
+@ch 8 | Haath se saatve hisse ka chart banaiye | Har sign saat chhote hisson mein baanta jaata hai, aur har hissa ek sign ka hota hai.
+@can kisi bhi planet ka hissa dhoondh sakenge; saatve hisse ke chart mein uska sign dhoondh sakenge; chart bana sakenge; check kar sakenge ki birth time safe hai ya nahi
+
+>> Aap basic course se nauve hisse ka chart jaante hain. Bachchon ka chart bhi waise hi banta hai, bas sign ke saat hisse hote hain.
+
+[[Saptamsha|woh chart jo har sign ko saat barabar hisson mein kaatne par banta hai, aur bachchon aur grandchildren ke liye use hota hai]] zyada tar apps mein **D7** likha hota hai. Yahan se aage is book mein iska short naam D7 hi use hoga.
+
+## Saat hisse
+Ek sign mein 30 degrees hote hain. Har hissa 4 degrees, 17 minutes aur lagbhag 9 seconds ka hota hai.
+
+| Hissa | Kahan se | Kahan tak |
+| 1 | 0° 00′ | 4° 17′ |
+| 2 | 4° 17′ | 8° 34′ |
+| 3 | 8° 34′ | 12° 51′ |
+| 4 | 12° 51′ | 17° 09′ |
+| 5 | 17° 09′ | 21° 26′ |
+| 6 | 21° 26′ | 25° 43′ |
+| 7 | 25° 43′ | 30° 00′ |
+
+!rule Phaladeepika 3.6 aur Saravali 3.16 :: Odd sign mein ginti usi sign se shuru hoti hai. Even sign mein ginti seventh sign se shuru hoti hai. ~n Odd signs Aries, Gemini, Leo, Libra, Sagittarius aur Aquarius hain. Baaki chhe signs even hain.
+
+===
+## Har planet ke liye chaar steps
+%steps Hissa dhoondhiye :: Sign ke andar ke degrees lijiye aur table mein line dhoondhiye. || Starting sign dhoondhiye :: Odd sign ke liye usi sign se shuru kijiye. Even sign ke liye saamne wale sign se shuru kijiye. || Aage giniye :: Hisse ka jo number hai, utne signs giniye, aur starting sign ko 1 giniye. || Likh lijiye :: Yahi D7 mein planet ka sign hai.
+
+### Pooja ke chart se do poore examples
+**Shukra Cancer mein 9° 27′ par hai.** Yeh 8° 34′ aur 12° 51′ ke beech hai, isliye yeh hissa 3 hai. Cancer even sign hai, isliye ginti saamne wale sign Capricorn se shuru hoti hai. Capricorn 1 hai, Aquarius 2 aur Pisces 3. **D7 mein Shukra Pisces mein hai.**
+
+**Mangal Aries mein 24° 48′ par hai.** Yeh hissa 6 hai. Aries odd sign hai, isliye ginti Aries se shuru hoti hai. Aries, Taurus, Gemini, Cancer, Leo aur Virgo milkar chhe hote hain. **D7 mein Mangal Virgo mein hai.**
+
+## Poori table se khud ko check kijiye
+| Sign{20} | Hissa 1{20} | Hissa 2{20} | Hissa 3{20} | Hissa 4{20} |
+| Aries | Aries | Taurus | Gemini | Cancer |
+| Taurus | Scorpio | Sagittarius | Capricorn | Aquarius |
+| Gemini | Gemini | Cancer | Leo | Virgo |
+| Cancer | Capricorn | Aquarius | Pisces | Aries |
+| Leo | Leo | Virgo | Libra | Scorpio |
+| Virgo | Pisces | Aries | Taurus | Gemini |
+| Libra | Libra | Scorpio | Sagittarius | Capricorn |
+| Scorpio | Taurus | Gemini | Cancer | Leo |
+| Sagittarius | Sagittarius | Capricorn | Aquarius | Pisces |
+| Capricorn | Cancer | Leo | Virgo | Libra |
+| Aquarius | Aquarius | Pisces | Aries | Taurus |
+| Pisces | Virgo | Libra | Scorpio | Sagittarius |
+
+| Sign{25} | Hissa 5{25} | Hissa 6{25} | Hissa 7{25} |
+| Aries | Leo | Virgo | Libra |
+| Taurus | Pisces | Aries | Taurus |
+| Gemini | Libra | Scorpio | Sagittarius |
+| Cancer | Taurus | Gemini | Cancer |
+| Leo | Sagittarius | Capricorn | Aquarius |
+| Virgo | Cancer | Leo | Virgo |
+| Libra | Aquarius | Pisces | Aries |
+| Scorpio | Virgo | Libra | Scorpio |
+| Sagittarius | Aries | Taurus | Gemini |
+| Capricorn | Scorpio | Sagittarius | Capricorn |
+| Aquarius | Gemini | Cancer | Leo |
+| Pisces | Capricorn | Aquarius | Pisces |
+
+^ Upar ke rule se calculate ki gayi. Birth chart ke sign ki row aur hisse ka column dhoondhiye
+
+====
+## Pooja ka poora D7
+Lagna aur nau planets, sabke liye yeh chaar steps kijiye. Lagna ke degrees bhi chahiye hote hain.
+
+%data d7_pooja
+
+%grid 2 s=215 chart=pooja hl=5g :: **Birth chart:** Lagna Gemini hai. || s=215 chart=pooja zoom=D7 hl=5g :: **D7:** Lagna Sagittarius hai.
+
+Lagna ke degree se jo sign nikalta hai, woh D7 ka house 1 banta hai. Uske baad houses normal tareeke se ginte hain.
+
+===
+## Kya birth time kaafi exact hai?
+Lagna ka degree ek hisse ko lagbhag 17 minutes mein paar karta hai. Isliye birth time mein pandrah minute ki galti poora D7 badal sakti hai. Itne time mein planets lagbhag nahi hilte, bas Chandra thoda hilta hai.
+
+%list time-check
+!if Lagna ka degree kisi hisse ke beech mein hai :: D7 ka Lagna safe hai, aur aap uske houses use kar sakte hain. ^ Modern practice =+3
+!if Lagna ka degree kisi hisse ke edge se ek degree se kam door hai :: Chaar minute ki galti se bhi D7 ka Lagna badal sakta hai, isliye pehle time check kijiye. ~x time hospital record se minutes ke saath mila ho ^ Modern practice =-3
+!if Birth time round figure mein hai, jaise "lagbhag 8 baje" :: D7 ke houses par trust nahi kar sakte, aur aap usmein sirf planets ke signs padhte hain. ^ Modern practice =-2
+!if Birth time bilkul pata nahi hai :: Aap na birth chart ke houses use karte hain, na D7 ke. Aap Chandra se aur Guru se padhte hain. ^ Modern practice =-4
+### Special combinations
+%list time-check-combinations
+!combo Time round figure mein hai, aur Lagna ka degree edge ke paas hai :: Aap dono charts banate hain, ek pehle wale sign ke liye aur ek baad wale ke liye. Aap wahi lines bolte hain jo dono charts mein same hain. ^ Modern practice =-4
+!combo Time exact hai, aur parents ki life ke do known events chart se match karte hain :: Aap D7 ke houses confidence se use kar sakte hain. ^ Modern practice =+4
+
+### Points kaise jodein: Diya
+%kundli s=215 chart=diya zoom=D7 hl=5g || **Diya** ka Lagna Pisces mein 0° 42′ par hai. // Yeh hissa 1 hai, aur sign ke edge se ek degree se kam door hai. // Uski mother ke paas hospital card hai jismein exact minute likha hai.
+%reading list=time-check rows=2 off=2
+
+Hospital card doubt hata deta hai. Card na hota to aap pehle behtar time poochhte.
+
+## Practice
+?? Ek planet Leo mein 18° 20′ par hai. D7 mein uska sign kya hai? :: Woh hisse 5 mein hai. Leo odd sign hai, isliye Leo se ginte hain: Leo, Virgo, Libra, Scorpio, Sagittarius. Woh Sagittarius mein hai.
+?? Ek planet Virgo mein 18° 20′ par hai. D7 mein uska sign kya hai? :: Woh hisse 5 mein hai. Virgo even sign hai, isliye Pisces se ginte hain: Pisces, Aries, Taurus, Gemini, Cancer. Woh Cancer mein hai.
+?? Rahul ka Budh Virgo mein 14° par hai. D7 mein uska sign kya hai, aur usmein khaas kya hai? :: Woh hisse 4 mein hai. Pisces se ginti Gemini deti hai. Budh Gemini ka lord hai, isliye woh apne sign mein hai.
+?? Client kehti hai, "Main shaam ko lagbhag saat baje paida hui thi." Kya aap D7 ke houses padhenge? :: Nahi. Aap samjhate hain ki is chart ke houses ke liye exact time chahiye. Aap planets ko signs mein padhte hain aur birth chart use karte hain.
+
+===
+## Yeh chapter short mein
+!together Time exact hai, aur life ki pata events match karti hain. :: Aap D7 ke houses use kar sakte hain. ^ Modern practice
+!together Time round kiya hua hai, aur Lagna ka degree edge ke paas hai. :: Aap dono charts banate hain, aur dono ki common lines hi use karte hain. ^ Modern practice
+!together Time pata nahi hai. :: Aap planets ko signs mein padhte hain, aur birth chart ke saath rehte hain. ^ Modern practice
+!mistake Aap even sign ki ginti usi sign se shuru karte hain. :: Even sign ki ginti saamne wale sign se shuru hoti hai.
+!mistake Aap starting sign ke baad se ginna shuru karte hain. :: Starting sign number 1 hai.
+!mistake "Lagbhag saat baje" jaise time se aap D7 ke houses padhte hain. :: Pehle hospital card maangiye.
+!point Har hisse mein 4 degrees aur lagbhag 17 minutes hote hain.
+!point Lagna ka degree ek hisse mein lagbhag 17 minutes ke time tak rehta hai.
+!point Chaar steps hain: hissa, starting sign, ginti aur likhna.
