@@ -1,0 +1,60 @@
+@level 4 | Floor plans and cases | You mark full plans, compare flats and join the plan with a chart. | read any floor plan; choose three tasks; join chart and plan
+@ch 10 | Eight homes, three flats and two workplaces | Write the quality of each room first. Choose the tasks at the end.
+%sheets
+%sheet medium | 8, 10, 11, 12 | 25 | Home 1: a new flat
+%drill floor plan=1
+%sheet medium | 8, 10, 11, 12 | 25 | Home 2: a family that is afraid
+%drill floor plan=2
+%sheet medium | 8, 10, 11, 12 | 25 | Home 3: which room for sleeping?
+%drill floor plan=3
+%sheet medium | 8, 10, 11, 12 | 25 | Home 4: a south-facing home
+%drill floor plan=4
+%sheet hard | 8, 10, 11, 12, 26 | 30 | Home 5: a small budget
+%drill floor plan=5
+%sheet hard | 4, 8, 12, 26 | 30 | Home 6: a missing corner
+%drill floor plan=6
+%sheet medium | 8, 10, 11, 12 | 25 | Home 7: a teacher at home
+%drill floor plan=7
+%sheet medium | 8, 10, 11, 12 | 25 | Home 8: two friends
+%drill floor plan=8
+%sheet hard | 23 | 40 | Choose one flat from three
+%drill flats plans=9,10,11
+%sheet hard | 24 | 30 | A stationery shop
+The owner says, "People come in, but the shop always feels blocked." Mark each place, and write three changes that cost nothing.
+%plan s=390 grid=3 door=E4 road=E r=0,0,3,3,Owner,w;3,0,3,3,Old/cartons,w;6,0,3,3,Heavy/paper_stock,w;0,3,3,3,Shelves,w;3,3,3,3,Display/table,w;6,3,3,3,Entrance,w;0,6,3,3,Fast/items,w;3,6,3,3,Shelves,w;6,6,3,3,Cash,w
+| Now | My change{58} |
+| Owner in the north-west |  |
+| Old cartons in the north |  |
+| Heavy paper stock in the north-east |  |
+| Fast items in the south-west |  |
+| Cash in the south-east |  |
+@@ | Now | Change |
+@@ | Owner in the north-west | The seat goes to the south-west and faces north or east. |
+@@ | Old cartons in the north | Sell them for recycling, and place the cash box here. |
+@@ | Heavy paper stock in the north-east | Move it to the south-west and the west. |
+@@ | Fast items in the south-west | Move them to the north-west. |
+@@ | Cash in the south-east | Move it to the north, with the door of the box towards the north. |
+@@ **Three tasks for this week:** Clear the cartons. Move the heavy stock out of the north-east. Change the seat of the owner. The other two changes can wait for next month.
+@@ Door E4 is a good square. Tell the owner this first.
+%sheet hard | 24, 25 | 30 | A small office with six teams
+Six teams sit in the wrong places. Move each team with the fewest exchanges.
+%plan s=390 grid=3 door=N4 r=0,0,3,3,Accounts,w;3,0,3,3,Sales,w;6,0,3,3,Pantry,w;0,3,3,3,Files,w;3,3,3,3,Open/space,w;6,3,3,3,Administration,w;0,6,3,3,Creative/work,w;3,6,3,3,Meeting/room,w;6,6,3,3,Chief,w
+| Team | Now | Better place |
+| Accounts | North-west |  |
+| Sales | North |  |
+| Pantry | North-east |  |
+| Creative work | South-west |  |
+| Chief | South-east |  |
+| Administration | East |  |
+How many exchanges do you need?
+%blank 1
+@@ | Team | Better place | How |
+@@ | Accounts | North | It exchanges places with sales. |
+@@ | Sales | North-west | It exchanges places with accounts. |
+@@ | Chief | South-west | It exchanges places with creative work. |
+@@ | Creative work | South-east | It exchanges places with the chief. |
+@@ | Pantry | South-east | A fixed pantry stays where it is, and it is kept dry and clean. |
+@@ | Administration | East | It already sits in its place. |
+@@ Two exchanges solve four of the six points. No wall, pipe or wire is touched.
+====
+%answers

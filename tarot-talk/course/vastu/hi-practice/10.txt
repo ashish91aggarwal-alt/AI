@@ -1,0 +1,60 @@
+@level 4 | Floor plans aur cases | Poore plans mark karte hain, flats compare karte hain aur plan ko chart se jodte hain. | koi bhi floor plan padhna; teen kaam chunna; chart aur plan ko jodna
+@ch 10 | Aath ghar, teen flats aur do workplaces | Pehle har kamre ki quality likhiye. Kaam end mein chuniye.
+%sheets
+%sheet medium | 8, 10, 11, 12 | 25 | Ghar 1: naya flat
+%drill floor plan=1
+%sheet medium | 8, 10, 11, 12 | 25 | Ghar 2: dari hui family
+%drill floor plan=2
+%sheet medium | 8, 10, 11, 12 | 25 | Ghar 3: sone ka kamra kaun sa?
+%drill floor plan=3
+%sheet medium | 8, 10, 11, 12 | 25 | Ghar 4: south-facing ghar
+%drill floor plan=4
+%sheet hard | 8, 10, 11, 12, 26 | 30 | Ghar 5: chhota budget
+%drill floor plan=5
+%sheet hard | 4, 8, 12, 26 | 30 | Ghar 6: missing corner
+%drill floor plan=6
+%sheet medium | 8, 10, 11, 12 | 25 | Ghar 7: ghar par teacher
+%drill floor plan=7
+%sheet medium | 8, 10, 11, 12 | 25 | Ghar 8: do friends
+%drill floor plan=8
+%sheet hard | 23 | 40 | Teen mein se ek flat chuniye
+%drill flats plans=9,10,11
+%sheet hard | 24 | 30 | Stationery shop
+Owner kehte hain, "Log aate hain, lekin shop hamesha bhari hui lagti hai." Har jagah mark kijiye, aur teen changes likhiye jinme kharcha na ho.
+%plan s=390 grid=3 door=E4 road=E r=0,0,3,3,Owner,w;3,0,3,3,Purane/cartons,w;6,0,3,3,Bhaari/paper_stock,w;0,3,3,3,Shelves,w;3,3,3,3,Display/table,w;6,3,3,3,Entrance,w;0,6,3,3,Fast/items,w;3,6,3,3,Shelves,w;6,6,3,3,Cash,w
+| Abhi | Mera change{58} |
+| Owner north-west mein |  |
+| Purane cartons north mein |  |
+| Bhaari paper stock north-east mein |  |
+| Fast items south-west mein |  |
+| Cash south-east mein |  |
+@@ | Abhi | Change |
+@@ | Owner north-west mein | Seat south-west mein le jaaiye, aur face north ya east ki taraf rakhiye. |
+@@ | Purane cartons north mein | Inhe recycling mein dijiye, aur cash box yahan rakhiye. |
+@@ | Bhaari paper stock north-east mein | Ise south-west aur west mein le jaaiye. |
+@@ | Fast items south-west mein | Inhe north-west mein le jaaiye. |
+@@ | Cash south-east mein | Ise north mein rakhiye, aur box north ki taraf khulna chahiye. |
+@@ **Is hafte ke teen kaam:** Cartons hataiye. Bhaari stock ko north-east se nikaliye. Owner ki seat badaliye. Baaki do changes agle mahine ho sakte hain.
+@@ Door E4 achha square hai. Owner ko sabse pehle yahi bataiye.
+%sheet hard | 24, 25 | 30 | Chhota office aur chhah teams
+Chhah teams mein se kai galat jagah baithi hain. Kam se kam badlaav karke har team ko sahi jagah dijiye.
+%plan s=390 grid=3 door=N4 r=0,0,3,3,Accounts,w;3,0,3,3,Sales,w;6,0,3,3,Pantry,w;0,3,3,3,Files,w;3,3,3,3,Khuli/jagah,w;6,3,3,3,Administration,w;0,6,3,3,Creative/work,w;3,6,3,3,Meeting/room,w;6,6,3,3,Chief,w
+| Team | Abhi | Behtar jagah |
+| Accounts | North-west |  |
+| Sales | North |  |
+| Pantry | North-east |  |
+| Creative work | South-west |  |
+| Chief | South-east |  |
+| Administration | East |  |
+Kitni baar jagah aapas mein badalni padegi?
+%blank 1
+@@ | Team | Behtar jagah | Kaise |
+@@ | Accounts | North | Sales ke saath jagah badlegi. |
+@@ | Sales | North-west | Accounts ke saath jagah badlegi. |
+@@ | Chief | South-west | Creative work ke saath jagah badlegi. |
+@@ | Creative work | South-east | Chief ke saath jagah badlegi. |
+@@ | Pantry | South-east | Bani hui pantry wahin rehti hai, aur use sookha aur saaf rakhte hain. |
+@@ | Administration | East | Yeh team pehle se sahi jagah par hai. |
+@@ Do baar jagah badalne se chhah mein se chaar points theek ho jaate hain. Kisi deewar, pipe ya wire ko haath nahi lagta.
+====
+%answers

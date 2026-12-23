@@ -1,0 +1,43 @@
+@ch 3 | Main door | Pehle square dhoondhte hain, uske baad hi door ke baare mein bolte hain.
+%sheets
+%sheet easy | 7 | 10 | Shuru ke corners aur chaar naam
+Likhiye ki ginti kis corner se shuru hoti hai aur kis taraf jaati hai. Phir chauthe square ka naam likhiye.
+| Side | Ginti kahan se | Kis taraf | Square 4 ka naam |
+| East |  |  |  |
+| South |  |  |  |
+| West |  |  |  |
+| North |  |  |  |
+Aap ghar ke centre mein khade hokar kisi bhi deewar ko dekhte hain. Square 1 kis haath ke paas hota hai?
+%blank 1
+@@ | Side | Shuru | Kis taraf | Square 4 |
+@@ | East | North-east | South | Mahendra |
+@@ | South | South-east | West | Grihakshata |
+@@ | West | South-west | North | Pushpadanta |
+@@ | North | North-west | East | Bhallata |
+@@ Har deewar par square 1 aapke left haath ke paas hota hai.
+%sheet easy | 7, 8 | 15 | Picture se door padhiye
+%drill doorpics n=9 seed=3
+%sheet easy | 7, 8 | 15 | Nau aur doors
+%drill doorpics n=9 seed=14
+%sheet medium | 8 | 20 | Feet se square
+%drill door n=10 seed=5
+%sheet medium | 8 | 20 | Das aur doors, feet mein
+%drill door n=10 seed=21
+%sheet hard | 8 | 25 | Builder ne galat corner se naapa
+%drill door n=8 seed=8 wrong=1
+%sheet medium | 8 | 15 | Door ke baare mein kya kahenge?
+Har client ke liye ek sachcha sentence likhiye.
+| Client | Mera sentence{55} |
+| "Mera door S4 mein hai. Meri aunty ise kharab south door kehti hain." |  |
+| "Mera door N5 mein, bilkul beech mein hai. Kya deewar todni padegi?" |  |
+| "Mera door E8 mein hai. Main kaun si doosri entrance use karun?" |  |
+| "Door ka kabza bahut awaaz karta hai. Kya yeh badi problem hai?" |  |
+| "Mere flat ka door west mein hai, lekin building ka gate east mein." |  |
+@@ | Client | Ek achha sentence |
+@@ | S4 | "Teen purani books is square ko accept karti hain, isliye aapka door achhi jagah par hai." |
+@@ | N5 | "Nahi. Is door ko roshan aur saaf rakhiye. Behtar square par side entrance ho, safe ho aur legal ho, to use bhi use kar sakte hain." |
+@@ | E8 | "Dekhte hain ki E3 ya E4 mein koi doosra door ya gate hai ya nahi. Main door phir bhi use mein rahega." |
+@@ | Kabza | "Ek boond oil daal dijiye. Yeh chhoti si repair hai." |
+@@ | Do facing | "Hum flat ko west-facing maanenge, kyunki flat ka door hi aapka main door hai." |
+====
+%answers
