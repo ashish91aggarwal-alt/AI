@@ -1,17 +1,17 @@
-@level 8 | Full consultations | Two charts, one client | Read a birth chart beside a question chart.; Find the main dasha, the internal dasha and the gochar.; Lead a client from the first sentence to the remedy.
+@level 8 | Full consultations | Two charts, one client | Read a birth chart beside a question chart.; Find the mahadasha, the antardasha and the gochar.; Lead a client from the first sentence to the remedy.
 @ch 42 | The birth chart, the dasha and the gochar | You make each part by hand once and then weigh it.
 >> Many clients know their birth time and bring one question. Then you use two charts. The question chart answers the matter. The birth chart, the dasha and the gochar show how much support the topic has in the life of the person.
-@can Make a birth chart and check it by hand.; Work out the main and the internal dasha.; Weigh the birth layer beside the question chart.
+@can Make a birth chart and check it by hand.; Work out the mahadasha and the antardasha.; Weigh the birth layer beside the question chart.
 ## Part 1: Make the birth chart
 The example is Aditya, a young man who chooses his work. You meet him again in Chapter 43. Type his birth details into the app first, and then check the houses with this table.
 %make chart=b_aditya
-## Part 2: Work out the main dasha
+## Part 2: Work out the mahadasha
 %g cbalance aditya
 %g calldasha aditya
-## Part 3: Work out the internal dasha
-Each main dasha has nine internal dashas. The first one belongs to the lord of the main dasha. Multiply the years of both planets and divide by 10, and you get the months.
+## Part 3: Work out the antardasha
+Each mahadasha has nine antardashas. The first one belongs to the lord of the mahadasha. Multiply the years of both planets and divide by 10, and you get the months.
 %g csubs aditya
-On 13 February 2026 Aditya is in the main dasha of Jupiter and in the internal dasha of the Sun.
+On 13 February 2026 Aditya is in the mahadasha of Jupiter and in the antardasha of the Sun.
 ## Part 4: Read the gochar
 [[Gochar|the place of the planets on a day, counted from the birth chart]] needs no new chart. The question chart already shows where the planets are today. Count the slow planets twice: from the birth rising sign for the topic, and from the birth Moon for the feeling of the time.
 %gochar chart=b_aditya date=2026-02-13
@@ -26,7 +26,7 @@ The question chart keeps its answer. The birth layer decides how you say it.
 %g birthsay
 !caution These points are a modern working method and not a verse of an old book. They put your thoughts in order, and they do not fix the future of a person.
 %g extra 42
-?? The main dasha is Saturn and the internal dasha is Mercury. How long is the internal dasha? :: 19 times 17 is 323, and divided by 10 it is about 32 months.
+?? The mahadasha is Saturn and the antardasha is Mercury. How long is the antardasha? :: 19 times 17 is 323, and divided by 10 it is about 32 months.
 ?? The birth Moon is in Taurus, and Jupiter is in Cancer today. Which house is it from the Moon? :: It is house 3, because you count Taurus as one.
 ?? The birth layer has support 9 and pressure 4. What is it called? :: It is supported, because 9 is more than double of 4.
 ?? The question chart gives Low, and the birth layer is supported. What do you say? :: You say that this one offer does not fit, and that the topic itself is good in the person's life.

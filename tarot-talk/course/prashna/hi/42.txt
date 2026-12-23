@@ -1,15 +1,15 @@
-@level 8 | Poore consultations | Do charts, ek client | Question chart ke saath birth chart padhna.; Main dasha, internal dasha aur transit nikaalna.; Client ko pehle sentence se remedy tak le jaana.
+@level 8 | Poore consultations | Do charts, ek client | Question chart ke saath birth chart padhna.; Mahadasha, antardasha aur transit nikaalna.; Client ko pehle sentence se remedy tak le jaana.
 @ch 42 | Birth chart, dasha aur transit | Har part aap ek baar haath se banate hain, phir weigh karte hain.
 >> Kai clients ko apna birth time pata hota hai aur woh ek question laate hain. Tab aap do charts use karte hain. Question chart baat ka answer deta hai. Birth chart, dasha aur transit dikhate hain ki insaan ki life mein us topic ko kitna support hai.
-@can Birth chart banana aur haath se check karna.; Main aur internal dasha nikaalna.; Question chart ke saath birth layer ko weigh karna.
+@can Birth chart banana aur haath se check karna.; Mahadasha aur antardasha nikaalna.; Question chart ke saath birth layer ko weigh karna.
 ## Part 1: Birth chart banaiye
 Example Aditya hai, ek young man jo apna kaam chun raha hai. Chapter 43 mein aap unse phir milenge. Pehle unki birth details app mein type kijiye, phir is table se houses check kijiye.
 %make chart=b_aditya
-## Part 2: Main dasha nikaaliye
-%steps Chandra ka nakshatra dekhiye :: Chandra Libra ke 10°09′ par hai, Swati mein. Swati ka lord Rahu hai, aur Rahu ki main dasha 18 saal ki hoti hai. || Dekhiye kitna nikal chuka hai :: Nakshatra 13 degrees aur 20 minutes ka hota hai. Chandra iska 26.1 percent paar kar chuka hai. || Bacha hua hissa rakhiye :: 18 saal ka 73.9 percent bacha hai, yaani birth ke baad lagbhag 13.3 saal. || Baaki planets jodiye :: Phir har planet ke poore saal ke saath order aage chalta hai, jaisa table mein hai.
+## Part 2: Mahadasha nikaaliye
+%steps Chandra ka nakshatra dekhiye :: Chandra Libra ke 10°09′ par hai, Swati mein. Swati ka lord Rahu hai, aur Rahu ki mahadasha 18 saal ki hoti hai. || Dekhiye kitna nikal chuka hai :: Nakshatra 13 degrees aur 20 minutes ka hota hai. Chandra iska 26.1 percent paar kar chuka hai. || Bacha hua hissa rakhiye :: 18 saal ka 73.9 percent bacha hai, yaani birth ke baad lagbhag 13.3 saal. || Baaki planets jodiye :: Phir har planet ke poore saal ke saath order aage chalta hai, jaisa table mein hai.
 
 
-| Main dasha{24} | Saal{14} | Shuru | Khatam |
+| Mahadasha{24} | Saal{14} | Shuru | Khatam |
 | Rahu | 18 | birth se pehle | 1 March 2015 |
 | Guru | 16 | 1 March 2015 | 1 March 2031 |
 | Shani | 19 | 1 March 2031 | 1 March 2050 |
@@ -18,10 +18,10 @@ Example Aditya hai, ek young man jo apna kaam chun raha hai. Chapter 43 mein aap
 | Shukra | 20 | 1 March 2074 | 1 March 2094 |
 | Surya | 6 | 1 March 2094 | 1 March 2100 |
 
-## Part 3: Internal dasha nikaaliye
-Har main dasha mein nau internal dashas hoti hain. Pehli usi planet ki hoti hai jiski main dasha hai. Dono planets ke saal multiply kijiye aur 10 se divide kijiye, to months milte hain.
+## Part 3: Antardasha nikaaliye
+Har mahadasha mein nau antardashas hoti hain. Pehli usi planet ki hoti hai jiski mahadasha hai. Dono planets ke saal multiply kijiye aur 10 se divide kijiye, to months milte hain.
 
-| Internal dasha, main dasha Guru{34} | Hisaab | Shuru |
+| Antardasha, mahadasha Guru{34} | Hisaab | Shuru |
 | Guru | 16 × 16 ÷ 10 = 25.6 months | 1 March 2015 |
 | Shani | 16 × 19 ÷ 10 = 30.4 months | 18 April 2017 |
 | Budh | 16 × 17 ÷ 10 = 27.2 months | 30 October 2019 |
@@ -32,7 +32,7 @@ Har main dasha mein nau internal dashas hoti hain. Pehli usi planet ki hoti hai 
 | Mangal | 16 × 7 ÷ 10 = 11.2 months | 30 October 2027 |
 | Rahu | 16 × 18 ÷ 10 = 28.8 months | 5 October 2028 |
 
-13 February 2026 ko Aditya Guru ki main dasha aur Surya ki internal dasha mein hain.
+13 February 2026 ko Aditya Guru ki mahadasha aur Surya ki antardasha mein hain.
 ## Part 4: Transit padhiye
 [[Transit|kisi din planets ki jagah, birth chart se count ki hui]] ke liye naya chart nahi chahiye. Question chart pehle se dikhata hai ki aaj planets kahan hain. Slow planets ko do baar count kijiye: topic ke liye birth ke Lagna se, aur time kaisa lagega yeh jaanne ke liye birth ke Chandra se.
 %gochar chart=b_aditya date=2026-02-13
@@ -44,11 +44,11 @@ Har main dasha mein nau internal dashas hoti hain. Pehli usi planet ki hoti hai 
 !if Birth chart mein baat ka lord score card se strong hai. :: Topic ka base strong hai. ^ Modern practice =+2
 !if Birth chart mein baat ka lord score card se weak hai. :: Topic ko extra care chahiye. ^ Modern practice =-2
 
-%list birth-dasha | Main dasha aur internal dasha
-!if Main dasha ka lord baat ke house se linked hai. :: In saalon mein yeh topic active hai. ^ Modern practice =+3
-!if Main dasha ka lord house 6, 8 ya 12 se linked hai. :: Topic ke saath delay ya kharch aata hai. ^ Modern practice =-2
-!if Internal dasha ka lord baat ke house se linked hai. :: In months mein topic aage badh sakta hai. ^ Modern practice =+2
-!if Internal dasha ka lord house 6, 8 ya 12 se linked hai. :: In months mein extra kaam ya kharch aata hai. ^ Modern practice =-1
+%list birth-dasha | Mahadasha aur antardasha
+!if Mahadasha ka lord baat ke house se linked hai. :: In saalon mein yeh topic active hai. ^ Modern practice =+3
+!if Mahadasha ka lord house 6, 8 ya 12 se linked hai. :: Topic ke saath delay ya kharch aata hai. ^ Modern practice =-2
+!if Antardasha ka lord baat ke house se linked hai. :: In months mein topic aage badh sakta hai. ^ Modern practice =+2
+!if Antardasha ka lord house 6, 8 ya 12 se linked hai. :: In months mein extra kaam ya kharch aata hai. ^ Modern practice =-1
 
 %list birth-gochar | Question ke din ka transit
 !if Guru birth ke Chandra se house 2, 5, 7, 9 ya 11 mein hai. :: Achhi advice aur support aasaani se milta hai. ^ Phaladeepika 26 =+2
@@ -75,17 +75,17 @@ Question chart ka answer wahi rehta hai. Birth layer decide karti hai ki aap use
 
 !caution Yeh points kaam karne ka modern method hain, kisi purani book ka verse nahi. Inse aapki soch order mein aati hai, aur insaan ka future fix nahi hota.
 
-!together Birth chart mein baat ka lord weak hai, aur main dasha baat ke house se linked hai. :: Topic active hai aur extra care chahiye, isliye insaan har step se pehle achhi tayyari karta hai. ^ Modern practice
-!together Main dasha baat ke house se linked hai, aur transit mein Shani is house ko dekhta hai. :: Baat aage badhti hai, par dheere aur saaf papers ke saath. ^ Modern practice
-!together Transit mein Guru birth ke Chandra ko support karta hai, aur internal dasha house 6, 8 ya 12 se linked hai. :: Help milti hai, aur usmein mehnat ya paisa lagta hai. ^ Modern practice
+!together Birth chart mein baat ka lord weak hai, aur mahadasha baat ke house se linked hai. :: Topic active hai aur extra care chahiye, isliye insaan har step se pehle achhi tayyari karta hai. ^ Modern practice
+!together Mahadasha baat ke house se linked hai, aur transit mein Shani is house ko dekhta hai. :: Baat aage badhti hai, par dheere aur saaf papers ke saath. ^ Modern practice
+!together Transit mein Guru birth ke Chandra ko support karta hai, aur antardasha house 6, 8 ya 12 se linked hai. :: Help milti hai, aur usmein mehnat ya paisa lagta hai. ^ Modern practice
 !together Sade Sati hai, aur birth chart mein baat ka lord strong hai. :: Duties heavy hain, par topic ka base strong hai. ^ Modern practice
 !mistake Aap transit ko question ke Lagna se count karte hain. :: Ise birth ke Lagna aur birth ke Chandra se count kijiye.
 !mistake Dasha ki wajah se aap question chart ka answer badal dete hain. :: Answer wahi rakhiye, sirf kehne ka tareeka badaliye.
-!point Saal × saal ÷ 10 se internal dasha ke months milte hain.
+!point Saal × saal ÷ 10 se antardasha ke months milte hain.
 !point Question chart ke planets hi us din ka transit hain.
 !point Sahi birth time na ho, to sirf question chart use kijiye.
 
-?? Main dasha Shani ki hai aur internal dasha Budh ki. Internal dasha kitni lambi hai? :: 19 × 17 = 323 hota hai, aur 10 se divide karne par lagbhag 32 months.
+?? Mahadasha Shani ki hai aur antardasha Budh ki. Antardasha kitni lambi hai? :: 19 × 17 = 323 hota hai, aur 10 se divide karne par lagbhag 32 months.
 ?? Birth ka Chandra Taurus mein hai, aur aaj Guru Cancer mein hai. Chandra se yeh kaun sa house hai? :: House 3, kyunki Taurus ko ek count karte hain.
 ?? Birth layer mein support 9 aur pressure 4 hai. Ise kya kehte hain? :: Supported, kyunki 9, 4 ke double se zyada hai.
 ?? Question chart Low deta hai, aur birth layer supported hai. Aap kya kahenge? :: Aap kahenge ki yeh ek offer fit nahi hai, aur yeh topic insaan ki life mein achha hai.

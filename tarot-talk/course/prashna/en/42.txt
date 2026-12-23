@@ -1,15 +1,15 @@
-@level 8 | Full consultations | Two charts, one client | Read a birth chart beside a question chart.; Find the main dasha, the internal dasha and the gochar.; Lead a client from the first sentence to the remedy.
+@level 8 | Full consultations | Two charts, one client | Read a birth chart beside a question chart.; Find the mahadasha, the antardasha and the gochar.; Lead a client from the first sentence to the remedy.
 @ch 42 | The birth chart, the dasha and the gochar | You make each part by hand once and then weigh it.
 >> Many clients know their birth time and bring one question. Then you use two charts. The question chart answers the matter. The birth chart, the dasha and the gochar show how much support the topic has in the life of the person.
-@can Make a birth chart and check it by hand.; Work out the main and the internal dasha.; Weigh the birth layer beside the question chart.
+@can Make a birth chart and check it by hand.; Work out the mahadasha and the antardasha.; Weigh the birth layer beside the question chart.
 ## Part 1: Make the birth chart
 The example is Aditya, a young man who chooses his work. You meet him again in Chapter 43. Type his birth details into the app first, and then check the houses with this table.
 %make chart=b_aditya
-## Part 2: Work out the main dasha
-%steps Find the nakshatra of the Moon :: The Moon is at 10°09′ of Libra, in Swati. The lord of Swati is Rahu, and the main dasha of Rahu has 18 years. || See how much is over :: A nakshatra has 13 degrees and 20 minutes. The Moon has passed 26.1 percent of it. || Keep the rest :: The rest is 73.9 percent of 18 years, which is about 13.3 years after the birth. || Add the other planets :: Then the order goes on with the full years of each planet, as the table shows.
+## Part 2: Work out the mahadasha
+%steps Find the nakshatra of the Moon :: The Moon is at 10°09′ of Libra, in Swati. The lord of Swati is Rahu, and the mahadasha of Rahu has 18 years. || See how much is over :: A nakshatra has 13 degrees and 20 minutes. The Moon has passed 26.1 percent of it. || Keep the rest :: The rest is 73.9 percent of 18 years, which is about 13.3 years after the birth. || Add the other planets :: Then the order goes on with the full years of each planet, as the table shows.
 
 
-| Main dasha{24} | Years{14} | Begins | Ends |
+| Mahadasha{24} | Years{14} | Begins | Ends |
 | Rahu | 18 | before the birth | 1 March 2015 |
 | Jupiter | 16 | 1 March 2015 | 1 March 2031 |
 | Saturn | 19 | 1 March 2031 | 1 March 2050 |
@@ -18,10 +18,10 @@ The example is Aditya, a young man who chooses his work. You meet him again in C
 | Venus | 20 | 1 March 2074 | 1 March 2094 |
 | Sun | 6 | 1 March 2094 | 1 March 2100 |
 
-## Part 3: Work out the internal dasha
-Each main dasha has nine internal dashas. The first one belongs to the lord of the main dasha. Multiply the years of both planets and divide by 10, and you get the months.
+## Part 3: Work out the antardasha
+Each mahadasha has nine antardashas. The first one belongs to the lord of the mahadasha. Multiply the years of both planets and divide by 10, and you get the months.
 
-| Internal dasha in Jupiter{34} | Sum | Begins |
+| Antardasha in Jupiter{34} | Sum | Begins |
 | Jupiter | 16 × 16 ÷ 10 = 25.6 months | 1 March 2015 |
 | Saturn | 16 × 19 ÷ 10 = 30.4 months | 18 April 2017 |
 | Mercury | 16 × 17 ÷ 10 = 27.2 months | 30 October 2019 |
@@ -32,7 +32,7 @@ Each main dasha has nine internal dashas. The first one belongs to the lord of t
 | Mars | 16 × 7 ÷ 10 = 11.2 months | 30 October 2027 |
 | Rahu | 16 × 18 ÷ 10 = 28.8 months | 5 October 2028 |
 
-On 13 February 2026 Aditya is in the main dasha of Jupiter and in the internal dasha of the Sun.
+On 13 February 2026 Aditya is in the mahadasha of Jupiter and in the antardasha of the Sun.
 ## Part 4: Read the gochar
 [[Gochar|the place of the planets on a day, counted from the birth chart]] needs no new chart. The question chart already shows where the planets are today. Count the slow planets twice: from the birth rising sign for the topic, and from the birth Moon for the feeling of the time.
 %gochar chart=b_aditya date=2026-02-13
@@ -44,11 +44,11 @@ The [[birth layer|the birth chart, the dasha and the gochar together]] has its o
 !if The lord of the matter is strong by the score card in the birth chart. :: The topic stands on a strong base. ^ Modern practice =+2
 !if The lord of the matter is weak by the score card in the birth chart. :: The topic needs extra care. ^ Modern practice =-2
 
-%list birth-dasha | The main dasha and the internal dasha
-!if The lord of the main dasha is linked with the house of the matter. :: The topic is active in these years. ^ Modern practice =+3
-!if The lord of the main dasha is linked with house 6, 8 or 12. :: Delay or expense comes with the topic. ^ Modern practice =-2
-!if The lord of the internal dasha is linked with the house of the matter. :: The topic can move in these months. ^ Modern practice =+2
-!if The lord of the internal dasha is linked with house 6, 8 or 12. :: These months bring extra work or cost. ^ Modern practice =-1
+%list birth-dasha | The mahadasha and the antardasha
+!if The lord of the mahadasha is linked with the house of the matter. :: The topic is active in these years. ^ Modern practice =+3
+!if The lord of the mahadasha is linked with house 6, 8 or 12. :: Delay or expense comes with the topic. ^ Modern practice =-2
+!if The lord of the antardasha is linked with the house of the matter. :: The topic can move in these months. ^ Modern practice =+2
+!if The lord of the antardasha is linked with house 6, 8 or 12. :: These months bring extra work or cost. ^ Modern practice =-1
 
 %list birth-gochar | Gochar on the day of the question
 !if Jupiter is in house 2, 5, 7, 9 or 11 from the birth Moon. :: Good advice and support come more easily. ^ Phaladeepika 26 =+2
@@ -75,17 +75,17 @@ The question chart keeps its answer. The birth layer decides how you say it.
 
 !caution These points are a modern working method and not a verse of an old book. They put your thoughts in order, and they do not fix the future of a person.
 
-!together The lord of the matter is weak in the birth chart, and the main dasha is linked with the house of the matter. :: The topic is active and needs extra care, so the person prepares well before each step. ^ Modern practice
-!together The main dasha is linked with the house of the matter, and Saturn looks at this house by gochar. :: The matter moves, but slowly and with clean papers. ^ Modern practice
-!together Jupiter supports the birth Moon by gochar, and the internal dasha is linked with house 6, 8 or 12. :: Help is there, and it costs work or money. ^ Modern practice
+!together The lord of the matter is weak in the birth chart, and the mahadasha is linked with the house of the matter. :: The topic is active and needs extra care, so the person prepares well before each step. ^ Modern practice
+!together The mahadasha is linked with the house of the matter, and Saturn looks at this house by gochar. :: The matter moves, but slowly and with clean papers. ^ Modern practice
+!together Jupiter supports the birth Moon by gochar, and the antardasha is linked with house 6, 8 or 12. :: Help is there, and it costs work or money. ^ Modern practice
 !together It is Sade Sati, and the lord of the matter is strong in the birth chart. :: The duties are heavy, but the topic stands on a strong base. ^ Modern practice
 !mistake You count the gochar from the rising sign of the question. :: Count it from the birth rising sign and the birth Moon.
 !mistake You change the answer of the question chart because of the dasha. :: Keep the answer, and change only the way you say it.
-!point Years times years divided by 10 gives the months of an internal dasha.
+!point Years times years divided by 10 gives the months of an antardasha.
 !point The planets of the question chart are the gochar of that day.
 !point Without a correct birth time you use the question chart alone.
 
-?? The main dasha is Saturn and the internal dasha is Mercury. How long is the internal dasha? :: 19 times 17 is 323, and divided by 10 it is about 32 months.
+?? The mahadasha is Saturn and the antardasha is Mercury. How long is the antardasha? :: 19 times 17 is 323, and divided by 10 it is about 32 months.
 ?? The birth Moon is in Taurus, and Jupiter is in Cancer today. Which house is it from the Moon? :: It is house 3, because you count Taurus as one.
 ?? The birth layer has support 9 and pressure 4. What is it called? :: It is supported, because 9 is more than double of 4.
 ?? The question chart gives Low, and the birth layer is supported. What do you say? :: You say that this one offer does not fit, and that the topic itself is good in the person's life.

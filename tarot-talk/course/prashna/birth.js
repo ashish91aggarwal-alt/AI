@@ -3,7 +3,7 @@
 const X=require("./ctx"),{w12,LORD,SEVEN}=X,HARD=[6,8,12];
 const YEARS={Ketu:7,Venus:20,Sun:6,Moon:10,Mars:7,Rahu:18,Jupiter:16,Saturn:19,Mercury:17},ORDER=Object.keys(YEARS),MP="Modern practice",YR=365.25;
 const iso=d=>new Date(d).toISOString().slice(0,10),day=s=>Date.parse(s+"T00:00:00Z");
-// main dashas and sub dashas around a day; the start dates come from charts.py
+// mahadashas and sub dashas around a day; the start dates come from charts.py
 const dasha=(ch,on)=>{const t=day(on),M=ch.mds.map(([l,s],i)=>({l,s:day(s),e:i+1<ch.mds.length?day(ch.mds[i+1][1]):day(s)+YEARS[l]*YR*864e5}));const m=M.find(x=>x.s<=t&&t<x.e),k=ORDER.indexOf(m.l);
  let a=m.e-YEARS[m.l]*YR*864e5;const subs=[...Array(9).keys()].map(i=>{const l=ORDER[(k+i)%9],s=a;a+=YEARS[m.l]*YEARS[l]/120*YR*864e5;return {l,s,e:a};}),j=Math.max(0,subs.findIndex((x,i)=>i===8||t<x.e)),n=M[M.indexOf(m)+1];
  const later=n?[{l:n.l,s:n.s,e:n.s+YEARS[n.l]**2/120*YR*864e5,main:n.l}]:[];return {main:m,all:M,subs,j,sub:subs[j],next:[...subs.slice(j+1),...later].slice(0,3)};};
@@ -17,10 +17,10 @@ base:[
 [2,"The lord of the matter is strong by the score card in the birth chart.","Birth chart mein baat ka lord score card se strong hai.","The topic stands on a strong base.","Topic ka base strong hai.",MP,z=>z.b.tot[z.x]>=2],
 [-2,"The lord of the matter is weak by the score card in the birth chart.","Birth chart mein baat ka lord score card se weak hai.","The topic needs extra care.","Topic ko extra care chahiye.",MP,z=>z.b.tot[z.x]<=-1]],
 dasha:[
-[3,"The lord of the main dasha is linked with the house of the matter.","Main dasha ka lord baat ke house se linked hai.","The topic is active in these years.","In saalon mein yeh topic active hai.",MP,z=>linked(z.b,z.d.main.l,[z.H])],
-[-2,"The lord of the main dasha is linked with house 6, 8 or 12.","Main dasha ka lord house 6, 8 ya 12 se linked hai.","Delay or expense comes with the topic.","Topic ke saath delay ya kharch aata hai.",MP,z=>linked(z.b,z.d.main.l,HARD)],
-[2,"The lord of the internal dasha is linked with the house of the matter.","Internal dasha ka lord baat ke house se linked hai.","The topic can move in these months.","In months mein topic aage badh sakta hai.",MP,z=>linked(z.b,z.d.sub.l,[z.H])],
-[-1,"The lord of the internal dasha is linked with house 6, 8 or 12.","Internal dasha ka lord house 6, 8 ya 12 se linked hai.","These months bring extra work or cost.","In months mein extra kaam ya kharch aata hai.",MP,z=>linked(z.b,z.d.sub.l,HARD)]],
+[3,"The lord of the mahadasha is linked with the house of the matter.","Mahadasha ka lord baat ke house se linked hai.","The topic is active in these years.","In saalon mein yeh topic active hai.",MP,z=>linked(z.b,z.d.main.l,[z.H])],
+[-2,"The lord of the mahadasha is linked with house 6, 8 or 12.","Mahadasha ka lord house 6, 8 ya 12 se linked hai.","Delay or expense comes with the topic.","Topic ke saath delay ya kharch aata hai.",MP,z=>linked(z.b,z.d.main.l,HARD)],
+[2,"The lord of the antardasha is linked with the house of the matter.","Antardasha ka lord baat ke house se linked hai.","The topic can move in these months.","In months mein topic aage badh sakta hai.",MP,z=>linked(z.b,z.d.sub.l,[z.H])],
+[-1,"The lord of the antardasha is linked with house 6, 8 or 12.","Antardasha ka lord house 6, 8 ya 12 se linked hai.","These months bring extra work or cost.","In months mein extra kaam ya kharch aata hai.",MP,z=>linked(z.b,z.d.sub.l,HARD)]],
 gochar:[
 [2,"Jupiter is in house 2, 5, 7, 9 or 11 from the birth Moon.","Guru birth ke Chandra se house 2, 5, 7, 9 ya 11 mein hai.","Good advice and support come more easily.","Achhi advice aur support aasaani se milta hai.","Phaladeepika 26",z=>[2,5,7,9,11].includes(from(z.b,z.q,"Jupiter"))],
 [1,"Jupiter is in the house of the matter by gochar, or looks at it.","Transit mein Guru baat ke house mein hai, ya use dekhta hai.","The topic gets a helpful year.","Topic ko help wala saal milta hai.",MP,z=>touch(z.b,z.q,"Jupiter",z.H)],
