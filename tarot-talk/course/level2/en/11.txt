@@ -1,0 +1,72 @@
+@ch 11 | Reading the sixteen charts | Each chart answers one subject. The birth chart always speaks first.
+@can choose the chart for a question; read any divisional chart in six steps; join it with the birth chart
+>> A divisional chart is like a close picture of one room. It shows more detail, but you must first know which house the room belongs to. That house is the birth chart.
+## Which chart for which subject?
+%data vsub
+^ Brihat Parashara Hora Shastra, chapter 7
+!rule Hora Ratnam 2.630-631 :: The body is judged from the rising sign, wealth from D2, work from D3, siblings from D7, children from D9 and the partner from D12.
+The books do not agree on every subject. The list above is the one most astrologers use today, and it is the one your app follows.
+===
+## Six steps for every divisional chart
+%steps Ask the birth chart first :: Judge the house, its lord and the natural ruler in the birth chart. Decide if the promise is strong, mixed or weak. || Look at house 1 of the divisional chart :: Where is its lord, and what sits in house 1? This shows the general condition of the subject. || Look at the house of the subject :: Read the same house in the divisional chart. For work it is house 10 of D10. For marriage it is house 7 of D9. || Follow the lord from the birth chart :: Take the lord of that house in the birth chart. See in which sign and house it sits in the divisional chart. || Look at the natural ruler :: Take the Sun and Saturn for work, Venus and Jupiter for marriage, Jupiter for children, and so on. || Join both charts :: Say what stays the same in both. Say what changes.
+| Birth chart | Divisional chart | What you can say |
+| Strong | Strong | This part of life has a firm base. |
+| Strong | Weak | A good beginning needs care, or it stays small. |
+| Weak | Strong | The topic is slow at first and grows with age. |
+| Weak | Weak | The person should prepare well and use other strengths. |
+!rule Phaladeepika 3.18-20 :: A planet in a good sign of the Navamsha gives good results even when its sign in the birth chart is not good.
+**Aspects in divisional charts.** Read sitting and ownership first. Many teachers also use aspects there. Use an aspect only as an extra hint, and only by sign.
+===
+## Worked example: Rohan's work in D10
+%kundli s=300 chart=rohan_D10 hl=10b,1g,9g || **The birth chart.** House 10 is Pisces with Saturn and Ketu. Its lord Jupiter sits in house 7 in its own sign. // **D10.** Sagittarius rises and its lord Jupiter sits in house 9.
+%steps The birth chart :: The promise is good but slow. Saturn asks for patience, and Jupiter in house 7 brings support from partners and clients. || House 1 of D10 :: Its lord is Jupiter. It sits in house 9 in Leo, the sign of its friend the Sun, with Rahu. Work grows through advice, teaching, travel and a wish to do something new. || House 10 of D10 :: It is Virgo and it is empty. Its lord Mercury sits in house 4 in Pisces, its debilitated sign. Papers, emails and details are his weak side at work. || The lord from the birth chart :: Jupiter rules house 10 of the birth chart. It is also the lord of house 1 in D10 and sits in a trikona house. This repeats the good promise. || The natural rulers :: The Sun sits in house 2 with Saturn in its own sign. Income comes from a senior or from an organisation. || The sentence :: "You do well when people come to you for guidance. Your weak side is paperwork, so use checklists or a careful colleague."
+### A job or his own business?
+!rule Lessons on Vedic Astrology, Volume 2, by P. V. R. Narasimha Rao, page 89 :: In D10, strength in houses 2, 6 and 10 favours service. Strength in houses 3, 7 and 11 favours one's own business.
+Rohan has the Sun and Saturn in house 2, and Venus in its own sign in house 6. House 3 holds the Moon and Ketu. The side of service is stronger. He should keep a salaried base and may build a small practice of advice beside it.
+===
+## Worked example: Rohan's marriage in D9
+%kundli s=300 chart=rohan_D9 hl=7b,9g,4b || **The birth chart.** House 7 is Sagittarius with Mercury and Jupiter. Venus sits in its own sign in house 5. // **D9.** Pisces rises. House 7 holds the Moon and Saturn.
+- **House 1.** Its lord Jupiter sits in house 9 with Mars. Marriage brings growth, shared values and lively discussions.
+- **House 7.** It is Virgo, with the Moon and Saturn inside. The partner is caring and serious. Marriage asks for time and patience.
+- **Its lord.** Mercury sits in house 4 in its own sign. Home and talking together keep the marriage healthy.
+- **The lord from the birth chart.** Jupiter rules house 7 of the birth chart and sits in house 9 here. This is a good place.
+- **Venus.** It sits in Aries in house 2. Warm words matter to him, and he should not hurry them.
+**The sentence.** "A steady partner suits you. You both need time before a decision, and you both need to speak about the home in clear words."
+!caution D9 is also used as a second picture of every planet. A planet that is weak in the birth chart and strong in D9 improves with age. Do not read D9 only for marriage.
+===
+## Short examples from the other charts
+**D4 for home and property.**
+%kundli s=250 chart=rohan_D4 hl=4b,10b || Sagittarius rises. Its lord Jupiter sits in house 10. House 4 is Pisces with Mercury and Saturn. // Property is linked to work. Saturn asks him to read every paper twice, and Mercury is weak there.
+**D7 for children.**
+%kundli s=250 chart=rohan_D7 hl=5g || Libra rises. House 5 is Aquarius with Mercury. Its lord Saturn is exalted in house 1. // The bond with children is steady and full of talk. This chart never decides if someone will have a child, how many, or which sex.
+===
+**D12 for parents.**
+%kundli s=250 chart=rohan_D12 hl=4b,9g || Capricorn rises. House 4 is Aries and stands for the mother. House 9 is Virgo and stands for the father. // Look at the lords. Mars sits in house 6 and Mercury in house 3. He helps his mother in practical matters, and he talks with his father more by phone than face to face.
+**D24 for learning.**
+%kundli s=250 chart=rohan_D24 hl=5g,1g || Scorpio rises with the Sun in house 1. House 5 is Pisces with Mercury and the nodes. Its lord Jupiter sits in house 6 with Mars. // He learns by practice and competition. Long reading without a goal tires him.
+===
+## The charts that need extra care
+| Chart | How to use it | What to avoid |
+| D3 | Look at courage, siblings and the will to act. | Do not judge the health of a sibling. |
+| D16 | Look at comfort, vehicles and enjoyment. | Do not promise a car. |
+| D20 | Look at prayer, discipline and faith. | Do not judge a person's faith. |
+| D27 | Look at strong and weak sides of character. | Do not call a person weak. |
+| D30 | Look at the kind of trouble that needs care. | Never name an illness or a danger. |
+| D40 and D45 | Look at habits that come from the mother's and the father's family. | Do not blame a family. |
+!rule Brihat Parashara Hora Shastra, chapter 7 :: The results of D30 show the difficult side of life, and the results of D60 are read for everything.
+## Practice: Meera's work
+%kundli s=280 chart=meera_D10 || **The birth chart.** Leo rises. House 10 is Taurus with Mars. Its lord Venus sits in house 1 with Jupiter. // **D10.** Libra rises. Use the six steps before you read the answer.
+**Answer.** The birth chart gives a good promise, because the lord of work sits in house 1. In D10 the lord of house 1 is Venus. It sits in house 3 with the Sun, so she shows her work through speaking, writing or design. House 10 is Cancer with Mars, Mercury and Ketu. Mars is debilitated there, so she can lose patience with a slow office. The lord of house 10 is the Moon. It sits in house 6 with Jupiter and Saturn. Service, care and regular hours give her respect. **The sentence:** "Choose work where you help people and present ideas. Avoid quick decisions on days when you are angry with the office."
+## Quick guide
+| Question | Birth chart house | Divisional chart |
+| Money | 2 and 11 | D2 |
+| Home and property | 4 | D4 |
+| Children | 5 | D7 |
+| Marriage | 7 | D9 |
+| Work | 10 | D10 |
+| Parents | 4 and 9 | D12 |
+| Learning | 4 and 5 | D24 |
+?? A client's house 10 is weak in the birth chart and strong in D10. What do you say? :: The beginning of work may be slow. The career grows with age and practice.
+?? Which lord do you follow from the birth chart into D9 for marriage? :: You follow the lord of house 7 of the birth chart.
+?? Rohan's Mercury is debilitated in D10 and in its own sign in D9. Is this a contradiction? :: No. Each chart speaks about its own subject. He is weak with papers at work, but he talks well at home.
+?? A client asks if D7 shows a son. What do you answer? :: You do not answer that question. It is against the law in India to find out the sex of an unborn child, and a chart cannot show it.
