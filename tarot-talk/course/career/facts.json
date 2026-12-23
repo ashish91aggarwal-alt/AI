@@ -17021,7 +17021,7 @@ true
 ]
 },
 "mohan": {
-"asc": 29.07,
+"asc": 25.77,
 "deg": {
 "Sun": 13.52,
 "Moon": 22.15,
@@ -17087,48 +17087,48 @@ true
 "Rahu": "Capricorn",
 "Ketu": "Cancer"
 },
-"D10asc": "Scorpio",
+"D10asc": "Libra",
 "D10": {
 "Sun": [
 "Capricorn",
-3
+4
 ],
 "Moon": [
 "Gemini",
-8
+9
 ],
 "Mars": [
 "Scorpio",
-1
+2
 ],
 "Mercury": [
 "Virgo",
-11
+12
 ],
 "Jupiter": [
 "Libra",
-12
+1
 ],
 "Venus": [
 "Scorpio",
-1
+2
 ],
 "Saturn": [
 "Leo",
-10
+11
 ],
 "Rahu": [
 "Capricorn",
-3
+4
 ],
 "Ketu": [
 "Cancer",
-9
+10
 ]
 },
 "D10ok": [
 true,
-true
+false
 ],
 "karaka": {
 "Atmakaraka": "Mercury",
@@ -17191,18 +17191,18 @@ true
 "kp": {
 "6": {
 "sign": "Cancer",
-"deg": "25\u00b037'51\"",
-"sub": "Rahu"
+"deg": "22\u00b043'21\"",
+"sub": "Moon"
 },
 "7": {
 "sign": "Leo",
-"deg": "29\u00b009'46\"",
-"sub": "Mars"
+"deg": "25\u00b052'07\"",
+"sub": "Mercury"
 },
 "10": {
-"sign": "Sagittarius",
-"deg": "0\u00b055'12\"",
-"sub": "Venus"
+"sign": "Scorpio",
+"deg": "28\u00b024'03\"",
+"sub": "Saturn"
 }
 },
 "kpsig": {
@@ -17218,7 +17218,6 @@ true
 },
 "Moon": {
 "strong": [
-4,
 5,
 11
 ],
@@ -17229,13 +17228,13 @@ true
 },
 "Mars": {
 "strong": [
-10,
 11
 ],
 "weak": [
 1,
 2,
-9
+9,
+10
 ]
 },
 "Mercury": {
@@ -17244,7 +17243,6 @@ true
 11
 ],
 "weak": [
-4,
 5
 ]
 },
@@ -17253,29 +17251,26 @@ true
 7,
 11
 ],
-"weak": [
-10
-]
+"weak": []
 },
 "Venus": {
 "strong": [
-10,
 11
 ],
 "weak": [
 1,
 3,
+4,
 8
 ]
 },
 "Saturn": {
 "strong": [
-10,
 11
 ],
 "weak": [
 1,
-8,
+9,
 12
 ]
 },
@@ -17288,19 +17283,20 @@ true
 1,
 2,
 3,
+4,
 8
 ]
 },
 "Ketu": {
 "strong": [
-10,
 11
 ],
 "weak": [
 1,
 2,
 8,
-9
+9,
+10
 ]
 }
 },
@@ -17322,7 +17318,7 @@ true
 "Mercury": 11,
 "Jupiter": 11,
 "Venus": 1,
-"Saturn": 8,
+"Saturn": 9,
 "Rahu": 2,
 "Ketu": 8
 },
