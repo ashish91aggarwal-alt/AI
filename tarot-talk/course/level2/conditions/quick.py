@@ -30,8 +30,8 @@ o = [FIRST, t("The next pages hold the most important conditions of every chapte
         ["| Points | Yeh kisse milte hain |", "| 1 | Yeh nazar, natural ruler, sign, nakshatra ya transit se milta hai. |", "| 2 | Yeh house ke planet ya do planets ke saath hone se milte hain. |", "| 3 | Yeh question ke house ke lord se milte hain. |", "| 4 ya 5 | Yeh special combination se milte hain. |"]),
      t("!remember Two different planets do not cancel each other. Each one gives its result in its own dasha. With fewer than 3 points in all, the chart shows too little for an answer.",
        "!remember Do alag planets ek doosre ko cancel nahi karte. Har ek apni dasha mein apna result deta hai. Total 3 points se kam ho to kundli answer ke liye bahut kam batati hai.")]
-o[1] = t("After this page every chapter of the two volumes has its own part, always in the same order: conditions with meaning and points, special combinations, combined results, common mistakes and points to remember. The notes and the books stand in the full lesson.",
-         "Is page ke baad dono volumes ke har chapter ka apna part hai, hamesha isi order mein: conditions matlab aur points ke saath, special combinations, combined results, common mistakes aur yaad rakhne wale points. Notes aur books ke naam poore lesson mein hain.")
+o[1] = t("After this page every chapter of the two volumes has its own part, always in the same order: conditions with meaning and points, special combinations, combined results, common mistakes and points to remember. The names of the books stand in the full lesson.",
+         "Is page ke baad dono volumes ke har chapter ka apna part hai, hamesha isi order mein: conditions matlab aur points ke saath, special combinations, combined results, common mistakes aur yaad rakhne wale points. Books ke naam poore lesson mein hain.")
 for c in range(1, 47):
     o += (["===="] if c == 1 else []) + ["@sec " + name(c)]
     if c in (22, 23):

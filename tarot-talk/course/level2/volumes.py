@@ -36,6 +36,11 @@ def write(vol, pages):
     (d / "book.json").write_text(json.dumps(b, ensure_ascii=False))
 
 
+def note(s):
+    """%guide leaves out the small notes (~n) of a condition, so in the copy for the quick notes they follow the meaning."""
+    return re.sub(r"^(!(?:if|combo) .*? :: .*?) ~n ", r"\1 ", s, flags=re.M)
+
+
 def quick():
     """python3 volumes.py en quick: the quick notes. {v26} becomes the volume and the page of Chapter 26, taken from the built volumes."""
     page = {}
@@ -51,7 +56,7 @@ def quick():
     shutil.rmtree(m, ignore_errors=True)
     m.mkdir(parents=True)
     for n, x in text.items():
-        (m / f"{n:02}.txt").write_text(refs(x, 1 if n <= LAST else 2))
+        (m / f"{n:02}.txt").write_text(note(refs(x, 1 if n <= LAST else 2)))
     (m / "pages.json").write_text(json.dumps({c: [int(p[1]), int(p.split()[-1])] for c, p in page.items()}))
     b = json.loads((d / "book.json").read_text())
     b.update(mainBook=f"../{L}-main", guideSkip=[c for c in page if c > 46])
