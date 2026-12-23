@@ -1,6 +1,6 @@
 {
  "title": "Panchang aur Muhurta quick notes",
- "subtitle": "Paanch parts, hours aur events thode pages mein",
+ "subtitle": "Course ka har topic chhoti tables mein",
  "blurb": "Panchang aur Muhurta course poora kar chuke students ke liye.",
  "lang": "hi",
  "theme": "panchang",
@@ -12,9 +12,14 @@
  "out": "../out",
  "knowsBasic": true,
  "draw": "../draw.js",
- "css": "h2+.qz{display:none}.gt.n10{font-size:12.4px;table-layout:fixed}.gt.n10 thead th{font-size:11.6px!important}.gt.n10 th,.gt.n10 td{padding:3px 2px 3px 4px!important;overflow-wrap:normal;line-height:1.2}.gt.n8{table-layout:fixed}.gt.n8 td{font-size:16px!important;letter-spacing:-.75px}.gt.n8 th{font-size:15px!important;letter-spacing:-.3px}.gt.n8 thead th{font-size:13.2px!important;letter-spacing:-.4px!important}.gt.n8 th,.gt.n8 td{padding-left:4px!important;padding-right:2px!important}.gt.n9{font-size:14.5px}.gt.n9 th,.gt.n9 td{padding-left:5px!important;padding-right:4px!important}",
+ "css": "h2+.qz{display:none}.gt.n10{font-size:12.4px;table-layout:fixed}.gt.n10 thead th{font-size:11.6px!important}.gt.n10 th,.gt.n10 td{padding:3px 2px 3px 4px!important;overflow-wrap:normal;line-height:1.2}.gt.n8{table-layout:fixed}.gt.n8 td{font-size:16px!important;letter-spacing:-.75px}.gt.n8 th{font-size:15px!important;letter-spacing:-.3px}.gt.n8 thead th{font-size:13.2px!important;letter-spacing:-.4px!important}.gt.n8 th,.gt.n8 td{padding-left:4px!important;padding-right:2px!important}.gt.n9{font-size:14.5px}.gt.n9 th,.gt.n9 td{padding-left:5px!important;padding-right:4px!important}/*g*/.gt td,.gt th{padding:3px 8px;line-height:1.27}.gt{margin:6px 0;line-height:1.27}.pt{padding:1px 7px;min-width:38px;line-height:1.25}h1.sec{margin-bottom:6px}.in>h3{margin:8px 0 3px}.tr{padding-top:0!important;padding-bottom:0!important}",
  "freeColours": [
   0
  ],
- "mainBook": "../hi"
+ "mainBook": "../hi",
+ "guideSkip": [
+  40,
+  42,
+  43
+ ]
 }

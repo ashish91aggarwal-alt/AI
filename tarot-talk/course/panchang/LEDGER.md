@@ -9,3 +9,5 @@
 | The marks box on the tests showed only "50". | It now has a place for the date and says "Marks out of 50". | Read each box as a student who sees the page for the first time. |
 | A few drills printed "undefined" as the name of a list. | The names are taken from the course lists. | Search the finished PDF for "undefined". |
 | The Hinglish sheet heads broke the build when a range was written with "se". | The heads keep "to", which the builder reads. | Do not translate a word that the builder reads. |
+| The quick notes left out most condition lists of the course. | The quick notes print every list from the course chapters with `%guide`. | Print the notes from the course, and do not write them a second time by hand. |
+| The course had no combined results, common mistakes and points to remember at the end of a topic. | All 40 topics now have the three parts. | Check every topic for the full order before delivery. |

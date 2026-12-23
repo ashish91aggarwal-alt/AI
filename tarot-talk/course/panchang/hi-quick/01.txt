@@ -1,21 +1,6 @@
-@sec Yeh notes kaise use karein
-Yeh notes "Panchang aur Muhurta" book ke main points rakhte hain. Pehle poori book padhiye. Phir yeh pages apne calendar ke saath rakhiye.
-| Question | Yahan ka page | Full book ka page |
-| Abhi kaun se paanch parts chal rahe hain? | 3 | {{2}}, {{3}} |
-| Star kahan shuru aur kahan khatam hota hai? | 4 | {{2}}, {{9}} |
-| Tithi ya weekday ka matlab kya hai? | 5, 6 | {{5}} se {{8}} |
-| Star, yoga ya karana ka matlab kya hai? | 7, 8 | {{9}} se {{11}} |
-| Kaun se pairs achhe ya bure hain? | 9, 10 | {{13}} se {{16}} |
-| Rahu Kaal kab hai, aur kaun sa hour achha hai? | 11, 12 | {{17}} se {{20}} |
-| Kya din insaan ko suit karta hai? | 13 | {{21}}, {{22}} |
-| Kaun sa rising sign sabse achha hai, aur kami ko kya dhakta hai? | 14 | {{23}}, {{24}} |
-| Event ko kaun sa star suit karta hai? | 15, 16 | {{25}} se {{34}} |
-| Festival ya fast kab hai? | 17 se 19 | {{35}} se {{38}} |
-| Main kya poochun aur kya likhun? | 20 | {{39}} se {{41}} |
-!caution Medical, legal aur exam ki dates har list se pehle aati hain. Date kaam ko support karti hai, aur result ka promise kabhi nahi karti.
-!remember Woh din chuniye jisme kamiyan chhoti aur strengths badi hon. Ek weak point honestly batayein.
-====
-@sec Paanch parts haath se
+@sec Panchang aapko kya batata hai
+%guide ch=1
+@sec Panchang haath se
 Chandra aur Surya ko 0 se 360 degrees mein lijiye, Lahiri ayanamsa ke saath.
 | Part | Formula | Step |
 | Tithi | Chandra minus Surya, 12 se divide | Poore number mein 1 jodiye. |
@@ -25,55 +10,68 @@ Chandra aur Surya ko 0 se 360 degrees mein lijiye, Lahiri ayanamsa ke saath.
 | Weekday | Yeh sunrise par shuru hota hai. | Sunrise se pehle pichhla weekday chalta hai. |
 %steps Example :: 19 February 2027 ko Delhi mein sunrise par Chandra 99.43 par hai aur Surya 305.92 par. || Tithi :: 99.43 plus 360 minus 305.92, 153.51 hota hai. 12 se divide karein to 12.79 aata hai. Bright half ki terahvi chal rahi hai. || Nakshatra :: 99.43 ko 13.333 se divide karein to 7.46 aata hai. Aathvan star Pushya chal raha hai. || End time :: Part ke bache hue hisse ko din ki speed se divide kijiye, aur 24 ghante se multiply kijiye.
 !tip Tithi ya karana ke liye speed Chandra ki movement minus Surya ki movement hai. Star ke liye sirf Chandra ki speed hai, aur yoga ke liye dono ka total hai.
-====
-@sec Stars ke degrees
 %data stardeg
-====
-@sec Tithis
+%guide ch=2
+@sec End time, khoyi hui tithi aur repeat hui tithi
+%guide ch=3
+@sec Months, seasons aur saal
+%guide ch=4
+@sec Saat weekdays
+%guide ch=5
+@sec Tithis ke paanch groups
 %data tithinames
 %vs Achhe groups :: Nanda, Bhadra group, Jaya aur Purna naye kaam ko suit karte hain. :: Yeh 1, 6, 11, phir 2, 7, 12, phir 3, 8, 13, phir 5, 10, 15 hain. || Khaali group :: Rikta sirf khatam karne aur safai ko suit karta hai. :: Isme 4, 9 aur 14 hain.
-====
-@sec Weekdays
-%listtop list=weekwork n=12
-====
-@sec Stars ki classes
+%guide ch=6
+@sec Birth ki pandrah tithis
+%guide ch=7
+@sec Kaam ke liye pandrah tithis
+%guide ch=8
+@sec Din ka nakshatra
 %data classes
-%listtop list=starwork n=7
-====
-@sec Yoga aur karana
+%guide ch=9
+@sec Sattaees yogas
 %data yogas
 Bold letters wale naam difficult hain. Vyatipata aur Vaidhriti shuru se end tak chhod diye jaate hain.
-%listtop list=vishti,karanawork n=8
-====
-@sec Weekday aur star
+%guide ch=10
+@sec Gyarah karanas aur Vishti
+%guide ch=11
+@sec Poora birth panchang padhna
+%guide ch=12
+@sec Weekday aur tithi saath mein
+%guide ch=13
+@sec Weekday aur star saath mein
 %data weekstar
 Bold letters wale naamon se bachte hain. Amrita aur Siddha sabse achhe hain.
-====
-@sec Khaas din aur band times
-%listtop list=panchaka,gandanta,sankrantilist,combustlist,eclipse n=12
-====
-@sec Rahu Kaal aur choghadiya
-Sunrise se sunset tak ke time ko 8 se divide kijiye. Number part ka naam hai.
-%data parts8
+%guide ch=14
+@sec Star ke saath tithi, triads aur Anandadi
+%guide ch=15
+@sec Panchaka, Gandanta, Sankranti aur eclipses
+%guide ch=16
+@sec Tees muhurtas, Abhijit aur Brahma Muhurta
+%guide ch=17
+@sec Planets ka hora
+%data horaday
+%guide ch=18
+@sec Choghadiya
 %data chogday
 %data chognight
-====
-@sec Planets ke hours aur Abhijit
-%data horaday
-%listtop list=goodhours,horawork n=7
-====
-@sec Insaan: tara aur Chandra
+%guide ch=19
+@sec Rahu Kaal, Yamaganda aur Gulika
+Sunrise se sunset tak ke time ko 8 se divide kijiye. Number part ka naam hai.
+%data parts8
+%guide ch=20
+@sec Tara: birth star se din ke star tak
 %data taras
-%listtop list=moonlist,moonmore n=8
-====
-@sec Rising sign aur weighing
-%listtop list=lagnahouse,coverlist n=14
+%guide ch=21
+@sec Chandra ki strength
+%guide ch=22
+@sec Start ka rising sign
+%guide ch=23
+@sec Kamiyan aur cancellations weigh karna
 !remember Rising sign star se strong hai, star weekday se strong hai, aur weekday tithi se strong hai.
-====
-@sec Kis event ke liye kaun sa star
+%guide ch=24
+@sec Season pehle aata hai
 %data eventstar
-====
-@sec Har event ki tithi, weekday aur rising sign
 | Event{16} | Achhi tithis | Achhe weekdays | Achhe rising signs |
 | Wedding | 2, 3, 5, 7, 10, 11, 13 | Monday, Wednesday, Thursday, Friday | Gemini, Virgo, Libra |
 | Naya ghar | 2, 3, 5, 7, 10, 11, 13 | Monday, Wednesday, Thursday, Friday | Taurus, Leo, Scorpio, Aquarius |
@@ -82,14 +80,32 @@ Sunrise se sunset tak ke time ko 8 se divide kijiye. Number part ka naam hai.
 | Padhai | 2, 3, 5, 6, 10, 11 | Wednesday, Thursday, Friday | Gemini, Virgo, Sagittarius, Pisces |
 | Gold | 4, 9, 14, 15 nahi | Monday, Wednesday, Thursday, Friday | Taurus, Leo, Scorpio, Aquarius |
 | Naming | 1, 2, 3, 5, 7, 11, 12, 13 | Monday, Wednesday, Thursday, Friday | Taurus, Leo, Scorpio, Aquarius |
+%guide ch=25
+@sec Wedding ki date
+%guide ch=26
+@sec Engagement aur naye ghar mein pehla din
+%guide ch=27
+@sec Foundation aur ghar mein entry
+%guide ch=28
+@sec Travel
 Lambi journey ke liye kuch weekdays par kuch directions se bachte hain.
 | Kis direction se bachte hain | Weekdays |
 | East | Monday, Saturday |
 | South | Thursday |
 | West | Sunday, Friday |
 | North | Tuesday, Wednesday |
-====
-@sec Festivals aur fasts
+%guide ch=29
+@sec Business, dukaan aur job
+%guide ch=30
+@sec Loan, gold, zameen aur vehicle
+%guide ch=31
+@sec Padhai aur seekhna
+%guide ch=32
+@sec Bachche ki ceremonies
+%guide ch=33
+@sec Health, clothes, garden aur har din ke kaam
+%guide ch=34
+@sec Festival ki date kaise fix hoti hai
 | Din ka part | Festivals |
 | Sunrise | Zyadatar festivals aur Ekadashi yeh rule use karte hain. |
 | Midday | Ram Navami aur Ganesh Chaturthi yeh rule use karte hain. |
@@ -97,16 +113,17 @@ Lambi journey ke liye kuch weekdays par kuch directions se bachte hain.
 | Evening | Diwali, Dhanteras aur Holi ki fire yeh rule use karte hain. |
 | Midnight | Maha Shivaratri aur Janmashtami yeh rule use karte hain. |
 | Moonrise | Karva Chauth aur Sankashti Chaturthi yeh rule use karte hain. |
-%listtop list=festlist,ekalist n=8
 !caution Fast ke liye koi medicine band nahi hoti. Pregnant woman, bachcha, budhe log aur har bimar insaan pehle doctor se poochte hain.
-====
-@sec 2027 ki Ekadashis
+%guide ch=35
+@sec Saal 2027
 %data ekadashis
-====
-@sec 2027 ke full Moons aur new Moons
 %data moons
-====
-@sec Client sheet
+%guide ch=36
+@sec Fasts aur vows
+%guide ch=37
+@sec Ancestors ke pandrah din
+%guide ch=38
+@sec Ek poora session
 %steps Poochiye :: Pehla kaam kya hai, kis city mein hai, aur kaun si dates possible hain? Main log kaun hain, aur family kaun sa custom follow karti hai? || Season :: Kya Guru aur Shukra dikhte hain? Kya extra month hai, ya Sagittarius ya Pisces ka Surya aur chaar band months rukawat hain? || Din :: Kya star, tithi, weekday aur yoga theek hain? || Insaan :: Kya har main insaan ke liye tara aur Chandra achhe hain? || Hour :: Kaun sa rising sign house 8 ko khaali rakhta hai? || Saaf window :: Vishti aur Rahu Kaal hataiye. || Answer :: Do dates, ek hour, ek reason aur ek weak point dijiye.
 | Sheet ki line | Aapki entry{60} |
 | Event aur pehla kaam | |
@@ -115,3 +132,6 @@ Lambi journey ke liye kuch weekdays par kuch directions se bachte hain.
 | Weak point | |
 | Doosri choice | |
 !tip "Din aapko support karta hai. Kuch late ho jaaye, to shaant rahiye, kyunki doosri date sheet par hai."
+%guide ch=39
+@sec Jahan books alag hain
+%guide ch=41
