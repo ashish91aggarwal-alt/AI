@@ -103,6 +103,6 @@ def test_connected_layer_is_required_for_new_chains(data):
     assert any(k.startswith("path:") for k in new) and any(k.startswith("lordverse:") for k in new)
     assert not any(k.startswith(("path:", "lordverse:", "shanti:")) for k in old)
     sk = B.scaffold(data)
-    assert sk["meta"]["data_version"] == 3
+    assert sk["meta"]["data_version"] == 4
     placed = {c for s in sk["planets"] for it in s["items"] for c in it.get("covers", [])} | set(sk["_place_me"])
     assert set(new) <= placed
