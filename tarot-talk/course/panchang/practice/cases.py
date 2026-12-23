@@ -1,6 +1,6 @@
 """The 15 date choices of the practice book. For every case it searches real days of 2028, works out which lines of the condition lists of the course are true
 (numbers of the lines, counted as %reading counts them), and picks one good start and two weaker ones. Writes ../data/cases.json.
-A line that is moved in the course must be moved here too: check() compares the first words of every line that is used."""
+A line that is moved in the course must be moved here too, because the lines are named by number."""
 import sys, os, json, random, re, glob
 from datetime import date, timedelta
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, "..")); sys.argv = ["x"]
@@ -141,7 +141,7 @@ def main():
     with Pool(4) as pool: found_ = pool.map(search, CASES, chunksize=1)
     for (case, ev, who, city, first, n, *ex), C in zip(CASES, found_):
         C.sort(key=lambda x: -x[0])
-        clean = [x for x in C if not x[4]["rahu"] and not x[4]["comb"] and not (ev == "shop" and x[4]["wd"] not in (1, 3, 4, 5)) and not any(p <= -3 for p, *_ in x[2])]
+        clean = [x for x in C if not x[4]["rahu"] and not x[4]["comb"] and not (ev == "loan" and x[4]["wd"] != 2 and not dict(x[3])["loanlist"]) and not (ev == "shop" and x[4]["wd"] not in (1, 3, 4, 5)) and not any(p <= -3 for p, *_ in x[2])]
         if not clean: print(case, "HAS NO CLEAN DATE", C[0][0], [LST[a][b - 1][0] for p, a, b in C[0][2]]); continue
         w = clean[0]; got = [w]
         for low, high in ((3, 8), (7, 16)):
