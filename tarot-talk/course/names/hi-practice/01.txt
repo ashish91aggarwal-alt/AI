@@ -1,0 +1,45 @@
+@level 1 | Haath se calculation | Aap names aur dates jaldi aur bina mistake ke calculate karenge, aur har number ko uske owner se compare karenge. | letters ki values yaad rakhna; koi bhi naam calculate karna; Mulank aur Bhagyank nikaalna; best number choose karna
+@ch 1 | Letters aur names | Values yaad kar lijiye. In sheets ke baad aapko table ki zaroorat nahi padegi.
+%sheets
+%sheet easy | 6 | 5 | Har letter ki value
+%drill letters seed=101
+%sheet easy | 6 | 5 | Letters phir se, doosre order mein
+%drill letters seed=102
+**Ab kam time mein.** Tables ki doosri row ke liye sirf teen minute lijiye.
+%drill letters seed=103
+%sheet easy | 6 | 12 | Single names: pehla round
+%drill words n=12 seed=104
+%sheet easy | 6 | 12 | Single names: doosra round
+%drill words n=12 seed=105
+%sheet easy | 6 | 12 | Single names: teesra round
+%drill words n=12 seed=106
+%sheet easy | 6 | 12 | Single names: chautha round
+%drill words n=12 seed=107
+%sheet easy | 6, 7 | 15 | Poore names: pehla round
+%drill fullnames n=9 seed=108
+%sheet easy | 6, 7 | 15 | Poore names: doosra round
+%drill fullnames n=9 seed=109
+%sheet medium | 6, 7 | 15 | Poore names: teesra round
+%drill fullnames n=9 seed=110
+%sheet medium | 6, 7 | 15 | Poore names: chautha round
+%drill fullnames n=9 seed=111
+%sheet medium | 6, 7 | 18 | Initial wale names: pehla round
+%drill fullnames n=8 words=3 seed=112
+%sheet medium | 6, 7 | 18 | Initial wale names: doosra round
+%drill fullnames n=8 words=3 seed=113
+%sheet medium | 6 | 12 | Naam ka kaun sa form calculate karte hain?
+%drill condmean list=whichname n=9 seed=114 high=66
+%sheet medium | 7 | 12 | Compound numbers: pehla round
+%drill compounds n=14 seed=115
+%sheet medium | 7 | 12 | Compound numbers: doosra round
+%drill compounds n=14 seed=116
+%sheet medium | 7 | 12 | Compound numbers: teesra round
+%drill compounds n=14 seed=117
+%sheet easy | 7 | 15 | Compound numbers ka matlab: 10 se 21
+%drill condmean list=comp1 n=9 seed=118 high=66
+%sheet easy | 7 | 15 | Compound numbers ka matlab: 22 se 51
+%drill condmean list=comp2 n=9 seed=119 high=66
+%sheet hard | 6, 7, 18 | 25 | Initial ki missing value: pehla round
+%drill letterchange n=7 seed=120
+%sheet hard | 6, 7, 18 | 25 | Initial ki missing value: doosra round
+%drill letterchange n=7 seed=121

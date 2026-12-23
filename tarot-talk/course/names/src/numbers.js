@@ -1,0 +1,59 @@
+// Chapter 4 of both editions starts from this data: the nine numbers in full. node src/numbers.js writes en/04.txt
+const P=[null,"Sun","Moon","Jupiter","Rahu","Mercury","Venus","Ketu","Saturn","Mars"],G=[0,37,40,43,46,49,52,55,58,64];
+const X=[null,
+{who:"The days are 1, 10, 19 and 28",facts:"Colours: Yellow, gold, brown; Good days: Sunday, Monday; Best numbers: 1, 2, 7",text:"Number 1 begins things. The person thinks for themselves, wants to be asked, and does not like to be ordered around.",
+ m:"The person leads, starts new work and stands by a decision.",h:"The person can become stubborn when others give orders. A calm talk works better than a command.",b:"Life asks the person to take responsibility and to be seen.",n:"People see a leader. The name suits an own business, an office with authority or a stage.",a:"There is great will power, and very little patience for advice.",c:"The person listens to one honest friend before every big decision",cm:"The strong will turns into good leadership.",job:"leadership, government, own business",tip:"Greet the morning Sun and do the hardest task first."},
+{who:"The days are 2, 11, 20 and 29",facts:"Colours: Green, cream, white; Good days: Monday, Sunday, Friday; Best numbers: 1, 2, 7",text:"Number 2 is gentle. The person feels the mood of a room at once, imagines well and works best with a partner.",
+ m:"The person is kind, imaginative and good at understanding others.",h:"The person can doubt a decision again and again. A written list and one deadline help.",b:"Life moves through people, care and cooperation.",n:"People see a soft and friendly person. The name suits care, food, travel, art and advice.",a:"Feelings are very strong, and the person needs regular rest and a calm home.",c:"The person works together with someone who has number 1",cm:"Ideas of the 2 receive the courage of the 1.",job:"care, food, art, counselling",tip:"Drink water calmly, keep one fixed bedtime and call your mother or an elder."},
+{who:"The days are 3, 12, 21 and 30",facts:"Colours: Violet, mauve, purple; Good days: Thursday, Friday, Tuesday; Best numbers: 3, 6, 9",text:"Number 3 wants to rise. The person likes rules, learning and honour, and finishes duties on time.",
+ m:"The person is ambitious, keeps order and can teach others.",h:"The person can become too strict with others and take on too much work.",b:"Life moves through learning, advice and a good name.",n:"People see a teacher or an adviser. The name suits education, law, finance and writing.",a:"The sense of duty is very strong, and rest is forgotten.",c:"The person shares knowledge without asking for praise",cm:"Respect comes by itself and stays for a long time.",job:"teaching, law, finance, writing",tip:"Read two pages every day and thank one teacher."},
+{who:"The days are 4, 13, 22 and 31",facts:"Colours: Grey, electric blue; Good days: Saturday, Sunday, Monday; Best numbers: 1, 3, 5, 6",text:"Number 4 sees the other side of every matter. The person asks why, does not follow old habits and works hard for change.",
+ m:"The person thinks in a new way and is not afraid to question a rule.",h:"The person can argue without wanting to, and friendships need time.",b:"Life takes unusual turns, and steady work makes them useful.",n:"People see someone who is different. The name suits technology, reform, research and repair.",a:"The wish to be different is very strong, and the person can feel alone in a group.",c:"The person uses numbers 1, 3, 5 or 6 for name, phone and house",cm:"The new ideas find people who support them.",job:"technology, engineering, research, social work",tip:"Put your desk in order before you sleep, and agree with one good point before you argue."},
+{who:"The days are 5, 14 and 23",facts:"Colours: Light grey, white, light shades; Good days: Wednesday, Friday; Best numbers: 5 and every other number",text:"Number 5 is quick. The person thinks fast, makes friends with everyone and gets up again after every fall.",
+ m:"The person is fast, friendly and good at trade and talk.",h:"The person gets tired of slow work and can live on nerves. Regular sleep is important.",b:"Life moves through change, travel, trade and many contacts.",n:"People see a quick and friendly person. The name suits trade, sales, media and travel.",a:"Everything happens fast, and the person starts more than can be finished.",c:"The person finishes one task before the next one starts",cm:"Speed turns into real income.",job:"trade, sales, media, accounts",tip:"Take a slow walk without the phone, and keep one fixed time for rest."},
+{who:"The days are 6, 15 and 24",facts:"Colours: Blue, rose, pink; Good days: Tuesday, Thursday, Friday; Best numbers: 3, 6, 9",text:"Number 6 attracts people. The person loves a beautiful home, good food, music and guests.",
+ m:"The person is loved easily, cares for the home and enjoys beauty.",h:"The person holds on to an opinion once the heart has decided, and may spend too much on comfort.",b:"Life moves through relationships, family and art.",n:"People feel attracted to the name. It suits beauty, clothes, food, music, hotels and design.",a:"Love and comfort come first, and money needs a written plan.",c:"The person sets a monthly limit for comfort and gifts",cm:"Beauty and savings grow together.",job:"design, beauty, hospitality, music",tip:"Do one task for the family every day, and keep fresh flowers or a clean corner at home."},
+{who:"The days are 7, 16 and 25",facts:"Colours: Pale green, white, yellow; Good days: Sunday, Monday; Best numbers: 1, 2, 7",text:"Number 7 lives partly in its own world. The person likes books, travel, water and big questions.",
+ m:"The person is independent, thinks deeply and has unusual ideas about faith.",h:"The person hides worries and lets practical work wait.",b:"Life moves through study, travel and inner growth.",n:"People see a thoughtful person. The name suits writing, research, travel, healing and spiritual work.",a:"The inner world is very strong, and the person needs someone for practical matters.",c:"The person has a partner or a manager who looks after money and dates",cm:"Deep ideas become finished work.",job:"writing, research, travel, spiritual work",tip:"Sit quietly for five minutes, and tell one trusted person what worries you."},
+{who:"The days are 8, 17 and 26",facts:"Colours: Dark grey, dark blue, purple; Good days: Saturday, Sunday, Monday; Best numbers: 1, 3, 5, 6",text:"Number 8 goes deep. The person feels alone at times, shows little on the outside and has a warm heart inside.",
+ m:"The person is serious, patient and able to carry great responsibility.",h:"Others misunderstand the person, because feelings are not spoken.",b:"Life builds slowly, and the results of honest work stay.",n:"People see a serious person. The name suits law, land, building, public service and long projects.",a:"Life feels heavy at times, and success comes through steady work.",c:"The person uses numbers 1, 3, 5 or 6 for name, phone and house, and speaks openly about feelings",cm:"The load becomes lighter, and patience brings its result.",job:"law, land, building, public service",tip:"Help one older or poor person on Saturday, and tell your family how your day was."},
+{who:"The days are 9, 18 and 27",facts:"Colours: Red, rose, crimson; Good days: Tuesday, Thursday, Friday; Best numbers: 3, 6, 9",text:"Number 9 fights for its goal. The person has courage, energy and a talent for organising people.",
+ m:"The person is brave, active and able to organise others.",h:"The person can speak in anger and hurry, and small accidents come from haste.",b:"Life moves through action, competition and the protection of others.",n:"People see strength. The name suits sport, uniform, engineering, surgery and building.",a:"Energy is very high, and it needs sport or hard work every day.",c:"The person waits one night before answering in anger",cm:"The same fire builds respect in place of quarrels.",job:"sport, uniform, engineering, organising",tip:"Walk fast for fifteen minutes, and drive slowly on days of anger."}];
+const o=["@ch 4 | Each number in full | One page for every number, so that you can read a birth number, a name or a repeated number at once.","@can read the Mulank and the Bhagyank of any person; say how a name number appears to others; give one free habit for every number",
+">> Keep this chapter open while you practise. Read the page of your own Mulank first, and then the page of someone who lives with you.","The first line of every list speaks about the Mulank, which is the main factor. The Bhagyank and the name add to it."];
+X.forEach((x,n)=>{if(!n)return;o.push("====");o.push(`%planet ${P[n]} | Number ${n} | ${x.who}`,`%facts ${x.facts}`,x.text,`%list number${n} | Number ${n} in a person`,
+`!if The Mulank is ${n} :: ${x.m} ^ Cheiro, Book of Numbers, page ${G[n]} =${n===4||n===8||n===7?"~":"+"}3`,
+`!if The Mulank is ${n}, and the person is tired or under pressure :: ${x.h} ^ Cheiro, Book of Numbers, page ${G[n]} =-2`,
+`!if The Bhagyank is ${n} :: ${x.b} ^ Modern practice =+2`,
+`!if The name adds up to ${n} :: ${x.n} ^ Cheiro, Book of Numbers, page ${G[n]} =+2`,
+`!combo The Mulank, the Bhagyank and the name number are all ${n} :: ${x.a} ^ Modern practice =~4`,
+`!combo The Mulank is ${n}. ${x.c}. :: ${x.cm} ^ Modern practice =+4`,
+`**Fields that suit it:** ${x.job[0].toUpperCase()+x.job.slice(1)}.`,`!remedy ${x.tip}`);});
+o.push("====",`### The nine numbers side by side`,`| Number | Asks for | Gets tired of |
+| 1 | It asks for freedom. | It gets tired of orders. |
+| 2 | It asks for kindness. | It gets tired of loud people. |
+| 3 | It asks for respect. | It gets tired of disorder. |
+| 4 | It asks for a fair hearing. | It gets tired of old habits. |
+| 5 | It asks for change. | It gets tired of waiting. |
+| 6 | It asks for love. | It gets tired of quarrels. |
+| 7 | It asks for quiet. | It gets tired of small talk. |
+| 8 | It asks for trust. | It gets tired of being judged. |
+| 9 | It asks for action. | It gets tired of delay. |
+### A worked reading: Leela
+Leela was born on 30 October 1979. Her Mulank is 3, and her Bhagyank is 3 too. Her full name is Leela Rao.
+%data nw_LEELA_RAO
+Her name adds up to 9, the number of Mars. In the list of number 3, lines 1 and 3 are present.
+%reading list=number3 rows=1,3
+Her nature and her road of life both ask for learning, order and a good name. The name 9 is a friend of 3, so people see courage in the teacher.
+===
+!together The Mulank, the Bhagyank and the name support each other :: The support is much bigger. Say the shared quality first, because the person will recognise it at once. ^ Modern practice
+!together The person lives only the tired side of the number :: The pressure is much bigger. Begin with rest and one small habit, and speak about talent later. ^ Modern practice
+!together The Mulank shows one nature, and the name shows another one :: Both are close. Others see the name first, and the family knows the Mulank. ^ Cheiro, Book of Numbers, page 78
+!mistake Reading only the Mulank and calling it the whole person. :: One number describes about a ninth of all people. The birth chart describes one person.
+!mistake Telling a person with number 4 or 8 that life will be hard. :: Say that patience and new ideas are the strength of these numbers.
+!point The Mulank shows the nature, the Bhagyank shows the road, and the name shows how others see the person.
+!point Every number has a good side and a tired side.
+!point A free habit builds the good side.
+?? A person has Mulank 9 and speaks in anger. Which habit helps? :: The person waits one night before answering, and walks fast for fifteen minutes every day.
+?? Which colours belong to number 5? :: Light grey, white and other light shades belong to number 5.`);
+require("fs").writeFileSync(__dirname+"/../en/04.txt",o.join("\n")+"\n");

@@ -1,0 +1,22 @@
+@ch 3 | Friends and the best choice | This is the heart of the method. Repeat these sheets until you know the table.
+%sheets
+%sheet easy | 5 | 10 | Does the number suit? The first round
+%drill fit n=16 seed=133
+%sheet easy | 5 | 10 | Does the number suit? The second round
+%drill fit n=16 seed=134
+%sheet easy | 5 | 10 | Does the number suit? The third round
+%drill fit n=16 seed=135
+%sheet easy | 5 | 10 | Does the number suit? The fourth round
+%drill fit n=16 seed=136
+%sheet medium | 5 | 15 | The best numbers for a birth date: first round
+%drill best n=11 seed=137
+%sheet medium | 5 | 15 | The best numbers for a birth date: second round
+%drill best n=11 seed=138
+%sheet medium | 5 | 15 | The best numbers for a birth date: third round
+%drill best n=11 seed=139
+%sheet medium | 5 | 12 | The meaning of the friendship list
+%drill condmean list=fit,fitb n=9 seed=140 high=66
+%sheet hard | 5, 6 | 25 | Choose the best shop name: first round
+%drill choose kind=name n=4 seed=141
+%sheet hard | 5, 6 | 25 | Choose the best shop name: second round
+%drill choose kind=name n=4 seed=142

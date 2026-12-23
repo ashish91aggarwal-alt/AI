@@ -1,0 +1,56 @@
+@ch 16 | Naming day | Naming ceremony ke liye ek shaant forenoon aur ek kind star kaafi hai.
+@can birth ke baad ke usual days gin payenge; chhoti list se date check kar payenge; hour choose kar payenge
+>> Naam ready hai. Ab family aisa din chahti hai jis par sab aa sakein. Aapko us town ka calendar chahiye jisme tithi aur star ho.
+Zyadatar families mein naming ceremony dasve, gyarahve ya barahve din hoti hai. Birth ka din day 1 ginte hain. Yeh din nikal jaayein, to baad ka koi bhi achha din sahi hai.
+!rule Paraskara Grihya Sutra 1.17 :: Birth ke baad dasve din father naam dete hain.
+!rule Muhurta Chintamani 5.11 :: Gyarahva aur barahva din achhe hain, jab weekday kind ho aur star soft, fixed, light ya movable ho.
+### Din ki list
+%list nameday | Naming ka din
+!if Din birth ke baad 10th, 11th ya 12th hai :: Naming apne sahi time par hai. ^ Muhurta Chintamani 5.11 =+3
+!if Sahi din nikal gaye hain :: Baad ka achha din choose karte hain, aur koi nuksan nahi hota. ^ Kalaprakasika 3 =~1
+!if Star Ashwini, Rohini, Mrigashira, Ardra, Punarvasu, Pushya, Uttara Phalguni, Hasta, Swati, Anuradha, Shravana, Dhanishta, Shatabhisha ya Revati hai :: Star naam ko support karta hai. ^ Kalaprakasika 3 =+3
+!if Star baaki stars mein se ek hai :: Family din choose kar sakti ho, to doosra din behtar hai. ^ Kalaprakasika 3 =-2
+!if Din Monday, Wednesday, Thursday ya Friday hai :: Weekday bachche ke liye kind hai. ^ Kalaprakasika 3 =+2
+!if Tithi 4, 6, 8, 9, 10, 14, full Moon ya new Moon hai :: Naming ek din aage ya peeche ho jaati hai. ^ Kalaprakasika 3 =-2
+!if Is din Surya naye sign mein jaata hai :: Family doosra din leti hai. ^ Muhurta Chintamani 5.11 =-2
+!if Fixed sign rise ho raha hai :: Jo naam hamesha rehna hai, uske liye yeh sabse achha rising sign hai. ^ Kalaprakasika 3 =+3
+!if Dual sign rise ho raha hai, aur us hour ke chart mein house 8 khaali hai :: Rising sign achha hai, aur chart saaf hai. ^ Kalaprakasika 3 =+2
+!if Ceremony afternoon mein rakhi hai :: Hour badalte hain, kyunki naming forenoon mein hoti hai. ^ Kalaprakasika 3 =-2
+!if Maa ya bachche ki tabiyat theek nahi hai :: Ceremony wait karti hai, aur doctor pehle aate hain. ^ Modern practice =-4
+### Special combinations
+!combo Din ka star achha hai, weekday kind hai, aur birth star se ginti achhi hai :: Din aur bachcha ek doosre ke liye sahi hain. ^ Kalaprakasika 3 =+4
+!combo Us hour ke chart mein Guru house 1, 4, 5, 7, 9 ya 10 mein hai, aur Budh house 1, 4, 7 ya 10 mein hai :: Naam ke liye hour bahut achha hai. ^ Kalaprakasika 3 =+5
+!combo Tithi weak hai, star list mein nahi hai, aur aadhi family travel kar rahi hai :: Zyada shaant din ka wait kijiye. ^ Modern practice =-4
+===
+### Birth star se kaise ginein
+%steps Giniye. :: Birth star se din ke star tak giniye. Birth star 1 hai. || Nau hataiye. :: Number 9 se bada ho, to 9 hataate jaaiye jab tak 9 ya usse kam na bache. || Jo bacha hai, use padhiye. :: 2, 4, 6, 8 aur 9 achhe hain. 3, 5 aur 7 nahi lete, aur 1 mixed hai.
+^ Common tradition
+### Ek worked example: Tejal ki naming
+Tejal ka birth Wednesday, 2 December 2026 ko Jaipur mein Uttara Phalguni star mein hua.
+| Date{24} | Birth ke baad din{16} | Tithi aur star | Result |
+| 11 December, Friday | 10 | Bright tithi 2 11:25 tak hai, aur star Purva Ashadha hai. | Star list mein nahi hai. |
+| 12 December, Saturday | 11 | Bright tithi 3 14:10 tak hai, aur star Uttara Ashadha hai. | Saturday kind weekday nahi hai, aur star list mein nahi hai. |
+| 13 December, Sunday | 12 | Bright tithi 4 16:50 tak hai, aur star Shravana hai. | Tithi 4 nahi lete. |
+| 14 December, Monday | 13 | Bright tithi 5 19:20 tak hai, aur star 09:15 tak Shravana hai. | Tithi, star aur weekday achhe hain. |
+Uttara Phalguni star 12 hai aur Shravana star 22 hai. Aap 11 stars ginte hain. 11 mein se 9 hataane par 2 bachta hai, aur yeh achha hai.
+14 December ko Sagittarius 07:25 se 09:30 tak rise hota hai. Yeh dual sign hai, aur is hour ka house 8, yaani Cancer, khaali hai. Jaipur mein is Monday ka Rahu Kaal lagbhag 08:25 par shuru hota hai. Isliye family 07:35 aur 08:20 ke beech naam deti hai.
+%reading list=nameday rows=2,3,5,9
+===
+### Ghar par ek simple ceremony
+1. Family nahane ke baad saath baithti hai, aur diya jalate hain.
+2. Ghar ke ek bade chhoti si prayer bolte hain.
+3. Father, mother ya bua bachche ke kaan mein naam dheere se bolte hain, aam taur par teen baar.
+4. Sab log ek baar naam zor se bolte hain.
+5. Family kuch meetha baantti hai, aur baby phir so jaata hai.
+!tip Har family aur har faith ke customs alag hain. Pehle ghar ke badon se poochhiye. Aapka calendar sirf din choose karne mein help karta hai.
+!remember Birth ko 21 days ke andar register karna zaroori hai. Certificate naam ke bina bhi ban sakta hai. India mein naam baad mein jod sakte hain, pehle saal mein bina fee ke. Local office se poochhiye, kyunki rules badalte hain.
+!together Star, weekday aur tithi achhe hain :: Support bahut bada hai. Din fix kijiye aur invitations bhejiye. ^ Modern practice
+!together Din family ko suit karta hai, lekin star, tithi aur weekday teeno weak hain :: Pressure bahut bada hai. Is din chhoti si prayer rakhiye, aur ceremony behtar din par rakhiye. ^ Modern practice
+!together Din sahi barahva din hai, lekin tithi weak hai :: Dono kareeb hain. Kuch families sahi din hi rakhti hain. Doosri do din wait karti hain. Dono raste sahi hain. ^ Kalaprakasika 3
+!mistake Date ki wajah se thaki hui maa ko bheed wale hall mein laana. :: Health pehle aati hai. Ghar par chhoti ceremony bhi poori hai.
+!mistake Birth ke papers ko naming day tak rokna. :: Birth ko time par register kijiye, aur naam baad mein jodiye.
+!point Usual days 10, 11 aur 12 hain, aur baad ka achha din bhi sahi hai.
+!point Star, weekday aur tithi pehle check hote hain, aur hour unke baad aata hai.
+!point Ceremony forenoon mein hoti hai.
+?? Ek bachche ka birth 3 March ko hua. Barahva din kaun si date ko hai? :: Birth ka din day 1 hai, isliye 14 March barahva din hai.
+?? Naming star birth star se number 16 hai. Kya yeh achha hai? :: 16 mein se 9 hataane par 7 bachta hai. 7 nahi lete, isliye doosra din behtar hai.

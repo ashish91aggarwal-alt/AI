@@ -1,0 +1,27 @@
+@level 3 | Logon aur kaam ke names | Aap bachchon, adults, couples aur businesses ki lists ki practice karenge, aur real situations ke points jodenge. | har line ko ek sentence mein samjhana; support aur pressure jodna; kai names mein se choose karna
+@ch 7 | Logon ke names | Course ke teesre part ki lists yaad kijiye, aur phir points jodiye.
+%sheets
+%sheet medium | 15 | 15 | Bachche ka naam: list
+%drill condmean list=childname n=9 seed=182 high=66
+%sheet medium | 15 | 12 | Bachche ka naam: points jodiye
+%drill points rows=childname:2,childname:4,childname:8,childname:10,childname:11
+%sheet medium | 15 | 12 | Bachche ka naam: jab family agree na kare
+%drill points rows=childname:1,childname:6,childname:10,childname:12
+%sheet medium | 16 | 15 | Naming day
+%drill condmean list=nameday n=9 seed=185 high=66
+%sheet medium | 17 | 15 | Twins, bhai aur behen
+%drill condmean list=siblings n=9 seed=186 high=66
+%sheet medium | 18 | 15 | Adult ka present naam
+%drill condmean list=ownname n=9 seed=187 high=66
+%sheet medium | 18 | 12 | Naam rakhein ya badlein? Pehla case
+%drill points rows=ownname:1,ownname:5,ownname:8
+%sheet medium | 18 | 12 | Naam rakhein ya badlein? Doosra case
+%drill points rows=ownname:6,ownname:9,ownname:4
+%sheet medium | 19 | 15 | Shaadi ke baad names
+%drill condmean list=spousename n=9 seed=190 high=66
+%sheet medium | 19 | 12 | Couple ke numbers
+%drill condmean list=couple n=6 seed=191 high=66
+%sheet medium | 20 | 15 | Pet name, stage name aur signature
+%drill condmean list=secondname,signature n=9 seed=192 high=66
+%sheet medium | 15 to 20 | 18 | Logon ke liye special combinations
+%drill condmean list=childname,siblings,ownname,couple,signature n=9 seed=193 high=66

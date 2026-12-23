@@ -1,0 +1,55 @@
+@ch 6 | From letters to numbers | Every English letter has a value, and a name becomes a number in three steps.
+@can write the value of every letter from memory; find the number of one word and of a full name; choose which form of a name to calculate
+>> You need a pencil for this chapter. After ten names the values stay in your memory.
+### The values of the letters
+!rule Cheiro, Book of Numbers, page 70 :: The letters have the values 1 to 8. No letter has the value 9.
+%data letters
+### The same table in the order of the alphabet
+%data alpha
+!tip Learn five short words for the big groups. BAKER uses 2, 1, 2, 5 and 2. Say the values aloud while you write them.
+===
+### Three steps to the number of a name
+%steps Write the values. :: Write one value under every letter. For MEERA you write 4, 5, 5, 2 and 1. || Bring every word to one digit. :: MEERA gives 17, and 1 plus 7 is 8. JOSHI also gives 17 and 8. || Add the digits of the words. :: 8 plus 8 is 16. This is the [[compound number|the total of a name before it is brought to one digit]]. 1 plus 6 is 7. This is the name number.
+%data nw_MEERA_JOSHI
+!rule Cheiro, Book of Numbers, page 87 :: Every word of a name is first brought to its own single digit. Then these digits are added.
+### A name with one word
+When only one word is used, the total of its letters is the compound number.
+%data nw_ROHAN
+### Why the words are kept apart
+If you add all letters of Meera Joshi in one line, you get 34. With the right method you get 16. The last digit is 7 in both ways, but the compound number is different. So the steps matter.
+===
+### Which form of the name do you calculate?
+%list whichname | Which form of the name to calculate
+!if The person is called by the first name everywhere :: The first name is the main name. ^ Cheiro, Book of Numbers, page 117 =+3
+!if The full name stands on work papers, on a website or on a door sign :: The full name is the main name for work. ^ Cheiro, Book of Numbers, page 118 =+3
+!if Family members use a pet name :: The pet name speaks for the life at home, and it does not count for work. ^ Cheiro, Book of Numbers, page 118 =+1
+!if A title such as Doctor is used every day with the name :: The title is counted, because people hear it as a part of the name. ^ Cheiro, Book of Numbers, page 117 =+2
+!if A person has two first names, but uses only one :: Only the name that is used is counted. ^ Cheiro, Book of Numbers, page 118 =+2
+!if A middle letter is always written, as in Devika R Nair :: The letter is a word of its own and is counted. ^ Cheiro, Book of Numbers, page 88 =+1
+!if The name in the passport is never used in speech :: It matters for papers only, and it is the weakest form for a reading. ^ Modern practice =~1
+!if The person uses many spellings at the same time :: No spelling is strong. Choose one, and use it everywhere. ^ Modern practice =-2
+!if The name is written in Hindi or in another Indian script :: Use the English spelling that the person writes most often. ^ Modern practice =~1
+### Special combinations
+!combo The first name and the full name both suit the Mulank :: Home and work receive the same support. ^ Modern practice =+4
+!combo The first name suits, but the full name on the work papers does not :: The person feels well at home and has to work harder for attention in the office. A middle letter can be tested. ^ Modern practice =~4
+!combo The name on the papers, the name on the website and the signature are three different spellings :: People cannot remember the name. Make all three the same before you think about numbers. ^ Modern practice =-4
+===
+### A worked choice: which name counts for Doctor Leela Rao?
+Leela is a doctor in a small clinic. Patients say "Doctor Leela". Her door sign says "Dr Leela Rao". At home everyone calls her Leela.
+%data pd_LEELA__DOCTOR_LEELA__DR_LEELA_RAO
+For her home life you read Leela, which gives 8. In the clinic you read Doctor Leela, which gives 17 and 8. Both have no special link with her Mulank 3. The door sign gives 15 and 6, and 6 is a friend of 3. So the door sign helps most, and she prints this form on her cards and on her website.
+%reading list=whichname rows=1,4
+### Another letter table
+Some people know a table in which the letters simply run from 1 to 9 and then start again. It gives other totals.
+%data pyth
+Both tables are used today. Never mix them. All totals in this book use the first table, because the meanings of the compound numbers belong to it.
+!together One form of the name is used everywhere, and it suits :: The support is much bigger. Nothing needs to change. ^ Modern practice
+!together Several spellings are in use, and none of them suits :: The pressure is much bigger. Choose one good spelling and use it in every place where no legal paper is needed. ^ Modern practice
+!together The home name suits and the work name does not, or the other way round :: Both are close. Say that each name speaks for its own part of life. ^ Cheiro, Book of Numbers, page 118
+!mistake Writing 9 for the letter I. :: In this table I has the value 1, and no letter has the value 9.
+!mistake Counting a pet name for a business question. :: Use the name that customers and papers use.
+!point A, I, J, Q and Y have the value 1.
+!point Every word is brought to one digit before the words are added.
+!point The name that is used most is the name that counts.
+?? Find the number of KABIR. :: K is 2, A is 1, B is 2, I is 1 and R is 2. The total is 8, so the name number is 8.
+?? Find the number of KABIR KHAN. :: KABIR gives 8. KHAN gives 2, 5, 1 and 5, which is 13 and then 4. 8 plus 4 is 12, and 1 plus 2 is 3.

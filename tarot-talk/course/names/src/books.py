@@ -1,0 +1,15 @@
+import json
+T=json.load(open('theme.json'));T["levels"]=["#9a6200","#1f5f96","#9a6200","#2f6b4f","#7a3f86","#b0431e","#10294a"]
+def w(d,o): json.dump(o,open(d+'/book.json','w'),indent=1,ensure_ascii=False)
+LE=["Start","The ground: letters and numbers","The sound of a name","Names for people","Names for work","Numbers around us","The whole reading"]
+LH=["Start","Base: letters aur numbers","Naam ki sound","Logon ke naam","Kaam aur business ke naam","Humare aas paas ke numbers","Poori reading"]
+E=dict(title="Name and Number Astrology",subtitle="The complete course in names, numbers and the birth star",blurb="Learn to choose a name for a child, for yourself, for a spouse and for a business, and to read the number of a car, a phone, a house and a year.",lang="en",theme=T,knowsBasic=True,levels=LE,charts="..",file="name-number-course-english",out="../out",today="2026-12-23")
+H=dict(E,title="Naam aur Number Astrology",subtitle="Naam, numbers aur birth star ka complete course",blurb="Bachche, apne, spouse aur business ka naam chunna seekhiye, aur car, phone, ghar aur saal ka number padhna seekhiye.",lang="hi",levels=LH,file="name-number-course-hinglish")
+E["words"]={"level":"Part"};H["words"]={"level":"Part"};w("en",E);w('hi',H)
+w('en-quick',dict(E,title="Name and Number Quick Notes",subtitle="The whole course on a few pages",blurb="Every condition, special combination, combined result, common mistake and point to remember, for quick use at the table.",levels=["Quick notes"],mainBook="../en",guideSkip=[37,38],file="name-number-quick-notes-english"))
+w('hi-quick',dict(H,title="Naam aur Number Quick Notes",subtitle="Poora course kuch pages mein",blurb="Har condition, special combination, combined result, common mistake aur yaad rakhne wale points, client ke saath jaldi dekhne ke liye.",levels=["Quick notes"],mainBook="../hi",guideSkip=[37,38],file="name-number-quick-notes-hinglish"))
+PE=["Start","Sums by hand","The sound of a name","Names for people and work","Numbers around us","Complete cases","Tests, answers and forms"]
+PH=["Start","Haath se calculation","Naam ki sound","Logon aur kaam ke naam","Humare aas paas ke numbers","Poore cases","Tests, answers aur forms"]
+P=dict(practice=True,charts="../practice",mainCharts="../charts.json")
+w('en-practice',dict(E,title="Name and Number Practice Sheets",subtitle="Sums, names, cars, houses, complete cases and three tests, with every answer",blurb="For pen and paper, with new practice people. Study the Name and Number Astrology course first.",levels=PE,mainBook="../en",words={"chapter":"Set","level":"Part","after":"After this part you will be able to"},file="name-number-practice-book-english",**P))
+w('hi-practice',dict(H,title="Naam aur Number Practice Sheets",subtitle="Calculation, naam, car, ghar, poore cases aur teen tests, har answer ke saath",blurb="Pen aur paper ke liye, naye practice logon ke saath. Pehle Naam aur Number Astrology course padhiye.",levels=PH,mainBook="../hi",words={"chapter":"Set","level":"Part","after":"Is part ke baad aap yeh kar paayenge"},file="name-number-practice-book-hinglish",**P))

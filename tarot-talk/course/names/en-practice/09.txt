@@ -1,0 +1,27 @@
+@level 4 | Numbers around us | You will add number plates, phone numbers, house numbers and years, and choose the best one from several free numbers. | read a number plate; compare phone numbers; judge a house number; find the personal year
+@ch 9 | Cars and bikes | The last four digits are read first, and the full plate is the second judge.
+%sheets
+%sheet easy | 25 | 10 | The last four digits
+%drill totals kind=car n=16 seed=204
+%sheet medium | 25 | 15 | The full number plate: first round
+%drill plates n=8 seed=205
+%sheet medium | 25 | 15 | The full number plate: second round
+%drill plates n=8 seed=206
+%sheet medium | 25 | 15 | The full number plate: third round
+%drill plates n=8 seed=207
+%sheet hard | 5, 25 | 25 | Choose the best number for the car: first round
+%drill choose kind=car n=5 seed=208
+%sheet hard | 5, 25 | 25 | Choose the best number for the car: second round
+%drill choose kind=car n=5 seed=209
+%sheet hard | 5, 25 | 25 | Choose the best number for the car: third round
+%drill choose kind=car n=5 seed=210
+%sheet medium | 25 | 15 | The vehicle and its owner
+%drill condmean list=carfit n=9 seed=211 high=66
+%sheet easy | 25 | 10 | The total of a vehicle
+%drill condmean list=carnumber n=8 seed=212 high=66
+%sheet medium | 26 | 15 | The vehicle in the birth chart
+%drill condmean list=carchart n=9 seed=213 high=66
+%sheet medium | 26 | 15 | The colour and the day of delivery
+%drill condmean list=carcolour,carday n=9 seed=214 high=66
+%sheet medium | 25 | 12 | A dream number with a price: add the points
+%drill points rows=carfit:2,carfit:6,carfit:10

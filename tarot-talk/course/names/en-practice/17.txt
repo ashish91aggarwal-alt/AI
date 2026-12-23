@@ -1,0 +1,58 @@
+@level 6 | Tests, answers and forms | You will test yourself, check your work and copy the empty forms for your clients. | read under time pressure; find your own weak place; use the forms in a real session
+@ch 17 | Three tests | Each test takes one hour and has 50 points. Wait at least one week between two tests.
+%sheets
+%sheet hard | 1 to 36 | 60 | Test 1
+%marks Name || Date || Points out of 50
+**Question 1.** You receive two points for every line.
+%drill fullnames n=5 seed=811
+**Question 2.** You receive two points for every line.
+%drill dates n=5 seed=812
+====
+**Question 3.** You receive two points for every line.
+%drill namesign n=5 seed=813
+**Question 4.** You receive five points for every person.
+%drill choose kind=car n=2 seed=814
+====
+**Question 5.** You receive one point for every line.
+%drill condmean list=childname,ownname,carfit n=5 seed=815 high=60
+====
+**Question 6.** You receive five points. Neha compares three flats in Indore. Flat **109** is bright, and its papers are clear. Weigh it.
+%drill case kind=homefit who=neha options=109__213__1204 pick=1
+@@ **Your answer:** "Flat 109 gives 1, your own number, and the practical side is good. Let a lawyer read the papers, and then decide."
+%sheet hard | 1 to 36 | 60 | Test 2
+%marks Name || Date || Points out of 50
+**Question 1.** You receive two points for every line.
+%drill fullnames n=5 seed=821
+**Question 2.** You receive two points for every line.
+%drill dates n=5 seed=822
+====
+**Question 3.** You receive two points for every line.
+%drill namesign n=5 seed=823
+**Question 4.** You receive five points for every person.
+%drill choose kind=phone n=2 seed=824
+====
+**Question 5.** You receive one point for every line.
+%drill condmean list=bizname,partners,homefit n=5 seed=825 high=60
+====
+**Question 6.** You receive five points. Yogita bakes at home. The name **Yogita Cakes** is free, easy to say, and shows the work. Weigh it.
+%drill case kind=bizname who=yogita options=Yogita_Cakes__Cake_Corner__Sweet_Oven pick=1 more=2,3,11
+@@ **Your answer:** "The name is free, clear and carries your own name. Its number is neutral, and this is no problem. Take it, and choose a friendly phone number."
+%sheet hard | 1 to 36 | 60 | Test 3
+%marks Name || Date || Points out of 50
+**Question 1.** You receive two points for every line.
+%drill fullnames n=5 seed=831
+**Question 2.** You receive two points for every line.
+%drill dates n=5 seed=832
+====
+**Question 3.** You receive two points for every line.
+%drill namesign n=5 seed=833
+**Question 4.** You receive five points for every person.
+%drill choose kind=house n=2 seed=834
+====
+**Question 5.** You receive one point for every line.
+%drill condmean list=phonefit,spousename,launch n=5 seed=835 high=60
+====
+**Question 6.** You receive five points. Vinay wants to buy a delivery scooter. Weigh the number that ends in **2130**.
+%drill case kind=carfit who=vinay options=KA_05_M_2130__KA_05_M_4400__KA_05_M_1610 pick=1
+@@ **Your answer:** "The number 2130 gives 6, a friend of your birth number 3. Wear a helmet, and check the brakes every month."
+!tip With 40 points or more you can begin to read for friends. With fewer than 30 points, repeat the sheets of the question in which you lost the most points.

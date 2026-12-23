@@ -1,0 +1,28 @@
+@ch 10 | Phones, houses aur towns | Practical baatein pehle aati hain. Jab kai choices barabar achhi hon, tab number ek chhoti si help deta hai.
+%sheets
+%sheet easy | 27 | 12 | Phone numbers: pehla round
+%drill totals kind=phone n=12 seed=216
+%sheet easy | 27 | 12 | Phone numbers: doosra round
+%drill totals kind=phone n=12 seed=217
+%sheet hard | 5, 27 | 25 | Best phone number choose kijiye: pehla round
+%drill choose kind=phone n=5 options=3 seed=218
+%sheet hard | 5, 27 | 25 | Best phone number choose kijiye: doosra round
+%drill choose kind=phone n=5 options=3 seed=219
+%sheet medium | 27 | 15 | Phone number aur insaan
+%drill condmean list=phonenumber,phonefit n=9 seed=220 high=66
+%sheet medium | 27 | 12 | Purana number jo sab jaante hain: points jodiye
+%drill points rows=phonefit:4,phonefit:8,phonefit:7
+%sheet easy | 28 | 10 | House numbers aur flats
+%drill totals kind=house n=16 seed=222
+%sheet hard | 5, 28 | 25 | Best flat choose kijiye: pehla round
+%drill choose kind=house n=5 seed=223
+%sheet hard | 5, 28 | 25 | Best flat choose kijiye: doosra round
+%drill choose kind=house n=5 seed=224
+%sheet medium | 28 | 15 | Ghar ka total
+%drill condmean list=homenumber n=9 seed=225 high=66
+%sheet medium | 28 | 12 | Ghar aur uska owner
+%drill condmean list=homefit n=9 seed=226 high=66
+%sheet medium | 28 | 12 | Achha number, lekin kharab papers: points jodiye
+%drill points rows=homefit:1,homefit:5,homefit:6
+%sheet medium | 29 | 15 | Insaan aur town
+%drill condmean list=townlist,townnumber n=9 seed=228 high=66

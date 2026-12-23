@@ -1,0 +1,69 @@
+@ch 7 | Compound numbers | Last step se pehle ke total ki apni picture hoti hai, aur woh dikhata hai ki naam ke peeche kya khada hai.
+@can naam ka compound number nikaal payenge; bata payenge ki woh easy hai, mixed hai ya dhyan maangta hai; same single digit wali do spellings compare kar payenge
+>> Do names ka end 6 par ho sakta hai, phir bhi dono ek jaise nahi lagte. Ek 15 se aaya hai aur doosra 24 se. Last step se pehle ka yeh number compound number hai.
+**Compound number** chhupa hua influence dikhata hai. Single digit dikhata hai ki insaan doosron ko kaisa lagta hai.
+!rule Cheiro, Book of Numbers, page 78 :: Single number dikhata hai ki insaan doosron ki nazron mein kaisa hai. Compound number insaan ke peeche ke influences dikhata hai.
+### Kaun se compound numbers kis digit par jaate hain
+%data compounds
+### Teen groups
+| Easy | Mixed | Dhyan chahiye |
+| 10, 15, 17, 19, 21, 23, 24, 25, 27, 32, 37 | 13, 14, 20, 30, 31, 51 | 11, 12, 16, 18, 22, 26, 28, 29, 43 |
+32 se bade numbers zyadatar kisi pehle wale number ko repeat karte hain.
+%data alias
+===
+### 10 se 21 tak ke compound numbers
+%list comp1 | 10 se 21 tak ke compound numbers
+!if Compound number 10 hai :: Yeh wheel of fortune hai. Naam famous hota hai, aur achha ya bura insaan ki apni wish decide karti hai. ^ Cheiro, Book of Numbers, page 79 =+2
+!if Compound number 11 hai :: Yeh chhupe hue opposition se dhyan maangta hai. Insaan promises do baar check karta hai aur secret plans se door rehta hai. ^ Cheiro, Book of Numbers, page 79 =-2
+!if Compound number 12 hai :: Yeh aisa insaan dikhata hai jo doosron ke plans ke liye bahut zyada deta hai. Clear limits chahiye. ^ Cheiro, Book of Numbers, page 79 =-2
+!if Compound number 13 hai :: Yeh change ka number hai. Purane plans khatam hote hain aur naye shuru hote hain, aur power ko kindness se use karna chahiye. ^ Cheiro, Book of Numbers, page 80 =~2
+!if Compound number 14 hai :: Yeh movement, paise aur logon se milne ka number hai. Yeh trade ke liye achha hai, aur doosron ki baat par liye gaye risk mein dhyan chahiye. ^ Cheiro, Book of Numbers, page 80 =~2
+!if Compound number 15 hai :: Yeh charm, achhi speech, music aur art deta hai. Yeh help aur paisa milne ke liye achha hai. ^ Cheiro, Book of Numbers, page 80 =+2
+!if Compound number 16 hai :: Yeh insaan se kehta hai ki jaldi plan kare aur ek second plan ready rakhe. ^ Cheiro, Book of Numbers, page 81 =-2
+!if Compound number 17 hai :: Yeh peace aur pyaar ka star hai. Insaan problems se upar uthta hai, aur naam yaad rakha jaata hai. ^ Cheiro, Book of Numbers, page 81 =+2
+!if Compound number 18 hai :: Yeh paise ya property par jhagde se dhyan rakhne ko kehta hai, family mein bhi. Likhe hue agreements help karte hain. ^ Cheiro, Book of Numbers, page 81 =-2
+!if Compound number 19 hai :: Yeh Surya ka number hai. Yeh happiness, success aur respect ka promise hai. ^ Cheiro, Book of Numbers, page 82 =+2
+!if Compound number 20 hai :: Yeh naye purpose ki call hai. Duniya wale results der se aate hain, aur patience chahiye. ^ Cheiro, Book of Numbers, page 82 =~2
+!if Compound number 21 hai :: Yeh crown hai. Lambi mehnat ke baad success aur respect aate hain. ^ Cheiro, Book of Numbers, page 82 =+2
+### 22 se 51 tak ke compound numbers
+%list comp2 | 22 se 51 tak ke compound numbers
+!if Compound number 22 hai :: Yeh ek achha insaan dikhata hai jo bahut easily trust karta hai aur der se samajhta hai. Second opinion help karti hai. ^ Cheiro, Book of Numbers, page 82 =-2
+!if Compound number 23 hai :: Yeh royal star hai. High position wale logon se help aati hai, aur plans successful hote hain. ^ Cheiro, Book of Numbers, page 82 =+2
+!if Compound number 24 hai :: Yeh position wale logon ki help deta hai, aur pyaar aur friendship se fayda deta hai. ^ Cheiro, Book of Numbers, page 83 =+2
+!if Compound number 25 hai :: Yeh experience se strength deta hai. Shuru ke tests ke baad success aati hai, kyunki insaan achhe se observe karta hai. ^ Cheiro, Book of Numbers, page 83 =+2
+!if Compound number 26 hai :: Yeh partners, loans aur doosron ki advice mein dhyan maangta hai. Sign karne se pehle har paper padhiye. ^ Cheiro, Book of Numbers, page 83 =-2
+!if Compound number 27 hai :: Yeh raja ka staff hai. Insaan ke apne ideas aur himmat achhe results aur authority laate hain. ^ Cheiro, Book of Numbers, page 83 =+2
+!if Compound number 28 hai :: Yeh bada promise dikhata hai jise protection chahiye. Jaldi saving shuru kijiye aur dheere trust kijiye, sabse zyada business mein. ^ Cheiro, Book of Numbers, page 83 =-2
+!if Compound number 29 hai :: Yeh uncertain promises aur aise friends dikhata hai jin par trust nahi kar sakte. Decisions ko clear facts ka wait karna chahiye. ^ Cheiro, Book of Numbers, page 83 =-2
+!if Compound number 30 hai :: Yeh soch ka number hai. Mind strong hai, aur insaan apni choice se paise ki baatein side mein rakh sakta hai. ^ Cheiro, Book of Numbers, page 83 =~2
+!if Compound number 31 hai :: Yeh soch aur doori ka number hai. Insaan akele achha kaam karta hai aur akela mehsoos kar sakta hai. ^ Cheiro, Book of Numbers, page 84 =~2
+!if Compound number 32 hai :: Yeh bahut saare logon ke mil kar kaam karne ka number hai. Insaan apne judgement par rahe to yeh lucky hai. ^ Cheiro, Book of Numbers, page 84 =+2
+!if Compound number 37 hai :: Yeh friendship, pyaar aur har tarah ki partnership ke liye achha hai. ^ Cheiro, Book of Numbers, page 84 =+2
+!if Compound number 43 hai :: Yeh bigde hue plans aur arguments dikhata hai. Doosri spelling zyada easy choice hai. ^ Cheiro, Book of Numbers, page 84 =-2
+!if Compound number 51 hai :: Yeh achanak progress aur fighter wali nature deta hai. Isse rivals bhi bante hain, isliye dhyan chahiye. ^ Cheiro, Book of Numbers, page 85 =~2
+### 52 se bade compound numbers
+!rule Modern practice :: Cheiro 52 par rukte hain, jo saal ke weeks ka number hai. Bade total ke liye digits ek baar jodiye aur naya number padhiye. 56 ke liye 5 aur 6 jodiye, aur 11 padhiye.
+!tip 52 se bade totals un names mein aate hain jinmein ek bahut lamba word ho. Kai words wale naam mein aap single digits jodte hain, isliye total chhota rehta hai.
+### Special combinations
+!combo Single digit Mulank ko suit karta hai, aur compound number easy hai :: Spelling isse achha result nahi de sakti. ^ Cheiro, Book of Numbers, page 88 =+4
+!combo Single digit Mulank ko suit karta hai, lekin compound number dhyan maangta hai :: Naam insaan par theek baithta hai, aur uske saath list ki ek habit honi chahiye. ^ Modern practice =~4
+!combo Insaan ka Mulank 4 ya 8 hai, aur naam se bhi 4 ya 8 aata hai :: Serious side double ho jaati hai. Naam abhi khula ho, to 1, 3, 5 ya 6 ke liye chhota sa change achha idea hai. ^ Cheiro, Book of Numbers, page 88 =-4
+!combo Chhote naam aur poore naam dono ka compound number easy hai :: Insaan ko ghar aur kaam dono jagah support milta hai. ^ Modern practice =+4
+===
+### Ek worked comparison: do spellings
+Devika Nair ek designer hain. Unka birth 21 July 1989 ko hua, isliye unka Mulank 3 aur Bhagyank 1 hai. Woh poochhti hain ki kya unke father ke naam ka letter R beech mein aana chahiye.
+%data nw_DEVIKA_NAIR
+%data nw_DEVIKA_R_NAIR
+Present naam se 10 aata hai, jo wheel of fortune hai, aur digit 1 aata hai. Lambe naam se 12 aur digit 3 aata hai. 3 unke Mulank ke same hai, lekin 12 dhyan maangta hai. 1 unke Bhagyank ke same hai, aur 10 easy hai.
+%reading list=comp1 rows=1
+Dono spellings ek ek jagah achhi hain. Present naam ka compound number behtar hai, us par koi kharcha nahi hai, aur sab use jaante hain. Woh wahi naam rakhti hain.
+!together Single digit suit karta hai, aur compound number easy hai :: Support bahut bada hai. Naam rakhiye aur calculate karna band kijiye. ^ Modern practice
+!together Single digit suit nahi karta, aur compound number dhyan maangta hai :: Pressure bahut bada hai. Naam abhi khula ho, to doosra choose kijiye. Naam purana ho aur usse pyaar ho, to wahi rakhiye. ^ Modern practice
+!together Single digit suit karta hai, lekin compound number dhyan maangta hai :: Dono kareeb hain. Naam ki doosri list dekhiye, yaani sound aur matlab. ^ Modern practice
+!mistake "Naam se 16 aata hai, isliye kuch bahut bura hoga." :: Number 16 sirf planning maangta hai. Ise advice ki tarah boliye, dhamki ki tarah kabhi nahi.
+!mistake Lambe naam ke saare letters ek line mein jodna. :: Pehle har word ko ek digit tak laiye, aur phir digits jodiye.
+!point Single digit woh hai jo doosre dekhte hain, aur compound number woh hai jo uske peeche khada hai.
+!point Easy numbers hain 10, 15, 17, 19, 21, 23, 24, 25, 27, 32 aur 37.
+!point Dhyan maangne wala number advice deta hai, darr kabhi nahi.
+?? Ek naam se 24 aata hai aur doosre se 33. Kya koi difference hai? :: Nahi. Number 33 ka matlab wahi hai jo 24 ka hai.
+?? 19 ki picture kaun si hai? :: 19 Surya ka hai. Yeh happiness, success aur respect ka promise hai.

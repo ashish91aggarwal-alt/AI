@@ -1,0 +1,58 @@
+@ch 5 | Numbers ki friendship | Kuch numbers ek doosre ke saath comfortable hain, aur isi se decide hota hai ki kaun sa number insaan ko suit karta hai.
+@can har birth number ke best numbers bata payenge; dhyan wale numbers nikaal payenge; dono birth numbers ko suit karne wala number choose kar payenge
+>> Yeh chapter poori method ka dil hai. Jab bhi insaan number choose kar sakta hai, aap is table par wapas aate hain.
+!rule Cheiro, Book of Numbers, page 34 aur page 43 :: Numbers 1, 2, 4 aur 7 friends hain. Numbers 3, 6 aur 9 friends hain. Number 5 ki har number se banti hai. Numbers 4 aur 8 ek doosre ko attract karte hain.
+### 4 aur 8 ke do rules
+!rule Cheiro, Book of Numbers, page 91 :: Birth number 4 ya 8 wale insaan ko aur zyada 4 aur 8 choose nahi karne chahiye. Naam, house aur dates ke liye numbers 1, 3, 5 aur 6 behtar hain. ~n 4 aur 8 ke liye number 9 bhi chhod dete hain.
+!rule Cheiro, Book of Numbers, page 90 :: Birth number 1 wale insaan ko duniya ke kaamon ke liye 4 choose nahi karna chahiye, jabki dono friends hain.
+### Har choice ke liye table
+%data friends
+| Table ka word{22} | Points | Matlab |
+| Same number | 3 | Number birth number ke same hai. |
+| Best number | 2 ya 3 | Number friend hai. 4 aur 8 ke liye chaaron best numbers 3 points dete hain. |
+| Yeh bhi easy | 1 | Dono sides mein se ek par number 5 hai. |
+| Koi khaas link nahi | Dono sides par 1 | Number na help karta hai, na disturb karta hai. |
+| Dhyan rakhiye | Pressure mein 2 | Number 4 ya 8 ki bhaari side ko aur badhata hai. |
+===
+### Chuna hua number insaan ko kaise suit karta hai
+Is book ki har list mein number birth number ko tab **suit** karta hai, jab table use same, best ya easy kehti hai. Jis number ka khaas link nahi hai, woh neutral hai.
+Yeh list naam, business, car, phone aur house ke liye use kijiye. Chune hue number ko Mulank se compare karte hain.
+%list fit | Chuna hua number aur Mulank
+!if Mulank 4 ya 8 nahi hai, aur chuna hua number Mulank ke same hai :: Number insaan ko apna sa lagta hai. ^ Cheiro, Book of Numbers, page 88 =+3
+!if Mulank 1, 2 ya 7 hai, aur chuna hua number 1, 2 aur 7 mein se koi doosra hai :: Number friend hai aur easily support karta hai. ^ Cheiro, Book of Numbers, page 34 =+2
+!if Mulank 3, 6 ya 9 hai, aur chuna hua number in teeno mein se koi doosra hai :: Number friend hai aur easily support karta hai. ^ Cheiro, Book of Numbers, page 43 =+2
+!if Mulank 5 hai, ya chuna hua number 5 hai :: Dono ki banti hai, kyunki Budh sabse friendship karte hain. ^ Cheiro, Book of Numbers, page 49 =+1
+!if Mulank 4 ya 8 hai, aur chuna hua number 1, 3, 5 ya 6 hai :: Number serious birth number mein light laata hai. ^ Cheiro, Book of Numbers, page 91 =+3
+!if Mulank 4 ya 8 hai, aur chuna hua number 4 ya 8 hai :: Bhaari side aur badi ho jaati hai, isliye doosra number behtar hai. ^ Cheiro, Book of Numbers, page 91 =-2
+!if Mulank 4 ya 8 hai, aur chuna hua number 9 hai :: Dono alag directions mein kheenchte hain, isliye doosra number behtar hai. ^ Cheiro, Book of Numbers, page 91 =-2
+!if Mulank 4 ya 8 hai, aur chuna hua number 2 ya 7 hai :: Number theek hai, lekin zyada help nahi laata. ^ Modern practice =~1
+!if Mulank 1 hai, aur chuna hua number 4 hai :: Dono friends hain, lekin paise aur kaam ke liye yeh number use nahi karte. ^ Cheiro, Book of Numbers, page 90 =~1
+!if Mulank aur chune hue number mein koi khaas link nahi hai :: Number na nuksan karta hai, na help deta hai. ^ Modern practice =~1
+### Bhagyank second judge hai
+%list fitb | Chuna hua number aur Bhagyank
+!if Chuna hua number Bhagyank ke same hai :: Number life ke lambe raste ko support karta hai. ^ Modern practice =+2
+!if Chuna hua number Bhagyank ka best number hai :: Number saalon tak thoda extra support deta hai. ^ Modern practice =+1
+!if Chune hue number ka Bhagyank se koi khaas link nahi hai :: Bhagyank koi vote nahi deta. ^ Modern practice =~1
+!if Bhagyank 4 ya 8 hai, aur chuna hua number 4, 8 ya 9 hai :: Life ka rasta halka number maangta hai. ^ Modern practice =-1
+===
+### Dono birth numbers ke best numbers
+Left column mein Mulank hai, aur top row mein Bhagyank hai. Box mein woh numbers hain jo dono ko suit karte hain, aur box ka pehla number sabse achha hai. Mulank ke points double gine jaate hain, kyunki Mulank pehle decide karta hai.
+%data pairs
+!example Meera ka Mulank 5 aur Bhagyank 7 hai. Row 5 mein jaaiye, aur Bhagyank 7 ka column dekhiye. Box mein 5 aur 7 likha hai. Woh pehle total 5 dhoondhti hain, aur uske baad total 7.
+### Special combinations
+!combo Chuna hua number Mulank ka bhi best number hai aur Bhagyank ka bhi :: Yahi number lena chahiye. Aage dhoondhne ki zaroorat nahi hai. ^ Modern practice =+4
+!combo Mulank 4 ya 8 hai, Bhagyank 4 ya 8 hai, aur chuna hua number 1, 3, 5 ya 6 hai :: Halka number is case mein sabse zyada help karta hai. ^ Cheiro, Book of Numbers, page 91 =+5
+!combo Mulank 4 ya 8 hai, aur naam, house aur phone teeno se 4 ya 8 aata hai :: Pehle woh badliye jo sabse easy ho. Aksar yeh phone hota hai. ^ Cheiro, Book of Numbers, page 89 =-4
+### Ek aur table jo aapko milegi
+Kuch Indian readers upar ke groups ki jagah birth chart ke planets ki friendship use karte hain. Us table mein Surya, Mangal aur Guru ke friend hain, isliye 1 ki 9 aur 3 se banti hai. Naam ke liye use karein to dono tables modern hain. Yeh book pehle page se last page tak Cheiro ke groups se chalti hai, kyunki ek reading mein do tables client ko sirf confuse karti hain.
+!together Chuna hua number dono birth numbers ko suit karta hai :: Support bahut bada hai. Number lijiye aur dhoondhna band kijiye. ^ Modern practice
+!together Chuna hua number Mulank ke liye dhyan wala number hai :: Pressure bahut bada hai. Agar kuch pay ya print nahi hua hai, to doosra number choose kijiye. ^ Modern practice
+!together Number Mulank ko suit karta hai, lekin Bhagyank ko nahi :: Dono kareeb hain, aur Mulank jeetta hai. ^ Cheiro, Book of Numbers, page 92
+!together Number Bhagyank ko suit karta hai, lekin Mulank ko nahi :: Number second choice hai. Ise tabhi use kijiye jab koi behtar number free na ho. ^ Modern practice
+!mistake "Aapka number 8 hai, isliye sab kuch 8 lijiye." :: Mulank 8 wala insaan 1, 3, 5 ya 6 leta hai.
+!mistake Ek reading mein friendship ki do tables mix karna. :: Ek table choose kijiye aur usi par rahiye.
+!point Ek group mein friends hain 1, 2, 4 aur 7, aur doosre group mein 3, 6 aur 9.
+!point Number 5 sabko suit karta hai.
+!point Numbers 4 aur 8 ko 1, 3, 5 aur 6 help karte hain.
+?? Ek insaan ka Mulank 6 hai. Car ke kaun se numbers best hain? :: Totals 6, 3 aur 9 sabse achhe hain, aur 5 bhi easy hai.
+?? Ek insaan ka Mulank 8 hai. House number se 9 aata hai. Aap kya kahenge? :: 8 ke liye 9 dhyan wala number hai. Insaan abhi dhoondh raha ho, to 1, 3, 5 ya 6 dekhiye. Insaan wahan pehle se khush reh raha ho, to kuch badalne ki zaroorat nahi hai.

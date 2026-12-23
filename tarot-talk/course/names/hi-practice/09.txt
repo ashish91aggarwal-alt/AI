@@ -1,0 +1,27 @@
+@level 4 | Hamare aas paas ke numbers | Aap number plates, phone numbers, house numbers aur saal ke digits jodenge, aur kai free numbers mein se best choose karenge. | number plate padhna; phone numbers compare karna; house number judge karna; personal year nikaalna
+@ch 9 | Cars aur bikes | Pehle aakhri chaar digits padhte hain, aur poori plate second judge hai.
+%sheets
+%sheet easy | 25 | 10 | Aakhri chaar digits
+%drill totals kind=car n=16 seed=204
+%sheet medium | 25 | 15 | Poori number plate: pehla round
+%drill plates n=8 seed=205
+%sheet medium | 25 | 15 | Poori number plate: doosra round
+%drill plates n=8 seed=206
+%sheet medium | 25 | 15 | Poori number plate: teesra round
+%drill plates n=8 seed=207
+%sheet hard | 5, 25 | 25 | Car ke liye best number choose kijiye: pehla round
+%drill choose kind=car n=5 seed=208
+%sheet hard | 5, 25 | 25 | Car ke liye best number choose kijiye: doosra round
+%drill choose kind=car n=5 seed=209
+%sheet hard | 5, 25 | 25 | Car ke liye best number choose kijiye: teesra round
+%drill choose kind=car n=5 seed=210
+%sheet medium | 25 | 15 | Vehicle aur uska owner
+%drill condmean list=carfit n=9 seed=211 high=66
+%sheet easy | 25 | 10 | Vehicle ka total
+%drill condmean list=carnumber n=8 seed=212 high=66
+%sheet medium | 26 | 15 | Birth chart mein vehicle
+%drill condmean list=carchart n=9 seed=213 high=66
+%sheet medium | 26 | 15 | Colour aur delivery ka din
+%drill condmean list=carcolour,carday n=9 seed=214 high=66
+%sheet medium | 25 | 12 | Mehnga dream number: points jodiye
+%drill points rows=carfit:2,carfit:6,carfit:10
