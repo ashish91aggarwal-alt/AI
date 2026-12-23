@@ -13,16 +13,16 @@
 ===
 ## The lords and their places
 %list d7-lords
-!if {D7:L1@1,4,5,7,9,10} :: The effort finds help, and the wish has a good base. ^ Modern practice =+3
-!if {D7:L1@2,3,11} :: The wish grows through family, courage and friends. ^ Modern practice =+2
-!if {D7:L1@6,8,12} :: The effort meets delays, so it needs a plan, rest and a doctor's guidance. ~x {D7:L1=strong} ^ Modern practice =-3
-!if {D7:L5@1,4,5,7,9,10,11} :: The joy from children has steady support. ^ Modern practice =+3
-!if {D7:L5@2,3} :: The joy grows at the family table and in shared activity. ^ Modern practice =+2
-!if {D7:L5@6,8,12} :: The joy comes on a slower or a different road. ~x {D7:L5=strong} ^ Modern practice =-3
-!if {D7:L1=strong} In D7, the lord of house 1 is exalted or in its own sign :: The wish is strong and clear. ^ Modern practice =+3
-!if {D7:L1=debilitated} :: The person does not trust their own strength, so praise and company help. ^ Modern practice =-3
-!if {D7:L5=strong} In D7, the lord of house 5 is exalted or in its own sign :: Children are a steady source of happiness. ^ Modern practice =+3
-!if {D7:L5=debilitated} :: The person expects little joy here and needs good company on the way. ^ Modern practice =-3
+!if {D7:L1@1,4,5,7,9,10} The lord of house 1 of D7 is in house 1, 4, 5, 7, 9 or 10 :: The effort finds help, and the wish has a good base. ^ Modern practice =+3
+!if {D7:L1@2,3,11} The lord of house 1 of D7 is in house 2, 3 or 11 :: The wish grows through family, courage and friends. ^ Modern practice =+2
+!if {D7:L1@6,8,12} The lord of house 1 of D7 is in house 6, 8 or 12 :: The effort meets delays, so it needs a plan, rest and a doctor's guidance. ~x {D7:L1=strong} ^ Modern practice =-3
+!if {D7:L5@1,4,5,7,9,10,11} The lord of house 5 of D7 is in house 1, 4, 5, 7, 9, 10 or 11 :: The joy from children has steady support. ^ Modern practice =+3
+!if {D7:L5@2,3} The lord of house 5 of D7 is in house 2 or 3 :: The joy grows at the family table and in shared activity. ^ Modern practice =+2
+!if {D7:L5@6,8,12} The lord of house 5 of D7 is in house 6, 8 or 12 :: The joy comes on a slower or a different road. ~x {D7:L5=strong} ^ Modern practice =-3
+!if {D7:L1=strong} The lord of house 1 of D7 is exalted or in its own sign :: The wish is strong and clear. ^ Modern practice =+3
+!if {D7:L1=debilitated} The lord of house 1 of D7 is debilitated :: The person does not trust their own strength, so praise and company help. ^ Modern practice =-3
+!if {D7:L5=strong} The lord of house 5 of D7 is exalted or in its own sign :: Children are a steady source of happiness. ^ Modern practice =+3
+!if {D7:L5=debilitated} The lord of house 5 of D7 is debilitated :: The person expects little joy here and needs good company on the way. ^ Modern practice =-3
 
 ===
 ## Planets in house 1 and house 5 of D7
@@ -39,9 +39,9 @@
 ### Special combinations
 %list d7-combinations
 !combo {D7:L1=strong & D7:L5@1,4,5,7,9,10,11} The lord of the D7 rising sign is exalted or in its own sign, and the lord of house 5 of D7 is not in house 2, 3, 6, 8 or 12 :: The wish is strong, and the joy has a steady base. It can repair a weak birth chart. ^ Modern practice =+5
-!combo {D7:L1@6,8,12 & D7:L5@6,8,12} :: Both lords stand in difficult houses, so a different road deserves an open talk. ^ Modern practice =-5
+!combo {D7:L1@6,8,12 & D7:L5@6,8,12} The lord of house 1 of D7 is in house 6, 8 or 12, and the lord of house 5 of D7 is in house 6, 8 or 12 :: Both lords stand in difficult houses, so a different road deserves an open talk. ^ Modern practice =-5
 !combo {D7:L1@6,8,12 & D7:L5=debilitated & !D7:L1=strong} The lord of the D7 rising sign is in house 6, 8 or 12 and is not strong, and the lord of house 5 of D7 is debilitated :: The effort and the joy both need support, so nobody should walk this road alone. ^ Modern practice =-5
-!combo {L5=weak & D7:L5=strong} The lord of house 5 is weak in the birth chart, and in D7 the lord of house 5 is exalted or in its own sign :: The owner of the subject is weak outside, and the inner chart is strong. The result improves with time and help. ^ Modern practice =+4
+!combo {L5=weak & D7:L5=strong} The lord of house 5 is weak in the birth chart, and the lord of house 5 of D7 is exalted or in its own sign :: The owner of the subject is weak outside, and the inner chart is strong. The result improves with time and help. ^ Modern practice =+4
 !combo {D7:Jupiter@1,5 & D7:Jupiter=strong} Jupiter is exalted or in its own sign in house 1 or 5 of D7 :: The natural ruler of children sits in its own sign in the most important place of D7. ^ Modern practice =+5
 
 !caution Do not count planets in D7 to find a number of children, and never read the sex of a child from the signs. Old books do both. The law forbids the second, and the first has no base today.

@@ -1,0 +1,68 @@
+@ch 30 | Bachpan ki dasha | Life ke pehle periods ghar, school aur mood ko apna rang dete hain.
+@can 20 saal ki age tak ki dasha list bana sakenge; bachche ke liye har period samjha sakenge; parents ko bata sakenge ki usmein kya help karta hai
+
+>> Bachcha parents ke ghar mein rehta hai. Isliye bachche ke chart ka period aksar family ka koi event dikhata hai, jaise ghar badalna, naya school, ya naya bhai ya behen.
+
+## Pehli dasha birth star se aati hai
+| Birth star | Pehli dasha | Zyada se zyada kitni |
+| Ashwini, Magha, Mula | Ketu | 7 saal |
+| Bharani, Purva Phalguni, Purva Ashadha | Shukra | 20 saal |
+| Krittika, Uttara Phalguni, Uttara Ashadha | Surya | 6 saal |
+| Rohini, Hasta, Shravana | Chandra | 10 saal |
+| Mrigashira, Chitra, Dhanishta | Mangal | 7 saal |
+| Ardra, Swati, Shatabhisha | Rahu | 18 saal |
+| Punarvasu, Vishakha, Purva Bhadrapada | Guru | 16 saal |
+| Pushya, Anuradha, Uttara Bhadrapada | Shani | 19 saal |
+| Ashlesha, Jyeshtha, Revati | Budh | 17 saal |
+
+===
+## Bachche ke liye har period ka matlab
+%list child-dasha
+!if {dasha=Sun} :: Bachcha chahta hai ki sab use dekhein, aur father important hain. ^ Phaladeepika 19.18 =~1
+!if {dasha=Moon} :: Feelings, khaana aur mother center mein hain. ^ Phaladeepika 19.7 =+2
+!if {dasha=Mars} :: Bachche mein bahut energy hai, isliye sport aur safe khel chahiye. ^ Phaladeepika 21.29 =~2
+!if {dasha=Rahu} :: Bachcha har nayi cheez ke liye curious hai, aur dar aur screens bhi badhte hain. ~~ {Jupiter>Rahu} ^ Phaladeepika 19.14 =-2
+!if {dasha=Jupiter} :: Achhe teachers aate hain, aur bachche ko kahaniyan aur values pasand hain. ^ Phaladeepika 19.11 =+2
+!if {dasha=Saturn} :: Bachcha duty jaldi seekhta hai, aur use khelne ka time chahiye. ~~ {Saturn=strong} ^ Phaladeepika 19.13 =-2
+!if {dasha=Mercury} :: Language, school aur friends center mein hain. ^ Phaladeepika 21.33 =+2
+!if {dasha=Ketu} :: Bachcha shaant hai ya apni hi duniya mein rehta hai, aur shor aur bheed mein uske saath patience chahiye. ^ Mansagari 5 =-1
+!if {dasha=Venus} :: Bachche ko sundar cheezein, friends aur comfort pasand hain, aur mehnat ke liye achha mahaul chahiye. ^ Jataka Parijata 18.158 =+2
+!if {dasha=L4} :: Ghar badalta hai, jaise nayi jagah jaane se ya naye school se. ^ Uttara Kalamrita 6.26 =~3
+!if {dasha=L5} :: Padhai aur creative khushi strong hain. ^ How to Judge a Horoscope 1, page 223 =+3
+!if {dasha=L3} :: Bhai, behen ya naya friend important hai. ^ Uttara Kalamrita 6.26 =~3
+### Special combinations
+%list child-dasha-combinations
+!combo {dasha=L5 & L5=strong} :: Naye subject, instrument ya competition ke liye yeh sabse achha time hai. ^ How to Judge a Horoscope 1, page 223 =+5
+!combo {dasha=Moon & Moon=weak} :: In saalon mein bachcha naazuk hai, isliye badlaav ek ek karke laaiye. ~~ {benefic>Moon} ^ Phaladeepika 19.7 =-4
+!combo {dasha=Saturn & Saturn>Moon} :: Bachcha bahut zyada bojh uthata hai, isliye ek kaam kisi aur ko karna chahiye. ~~ {Jupiter>Moon} ^ Phaladeepika 19.13 =-4
+!combo {dasha=Venus & Venus=strong} :: In saalon mein khushi, art aur friends badhte hain. ^ Jataka Parijata 18.158 =+4
+
+!caution Parents ko kisi period se kabhi na daraayein. Jo bachcha sunta hai, "Tumhara time kharab hai," woh ise sach maan leta hai. Sirf zaroorat aur help ki baat kijiye.
+
+====
+## Example: Ishaan ke pehle chaalis saal
+%data life_ishaan
+
+Ishaan Ketu ki dasha mein paida hua, aur chhota tha tab shaant rehta tha. November 2016 se uski Shukra dasha chal rahi hai. Friends, music aur comfort important hain, aur 24 saal ki age tak important rahenge.
+
+### Points kaise jodein: 22 December 2026 ko Ishaan
+%reading chart=ishaan list=child-dasha,child-dasha-combinations
+
+Shukra strong hai, isliye yeh achhe saal hain. Rahu 9 January 2027 ko khatam hota hai, aur uske baad restless hissa chhota ho jaata hai.
+
+## Example: October 2027 mein Kiaan ka badlaav
+%data life_kiaan
+
+Pehli line uske birth se pehle shuru hoti hai, kyunki uske birth tak Ketu dasha ka ek hissa nikal chuka tha. Kiaan ke liye Ketu 20 October 2027 tak chalta hai. School ke pehle saal mein woh shaant ho sakta hai. Phir Shukra shuru hota hai, aur uske chart mein Shukra strong hai.
+
+%steps Badlaav se pehle :: Chhoti class chuniye, aur subah ko slow rakhiye. || Badlaav ke time :: 2027 ke end mein use music ya drawing shuru karne dijiye. || Badlaav ke baad :: Zyada friends, zyada colours aur shop mein zyada wishes ke liye ready rahiye.
+
+!example "Aapka beta hamesha ke liye shy nahi hai. Aane wale mahine shaant hain, aur woh andar hi andar bahut kuch jama kar raha hai. 2027 ke end se shayad woh khud ko zyada dikhayega."
+
+===
+## Practice
+%data life_diya
+?? December 2026 mein Diya ki kaun si mahadasha chal rahi hai? :: Shukra ki. Yeh January 2021 mein shuru hui aur January 2041 tak chalti hai.
+?? Uske pehle saal Ketu ke the. Unke baare mein aap kya kahenge? :: Woh shaant thi aur apni hi duniya mein rehti thi, aur shor mein uske saath patience chahiye tha.
+?? Ek bachche ki chhe saal ki age se Shani dasha hai. Aap parents ko yeh kaise batayenge? :: "Aapka bachcha duty jaldi seekhta hai. Jaise homework plan karte hain, waise hi khel ka time bhi plan kijiye."
+?? Aap parents ke charts bhi kyun dekhte hain? :: Bachcha parents ke ghar mein rehta hai. Ghar badalna ya kaam mein badlaav unke charts mein bhi hota hai.

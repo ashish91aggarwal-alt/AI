@@ -11,7 +11,7 @@ const T={en:{pl:"Planet",deg:"Place in its sign",part:"Part",from:"Counting star
  h5:"House 5",l5:"The lord of house 5",both:"Both of them",test:"What we compare",res:"What we find",line2:"Difficult line",pc:"Out of 100 charts"},
 hi:{pl:"Planet",deg:"Sign mein kitne degree par",part:"Hissa",from:"Ginti kahan se",sg:"D7 sign",h:"D7 house",cond:"Wahan ki haalat",rise:"Lagna",st:{exalted:"Exalted",own:"Own sign",debilitated:"Debilitated",other:"Normal"},
  line:"Line",found:"Chart mein kya mila",mark:"Mark",w:"Weight",pts:"Points",total:"Total",l:["1. House 5 ka lord","2. House 5","3. Guru","4. Chandra se house 5"],z:["1. D7 ka Lagna","2. Uska lord","3. D7 ka house 5","4. Uska lord"],
- vote:"Vote",yes:"Haan",no:"Nahi",period:"Mahadasha aur antardasha",a:"Kab se",b:"Kab tak",role:"Bachche ke topic se link",jup:"Guru ka transit",why:"Guru kise dekhta hai",sat:"Shani bhi dekhta hai",
+ vote:"Vote",yes:"Yes",no:"No",period:"Mahadasha aur antardasha",a:"Kab se",b:"Kab tak",role:"Bachche ke topic se link",jup:"Guru ka transit",why:"Guru kise dekhta hai",sat:"Shani bhi dekhta hai",
  order:"Number",name:"Role",roles:["Atmakaraka","Amatyakaraka","Bhratrikaraka","Matrikaraka","Putrakaraka","Gnatikaraka","Darakaraka"],d:"Sign mein degree",
  h5:"House 5",l5:"House 5 ka lord",both:"Dono ko",test:"Kya compare kiya",res:"Kya mila",line2:"Mushkil line",pc:"100 charts mein se"}};
 module.exports=(M,dir=__dirname+"/../data")=>{const J=JSON.parse(F.readFileSync(dir+"/child.json")),CH=JSON.parse(F.readFileSync(dir+"/charts.json")),hi=M.P.Sun==="Surya",t=T[hi?"hi":"en"],P=M.P,R=M.R,row=M.row,D={};
@@ -34,7 +34,7 @@ module.exports=(M,dir=__dirname+"/../data")=>{const J=JSON.parse(F.readFileSync(
   D["ck_"+k]=()=>[row([t.order,t.pl,t.d,t.name]),...v.ck.map((x,i)=>row([i+1,P[x[0]],DM(x[1]),t.roles[i]]))];
   D["rel_"+k]=()=>[row([t.pl,t.role]),...Object.entries(v.rel).map(([p,a])=>row([P[p],sen(a)]))];
   D["ads_"+k]=()=>[row([t.period,t.a,t.b,t.role]),...v.ads.filter(a=>a[3]>"2026-12-22"&&a[2]<"2033-01-01").map(a=>row([`${P[a[0]]}, ${P[a[1]]}`,dt(a[2]),dt(a[3]),v.rel[a[1]]?sen(v.rel[a[1]]):hi?"Koi link nahi hai.":"It has no link."]))];
-  D["win_"+k]=()=>[row([t.period,t.a,t.b,t.jup,t.why,t.sat]),...v.win.filter(w=>w[2]<"2030-12-31").map(w=>row([`${P[w[0]]}, ${P[w[1]]}`,dt(w[2]),dt(w[3]),R[w[5]],w[6].length>1?t.both:t[w[6][0]],w[7]?t.yes:t.no]))];
+  D["win_"+k]=()=>[row([t.period,t.a,t.b,t.jup,t.why,t.sat]),...v.win.filter(w=>w[2]<"2030-12-31").map(w=>row([`${P[w[0]]}, ${P[w[1]]}`,dt(w[2]),dt(w[3]),R[w[5]],w[6].length>1?t.both:t[w[6][0]],w[7]?(hi?"Haan":t.yes):hi?"Nahi":t.no]))];
   D["life_"+k]=()=>{const b=CH[k].birth.match(/(\d+)\/(\d+)\/(\d+)/),by=+b[3]+(+b[2]-1)/12;return [row([t.period,t.a,t.b]),...v.ads.filter((a,i,A)=>!i||A[i-1][0]!==a[0]).map((a,i,A)=>row([P[a[0]],dt(a[2]),A[i+1]?dt(A[i+1][2]):""])).filter((r,i)=>i<5)];};
  }
  const rel=(a,b)=>a===b?0:FR[a].split(" ").includes(b)?1:EN[a].split(" ").includes(b)?-1:0,RW=hi?{1:"friend","-1":"enemy",0:"neutral"}:{1:"friend","-1":"enemy",0:"neutral"};

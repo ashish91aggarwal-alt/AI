@@ -1,0 +1,74 @@
+@level 4 | Time | Woh mahine dhoondhiye jinmein yeh topic active hai, aur unhe bina promise ke bataiye. | Bachchon se jude planets chunna; Dasha aur antardasha padhna; Aasmaan mein Guru aur Shani ko dekhna; Time sheet bharna aur fifth cusp se second opinion lena
+@ch 17 | Jude hue planets aur unki dasha | Topic tab active hota hai jab usse juda planet apna period chala raha ho.
+@can jude hue planets ki list bana sakenge; agli judi hui antardasha dhoondh sakenge; padh sakenge ki kisi period ka parents aur bachchon ke liye kya matlab hai
+
+>> Time promise ke baad aata hai. Pehle children card bhariye, uske baad hi dasha ki list kholiye.
+
+## Kaun se planets bachchon se jude hain?
+%list links
+!if Planet house 5 ka lord hai :: Uska period bachchon, padhai aur creative kaam ko center mein laata hai. ^ Jataka Parijata 13.49 =+3
+!if Planet house 5 mein baitha hai :: Uska period is topic mein apna mood laata hai. ^ Jataka Parijata 13.49 =+2
+!if Planet house 5 ko dekhta hai :: Uska period topic ko bahar se touch karta hai. ^ Prasna Marga 19.85 =+1
+!if Planet Guru hai, yani natural ruler :: Uska period bahut logon ki life mein growth, advice aur bachche laata hai. ^ Phaladeepika 19.11 =+2
+!if Planet house 9 ka lord hai, ya wahan baitha hai :: Uska period blessing aur family mein nayi life laata hai. ^ Jataka Parijata 13.49 =+2
+!if Planet house 5 ke lord ke saath baitha hai :: Woh yeh topic lord ke saath share karta hai. ^ Uttara Kalamrita 6.26 =+2
+!if Planet D7 ke house 1 ya house 5 ka lord hai :: Uska period bachchon ke special chart ko jaga deta hai. ^ Modern practice =+3
+!if Planet D7 ke house 1 ya house 5 mein baitha hai :: Uska period topic ko paas laata hai. ^ Modern practice =+2
+!if Planet Chandra se ya Guru se house 5 ka lord hai :: Yeh time ke liye second opinion hai. ^ Jataka Parijata 13.49 =+1
+### Special combinations
+%list links-combinations
+!combo Mahadasha ka lord aur antardasha ka lord, dono bachchon se jude hain :: Is period mein yeh topic center mein hai. ^ Uttara Kalamrita 6.26 =+5
+!combo Guru aur Shukra mahadasha aur antardasha mein saath chal rahe hain, aur dono strong hain :: Period partner aur bachchon ke saath khushi laata hai. ^ Uttara Kalamrita 6.26 =+5
+!combo Antardasha ka lord dono charts se juda hai, birth chart se bhi aur D7 se bhi :: Time clear hai, aur aap us par zyada trust kar sakte hain. ^ Modern practice =+4
+!combo Mahadasha judi hui hai, aur antardasha ka lord mahadasha ke lord se house 6, 8 ya 12 mein baitha hai :: Topic active hai, aur beech beech mein rukaavat aati hai. ^ Modern practice =-3
+
+===
+## Pooja ke jude hue planets
+%data rel_pooja
+
+List ko sabse strong link se sabse halke link tak padhiye. Pooja ke liye is topic ke main planets Shukra aur Guru hain. Rahu aur Mangal unke baad aate hain.
+
+%data ads_pooja
+
+Pooja ki Guru mahadasha chal rahi hai, aur Guru juda hua planet hai. Shani ki antardasha ka apna koi link nahi hai, aur agli do ka bhi nahi. Shukra ki antardasha 14 June 2030 ko shuru hoti hai. Iska matlab yeh nahi ki us date se pehle kuch ho nahi sakta. Iska matlab hai ki Pooja ka apna chart usse pehle koi special time nahi deta, isliye aap Rahul ka chart bhi dekhte hain.
+
+!remember Har partner ke liye ek list banaiye. Bachcha dono ka hai, isliye ek partner ka active period bhi is topic ko kholne ke liye kaafi hai.
+
+====
+## Is topic ke liye periods ka matlab
+Books har dasha ka ek general matlab deti hain. Woh matlab achha tabhi hai jab planet chart mein achhi jagah ho.
+
+%list dashas
+!if {dasha=L5} :: House 5 ke lord ka period hai, isliye bachche, padhai aur creative kaam main topic hain. ^ How to Judge a Horoscope 1, page 223 =+3
+!if {dasha=Jupiter} :: Period growth, achhe kaam, teachers aur bachche laata hai. ~~ {Jupiter=weak} ^ Phaladeepika 19.11 =+2
+!if {dasha=Venus} :: Period partner, bachche, comfort aur sundar cheezein laata hai. ~~ {Venus=weak} ^ Jataka Parijata 18.158 =+2
+!if {dasha=Moon} :: Mind shaant aur warm hai, aur family life badhti hai. ~~ {Moon=weak} ^ Phaladeepika 19.7 =+2
+!if {dasha=Mercury} :: Period friends, padhai aur chhote bachchon se baat-cheet laata hai. ^ Phaladeepika 21.33 =+1
+!if {dasha=Saturn} :: Duty aur patience pehle aate hain, aur bade steps ko plan chahiye. ~x {Saturn=own or Saturn=exalted} ^ Phaladeepika 19.13 =-2
+!if {dasha=Rahu} :: Mind tez bhaagta hai, aur sahi information galat promises se bachati hai. ^ Phaladeepika 19.14 =-2
+!if {dasha=Ketu} :: Purani wishes phir se dekhi jaati hain, aur kuch chhodi jaati hain. ^ Mansagari 5 =-1
+!if {dasha=Mars} :: Jaldbaazi aur himmat hai, isliye shuru karne se pehle plan clear hona chahiye. ^ Phaladeepika 21.29 =~1
+!if {dasha=Sun} :: Kaam aur position din ka bada hissa le lete hain, isliye family ka time bacha kar rakhna padta hai. ^ Phaladeepika 19.18 =-1
+### Special combinations
+%list dashas-combinations
+!combo {dasha=L5 & L5=strong} :: Lord ka period hai aur uske paas strength hai, isliye uske achhe results is period mein aate hain. ^ How to Judge a Horoscope 1, page 223 =+5
+!combo {dasha=L5 & L5=weak} :: Topic center mein hai, aur woh mehnat, treatment ya patience maangta hai. ^ How to Judge a Horoscope 1, page 223 =~4
+!combo {dasha=Jupiter & dasha=Venus} :: Guru aur Shukra saath chal rahe hain, aur yeh family ke liye classic time hai. ^ Phaladeepika 21.43 =+5
+!combo {dasha=Mars & dasha=Jupiter} :: Naye friends, holy trips aur bachche life mein aate hain. ^ Phaladeepika 21.23 =+4
+
+### Points kaise jodein: Farhan aur Joel
+**Farhan** ke liye 1 June 2028 tak Guru mein Guru chal raha hai.
+%reading chart=farhan list=dashas,dashas-combinations
+
+**Joel** ke liye 25 May 2029 tak Shukra mein Rahu chal raha hai.
+%reading chart=joel list=dashas,dashas-combinations
+
+Farhan ka time support dene wala aur halka hai. Joel ke time mein do awaazein hain: Shukra partner aur comfort chahta hai, aur Rahu restless mind laata hai.
+
+===
+## Practice
+%data rel_rahul
+?? In planets mein se kaun sa planet Rahul ke dono charts mein juda hai? :: Budh birth chart mein house 5 ka lord hai, aur D7 ke Lagna ka lord bhi hai.
+?? Rahul ki Shukra antardasha 9 April 2027 se 9 June 2028 tak hai. Kya Shukra juda hua hai? :: Haan. Shukra D7 mein house 5 ka lord hai.
+?? Client ka period juda hua hai, aur dono partners ke card ke dono votes No hain. Kya aap date denge? :: Nahi. Time promise nahi banata.
+?? Antardasha ka koi link nahi hai. Kya iska matlab hai ki kuch ho nahi sakta? :: Nahi. Iska matlab hai ki yeh chart koi special time nahi deta. Aap partner ka chart aur aasmaan dekhte hain.

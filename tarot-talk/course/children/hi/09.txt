@@ -1,0 +1,77 @@
+@ch 9 | Saatve hisse ka chart padhiye | Chaar lines kaafi hain: Lagna, Lagna ka lord, house 5 aur house 5 ka lord.
+@can D7 ki chaar lines padh sakenge; D7 ke house 1 aur house 5 ke planets padh sakenge; D7 ko birth chart se compare kar sakenge
+
+>> Birth chart bachchon ki bahar ki kahani dikhata hai, jaise time, family aur mehnat. D7 dikhata hai ki is topic ke paas andar se kitna support hai.
+
+## D7 ka har hissa kya batata hai
+%cards 2 || {g}D7 ka Lagna :: Yeh khud wish ko dikhata hai, aur us mood ko jismein insaan is topic se milta hai. || {b}Lagna ka lord :: Yeh mehnat dikhata hai. Achhi jagah ka matlab hai ki mehnat ko help milti hai. || {g}D7 ka house 5 :: Yeh bachchon se khushi dikhata hai, khaas kar pehle bachche se. || {y}House 5 ka lord :: Yeh dikhata hai ki khushi kahan se aati hai aur kitni steady hai.
+
+^ Modern practice. K. N. Rao aur P. V. R. Narasimha Rao ke schools yahi jagah padhte hain
+
+!rule Saral Jyotish Part 1, page 28 :: Birth chart ka house 5, aur D7 ka house 5 aur house 9, saath mein judge kijiye. ~n House 9 iska mirror house hai, kyunki woh house 5 se paanchva house hai.
+
+===
+## Lords aur unki jagah
+%list d7-lords
+!if {D7:L1@1,4,5,7,9,10} D7 ke house 1 ka lord house 1, 4, 5, 7, 9 ya 10 mein hai :: Mehnat ko help milti hai, aur wish ka base achha hai. ^ Modern practice =+3
+!if {D7:L1@2,3,11} D7 ke house 1 ka lord house 2, 3 ya 11 mein hai :: Wish family, himmat aur friends ke through badhti hai. ^ Modern practice =+2
+!if {D7:L1@6,8,12} D7 ke house 1 ka lord house 6, 8 ya 12 mein hai :: Mehnat mein delay aata hai, isliye plan, aaraam aur doctor ki guidance chahiye. ~x {D7:L1=strong} ^ Modern practice =-3
+!if {D7:L5@1,4,5,7,9,10,11} D7 ke house 5 ka lord house 1, 4, 5, 7, 9, 10 ya 11 mein hai :: Bachchon ki khushi ko steady support hai. ^ Modern practice =+3
+!if {D7:L5@2,3} D7 ke house 5 ka lord house 2 ya 3 mein hai :: Khushi family table par aur saath kiye kaamon mein badhti hai. ^ Modern practice =+2
+!if {D7:L5@6,8,12} D7 ke house 5 ka lord house 6, 8 ya 12 mein hai :: Khushi slow ya alag raste se aati hai. ~x {D7:L5=strong} ^ Modern practice =-3
+!if {D7:L1=strong} D7 ke house 1 ka lord exalted hai ya apne sign mein hai :: Wish strong aur clear hai. ^ Modern practice =+3
+!if {D7:L1=debilitated} D7 ke house 1 ka lord debilitated hai :: Insaan ko apni strength par trust nahi hai, isliye taareef aur saath help karte hain. ^ Modern practice =-3
+!if {D7:L5=strong} D7 ke house 5 ka lord exalted hai ya apne sign mein hai :: Bachche khushi ka steady source hain. ^ Modern practice =+3
+!if {D7:L5=debilitated} D7 ke house 5 ka lord debilitated hai :: Insaan yahan kam khushi ki ummeed rakhta hai, aur use raste mein achhi company chahiye. ^ Modern practice =-3
+
+===
+## D7 ke house 1 aur house 5 mein planets
+%list d7-guests
+!if {D7:Jupiter@1,5} :: Trust, growth aur achhi advice is topic ke beech mein hain. ^ Modern practice =+2
+!if {D7:Venus@1,5} :: Bachchon ke saath pyaar, comfort aur khushi hai. ^ Modern practice =+2
+!if {D7:Moon@1,5} :: Parent bachche ka har mood feel karta hai aur bahut care karta hai. ^ Modern practice =+2
+!if {D7:Mercury@1,5} :: Baat-cheet, games aur padhai dono ko paas laate hain. ^ Modern practice =+2
+!if {D7:Sun@1,5} :: Parent proud hai aur lead karna chahta hai. Achha hai jab parent sunta bhi hai. ^ Modern practice =~2
+!if {D7:Mars@1,5} :: Yahan energy aur jaldbaazi hai. Medical help raste ka hissa ho sakti hai. ~x {D7:Mars=own or D7:Mars=exalted} ^ Modern practice =-2
+!if {D7:Saturn@1,5} :: Rasta slow aur serious hai, aur pyaar steady hai. ~x {D7:Saturn=own or D7:Saturn=exalted} ^ Modern practice =-2
+!if {D7:Rahu@1,5} :: Rasta naya ya modern hai, aur mind restless hai. ^ Modern practice =-2
+!if {D7:Ketu@1,5} :: Rasta control chhodne ko kehta hai. ^ Modern practice =-2
+### Special combinations
+%list d7-combinations
+!combo {D7:L1=strong & D7:L5@1,4,5,7,9,10,11} D7 ke Lagna ka lord exalted hai ya apne sign mein hai, aur D7 ke house 5 ka lord house 2, 3, 6, 8 ya 12 mein nahi hai :: Wish strong hai, aur khushi ka base steady hai. Yeh weak birth chart ko bhi theek kar sakta hai. ^ Modern practice =+5
+!combo {D7:L1@6,8,12 & D7:L5@6,8,12} D7 ke house 1 ka lord house 6, 8 ya 12 mein hai, aur D7 ke house 5 ka lord house 6, 8 ya 12 mein hai :: Dono lords mushkil houses mein hain, isliye kisi alag raste par khul kar baat karni chahiye. ^ Modern practice =-5
+!combo {D7:L1@6,8,12 & D7:L5=debilitated & !D7:L1=strong} D7 ke Lagna ka lord house 6, 8 ya 12 mein hai aur strong nahi hai, aur D7 ke house 5 ka lord debilitated hai :: Mehnat aur khushi dono ko support chahiye, isliye is raste par kisi ko akela nahi chalna chahiye. ^ Modern practice =-5
+!combo {L5=weak & D7:L5=strong} Birth chart mein house 5 ka lord weak hai, aur D7 ke house 5 ka lord exalted hai ya apne sign mein hai :: Topic ka lord bahar se weak hai, aur andar ka chart strong hai. Time aur help ke saath result behtar hota hai. ^ Modern practice =+4
+!combo {D7:Jupiter@1,5 & D7:Jupiter=strong} D7 ke house 1 ya 5 mein Guru exalted hai ya apne sign mein hai :: Bachchon ka natural ruler D7 ki sabse important jagah par apni strength ke saath baitha hai. ^ Modern practice =+5
+
+!caution Bachchon ki ginti nikaalne ke liye D7 ke planets na ginein, aur signs se bachche ka sex kabhi na padhein. Purani books dono karti hain. Doosri baat law mana karta hai, aur pehli ka aaj koi base nahi hai.
+
+====
+## Birth chart aur D7 saath mein
+| Birth chart | D7 | Aap kya keh sakte hain |
+| Strong hai. | Strong hai. | Is topic ko achha support hai. |
+| Strong hai. | Weak hai. | Bahar ki conditions achhi hain, aur insaan ko andar se shaanti aur support chahiye. |
+| Weak hai. | Strong hai. | Bahar delay hai, aur andar ka support achha hai. Patience rakhne ka reason hai. |
+| Weak hai. | Weak hai. | Is hisse ko doosron ki help chahiye, ya kisi doosre raste par baat karna achha hai. |
+
+### Points kaise jodein: Pooja ka D7
+%kundli s=230 chart=pooja zoom=D7 hl=5g || **Lagna Sagittarius hai.** Guru iske lord hain aur wahin baithe hain. // **House 5 Aries hai.** Wahan Rahu baitha hai. // **Mangal** house 5 ka lord hai, aur woh house 10 mein Virgo mein baitha hai.
+%reading chart=pooja list=d7-lords,d7-guests,d7-combinations
+
+Pooja ke birth chart ne bahut patience maanga tha, aur unka D7 bahut support deta hai. Ab aap ek sach aur soft baat keh sakte hain.
+
+!example "Pooja, is kahani ka bahar ka hissa slow hai. Andar ka hissa usse kaafi strong hai jitna aapko mushkil din mein lagta hai. Is intezaar ka matlab yeh nahi ki kuch band ho gaya hai."
+
+===
+### Points kaise jodein: Zoya ka D7
+%kundli s=230 chart=zoya zoom=D7 hl=5g || **Lagna Scorpio hai,** aur wahan koi planet nahi hai. // **Mangal** iska lord hai, aur house 6 mein Aries mein baitha hai. // **House 5 Pisces hai.** Wahan Chandra baitha hai. // **Guru** house 5 ke lord hain, aur Capricorn mein debilitated hain.
+%reading chart=zoya list=d7-lords,d7-guests,d7-combinations
+
+Mangal apne sign mein hai, isliye mushkil house ka asar khatam ho jaata hai. House 5 ka Chandra bahut care deta hai, aur is house ke lord ko support chahiye. Matlab pyaar aur wish strong hain, aur normal rasta aasaan nahi hai.
+
+## Practice
+%kundli s=225 chart=joel zoom=D7 hl=5g || Yeh **Joel ka D7** hai. // Lagna Sagittarius hai. // Mangal house 4 mein Pisces mein hai.
+?? Lagna ka lord kaun hai, aur woh kahan hai? :: Guru, aur woh house 10 mein Virgo mein hain. Yeh achhi jagah hai.
+?? House 5 ka lord kaun hai, aur woh kahan hai? :: House 5 Aries hai, isliye lord Mangal hai. Woh house 4 mein hai, aur yeh bhi achhi jagah hai.
+?? Joel ke D7 ke baare mein aap kya kahenge? :: Dono lords achhi jagah par hain, isliye topic ko steady support hai. Unka birth chart bhi yahi kehta hai.
+?? Client D7 ke house 5 mein Shani dekh kar chinta mein hai. Aap kya kahenge? :: Shani slow aur serious rasta aur steady pyaar dikhata hai. Jab Shani Capricorn, Aquarius ya Libra mein ho, to yeh line cancel ho jaati hai.

@@ -1,0 +1,83 @@
+@ch 27 | Bachche ka nature | Bahar ke style ke liye Lagna padhiye aur andar ki zaroorat ke liye Chandra.
+@can bachche ko teen steps mein padh sakenge; bahar ke style aur andar ki zaroorat ka farq bata sakenge; parents ko ek sentence de sakenge jo ghar par kaam aaye
+
+>> Chhota bachcha bata nahi sakta ki use kya pareshan kar raha hai. Achhi reading parents ko iske liye kuch words deti hai.
+
+## Teen steps
+%cards 3 || {g}Lagna :: Yeh body, style aur pehla reaction dikhata hai. || {b}Chandra :: Yeh feelings, safety ki zaroorat aur bachche ko shaant karne ka tareeka dikhata hai. || {y}Lagna ka lord :: Yeh dikhata hai ki bachcha apni energy kahan lagata hai.
+
+!remember Bachcha badalta hai. Uska tendency wala style bataiye, aur label kabhi na dein. "Woh jaldi answer deta hai" achha hai. "Woh gusse wala bachcha hai" achha nahi hai.
+
+## Pehla reaction: teen groups mein Lagna
+%list child-rising
+!if {rising=movable} :: Bachcha jaldi shuru karta hai aur jaldi rukta bhi hai. ~n Chhote tasks aur ek clear goal dijiye. ^ Brihat Jataka 1.11 =+1
+!if {rising=fixed} :: Bachcha apni habits, friends aur raay ko pakad kar rakhta hai. ~n Badlaav pehle se bataiye. ^ Brihat Jataka 1.11 =+1
+!if {rising=dual} :: Bachcha do moods ya do interests ke beech badalta rehta hai. ~n Dono ko accept kijiye, aur poochhiye ki abhi kaun sa hai. ^ Brihat Jataka 1.11 =+1
+!if {L1=strong} :: Bachche ki wish clear hai, aur bure din ke baad woh jaldi sambhal jaata hai. ^ Phaladeepika 15.10 =+3
+!if {L1=weak} :: Bachche ko zyada neend, zyada taareef aur chhote steps chahiye. ~~ {benefic>L1} ^ Phaladeepika 15.6 =-3
+!if {benefic@1} :: Bachcha friendly hai, aur bade log use pasand karte hain. ^ Phaladeepika 15.1 =+2
+!if {malefic@1} :: Bachcha apni baat par tikta hai aur apne experience se sabse achha seekhta hai. ~~ {benefic>1} ^ Phaladeepika 15.5 =~2
+!if {Jupiter>1} :: Achhe teachers sahi time par milte hain. ^ Phaladeepika 15.1 =+1
+
+===
+## Andar ki zaroorat: barah signs mein Chandra
+%list child-moon
+!if {Moon@Aries} :: Bachcha hamesha chalta rehta hai, brave hai aur jaldi khush ho jaata hai. ~n Use ghadi ke saath race dijiye. ^ Brihat Jataka 17.1 =+1
+!if {Moon@Taurus} :: Bachcha patient hai, maaf kar deta hai aur steady friend hai. ~n Use poora time dijiye, aur jaldi na karayein. ^ Brihat Jataka 17.2 =+1
+!if {Moon@Gemini} :: Bachcha funny hai, tez seekhta hai aur doosron ko jaldi samajhta hai. ~n Books, puzzles aur baat karne ke liye koi dijiye. ^ Brihat Jataka 17.3 =+1
+!if {Moon@Cancer} :: Bachcha meethe words se maan jaata hai aur use paani aur gardens pasand hain. ~n Soft boliye, aur badlaav aane se pehle samjhaiye. ^ Brihat Jataka 17.4 =+1
+!if {Moon@Leo} :: Bachcha energy wala, bade dil ka aur proud hai, aur uska gussa der tak reh sakta hai. ~n Taareef sabke saamne kijiye, aur correction akele mein. ^ Brihat Jataka 17.5 =+1
+!if {Moon@Virgo} :: Bachcha soft hai, sach bolta hai aur haath ke kaam mein achha hai. ~n Use bataiye ki galti karna theek hai. ^ Brihat Jataka 17.6 =+1
+!if {Moon@Libra} :: Bachcha fair hai, help karta hai aur cheezein exchange karne mein achha hai. ~n Das nahi, do choices dijiye. ^ Brihat Jataka 17.7 =+1
+!if {Moon@Scorpio} :: Bachcha private, strong aur sharaarati hai. ~n Pressure ke bina poochhiye, aur uska har secret apne paas rakhiye. ^ Brihat Jataka 17.8 =+1
+!if {Moon@Sagittarius} :: Bachcha achha bolta hai, busy rehta hai, aur zabardasti se nahi, pyaar se maanta hai. ~n Rule ka reason samjhaiye. ^ Brihat Jataka 17.9 =+1
+!if {Moon@Capricorn} :: Bachcha advice jaldi maanta hai aur steady kaam karta hai, par use thand aur thakan jaldi lagti hai. ~n Aaraam aur garam khaane ka plan rakhiye. ^ Brihat Jataka 17.10 =+1
+!if {Moon@Aquarius} :: Bachche ke achhe friends hain, aur woh der tak laga reh sakta hai. ~n Use kisi group ka hissa banne dijiye. ^ Brihat Jataka 17.11 =+1
+!if {Moon@Pisces} :: Bachcha humble hai, imagination wala hai aur meetha bolta hai. ~n Music, colours aur sone ka fix time dijiye. ^ Hora Ratnam 4.80 =+1
+
+===
+## Chandra ke saath doosre planets
+%list child-moon-company
+!if {Moon+Sun} :: Bachcha new Moon ke aas paas paida hua hai, aur use akele shaant ghante pasand hain. ^ Modern practice =~2
+!if {Moon+Mars or Mars>Moon} :: Feelings jaldi aur loud bahar aati hain, aur jaldi chali bhi jaati hain. ^ Modern practice =-1
+!if {Moon+Mercury} :: Bachcha har feeling ke baare mein baat karta hai aur bahut questions poochhta hai. ^ Modern practice =+2
+!if {Moon+Jupiter or Jupiter>Moon} :: Bachcha logon par trust karta hai aur aasaani se maaf kar deta hai. ^ Phaladeepika 15.1 =+2
+!if {Moon+Venus} :: Bachche ko sundar cheezein, hugs aur achhi company pasand hai. ^ Phaladeepika 15.1 =+2
+!if {Moon+Saturn or Saturn>Moon} :: Bachcha chhote adult ki tarah behave karta hai aur udaasi chhupata hai. ~~ {Jupiter>Moon} ^ Modern practice =-1
+!if {Moon+Rahu} :: Bachche ki imagination badi hai, aur raat ko dar bhi strong hote hain. ~~ {Jupiter>Moon} ^ Modern practice =-2
+!if {Moon+Ketu} :: Bachcha shor aur bheed se pareshan hota hai aur use ek shaant kona chahiye. ~~ {Jupiter>Moon} ^ Modern practice =-2
+### Special combinations
+%list child-nature-combinations
+!combo {Moon=weak & L1=weak} :: Bachcha jaldi haar maan leta hai, isliye roz ki chhoti success himmat badhati hai. ~~ {Jupiter>Moon or Jupiter>1} ^ Phaladeepika 15.6 =-4
+!combo {Moon=strong & L1=strong} :: Feeling aur willpower dono strong hain, isliye bachcha group ko naturally lead karta hai. ^ Phaladeepika 15.25 =+5
+!combo {Moon+Rahu & Mars>Moon} :: Dar gussa ban jaata hai, zyada tar shaam ko. Sone ka fix time aur chhoti light help karti hai. ^ Modern practice =-4
+!combo {rising=Aries,Leo,Sagittarius & Mars@1,5} Lagna fire sign hai, aur Mangal house 1 ya house 5 mein hai :: Body hilna chahti hai, isliye sport reward nahi, roz ki zaroorat hai. ^ Modern practice =+3
+
+====
+## Example: Kiaan, chaar saal ka
+%kundli s=235 chart=kiaan hl=1g || **Kiaan** ka Lagna Virgo hai, aur uska lord Budh Gemini mein hai. // Chandra house 12 mein Leo mein hai. // Guru Pisces se Lagna ko dekhte hain.
+
+### Points kaise jodein: Kiaan
+%reading chart=kiaan list=child-rising,child-moon,child-moon-company,child-nature-combinations
+
+Bahar ka style careful, curious aur questions se bhara hai. Andar ki zaroorat taareef aur pyaar hai, aur woh hamesha nahi dikhata ki woh udaas hai. House 12 ka Chandra yeh jodta hai ki use shaant ghante aur achhi neend chahiye.
+
+!example "Kiaan sau questions poochhta hai, aur andar se proud hai. Naye school mein shayad woh pehle deewar ke paas khada hokar dekhega. Teacher se kahiye ki pehle din use ek chhota sa kaam dein. Jab woh kar le, to sabke saamne taareef kijiye."
+
+===
+## Parents ke liye ek sentence
+Teeno steps ko ek sentence mein rakhiye. Usmein style, zaroorat aur ek action hona chahiye.
+
+| Step | Diya ka chart | Parents ke liye words |
+| Lagna | Lagna Pisces hai, aur Guru use dekhte hain. | Woh sabke saath soft aur kind hai. |
+| Chandra | Chandra Leo mein Rahu ke saath hai. | Woh chahti hai ki log use dekhein, aur uske sapne bahut clear hote hain. |
+| Lagna ka lord | Guru house 7 mein hain. | Woh apni energy friends par lagati hai. |
+
+!example "Diya bahar se soft hai aur andar se proud. Jab koi friend uska birthday bhool jaata hai, to woh kuch nahi kehti aur raat ko roti hai. Sone ke time poochhiye, 'Aaj tumse kisne pyaar se baat ki?'"
+
+## Practice
+%kundli s=225 chart=ishaan hl=1g || **Ishaan** ka Lagna Aries hai, aur wahan Surya, Budh aur Guru hain. // Chandra house 9 mein Sagittarius mein hai. // Mangal house 5 mein hai.
+?? Naye task par uska pehla reaction kya hoga? :: Woh jaldi shuru karta hai aur jaldi rukta bhi hai, kyunki Aries movable sign hai.
+?? Sagittarius ke Chandra ko kya chahiye? :: Use rule ka reason chahiye. Woh zabardasti se nahi, pyaar se maanta hai.
+?? Kaun sa special combination maujood hai? :: Lagna fire sign hai, aur Mangal house 5 mein hai. Sport uski roz ki zaroorat hai.
+?? Mother poochhti hain, "Kya mera beta gusse wala hai?" Aap kya kahenge? :: Aap kehte hain, "Woh jaldi react karta hai, aur jaldi shaant bhi ho jaata hai." Aap style batate hain, label nahi dete.

@@ -1,0 +1,26 @@
+# Ledger of the children and parenting course
+"Modern practice" means that no old verse was found for a line, and the page says so.
+
+## Choices
+| Subject | Choice | Support |
+|---|---|---|
+| Points and the children card | Teaching scale of this course, not taken from an old book | Modern practice |
+| Children in order | First child house 5, second house 7, third house 9 | See the sources in Chapter 10 |
+| Putrakaraka | Fifth planet by degree among seven planets, Sun to Saturn | See the sources in Chapter 7 |
+| Beeja and Kshetra points | Taught as an old idea, never as a medical test | See the sources in Chapter 11 |
+| Confidence | Number of Yes votes of the couple: birth chart, D7, time | Modern practice |
+| Time | A window of months, never a date and never a promise | Modern practice |
+
+## Left out on purpose
+- The sex of an unborn child. The PCPNDT Act forbids it, so the course also teaches how to refuse the question.
+- Any verdict that a person will never have a child, or is infertile. A doctor comes first in every chapter on waiting.
+- Verses about the illness or death of a child, and about loss. Chapter 15 explains how to answer a client who was frightened with such a verse, and how common the signs are.
+- Labels for a child, and remedies that cost much or can harm.
+
+## Corrected during the work
+- "The lord of house 5 in D7" could mean two different planets. Every line now says "the lord of house 5 of D7".
+- Votes in the Hinglish books are "Yes" and "No" everywhere.
+
+## Checks
+- 1,428 answers of the practice book were calculated a second time by a separate program. None was wrong.
+- Every page of all six books was looked at after building.

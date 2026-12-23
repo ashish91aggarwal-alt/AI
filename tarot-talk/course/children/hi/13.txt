@@ -1,0 +1,59 @@
+@ch 13 | Support karne wale combinations | Purani books kai supporting combinations par ek mat hain, aur zyada tar charts mein kam se kam ek hota hai.
+@can chart mein supporting combinations dhoondh sakenge; paanch bade groups jaan sakenge; unhe bina promise ke tol sakenge
+
+>> In combinations ko paanch groups mein seekhiye. Har group ek hi baat alag tarah se kehta hai: ek helper house se, uske lord se ya Guru se milta hai.
+
+%cards 2 || {g}Group 1: lord achhi jagah hai :: House 5 ka lord apne sign mein hai, exalted hai, ya angle house ya trine house mein hai. || {g}Group 2: helpers dekhte hain :: Guru, Shukra ya Budh house ko ya uske lord ko touch karte hain. || {b}Group 3: lords milte hain :: House 5 ka lord house 1, 2, 7 ya 9 ke lord se milta hai. || {y}Group 4: Guru strong hain :: Natural ruler ke paas strength hai aur woh achhi jagah hain. || {p}Group 5: second opinions ek baat kehte hain :: Chandra se aur Guru se house 5 ke paas bhi helpers hain.
+
+## Single lines
+%list support
+!if {L5@angle} :: Lord strong jagah par hai, isliye topic ka base strong hai. ^ Brihat Parashara Hora Shastra 16.1 =+3
+!if {L5@trine} :: Achhi luck bachchon ke topic ko help karti hai. ^ Brihat Parashara Hora Shastra 16.1 =+3
+!if {benefic>L5} :: Lord protected hai, aur help sahi time par aati hai. ^ Jataka Parijata 13.16 =+1
+!if {L5=friend} :: Lord comfortable hai, isliye help jaan pehchaan ke logon se aati hai. ^ Jataka Tattva G.158 =+1
+!if {L5+Venus} :: Pyaar aur bachche jude hue hain, aur couple bachche ke saath soft hai. ^ Jataka Tattva G.158 =+2
+!if {benefic@7} :: Is topic mein partner friend hai. ^ Jataka Parijata 13.8 =+2
+!if {L9=strong} :: Badon aur teachers ki blessing is life mein strong hai. ^ Phaladeepika 15.17 =+1
+!if {benefic+Jupiter} :: Natural ruler ke paas achhi company hai, isliye advice aur comfort saath aate hain. ^ Jataka Parijata 13.16 =+2
+
+===
+## Special combinations
+%list support-combinations
+!combo {L1=own & L5=own} :: Client aur topic dono apne ghar mein hain, aur bachchon se poori khushi hai. ^ Brihat Parashara Hora Shastra 16.1 =+5
+!combo {L1@angle & L5@angle or L1@trine & L5@trine} House 1 aur house 5 ke lords dono angle houses mein hain, ya dono trine houses mein hain :: Client aur topic dono strong base par hain, isliye bachche khushi laate hain. ^ Brihat Parashara Hora Shastra 16.1 =+4
+!combo {L5@angle & Jupiter+L5} :: Guru lord ke saath ek strong house mein hain. Books ise life ke thirties mein bachche se jodti hain. ^ Brihat Parashara Hora Shastra 16.19 =+5
+!combo {L5@2,5,9 & Jupiter>L5} :: Lord achhe house mein hai, aur Guru use protect karte hain. ^ Brihat Parashara Hora Shastra 16.16 =+5
+!combo {Jupiter@5 & L5+Venus} :: Trust house mein baitha hai, aur pyaar uske lord ke saath hai. ^ Brihat Parashara Hora Shastra 16.18 =+5
+!combo {L1@angle & L5@angle & benefic+L5 & L2=strong} House 1 aur house 5 ke lords angle houses mein hain, house 5 ke lord ke saath benefic hai, aur house 2 ka lord strong hai :: Client, family aur topic ek doosre ko support karte hain. ^ Jataka Tattva G.164 =+5
+!combo {L9@7 & L1@7 & L2@1} :: Luck, client aur family shaadi mein milte hain. ^ Jataka Tattva G.166 =+4
+!combo {L5>L1 & L1>L5} :: Client aur house 5 ka lord ek doosre ko dekhte hain, isliye bachche aur parents poori life contact mein rehte hain. ^ Sarvartha Chintamani 5.59 =+4
+!combo {benefic@5 & benefic@Moon5} :: Chart ka Lagna aur dil ek hi baat kehte hain, isliye bachchon ki khushi saaf dikhti hai. ^ Jataka Tattva G.202 =+4
+!combo {L5>5 & Jupiter>5} :: Lord aur natural ruler dono house ka dhyan rakhte hain. ^ Phaladeepika 15.1 =+5
+
+!caution In combinations ke purane verses "bahut bachche" kehte hain ya koi number dete hain, aur kuch sex bhi batate hain. Inhe "is topic ko strong support hai" ki tarah translate kijiye. Number ke baare mein kuch na kahein.
+
+====
+## Example: Manoj aur Joel
+%grid 2 s=215 chart=manoj hl=5g :: **Manoj:** Surya house 5 mein apne sign mein hai. || s=215 chart=joel hl=5g :: **Joel:** Guru apne sign mein hain aur house 5 ko dekhte hain.
+
+### Points kaise jodein: Manoj
+%reading chart=manoj list=support,support-combinations
+
+### Points kaise jodein: Joel
+%reading chart=joel list=support,support-combinations,lookers
+
+Manoj ke paas ek bahut strong support hai, kyunki lord apne ghar mein hai. Joel ke paas kai chhote supports hain. Dono ko bata sakte hain ki life ke is hisse ko achha support hai.
+
+!example "Joel, bachche aapke liye aasaan topic hain. Aap natural teacher hain. Jab aap aur aapki partner ready feel karein, to trust ke saath is stage mein aa sakte hain."
+
+===
+## Supporting combinations ko kaise tolein
+%steps Verses nahi, planets giniye :: Ek hi Guru ke baare mein teen verses ka matlab ek support hai. Planet ek hi baar gina jaata hai. || Strength poochhiye :: Weak planet wala combination aasaani ka nahi, mehnat ka promise karta hai. || D7 mein wahi kahani dhoondhiye :: Jo combination D7 mein bhi milta hai, woh sabse achha support hai. || Dasha ka intezaar kijiye :: Combination ke planets apna result apne periods mein dete hain. Chapter 17 mein dikhaya gaya hai ki kaise.
+
+!rule Brihat Jataka 8.23 :: Jab ek planet do ulti cheezon ka promise kare, to zyada strong promise bachta hai. Do alag planets dono apna result dete hain, har ek apni dasha mein.
+
+## Practice
+?? House 5 ka lord house 9 mein hai, aur Guru use dekhte hain. Yeh kaun sa combination hai? :: Lord achhe house mein hai, aur Guru use protect karte hain. Yeh Brihat Parashara Hora Shastra 16.16 hai, aur iske +5 points hain.
+?? Ek chart mein support ke chaar verses hain, aur sabmein Shukra hai. Kitne supports hain? :: Ek, kyunki chaaron lines ek hi planet se aati hain. Aap uska naam ek baar lete hain.
+?? Combination hai, aur planet weak hai. Aap kya kahenge? :: Aap kehte hain ki support hai, aur use mehnat aur help chahiye.
+?? Ek purani book kisi chart ke liye "saat bachche" ka promise karti hai. Aap ise kaise translate karenge? :: Aap kehte hain, "Aapka chart life ke is hisse ko strong support deta hai." Aap koi number nahi bolte.
