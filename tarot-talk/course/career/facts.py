@@ -33,7 +33,7 @@ def ingress():
         r.append([SIGNS[cur],"2026-06-01"])
         while t<end:
             u=t+timedelta(days=1);c=f(u)
-            if c!=cur:r.append([SIGNS[c],u.date().isoformat()]);cur=c
+            if c!=cur:r.append([SIGNS[c],t.date().isoformat()]);cur=c   # the change happens during day t
             t=u
         out[p]=r
     return out

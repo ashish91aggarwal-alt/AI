@@ -18,7 +18,8 @@ def close():
     if topic:out.append("%guide ch="+topic)
     topic=""
 for ln in open(B+"/quick-src.txt").read().split("\n"):
-    if ln[:3] in("E: ","H: "):
+    if ln=="====":close();out.append(ln)
+    elif ln[:3] in("E: ","H: "):
         if (ln[0]=="E")==(lang=="en"):out.append(ln[3:])
     elif ln.startswith("%topic "):close();topic=ln[7:].strip();out.extend(["====",f"@sec {topic}. {title[topic]}"])
     elif ln.startswith("<< "):
