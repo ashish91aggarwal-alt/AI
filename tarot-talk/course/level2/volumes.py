@@ -34,6 +34,24 @@ def write(vol, pages):
     (d / "book.json").write_text(json.dumps(b, ensure_ascii=False))
 
 
+def quick():
+    """python3 volumes.py en quick: the quick notes. {v26} becomes the volume and the page of Chapter 26, taken from the built volumes."""
+    page = {}
+    for v in (1, 2):
+        html = (H / "build/out" / (W["book"][v - 1]["file"] + ".html")).read_text()
+        for c, p in re.findall(r'data-toc="ch(\d+)"[^>]*>(\d+)<', html):
+            page.setdefault(int(c), f"V{v}, {W['page']} {int(p)}")
+    src, d = H / f"{L}-quick", H / "build" / f"{L}-quick"
+    shutil.rmtree(d, ignore_errors=True)
+    shutil.copytree(src, d)
+    f = d / "00.txt"
+    f.write_text(re.sub(r"\{v(\d+)\}", lambda m: page[int(m[1])], f.read_text()))
+
+
+if sys.argv[2:] == ["quick"]:
+    quick()
+    sys.exit()
+
 one = {n: s for n, s in text.items() if n <= LAST}
 one[LAST] += "\n" + W["end1"]
 two = {n: s for n, s in text.items() if n > LAST}
