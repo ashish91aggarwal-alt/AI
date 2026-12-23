@@ -1,5 +1,5 @@
 @ch 16 | Yogas | When two or more planets make a special pattern, the pattern has a name. The name sounds big, but the pattern is easy to understand.
-@can recognise fifteen patterns that you will meet every day; stay calm when you hear a big name; weigh the strength of every pattern
+@can recognise fifteen patterns that you will meet every day; stay calm when you hear a big name; weigh the strength of every pattern; know the exact condition and the exact meaning of about seventy patterns
 ## A pattern is like a recipe
 !picture Milk, rice and sugar are three separate things. When you cook them together, you get kheer. A [[yoga|a special combination of planets that has been given a name]] is a recipe like this. But if the milk is bad, the kheer is also bad. So do not be happy as soon as you see a yoga. Look at the quality of its parts.
 %steps Is the pattern complete? :: Every part of the rule must be there. "Almost" is not enough. || Are the planets strong? :: Use the score card of Chapter 11. || Will the dasha come? :: A yoga speaks in the dasha or antardasha of its planets. || Has it been seen in life? :: Ask the client. If it has already been seen, you can trust it more.
@@ -26,12 +26,67 @@ The next three yogas look at the houses on the two sides of the Moon. The Sun, R
 ### 7. Shubhakartari
 !rule Phaladeepika 6.8 and 6.11 :: [[Shubhakartari|a yoga in which benefics sit on both sides of house 1]] is formed when there are benefics in house 2 and also in house 12. The person is protected from both sides. ~~ If there are malefics on both sides, the person feels pressure. In that case, look at the strength of the lord of house 1.
 ===
+## Condition list: the Moon, the Sun and their neighbours
+The yogas of the Moon change with the planet that forms them. So do not stop at the name Sunapha or Anapha. Look at which planet it is.
+%list moon-yogas
+!combo {Jupiter@Moon1,4,7,10 & !Jupiter=weak} Gajakesari is formed, and Jupiter is not weak :: The person is wise and respected, and speaks well in front of people. ~+ {Moon=strong} ~~ {Moon=weak} ^ Phaladeepika 6.14 and 6.16 =+4
+!combo {Jupiter@Moon1,4,7,10 & Jupiter=weak} Gajakesari is formed, but Jupiter is weak :: The person has good sense, but respect comes slowly. ^ Phaladeepika 6.14 and 6.16 =+2
+!combo {Jupiter@Moon2,6,8 & !Moon@1,4,7,10} Jupiter is in house 2, 6 or 8 from the Moon, and the Moon is not in an angle :: Luck goes up and down. The person can lose something and win it back later, so savings are necessary. ^ Phaladeepika 6.14 and 6.17 =~4
+!combo {!Mars@Moon2,12 & !Mercury@Moon2,12 & !Jupiter@Moon2,12 & !Venus@Moon2,12 & !Saturn@Moon2,12 & !Mars@Moon1,4,7,10 & !Mercury@Moon1,4,7,10 & !Jupiter@Moon1,4,7,10 & !Venus@Moon1,4,7,10 & !Saturn@Moon1,4,7,10} Kemadruma is formed, and no planet sits with the Moon or in an angle from it :: The person can feel alone, and support comes late. A routine and one good friend help much. ~~ {Moon@1,4,7,10} ^ Phaladeepika 6.5 and 6.7 =-4
+!if {Mars@Moon2} :: The person earns with courage, but is strict and gets angry easily. ^ Jataka Parijata 7.86 =~2
+!if {Mercury@Moon2} :: The person is intelligent, speaks sweetly and loves art or music. ^ Jataka Parijata 7.87 =+2
+!if {Jupiter@Moon2} :: The person has knowledge and means, and people in authority support them. ^ Jataka Parijata 7.88 =+2
+!if {Venus@Moon2} :: The person is active and gets money, property and comfort. ^ Jataka Parijata 7.89 =+2
+!if {Saturn@Moon2} :: The person is skilled in many tasks, and people of the area respect them. ^ Jataka Parijata 7.90 =+2
+!if {Mars@Moon12} :: The person is bold and firm, but pride can start a fight. ^ Jataka Parijata 7.91 =~2
+!if {Mercury@Moon12} :: The person speaks and writes well, and gets known for it. ^ Jataka Parijata 7.92 =+2
+!if {Jupiter@Moon12} :: The person is deep, honest and respected. ^ Jataka Parijata 7.93 =+2
+!if {Venus@Moon12} :: The person is attractive and lives with comfort. ^ Jataka Parijata 7.94 =+2
+!if {Saturn@Moon12} :: People listen to the person and follow them. The person should choose company carefully. ^ Jataka Parijata 7.95 =~2
+!if {Moon@Sun3,6,9,12} :: Learning, skill and wealth are at their best. ^ Phaladeepika 6.18 =+1
+!if {Moon@Sun2,5,8,11} :: Learning, skill and wealth are at a middle level. ^ Phaladeepika 6.18 =~1
+!if {Moon@Sun1,4,7,10} :: Learning, skill and wealth need more effort. ~~ {Jupiter>Moon} ^ Phaladeepika 6.18 =-1
+!if {Jupiter@Sun2 or Venus@Sun2} Jupiter or Venus is in house 2 from the Sun :: The person is happy, brave and good at heart. ^ Phaladeepika 6.9 =+1
+!if {Jupiter@Sun12 or Venus@Sun12} Jupiter or Venus is in house 12 from the Sun :: People like the person, and a good name comes with generosity. ^ Phaladeepika 6.9 =+1
+!if {Mars@Sun2 or Saturn@Sun2} Mars or Saturn is in house 2 from the Sun :: Hard words spoil the good name, so the person should not speak badly about others. ^ Phaladeepika 6.10 =-1
+!if {Mars@Sun12 or Saturn@Sun12} Mars or Saturn is in house 12 from the Sun :: The person should choose friends carefully and keep promises. ^ Phaladeepika 6.10 =-1
+===
+### Special combinations around house 1, house 10 and the Sun
+%list guard-yogas
+!combo {Venus@2 & Jupiter@12 or Jupiter@2 & Venus@12 or Mercury@2 & Jupiter@12 or Jupiter@2 & Mercury@12 or Venus@2 & Mercury@12 or Mercury@2 & Venus@12} Shubhakartari is formed, with benefics in house 2 and in house 12 :: The person is protected, fearless and happy. ^ Phaladeepika 6.11 =+4
+!combo {malefic@2 & malefic@12 & !benefic@2 & !benefic@12} Only malefics sit in house 2 and in house 12 :: The person feels pressure from both sides, from money and from expenses. ~~ {L1=strong} ~~ {Jupiter>1} ^ Phaladeepika 6.11 =-4
+!combo {benefic@10 & !malefic@10} Amala is formed from the rising sign, and no malefic sits in house 10 :: The person has a clean name, and people in authority respect them. ~~ {malefic>10} ^ Phaladeepika 6.12 =+4
+!combo {Jupiter@Moon10 & !Jupiter=weak or Venus@Moon10 & !Venus=weak} Amala is formed from the Moon by Jupiter or Venus :: The person is kind, and people remember their good work. ^ Phaladeepika 6.12 =+4
+!combo {Mars@Sun2 & Saturn@Sun12 or Saturn@Sun2 & Mars@Sun12} Mars and Saturn sit on the two sides of the Sun :: The confidence is tested in public, so the person should not answer every criticism. ^ Phaladeepika 6.10 =-4
+!combo {Jupiter@Moon6 & Venus@Moon7 or Jupiter@Moon6 & Venus@Moon8 or Jupiter@Moon7 & Venus@Moon6 or Jupiter@Moon7 & Venus@Moon8 or Jupiter@Moon8 & Venus@Moon6 or Jupiter@Moon8 & Venus@Moon7 or Jupiter@Moon7 & Venus@Moon7 or Jupiter@Moon6 & Venus@Moon6 or Jupiter@Moon8 & Venus@Moon8} Jupiter and Venus are both in houses 6, 7 or 8 from the Moon :: The person becomes a leader or an adviser and wins over rivals. ~~ {Venus=combust} ^ Phaladeepika 6.42 =+4
+!combo {L9@1,4,5,7,9,10 & L9=own & Venus@1,4,5,7,9,10 & Venus=own or L9@1,4,5,7,9,10 & L9=exalted & Venus@1,4,5,7,9,10 & Venus=own or L9@1,4,5,7,9,10 & L9=own & Venus@1,4,5,7,9,10 & Venus=exalted} The lord of house 9 and Venus are both in their own or exalted signs, and both are in an angle or a trine :: The person has wealth, comfort and a pleasant partner. ^ Phaladeepika 6.24 =+5
+!combo {Moon@1,4,5,7,9,10 & Moon=own & Jupiter>Moon or Moon@1,4,5,7,9,10 & Moon=exalted & Jupiter>Moon} The Moon is in Cancer or Taurus, in an angle or a trine, and Jupiter looks at it :: The person has a good family, a pleasing face and well-behaved children. ^ Phaladeepika 6.25 =+4
+!combo {Jupiter@1,2,4,5,7,9,10 & Venus@1,2,4,5,7,9,10 & Mercury@1,2,4,5,7,9,10 & !Jupiter=weak} Jupiter, Venus and Mercury are all in houses 1, 2, 4, 5, 7, 9 or 10, and Jupiter is not weak :: The person is learned and good at writing, accounts or art. ^ Phaladeepika 6.26 and 6.27 =+4
+===
 ## The five great yogas
 Five famous yogas are formed by one single rule. They are together called [[Panch Mahapurusha|the five great yogas, which are Ruchaka, Bhadra, Hamsa, Malavya and Sasa]]. The planet must be **in its own or exalted sign**, and it must also be **in an angle from the rising sign**.
 %cards 3 || {r}8. Ruchaka (Mars) :: It gives courage, leadership and victory. || {g}9. Bhadra (Mercury) :: It gives a quick mind and clear speech. || {y}10. Hamsa (Jupiter) :: It gives respect, wisdom and good company. || {p}11. Malavya (Venus) :: It gives comfort, means and a good partner. || {b}12. Sasa (Saturn) :: It gives big tasks, helpers and authority.
 ^ Softened summary of Phaladeepika 6.1-6.4
 !rule Phaladeepika 6.1 :: Both conditions must be complete, the sign and the angle. ~~ The result is less if the planet is combust or sits with a debilitated planet. If it is a testing planet for the rising sign, the result comes with effort.
 !example Rohan's Jupiter is in Sagittarius, its own sign, and in house 7, an angle. So **Hamsa yoga** is formed. Now remember Chapter 12, in which Jupiter is a testing planet for Gemini rising. So tell Rohan, "Good and wise people will come into your life, and they will also ask you to take responsibility."
+===
+## Condition list: the five great yogas
+When the angle is counted from the rising sign, the yoga can be seen in the life of the person. When it is counted from the Moon, it is felt more in the mind (Phaladeepika 6.4).
+%list great-yogas
+!combo {Mars=own & Mars@1,4,7,10 or Mars=exalted & Mars@1,4,7,10} Ruchaka is formed. Mars is in its own or exalted sign and in an angle :: The person is brave, earns through bold work and wins over rivals. ~~ {Mars=combust} ^ Phaladeepika 6.2 =+5
+!combo {Mercury=own & Mercury@1,4,7,10 or Mercury=exalted & Mercury@1,4,7,10} Bhadra is formed. Mercury is in its own or exalted sign and in an angle :: The person has a sharp mind, speaks well in a meeting and leads others. ~~ {Mercury=combust} ^ Phaladeepika 6.2 =+5
+!combo {Jupiter=own & Jupiter@1,4,7,10 or Jupiter=exalted & Jupiter@1,4,7,10} Hamsa is formed. Jupiter is in its own or exalted sign and in an angle :: Good people respect the person, and the person lives by clear values. ~~ {Jupiter=combust} ^ Phaladeepika 6.3 =+5
+!combo {Venus=own & Venus@1,4,7,10 or Venus=exalted & Venus@1,4,7,10} Malavya is formed. Venus is in its own or exalted sign and in an angle :: The person has comfort, a vehicle, a good partner and good luck. ~~ {Venus=combust} ^ Phaladeepika 6.3 =+5
+!combo {Saturn=own & Saturn@1,4,7,10 or Saturn=exalted & Saturn@1,4,7,10} Sasa is formed. Saturn is in its own or exalted sign and in an angle :: The person leads a group of people and handles big tasks. ~~ {Saturn=combust} ^ Phaladeepika 6.4 =+5
+!combo {Mars=own & Mars@Moon1,4,7,10 or Mars=exalted & Mars@Moon1,4,7,10} Mars is in its own or exalted sign and in an angle from the Moon :: The mind is brave, and the person acts when others wait. ^ Phaladeepika 6.4 =+4
+!combo {Mercury=own & Mercury@Moon1,4,7,10 or Mercury=exalted & Mercury@Moon1,4,7,10} Mercury is in its own or exalted sign and in an angle from the Moon :: The mind is quick, and the person explains things well. ^ Phaladeepika 6.4 =+4
+!combo {Jupiter=own & Jupiter@Moon1,4,7,10 or Jupiter=exalted & Jupiter@Moon1,4,7,10} Jupiter is in its own or exalted sign and in an angle from the Moon :: The mind has faith, and the person gives good advice. ^ Phaladeepika 6.4 =+4
+!combo {Venus=own & Venus@Moon1,4,7,10 or Venus=exalted & Venus@Moon1,4,7,10} Venus is in its own or exalted sign and in an angle from the Moon :: The mind enjoys beauty, and love comes easily. ^ Phaladeepika 6.4 =+4
+!combo {Saturn=own & Saturn@Moon1,4,7,10 or Saturn=exalted & Saturn@Moon1,4,7,10} Saturn is in its own or exalted sign and in an angle from the Moon :: The mind is patient, and the person can carry big responsibility. ^ Phaladeepika 6.4 =+4
+!if Two or more of the five great yogas are present from the rising sign :: The person rises higher than their family, and more than one skill supports them. ^ Phaladeepika 6.4 =+3
+### Rohan's yogas, weighed
+Until now you read one line at a time. Now add the points of all the lines that are present. Add the support and the pressure separately. When one side is double the other side or more, that side is the answer. Chapter 20 teaches the full method.
+%reading chart=rohan list=great-yogas,moon-yogas
 ===
 ## 13. Raja yoga: work and luck join hands
 The angles are the pillars of the chart, and they show effort. The trines are the houses of luck. When effort and luck come together, a person rises. This is called [[raja yoga|a yoga in which the lord of an angle and the lord of a trine are joined, which brings a rise in work]].
@@ -41,13 +96,81 @@ The angles are the pillars of the chart, and they show effort. The trines are th
 ### An exchange can also do this
 In Chapter 10 you learned about an exchange, in which two lords sit in each other's houses. If the lords of two good houses exchange their places, it works like a raja yoga.
 ===
+## Condition list: raja yogas and exchanges
+%list raja-yogas
+!combo {L9+L10 & L9@9,10} The lords of house 9 and house 10 sit together in house 9 or 10 :: This is the biggest raja yoga. The person rises to a high position in their own work. ~~ {L10=combust} ~~ {L9=combust} ^ Uttara Kalamrita 4.3 =+5
+!combo {L9@9 & L10@10} :: Work and luck both stand on their own feet, so the rise is firm. ^ Uttara Kalamrita 4.3 =+5
+!combo {L9>L10 & L10>L9} The lords of house 9 and house 10 look at each other :: Luck comes when the person works, and work comes when the person keeps faith. ^ Uttara Kalamrita 4.3 =+4
+!combo {L1+L5} :: The person rises through intellect, study or creative work. ^ Brihat Parashara Hora Shastra 34.11-14 =+4
+!combo {L1+L9} :: Luck walks with the person, and teachers and elders help. ^ Brihat Parashara Hora Shastra 34.11-14 =+5
+!combo {L1+L10} :: The person becomes known through their work. ^ Brihat Parashara Hora Shastra 34.11-14 =+4
+!combo {L4+L5} :: The person has a happy home, study and property. ^ Brihat Parashara Hora Shastra 34.11-14 =+4
+!combo {L4+L9} :: Luck gives comfort, a home or a vehicle. ^ Brihat Parashara Hora Shastra 34.11-14 =+4
+!combo {L5+L7} :: The person rises with the help of a partner, and love and marriage can join. ^ Brihat Parashara Hora Shastra 34.11-14 =+4
+!combo {L5+L10} :: The work uses the intellect, and good advice brings a position. ^ Brihat Parashara Hora Shastra 34.11-14 =+4
+!combo {L4>L5 & L5>L4} The lords of house 4 and house 5 look at each other :: Study and home support each other. ^ Brihat Parashara Hora Shastra 34.11-14 =+4
+!combo {L5>L10 & L10>L5} The lords of house 5 and house 10 look at each other :: A good idea turns into work. ^ Brihat Parashara Hora Shastra 34.11-14 =+4
+!combo {L1=strong & Sun=strong & Moon=strong} :: The person, the confidence and the mind are strong together, so every raja yoga works better. ^ Phaladeepika 6.28 =+5
+### All the other good exchanges
+Chapter 10 gave you nine good exchanges. There are 28 good exchanges in all (Phaladeepika 6.32-6.34), and here are the other nineteen.
+%list good-exchanges || Other exchanges
+!combo {L2<>L4} :: Money goes into a home, and the home gives safety back. ^ Phaladeepika 6.34 =+4
+!combo {L2<>L5} :: Savings grow through study, advice or creative work. ^ Phaladeepika 6.34 =+4
+!combo {L2<>L7} :: Money comes through the spouse, partners or clients. ^ Phaladeepika 6.34 =+4
+!combo {L2<>L9} :: The family and luck support savings. ^ Phaladeepika 6.34 =+4
+!combo {L2<>L10} :: Work and savings support each other. ^ Phaladeepika 6.34 =+4
+!combo {L4<>L5} :: The home is a place of study, children and joy. ^ Phaladeepika 6.34 =+4
+!combo {L4<>L7} :: The spouse brings comfort to the home. ^ Phaladeepika 6.34 =+4
+!combo {L4<>L9} :: Luck gives a home or land, and the parents support the person. ^ Phaladeepika 6.34 =+4
+!combo {L4<>L11} :: Gains come from property, vehicles or the home. ^ Phaladeepika 6.34 =+4
+!combo {L5<>L7} :: Love and marriage join, and the couple thinks alike. ^ Phaladeepika 6.34 =+4
+!combo {L5<>L9} :: Study, faith and luck grow together. ^ Phaladeepika 6.34 =+4
+!combo {L5<>L10} :: The work uses the intellect of the person. ^ Phaladeepika 6.34 =+4
+!combo {L5<>L11} :: Gains come from skill, study or creative work. ^ Phaladeepika 6.34 =+4
+!combo {L7<>L9} :: Luck opens through marriage or a partnership. ^ Phaladeepika 6.34 =+4
+!combo {L7<>L10} :: The work is with people, clients or the spouse. ^ Phaladeepika 6.34 =+4
+!combo {L7<>L11} :: Gains come through the partner and through friends. ^ Phaladeepika 6.34 =+4
+!combo {L9<>L11} :: Luck brings gains, and gains are used for good causes. ^ Phaladeepika 6.34 =+4
+!combo {L10<>L11} :: Work brings good income and helpful contacts. ^ Phaladeepika 6.34 =+4
+!combo {L1<>L11} :: The person works for their own goals and reaches them. ^ Phaladeepika 6.34 =+4
+!if The lord of house 3 exchanges places with the lord of house 1, 2, 4, 5, 7, 9, 10 or 11 :: The result comes and goes with the effort of the person. ^ Phaladeepika 6.33 =~4
+!if The lord of house 6, 8 or 12 exchanges places with the lord of any other house :: The other house carries a load, and work stops in the middle. The person should keep a second plan. ~~ {Jupiter=strong} ^ Phaladeepika 6.33 =-4
+===
 ## 14. Dhana yoga: the pattern of money
 Four houses are important for money. They are house **2** (savings), house **5** (intellect), house **9** (luck) and house **11** (gains). When their lords join, it is called [[dhana yoga|a yoga in which the lords of the money houses 2, 5, 9 and 11 are joined]].
 !rule Uttara Kalamrita 4.28 :: If two or more lords of houses 2, 5, 9 and 11 are strong and joined, money grows in their dasha. ~~ If the lord of house 6, 8 or 12 also comes into this union, watch the expenses or the loans too.
 !example **Rohan:** The Moon is the lord of house 2, and it sits in house 4. Saturn is the lord of house 9, and it sits in house 10. They face each other, so the pattern is formed. But the rule asks for strong planets, and both of them are middle on the score card. So call it **half a dhana yoga**. Saturn also owns house 8. He will make money, and there will be sudden changes sometimes, so savings are necessary.
+
 ## 15. Vipreet raja yoga: success after difficulty
 !rule Uttara Kalamrita 4.22 :: When the lords of houses 6, 8 and 12 sit in these same three houses, and stay away from other planets, the person comes out of a difficulty and rises. ~~ If the lord of a good house sits with them, the yoga does not stay clear.
 This is called [[vipreet raja yoga|a reversed raja yoga, in which the lords of difficult houses sit in difficult houses]]. It is like arithmetic, in which two minus signs make a plus.
+===
+## Condition list: money and recovery
+Both lords must be strong or middle for the full result. A weak lord makes the promise small.
+%list money-yogas || Yogas of money
+!combo {L2+L5} :: Money comes through intellect, study or advice. ^ Uttara Kalamrita 4.28 =+4
+!combo {L2+L9} :: Luck and the family help the person to save. ^ Uttara Kalamrita 4.28 =+4
+!combo {L5+L11} :: Skill and ideas bring gains. ^ Uttara Kalamrita 4.28 =+4
+!combo {L9+L11} :: Luck brings gains, often through elders, teachers or travel. ^ Uttara Kalamrita 4.28 =+4
+!combo {L2>L9 & L9>L2} The lords of house 2 and house 9 look at each other :: Savings and luck help each other. ~~ {L2+Rahu} ^ Uttara Kalamrita 4.28 =+4
+!combo {L2>L11 & L11>L2} The lords of house 2 and house 11 look at each other :: Income and savings help each other. ^ Uttara Kalamrita 4.28 =+4
+!combo {L5>L11 & L11>L5} The lords of house 5 and house 11 look at each other :: The person earns from skill, study or good advice. ^ Uttara Kalamrita 4.28 =+4
+!combo {L2=strong & L11=strong} :: The person earns and also saves, so money grows step by step. ^ Uttara Kalamrita 4.28 =+4
+!combo {L2=weak & L11=weak} :: Money needs a fixed plan. The person should avoid loans for comfort. ~~ {Jupiter>2} ^ Uttara Kalamrita 4.11 =-4
+!combo {L2+L12} :: Money comes and is spent quickly, so savings must be made first. ^ Uttara Kalamrita 4.28 =-4
+!combo {L6+L11} :: Gains come together with loans or competition, so papers need care. ^ Uttara Kalamrita 4.28 =~4
+!combo {L2+L8} :: The matter of money changes suddenly. The person should keep money for six months of expenses. ^ Uttara Kalamrita 4.28 =-4
+%list recovery-yogas || Recovery after a difficulty
+!combo {L6@6,8,12 & L8@6,8,12 & L12@6,8,12} The lords of houses 6, 8 and 12 are all in houses 6, 8 or 12 :: Vipreet raja yoga is complete. The person comes out of a big difficulty and rises higher than before. ^ Uttara Kalamrita 4.22 =+5
+!combo {L6@8 & L8@6} The lords of house 6 and house 8 exchange places :: The person wins after a long struggle. ^ Uttara Kalamrita 4.22 =+4
+!combo {L6@12 & L12@6} The lords of house 6 and house 12 exchange places :: Loans and expenses reduce, and the person recovers. ^ Uttara Kalamrita 4.22 =+4
+!combo {L8@12 & L12@8} The lords of house 8 and house 12 exchange places :: A sudden change opens a new path. ^ Uttara Kalamrita 4.22 =+4
+!combo {L6+L8 & L6@6,8,12} The lords of house 6 and house 8 sit together in house 6, 8 or 12 :: Rivals become weak, and the person comes out of trouble. ^ Uttara Kalamrita 4.22 =+4
+!combo {L8+L12 & L8@6,8,12} The lords of house 8 and house 12 sit together in house 6, 8 or 12 :: A loss teaches the person, and a second start goes well. ^ Uttara Kalamrita 4.22 =+4
+!combo {L6+L12 & L6@6,8,12} The lords of house 6 and house 12 sit together in house 6, 8 or 12 :: The person recovers from loans or a long effort. ^ Uttara Kalamrita 4.22 =+4
+!if The lord of a good house sits with these lords in house 6, 8 or 12 :: The recovery is not clear, and the good house also carries a load. ^ Uttara Kalamrita 4.28 =-3
+### Rohan's raja yoga and money, weighed
+%reading chart=rohan list=raja-yogas,money-yogas
 ===
 ## How to weigh a yoga
 | Question | If the answer is yes | If the answer is no |
@@ -59,6 +182,23 @@ This is called [[vipreet raja yoga|a reversed raja yoga, in which the lords of d
 ## Your turn
 %kundli s=225 chart=meera || This is **Meera**, who has Leo rising. // 1. Does she have Gajakesari? // 2. Mars is in house 10, in Taurus. Is Ruchaka formed? // 3. Is Amala formed? Look at house 10 from the rising sign and from the Moon.
 **Compare your answers:** 1. Yes. The Moon is in house 7 and Jupiter is in house 1, so Jupiter is in the seventh house from the Moon. 2. No. Taurus is not the own or exalted sign of Mars. 3. No. House 10 from the rising sign has Mars, a malefic. House 10 from the Moon is house 4, which is empty.
+!together Two strong yogas are present in the same chart :: Each one gives its result in its own dasha, so do not mix them into one promise. ^ Brihat Jataka 8.23
+!together Gajakesari and Kemadruma are both named by an app :: They cannot stand together in full. When Jupiter is in an angle from the Moon, Kemadruma is cancelled. ^ Phaladeepika 6.5 and 6.7
+!together A yoga is formed, and its planet is combust or debilitated :: The name is there and the result is mild. Say, "There is a small signal." ^ Phaladeepika 6.1
+!together A raja yoga is formed, and one of its planets also owns house 6, 8 or 12 :: The rise is real, and it comes with a struggle or a cost. ^ Brihat Parashara Hora Shastra 34.11-14
+!together A dhana yoga is formed, and the lord of house 12 joins it :: Money comes and a part of it goes out at once, so the person needs a budget. ^ Uttara Kalamrita 4.28
+!together A good yoga is formed, but its dasha comes late in life :: The ability is present now, and the big result waits for its season. ^ Modern practice
+!together A yoga of support and a yoga of pressure are both strong :: Both are true. Say the support first, and then name the one part of life that needs care. ^ Phaladeepika 15.2
+!mistake You read a list of forty yogas from an app to the client. :: Choose only two or three strong ones, and explain them in simple words.
+!mistake "You have a raja yoga, so you will be a king." :: It means that the person can rise in their own work.
+!mistake "You have Kemadruma, so you will be alone all your life." :: Check the rules that cancel it first. A planet with the Moon or in an angle from the Moon is enough.
+!mistake You name a yoga and forget its strength. :: Check the sign, the house and the nearness of the Sun for every planet of the yoga.
+!mistake You promise the result of a yoga without a time. :: A yoga gives its result in the dasha of its planets.
+!point A yoga is a pattern with a name. The pattern matters, and the name does not.
+!point A raja yoga joins the lord of an angle with the lord of a trine.
+!point A dhana yoga joins the lords of houses 2, 5, 9 and 11.
+!point A vipreet raja yoga shows recovery after a difficulty.
+!point A great yoga needs two conditions. The planet is in its own or exalted sign, and it is in an angle.
 ====
 ## Quick guide: Chapter 16
 | Yoga | Pattern | In one word |

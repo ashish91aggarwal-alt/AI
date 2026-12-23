@@ -8,11 +8,11 @@ Condition woh cheez hai jo aap chart mein dekh sakte hain, jaise "Shani house 7 
 !if {L7@6} :: Behas aur roz ki chinta marriage mein jaldi aa jaati hai, isliye kaam aur paise ke clear rules banaiye. ~~ {Jupiter>L7} ^ Brihat Parashara Hora Shastra 24.78 =-3
 !if {L7@7} :: Client ko partner se khushi milti hai. Marriage apni strength par tikti hai. ~~ {L7=combust} ^ Brihat Parashara Hora Shastra 24.79 =+3
 !if {L7@8} :: Achanak aane wale badlaav marriage ka test lete hain, aur trust patience se banta hai. ~~ {Jupiter>L7} ~x {L7=own} ^ Brihat Parashara Hora Shastra 24.80 =-3
-!if {L7@9} :: Client partner ke saath achha rehta hai, aur marriage se growth aur naya kaam aata hai. ~~ {malefic>L7} ^ Brihat Parashara Hora Shastra 24.81 =+3
+!if {L7@9} :: Client partner ke saath achha rehta hai, aur marriage se growth aur naya kaam aata hai. ~~ {malefic>L7} ~n Yeh line marriage ki date nahi batati. ^ Brihat Parashara Hora Shastra 24.81 =+3
 !if {L7@12} :: Marriage mein doori ya kharch bada role leta hai. Kuch couples kaam ki wajah se alag shehar mein rehte hain. ~~ {L7=exalted or L7=own} ^ Brihat Parashara Hora Shastra 24.84 =-3
 ## Marriage: house 7 ke planets aur unki nazar
 %list marriage-planets
-!if {Jupiter@7} :: Partner samajhdar hai, respect karta hai aur help karta hai. ~~ {Saturn>7} ^ Phaladeepika 8.12 =+2
+!if {Jupiter@7} :: Partner samajhdar hai, respect karta hai aur help karta hai. ~~ {Saturn>7} ~n Yeh line partner ke baare mein hai, marriage ki date ke baare mein nahi. ^ Phaladeepika 8.12 =+2
 !if {Mars@7} :: Dono partners jaldi react karte hain, isliye chhoti baat bhi jhagda ban jaati hai. ~~ {benefic>7} ~x {Mars=own or Mars=exalted} ^ Phaladeepika 8.8 =-2
 !if {Mercury@7} :: Partner intelligent hai aur use baat karna pasand hai. ^ Phaladeepika 8.10 =+2
 !if {Saturn>7} :: Marriage mein patience aur responsibility aati hai, aur rishta dheere dheere strong hota hai. ^ Phaladeepika 8.21 =-1
@@ -37,3 +37,12 @@ Condition woh cheez hai jo aap chart mein dekh sakte hain, jaise "Shani house 7 
 %reading list=free-words rows=1,2 down=1
 ## Quick guide ke liye chhoti table
 %listtop list=marriage-lord n=5
+====
+!together {L7=strong & Venus=weak} :: Shaadi apne aap mein strong hai, lekin couple ko roz chhoti chhoti baaton mein pyaar dikhana chahiye. ^ Modern practice
+!together {Mars@7 & Jupiter>7} :: Jhagda jaldi shuru hota hai aur jaldi khatam bhi hota hai, kyunki achhi advice time par mil jaati hai. ^ Modern practice
+!together Support pressure se kam se kam do guna hai :: Kahiye ki shaadi ko achha support hai, aur woh ek cheez bataiye jise abhi bhi care chahiye. ^ Modern practice
+!together Support aur pressure ek doosre ke paas hain :: Kahiye ki dono sach hain. Dasha se bataiye ki kaun sa kab feel hoga. ^ Modern practice
+!mistake "Mangal house 7 mein hai, isliye shaadi toot jaayegi." :: Ek line kabhi poora answer nahi hoti. Pehle Guru ko, apne sign wale Mangal ko aur house 7 ke lord ko dekhiye.
+!mistake House 7 ko galat jagah se count karna. :: Lagna se count kijiye, aur Lagna ko 1 kahiye.
+!point House 7, uska lord aur Shukra saath mein padhe jaate hain.
+!point Mushkil line batati hai ki kis cheez ko care chahiye. Woh shaadi ka decision kabhi nahi karti.
