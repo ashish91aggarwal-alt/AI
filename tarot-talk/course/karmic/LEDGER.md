@@ -7,7 +7,7 @@
 | 17, 22, 26 (Hinglish) | Pure Hindi | udhaar, kaaran | copy, wajah |
 | Practice (Hinglish) | Names of planets | Moon, Saturn | Chandra, Shani, as in the course |
 | All chapters | Missing parts | No combined results, common mistakes or points to remember; some topics had no special combinations | Every topic chapter (1 to 42 and 46) has mistakes and points, every chapter with lists has combined results, and 53 combinations were added (1,063 lines in all) |
-| Quick notes | Missing parts | Only the strongest lines, 19 pages | Every topic in full through `%guide`, 141 / 146 pages |
+| Quick notes | Missing parts | Only the strongest lines, 19 pages | Every topic in full through `%guide`, 142 / 147 pages |
 
 Notes on meaning: the D9 lines for the lords of houses 1 and 9 (Chapter 32) test the lord of the house inside the D9 chart itself. The shares of how common a condition is come from 3,000 calculated charts; a Lal Kitab debt appears in 91 of 100, so the text calls it normal.
 
