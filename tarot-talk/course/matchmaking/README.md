@@ -5,7 +5,7 @@ Two charts compared, for students who have done the basic course. Theme `matchma
 | Book | Folders | Pages (English, Hinglish) |
 |---|---|---|
 | Course, 38 chapters in 7 parts | `en/`, `hi/` | 345, 353 |
-| Quick notes | `en-quick/`, `hi-quick/` | 102, 103 |
+| Quick notes | `en-quick/`, `hi-quick/` | 104, 110 |
 | Practice sheets, 24 sets, 142 sheets, all answers | `en-practice/`, `hi-practice/` | 327, 332 |
 
 ## Conditions and weighing
