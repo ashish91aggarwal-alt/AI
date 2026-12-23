@@ -15,3 +15,8 @@ After `translate.py apply` on the practice book, translate the `%tick` line in `
 - Every chapter from 2 to 27 and chapter 29 has lists in the kit's shared form (`%list`, `!if`, `!combo`, points, sources). The quick notes and the practice book read them from `en/` or `hi/` through `mainBook`, so a meaning is changed only there.
 - Words of the Hinglish course are in `hi/words.json`. After a change in `en/` use `translate.py todo en hi 0-31` and `apply`.
 - Sheets 88 to 116 of the practice book print the facts that a chart picture does not show with `%drill facts` (Moon, combust, retrograde, strength, dasha, D9).
+
+## Guide (quick notes), fourth edition
+- Every chapter ends with `!together` (combined results), `!mistake` and `!point` lines. The quick notes print each topic with `%guide ch=N`: conditions, special combinations, combined results, common mistakes, points to remember. Change them only in `en/` and `hi/`.
+- Needs the kit of PR 63 (`birthL7`, `!together`, `%guide`).
+- Order of a build: `en` and `hi` (they write `pages.json`), then the quick notes, then `quick-pages.py`, then the quick notes again, because their list of topics (page 18) takes its numbers from the built PDF.

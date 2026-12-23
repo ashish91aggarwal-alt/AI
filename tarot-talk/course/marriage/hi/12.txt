@@ -67,10 +67,10 @@ Kuch log bina shaadi ke khush hain. Kundli shaadi ko duty nahi banati. Agar clie
 !if {Venus=strong} :: Pyaar ummeed ko zinda rakhta hai. ^ Phaladeepika 10.1 =+1
 !if {benefic@Moon7} :: Chandra se bhi promise confirm hota hai. ^ Brihat Jataka 23.1 =+2
 !if {D9:L1=strong} :: Insaan andar se shaadi ke liye ready hai. ^ Happiness in Married Life (D.P. Saxena), page 74 =+1
-!if {D9:L7=strong} :: Navamsha promise ko confirm karta hai. ^ Modern practice =+3
+!if {D9:L7=strong or D9:birthL7=strong or L7=vargottama} House 7 ke do lords mein se ek Navamsha mein strong ya vargottama hai :: Navamsha promise ko confirm karta hai. ^ Modern practice =+3
 !if House 7 ke lord se houses 2, 7 aur 11 mein benefics hain :: Shaadi satisfaction laati hai. ^ Phaladeepika 10.10 =+2
 %list promise-effort | Mehnat maangne wale signals
-!if {L7=weak} :: Insaan ko active hokar dhoondhna hoga aur dhyan se choose karna hoga. ~~ {Jupiter>L7} ~x {D9:L7=strong} ^ Modern practice =-3
+!if {L7=weak} :: Insaan ko active hokar dhoondhna hoga aur dhyan se choose karna hoga. ~~ {Jupiter>L7} ~x {D9:birthL7=strong or L7=vargottama} | lord Navamsha mein strong ya vargottama hai ^ Modern practice =-3
 !if {L7@6,8,12} :: Shaadi se pehle duty, badlaav ya doori aati hai. ~~ {Jupiter>L7} ~x {L7=own or L7=exalted} ^ Brihat Parashara Hora Shastra 18.2 =-3
 !if {malefic@7} :: Achhe chances kam hain, isliye unhe dhyan chahiye. ~~ {benefic>7} ~x {L7@7} ^ Phaladeepika 10.4 =-2
 !if {Venus=weak} :: Insaan pyaar par bahut jaldi doubt karta hai. ~~ {Jupiter>Venus} ^ Phaladeepika 10.4 =-1
@@ -110,3 +110,18 @@ Kuch log bina shaadi ke khush hain. Kundli shaadi ko duty nahi banati. Agar clie
 ?? Kya Shukra achha hai, aur vote 1 kya hai? :: Shukra strong hai. Teen mein se do hisse achhe hain, isliye vote 1 haan hai.
 ?? Promise ka grade kya hai? :: Vote 1 aur vote 2 dono haan hain, isliye promise clear hai.
 ?? Promise halka hai aur achhi dasha chal rahi hai. Aap kya kahenge? :: Aap kahenge ki logon se milne ke liye time achha hai, aur match ko dhyan aur mehnat chahiye.
+====
+!together Support pressure se kam se kam double hai :: Promise strong hai. Ab time par jaayein. ^ Modern practice
+!together Pressure support se kam se kam double hai :: Promise abhi faint hai. Repair dhoondhein, aur mehnat aur zyada options ki baat karein. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain :: Promise mixed hai. Kahein, "Haan, aur ek part par kaam chahiye." ^ Modern practice
+!together House 7 aur Shukra achhe hain, aur lord weak hai :: Vote 1 haan hai. Kahein ki mauke aate hain, aur choose karne mein dhyan chahiye. ^ Modern practice
+!together Teeno parts weak hain, aur Guru house 7 ko dekhta hai :: Promise ek step upar jaata hai. Elders ki help aur time ki baat karein. ^ Modern practice
+!together Promise clear hai, aur dasha ka koi link nahi hai :: Shaadi ko support hai, aur client ko judi hui period ka wait karna pad sakta hai. ^ Modern practice
+!together Points aur votes alag baat kehte hain :: Grade ke liye votes ko follow karein, aur pehla sentence choose karne ke liye points use karein. ^ Modern practice
+!mistake "Kabhi nahi" ya "shaadi nahi hai" kehna :: Kahein, "Patience aur zyada options chahiye."
+!mistake Ek chhote signal se clear promise badal dena :: Baaki har signal grade ko sirf ek step badalta hai.
+!mistake Repair dhoondhna bhool jaana :: Har weak part ke liye Guru aur Navamsha dekhein.
+!point Vote 1 ke liye house 7, uske lord aur Shukra mein se do parts achhe hone chahiye.
+!point Vote 2 ke liye Navamsha mein house 7 ka ek strong lord chahiye.
+!point Do haan votes clear hain, ek mixed hai, aur ek bhi nahi to faint.
+!point Client ki wish kundli ke promise se pehle aati hai.

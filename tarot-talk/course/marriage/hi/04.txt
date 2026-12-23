@@ -66,15 +66,15 @@ Is khaali card ko print ya copy karein. Notebook ki har kundli ke liye ek card b
 !if {Jupiter=weak} :: Line 4 par dhyan chahiye, isliye achhi salah ki kami hai. ^ Modern practice =-1
 !if {benefic@Moon7} :: Line 5 ko support hai, isliye dil ko ghar jaisa lagta hai. ~~ {malefic@Moon7} ^ Brihat Jataka 23.1 =+2
 !if {malefic@Moon7} :: Line 5 par dhyan chahiye, isliye dil pressure expect karta hai. ~~ {benefic@Moon7} ^ Brihat Jataka 23.1 =-2
-!if {D9:L7=strong} :: Line 6 ko support hai, isliye private life strong hai. ^ Modern practice =+3
+!if {D9:L7=strong or D9:birthL7=strong} House 7 ke do lords mein se ek Navamsha mein strong hai :: Line 6 ko support hai, isliye private life strong hai. ^ Modern practice =+3
 !if {L7=vargottama} :: Line 6 ko support hai, kyunki lord ka sign same rehta hai. ^ Prasna Marga 20.27 =+2
-!if {D9:L7=debilitated} :: Line 6 par dhyan chahiye, isliye private life par kaam karna hoga. ^ Modern practice =-3
+!if {D9:L7=debilitated & D9:birthL7=debilitated} House 7 ke dono lords Navamsha mein debilitated hain :: Line 6 par dhyan chahiye, isliye private life par kaam karna hoga. ^ Modern practice =-3
 !if Upapada se house 2 mein benefic hai :: Line 7 ko support hai, isliye rishta tikta hai. ^ Brihat Parashara Hora Shastra 30.7 =+2
 !if Upapada se house 2 mein sirf malefics hain :: Line 7 par dhyan chahiye, isliye rishte ko baar baar repair karna hoga. ~~ koi benefic use dekhta hai ^ Brihat Parashara Hora Shastra 30.8 =-2
 %list card-combos | Do lines ke special combinations
 !combo {L7=strong & Venus=strong} :: Lines 2 aur 3 agree karti hain, isliye rishta aur pyaar dono achhe hain. ^ Brihat Parashara Hora Shastra 18.1 =+5
-!combo {L7=weak & D9:L7=strong} :: Bahar mushkil hai, aur andar strong hai. Shuruaat slow hai, aur rishta badh sakta hai. ^ Prasna Marga 20.27 =~4
-!combo {L7=strong & D9:L7=debilitated} :: Shaadi aasaani se ho jaati hai, aur private life ko dhyan chahiye. ^ Prasna Marga 20.39 =~4
+!combo {L7=weak & D9:L7=strong or L7=weak & D9:birthL7=strong} House 7 ka lord birth chart mein weak hai, aur do lords mein se ek Navamsha mein strong hai :: Bahar mushkil hai, aur andar strong hai. Shuruaat slow hai, aur rishta badh sakta hai. ^ Prasna Marga 20.27 =~4
+!combo {L7=strong & D9:L7=debilitated & D9:birthL7=debilitated} House 7 ka lord birth chart mein strong hai, aur dono lords Navamsha mein debilitated hain :: Shaadi aasaani se ho jaati hai, aur private life ko dhyan chahiye. ^ Prasna Marga 20.39 =~4
 !combo {L7=weak & Venus=weak} :: Lines 2 aur 3 dono par dhyan chahiye, isliye pehle patience aata hai. ~~ {Jupiter>L7 or Jupiter>7} ^ Brihat Parashara Hora Shastra 18.2 =-5
 !combo {malefic@7 & L7=strong} :: House 7 par pressure hai, lekin uska lord use sambhal sakta hai. ^ Brihat Parashara Hora Shastra 18.1 =+3
 !combo {benefic@7 & L7=weak} :: Partner achha hai, aur situation mushkil hai. ^ Brihat Parashara Hora Shastra 18.2 =~3
@@ -100,3 +100,18 @@ Teen lines mein bolein. Client ke saamne table mat padhein.
 !example Kabir ke liye: "Aapki kundli mein shaadi ko achha support hai, aur isme friends ka role ho sakta hai. Dono taraf strong will bhi hai, isliye behes garam ho sakti hai. Shuru mein hi ek rule bana lein ki gusse mein koi faisla nahi karenge."
 
 !caution Weak line se shuru mat karein. Jo client pehle buri baat sunta hai, woh baaki baat sunna band kar deta hai.
+====
+!together Support pressure se kam se kam double hai :: Card shaadi ko support karta hai. Do sabse strong lines se shuru karein. ^ Modern practice
+!together Pressure support se kam se kam double hai :: Card patience maangta hai. Us ek line se shuru karein jise support hai, phir batayein ki dhyan kahan chahiye. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain :: Card mixed hai. "Haan, lekin, isliye" waala form use karein aur dono lines batayein. ^ Modern practice
+!together Line 1 par dhyan chahiye, aur line 2 ko support hai :: House par pressure hai, aur lord use sambhalta hai. Shaadi tikti hai. ^ Modern practice
+!together Line 1 se 4 ko support hai, aur line 5 par dhyan chahiye :: Sab settled dikhta hai, aur dil ko zyada baat cheet chahiye. ^ Modern practice
+!together Line 2 aur line 6, dono ko support hai :: Yeh card ka sabse strong pair hai. Chhoti weak lines ise nahi badalti. ^ Modern practice
+!together Line 2 aur line 6, dono par dhyan chahiye :: Patience aur dhyan se choose karne ki baat karein, aur sabse strong doosri line ko help batayein. ^ Modern practice
+!mistake Client ko points ka number batana :: Points aapke notes ke liye hain. Client ko sentences batayein.
+!mistake Weak line se shuru karna :: Sabse strong line se shuru karein, phir batayein ki dhyan kahan chahiye.
+!mistake Combination aur uske parts, dono ginna :: Combination apne parts ki jagah leta hai. Use ek hi baar ginein.
+!point Koi bhi answer dene se pehle saaton lines bharein.
+!point Line 2 aur line 6 ka weight sabse zyada hai.
+!point Points batate hain ki kya kehna hai. Votes batate hain ki aap kitne sure hain.
+!point Total 3 points se kam ho to kahein ki kundli bahut kam dikhati hai.

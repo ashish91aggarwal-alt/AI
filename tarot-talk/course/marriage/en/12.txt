@@ -67,10 +67,10 @@ Some people are happy without marriage. A chart does not make marriage a duty. I
 !if {Venus=strong} :: Affection keeps the hope alive. ^ Phaladeepika 10.1 =+1
 !if {benefic@Moon7} :: The promise is confirmed from the Moon. ^ Brihat Jataka 23.1 =+2
 !if {D9:L1=strong} :: The person is ready for marriage from inside. ^ Happiness in Married Life (D.P. Saxena), page 74 =+1
-!if {D9:L7=strong} :: The Navamsha confirms the promise. ^ Modern practice =+3
+!if {D9:L7=strong or D9:birthL7=strong or L7=vargottama} One of the two lords of house 7 is strong or vargottama in the Navamsha :: The Navamsha confirms the promise. ^ Modern practice =+3
 !if Benefics are in houses 2, 7 and 11 from the lord of house 7 :: Marriage brings contentment. ^ Phaladeepika 10.10 =+2
 %list promise-effort | Signs that ask for effort
-!if {L7=weak} :: The person must search actively and choose with care. ~~ {Jupiter>L7} ~x {D9:L7=strong} ^ Modern practice =-3
+!if {L7=weak} :: The person must search actively and choose with care. ~~ {Jupiter>L7} ~x {D9:birthL7=strong or L7=vargottama} | the lord is strong or vargottama in the Navamsha ^ Modern practice =-3
 !if {L7@6,8,12} :: A duty, a change or a distance comes before the wedding. ~~ {Jupiter>L7} ~x {L7=own or L7=exalted} ^ Brihat Parashara Hora Shastra 18.2 =-3
 !if {malefic@7} :: Good chances need attention, because they are fewer. ~~ {benefic>7} ~x {L7@7} ^ Phaladeepika 10.4 =-2
 !if {Venus=weak} :: The person doubts love too easily. ~~ {Jupiter>Venus} ^ Phaladeepika 10.4 =-1
@@ -110,3 +110,18 @@ Some people are happy without marriage. A chart does not make marriage a duty. I
 ?? Is Venus good, and what is vote 1? :: Venus is strong. Two of three parts are good, so vote 1 is yes.
 ?? What is the grade of the promise? :: Vote 1 and vote 2 are both yes, so the promise is clear.
 ?? The promise is faint and a good dasha is running. What do you say? :: Say that the time is favourable for meeting people, and that the match will need care and effort.
+====
+!together The support is at least double the pressure :: The promise stands firmly. Move on to the time. ^ Modern practice
+!together The pressure is at least double the support :: The promise is faint today. Look for the repair, and speak of effort and wider choice. ^ Modern practice
+!together Support and pressure are close to each other :: The promise is mixed. Say, "Yes, with one part that needs work." ^ Modern practice
+!together House 7 and Venus are good, and the lord is weak :: Vote 1 is yes. Say that chances come, and that the choice needs care. ^ Modern practice
+!together All three parts are weak, and Jupiter looks at house 7 :: The promise moves up by one step. Speak of help from elders and of time. ^ Modern practice
+!together The promise is clear, and the dasha has no link :: Marriage is supported, and the client may have to wait for a linked period. ^ Modern practice
+!together The points and the votes disagree :: Follow the votes for the grade, and use the points to choose your first sentence. ^ Modern practice
+!mistake Saying "never" or "no marriage" :: Say "it needs patience and a wider choice".
+!mistake Letting one small sign change a clear promise :: Every other sign moves the grade by one step only.
+!mistake Forgetting to look for a repair :: For every weak part, check Jupiter and the Navamsha.
+!point Vote 1 needs two good parts out of house 7, its lord and Venus.
+!point Vote 2 needs one strong lord of house 7 in the Navamsha.
+!point Two yes votes are clear, one is mixed and none is faint.
+!point The wish of the client comes before the promise of the chart.

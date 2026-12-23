@@ -39,3 +39,7 @@ Every fact that was changed or added after the first edition, and why. "Modern p
 
 ## Mistakes corrected before the first edition
 - "Mangal dosh" and "Mangal dosha" were both used. The one spelling is "Mangal dosha".
+
+## Fourth edition
+- Added combined results, common mistakes and points to remember to every chapter from 1 to 29. The quick notes now print every topic in full.
+- Corrected which lord of house 7 is meant in six Navamsha lines of Chapters 4 and 12. The old code tested only the lord of house 7 of the Navamsha, while Chapter 4 counts either lord. The points of chart 1 in Chapter 30 changed because of this.
