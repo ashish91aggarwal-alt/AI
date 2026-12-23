@@ -1,0 +1,12 @@
+@ch 5 | Houses and dasha cards | Here a card finds its place in the life of one person. You count from the rising sign to the sign of the card.
+%sheets
+%sheet easy | 20 | 10 | The house of a sign card
+%drill house set=sign n=12 seed=128
+%sheet medium | 20 | 15 | The house of a number card: first round
+%drill house n=12 seed=129
+%sheet medium | 20 | 15 | The house of a number card: second round
+%drill house n=14 seed=130
+%sheet easy | 10, 22 | 10 | The card of the dasha: first round
+%drill dashacard n=11 seed=131
+%sheet medium | 10, 22 | 10 | The card of the dasha: second round
+%drill dashacard n=12 seed=132

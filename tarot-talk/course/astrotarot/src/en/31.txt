@@ -1,0 +1,42 @@
+@ch 31 | Spreads for time and decisions | Two more spreads answer the most common questions: "What do these years want from me?" and "Which road should I take?"
+@can lay the dasha spread; compare two options in a fair way; give a rough time without a false promise
+## The dasha spread
+Five cards connect the present question with the period.
+%spread line M21,M10,P8,S2,W3
+| Place{12} | What it asks |
+| 1 | What does the lord of the mahadasha want? |
+| 2 | What does the lord of the antardasha add? |
+| 3 | What already works well? |
+| 4 | What needs attention? |
+| 5 | What is the next step? |
+Compare card 1 with the planet card of the mahadasha lord. When both have a friendly element or the same planet, the client understands the period well.
+## The decision spread
+Use it for two real options. Lay two rows of two cards, and one card for the client.
+%spread line C4,W3,P3,S7,C7
+| Place{14} | What it asks |
+| 1 | What does the client need? |
+| 2 and 3 | What does option A give, and where does it lead? |
+| 4 and 5 | What does option B give, and where does it lead? |
+Weigh each option separately. In this example the question is about work. Option A comes first.
+%%gen weigh work | W3*,P3
+Now the same for option B.
+%%gen weigh work | S7*,C7
+Option A has clear support. Option B hides something, and it has more dreams than facts. The client can still choose option B, but the papers should be checked first.
+## How to speak about time
+A card has no clock. Use three sources in this order.
+%steps Dasha :: The dasha and antardasha give the large season with dates. || Movement :: Wands and knights are quick, Swords and Cups are medium, and Pentacles are slow. || Sign :: Movable signs begin soon, fixed signs hold for a long time, and dual signs go in two steps.
+%list ch31-time | Conditions for time
+!if The main card belongs to a movable sign :: The matter can move soon. ^ Modern practice =+1
+!if The main card belongs to a fixed sign :: The matter needs long patience. ^ Modern practice =~1
+!if The main card belongs to a dual sign :: The matter comes in two steps, or it is repeated. ^ Modern practice =~1
+!if A knight or the Eight of Wands is drawn :: News comes quickly. ^ Modern practice =+2
+!if The Hanged Man, the Four of Swords or the Seven of Pentacles is drawn :: There is a pause. Give a date for the next check. ^ Modern practice =-2
+!if The main card belongs to the lord of the antardasha :: The matter belongs to the present period. ^ Modern practice =+3
+!if The main card belongs to a planet that leads the next antardasha :: The matter grows after the change of the period. ^ Modern practice =~3
+%list ch31-special | Special combinations for time and choice
+!combo The main card is quick, and the dasha supports the house of the question :: The client should prepare now, because the door can open early. ^ Modern practice =+4
+!combo The main card is slow, and the dasha does not touch the house of the question :: Do not push. Review the matter when the antardasha changes. ^ Modern practice =-4
+!combo Both options have more support than pressure :: Both roads are possible. Let the client choose by values and by the real cost. ^ Modern practice =+4
+!combo Both options have more pressure than support :: The time for a decision has not come. Look for a third option. ^ Modern practice =-4
+?? The client asks for an exact date. What do you answer? :: Give the period of the antardasha and say that cards do not show a calendar date.
+?? Which suit is the slowest? :: Pentacles are the slowest suit.

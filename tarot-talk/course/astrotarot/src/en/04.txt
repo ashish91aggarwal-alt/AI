@@ -1,0 +1,44 @@
+@ch 4 | The wheel of 36 parts | The zodiac has 360 degrees and 36 number cards from 2 to 10. Each card receives 10 degrees. This wheel is the heart of Astro-Tarot.
+@can find the card of any degree in the zodiac; name the planet of every part; explain why this list differs from the Indian list of parts
+## From degrees to a card
+Every sign has 30 degrees, so it has three [[parts of a sign|equal pieces of 10 degrees: 0 to 10, 10 to 20 and 20 to 30]]. An Indian book calls such a part a drekkana. A western book calls it a decan.
+Three rules give you every card.
+1. The element of the sign gives the suit. Fire gives Wands, earth gives Pentacles, air gives Swords and water gives Cups.
+2. The movement of the sign gives the group of numbers. Movable signs take 2, 3 and 4. Fixed signs take 5, 6 and 7. Dual signs take 8, 9 and 10.
+3. The degree gives the number inside the group. The first part takes the first number, the second part the second number and the third part the third number.
+| Movement{18} | Signs{44} | Numbers |
+| Movable | Aries, Cancer, Libra, Capricorn | 2, 3, 4 |
+| Fixed | Taurus, Leo, Scorpio, Aquarius | 5, 6, 7 |
+| Dual | Gemini, Virgo, Sagittarius, Pisces | 8, 9, 10 |
+%steps Example :: The Moon of a client is at 14 degrees of Scorpio. || Suit :: Scorpio is a water sign, so the suit is Cups. || Group :: Scorpio is a fixed sign, so the numbers are 5, 6 and 7. || Part :: 14 degrees lies between 10 and 20, so it is the second part. || Card :: The card is the Six of Cups.
+!caution A planet at exactly 10.0 degrees has already entered the second part, and a planet at 20.0 degrees has entered the third part. Read the decimals, not the rounded number.
+====
+### The whole wheel
+%wheel36 640
+====
+## The planets on the wheel
+The planets follow each other in one fixed order: Mars, Sun, Venus, Mercury, Moon, Saturn, Jupiter. The order starts with Mars at the first part of Aries and is repeated until the end of Pisces. Seven planets do not fit evenly into 36 parts, so Mars receives one part more. It rules the last part of Pisces and also the first part of Aries. Book T explains that a great energy is needed to overcome the long cold of winter.
+%data wheel
+^ Golden Dawn, Book T, Of the Thirty-Six Decans
+## Why the Indian list is different
+In the birth chart lesson you may have learned that the three parts of a sign belong to the lord of the same sign, the lord of the fifth sign from it and the lord of the ninth sign from it. That is the Indian drekkana. It answers questions about brothers, sisters and courage. The wheel of Book T uses a different order of planets. Both lists are correct inside their own system.
+!remember Use the wheel of Book T only to find a card. Use the Indian drekkana only for the divisional chart. Never mix the two lists in one sentence.
+## The planet in its part
+The planet of a card sits in a sign that it likes or dislikes. This explains why some cards feel easy and others heavy. The Three of Wands has the Sun in Aries, where the Sun is exalted. The Four of Wands has Venus in Aries, a neutral sign.
+%data decdig
+^ Titles in short form from the Golden Dawn, Book T
+%list ch4-planetstate | The planet of the drawn number card in its own part
+!if The planet is exalted or in its own sign in the wheel :: The card has a clear and natural force. ^ Modern practice =+2
+!if The planet is in a friend's sign in the wheel :: The card works with some help. ^ Modern practice =+1
+!if The planet is in an enemy's sign in the wheel :: The card asks for more effort. ^ Modern practice =-1
+!if The planet is debilitated in the wheel :: The card is pleasant or useful only when the person corrects a weakness. ^ Modern practice =-2
+!if A planet of the client sits in the part of the drawn card :: The card touches the client directly. Read the topic of that planet. ^ Modern practice =+2
+!if The rising degree of the client sits in the part of the drawn card :: The card describes the client as a person. ^ Modern practice =+2
+!if The part of the drawn card is empty in the chart :: The card shows an outer event more than an inner habit. ^ Modern practice =~1
+%list ch4-special | Special combinations
+!combo The drawn card is the birth card of the Moon, and the question is about the mind or home :: The card speaks about the deepest feelings of the client. ^ Modern practice =+4
+!combo The planet of the drawn card is strong in the chart and its dasha is running :: The meaning of the card is easy to see in daily life now. ^ Modern practice =+4
+!combo The planet of the drawn card is weak in the chart and its dasha is running :: The card shows the exact lesson of this period. ^ Modern practice =-4
+?? Which card belongs to 27 degrees of Virgo? :: Virgo is an earth sign and a dual sign. 27 degrees is the third part, so the card is the Ten of Pentacles.
+?? Which planet rules the first part of Leo on the wheel? :: Saturn rules it. The card is the Five of Wands.
+?? Which planet owns six parts instead of five? :: Mars owns six parts.
