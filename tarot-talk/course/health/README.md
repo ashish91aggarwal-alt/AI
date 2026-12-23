@@ -6,7 +6,8 @@
 - Build: `export NODE_PATH=$(npm root -g); node ../kit/make.js en` or `hi`. A `-draft.pdf` means that messages are left to fix.
 - Finished PDFs: `/mnt/project-files/astro-course/health-course/`.
 - `hi/style.json` allows the words Shastra, Prashna and Gochar, because they are parts of book titles.
-- Quick notes: `en-quick/`, `hi-quick/` (27 pages each; pages 17 to 27 take their lines from the lists of the main book). The page numbers in them point to the main book, so check them if the main book gets longer or shorter.
+- Quick notes: `en-quick/` (137 pages), `hi-quick/` (141 pages). First the working tables, then every chapter from 1 to 36 in the same order: conditions with points, special combinations, combined results, common mistakes, points to remember. `%guide ch=N` takes these and the page number from the main book, so build the main book first (it writes `pages.json`). The short tables above `%guide` in chapters 2, 19, 20, 32, 33, 34 and 36 are copies: change them in both places.
+- Combined results, mistakes and points to remember (`!together`, `!mistake`, `!point`) stand at the end of each chapter of the main book. They need the course kit of PR 63 or later.
 - Practice sheets: `en-practice/`, `hi-practice/`. `practice/people.json` holds the 24 practice people. Run `python health.py practice` after a change to it. `drills.js` makes the sums and answers in both languages.
 - Build these like the main book, for example `node ../kit/make.js en-practice`.
 - Condition lists: 986 lines (`!if`, `!combo`) in 104 `%list` blocks of the main book, the same in both languages. The format and the points are explained in `../kit/README.md`. The practice books (sets 7 and 8) and the quick notes read them, so change a line only in the main book.

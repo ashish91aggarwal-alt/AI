@@ -14,5 +14,7 @@
 | All | Meanings stood in the text and in some tables. | Every topic has a list of conditions, their meanings, special combinations and points. Chapter 2 shows how to weigh them. | Asked for on 23 December 2026. The sources stand beside each line. |
 | 41 | The first list of books. | The books behind the new lists were added. | Every source in a list has to be in the book list. |
 | 17 | New D9 lines used the code `{D9:L1...}`. | They are plain words, and the weighed example is Harish with row numbers. | In the kit, `D9:L1` is the lord of the rising sign of D9. The second vote needs the lord of house 1 of the birth chart, placed in D9. |
+| 1 to 36 | Mistakes and points to remember stood in some chapters only. | Every chapter ends with combined results, common mistakes and points to remember. | Asked for on 23 December 2026, for the quick guide. The combined results are modern practice, unless a book is named. |
+| Quick notes | 27 pages with the lines of the most points. | A guide with every topic of the book. | The guide should have all that the main course has. |
 
 Left out on purpose: names of illnesses per planet, length of life or of an illness, time of death, sex of a child, gemstones.
