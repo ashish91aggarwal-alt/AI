@@ -1,0 +1,55 @@
+@ch 25 | Repeat hue numbers, suits aur majorities | Jab ek number teen baar aata hai, tab pack zor se bol raha hota hai. Do purani lists batati hain ki answer kaise dena hai.
+@can spread mein suits, ranks aur numbers ginna; Book T ki list use karna; dekhna ki Waite ki list kahan alag hai
+## Padhne se pehle giniye
+Single cards padhne se pehle aadhe minute tak poori table dekhiye.
+%steps Suits :: Kis suit ke sabse zyada cards hain? || Major cards :: Kitne cards major cards hain? || Court cards :: Table par kitne log hain? || Numbers :: Kya koi number teen ya chaar baar aata hai?
+Repeat hue number ke liye spread mein saat ya zyada cards hone chahiye. Teen cards ke spread mein do same numbers bhi interesting hain.
+%list ch25-numbers | Teen ya chaar same numbers
+!if Teen aces aate hain :: Paisa aur success possible hain. ^ Book T =+3
+!if Chaar aces aate hain :: Badi power aur force maujood hai. ^ Book T =+3
+!if Teen twos aate hain :: Koi matter dobara organise hota hai, aur recommendations help karti hain. ^ Book T =~3
+!if Chaar twos aate hain :: Bahut baatein aur meetings hoti hain. ^ Book T =~3
+!if Teen threes aate hain :: Koi honest nahi hai. Facts check kijiye. ^ Book T =-3
+!if Chaar threes aate hain :: Strong resolution maujood hai. ^ Book T =+3
+!if Teen fours aate hain :: Mehnat wala aur useful kaam dikhta hai. ^ Book T =+3
+!if Chaar fours aate hain :: Aaram aur peace dikhte hain. ^ Book T =+3
+!if Teen fives aate hain :: Jhagde aur ladaiyan dikhti hain. ^ Book T =-3
+!if Chaar fives aate hain :: Bahut ladaiyon ke baad order lautta hai. ^ Book T =~3
+!if Teen sixes aate hain :: Gain aur success dikhte hain. ^ Book T =+3
+!if Chaar sixes aate hain :: Pleasure dikhta hai. ^ Book T =+3
+!if Teen sevens aate hain :: Agreements aur contracts bante hain. ^ Book T =+3
+!if Chaar sevens aate hain :: Disappointment ko patience chahiye. ^ Book T =-3
+!if Teen eights aate hain :: Bahut journeys dikhti hain. ^ Book T =~3
+!if Chaar eights aate hain :: Bahut news aati hai. ^ Book T =~3
+!if Teen nines aate hain :: Bahut messages likhe jaate hain. ^ Book T =~3
+!if Chaar nines aate hain :: Responsibility badhti hai. ^ Book T =~3
+!if Teen tens aate hain :: Khareedna aur bechna dikhta hai. ^ Book T =~3
+!if Chaar tens aate hain :: Chinta aur responsibility dikhti hai. ^ Book T =-3
+%list ch25-court | Teen ya chaar same court cards
+!if Teen pages aate hain :: Young log matter ke aas paas ikatthe hote hain. ^ Book T =~3
+!if Chaar pages aate hain :: Naye ideas aur plans bante hain. ^ Book T =+3
+!if Teen knights aate hain :: Achanak meeting dikhti hai. ^ Book T =~3
+!if Chaar knights aate hain :: Sab kuch bahut fast chalta hai. ^ Book T =~3
+!if Teen queens aati hain :: Powerful friends help karte hain. ^ Book T =+3
+!if Chaar queens aati hain :: Authority aur influence dikhte hain. ^ Book T =+3
+!if Teen kings aate hain :: Rank aur honour dikhte hain. ^ Book T =+3
+!if Chaar kings aate hain :: Important logon se meetings dikhti hain. ^ Book T =+3
+## Waite ki list
+Waite ek alag aur purani list dete hain. Jaise, woh teen kings ko kai logon ki advice, chaar nines ko achha friend aur chaar threes ko progress dete hain. Unki kuch lines harsh hain, isliye woh yahan nahi hain. Ek list ke saath kaam kijiye aur usi par rahiye.
+^ Waite, The Pictorial Key to the Tarot, Part 3, section 5
+%list ch25-special | Majorities ke special combinations
+!combo Zyadatar cards major cards hain, aur is saal dasha badalti hai :: Life ka bada chapter badal raha hai. Direction ki baat kijiye, chhote events ki nahi. ^ Modern practice =~5
+!combo Zyadatar cards Swords hain, aur Chandra chart mein weak hai :: Mann matter ko aur bhaari banata hai. Neend, company aur facts pehle aate hain. ^ Modern practice =-4
+!combo Zyadatar cards Pentacles hain, aur house 2 ka lord strong hai :: Paise ke matter ka base achha hai. ^ Modern practice =+4
+!combo Zyadatar cards Cups hain, aur Shukra chart mein strong hai :: Pyaar diya jaata hai aur wapas milta hai. ^ Modern practice =+4
+!combo Zyadatar cards Wands hain, aur Mangal chart mein strong hai :: Client himmat se act kar sakta hai. Ek saaf target rakhiye. ^ Modern practice =+4
+## Ek worked example
+Table par das cards hain: Six of Wands, Six of Cups, Six of Pentacles, Queen of Cups, Two of Cups, The Star, Four of Swords, Ace of Cups, Nine of Pentacles aur The Sun.
+| Kya ginte hain{30} | Result{24} | Woh kya kehta hai |
+| Suits | Chaar Cups | Matter feelings aur rishton ka hai. |
+| Major cards | Das mein se do | Yahan fate se zyada daily life important hai. |
+| Court cards | Ek | Ek caring insaan important hai. |
+| Numbers | Teen sixes | Gain aur success possible hain. |
+Koi bhi single card padhne se pehle aap ek sentence bol sakte hain: "Yeh zyadatar ek rishte ke baare mein hai, ek caring insaan help karta hai, aur mood achha hai."
+?? Table par teen fives hain. Aapka pehla sentence kya hoga? :: Aap keh sakte hain ki is matter mein log agree nahi karte, aur aap jaanna chahte hain ki har ek ko kya chahiye.
+?? Is list ko use karne se pehle spread mein kitne cards hone chahiye? :: Saat ya usse zyada cards hone chahiye.

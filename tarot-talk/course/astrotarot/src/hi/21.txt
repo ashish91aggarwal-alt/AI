@@ -1,0 +1,34 @@
+@ch 21 | Drawn card se chart ke planet tak | Drawn card ek planet ka naam leta hai. Phir birth chart batata hai ki yeh planet card ka promise utha sakta hai ya nahi.
+@can card se uske planet, house aur strength tak jaana; samjhana ki do logon ke liye same card ka matlab alag kyun hai; conditions ki exact list use karna
+## Har card ke baad chaar questions
+%steps Kaun sa planet? :: Planet card: uska planet. Sign card: sign ka lord. Number card: uske part ka planet. Court card: uske sign ka lord. || Woh kahan baitha hai? :: Birth chart mein is planet ka house padhiye. || Woh kitna strong hai? :: Basic course ka score use kijiye: strong, middle ya weak. || Kya woh active hai? :: Dekhiye ki yeh planet mahadasha ya antardasha ka lord hai ya nahi.
+## Ek card, do log
+Charvi aur Ishwar dono paise ke baare mein poochhte hain, aur dono ko Ace of Pentacles aur uske paas Four of Swords milta hai. Four of Swords mein Guru Libra mein hai.
+%kundli s=290 chart=charvi hl=6r || **Charvi, Cancer Lagna.** // Guru apne sign Sagittarius mein, house 6 mein hai. Uska score middle hai. // Aaram uski health habits aur service mein help karta hai. Woh bina darr ke ek shaant mahina plan kar sakti hai.
+%kundli s=290 chart=ishwar hl=10b || **Ishwar, Leo Lagna.** // Guru Taurus mein, house 10 mein hai. Uska score weak hai. // Uske kaam ko pause chahiye, lekin woh galat salah par trust kar sakta hai. Use do experts se poochhna chahiye.
+Table par picture same hai. Chart dikhata hai ki aaram kahan chahiye aur use kitna support hai.
+%list ch21-planet | Birth chart mein drawn card ka planet
+!if Woh strong hai, aur card achha hai :: Card ka promise achhe se use ho sakta hai. ^ Modern practice =+3
+!if Woh strong hai, aur card mushkil hai :: Client mein mushkil ko sambhalne ki force hai. ^ Modern practice =+2
+!if Woh weak hai, aur card achha hai :: Result chhota hai ya doosron ka support chahiye. ^ Modern practice =~2
+!if Woh weak hai, aur card mushkil hai :: Yeh sensitive jagah hai. Dheere chaliye aur ek chhota step dijiye. ^ Modern practice =-3
+!if Woh question ke house mein baitha hai :: Card question ka seedha answer deta hai. ^ Modern practice =+3
+!if Uski nazar question ke house par hai :: Planet matter ko bahar se influence karta hai. ^ Modern practice =+1
+!if Woh house 6, 8 ya 12 mein baitha hai :: Result mehnat, change ya kharch ke through aata hai. ^ Modern practice =-1
+!if Woh retrograde hai :: Matter lautta hai ya dobara check hota hai. ^ Modern practice =~1
+!if Woh combust hai :: Is matter mein insaan kisi aur ki shadow mein khada hai. ^ Modern practice =-1
+!if Woh Rahu ke saath baitha hai :: Wish bahut badi ho jaati hai, isliye har fact check kijiye. ^ Modern practice =~1
+!if Woh Ketu ke saath baitha hai :: Insaan ka interest kam hota hai ya use kuch simple chahiye. ^ Modern practice =~1
+%list ch21-special | Card aur chart ke special combinations
+!combo Planet strong hai, uski dasha chal rahi hai, aur woh question ke house ka lord hai :: Card aur chart ke beech yeh sabse strong link hai. Yeh message pehle boliye. ^ Modern practice =+5
+!combo Planet weak hai, uski dasha chal rahi hai, aur woh question ke house ka lord hai :: Matter ko expert ki help aur patience chahiye. ^ Modern practice =-5
+!combo Do drawn cards ke planets chart mein saath baithe hain :: Dono cards saath ke hain, chahe woh paas paas na hon. ^ Modern practice =+4
+!combo Do drawn cards ke planets chart mein ek doosre ko dekhte hain :: Dono topics do sides se ek doosre ko influence karte hain. ^ Modern practice =~4
+## Ek worked example
+Hemlata love ke baare mein poochhti hai. Use main card Two of Cups aur uske paas Four of Swords milta hai.
+%spread line C2,S4
+Two of Cups ka planet Shukra hai. Uske chart mein Shukra house 9 mein baitha hai aur strong hai.
+%%gen weigh love | C2*,S4 | chart=hemlata
+Feeling dono taraf se hai, aur use lene ka gift uske paas hai. Doosra card shaant din maangta hai. Is mahine woh decision par zor diye bina bond ko enjoy kar sakti hai.
+?? King of Cups ke liye aap kaun sa planet check karenge? :: Woh Scorpio ka hai, isliye Mangal check kijiye.
+?? Card achha hai, aur uska planet weak hai. Aap kya kahenge? :: Wish asli hai, lekin use support ya zyada time chahiye.

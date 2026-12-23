@@ -1,0 +1,42 @@
+@ch 31 | Time aur decision ke spreads | Do aur spreads sabse common questions ka answer dete hain: "Yeh saal mujhse kya chahte hain?" aur "Mujhe kaun sa rasta lena chahiye?"
+@can dasha spread lagana; do options ko fair tareeke se compare karna; bina jhoothe promise ke rough time bataana
+## Dasha spread
+Paanch cards abhi ke question ko period se jodte hain.
+%spread line M21,M10,P8,S2,W3
+| Jagah{12} | Yeh kya poochhti hai |
+| 1 | Mahadasha ka lord kya chahta hai? |
+| 2 | Antardasha ka lord kya jodta hai? |
+| 3 | Kya pehle se achha chal raha hai? |
+| 4 | Kis par dhyan chahiye? |
+| 5 | Agla step kya hai? |
+Card 1 ko mahadasha lord ke planet card se compare kijiye. Dono ka element friendly ho ya planet same ho, to client period ko achhe se samajhta hai.
+## Decision spread
+Ise do asli options ke liye use kijiye. Do cards ki do rows lagaiye, aur ek card client ke liye.
+%spread line C4,W3,P3,S7,C7
+| Jagah{14} | Yeh kya poochhti hai |
+| 1 | Client ko kya chahiye? |
+| 2 aur 3 | Option A kya deta hai, aur kahan le jaata hai? |
+| 4 aur 5 | Option B kya deta hai, aur kahan le jaata hai? |
+Har option ko alag weigh kijiye. Is example mein question kaam ka hai. Option A pehle aata hai.
+%%gen weigh work | W3*,P3
+Ab wahi option B ke liye.
+%%gen weigh work | S7*,C7
+Option A ko saaf support hai. Option B kuch chhupata hai, aur usmein facts se zyada sapne hain. Client phir bhi option B chun sakta hai, lekin pehle papers check hone chahiye.
+## Time ke baare mein kaise bolein
+Card ke paas ghadi nahi hoti. Is order mein teen sources use kijiye.
+%steps Dasha :: Dasha aur antardasha dates ke saath bada season dete hain. || Movement :: Wands aur knights quick hain, Swords aur Cups medium hain, aur Pentacles slow hain. || Sign :: Movable signs jaldi shuru karte hain, fixed signs lambe time tak rakhte hain, aur dual signs do steps mein chalte hain.
+%list ch31-time | Time ki conditions
+!if Main card movable sign ka hai :: Matter jaldi chal sakta hai. ^ Modern practice =+1
+!if Main card fixed sign ka hai :: Matter ko lambi patience chahiye. ^ Modern practice =~1
+!if Main card dual sign ka hai :: Matter do steps mein aata hai, ya repeat hota hai. ^ Modern practice =~1
+!if Knight ya Eight of Wands aata hai :: News jaldi aati hai. ^ Modern practice =+2
+!if Hanged Man, Four of Swords ya Seven of Pentacles aata hai :: Pause hai. Agle check ki date dijiye. ^ Modern practice =-2
+!if Main card antardasha ke lord ka hai :: Matter abhi ke period ka hai. ^ Modern practice =+3
+!if Main card us planet ka hai jo agli antardasha ko lead karta hai :: Period badalne ke baad matter badhta hai. ^ Modern practice =~3
+%list ch31-special | Time aur choice ke special combinations
+!combo Main card quick hai, aur dasha question ke house ko support karti hai :: Client ko abhi taiyaari karni chahiye, kyunki darwaza jaldi khul sakta hai. ^ Modern practice =+4
+!combo Main card slow hai, aur dasha question ke house ko touch nahi karti :: Zor mat lagaiye. Antardasha badalne par matter ko review kijiye. ^ Modern practice =-4
+!combo Dono options mein pressure se zyada support hai :: Dono raste possible hain. Client ko values aur asli kharch se chunne dijiye. ^ Modern practice =+4
+!combo Dono options mein support se zyada pressure hai :: Decision ka time abhi nahi aaya. Teesra option dhoondhiye. ^ Modern practice =-4
+?? Client exact date maangta hai. Aapka answer kya hoga? :: Antardasha ka period dijiye aur kahiye ki cards calendar date nahi dikhate.
+?? Sabse slow suit kaun sa hai? :: Pentacles sabse slow suit hai.
