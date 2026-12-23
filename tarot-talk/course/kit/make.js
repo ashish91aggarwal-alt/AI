@@ -6,6 +6,8 @@ const BD=path.resolve(args[0]),range=(args[1]||"0-99").split("-").map(Number),B=
 const out=args[2]||B.file||path.basename(BD),OUT=path.resolve(BD,B.out||"../out"),W={...require("./lang")[B.lang||"en"],...(B.words||{})};
 const TH=typeof B.theme==="object"?B.theme:JSON.parse(fs.readFileSync(__dirname+"/themes.json"))[B.theme||"basic"];
 const K=require("./comps")(TH,W);
+// a course may add its own drawings: "draw": "../draw.js" in book.json, a file that exports (theme, words, comps) => ({name(a,f){...}})
+if(B.draw)Object.assign(K.C,require(path.resolve(BD,B.draw))(TH,W,K));
 const shade=(hex,k)=>"#"+[1,3,5].map(i=>Math.round(parseInt(hex.substr(i,2),16)*(1-k)+(k<0?0:255*k*.55)).toString(16).padStart(2,"0")).join("");
 const LV=(B.levels||["Start"]).map((n,i)=>[TH.levels?TH.levels[i]:i%2?shade(TH.main,.22):TH.main,n]);
 // a book may bring its own facts (master.js), words that need explaining (lexicon.json) and extra style rules (style.json)
