@@ -1,0 +1,41 @@
+// Tables of the finance course. Every number comes from people.json through charts.py, score.py and more.py, so prose and tables can be checked against one source.
+const fs=require("fs"),X=JSON.parse(fs.readFileSync(__dirname+"/en/more.json")),SC=JSON.parse(fs.readFileSync(__dirname+"/en/score.json"));
+const EN=require("./words-en"),HI=(()=>{try{return require("./words-hi")}catch(e){return null}})();
+module.exports=M=>{const hi=M.P.Sun!=="Sun",T=hi?HI:EN,P=M.P,R=M.R,SG="Aries Taurus Gemini Cancer Leo Virgo Libra Scorpio Sagittarius Capricorn Aquarius Pisces".split(" "),row=a=>"| "+a.join(" | ")+" |",sg=v=>v>0?`+${v}`:v<0?`−${-v}`:"0";
+ const tr=x=>(Math.floor(x*10+1e-9)/10).toFixed(1);const list=a=>a.length<2?a.join(""):a.slice(0,-1).join(", ")+T.and+a[a.length-1],pl=a=>list(a.map(p=>P[p])),D={},pls=n=>Object.fromEntries(SC[n].planets.map(p=>[p.p,p]));
+ const day=d=>{const [y,m,x]=d.split("-");return `${+x} ${T.months[m-1]} ${y}`;},LORD=M.SW;
+ const strength=p=>T.res[p.res]+` (${sg(p.total)})`,SEVEN="Sun Moon Mars Mercury Jupiter Venus Saturn".split(" ");
+ for(const n in X){if(n[0]==="_")continue;const m=X[n],s=SC[n],Q=pls(n),L=m.rising,house=g=>(g-L+12)%12+1;
+  D["money_"+n]=()=>[row(T.moneyHead),...[2,11,5,9,4,6,8,12].map(h=>{const lo=s.houses[h-1].lord,p=Q[lo];return row([`${h} (${T.topic[h]})`,P[lo],`${T.house} ${p.house}, ${R[p.sign]}`,strength(p),T.dig[m.votes[h].g9]]);})];
+  for(const key in m.votes){const v=m.votes[key],h=v.h,lo=Q[v.lord],ka=Q[v.kar],yn=x=>T.yn[x];
+   D[`vote_${n}_${key}`]=()=>[row(T.voteHead),
+    row([`${T.house} ${h}`,T.vHouse(R[s.houses[h-1].sign],pl(v.helps),pl(v.hurts),v),yn(v.house)]),
+    row([T.lordOf(h),T.vLord(P[v.lord],T.res0[lo.res],sg(lo.total),lo.house,v.ex.includes(v.lord)),yn(v.lordok)]),
+    row([T.nat,T.vLord(P[v.kar],T.res0[ka.res],sg(ka.total),ka.house,v.ex.includes(v.kar)),yn(v.karok)]),
+    row([`**${T.v1}**`,T.v1t([v.house,v.lordok,v.karok].filter(x=>x==="yes").length),`**${yn(v.v1?"yes":"no")}**`]),
+    row([`**${T.v2}**`,T.v2t(P[v.lord],R[v.d9],v.g9),`**${yn(v.v2?"yes":"no")}**`]),
+    row([T.dasha,T.vDasha(P[v.md],P[v.ad],v.mdl,v.adl,h),yn(v.mdl.length||v.adl.length?"yes":"no")]),
+    row([T.transit,T.vTr(v.j,v.st),yn(v.tr?"yes":"no")]),
+    row([`**${T.v3}**`,T.v3t,`**${yn(v.v3?"yes":"no")}**`]),
+    row([`**${T.total}**`,T.votes(v.n),`**${T.scale[v.n]}**`])];}
+  const lev=x=>x>30?T.lev[2]:x>=25?T.lev[1]:T.lev[0];
+  D["sav_"+n]=()=>[row(T.savHead),...[...Array(12)].map((_,i)=>row([`${i+1} (${M.HOUSE[i][0]})`,R[(L+i)%12],m.sav[(L+i)%12],lev(m.sav[(L+i)%12])]))];
+  D["hora_"+n]=()=>[row(T.horaHead),...SEVEN.map(p=>row([P[p],`${R[m.sign[p]]} ${tr(m.deg[p])}°`,m.sign[p]%2?T.even:T.odd,m.deg[p]<15?T.first:T.second,`**${T.horaOf(P[m.hora[p]])}**`]))];
+  D["dfour_"+n]=()=>[row(T.d4Head),row([T.risingPoint,`${R[L]} ${tr(m.ladeg)}°`,T.q[Math.floor(m.ladeg/7.5)],R[m.d4.lagna],1]),...Object.keys(P).map(p=>row([P[p],`${R[m.sign[p]]} ${tr(m.deg[p])}°`,T.q[Math.floor(m.deg[p]/7.5)],R[m.d4.planets[p]],(m.d4.planets[p]-m.d4.lagna+12)%12+1]))];
+  D["pada_"+n]=()=>[row(T.padaHead),...[1,2,11].map(h=>{const g=(L+h-1)%12,lo=LORD[g],ls=m.sign[lo],c=(ls-g+12)%12+1,raw=(ls+c-1)%12,pd=m.pada[h];return row([`${h}, ${R[g]}`,`${P[lo]}, ${R[ls]}`,c,R[raw],raw===pd?T.stays:raw===g?T.move10:T.move4,`**${R[pd]}**`]);})];
+  D["indu_"+n]=()=>{const u=m.indu,a=(L+8)%12,b=(m.sign.Moon+8)%12;return [row(T.induHead),row([T.indu1,`${R[a]}, ${P[u.a]}`,u.ra]),row([T.indu2,`${R[b]}, ${P[u.m]}`,u.rm]),row([T.indu3,`${u.ra} + ${u.rm}`,u.total]),row([T.indu4,T.divide(u.total),u.rem]),row([T.indu5,T.countM(u.rem,R[m.sign.Moon]),`**${R[u.sign]}**`])];};
+  D["kp_"+n]=()=>{const kh=Object.fromEntries(m.kp.planets.map(x=>[x[0],x[1]]));return [row(T.kpHead),...m.kp.planets.map(([p,h,st,su])=>{const o=x=>m.kp.owns[x]||[],hs=[...new Set([kh[st],...o(st),h,...o(p)])];return row([P[p],P[st],[...new Set([kh[st],...o(st)])].join(", "),[...new Set([h,...o(p)])].join(", "),P[su]]);})];};
+  D["kpc_"+n]=()=>[row(T.kpcHead),...m.kp.cusps.filter(c=>[2,4,5,6,8,10,11,12].includes(c[0])).map(c=>row([c[0],R[SG.indexOf(c[1])],P[c[3]],P[c[4]]]))];
+  D["periods_"+n]=()=>[row(T.perHead),...m.dasha.filter(x=>x[3]>"2026-12-22").slice(0,6).map(([a,b,f,t])=>{const p=Q[b],mo=p.owns.filter(h=>[2,5,9,11].includes(h)),ca=p.owns.filter(h=>[6,8,12].includes(h));return row([`${P[a]}, ${P[b]}`,`${day(f)} ${T.to} ${day(t)}`,p.owns.join(", ")||T.none,p.house,(p.res?T.res[p.res]:T.asLord(P[p.lord]))]);})];
+  D["jup_"+n]=()=>{const moon=m.sign.Moon,ev=X._ingress.filter(x=>x[0]==="Jupiter"&&x[2]>="2026-11"&&x[2]<"2030-10");return [row(T.trHead),...ev.map(([_,g,d],i)=>{const k=(SG.indexOf(g)-moon+12)%12+1;return row([`${day(d)}`,R[SG.indexOf(g)],k,house(SG.indexOf(g)),[2,5,7,9,11].includes(k)?`**${T.helps}**`:T.quiet]);})];};
+ }
+ const sky=p=>X._ingress.filter(x=>x[0]===p&&x[2]!=="start"&&x[2]>="2026-10").map(([_,g,d])=>row([day(d),R[SG.indexOf(g)]]));
+ D.jupiter_sky=()=>[row(T.skyHead(P.Jupiter)),...sky("Jupiter")];D.saturn_sky=()=>[row(T.skyHead(P.Saturn)),...sky("Saturn")];
+ D.moneylords=()=>[row(T.riseHead),...R.map((r,i)=>row([`${i+1} ${r}`,...[2,11,5,9,6,8,12].map(h=>P[LORD[(i+h-1)%12]])]))];
+ const LG={lord2:[2,T.lord2],lord11:[11,T.lord11],lord12:[12,T.lord12],lord6:[6,T.lord6]};for(const k in LG)D[k]=()=>[row([T.lordIn(LG[k][0]),T.means,T.verse]),...LG[k][1].map((x,i)=>row([`${T.house} ${i+1}`,x[0],x[1]]))];
+ const AK=["Sun","Moon","Mars","Mercury","Jupiter","Venus","Saturn","Lagna"],an=p=>p==="Lagna"?T.risingSign:P[p];
+ D.av_jupiter=()=>[row(T.avHead),...AK.map(p=>row([an(p),X._av.Jupiter[p].join(", ")]))];
+ D.av_hand=()=>{const m=X.asha,s=p=>p==="Lagna"?m.rising:m.sign[p];return [row(T.avHandHead),...AK.map(p=>row([an(p),R[s(p)],X._av.Jupiter[p].map(n=>R[(s(p)+n-1)%12]).join(", ")]))];};
+ D.av_total=()=>{const m=X.asha,b=m.bav.Jupiter;return [row(T.avTotHead),...b.map((v,i)=>row([R[i],(i-m.rising+12)%12+1,v]))];};
+ D.av_all=()=>[row(T.avAllHead),...SEVEN.map(p=>row([P[p],...AK.map(q=>X._av[p][q].join(" "))]))];
+ return D;};
