@@ -4,9 +4,9 @@ Two charts compared, for students who have done the basic course. Theme `matchma
 
 | Book | Folders | Pages (English, Hinglish) |
 |---|---|---|
-| Course, 38 chapters in 7 parts | `en/`, `hi/` | @C |
-| Quick notes | `en-quick/`, `hi-quick/` | @Q |
-| Practice sheets, 24 sets, 142 sheets, all answers | `en-practice/`, `hi-practice/` | @P |
+| Course, 38 chapters in 7 parts | `en/`, `hi/` | 317, 325 |
+| Quick notes | `en-quick/`, `hi-quick/` | 38, 40 |
+| Practice sheets, 24 sets, 142 sheets, all answers | `en-practice/`, `hi-practice/` | 327, 332 |
 
 ## Conditions and weighing
 Chapters 1 to 31 hold 424 lines of the form "if this is present, it means this", in 64 lists, with the source and a weight of 1 to 5 on each line (marks: see "Condition lists" in the kit's README). Chapters 5 to 31 also have special combinations, a table "When two facts disagree" and examples weighed for the couples; chapter 4 teaches the method and chapters 32 to 35 use it on complete matches.

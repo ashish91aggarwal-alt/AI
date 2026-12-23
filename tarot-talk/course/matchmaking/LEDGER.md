@@ -36,5 +36,5 @@
 
 ## How it was checked
 - The checkers of the course kit give no messages for any of the six books.
-- The drills are compared with the worked-out matches of all 44 practice pairs each time the book is built.
-- Every page was looked at as a picture.
+- The condition lines have the same sources, weights and couple readings in both languages. The drills are compared with the worked-out matches of all 44 practice pairs each time the book is built.
+- Second edition: every page was looked at as a picture. Third round: every page of the two courses, the Hinglish practice book and the quick notes, and the new sheets of the English practice book.
