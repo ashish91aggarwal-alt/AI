@@ -95,6 +95,26 @@ def cross(a,b):
       venus_mars=[A["Venus"]==B["Mars"],B["Venus"]==A["Mars"]],venus_rahu=[A["Venus"]==B["Rahu"],B["Venus"]==A["Rahu"]],venus_saturn=[A["Venus"]==B["Saturn"],B["Venus"]==A["Saturn"]],mars12=[d(B["Venus"],A["Mars"])==12,d(A["Venus"],B["Mars"])==12],
       sun=d(B["Sun"],A["Sun"]),moon=d(B["Moon"],A["Moon"]),venus=d(B["Venus"],A["Venus"]),mars=d(B["Mars"],A["Mars"]),jup=d(B["Jupiter"],A["Jupiter"]),el=[[ELS[la%4],ELS[lb%4]],[ELS[A["Moon"]%4],ELS[B["Moon"]%4]]],
       three=[fr,bool(links or pg),len(soft)>len(hard)],check=[0,0,.5,1][fr+bool(links or pg)+(len(soft)>len(hard))])
+STARLORD=["Ketu","Venus","Sun","Moon","Mars","Rahu","Jupiter","Saturn","Mercury"];LIKE={"Rahu":"Saturn","Ketu":"Mars"}   # old saying: Rahu acts like Saturn and Ketu like Mars
+ELEMENT=[0]*5+[1]*6+[2]*5+[3]*6+[4]*5;BIRD=[0]*5+[1]*6+[2]*6+[3]*5+[4]*5   # Prasna Marga 21.47 (Earth Water Fire Air Ether) and 21.37
+def family(n): return (n+(n>20))%7   # star families, Prasna Marga 21.35: the list of 28 stars, with Abhijit as number 22, runs in turns of seven
+def el_ok(a,b): return 1 if a==b or {a,b}=={2,3} or(0 in(a,b) and 4 not in(a,b)) else 0 if {a,b}=={1,2} else .5   # Prasna Marga 21.47 and 21.49
+W40=dict(dina=3,gana=6,mahendra=2,stree_deergha=2,yoni=4,rasi=7,rasyadhipati=5,vasya=2,rajju=8,vedha=1)   # Natarajan, page 5
+UNSUITED=[{2,8},{8,14},{13,19},{16,22},{22,1},{23,2}];HAPPY=[{5,11},{10,16},{13,7},{6,12},{20,26},{18,24},{19,25},{1,7}]   # Kalaprakasika 13, star pairs
+def more(a,b,ma,mb,x,ten):
+    """Extra comparisons of the second edition. a, ma = groom; b, mb = bride."""
+    gn,bn=int(ma//NAK_SPAN),int(mb//NAK_SPAN);P=[{p["name"]:p for p in c["planets"]} for c in(a,b)]
+    n1,n2=STARLORD[gn%9],STARLORD[bn%9];u,v=LIKE.get(n1,n1),LIKE.get(n2,n2)
+    pg,pb=gn*4+M._pada(ma),bn*4+M._pada(mb);lay=lambda d:d not in(2,12,6,8)
+    harsh=[[sum((int(p[q]["longitude"]//30)-s)%12+1 in(1,4,7,8,12) for q in HARSH) for s in(SIGNS.index(c["lagna"]["sign"]),int(p["Moon"]["longitude"]//30))] for c,p in zip((a,b),P)]
+    who=[[[q for q in HARSH if (int(p[q]["longitude"]//30)-s)%12+1 in(1,4,7,8,12)] for s in(SIGNS.index(c["lagna"]["sign"]),int(p["Moon"]["longitude"]//30))] for c,p in zip((a,b),P)]
+    js=[]
+    for c,p in zip((a,b),P):
+        L=c["lagna"]["longitude"];l=int(L//30);js.append(int((p[SIGN_LORD[l]]["longitude"]+p[SIGN_LORD[(l+6)%12]]["longitude"])%360//30))
+    val=dict(agree=1,middling=.5,disagree=0);gm,bm=int(ma//30),int(mb//30)
+    return dict(starlords=[n1,n2],like=[u,v],starrel=[rel(u,v),rel(v,u)],star_ok=u==v or(rel(u,v)==1 and rel(v,u)==1),element=[ELEMENT[gn],ELEMENT[bn]],el_ok=el_ok(ELEMENT[gn],ELEMENT[bn]),bird=[BIRD[gn],BIRD[bn]],family=[family(gn),family(bn)],
+      pada_count=(pg-pb)%108+1,pair="happy" if {gn,bn} in HAPPY else "unsuited" if {gn,bn} in UNSUITED else None,scale40={k:W40[k]*val[ten[k]] for k in W40},total40=sum(W40[k]*val[ten[k]] for k in W40),
+      layers=dict(Moon=[x["moon"],lay(x["moon"])],Sun=[x["sun"],lay(x["sun"])],Venus=[x["venus"],lay(x["venus"])]),mercury12=[x_["Mercury"]["house"]==12 for x_ in P],harsh=harsh,harsh_who=who,jr=js,jr_hit=[js[0]==bm,js[1]==gm])
 def years(c,sc,ys=(2027,2028,2029,2030,2031)):
     P={p["p"]:p for p in sc["planets"]};out=[]
     def cond(l):
@@ -121,7 +141,7 @@ def couple(g,b,R,J,S):
     ck=dict(points=1 if k["total"]>=18 else 0,big=1-.5*sum(big),rajju=1-.5*sum(rv),mangal=mc,groom=s1["check"],bride=s2["check"],moons=1 if mb1>=4 and mb2>=4 else .5 if max(mb1,mb2)>=4 else 0,cross=x["check"],d9=d9,time=1 if both==0 else .5 if both<=2 else 0)
     A=ck["points"]+ck["big"]+ck["rajju"];B=sum(ck[z] for z in("mangal","groom","bride","moons","cross","d9"))
     votes=[A>=2,B>=4,ck["time"]>=1];res=["Low","Low","Medium","High"][sum(votes)]
-    return dict(groom=g,bride=b,kuta=k,stars=st,mangal=[m1,m2],mangal_balance=bal,side=[s1,s2],moonav=[av1,av2],moon_pts=[mb1,mb2],cross=x,d9=dict(sign=[d1,d2],dist=dd,lords=[q1,q2],friends=fr),years=[y1,y2],both=both,checks=ck,sums=[A,B],votes=votes,result=res)
+    return dict(groom=g,bride=b,kuta=k,stars=st,mangal=[m1,m2],mangal_balance=bal,side=[s1,s2],moonav=[av1,av2],moon_pts=[mb1,mb2],cross=x,d9=dict(sign=[d1,d2],dist=dd,lords=[q1,q2],friends=fr),more=more(a,c,ma,mb,x,st["points"]),years=[y1,y2],both=both,checks=ck,sums=[A,B],votes=votes,result=res)
 if __name__=="__main__":
     L=lambda f:json.load(open(os.path.join(H,f)));PE,J,S,C=L("people.json"),L("charts.json"),L("score.json"),L("couples.json")
     R={k:raw(v) for k,v in PE.items() if k!="_today"};out={k:couple(v[0],v[1],R,J,S) for k,v in C.items()}

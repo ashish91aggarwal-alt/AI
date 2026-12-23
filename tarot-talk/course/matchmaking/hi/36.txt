@@ -1,57 +1,44 @@
-@ch 36 | Ready reference | Yeh woh tables hain jo aapko reading ke time chahiye.
-@can koi bhi number jaldi dhoondh payenge; chapters phir se padhe bina in pages ko use kar payenge
-## Matching ke liye 27 nakshatras
-%data naks
-## Har nakshatra kahan se shuru hota hai
-%data nakstart
-## Aath kuta
-%data kutas
-| Kuta | Chhota rule |
-| **Varna** | Groom ka rank bride ke barabar ya zyada ho to 1 point milta hai. |
-| **Vashya** | Same group 2 deta hai, Human aur Lion 0 dete hain, aur baaki sab 1 dete hain. |
-| **Tara** | Dono taraf giniye aur nine se divide kijiye. 3, 5 ya 7 bache to 0 milta hai. Baaki par 1½ milta hai. |
-| **Yoni** | Animals ka table use kijiye. |
-| **Graha Maitri** | Dono lords ko dono taraf se dekhiye. |
-| **Gana** | Same group 6 deta hai. Deva aur Manushya 5, Deva aur Rakshasa 1, aur Manushya aur Rakshasa 0 dete hain. |
-| **Bhakoot** | Doori 2 aur 12, 5 aur 9, ya 6 aur 8 ho to 0 milta hai. Baaki par 7 milte hain. |
-| **Nadi** | Alag groups 8 dete hain aur same group 0 deta hai. |
-====
-## Yoni ke points
-%data yonigrid
-## Graha Maitri ke points
-%data maitri
-## Cancellation ek nazar mein
-| Dosha | Kab cancel hota hai |
-| **Bhakoot** | Moon signs ka lord ek ho, ya lords dono taraf se friends hon. |
-| **Nadi** | Star same ho aur pada alag hon, ya Moon sign same ho aur stars alag hon. |
-| **Gana, Rajju aur Vedha** | Lord ek ho ya lords friends hon, ya Moon signs aamne saamne hon. |
-| **Mangal dosha, sign se** | Mangal Aries, Scorpio, Capricorn, Leo ya Aquarius mein ho. |
-| **Mangal dosha, planet se** | Guru Mangal ke saath ho ya use dekhe, ya Chandra Mangal ke saath ho. |
-## Kaun se signs house mein Mangal dosha cancel karte hain
-%data marshouse
-## Rajju ke groups
-%data rajjus
-## Vedha ke opposed stars
-%data vedhas
-Mrigashira, Chitra aur Dhanishta bhi ek doosre ke opposed hain.
-## India ki helplines
-| Number | Kis ke liye |
-| 112 | Yeh kisi bhi emergency ke liye hai. |
-| 181 | Yeh violence jhelne wali women ke liye hai. |
-| 1098 | Yeh bachchon ke liye hai. |
-| 14416 | Yeh mental stress ke liye hai. |
-| 15100 | Yeh free legal aid ke liye hai. |
-| 1930 | Yeh internet fraud ke liye hai. |
-## Moon points ki jagahen
-%data moonav
-## Doori ka table
-| Doori | Bhakoot | D9 ke saath D9 | Shukra, Mangal aur Guru |
-| 1 aur 1 | 7 | Haan | Achhi |
-| 2 aur 12 | 0 | Nahi | List mein nahi |
-| 3 aur 11 | 7 | Haan | Achhi |
-| 4 aur 10 | 7 | Aadha | List mein nahi |
-| 5 aur 9 | 0 | Haan | Achhi |
-| 6 aur 8 | 0 | Nahi | List mein nahi |
-| 7 aur 7 | 7 | Haan | List mein nahi |
-## Final ginti
-%flow Stars::Check 1 se 3 ko 2 points chahiye. > Charts::Check 4 se 9 ko 4 points chahiye. > Time::Check 10 poora haan hona chahiye. > Support::3 votes High, 2 Medium, aur 1 ya 0 Low hai.
+@ch 36 | Final test | Tees sawaal poori book ko cover karte hain.
+@can check kar payenge ki aapko kya aata hai; dhoondh payenge ki kaun sa chapter phir se padhna hai
+>> Jawab paper par likhiye. Har sahi jawab ka ek point hai. 24 points aayein, to aap teacher ke saath charts match karne ke liye ready hain.
+## Part A: 36 points
+?? Bhakoot aur Nadi milkar kitne points ke hain? :: Dono milkar 15 points ke hain.
+?? Chandra Leo 27 degree par hai. Yeh kaun sa nakshatra aur pada hai? :: Uttara Phalguni Leo 26°40′ se shuru hota hai. Chandra start se 0°20′ aage hai, isliye yeh Uttara Phalguni, pada 1 hai.
+?? Groom ka star number 5 hai aur bride ka star number 20 hai. Bride ke star se groom ke star tak giniye aur tara ka naam bataiye. :: 5 minus 20 plus 1 ka jawab minus 14 hai. 27 add kijiye to ginti 13 hai. 4 bachta hai, yani Comfort.
+?? Cat aur rat ke liye Yoni kya deta hai? :: Yeh pakke enemies hain, isliye 0 milta hai.
+?? Moon signs Cancer aur Sagittarius hain. Graha Maitri kya deta hai? :: Lords Chandra aur Guru hain. Chandra Guru ko neutral maanta hai, aur Guru Chandra ko friend maanta hai. Isse 4 milte hain.
+?? Kin do ganas ko saath mein 1 point milta hai? :: Deva aur Rakshasa ko 1 point milta hai.
+?? Moon signs Aries aur Scorpio hain. Kya Bhakoot dosha hai, aur kya woh cancel hai? :: Doori 6 aur 8 hai, isliye dosha hai. Dono signs ka lord Mangal hai, isliye woh cancel hai.
+?? Dono logon ka star Rohini, pada 2 hai. Kya Nadi dosha cancel hai? :: Nahi. Nakshatra same hai, lekin pada bhi same hai. Rule mein alag padas chahiye.
+?? Saare possible pairs ka average total kya hai? :: Average lagbhag 21 points hai.
+?? Ginti mein ek insaan ka varna Shudra hai. Isse caste ke baare mein kya pata chalta hai? :: Caste ke baare mein kuchh nahi. Iska matlab hai ki Chandra air sign mein hai.
+%quizfrom 11
+## Part B: Rajju, Vedha, Moon points aur Mangal
+?? Chitra kis Rajju mein hai? :: Chitra Siro group mein hai.
+?? Rohini ka opposed star kaun sa hai? :: Rohini ka opposed star Swati hai.
+?? Weak Rajju ko kab chhod sakte hain? :: Jab Moon signs ka lord ek ho ya lords friends hon, ya jab Moon signs aamne saamne hon.
+?? Baarah signs ke Moon points ka total kitna hona chahiye? :: Total 49 hona chahiye.
+?? Mangal dosha ke liye Mangal kin houses mein gina jaata hai? :: Mangal house 1, 2, 4, 7, 8 aur 12 mein gina jaata hai.
+?? Mangal Leo mein house 8 mein hai. Kya dosha cancel hai? :: Haan. Mangal Leo mein dosha nahi deta.
+?? Mangal Taurus mein house 12 mein hai. Kya dosha cancel hai? :: Haan. House 12 ke liye Taurus allowed hai.
+?? Groom ka dosha cancel nahi hai. Bride ko dosha nahi hai, aur uska Shani house 7 mein hai. Aap kya likhenge? :: Aap aadha likhenge, kyunki house 7 ka Shani support deta hai.
+?? 100 mein se kitne logon ko Lagna se Mangal dosha hota hai? :: Lagbhag 50 logon ko hota hai.
+?? Client se kaha gaya hai ki pehle ped se shaadi kare. Aap kya advice denge? :: Aap kahenge ki iske liye paisa mat dijiye, kyunki iski zaroorat nahi hai.
+%quizfrom 21
+## Part C: poore charts aur jawab
+?? Marriage side ke chaar signals ke naam bataiye. :: Yeh house 7 ka lord, Shukra, house 7 ko chhoone wale planets aur D9 mein house 7 ka lord hain.
+?? Groom ka Chandra bride ke chart mein house 8 mein aata hai. Kya yeh soft place hai? :: Nahi. Soft places house 1, 5, 7, 9 aur 11 hain.
+?? Dono Lagna Aries aur Leo hain. Kya unke lords friends hain? :: Haan. Mangal aur Surya dono taraf se friends hain.
+?? D9 Lagna Gemini aur Sagittarius hain. Aap kya likhenge? :: Doori 7 aur 7 hai, isliye aap haan likhenge.
+?? Teen saal dono ke liye weak hain. Check 10 mein aap kya likhenge? :: Aap nahi likhenge.
+?? Check 1, 2 aur 3 ka total 1½ hai. Stars vote kya kehta hai? :: Vote nahi kehta hai, kyunki ise 2 chahiye.
+?? Stars vote aur Charts vote haan kehte hain. Time vote nahi kehta hai. Support kya hai? :: Support Medium hai.
+?? Ek bride akele mein batati hai ki use yeh shaadi nahi karni hai. Aap kya karenge? :: Aap match rok denge aur uski baat ko serious lenge. Us par pressure ho to aap use 181 number denge.
+?? Ek family poochti hai ki kya couple ka beta hoga. Aap kya jawab denge? :: Aap kahenge ki aap is sawaal ka jawab nahi dete.
+?? Haan, lekin, isliye ke form mein ek poora jawab boliye. :: Ek achha jawab yeh hai. "Haan, zyada tar checks aapko support karte hain. Lekin aap dono paisa alag tareeke se sambhalte hain. Isliye mahine mein ek baar apne accounts saath mein dekhiye."
+## Aapka score kaisa raha?
+| Points | Kya karna hai |
+| 27 se 30 | Aapko method aata hai. Unhi asli couples ke saath practice kijiye jo iske liye haan kahein. |
+| 24 se 26 | Jin chapters mein points gaye, unhe phir se padhiye. |
+| 18 se 23 | Part 4 aur 5 dohraiye aur do aur sheets bhariye. |
+| 18 se kam | {p4} se phir shuru kijiye aur har kuta haath se giniye. |
