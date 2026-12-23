@@ -1,0 +1,33 @@
+@level 3 | One chart, one question | You search one chart for one group of conditions and leave everything else aside. | find the true conditions of a list in any chart; say why a condition is false
+@ch 6 | Find the true conditions | Each sheet has one chart and one question. Write yes or no beside every condition.
+@can work through a list line by line; avoid reading a condition into a chart
+%sheets
+%sheet medium | 9 | 12 | Good karma of Drishti
+%drill condfind list=lord-9,lord-5,good-karma-combinations chart=drishti n=8 seed=1
+%sheet medium | 10 | 12 | The hard houses of Ekansh
+%drill condfind list=lord-6,lord-8,lord-12,hard-house-combinations chart=ekansh n=8 seed=1
+%sheet medium | 16, 17 | 12 | The axis of Warda
+%drill condfind list=axis-state,axis-1-7,axis-combinations-1 chart=warda n=8 seed=1
+%sheet medium | 16, 18 | 12 | The axis of Rupal
+%drill condfind list=axis-state,axis-4-10,axis-5-11 chart=rupal n=8 seed=1
+%sheet medium | 19 | 12 | Company of Rahu and Ketu for Parth
+%drill condfind list=with-rahu,with-ketu,axis-3-9 chart=parth n=8 seed=1
+%sheet medium | 20, 21 | 12 | The Saturn of Kusum
+%drill condfind list=saturn-state,saturn-1-6,saturn-1-6-combinations chart=kusum n=8 seed=1
+%sheet medium | 20, 22 | 12 | The Saturn of Ojal
+%drill condfind list=saturn-state,saturn-7-12,saturn-7-12-combinations chart=ojal n=8 seed=1
+%sheet medium | 24 | 12 | Jupiter and Saturn for Sohail
+%drill condfind list=jupiter-saturn-lead,jupiter-saturn-relation,jupiter-saturn-combinations chart=sohail n=8 seed=1
+%sheet medium | 25, 26 | 12 | Special states of Zeenat
+%drill condfind list=retrograde,exalted,debilitated,combust chart=zeenat n=8 seed=1
+%sheet medium | 27 | 12 | The crowded house of Vaani
+%drill condfind list=pairs-work,pairs-gift,pair-combinations chart=vaani n=8 seed=1
+%sheet medium | 32 | 12 | D9 of Girija
+%drill condfind list=d9-planets,d9-combinations chart=girija n=8 seed=1
+%sheet medium | 36 | 12 | The parents of Mukta
+%drill condfind list=father-line,mother-line,family-combinations chart=mukta n=8 seed=1
+%sheet medium | 35 | 12 | Debts of Nalin
+%drill condfind list=family-debts chart=nalin n=7 seed=1
+%sheet medium | 40 | 12 | Release for Yogita
+%drill condfind list=release-state,release-combinations,seeker chart=yogita n=8 seed=1
+%answers

@@ -15,3 +15,4 @@ module.exports=(lang,X)=>{const W=require(fs.existsSync(__dirname+"/../kit/lang.
    T["stars_"+k]=()=>[row(X.starh),...["Sun","Moon","Mars","Mercury","Jupiter","Venus","Saturn","Rahu","Ketu"].map(p=>row([P[p],sign(p),o.nak[p][0],o.nak[p][1]]))];
   }}
  return T;};
+module.exports.NAMES=D60;module.exports.HARD=HARD;
