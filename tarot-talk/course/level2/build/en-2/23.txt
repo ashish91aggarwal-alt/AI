@@ -79,25 +79,32 @@ Each line is one condition and its meaning. The points tell how much it matters.
 !if {Jupiter+Saturn & Jupiter@9,10,11} :: The person is disciplined, capable and respected. ~n The result comes slowly and stays. ^ Hora Ratnam 9h9y2.20, 9h10y2.20, 9h11y2.20 =+2
 !if {Venus+Saturn & Venus@6,9,10,11} :: The person is calm, talented and liked. ~n The pair gives discipline in art. ^ Hora Ratnam 9h6y2.21, 9h9y2.21, 9h10y2.21, 9h11y2.21 =+2
 %list l2-23-b | Special combinations: whose dasha brings the result?
-!if {Sun+Mercury} :: The dasha of Mercury is very good, and the dasha of the Sun is ordinary. ~n The same is true when both look at each other. ^ Bhavartha Ratnakara 12.14 =+1
-!if {Moon+Mars} :: The dasha of the Moon is lucky, and the dasha of Mars is ordinary. ~n Advise the main steps in the period of the Moon. ^ Bhavartha Ratnakara 12.15 =+1
-!if {Jupiter+Saturn} :: The dasha of Saturn is very lucky, and the dasha of Jupiter is ordinary. ~n Many people expect the opposite, so test it with the past. ^ Bhavartha Ratnakara 12.16 =+1
-!if {Mars+Jupiter} :: The dasha of Mars is very lucky, and the dasha of Jupiter is ordinary. ~n This helps to choose the year for a big effort. ^ Bhavartha Ratnakara 12.17 =+1
-!if {Moon+Jupiter} :: The dasha of the Moon brings growth, and the dasha of Jupiter is ordinary. ~n House rulership can change the order. ^ Bhavartha Ratnakara 12.18 =+1
-!if {Venus+Mercury} :: The dasha of Venus brings much money. ~n Jupiter with Venus gives the same. ^ Bhavartha Ratnakara 12.21 =+1
-!if {Mercury+Jupiter+Venus} :: The person is wealthy, known and lucky. ~n The three may also look at each other. ^ Bhavartha Ratnakara 12.20 =+4
-!if {L4+Mars} :: The person gets a house and land. ~n The lord of house 4 should be free of malefics. ^ Bhavartha Ratnakara 13.9 =+3
-### When the two planets disagree
-| Both are present{29} | The answer{32} | The reason |
-| Both planets are benefics. | The result is very good. | Two malefics press. One of each gives a mixed result (Hora Sara 23.53). |
-| One planet is debilitated, or the pair is in house 6, 7 or 8. | The energy and the money of the pair are smaller. | Look for the house of the pair before the names (Hora Sara 23.51). |
-| Three planets sit together. | Join the results of the pairs. | Read the three pairs one by one and keep what repeats (Brihat Jataka 14.5). |
-| Four or more planets sit together. | The result is mixed and changes with the time. | Each planet speaks in its own dasha (Hora Sara 23.54). |
-| The same pair appears in charts with different rising signs. | The result changes. | The houses that the two planets rule decide the topic (Hora Sara 23.52). |
+!combo {Sun+Mercury} :: The dasha of Mercury is very good, and the dasha of the Sun is ordinary. ~n The same is true when both look at each other. ^ Bhavartha Ratnakara 12.14 =+1
+!combo {Moon+Mars} :: The dasha of the Moon is lucky, and the dasha of Mars is ordinary. ~n Advise the main steps in the period of the Moon. ^ Bhavartha Ratnakara 12.15 =+1
+!combo {Jupiter+Saturn} :: The dasha of Saturn is very lucky, and the dasha of Jupiter is ordinary. ~n Many people expect the opposite, so test it with the past. ^ Bhavartha Ratnakara 12.16 =+1
+!combo {Mars+Jupiter} :: The dasha of Mars is very lucky, and the dasha of Jupiter is ordinary. ~n This helps to choose the year for a big effort. ^ Bhavartha Ratnakara 12.17 =+1
+!combo {Moon+Jupiter} :: The dasha of the Moon brings growth, and the dasha of Jupiter is ordinary. ~n House rulership can change the order. ^ Bhavartha Ratnakara 12.18 =+1
+!combo {Venus+Mercury} :: The dasha of Venus brings much money. ~n Jupiter with Venus gives the same. ^ Bhavartha Ratnakara 12.21 =+1
+!combo {Mercury+Jupiter+Venus} :: The person is wealthy, known and lucky. ~n The three may also look at each other. ^ Bhavartha Ratnakara 12.20 =+4
+!combo {L4+Mars} :: The person gets a house and land. ~n The lord of house 4 should be free of malefics. ^ Bhavartha Ratnakara 13.9 =+3
 ### One case: weigh step by step
 %kundli s=250 chart=suresh || **This is Suresh's chart.** // The table below shows every line of the lists that is true here. Find each one in the chart before you read its points.
 %reading chart=suresh list=l2-23-a,l2-23-b
 **What you say:** In work and with friends you lead and stay truthful. The years of the Moon and of Mercury are your most fruitful ones.
+!together The support is much bigger than the pressure. :: The two planets work as a team. Their houses bring results together. ^ Modern practice
+!together The pressure is much bigger than the support. :: The two planets disturb each other. The person needs a pause between the two topics. ^ Modern practice
+!together Support and pressure are close to each other. :: One planet helps and the other one presses. The stronger planet decides the tone. ^ Modern practice
+!together Both planets are benefics. :: The result is very good. Two malefics press. One of each gives a mixed result. ^ Hora Sara 23.53
+!together One planet is debilitated, or the pair is in house 6, 7 or 8. :: The energy and the money of the pair are smaller. Look for the house of the pair before the names. ^ Hora Sara 23.51
+!together Three planets sit together. :: Join the results of the pairs. Read the three pairs one by one and keep what repeats. ^ Brihat Jataka 14.5
+!together Four or more planets sit together. :: The result is mixed and changes with the time. Each planet speaks in its own dasha. ^ Hora Sara 23.54
+!together The same pair appears in charts with different rising signs. :: The result changes. The houses that the two planets rule decide the topic. ^ Hora Sara 23.52
+!mistake You read a pair by its names only. :: Look at the house, the degrees and the houses that the two planets rule.
+!mistake You say that two planets in one house always form a yoga. :: A yoga needs its own rule, for example a lord of an angle with a lord of a trikona.
+!mistake You give both planets the same weight. :: Find the leader first. It has the better sign, the larger strength or the win in a war.
+!point The closer the degrees, the stronger the link.
+!point With three planets read the three pairs and keep what repeats.
+!point A planet that is combust follows the Sun.
 ## Practice: Kabir
 %kundli s=280 chart=kabir || Jupiter and Venus sit together in Aries in house 11. Venus is at 2° 49′ and Jupiter is at 5° 13′. // Mars and Saturn sit together in Sagittarius in house 7. // Read both pairs.
 **Answer.** Jupiter and Venus are only 2.4 degrees apart, so they are closely joined. Aries belongs to Mars. They bring learning, good conduct and helpful friends into house 11, the house of gains. He hears two opinions from two advisers and should decide himself. Mars and Saturn in house 7 bring energy and brakes into partnership. He wants a quick answer on one day and distance on the next day. He should talk about time and work before a marriage. This pair does not forbid a marriage.

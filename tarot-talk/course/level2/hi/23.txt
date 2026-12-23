@@ -80,25 +80,32 @@ Har line mein ek condition aur uska matlab hai. Points batate hain ki uska asar 
 !if {Jupiter+Saturn & Jupiter@9,10,11} :: Insaan disciplined, capable aur respected hai. ~n Result dheere aata hai aur tikta hai. ^ Hora Ratnam 9h9y2.20, 9h10y2.20, 9h11y2.20 =+2
 !if {Venus+Saturn & Venus@6,9,10,11} :: Insaan calm aur talented hai, aur log use pasand karte hain. ~n Yeh pair art mein discipline deta hai. ^ Hora Ratnam 9h6y2.21, 9h9y2.21, 9h10y2.21, 9h11y2.21 =+2
 %list l2-23-b | Special combinations: kiski dasha result laati hai?
-!if {Sun+Mercury} :: Budh ki dasha bahut achhi hai, aur Surya ki dasha normal hai. ~n Dono ek doosre ko dekhein tab bhi yahi sach hai. ^ Bhavartha Ratnakara 12.14 =+1
-!if {Moon+Mars} :: Chandra ki dasha lucky hai, aur Mangal ki dasha normal hai. ~n Main steps Chandra ke period mein lene ki advice dijiye. ^ Bhavartha Ratnakara 12.15 =+1
-!if {Jupiter+Saturn} :: Shani ki dasha bahut lucky hai, aur Guru ki dasha normal hai. ~n Bahut log ulta expect karte hain, isliye past se test kijiye. ^ Bhavartha Ratnakara 12.16 =+1
-!if {Mars+Jupiter} :: Mangal ki dasha bahut lucky hai, aur Guru ki dasha normal hai. ~n Bade effort ka saal chunne mein yeh help karta hai. ^ Bhavartha Ratnakara 12.17 =+1
-!if {Moon+Jupiter} :: Chandra ki dasha growth laati hai, aur Guru ki dasha normal hai. ~n House lordship yeh order badal sakti hai. ^ Bhavartha Ratnakara 12.18 =+1
-!if {Venus+Mercury} :: Shukra ki dasha bahut paisa laati hai. ~n Guru aur Shukra saath hon to bhi yahi milta hai. ^ Bhavartha Ratnakara 12.21 =+1
-!if {Mercury+Jupiter+Venus} :: Insaan wealthy, famous aur lucky hai. ~n Teeno ek doosre ko dekh bhi sakte hain. ^ Bhavartha Ratnakara 12.20 =+4
-!if {L4+Mars} :: Insaan ko ghar aur zameen milti hai. ~n House 4 ka lord malefics se free hona chahiye. ^ Bhavartha Ratnakara 13.9 =+3
-### Jab dono planets alag baat bolein
-| Dono saath mein hain{29} | Answer{32} | Reason |
-| Dono planets benefics hain. | Result bahut achha hai. | Do malefics dabaate hain. Dono mein se ek ek ho to result mixed hai (Hora Sara 23.53). |
-| Ek planet debilitated hai, ya pair house 6, 7 ya 8 mein hai. | Pair ki energy aur paisa chhote hain. | Naam se pehle pair ka house dekhiye (Hora Sara 23.51). |
-| Three planets saath baithe hain. | Pairs ke results jodiye. | Three pairs ek ek karke padhiye, aur jo repeat ho use rakhiye (Brihat Jataka 14.5). |
-| Four ya zyada planets saath baithe hain. | Result mixed hai aur time ke saath badalta hai. | Har planet apni dasha mein bolta hai (Hora Sara 23.54). |
-| Wahi pair alag Lagna wali kundli mein aata hai. | Result badal jaata hai. | Dono planets jin houses ke lord hain, woh topic decide karte hain (Hora Sara 23.52). |
+!combo {Sun+Mercury} :: Budh ki dasha bahut achhi hai, aur Surya ki dasha normal hai. ~n Dono ek doosre ko dekhein tab bhi yahi sach hai. ^ Bhavartha Ratnakara 12.14 =+1
+!combo {Moon+Mars} :: Chandra ki dasha lucky hai, aur Mangal ki dasha normal hai. ~n Main steps Chandra ke period mein lene ki advice dijiye. ^ Bhavartha Ratnakara 12.15 =+1
+!combo {Jupiter+Saturn} :: Shani ki dasha bahut lucky hai, aur Guru ki dasha normal hai. ~n Bahut log ulta expect karte hain, isliye past se test kijiye. ^ Bhavartha Ratnakara 12.16 =+1
+!combo {Mars+Jupiter} :: Mangal ki dasha bahut lucky hai, aur Guru ki dasha normal hai. ~n Bade effort ka saal chunne mein yeh help karta hai. ^ Bhavartha Ratnakara 12.17 =+1
+!combo {Moon+Jupiter} :: Chandra ki dasha growth laati hai, aur Guru ki dasha normal hai. ~n House lordship yeh order badal sakti hai. ^ Bhavartha Ratnakara 12.18 =+1
+!combo {Venus+Mercury} :: Shukra ki dasha bahut paisa laati hai. ~n Guru aur Shukra saath hon to bhi yahi milta hai. ^ Bhavartha Ratnakara 12.21 =+1
+!combo {Mercury+Jupiter+Venus} :: Insaan wealthy, famous aur lucky hai. ~n Teeno ek doosre ko dekh bhi sakte hain. ^ Bhavartha Ratnakara 12.20 =+4
+!combo {L4+Mars} :: Insaan ko ghar aur zameen milti hai. ~n House 4 ka lord malefics se free hona chahiye. ^ Bhavartha Ratnakara 13.9 =+3
 ### Ek case: step by step weighing
 %kundli s=250 chart=suresh || **Yeh Suresh ki kundli hai.** // Neeche ki table mein lists ki har woh line hai jo yahan sach hai. Points padhne se pehle har line ko kundli mein dhoondhiye.
 %reading chart=suresh list=l2-23-a,l2-23-b
 **Aap yeh kahiye:** Kaam aur friends mein aap lead karte hain aur sachche rehte hain. Chandra aur Budh ke saal aapke sabse achhe saal hain.
+!together Support bahut zyada hai, aur pressure kam hai. :: Do planets team ki tarah kaam karte hain. Unke houses saath mein result laate hain. ^ Modern practice
+!together Pressure bahut zyada hai, aur support kam hai. :: Do planets ek doosre ko disturb karte hain. Insaan ko do topics ke beech pause chahiye. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain. :: Ek planet help karta hai aur doosra press karta hai. Zyada strong planet tone decide karta hai. ^ Modern practice
+!together Dono planets benefics hain. :: Result bahut achha hai. Do malefics dabaate hain. Dono mein se ek ek ho to result mixed hai. ^ Hora Sara 23.53
+!together Ek planet debilitated hai, ya pair house 6, 7 ya 8 mein hai. :: Pair ki energy aur paisa chhote hain. Naam se pehle pair ka house dekhiye. ^ Hora Sara 23.51
+!together Three planets saath baithe hain. :: Pairs ke results jodiye. Three pairs ek ek karke padhiye, aur jo repeat ho use rakhiye. ^ Brihat Jataka 14.5
+!together Four ya zyada planets saath baithe hain. :: Result mixed hai aur time ke saath badalta hai. Har planet apni dasha mein bolta hai. ^ Hora Sara 23.54
+!together Wahi pair alag Lagna wali kundli mein aata hai. :: Result badal jaata hai. Dono planets jin houses ke lord hain, woh topic decide karte hain. ^ Hora Sara 23.52
+!mistake Aap pair ko sirf planets ke names se padhte hain. :: House, degrees aur dono planets ke houses dekhiye.
+!mistake Aap kehte hain ki ek house mein do planets hamesha yoga banate hain. :: Yoga ka apna rule hota hai, jaise angle ka lord trikona ke lord ke saath.
+!mistake Aap dono planets ko barabar weight dete hain. :: Pehle leader dhoondhiye. Uska sign behtar hota hai, strength zyada hoti hai ya usne war jeeti hoti hai.
+!point Degrees jitne paas hain, link utna strong hai.
+!point Three planets hon to three pairs padhiye aur jo repeat ho use rakhiye.
+!point Combust planet Surya ke peeche chalta hai.
 // conditions end
 ## Practice: Kabir
 %kundli s=280 chart=kabir || Guru aur Shukra Aries mein, house 11 mein saath baithe hain. Shukra 2° 49′ par aur Guru 5° 13′ par hai. // Mangal aur Shani Sagittarius mein, house 7 mein saath baithe hain. // Dono pairs padhiye.

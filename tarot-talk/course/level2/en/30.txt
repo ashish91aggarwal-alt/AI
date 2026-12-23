@@ -190,23 +190,30 @@ Each line is one condition and its meaning. The points tell how much it matters.
 !if The guest is Saturn in the period of Jupiter or Venus. :: A higher post comes with more duty. ~n It comes step by step. ^ Phaladeepika 21.40, 21.81 =+1
 !if The guest is Mars in the period of Jupiter or Venus. :: Land, courage and good results by action come. ~n Paper work for land needs time. ^ Phaladeepika 21.46, 21.78 =+1
 %list l2-30-c | Special combinations of two planets
-!if {Moon+Mars or Moon<>Mars} :: The period of the Moon brings luck, and the period of Mars is ordinary. ~n The money of Mars shows itself through the Moon. ^ Bhavartha Ratnakara 12.15 =~4
-!if {Jupiter+Saturn or Jupiter<>Saturn} :: The period of Saturn brings luck, and the period of Jupiter is ordinary. ~n Tell the person to wait for Saturn without fear. ^ Bhavartha Ratnakara 12.16 =~4
-!if {Jupiter+Mars or Jupiter<>Mars} :: The period of Mars brings luck, and the period of Jupiter is ordinary. ~n Land and action bring the result. ^ Bhavartha Ratnakara 12.17 =~4
-!if {Jupiter+Moon} :: The period of the Moon brings prosperity. ~n The period of Jupiter gives an ordinary result. ^ Bhavartha Ratnakara 12.18 =+4
-!if {Sun+Mercury} :: The period of Mercury is very good. ~n The period of the Sun is ordinary. ^ Bhavartha Ratnakara 12.14 =+4
-!if {Jupiter+Venus or Mercury+Venus} :: The period of Venus brings much money. ~n The period of Jupiter can cost money. ^ Bhavartha Ratnakara 12.21, 12.22 =+4
+!combo {Moon+Mars or Moon<>Mars} :: The period of the Moon brings luck, and the period of Mars is ordinary. ~n The money of Mars shows itself through the Moon. ^ Bhavartha Ratnakara 12.15 =~4
+!combo {Jupiter+Saturn or Jupiter<>Saturn} :: The period of Saturn brings luck, and the period of Jupiter is ordinary. ~n Tell the person to wait for Saturn without fear. ^ Bhavartha Ratnakara 12.16 =~4
+!combo {Jupiter+Mars or Jupiter<>Mars} :: The period of Mars brings luck, and the period of Jupiter is ordinary. ~n Land and action bring the result. ^ Bhavartha Ratnakara 12.17 =~4
+!combo {Jupiter+Moon} :: The period of the Moon brings prosperity. ~n The period of Jupiter gives an ordinary result. ^ Bhavartha Ratnakara 12.18 =+4
+!combo {Sun+Mercury} :: The period of Mercury is very good. ~n The period of the Sun is ordinary. ^ Bhavartha Ratnakara 12.14 =+4
+!combo {Jupiter+Venus or Mercury+Venus} :: The period of Venus brings much money. ~n The period of Jupiter can cost money. ^ Bhavartha Ratnakara 12.21, 12.22 =+4
 !if {Rahu@angle or Rahu@trine} :: The period of Rahu brings rise and a name. ~n House 5 and 9 give it through study and luck. ^ Bhavartha Ratnakara 12.19 =+3
 !combo {Rahu@3 & Sun@3 & Saturn@3} :: The period of Rahu brings courage and luck. ~n All three are strong in house 3. ^ Bhavartha Ratnakara 12.25 =+5
-### When head and guest disagree
-| Both are present{29} | The answer{32} | The reason |
-| The mahadasha is good and the antardasha is hard. | The head decides, and the guest changes the months. | Say how many months the guest stays (Laghu Parashari 4.note). |
-| The two lords are friends and both have strength. | Their time is good. | Two weak enemies make a hard time (Jataka Parijata 18.16). |
-| The dasha promises an event, and the birth chart does not. | The event does not come. | A dasha can only bring what the birth chart contains (Laghu Parashari 4.note). |
 ### One case: weigh step by step
 %kundli s=250 chart=meera || **This is Meera's chart.** // The table below shows every line of the lists that is true here. Find each one in the chart before you read its points.
 %reading chart=meera list=l2-30-a,l2-30-b,l2-30-c
 **What you say:** The years of Venus bring money, and the years of Rahu bring a name. Mercury also gives you a very good time.
+!together The support is much bigger than the pressure. :: The head and the guest both help. These are good years for the topic. ^ Modern practice
+!together The pressure is much bigger than the support. :: The period asks for discipline. Say how many months it lasts. ^ Modern practice
+!together Support and pressure are close to each other. :: The period brings a gain and a duty. Name both, and give one task. ^ Modern practice
+!together The mahadasha is good and the antardasha is hard. :: The head decides, and the guest changes the months. Say how many months the guest stays. ^ Laghu Parashari 4.note
+!together The two lords are friends and both have strength. :: Their time is good. Two weak enemies make a hard time. ^ Jataka Parijata 18.16
+!together The dasha promises an event, and the birth chart does not. :: The event does not come. A dasha can only bring what the birth chart contains. ^ Laghu Parashari 4.note
+!mistake You read a table line before you look at the chart. :: First come the houses, the place and the strength of the lord. The table is the last step.
+!mistake You expect the full result in the planet's own antardasha. :: The result often comes in the antardashas of planets that are linked with the lord.
+!mistake You connect the period of house 2 or house 7 with danger to life. :: Do not say this. Advise a check-up, rest and careful driving.
+!point The mahadasha lord is the head, and the antardasha lord is the guest.
+!point The decanate of the lord shows which third of the period speaks loudest.
+!point The last antardasha closes the old topics. It is no time for a very large beginning.
 // conditions end
 ## Practice: Meera
 %kundli s=270 chart=meera hl=1g,5g || **Meera** has Leo rising. She runs Jupiter with Rahu until 11 October 2027. // Jupiter sits in house 1 with Venus. Rahu sits in house 5. // Use the four steps.

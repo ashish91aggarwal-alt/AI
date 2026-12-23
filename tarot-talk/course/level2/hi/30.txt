@@ -190,23 +190,30 @@ Har line mein ek condition aur uska matlab hai. Points batate hain ki uska asar 
 !if Guru ya Shukra ke period mein guest Shani hai. :: Higher post zyada duty ke saath aati hai. ~n Yeh step by step aata hai. ^ Phaladeepika 21.40, 21.81 =+1
 !if Guru ya Shukra ke period mein guest Mangal hai. :: Zameen, himmat aur action se achhe results aate hain. ~n Zameen ke papers mein time lagta hai. ^ Phaladeepika 21.46, 21.78 =+1
 %list l2-30-c | Do planets ke special combinations
-!if {Moon+Mars or Moon<>Mars} :: Chandra ka period luck laata hai, aur Mangal ka period normal hai. ~n Mangal ka paisa Chandra ke through dikhta hai. ^ Bhavartha Ratnakara 12.15 =~4
-!if {Jupiter+Saturn or Jupiter<>Saturn} :: Shani ka period luck laata hai, aur Guru ka period normal hai. ~n Insaan ko bataiye ki bina dar ke Shani ka wait kare. ^ Bhavartha Ratnakara 12.16 =~4
-!if {Jupiter+Mars or Jupiter<>Mars} :: Mangal ka period luck laata hai, aur Guru ka period normal hai. ~n Zameen aur action result laate hain. ^ Bhavartha Ratnakara 12.17 =~4
-!if {Jupiter+Moon} :: Chandra ka period prosperity laata hai. ~n Guru ka period normal result deta hai. ^ Bhavartha Ratnakara 12.18 =+4
-!if {Sun+Mercury} :: Budh ka period bahut achha hai. ~n Surya ka period normal hai. ^ Bhavartha Ratnakara 12.14 =+4
-!if {Jupiter+Venus or Mercury+Venus} :: Shukra ka period bahut paisa laata hai. ~n Guru ke period mein paisa kharch ho sakta hai. ^ Bhavartha Ratnakara 12.21, 12.22 =+4
+!combo {Moon+Mars or Moon<>Mars} :: Chandra ka period luck laata hai, aur Mangal ka period normal hai. ~n Mangal ka paisa Chandra ke through dikhta hai. ^ Bhavartha Ratnakara 12.15 =~4
+!combo {Jupiter+Saturn or Jupiter<>Saturn} :: Shani ka period luck laata hai, aur Guru ka period normal hai. ~n Insaan ko bataiye ki bina dar ke Shani ka wait kare. ^ Bhavartha Ratnakara 12.16 =~4
+!combo {Jupiter+Mars or Jupiter<>Mars} :: Mangal ka period luck laata hai, aur Guru ka period normal hai. ~n Zameen aur action result laate hain. ^ Bhavartha Ratnakara 12.17 =~4
+!combo {Jupiter+Moon} :: Chandra ka period prosperity laata hai. ~n Guru ka period normal result deta hai. ^ Bhavartha Ratnakara 12.18 =+4
+!combo {Sun+Mercury} :: Budh ka period bahut achha hai. ~n Surya ka period normal hai. ^ Bhavartha Ratnakara 12.14 =+4
+!combo {Jupiter+Venus or Mercury+Venus} :: Shukra ka period bahut paisa laata hai. ~n Guru ke period mein paisa kharch ho sakta hai. ^ Bhavartha Ratnakara 12.21, 12.22 =+4
 !if {Rahu@angle or Rahu@trine} :: Rahu ka period rise aur naam laata hai. ~n House 5 aur 9 ise padhai aur luck se dete hain. ^ Bhavartha Ratnakara 12.19 =+3
 !combo {Rahu@3 & Sun@3 & Saturn@3} :: Rahu ka period himmat aur luck laata hai. ~n Teeno house 3 mein strong hain. ^ Bhavartha Ratnakara 12.25 =+5
-### Jab head aur guest alag baat bolein
-| Dono saath mein hain{29} | Answer{32} | Reason |
-| Mahadasha achhi hai aur antardasha kadi hai. | Head decide karta hai, aur guest months ko badalta hai. | Bataiye ki guest kitne months rahega (Laghu Parashari 4.note). |
-| Dono lords friends hain aur dono ke paas strength hai. | Unka time achha hai. | Do weak enemies time ko kada banate hain (Jataka Parijata 18.16). |
-| Dasha event ka promise karti hai, aur birth chart nahi. | Event nahi aata. | Dasha wahi laa sakti hai jo birth chart mein hai (Laghu Parashari 4.note). |
 ### Ek case: step by step weighing
 %kundli s=250 chart=meera || **Yeh Meera ki kundli hai.** // Neeche ki table mein lists ki har woh line hai jo yahan sach hai. Points padhne se pehle har line ko kundli mein dhoondhiye.
 %reading chart=meera list=l2-30-a,l2-30-b,l2-30-c
 **Aap yeh kahiye:** Shukra ke saal paisa laate hain, aur Rahu ke saal naam laate hain. Budh bhi aapko bahut achha time deta hai.
+!together Support bahut zyada hai, aur pressure kam hai. :: Head aur guest dono help karte hain. Topic ke liye yeh achhe saal hain. ^ Modern practice
+!together Pressure bahut zyada hai, aur support kam hai. :: Period discipline maangta hai. Bataiye ki yeh kitne months chalega. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain. :: Period gain aur duty dono laata hai. Dono bataiye, aur ek task dijiye. ^ Modern practice
+!together Mahadasha achhi hai aur antardasha kadi hai. :: Head decide karta hai, aur guest months ko badalta hai. Bataiye ki guest kitne months rahega. ^ Laghu Parashari 4.note
+!together Dono lords friends hain aur dono ke paas strength hai. :: Unka time achha hai. Do weak enemies time ko kada banate hain. ^ Jataka Parijata 18.16
+!together Dasha event ka promise karti hai, aur birth chart nahi. :: Event nahi aata. Dasha wahi laa sakti hai jo birth chart mein hai. ^ Laghu Parashari 4.note
+!mistake Aap chart dekhne se pehle table ki line padhte hain. :: Pehle lord ke houses, uski jagah aur strength aate hain. Table last step hai.
+!mistake Aap planet ki apni antardasha mein poore result ki ummeed karte hain. :: Result aksar un planets ki antardasha mein aata hai jo lord se jude hain.
+!mistake Aap house 2 ya house 7 ke period ko life ke khatre se jodte hain. :: Yeh mat kahiye. Check-up, aaram aur sambhalkar driving ki salah dijiye.
+!point Mahadasha ka lord head hai, aur antardasha ka lord guest hai.
+!point Lord ka decanate batata hai ki period ka kaun sa third sabse strong hai.
+!point Last antardasha purane topics band karti hai. Yeh bahut badi shuruaat ka time nahi hai.
 // conditions end
 ## Practice: Meera
 %kundli s=270 chart=meera hl=1g,5g || **Meera** ka Lagna Leo hai. 11 October 2027 tak unka Guru mein Rahu chal raha hai. // Guru Shukra ke saath house 1 mein hai. Rahu house 5 mein hai. // Four steps use kijiye.

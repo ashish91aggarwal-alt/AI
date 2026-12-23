@@ -168,16 +168,23 @@ Each line is one condition and its meaning. The points tell how much it matters.
 !if {L6@8,12 or L8@6,12 or L12@6,8} :: A hard lord in another hard house turns trouble into a rise. ~n The company of a good lord mixes the result. ^ Saral Jyotish, V. P. Goel, Part III, p.213; Brihat Parashara Hora Shastra 39.28 =+2
 !if A debilitated planet receives the aspect of its sign lord. :: The person rises and becomes known. ~n It is better when the planet is not in house 6, 8 or 12. ^ Phaladeepika 7.28 =+3
 !if The sign lord or the exaltation lord of a debilitated planet is in an angle from the rising sign or the Moon. :: The weakness turns into strength with time. ~n When both lords are in angles from each other, the rise is large. ^ Phaladeepika 7.29, 7.27, 7.30 =+3
-### When yogas disagree
-| Both are present{29} | The answer{32} | The reason |
-| Three or more strong planets are in their own or exalted signs. | The person rises above the level of the family. | One or two give money, but not always a high position (Brihat Jataka 11.13). |
-| A planet of the yoga is in the sign of an enemy or debilitated. | In its antardasha the person can lose a position that the yoga gave. | Plan a reserve for this period (Brihat Jataka 11.19). |
-| The yoga planets are in house 1 or 10. | Their antardasha gives the position. | When none is there, take the strongest planet of the yoga (Brihat Jataka 11.19). |
-| Two yogas promise money, and one takes it. | Compare how many of the planets are favourable and strong. | The number of names on a list has no weight (Brihat Parashara Hora Shastra 41.17). |
 ### One case: weigh step by step
 %kundli s=250 chart=geeta || **This is Geeta's chart.** // The table below shows every line of the lists that is true here. Find each one in the chart before you read its points.
 %reading chart=geeta list=l2-26-a,l2-26-b,l2-26-c,l2-26-d
 **What you say:** Luck and work move together for you, and Venus supports this. The years of these planets bring you forward.
+!together The support is much bigger than the pressure. :: The lords of good houses work together. Position and money grow in their periods. ^ Modern practice
+!together The pressure is much bigger than the support. :: The lords of the hard houses lead. Money and position need a plan and patience. ^ Modern practice
+!together Support and pressure are close to each other. :: Success and duty come in the same package. Say which planet gives which part. ^ Modern practice
+!together Three or more strong planets are in their own or exalted signs. :: The person rises above the level of the family. One or two give money, but not always a high position. ^ Brihat Jataka 11.13
+!together A planet of the yoga is in the sign of an enemy or debilitated. :: In its antardasha the person can lose a position that the yoga gave. Plan a reserve for this period. ^ Brihat Jataka 11.19
+!together The yoga planets are in house 1 or 10. :: Their antardasha gives the position. When none is there, take the strongest planet of the yoga. ^ Brihat Jataka 11.19
+!together Two yogas promise money, and one takes it. :: Compare how many of the planets are favourable and strong. The number of names on a list has no weight. ^ Brihat Parashara Hora Shastra 41.17
+!mistake You tell the client that the chart has a yoga of poverty. :: Say that money needs a plan. Then speak about debt, saving and a second income.
+!mistake You count the names of yogas. :: Count how many of the planets are strong. The number of names has no weight.
+!mistake You say that a cancelled debilitation is the same as exaltation. :: First comes the weak time, and then the rise. Say both.
+!point A raja yoga links the lord of an angle with the lord of a trikona.
+!point A dhana yoga links the lords of houses 1, 2, 5, 9 and 11.
+!point Two planets that exchange signs act as if each one were in its own house.
 // conditions end
 ## Practice: Anita
 %kundli s=280 chart=anita hl=1g,12r arrows=1>12 || **Anita** has Libra rising. Venus sits in Virgo in house 12, and Mercury sits in Libra in house 1. // Find the exchange. Which kind is it? Is the debilitation of Venus cancelled?

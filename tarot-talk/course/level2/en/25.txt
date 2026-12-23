@@ -97,15 +97,11 @@ Each line is one condition and its meaning. The points tell how much it matters.
 !if {Moon@Jupiter6,8,12 & Moon@angle} :: Shakata is cancelled. ~n The Moon in an angle house protects the person. ^ Phaladeepika 6.14 =+1
 !if {Moon@Jupiter6,8,12 & Mars>Moon} :: Shakata is cancelled by the courage of Mars. ~n Some astrologers use this rule, so treat it as a support. ^ Saral Jyotish, V. P. Goel, Part III, p.162 =+1
 !if {Moon@Jupiter6,8,12 & Moon+Venus} :: Shakata is cancelled by Venus. ~n Rahu or Ketu with Jupiter is also counted. ^ Saral Jyotish, V. P. Goel, Part III, p.162 =+1
-!if {Moon@Jupiter6,8,12 & Jupiter=exalted or Moon@Jupiter6,8,12 & Moon=exalted} The Moon is in house 6, 8 or 12 from Jupiter, and one of the two is exalted. :: The hard pattern turns into a rise in many areas. ~n The own sign gives the same result. ^ Saral Jyotish, V. P. Goel, Part III, p.162 =+3
 !if Kemadruma is present, and no cancellation is found. :: The person feels alone and becomes independent through this. ~n It is mostly a state of mind. It does not make anybody poor by itself. ^ Saral Jyotish, V. P. Goel, Part II, p.128; Phaladeepika 6.5 =-2
-!if Kemadruma is present, and it has two or more cancellations. :: The person rises by hard work. ~n The more cancellations, the better. ^ Saral Jyotish, V. P. Goel, Part II, p.140-141; Brihat Jataka 13.3 =+2
-!if All benefics are in houses 3, 6, 10 and 11 from the rising sign. :: The person becomes very wealthy. ~n From the Moon the result is of middle size. Two benefics give half of it. ^ Brihat Jataka 13.9; Phaladeepika 6.19 =+3
 !if {Mars@Moon2 or Mars@Moon12} Mars is in house 2 or 12 from the Moon. :: The person earns through action and likes a fight. ~n This is Sunapha or Anapha through Mars. ^ Brihat Jataka 13.7 =~1
 !if {Mercury@Moon2 or Mercury@Moon12} Mercury is in house 2 or 12 from the Moon. :: The person is skilled, speaks well and loves art. ~n Mercury must not be combust. ^ Brihat Jataka 13.7 =+1
 !if {Jupiter@Moon2 or Jupiter@Moon12} Jupiter is in house 2 or 12 from the Moon. :: The person is virtuous, comfortable and honoured. ~n This is the best of these patterns. ^ Brihat Jataka 13.7 =+2
 !if {Saturn@Moon2 or Saturn@Moon12} Saturn is in house 2 or 12 from the Moon. :: The person does many tasks and leads groups. ~n Others often provide the money. ^ Brihat Jataka 13.8 =+1
-!if {Moon=vargottama & Jupiter>Moon} :: The Moon carries every yoga better. ~n A bright Moon makes it complete. ^ Hora Ratnam 5.365; Phaladeepika 7.13 =+2
 %list l2-25-b | Yogas of the Sun
 !if A benefic is in the second from the Sun. :: The person is happy, brave and good. ~n A malefic asks the person to choose words with care. ^ Phaladeepika 6.9 =+1
 !if A benefic is in the twelfth from the Sun. :: The person is known, liked and generous. ~n The Moon is not counted in this rule. ^ Phaladeepika 6.9 =+1
@@ -116,16 +112,28 @@ Each line is one condition and its meaning. The points tell how much it matters.
 !if {Jupiter@angle & Jupiter=own or Jupiter@angle & Jupiter=exalted} Jupiter is in an angle, in its own or exalted sign. :: Hamsa is present. Good people respect the person. ~n A link with a trine lord adds a high post. ^ Phaladeepika 6.3; Saral Jyotish, V. P. Goel, Part IV, p.150 =+3
 !if {Venus@angle & Venus=own or Venus@angle & Venus=exalted} Venus is in an angle, in its own or exalted sign. :: Malavya is present. The person has comfort, family and luck. ~n A link with a trine lord adds fame and money. ^ Phaladeepika 6.3; Saral Jyotish, V. P. Goel, Part IV, p.152 =+3
 !if {Saturn@angle & Saturn=own or Saturn@angle & Saturn=exalted} Saturn is in an angle, in its own or exalted sign. :: Shasha is present. The person is praised and has good helpers. ~n A link with the lord of house 3 or 11 makes it weaker. ^ Phaladeepika 6.4; Saral Jyotish, V. P. Goel, Part IV, p.135 =+3
-!if Two or more of the five yogas Ruchaka, Bhadra, Hamsa, Malavya and Shasha are present. :: Each one raises the person by one step. ~n One gives luck, and two give a high position. ^ Phaladeepika 6.4 =+4
-### When a yoga and the rest disagree
-| Both are present{29} | The answer{32} | The reason |
-| The yoga is exact, and its planet is combust or lost a war. | The yoga is only a wish. | Strength comes before the name of a yoga (Brihat Parashara Hora Shastra 41.17; Saravali 39.13). |
-| The yoga is counted only from the Moon. | It shows in the mind and in public life more than in the body and the home. | From the rising sign it is stronger (Phaladeepika 6.4). |
-| A good yoga and a hard yoga are both present. | Each one speaks in the dasha of its own planets. | Do not add them to zero. Give each one its years (Brihat Parashara Hora Shastra 41.17; Brihat Jataka 11.19). |
+%list l2-25-d | Special combinations
+!combo {Moon@Jupiter6,8,12 & Jupiter=exalted or Moon@Jupiter6,8,12 & Moon=exalted} The Moon is in house 6, 8 or 12 from Jupiter, and one of the two is exalted. :: The hard pattern turns into a rise in many areas. ~n The own sign gives the same result. ^ Saral Jyotish, V. P. Goel, Part III, p.162 =+3
+!combo Kemadruma is present, and it has two or more cancellations. :: The person rises by hard work. ~n The more cancellations, the better. ^ Saral Jyotish, V. P. Goel, Part II, p.140-141; Brihat Jataka 13.3 =+2
+!combo All benefics are in houses 3, 6, 10 and 11 from the rising sign. :: The person becomes very wealthy. ~n From the Moon the result is of middle size. Two benefics give half of it. ^ Brihat Jataka 13.9; Phaladeepika 6.19 =+3
+!combo {Moon=vargottama & Jupiter>Moon} :: The Moon carries every yoga better. ~n A bright Moon makes it complete. ^ Hora Ratnam 5.365; Phaladeepika 7.13 =+2
+!combo Two or more of the five yogas Ruchaka, Bhadra, Hamsa, Malavya and Shasha are present. :: Each one raises the person by one step. ~n One gives luck, and two give a high position. ^ Phaladeepika 6.4 =+4
 ### One case: weigh step by step
 %kundli s=250 chart=kavita || **This is Kavita's chart.** // The table below shows every line of the lists that is true here. Find each one in the chart before you read its points.
-%reading chart=kavita list=l2-25-a,l2-25-b,l2-25-c
+%reading chart=kavita list=l2-25-a,l2-25-b,l2-25-c,l2-25-d
 **What you say:** You are skilled and have a sharp mind. A pattern of ups and downs is present in your chart, and two planets cancel it.
+!together The support is much bigger than the pressure. :: The good yogas have strong planets. The person rises in their periods. ^ Modern practice
+!together The pressure is much bigger than the support. :: The hard pattern is stronger. Say that support must be built, and look for the cancellation. ^ Modern practice
+!together Support and pressure are close to each other. :: The person has good and lean years. Savings from the good years carry the others. ^ Modern practice
+!together The yoga is exact, and its planet is combust or lost a war. :: The yoga is only a wish. Strength comes before the name of a yoga. ^ Brihat Parashara Hora Shastra 41.17; Saravali 39.13
+!together The yoga is counted only from the Moon. :: It shows in the mind and in public life more than in the body and the home. From the rising sign it is stronger. ^ Phaladeepika 6.4
+!together A good yoga and a hard yoga are both present. :: Each one speaks in the dasha of its own planets. Do not add them to zero. Give each one its years. ^ Brihat Parashara Hora Shastra 41.17; Brihat Jataka 11.19
+!mistake You name a yoga when only a part of the rule is fulfilled. :: Test every part. Malavya needs Venus in house 1, 4, 7 or 10 and not only in Pisces.
+!mistake You see Kemadruma and stop there. :: Look for the cancellations first. Many charts have one.
+!mistake You promise the result for the whole life. :: The character shows all life long. The outer result comes in the dasha of the planets.
+!point For Sunapha, Anapha and Durudhara the Sun, Rahu and Ketu are not counted.
+!point The five great yogas need an angle house and the planet's own or exalted sign.
+!point A combust planet cannot carry a yoga.
 // conditions end
 ## Practice
 %kundli s=270 chart=geeta || **Geeta** has Capricorn rising. Mars sits in Aries in house 4 with the Sun. Saturn sits in Libra in house 10 with the Moon. // Find two Mahapurusha yogas and grade them.

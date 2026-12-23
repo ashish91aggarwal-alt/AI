@@ -51,22 +51,23 @@ def cancel(e, h):
 
 cases = {c[0]: c[1:] for c in (l.split("|") for l in (H / ("cases-hi.txt" if hi else "cases.txt")).read_text().split("\n") if l)}
 spec = {l.split("|")[0]: l.split("|")[1] for l in (H / "cases.txt").read_text().split("\n") if l}
+weigh = {f"{int(l.split('|')[0]):02}": l.split("|")[1:] for l in (H / f"weigh-{L}.txt").read_text().split("\n") if l}
+WEIGH = ["Support bahut zyada hai, aur pressure kam hai.", "Pressure bahut zyada hai, aur support kam hai.", "Support aur pressure lagbhag barabar hain."] if hi else [
+    "The support is much bigger than the pressure.", "The pressure is much bigger than the support.", "Support and pressure are close to each other."]
+more = {f"{int(b.split(chr(10))[0]):02}": b.strip().split("\n")[1:] for b in ("\n" + (H / f"more-{L}.txt").read_text()).split("\n# ")[1:]}
 START, END = "// conditions start", "// conditions end"
 for f in sorted((H / "en").glob("*.txt")):
     n = f.stem
     en = rows(f)
     tr = rows(H / "hi" / f.name) if hi else en
-    out, names = [START, "===", "## " + T["head"], T["first"]], []
+    out, names, last = [START, "===", "## " + T["head"], T["first"]], [], []
     for i, (se, st) in enumerate(zip(en, tr)):
         if hi and len(se["r"]) != len(st["r"]):
             sys.exit(f"{n} section {i + 1}: {len(se['r'])} English rows and {len(st['r'])} Hinglish rows")
         if "isagree" in se["t"]:
-            out += ["### " + st["t"], f"| {T['both']}{{29}} | {T['say']}{{32}} | {T['why']} |"]
-            for e, h in zip(se["r"], st["r"]):
-                s = "" if e[3] == "MOD" else " (" + source(e[3]) + ")"
-                out.append(f"| {h[0]} | {h[1]} | {h[2].rstrip('.')}{s}. |" if s else f"| {h[0]} | {h[1]} | {h[2]} |")
+            last = [f"!together {h[0]} :: {h[1]} {h[2]} ^ {source(e[3])}" for e, h in zip(se["r"], st["r"])]
             continue
-        combo = se["t"].startswith("Special combinations")
+        combo = se["t"].startswith("Special combinations") or n == "22"      # Chapter 22: sign and aspect together
         name = f"l2-{n}-{'abcdefgh'[i]}"
         names.append(name)
         out.append(f"%list {name} | {st['t']}")
@@ -74,7 +75,7 @@ for f in sorted((H / "en").glob("*.txt")):
             code = re.match(r"\{[^{}]+\}", e[0])
             own = e[0][code.end():].strip() if code else e[0]
             c = (code[0] if code else "") + ((" " + (h[0] if hi else own)) if own else "")
-            many = not code or len(re.findall(r"&", code[0])) or code[0].count("+") > 0 and False
+            many = not code or bool(re.search(r"&|\w\+\w|<>", code[0]))
             kind = "combo" if combo and many else "if"
             out.append(f"!{kind} {c.strip()} :: {h[1]} ~n {h[2]}{cancel(e, h)} ^ {source(e[3])} ={e[4]}")
     how = spec[n]
@@ -85,7 +86,10 @@ for f in sorted((H / "en").glob("*.txt")):
     else:
         out += [T["words"], f"%reading list={','.join(names)} {how}"]
     say = cases[n][1] if not hi else cases[n][0]
-    out += [f"**{T['tell']}** {say}", END]
+    out += [f"**{T['tell']}** {say}"]
+    # combined results, common mistakes, points to remember: the kit prints the headings
+    out += [f"!together {a} :: {b} ^ Modern practice" for a, b in zip(WEIGH, weigh[n])] + last
+    out += [f"!mistake {l[2:].replace(' | ', ' :: ')}" if l[0] == "x" else f"!point {l[2:]}" for l in more[n]] + [END]
     p = H.parent / L / f.name
     s = p.read_text()
     s = re.sub(re.escape(START) + r".*?" + re.escape(END) + r"\n", "", s, flags=re.S)

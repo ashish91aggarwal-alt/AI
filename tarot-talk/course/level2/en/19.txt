@@ -101,13 +101,13 @@ Each line is one condition and its meaning. The points tell how much it matters.
 !if The planet has 7 or 8 dots. :: Honour and leadership come. ~n This is rare, so look at the houses that the planet rules. ^ Jataka Parijata 10.8 =+3
 !if The planet is in a hard house and has many dots. :: It still gives important good results. ~n The dots can win over the house. ^ Jataka Parijata 10.55 =+1
 !if The planet is exalted or in its own sign and has too few dots. :: The result is less than expected. ~n The dots can lower the dignity. ^ Jataka Parijata 10.10, 10.54 =-1
-%list l2-19-b | Special positions
-!if The Moon is in an angle, a trikona or house 11 with 4 or more dots. :: Its house moves forward. ~n With 8 dots in an angle, the person becomes a leader in learning. ^ Jataka Parijata 10.18 =+3
-!if Mars is in its own or exalted sign in house 1, 4, 9 or 10 with 8 dots. :: The person can earn a very large amount. ~n With 4 dots and a fire or Mars sign rising it still gives authority. ^ Jataka Parijata 10.19, 10.20 =+4
-!if Mercury is in an angle or a trikona with 8 dots. :: The person is among the best in their subject. ~n An exalted Mercury helps its house even with 1 to 3 dots. ^ Jataka Parijata 10.21 =+3
-!if Jupiter and the Moon are well placed, and Jupiter has 5, 6 or 7 dots. :: Success and virtue, then vehicles and money, then family joy increase. ~n The three levels follow the three numbers. ^ Jataka Parijata 10.27 =+3
-!if Venus is in an angle or a trikona with 7 or 8 dots. :: Comfort lasts for life. ~n It is cancelled when Venus is debilitated or in house 7, 8 or 12. ^ Jataka Parijata 10.28, 10.29a =+3
-!if Saturn has 5 or 6 dots and is very strong in house 1. :: The first part of life is hard. ~n This is an exception, because more dots do not help here. ^ Jataka Parijata 10.31a =~2
+%list l2-19-b | Special combinations of place and dots
+!combo The Moon is in an angle, a trikona or house 11 with 4 or more dots. :: Its house moves forward. ~n With 8 dots in an angle, the person becomes a leader in learning. ^ Jataka Parijata 10.18 =+3
+!combo Mars is in its own or exalted sign in house 1, 4, 9 or 10 with 8 dots. :: The person can earn a very large amount. ~n With 4 dots and a fire or Mars sign rising it still gives authority. ^ Jataka Parijata 10.19, 10.20 =+4
+!combo Mercury is in an angle or a trikona with 8 dots. :: The person is among the best in their subject. ~n An exalted Mercury helps its house even with 1 to 3 dots. ^ Jataka Parijata 10.21 =+3
+!combo Jupiter and the Moon are well placed, and Jupiter has 5, 6 or 7 dots. :: Success and virtue, then vehicles and money, then family joy increase. ~n The three levels follow the three numbers. ^ Jataka Parijata 10.27 =+3
+!combo Venus is in an angle or a trikona with 7 or 8 dots. :: Comfort lasts for life. ~n It is cancelled when Venus is debilitated or in house 7, 8 or 12. ^ Jataka Parijata 10.28, 10.29a =+3
+!combo Saturn has 5 or 6 dots and is very strong in house 1. :: The first part of life is hard. ~n This is an exception, because more dots do not help here. ^ Jataka Parijata 10.31a =~2
 %list l2-19-c | A transit and its dots
 !if The Sun passes a sign with 5 to 8 dots. :: Respect, a better post and property matters get support. ~n 4 dots are neutral. More dots bring more. ^ Gochar Vichar p.54 =+1
 !if Mars passes a sign with 5 to 8 dots. :: Property, machines and the help of brothers bring gains. ~n With few dots, wait with the purchase. ^ Gochar Vichar p.55 =+1
@@ -116,15 +116,22 @@ Each line is one condition and its meaning. The points tell how much it matters.
 !if Venus passes a sign with 5 to 8 dots. :: Love, marriage and shopping get support. ~n Check Venus for combustion. ^ Gochar Vichar p.56 =+1
 !if Saturn passes a sign with 5 to 8 dots. :: A responsible post, loyal staff and property come. ~n Many people fear this transit without a reason. ^ Gochar Vichar p.56; Brihat Parashara Hora Shastra 70.43-44 =+2
 !if A planet passes a sign that has no dots. :: The topic of the planet stops for this time. ~n Avoid a wedding or a purchase under it. ^ Hora Sara 17.34-35, 17.37; Jataka Parijata 10.9 =-2
-### When dots and dignity disagree
-| Both are present{29} | The answer{32} | The reason |
-| The house is good, and the dots are many. | The result is doubled. | In the reverse case the good house gives little (Hora Sara 17.8). |
-| The planet has many dots, and its dasha lord has few. | The good transit is short. | The dasha gives permission. The transit gives the date (Hora Sara 17.23; Hora Ratnam 8zk.13). |
-| A malefic has many dots. | The first half of its dasha is good. | A benefic with many dots is good from beginning to end (Hora Ratnam 8zo.8). |
 ### One case: weigh step by step
 In one chart you find the lines of this table. Add the support, add the pressure and compare the two sums.
 %reading list=l2-19-a,l2-19-b,l2-19-c rows=3,20
 **What you say:** The birth chart gives you good company and money. This month is only a pause, so buy later.
+!together The support is much bigger than the pressure. :: The planet has many supporters. Its topic and its transits go well. ^ Modern practice
+!together The pressure is much bigger than the support. :: The planet has few supporters. The person needs a plan and helpers. ^ Modern practice
+!together Support and pressure are close to each other. :: Good and hard months take turns. Choose the dates by the dots. ^ Modern practice
+!together The house is good, and the dots are many. :: The result is doubled. In the reverse case the good house gives little. ^ Hora Sara 17.8
+!together The planet has many dots, and its dasha lord has few. :: The good transit is short. The dasha gives permission. The transit gives the date. ^ Hora Sara 17.23; Hora Ratnam 8zk.13
+!together A malefic has many dots. :: The first half of its dasha is good. A benefic with many dots is good from beginning to end. ^ Hora Ratnam 8zo.8
+!mistake You read a low number as bad luck. :: A low number says that the person needs a plan and helpers.
+!mistake You read the total of the seven charts for one planet. :: For a transit of Saturn read Saturn's own chart. The total speaks about the house.
+!mistake You count brothers, children or years of life with the dots. :: Use the dots only to say where support is large or small.
+!point One planet can have 0 to 8 dots in a sign, and 4 is the middle.
+!point The totals of the planets are fixed: Sun 48, Moon 49, Mars 39, Mercury 54, Jupiter 56, Venus 52 and Saturn 39.
+!point An exalted planet with few dots gives less than expected.
 // conditions end
 ## Practice: build one row
 Take Jupiter's chart for Rohan. Which signs get a dot from the Moon?

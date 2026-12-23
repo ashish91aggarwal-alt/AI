@@ -46,10 +46,7 @@ Use one short method for all of them.
 ## If you see this, it means this
 Each line is one condition and its meaning. The points tell how much it matters. A list of special combinations and one worked weighing follow.
 %list l2-16-a | Planets on the special rising signs
-!if An exalted planet or a planet in its own sign is on the rising sign, Hora Lagna and Ghati Lagna. :: The person rises to a high position. ~n It may be three different planets. Each point needs one. ^ Brihat Parashara Hora Shastra 39.15 =+5
-!if An exalted planet looks at two or three of the points rising sign, Hora Lagna and Ghati Lagna. :: Rank and money support each other. ~n Two points are enough. ^ Brihat Parashara Hora Shastra 39.24 =+4
 !if One planet looks at the rising sign, Hora Lagna and Ghati Lagna. :: This planet decides about position and income. ~n Use its dasha for big steps. ^ Brihat Parashara Hora Shastra 39.25 =+2
-!if An exalted planet is on the rising sign in D1, D3 and D9. :: The person has a rare support for success. ~n This needs an exact birth time. ^ Brihat Parashara Hora Shastra 39.15 =+4
 !if The lord of the rising half of the sign in D2 is strong. :: Its promise about money is kept. ~n The aspect of its own lord makes the result excellent. ^ Hora Ratnam 2.668 =+2
 %list l2-16-b | Pranapada in the houses
 !if Pranapada is in house 2. :: Food, money, helpers and family are enough. ~n The text also counts house 6 as a place of plenty. ^ Brihat Parashara Hora Shastra 25.75, 25.79 =+1
@@ -60,15 +57,26 @@ Each line is one condition and its meaning. The points tell how much it matters.
 %list l2-16-c | Indu Lagna
 !if A benefic is on Indu Lagna or in the eleventh from it. :: Money is supported. ~n The dasha of this planet is the time for growth. ^ Uttara Kalamrita 4 =+2
 !if An exalted malefic is on Indu Lagna. :: Money comes as well. ~n A malefic without dignity asks for care with spending. ^ Uttara Kalamrita 4 =+1
-### When the points disagree
-| Both are present{29} | The answer{32} | The reason |
-| Hora Lagna is strong, and Ghati Lagna is weak. | The person earns well but does not want or get a title. | Money and rank are two questions. Answer them one by one (Brihat Parashara Hora Shastra 39.24). |
-| Ghati Lagna is strong, and Hora Lagna is weak. | The person has rank, and the income is only regular. | Suggest a second source of income (Brihat Parashara Hora Shastra 39.24). |
-| All special points are weak, and house 1 and its lord are strong. | The person builds a good life with their own hands. | The rising sign always has more weight than a special point (Brihat Parashara Hora Shastra 39.3-5; Phaladeepika 15.10). |
+%list l2-16-d | Special combinations
+!combo An exalted planet or a planet in its own sign is on the rising sign, Hora Lagna and Ghati Lagna. :: The person rises to a high position. ~n It may be three different planets. Each point needs one. ^ Brihat Parashara Hora Shastra 39.15 =+5
+!combo An exalted planet looks at two or three of the points rising sign, Hora Lagna and Ghati Lagna. :: Rank and money support each other. ~n Two points are enough. ^ Brihat Parashara Hora Shastra 39.24 =+4
+!combo An exalted planet is on the rising sign in D1, D3 and D9. :: The person has a rare support for success. ~n This needs an exact birth time. ^ Brihat Parashara Hora Shastra 39.15 =+4
 ### One case: weigh step by step
 In one chart you find the lines of this table. Add the support, add the pressure and compare the two sums.
-%reading list=l2-16-a,l2-16-b,l2-16-c rows=2,5,12
+%reading list=l2-16-a,l2-16-b,l2-16-c,l2-16-d rows=2,9,11
 **What you say:** Money and position support each other in your life.
+!together The support is much bigger than the pressure. :: The points for money and position agree. The person can aim high. ^ Modern practice
+!together The pressure is much bigger than the support. :: The special points give little. The person rises by the strength of house 1 and by work. ^ Modern practice
+!together Support and pressure are close to each other. :: Money and position do not grow at the same speed. Answer the two questions one by one. ^ Modern practice
+!together Hora Lagna is strong, and Ghati Lagna is weak. :: The person earns well but does not want or get a title. Money and rank are two questions. Answer them one by one. ^ Brihat Parashara Hora Shastra 39.24
+!together Ghati Lagna is strong, and Hora Lagna is weak. :: The person has rank, and the income is only regular. Suggest a second source of income. ^ Brihat Parashara Hora Shastra 39.24
+!together All special points are weak, and house 1 and its lord are strong. :: The person builds a good life with their own hands. The rising sign always has more weight than a special point. ^ Brihat Parashara Hora Shastra 39.3-5; Phaladeepika 15.10
+!mistake You use Ghati Lagna with a rounded birth time. :: It moves one degree in 48 seconds. Leave it out when the time is not exact.
+!mistake You choose the special lagna that sounds best. :: Choose it by the question: Hora Lagna and Indu Lagna for money, Ghati Lagna for position.
+!mistake You give a special point more weight than the rising sign. :: The rising sign and its lord always come first.
+!point Bhava, Hora and Ghati Lagna start at sunrise and move with different speeds.
+!point Indu Lagna needs only signs, so it is safe with an unsure time.
+!point Read Indu Lagna together with the dasha.
 ## Practice: Meera
 Her rising sign is Leo at 7.2 degrees and her Moon is at 4.4 degrees of Aquarius, in Dhanishta. Dhanishta begins at 293.33 degrees. Find Sri Lagna, Indu Lagna and Varnada Lagna. Her Hora Lagna is in Leo.
 **Answer.** The Moon is at 304.4. 304.4 − 293.3 = 11.1 degrees. 11.1 ÷ 13.33 = 0.835, and 0.835 × 360 = 300.5. Add 127.2 and take away 360. You get 67.7, which is in **Gemini**. For Indu Lagna, house 9 is Aries and Mars gives 6. The ninth sign from the Moon is Libra and Venus gives 12. The sum 18 leaves 6. The sixth sign from Aquarius is **Cancer**. For Varnada Lagna, 5 + 5 = 10, and the tenth sign from Aries is **Capricorn**.

@@ -47,10 +47,7 @@ Sabke liye ek chhota method use kijiye.
 ## Agar yeh dikhe, to iska matlab yeh hai
 Har line mein ek condition aur uska matlab hai. Points batate hain ki uska asar kitna bada hai. Uske baad special combinations ki list aur ek case ki weighing hai.
 %list l2-16-a | Special lagnas par planets
-!if Lagna, Hora Lagna aur Ghati Lagna par exalted ya apne sign wala planet hai. :: Insaan high position tak jaata hai. ~n Three alag planets ho sakte hain. Har point ko ek chahiye. ^ Brihat Parashara Hora Shastra 39.15 =+5
-!if Exalted planet Lagna, Hora Lagna aur Ghati Lagna mein se do ya teeno ko dekhta hai. :: Rank aur paisa ek doosre ko support karte hain. ~n Do points kaafi hain. ^ Brihat Parashara Hora Shastra 39.24 =+4
 !if Ek planet Lagna, Hora Lagna aur Ghati Lagna teeno ko dekhta hai. :: Position aur income yahi planet decide karta hai. ~n Bade steps ke liye uski dasha use kijiye. ^ Brihat Parashara Hora Shastra 39.25 =+2
-!if D1, D3 aur D9 mein Lagna par exalted planet hai. :: Insaan ke paas success ka rare support hai. ~n Iske liye exact birth time chahiye. ^ Brihat Parashara Hora Shastra 39.15 =+4
 !if D2 mein sign ke rise hone wale half ka lord strong hai. :: Paise ka uska promise poora hota hai. ~n Uske apne lord ki nazar result ko bahut achha banati hai. ^ Hora Ratnam 2.668 =+2
 %list l2-16-b | Houses mein Pranapada
 !if Pranapada house 2 mein hai. :: Khaana, paisa, helpers aur family kaafi hain. ~n Text house 6 ko bhi achhi jagah ginta hai. ^ Brihat Parashara Hora Shastra 25.75, 25.79 =+1
@@ -61,15 +58,26 @@ Har line mein ek condition aur uska matlab hai. Points batate hain ki uska asar 
 %list l2-16-c | Indu Lagna
 !if Indu Lagna par ya usse eleventh mein benefic hai. :: Paise ko support hai. ~n Growth ka time is planet ki dasha hai. ^ Uttara Kalamrita 4 =+2
 !if Indu Lagna par exalted malefic hai. :: Paisa tab bhi aata hai. ~n Bina dignity wala malefic kharche mein care maangta hai. ^ Uttara Kalamrita 4 =+1
-### Jab points alag baat bolein
-| Dono saath mein hain{29} | Answer{32} | Reason |
-| Hora Lagna strong hai, aur Ghati Lagna weak hai. | Insaan achha kamaata hai, lekin title nahi chahta ya nahi milta. | Paisa aur rank do questions hain. Dono ka alag answer dijiye (Brihat Parashara Hora Shastra 39.24). |
-| Ghati Lagna strong hai, aur Hora Lagna weak hai. | Insaan ke paas rank hai, aur income bas regular hai. | Income ka doosra source suggest kijiye (Brihat Parashara Hora Shastra 39.24). |
-| Sab special points weak hain, aur house 1 aur uska lord strong hain. | Insaan apne haathon se achhi life banata hai. | Lagna ka weight hamesha special point se zyada hai (Brihat Parashara Hora Shastra 39.3-5; Phaladeepika 15.10). |
+%list l2-16-d | Special combinations
+!combo Lagna, Hora Lagna aur Ghati Lagna par exalted ya apne sign wala planet hai. :: Insaan high position tak jaata hai. ~n Three alag planets ho sakte hain. Har point ko ek chahiye. ^ Brihat Parashara Hora Shastra 39.15 =+5
+!combo Exalted planet Lagna, Hora Lagna aur Ghati Lagna mein se do ya teeno ko dekhta hai. :: Rank aur paisa ek doosre ko support karte hain. ~n Do points kaafi hain. ^ Brihat Parashara Hora Shastra 39.24 =+4
+!combo D1, D3 aur D9 mein Lagna par exalted planet hai. :: Insaan ke paas success ka rare support hai. ~n Iske liye exact birth time chahiye. ^ Brihat Parashara Hora Shastra 39.15 =+4
 ### Ek case: step by step weighing
 Ek kundli mein is table ki lines milti hain. Support jodiye, pressure jodiye aur dono totals ko compare kijiye.
-%reading list=l2-16-a,l2-16-b,l2-16-c rows=2,5,12
+%reading list=l2-16-a,l2-16-b,l2-16-c,l2-16-d rows=2,9,11
 **Aap yeh kahiye:** Aapki life mein paisa aur position ek doosre ko support karte hain.
+!together Support bahut zyada hai, aur pressure kam hai. :: Paise aur position ke points agree karte hain. Insaan bada goal rakh sakta hai. ^ Modern practice
+!together Pressure bahut zyada hai, aur support kam hai. :: Special points kam dete hain. Insaan house 1 ki strength aur kaam se upar aata hai. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain. :: Paisa aur position ek speed se nahi badhte. Dono questions ke answer alag dijiye. ^ Modern practice
+!together Hora Lagna strong hai, aur Ghati Lagna weak hai. :: Insaan achha kamaata hai, lekin title nahi chahta ya nahi milta. Paisa aur rank do questions hain. Dono ka alag answer dijiye. ^ Brihat Parashara Hora Shastra 39.24
+!together Ghati Lagna strong hai, aur Hora Lagna weak hai. :: Insaan ke paas rank hai, aur income bas regular hai. Income ka doosra source suggest kijiye. ^ Brihat Parashara Hora Shastra 39.24
+!together Sab special points weak hain, aur house 1 aur uska lord strong hain. :: Insaan apne haathon se achhi life banata hai. Lagna ka weight hamesha special point se zyada hai. ^ Brihat Parashara Hora Shastra 39.3-5; Phaladeepika 15.10
+!mistake Aap round kiye hue birth time ke saath Ghati Lagna use karte hain. :: Yeh 48 seconds mein ek degree chalta hai. Time exact na ho to ise chhod dijiye.
+!mistake Aap woh special lagna chunte hain jo sabse achha lagta hai. :: Question ke hisaab se chuniye: paise ke liye Hora Lagna aur Indu Lagna, position ke liye Ghati Lagna.
+!mistake Aap special point ko Lagna se zyada weight dete hain. :: Lagna aur uska lord hamesha pehle aate hain.
+!point Bhava, Hora aur Ghati Lagna sunrise par shuru hote hain aur alag speed se chalte hain.
+!point Indu Lagna ko sirf signs chahiye, isliye unsure time ke saath bhi yeh safe hai.
+!point Indu Lagna ko dasha ke saath padhiye.
 // conditions end
 ## Practice: Meera
 Unka Lagna Leo ke 7.2 degrees par hai, aur Chandra Aquarius ke 4.4 degrees par, Dhanishta mein hai. Dhanishta 293.33 degrees se shuru hota hai. Sri Lagna, Indu Lagna aur Varnada Lagna nikaaliye. Unka Hora Lagna Leo mein hai.

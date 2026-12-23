@@ -24,6 +24,8 @@
 | Condition lists | Some conditions pointed to the line above ("has them", "from it", "in those houses") and could not be understood alone in the practice book. | They now name the house, the point or the number in full, in both languages. | Every condition is read alone once. |
 | Condition lists | Verse numbers and book names were missing or wrong in some new lines. | They were compared with the rule files of the engine and corrected. | The build stops at a line without a source or points. |
 | Condition lists (Hinglish) | Numbers, planets and signs could change in translation. | All lines were compared with English by script. No wrong value was found. | `conditions/place.py` needs the same number of lines in both languages. |
+| Quick notes, all chapters | The notes had only the top conditions. Common mistakes and points to remember were missing in the course too. | Every chapter of the course and of the notes now has five parts in one order. | The notes take all of it from the main book with `%guide`, so the two cannot differ. |
+| Chapters 5, 12, 14, 15, 16, 18, 21, 25, 27 | Conditions that need two things together stood in the normal lists. | They moved to a list "Special combinations". | Edit `conditions/more-*.txt` (mistakes, points) and `conditions/weigh-*.txt` (combined results). |
 
 ## Engine faults found
 - `engine/rare_more.py`, `tajika_balas`: exaltation strength is counted from the start of the sign and not from the exact degree. This is not changed yet. The course uses the exact degree.

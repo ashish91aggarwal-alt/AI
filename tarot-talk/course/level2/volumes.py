@@ -46,6 +46,16 @@ def quick():
     src, d = H / f"{L}-quick", H / "build" / f"{L}-quick"
     shutil.rmtree(d, ignore_errors=True)
     shutil.copytree(src, d)
+    # the main book in one piece, so that %guide finds every chapter and its page
+    m = H / "build" / f"{L}-main"
+    shutil.rmtree(m, ignore_errors=True)
+    m.mkdir(parents=True)
+    for n, x in text.items():
+        (m / f"{n:02}.txt").write_text(refs(x, 1 if n <= LAST else 2))
+    (m / "pages.json").write_text(json.dumps({c: [int(p[1]), int(p.split()[-1])] for c, p in page.items()}))
+    b = json.loads((d / "book.json").read_text())
+    b.update(mainBook=f"../{L}-main", guideSkip=[c for c in page if c > 46])
+    (d / "book.json").write_text(json.dumps(b, ensure_ascii=False))
     f = d / "00.txt"
     f.write_text(re.sub(r"\{v(\d+)\}", lambda m: page[int(m[1])], f.read_text()))
 
