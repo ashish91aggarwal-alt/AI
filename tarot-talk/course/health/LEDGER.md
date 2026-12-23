@@ -20,5 +20,6 @@
 | 38 | Four charts to do alone. | Eight complete consultations, from the birth details to the remedy. The old chapters 38 to 41 are now 39 to 42, and the rows above use the old numbers. | Asked for on 23 December 2026. |
 | 37 | Geeta got music as a remedy. | She sits in silence for five minutes. | Music was not in the fixed set. |
 | 26 | "The person lasts long." | "Endurance is good." | It could be read as a promise about length of life. |
+| 29 | Several sign changes of Saturn, Jupiter and Rahu stood one day late, for example 24 February 2028. | They stand on the right day in Indian time, for example 23 February 2028. | `health.py` looked at the sky at noon, and these changes came later in the day. |
 
 Left out on purpose: names of illnesses per planet, length of life or of an illness, time of death, sex of a child, gemstones.

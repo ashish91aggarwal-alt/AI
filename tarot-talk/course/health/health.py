@@ -39,10 +39,10 @@ for n in CASES:
         d30=dict(L=t30, p={p: [d30(x), (d30(x) - t30) % 12 + 1] for p, x in lon.items()}), d3=dict(L=t3, p={p: [d3(x), (d3(x) - t3) % 12 + 1] for p, x in lon.items()}), ads=ads,
         lon={p: round(x % 30, 1) for p, x in lon.items()})
 # Saturn, Jupiter and Rahu by sign, 2026 to 2031
-def ingress(p, a, z):
+def ingress(p, a, z):  # the sky at the end of each Indian day, so a change belongs to the day on which it happens
     res = []; t = a; s0 = None
     while t < z:
-        l = _planet_longitudes(swe.julday(t.year, t.month, t.day, 6.5), swe.SIDM_LAHIRI, False)[p][0]; s = int(l // 30)
+        l = _planet_longitudes(swe.julday(t.year, t.month, t.day, 18.49), swe.SIDM_LAHIRI, False)[p][0]; s = int(l // 30)
         if s != s0: res.append([s, t.date().isoformat()]); s0 = s
         t += timedelta(days=1)
     return res
