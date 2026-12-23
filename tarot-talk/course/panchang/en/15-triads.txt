@@ -1,0 +1,62 @@
+@ch 15 | Tithi with star, triads and Anandadi | Three parts can meet on one day. You learn the good triads, the harmful triads and the 28 Anandadi names.
+@can check a tithi with a star; find a triad; count the Anandadi name; explain Tripushkara
+>> You have checked two parts at a time. Now you look at three. The search becomes shorter, because a good triad has already passed most tests.
+## Tithi with star
+!rule Kalaprakasika 35 :: Important starts are avoided when Anuradha meets the second tithi, when the three Uttara stars meet the third, when Magha or Hasta meets the fifth, when Rohini meets the eighth, and when Chitra or Swati meets the thirteenth.
+%list tithistar | Tithi with star
+!if Anuradha meets tithi 2 :: The good star loses its support for a start. ^ Kalaprakasika 35 =-2
+!if Uttara Phalguni, Uttara Ashadha or Uttara Bhadrapada meets tithi 3 :: A foundation or a wedding is moved. ^ Kalaprakasika 35 =-2
+!if Magha or Hasta meets tithi 5 :: The fifth is good alone, but this pair is not. ^ Kalaprakasika 35 =-2
+!if Rohini meets tithi 8 :: The pair is avoided for an important start. ^ Kalaprakasika 35 =-2
+!if Chitra or Swati meets tithi 13 :: The pair is avoided for an important start. ^ Kalaprakasika 35 =-2
+!if The tithi and the star have the same deity :: Worship of this deity is especially fitting. ^ Brihat Samhita 99.3 =+2
+===
+## Triads that harm
+%list triadbad | Weekday, tithi and star
+!combo Sunday, tithi 5 and Krittika meet :: The triad is called Visha, so the day is left out. ^ Kalaprakasika 35 =-5
+!combo Monday, tithi 2 and Chitra meet :: The triad is called Visha, so the day is left out. ^ Kalaprakasika 35 =-5
+!combo Tuesday, Purnima and Rohini meet :: The triad is called Visha, so the day is left out. ^ Kalaprakasika 35 =-5
+!combo Wednesday, tithi 7 and Bharani meet :: The triad is called Visha, so the day is left out. ^ Kalaprakasika 35 =-5
+!combo Thursday, tithi 13 and Anuradha meet :: The triad is called Visha, so the day is left out. ^ Kalaprakasika 35 =-5
+!combo Friday, tithi 6 and Shravana meet :: The triad is called Visha, so the day is left out. ^ Kalaprakasika 35 =-5
+!combo Saturday, tithi 8 and Revati meet :: The triad is called Visha, so the day is left out. ^ Kalaprakasika 35 =-5
+## Triads that help
+%list triadgood | Weekday, tithi and star
+!combo Sunday meets tithi 5 or 7 and Pushya, Hasta or Mula :: The three parts agree, and the start is blessed. ^ Kalaprakasika 35 =+5
+!combo Monday meets tithi 5 or 7 and Mrigashira, Swati or Shravana :: The three parts agree, and the start is blessed. ^ Kalaprakasika 35 =+5
+!combo Tuesday meets tithi 5 or 7 and Ashwini, Rohini, Uttara Phalguni, Uttara Ashadha, Purva Bhadrapada or Uttara Bhadrapada :: The three parts agree, although Tuesday with the fifth is burnt when it stands alone. ^ Kalaprakasika 35 =+4
+!combo Wednesday meets tithi 5 or 7 and Ashwini, Purva Phalguni, Purva Ashadha or Purva Bhadrapada :: The three parts agree, and the start is blessed. ^ Kalaprakasika 35 =+4
+!combo Thursday meets tithi 13 and Punarvasu, Purva Ashadha or Revati :: The three parts agree, and the start is blessed. ^ Kalaprakasika 35 =+5
+!combo Friday meets tithi 1, 6 or 11 and Uttara Phalguni, Swati or Shatabhisha :: The three parts agree, and the start is blessed. ^ Kalaprakasika 35 =+5
+!combo Saturday meets tithi 2, 7 or 12 and Rohini, Swati or Dhanishta :: The three parts agree, and the start is blessed. ^ Kalaprakasika 35 =+5
+===
+## Tripushkara: a result that repeats
+When tithi 2, 7 or 12 meets Sunday, Tuesday or Saturday and one of six stars, the day is called [[Tripushkara|a day on which a gain or a loss is believed to repeat three times]]. The six stars are Krittika, Punarvasu, Uttara Phalguni, Vishakha, Uttara Ashadha and Purva Bhadrapada.
+%list pushkara | Days that repeat
+!combo Tripushkara runs, and a person buys savings, gold or land :: The gain is believed to come again. ^ Jyotish Sarva Sangrah, page 130 =+4
+!combo Tripushkara runs, and a person takes a loan or sells the family land :: The loss is believed to come again, so the paper is signed on another day. ^ Jyotish Sarva Sangrah, page 130 =-4
+!combo The same weekday and tithi meet Mrigashira, Chitra or Dhanishta :: The day is called Dvipushkara, and the result is believed to come twice. ^ Common tradition =~3
+!caution A loan for treatment or study does not wait for a calendar. Pay a doctor or a school on the day it is needed.
+===
+## Anandadi: one name for each day
+[[Anandadi|a set of 28 names, one for each pair of weekday and star]] gives each day one of 28 names. The counting uses 28 stars, because Abhijit is placed between Uttara Ashadha and Shravana.
+%data anandadi
+%steps Find the first star :: For Friday the count starts at Uttara Ashadha. || Count to the star of the day :: On 21 May 2027 the star is Anuradha. Uttara Ashadha is 1, Abhijit is 2, Shravana is 3, and the count goes on. Revati is 8, Ashwini is 9 and Anuradha is 25. || Read the name :: Number 25 is Rakshasa.
+%data ananames
+^ Jyotishsar, pages 166 and 167. Each name gives a result like its meaning. Names in bold letters are avoided.
+%list ananda | The Anandadi name
+!if The name is Ananda, Prajapati, Saumya, Dhwaja, Shrivatsa, Chhatra, Mitra or Manasa :: The names mean joy, order, gentleness, honour and friendship, and the day supports them. ^ Jyotishsar, pages 166 and 167 =+1
+!if The name is Siddhi, Shubha, Amrita, Matanga, Sthira or Vardhamana :: The names mean success, nectar, firmness and growth, and the day supports them. ^ Jyotishsar, pages 166 and 167 =+1
+!if The name is Dhwanksha, Padma, Musala or Chara :: The books do not agree about these four, so the name is not counted. ^ Jyotishsar, pages 166 and 167 =~1
+!if The name is Kaladanda, Dhumra, Vajra, Mudgara or Lumbaka :: The name is harsh, so the other parts must be clearly good. ^ Jyotishsar, pages 166 and 167 =-1
+!if The name is Utpata, Mrityu, Kana, Gada or Rakshasa :: The name is harsh, so the other parts must be clearly good. ^ Jyotishsar, pages 166 and 167 =-1
+===
+### A worked weighing: Friday with Anuradha
+The large table of Chapter 14 calls the pair Siddha. The Anandadi name is Rakshasa. The first one comes from a direct list, and it has 3 points. The name from the count has 1 point.
+%reading list=pairstar,ananda rows=2,21
+The support is three times the pressure. The day is used, and the rising sign is chosen with care.
+!remember A single harsh name never decides a date. Add all the parts, and tell the client the sum.
+?? Monday meets the fifth tithi and Swati. What is it? :: It is a good triad, and it carries 5 points of support.
+?? Why does the Anandadi count use 28 stars? :: Abhijit is added between Uttara Ashadha and Shravana.
+?? A client wants to take a loan on a Tripushkara day. What do you say? :: You suggest another day, because a loss is believed to repeat. A loan for treatment does not wait.
+?? The star is Rohini and the tithi is the eighth. What does the book say? :: It asks you to avoid an important start.

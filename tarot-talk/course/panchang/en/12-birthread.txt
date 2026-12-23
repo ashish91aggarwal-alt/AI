@@ -1,0 +1,50 @@
+@ch 12 | Reading a complete birth panchang | You now know the meaning of all five parts at a birth. This chapter joins them into one short reading.
+@can find the five parts of a birth; weigh them; write a reading in five sentences; keep the difficult lines kind
+>> A birth panchang is like the first page of a book. It gives the mood of the person. The chapters of the story are in the birth chart.
+## The order of reading
+%steps Weekday :: It shows how the person acts in the world. || Tithi and half of the month :: They show the emotional nature. || Nakshatra :: It shows the habits of the mind. You learned the 27 birth stars in the basic course. || Yoga :: It shows the talent and the style. || Karana :: It shows how the person works. || Join :: Write what is repeated by two or more parts. A repeated line is stronger than a single line.
+!rule Jataka Parijata 9.128 :: The season, the month, the half of the month, the weekday, the tithi, the nakshatra, the yoga and the karana of a birth are all read together.
+!rule Hora Ratnam 2.623-625 :: The result of the weekday shows in the dasha of the lord of that weekday.
+%data births
+===
+## Case 1: Kavita
+%data birth_kavita
+%kundli s=270 chart=kavita || **Mercury is the lord of Wednesday.** // The Moon in Pushya shows a caring and calm mind.
+Find each part in the lists of Chapters 5, 6, 7, 10 and 11.
+%reading list=weekbirth,groupbirth,tithibirth,yogabirth,karanabirth rows=4,13,18,42,64
+**Reading.** "You learn easily, and you speak and write in a pleasant way. You enjoy friends and you give freely. You are steady, and people trust your word. You also begin things quickly, so make a small plan before each new step. With elders, choose soft words, and your knowledge will be respected."
+The reading names the difficult lines last, and each one comes with something the person can do.
+===
+## Case 2: Om
+%data birth_om
+%kundli s=270 chart=om || **The Sun and the Moon are together,** because the birth is on the new moon. // The Sun is the lord of Sunday.
+%reading list=weekbirth,groupbirth,tithibirth,halfbirth,yogabirth,karanabirth rows=1,14,30,34,49,73
+Om was born on the new moon. The group Purna gives learning and truth, and the yoga gives the power to finish. The Moon has no light, so rest is important.
+**Reading.** "You are brave, and you know more than you say. You need time before you begin something new, so give yourself a start date and one small first step. When you have begun, you finish the task well. Old anger costs you energy, so talk about it early with one person you trust."
+!caution For a child, describe only habits that the parents can support. Do not speak about marriage, health or career from a birth panchang.
+===
+## Special combinations at birth
+%list birthcombo | Two or more parts of a birth together
+!combo The weekday, the tithi and the yoga all have good lines :: The good nature is easy to see from childhood, and the person receives help without asking. ^ Mansagari, results of the birth panchang =+5
+!combo The birth is on Thursday or Wednesday, and the tithi is in Purna or Nanda :: Learning is repeated by two parts, so study, teaching or writing becomes a strong side. ^ Mansagari, results of the birth panchang =+4
+!combo The birth is on Tuesday or Sunday, and the tithi is in Jaya :: Courage is repeated, so the person does well where a decision is needed. ^ Mansagari, results of the birth panchang =+4
+!combo The birth is on Friday, and the tithi is the twelfth or the sixth :: Restlessness is repeated, so money and time need a written plan. ^ Mansagari, results of the birth panchang =-3
+!combo The birth is on Saturday, and the tithi is in Rikta :: Hard speech and criticism are repeated, so soft words are the main practice. ^ Mansagari, results of the birth panchang =-3
+!combo The karana is Vanija, and the birth is on Wednesday or Friday :: Trade is repeated, so buying, selling and contracts suit the person. ^ Mansagari, results of the birth panchang =+4
+!combo The karana is Kaulava, and the yoga is Priti, Sukarma or Sadhya :: Friendship is repeated, so the person earns through people. ^ Mansagari, results of the birth panchang =+4
+!combo The birth is in the dark half near the new moon, and the karana is Naga or Vishti :: The start of life asks for steady company and a routine. ^ Mansagari, results of the birth panchang =-3
+!if A difficult part is alone, and three other parts are good :: The difficult part is a small habit, and the good parts lead. ^ Modern practice =+2
+!if The birth chart says the opposite of the birth panchang :: The birth chart leads, because it uses the time of birth and all planets. ^ Modern practice =~1
+===
+## Do it yourself: Dev
+%data birth_dev
+Write one line for each part before you read on.
+%blank
+Monday gives intelligence, calm and sweet speech. The dark twelfth gives love of travel and a restless mind. The Bhadra group gives respect among relatives. Priti gives activity and makes him liked. Kaulava gives friendship.
+Dev has the combination of Kaulava and Priti, so friendship is his strongest line.
+%reading list=birthcombo rows=7,9
+**Reading.** "You are calm in speech, and people like to work with you. You enjoy movement, so choose work that includes travel or meetings. Finish one task before you begin the next one."
+?? Which part is read first? :: The weekday is read first, because it shows how the person acts in the world.
+?? What makes a line strong in a birth panchang? :: A line is strong when two or more parts repeat it.
+?? In which dasha does the weekday show its result? :: It shows in the dasha of the lord of that weekday.
+?? What do you do when the chart and the panchang disagree? :: You let the birth chart lead.
