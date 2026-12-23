@@ -25,6 +25,17 @@ G.suits=s=>[`%list suit-${s}`,...lines("suits",s,l=>{const m=l.match(/^(\w) (\d+
 G.pairs=()=>[`%list pairs`,...read("pairs").map(l=>{const m=l.match(/^(\w+) (\w+) (.) (.*)$/);return `!combo ${m[1]===m[2]?X.twice(P[m[1]]):X.two(N(T.MP[m[1]]),N(T.MP[m[2]]),P[m[1]],P[m[2]])} :: ${m[4]} ^ ${X.srcs.modern} =${m[3]}4`;})];
 G.combos=a=>{const [k,ti]=a.split(" | ");return [`%list combo-${k}${ti?" | "+ti:""}`,...lines("combos",k,l=>{const m=l.match(/^(\S+) (\S+) (.) (.*)$/),c=m[2].split("+").map(x=>x.endsWith("r")?N(x.slice(0,-1))+" "+X.rev2:N(x));c.length;return `!combo ${X.together(c)} :: ${m[4]} ^ ${X.srcs.modern} =${m[3]}4`;})];};
 G.weigh=a=>L.weigh(a).lines;
+// the end of a chapter: combined results, common mistakes, points to remember. The quick notes print the same lines
+const GU={};{let n=0;for(const l of read("guide")){const m=l.match(/^(.)\s?(.*)$/);if(m[1]==="@")GU[n=+m[2]]={both:[],mist:[],rem:[]};else if(m[1]==="+")GU[n].both.push(m[2]);else if(m[1]==="x")GU[n].mist.push(m[2].split(" :: "));else if(m[1]==="*")GU[n].rem.push(m[2]);else throw Error("guide: "+l);}}
+G.guide=n=>[...GU[n].both.map(x=>`!together ${x} ^ ${X.srcs.modern}`),...GU[n].mist.map(a=>`!mistake ${a.join(" :: ")}`),...GU[n].rem.map(x=>"!point "+x)];
+// the heading of a chapter in the quick notes, with the title of the main book
+G.topic=n=>["@sec "+fs.readFileSync(`${__dirname}/${lang}/${String(n).padStart(2,"0")}.txt`,"utf8").match(/^@ch \d+ \| (.+?) \|/m)[1]];
+// one chapter in the quick notes: "%%gen quick 7" prints the whole chapter with the kit's %guide, and then every card of the chapter. Build the main book first, because pages.py reads the pages of the cards from its PDF
+G.quick=n=>{const PG=JSON.parse(fs.readFileSync(`${__dirname}/data/pages.${lang}.json`,"utf8")),ids=[],cards=[],topic=[];
+ for(const l of fs.readFileSync(`${__dirname}/${lang}/${String(n).padStart(2,"0")}.txt`,"utf8").split("\n")){let m;if(m=l.match(/^%list ((?:card|parts|house)-\w+)/))ids.push(m[1]);else if(m=l.match(/^%tcard (\w+)/))cards.push(m[1]);else if(m=l.match(/^%list (combo-\w+) \| (.*)$/))topic.push([m[1],m[2]]);}
+ // chapter 24 has its special combinations by topic, so its tables keep the names of the topics
+ if(topic.length)return [`%lesson ${X.g.ch} ${n}, ${X.g.pg} ${PG.ch[n]}`,`### ${X.g.cond}`,`%listtop list=ch${n}-three`,`### ${X.g.spec}`,...topic.flatMap(([k,t])=>[`#### ${t}`,`%listtop list=${k}`]),...G.guide(n)];
+ return [`%guide ch=${n}${ids.length?" skip="+ids.join(","):""}`,...cards.flatMap((c,k)=>{const i=L.info(c);return [...(k?[]:[`### ${X.g.cards}`]),`%qcard ${c} ${PG.card[c]}`,...(i.k==="p"?[`#### ${X.hlist(X.thel(P[i.p]))}`,`%listtop list=house-${i.p}`]:[])];})];};
 if(require.main===module){const S=`${__dirname}/src/${book}`,O=`${__dirname}/${book}`;fs.mkdirSync(O,{recursive:true});
  for(const f of fs.readdirSync(O))if(/^\d.*\.txt$/.test(f))fs.unlinkSync(O+"/"+f);
  for(const f of fs.readdirSync(S).filter(f=>/^\d.*\.txt$/.test(f)))fs.writeFileSync(O+"/"+f,fs.readFileSync(S+"/"+f,"utf8").split("\n").flatMap(l=>{const m=l.match(/^(@@ )?%%gen (\w+) ?(.*)$/);if(!m)return [/^%(tick|marks) /.test(l)&&X.fixed?Object.entries(X.fixed).reduce((a,[e,h])=>a.replace(e,h),l):l];if(!G[m[2]])throw Error(f+" "+l);return G[m[2]](m[3]).map(x=>(m[1]||"")+x);}).join("\n"));}

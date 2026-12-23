@@ -1,4 +1,5 @@
-@ch 1 | Ek page par method | Client ke liye padhte time yeh notes use kijiye. Poori explanation Astro-Tarot course ki main book mein hai.
+@sec Ek page par method
+Client ke liye padhte time yeh notes use kijiye. Har topic ka order same hai: conditions unke matlab aur points ke saath, special combinations, combined results, common mistakes aur points to remember. Har title ke neeche ki line poore lesson ka page batati hai. Combined results modern practice hain, aur har line ka source course ki lists mein likha hai.
 %steps Question :: Time ke saath ek saaf question likhiye. || Chart :: Question ka house, uska lord aur dono dasha planets dhoondhiye. || Cards :: Cards nikaaliye aur pehle main card dekhiye. || Link :: Main card ka planet chart mein dhoondhiye: house, strength aur dasha. || Weigh kijiye :: Support aur pressure jodiye, aur ek step dijiye.
 | Aap kya dekhte hain{46} | Points | Correction |
 | Main card | 3 | Paas mein same element ho to 1 judta hai. |
@@ -14,55 +15,208 @@ Ek side doosri ki double ya zyada ho, to wahi answer hai. Warna dono sides boliy
 | Number card, 2 se 10 | Uske 10 degrees ka planet. |
 | Queen, king, knight | Card ke sign ka lord. |
 | Rahu aur Ketu | Inka apna card nahi hai. Jis sign mein baithe hain, uska lord use kijiye. |
-====
-## Elements aur numbers
+@sec Contents
+%toc
+@sec Astro-Tarot kya hai
+%guide ch=1
+@sec 78 cards aur chaar elements
 %elements
 Green lines friends ko jodti hain. Red lines opponents ko jodti hain. Same suit card ko strong banata hai, achhe ke liye ya bure ke liye. Saat planet cards ka koi element nahi hai.
+%guide ch=2
+@sec Number 1 se 10 tak
 | Number{12} | Idea{36} | Number{12} | Idea |
 | 1 | Shuruaat | 6 | Success, balance |
 | 2 | Do sides | 7 | Test, unclear result |
 | 3 | Pehla result | 8 | Movement, skill |
 | 4 | Base, aaram | 9 | Badi strength |
 | 5 | Ladai, loss | 10 | Poora, zaroorat se zyada |
-%listtop list=ch2-elements n=5
-====
-@ch 2 | Saare 78 cards | Har card ka link, achhi side aur hurdle yahan hai.
-%data q1
-====
-%data q2
-====
-## Wands: fire
-%data qW
-====
-## Pentacles: earth
-%data qP
-====
-## Swords: air
-%data qS
-====
-## Cups: water
-%data qC
-@ch 3 | Wheel aur zones | Degree se card teen steps mein nikaaliye: element, movement, part.
-%wheel36 560
+%guide ch=3
+@sec 36 parts ka wheel
+%wheel36 480
+%guide ch=4
+@sec Court cards aur unke zones
 Court card ek sign ke 20 degrees se agle sign ke 20 degrees tak ka zone rakhta hai. 20 degrees se kam par planet apne hi sign ke court card ka hota hai. 20 degrees se aage woh agle sign ke court card ka hota hai.
-====
 %data courts
-@ch 4 | Topic ke hisaab se special pairs | Pair tabhi count hota hai jab dono cards neighbours hon.
-### Love
-%listtop list=combo-love n=12
-### Kaam
-%listtop list=combo-work n=12
-### Paisa
-%listtop list=combo-money n=10
-### Ghar
-%listtop list=combo-home n=8
-### Padhai, travel aur papers
-%listtop list=combo-study,combo-travel,combo-legal n=14
-@ch 5 | Planet pairs aur dasha pairs | Do planet cards yeh list use karte hain, aur mahadasha aur antardasha bhi. Akela ek naam ho to matlab hai ki wahi planet dono periods ko lead karta hai.
-%data qpairs
-@ch 6 | Teen ya chaar same cards | Inhe bas saat ya zyada cards ke spread mein giniye.
-%listtop list=ch25-numbers,ch25-court n=28
-@ch 7 | Spreads aur time | Sabse chhota spread chuniye jo question ka answer de sake.
+%guide ch=5
+@sec Cards ek doosre ko kaise badalte hain
+%guide ch=6
+@sec Saat planet cards
+%data planetcards
+%guide ch=7 skip=card-M19,house-Sun,card-M2,house-Moon,card-M16,house-Mars,card-M1,house-Mercury,card-M10,house-Jupiter,card-M3,house-Venus,card-M21,house-Saturn
+### Is chapter ke cards
+%qcard M19 44
+#### Yeh card aur Surya ka house
+%listtop list=house-Sun
+%qcard M2 47
+#### Yeh card aur Chandra ka house
+%listtop list=house-Moon
+%qcard M16 50
+#### Yeh card aur Mangal ka house
+%listtop list=house-Mars
+%qcard M1 53
+#### Yeh card aur Budh ka house
+%listtop list=house-Mercury
+%qcard M10 56
+#### Yeh card aur Guru ka house
+%listtop list=house-Jupiter
+%qcard M3 59
+#### Yeh card aur Shukra ka house
+%listtop list=house-Venus
+%qcard M21 62
+#### Yeh card aur Shani ka house
+%listtop list=house-Saturn
+@sec Aries se Virgo tak ke sign cards
+%data signcards
+%guide ch=8 skip=card-M4,parts-M4,card-M5,parts-M5,card-M6,parts-M6,card-M7,parts-M7,card-M8,parts-M8,card-M9,parts-M9
+### Is chapter ke cards
+%qcard M4 70
+%qcard M5 72
+%qcard M6 75
+%qcard M7 77
+%qcard M8 79
+%qcard M9 81
+@sec Libra se Pisces tak ke sign cards
+%guide ch=9 skip=card-M11,parts-M11,card-M13,parts-M13,card-M14,parts-M14,card-M15,parts-M15,card-M17,parts-M17,card-M18,parts-M18
+### Is chapter ke cards
+%qcard M11 86
+%qcard M13 88
+%qcard M14 90
+%qcard M15 92
+%qcard M17 94
+%qcard M18 96
+@sec Teen element cards, aur Rahu aur Ketu
+%guide ch=10 skip=card-M0,card-M12,card-M20
+### Is chapter ke cards
+%qcard M0 102
+%qcard M12 104
+%qcard M20 106
+@sec Chaar aces
+%guide ch=11 skip=card-W1,card-P1,card-S1,card-C1
+### Is chapter ke cards
+%qcard W1 111
+%qcard P1 113
+%qcard S1 114
+%qcard C1 115
+@sec Number cards 2, 3 aur 4
+%guide ch=12 skip=card-W2,card-W3,card-W4,card-C2,card-C3,card-C4,card-S2,card-S3,card-S4,card-P2,card-P3,card-P4
+### Is chapter ke cards
+%qcard W2 119
+%qcard W3 120
+%qcard W4 121
+%qcard C2 123
+%qcard C3 124
+%qcard C4 125
+%qcard S2 126
+%qcard S3 127
+%qcard S4 129
+%qcard P2 130
+%qcard P3 131
+%qcard P4 133
+@sec Number cards 5, 6 aur 7
+%guide ch=13 skip=card-P5,card-P6,card-P7,card-W5,card-W6,card-W7,card-C5,card-C6,card-C7,card-S5,card-S6,card-S7
+### Is chapter ke cards
+%qcard P5 137
+%qcard P6 138
+%qcard P7 139
+%qcard W5 141
+%qcard W6 142
+%qcard W7 143
+%qcard C5 145
+%qcard C6 146
+%qcard C7 147
+%qcard S5 148
+%qcard S6 150
+%qcard S7 151
+@sec Number cards 8, 9 aur 10
+%guide ch=14 skip=card-S8,card-S9,card-S10,card-P8,card-P9,card-P10,card-W8,card-W9,card-W10,card-C8,card-C9,card-C10
+### Is chapter ke cards
+%qcard S8 155
+%qcard S9 156
+%qcard S10 158
+%qcard P8 159
+%qcard P9 160
+%qcard P10 162
+%qcard W8 163
+%qcard W9 164
+%qcard W10 166
+%qcard C8 167
+%qcard C9 168
+%qcard C10 170
+@sec Chaar queens
+%guide ch=15 skip=card-WQ,card-CQ,card-SQ,card-PQ
+### Is chapter ke cards
+%qcard WQ 175
+%qcard CQ 177
+%qcard SQ 178
+%qcard PQ 179
+@sec Chaar kings
+%guide ch=16 skip=card-WK,card-CK,card-SK,card-PK
+### Is chapter ke cards
+%qcard WK 183
+%qcard CK 185
+%qcard SK 186
+%qcard PK 187
+@sec Chaar knights
+%guide ch=17 skip=card-WN,card-CN,card-SN,card-PN
+### Is chapter ke cards
+%qcard WN 191
+%qcard CN 192
+%qcard SN 194
+%qcard PN 195
+@sec Chaar pages
+%guide ch=18 skip=card-WP,card-CP,card-SP,card-PP
+### Is chapter ke cards
+%qcard WP 199
+%qcard CP 200
+%qcard SP 202
+%qcard PP 203
+@sec Birth cards nikaaliye
+%guide ch=19
+@sec Barah houses cards ki tarah
+%guide ch=20
+@sec Drawn card se chart ke planet tak
+%guide ch=21
+@sec Dasha ka card
+%guide ch=22
+@sec Do planet cards, do dasha lords
+%guide ch=23
+@sec Topic ke hisaab se special combinations
+%lesson Chapter 24, page 245
+### Conditions aur unke matlab
+%listtop list=ch24-three
+### Special combinations
+#### Love aur shaadi
+%listtop list=combo-love
+#### Kaam aur business
+%listtop list=combo-work
+#### Paisa
+%listtop list=combo-money
+#### Ghar, family aur property
+%listtop list=combo-home
+#### Padhai aur exams
+%listtop list=combo-study
+#### Travel aur ghar badalna
+%listtop list=combo-travel
+#### Papers aur legal matters
+%listtop list=combo-legal
+#### Jab client stress mein ho
+%listtop list=combo-care
+!together Pleasant special pair center mein hai, aur question ka house strong hai :: Main message clear hai aur use support hai. Use sabse pehle boliye. ^ Modern practice
+!together Hard special pair center mein hai, aur question ka house weak hai :: Matter ko bahar se help chahiye. Kehne se pehle ek question poochhiye. ^ Modern practice
+!together Pleasant pair aur hard pair ek hi row mein hain :: Dono sach hain. Jis pair mein main card hai, woh lead karta hai. ^ Modern practice
+!mistake Aap pair count karte hain aur uske do single cards bhi. :: Special pair apne do cards ki jagah leta hai.
+!mistake Aap hard pair ko kisi insaan ke against proof banate hain. :: Poochhiye ki client ne kya dekha hai, aur kabhi kisi par ilzaam mat lagaiye.
+!mistake Aap door door pade cards mein special pairs dhoondhte hain. :: Bas neighbours ya cross karne wale cards pair bante hain.
+!point Special pair ke 4 points hain.
+!point Question ka topic decide karta hai ki aap kaun si list kholte hain.
+!point Serious matters mein lawyer, doctor ya helpline cards se pehle aate hain.
+@sec Repeat hue numbers, suits aur majorities
+%guide ch=25
+@sec Question aur uska house
+%guide ch=26
+@sec Cards ko chart ke saath weigh kijiye
+%guide ch=27
+@sec Ek card aur teen cards
 | Spread{26} | Cards | Kab use karein |
 | Ek card | 1 | Din ke mood ya ek advice ke liye. |
 | Teen cards | 3 | Past, present aur agla step dikhata hai. Beech ka card main card hai. |
@@ -70,8 +224,16 @@ Court card ek sign ke 20 degrees se agle sign ke 20 degrees tak ka zone rakhta h
 | Decision spread | 5 | Client ke ek card ke baad do options compare karta hai. |
 | Celtic cross | 10 | Ek bade question ka answer deta hai. |
 | Barah houses | 12 | Saare houses ka overview deta hai. |
-%listtop list=ch31-time n=7
-@ch 8 | Safety aur pyaar bhare words | Yeh rules har card se zyada important hain.
+%guide ch=28
+@sec Celtic cross
+%guide ch=29
+@sec Barah houses ka spread
+%guide ch=30
+@sec Time aur decision ke spreads
+%guide ch=31
+@sec Das poori readings
+%guide ch=32
+@sec Aapke saamne baitha client
 - Shuru mein kahiye ki astrology aur tarot traditional belief hain aur inki guarantee nahi hai.
 - Death, beemari, bachche ka sex, pregnancy, court ka result ya exam ka result kabhi predict mat kijiye.
 - Black magic ko kabhi confirm mat kijiye. Stone ya costly ritual kabhi mat bechiye.
@@ -84,3 +246,6 @@ Court card ek sign ke 20 degrees se agle sign ke 20 degrees tak ka zone rakhta h
 | Free legal aid | 15100 |
 | Online money fraud | 1930 |
 | Senior citizens | 14567 |
+%guide ch=33
+@sec Ready reference
+%guide ch=34

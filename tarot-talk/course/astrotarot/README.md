@@ -6,3 +6,5 @@ Three books in two languages: course (`en`, `hi`), quick notes (`en-quick`, `hi-
 - `cards.js`: links between cards and planets, signs, degrees (Golden Dawn, Book T). `data/`: meanings of the cards. `lib.js`: tables and weighing. `art.js`: our own card pictures. `parts.js`: page parts. `drills.js`: practice sheets with calculated answers.
 - `people.json` holds the people of the course, `practice/people.json` those of the practice book. Run the kit's `charts.py` and `score.py` after a change.
 - Hinglish: `hi.js`, `data/*.hi.txt` and `src/hi*`, made line by line from English with `../kit/translate.py`. Change English first.
+- End of every chapter: `%%gen guide N` prints the combined results, common mistakes and points to remember from `data/guide.<lang>.txt`.
+- Quick notes: `%%gen topic N` and `%%gen quick N` print one chapter with the kit's `%guide` and one `%qcard` per card. Order of the build: `sh build.sh en`, `python3 pages.py en`, `sh build.sh en-quick` (the same with `hi`), because the quick notes name the pages of the course. This needs the kit of 23 Dec 2026 (PR 63) or later.
