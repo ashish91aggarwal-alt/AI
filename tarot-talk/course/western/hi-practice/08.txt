@@ -1,0 +1,49 @@
+@level 4 | Time | Aap transit sheets bharte hain, aur progressions, returns aur eclipses padhte hain. | Transit ka house nikalna; Exact dates padhna; Progressed Chandra aur solar return samjhana
+@ch 8 | Transits | Aap Chapters 29, 30 aur 33 use karte hain.
+%sheets
+%sheet medium | 29 | 20 | Houses mein transits: Pooja
+%drill transithouse chart=pooja n=8 seed=101
+%sheet medium | 29 | 20 | Houses mein transits: Harish
+%drill transithouse chart=harish n=8 seed=102
+%sheet medium | 29 | 20 | Houses mein transits: Yash
+%drill transithouse chart=yash n=8 seed=103
+%sheet hard | 30 | 25 | Birth planets par transits: Bhavesh
+%drill transitasp chart=bhavesh n=8 seed=104
+%sheet hard | 30 | 25 | Birth planets par transits: Kavya
+%drill transitasp chart=kavya n=8 seed=105
+%sheet hard | 30 | 25 | Birth planets par transits: Suresh
+%drill transitasp chart=suresh n=8 seed=106
+%sheet hard | 30 | 30 | 2027 aur 2028 ki transit sheet: Aarti
+%drill dates chart=aarti
+%sheet hard | 30 | 30 | 2027 aur 2028 ki transit sheet: Deepak
+%drill dates chart=deepak
+%sheet hard | 30 | 30 | 2027 aur 2028 ki transit sheet: Manju
+%drill dates chart=manju
+%sheet hard | 30 | 30 | 2027 aur 2028 ki transit sheet: Zoya
+%drill dates chart=zoya
+%sheet easy | 29, 30 | 20 | Transit kitna important hai?
+%drill condmean list=transit-house,transit-planets n=9 seed=107
+%sheet medium | 30 | 20 | Transits ke matlab
+%drill table ch=30 n=11 seed=108
+%sheet medium | 33 | 25 | Chart mein eclipses: Naveen
+%drill eclipse chart=naveen n=7
+%sheet medium | 33 | 25 | Chart mein eclipses: Esha
+%drill eclipse chart=esha n=7
+%sheet easy | 33 | 20 | Eclipses aur fast planets: matlab
+%drill condmean list=fast-transits n=8 seed=109
+%sheet easy | 30 | 10 | Age ke cycles
+Likhiye ki har client ka kaun sa cycle hai.
+| No.{7} | Client kehta hai{50} | Cycle |
+| 1 | Meri age 29 hai, aur mujhe decide karna hai ki main kya banna chahta hoon. | |
+| 2 | Meri age 41 hai, aur mera purana sapna khaali lagta hai. | |
+| 3 | Meri age 50 hai, aur main us dard mein logon ki help karna chahta hoon jise main jaanta hoon. | |
+| 4 | Meri age 58 hai, aur main apni zindagi ko order mein rakhna chahta hoon. | |
+| 5 | Meri age 36 hai, aur growth ka naya time shuru ho raha hai. | |
+| 6 | Meri age 21 hai, aur main parents ke ghar se alag rehna chahta hoon. | |
+@@ | No.{7} | Cycle{34} | Reason |
+@@ | 1 | Pehla Saturn return | Yeh 28 aur 30 ke beech aata hai aur zindagi ka form maangta hai. |
+@@ | 2 | Neptune square Neptune | Yeh lagbhag 41 par aata hai, aur purane sapne kam hote hain. |
+@@ | 3 | Chiron return | Yeh lagbhag 50 par aata hai aur purane dard ko help mein badalta hai. |
+@@ | 4 | Doosra Saturn return | Yeh 57 aur 60 ke beech aata hai. |
+@@ | 5 | Guru ka return | Guru lagbhag har barah saal mein lautta hai. |
+@@ | 6 | Uranus square Uranus | Yeh lagbhag 21 par aata hai aur freedom maangta hai. |

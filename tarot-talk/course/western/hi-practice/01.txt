@@ -1,0 +1,25 @@
+@level 1 | Chart aur planets | Aap round chart ki practice tab tak karte hain jab tak woh aasan na lage. | Jagah ko ek zodiac se doosre mein badalna; Kisi bhi degree ka house nikalna; Batana ki sign aur house mein planet ka kya matlab hai
+@ch 1 | Round chart | Aap zodiac, cusps aur wheel ki practice karte hain.
+%sheets
+%sheet easy | 1, 2 | 15 | Do zodiacs
+%drill tozod n=10 seed=11
+%sheet medium | 1, 2 | 15 | Do zodiacs, doosra round
+%drill tozod n=12 seed=12
+%sheet easy | 3 | 15 | Wheel padhiye: Aarti
+%drill wheelread chart=aarti
+%sheet easy | 3 | 15 | Wheel padhiye: Zoya
+%drill wheelread chart=zoya
+%sheet medium | 3 | 15 | Yeh degree kis house mein hai?
+%drill houseplace chart=bhavesh n=10 seed=13
+%sheet medium | 3 | 15 | Kaun sa house, doosra round
+%drill houseplace chart=umesh n=10 seed=14
+%sheet medium | 3, 15 | 25 | Planets banaiye: Charu
+%drill drawin chart=charu
+%sheet medium | 3, 15 | 25 | Planets banaiye: Suresh
+%drill drawin chart=suresh
+%sheet easy | 4 | 12 | Elements aur modes: Pooja
+%drill elements chart=pooja
+%sheet easy | 4 | 12 | Elements aur modes: Vani
+%drill elements chart=vani
+%sheet easy | 3, 4, 5 | 20 | Houses aur borders
+%drill condmean list=house-borders n=5 seed=2

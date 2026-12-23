@@ -1,0 +1,91 @@
+@ch 3 | Round chart banaiye | App ek second mein chart bana deti hai, phir bhi aapko pata hona chahiye ki usne kya kiya.
+@can app ko Western chart ke liye set kar payenge; round chart ko sahi order mein padh payenge; planets ko alag size ke houses mein haath se rakh payenge
+
+>> Round chart pehli nazar mein bahut bhara hua lagta hai. Use chaar rings mein padhiye, to woh simple ho jaata hai.
+
+## Western chart ke symbols
+Western apps naam ki jagah chhote symbols print karti hain. Pehle yeh teen sets seekhiye.
+
+%glyphs
+
+%signglyphs
+
+%aspglyphs
+
+Aakhri chaar bodies extra points hain, aur Chapter 13 unhe samjhata hai. Yeh hain [[Chiron|Shani aur Uranus ke beech ki ek chhoti body, jise dard aur help ka point maana jaata hai]], [[Lilith|Chandra ke raste ka woh point jo Earth se sabse door hai]], [[North Node|woh point jahan Chandra ka rasta north jaate hue Surya ke raste ko cross karta hai, jise basic course mein Rahu kehte hain]] aur [[Part of Fortune|Surya, Chandra aur rising degree se calculate kiya gaya point]].
+
+===
+## Chaar rings
+%west chart=rohan s=440
+
+%steps Bahar ki ring :: Isme barah signs hain. Yeh ghadi ki ulti direction mein chalte hain. || Doosri ring :: Isme planets apni degrees ke saath hain. Ek chhoti line har planet ko uski exact jagah se jodti hai. Degree ke baad r ka matlab retrograde hai. || Teesri ring :: Isme barah houses ke numbers hain. || Centre :: Centre ki lines un planets ko jodti hain jo aspect banate hain.
+
+===
+## Chaar angles
+[[Ascendant|zodiac ki woh exact degree jo birth ke time east mein ugti hai]] basic course ka Lagna hai, apni exact degree ke saath. [[Midheaven|birth ke time Surya ke roz ke raste ke sabse oonche point par zodiac ki degree]] nayi cheez hai. [[Descendant|Ascendant ke saamne ki degree, jo west mein doobti hai]] hamesha Ascendant ke saamne wale sign mein hota hai. IC Midheaven ke saamne ki degree hai. Yeh letters Latin words imum coeli se aate hain, jinka matlab aasmaan ka sabse neeche ka hissa hai. In chaar points ko saath mein [[angles|chart ke chaar sabse strong points: Ascendant, Midheaven, Descendant aur IC]] kehte hain.
+
+| Angle | Short name | Yeh kya hai | Yeh kya batata hai |
+| Ascendant | AC | Yeh east mein ugti hui degree hai. | Yeh body, tareeka aur first impression batata hai. |
+| Midheaven | MC | Yeh Surya ke raste ke sabse oonche point ki degree hai. | Yeh kaam, naam aur direction batata hai. |
+| Descendant | DC | Yeh west mein doobti hui degree hai. | Yeh partner aur close dealings batata hai. |
+| IC | IC | Yeh Midheaven ke saamne ki degree hai. | Yeh ghar, roots aur private life batata hai. |
+
+!caution Midheaven ko aksar south ka point kaha jaata hai. Yeh tropics ke north ki birth place ke liye sahi hai. Chennai ya Mumbai mein garmi ke time Surya ke raste ka sabse ooncha point sir ke north mein bhi ho sakta hai, isliye "sabse ooncha point" kahiye.
+
+## Exact borders wale houses
+House ki starting degree ko uska [[cusp|woh degree jahan se ek house shuru hota hai]] kehte hain. Basic course mein har house ek poora sign tha. Zyada Western apps [[Placidus|sabse common Western house system, jisme houses ka size alag hota hai]] system use karti hain, jisme house 1 Ascendant se aur house 10 Midheaven se shuru hota hai. Baaki cusps us time se calculate hote hain jo ek degree ko ek angle se doosre angle tak jaane mein lagta hai.
+
+%data cu_rohan
+
+===
+## Planets ko haath se rakhiye
+Aapko do lists chahiye, planets ki degrees aur cusps. Rohan ke cusps upar ki table mein print hain.
+
+%steps Cusps ko order mein likhiye :: House 6 11° 02′ Sagittarius se shuru hota hai. House 7 12° 45′ Capricorn se shuru hota hai. || Ek planet lijiye :: Budh 2° 50′ Capricorn par hai. || Dekhiye ki woh kin do cusps ke beech hai :: 2° 50′ Capricorn 11° 02′ Sagittarius ke baad aur 12° 45′ Capricorn se pehle aata hai. || House likhiye :: Budh house 6 mein hai, halanki house 7 bhi usi sign mein shuru hota hai. || Har planet ke liye yahi kijiye :: Guru 19° 29′ Capricorn par hai, jo 12° 45′ Capricorn ke baad aata hai, isliye woh house 7 mein hai.
+
+%wgrid 2 chart=rohan blank=1 s=310 :: **Step 1.** Khaali wheel mein signs aur barah cusps dikhte hain. || chart=rohan only=Mercury nolines=1 s=310 mark=6 :: **Step 2.** Budh house 7 ki line se pehle aata hai, isliye house 6 mein colour hai. || chart=rohan only=Mercury,Jupiter nolines=1 s=310 mark=7 :: **Step 3.** Guru line ke baad aata hai, isliye woh house 7 mein hai. || chart=rohan nolines=1 s=310 :: **Step 4.** Saare das planets apni jagah par hain.
+
+===
+## Jab kisi sign mein cusp na ho
+Alag size ke houses se do baatein hoti hain jo aapne basic course mein nahi dekhi.
+
+- [[intercepted sign|woh sign jo poora ek hi house ke andar ho, isliye usme koi house shuru nahi hota]] ka apna koi cusp nahi hota.
+- Jab aisa hota hai, to kisi doosre sign mein do cusps hote hain.
+
+%west chart=anita s=360 mark=2,8 || **Anita ka house 2 dekhiye.** Yeh 29° 51′ Scorpio se shuru hota hai aur 0° 28′ Capricorn par khatam hota hai. // Poora Sagittarius sign is house ke andar hai. // Saamne wale house 8 mein poora Gemini sign hai. // Scorpio mein do cusps hain, house 1 aur house 2 ke.
+
+%list house-borders
+!if Kisi sign mein koi cusp nahi hai :: Uske subjects doosre house ke andar kaam karte hain, aur woh dheere saamne aate hain. ~! Usme baithe planets ko usi house ke liye padhiye jahan woh hain. ^ Modern practice =-1
+!if Ek sign mein do cusps hain :: Ek lord do houses sambhalta hai, isliye yeh do subjects aapas mein jude hain. ~! Lord ko ek baar padhiye aur dono houses par lagaiye. ^ Modern practice =~1
+!if Ek house bahut bada hai :: Usme aksar kai planets hote hain, aur uske subjects zindagi ka zyada hissa lete hain. ~! Har planet ko padhiye, aur paas baithe pairs ko saath mein padhiye. ^ Modern practice =~1
+!if Planet kisi cusp se 5° pehle tak hai :: Woh agle house mein bhi kaam karna shuru karta hai. ~! Dono houses bataiye, aur pehle woh bataiye jahan planet baitha hai. ^ Vivian Robson, A Student's Text-Book of Astrology =~2
+!combo Ek house bahut bada hai, aur usme teen ya zyada planets hain :: Zindagi ka yeh hissa baaki sab se zyada time maangta hai. ^ Modern practice =~4
+
+!rule Vivian Robson, A Student's Text-Book of Astrology :: Jo planet agle cusp ke bilkul paas ho, use us house ke liye bhi padha jaata hai, kyunki uska effect wahan mehsoos hota hai. ~! Distance ke baare mein astrologers ki raay alag hai. Yahan Robson ki tarah 5° liya gaya hai, aur table mein planet ko kabhi doosre house mein nahi rakha gaya.
+
+===
+## App ki settings
+App aapse [[orb|exact aspect se kitni degrees ka fark tab bhi maana jaata hai]] poochegi. Chapter 15 ise examples ke saath samjhata hai.
+
+| Setting | Yeh chuniye |
+| Zodiac | Tropical |
+| House system | Placidus |
+| Planets | Surya se Pluto tak, saath mein Chiron, mean North Node aur mean Lilith |
+| Aspects | Conjunction, sextile, square, trine aur opposition |
+| Orbs | Sab aspects 8° ke hain, aur sextile 6° ka hai. |
+| Time zone | India ki births ke liye Indian Standard Time use hota hai. Yeh world time se 5 ghante 30 minutes aage hai. |
+
+
+## Doosre house systems
+| System | Yeh kaise kaam karta hai | Yeh aapko kahan milega |
+| Whole sign | Har sign ek house hai, jaise basic course mein. | Sabse purane Greek texts ko maanne wale kai astrologers ise use karte hain. |
+| Equal house | Har house 30° ka hota hai aur Ascendant ki degree se shuru hota hai. | Kuch British schools ise use karte hain. |
+| Koch | Yeh angles ke beech ke time ko baantne ka ek aur tareeka hai. | German bolne wale countries mein yeh common hai. |
+
+Rohan ka Uranus Placidus system mein house 7 mein hai aur whole sign system mein house 8 mein. Jab do systems alag answer dein, to planet ko pehle Placidus house mein padhiye. Phir client se doosre house ke baare mein ek question poochiye aur suniye. Story ke hisaab se system mat badaliye.
+
+!caution Bahut north mein, jaise northern Norway mein, Placidus houses ka size bahut alag ho jaata hai aur system fail ho sakta hai. Aisi birth ke liye whole signs use kijiye.
+
+?? House 4 1° 42′ Libra se shuru hota hai aur house 5 6° 13′ Scorpio se. 4° Scorpio par baitha planet kis house mein hai? :: Woh house 4 mein hai, kyunki house 5 6° 13′ Scorpio se hi shuru hota hai.
+?? Ascendant 20° Leo par hai. Descendant kahan hai? :: Woh 20° Aquarius par hai, yani saamne wale sign ki wahi degree.
+?? Anita ke house 8 ke andar kaun sa poora sign hai? :: Uske andar poora Gemini hai.
