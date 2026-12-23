@@ -38,12 +38,12 @@ Matching mein Nadi 2 logon ka rhythm dekhti hai. Iska blood group ya illness se 
 ===
 ### Special combinations: birth star aur Lagna degree ek hi group mein
 %list kind-combos
-!combo {Moon@Rohini,Uttara Phalguni,Uttara Ashadha,Uttara Bhadrapada & Lagna@Rohini,Uttara Phalguni,Uttara Ashadha,Uttara Bhadrapada} :: Mind aur body dono ko lasting kaam chahiye, isliye lambe projects successful hote hain. ^ Modern practice =+4
-!combo {Moon@Punarvasu,Swati,Shravana,Dhanishta,Shatabhisha & Lagna@Punarvasu,Swati,Shravana,Dhanishta,Shatabhisha} :: Insaan movement, travel aur nayi learning mein sabse khush rehta hai. ^ Modern practice =+4
-!combo {Moon@Bharani,Magha,Purva Phalguni,Purva Ashadha,Purva Bhadrapada & Lagna@Bharani,Magha,Purva Phalguni,Purva Ashadha,Purva Bhadrapada} :: Will bahut strong hai, aur hard physical ya social kaam use useful rakhta hai. ^ Modern practice =~4
-!combo {Moon@Ashwini,Pushya,Hasta & Lagna@Ashwini,Pushya,Hasta} :: Tez haath aur helpful mind saath kaam karte hain. ^ Modern practice =+4
-!combo {Moon@Mrigashira,Chitra,Anuradha,Revati & Lagna@Mrigashira,Chitra,Anuradha,Revati} :: Charm aur dosti poori life mein doors kholte hain. ^ Modern practice =+4
-!combo {Moon@Ardra,Ashlesha,Jyeshtha,Mula & Lagna@Ardra,Ashlesha,Jyeshtha,Mula} :: Insaan har weakness dekh leta hai, isliye gentle bolna jaldi seekhna chahiye. ^ Modern practice =-4
+!combo {Moon@Rohini,Uttara Phalguni,Uttara Ashadha,Uttara Bhadrapada & Lagna@Rohini,Uttara Phalguni,Uttara Ashadha,Uttara Bhadrapada} Birth star aur Lagna ke degree ka star dono Fixed hain :: Mind aur body dono ko lasting kaam chahiye, isliye lambe projects successful hote hain. ^ Modern practice =+4
+!combo {Moon@Punarvasu,Swati,Shravana,Dhanishta,Shatabhisha & Lagna@Punarvasu,Swati,Shravana,Dhanishta,Shatabhisha} Birth star aur Lagna ke degree ka star dono Movable hain :: Insaan movement, travel aur nayi learning mein sabse khush rehta hai. ^ Modern practice =+4
+!combo {Moon@Bharani,Magha,Purva Phalguni,Purva Ashadha,Purva Bhadrapada & Lagna@Bharani,Magha,Purva Phalguni,Purva Ashadha,Purva Bhadrapada} Birth star aur Lagna ke degree ka star dono Fierce hain :: Will bahut strong hai, aur hard physical ya social kaam use useful rakhta hai. ^ Modern practice =~4
+!combo {Moon@Ashwini,Pushya,Hasta & Lagna@Ashwini,Pushya,Hasta} Birth star aur Lagna ke degree ka star dono Light hain :: Tez haath aur helpful mind saath kaam karte hain. ^ Modern practice =+4
+!combo {Moon@Mrigashira,Chitra,Anuradha,Revati & Lagna@Mrigashira,Chitra,Anuradha,Revati} Birth star aur Lagna ke degree ka star dono Gentle hain :: Charm aur dosti poori life mein doors kholte hain. ^ Modern practice =+4
+!combo {Moon@Ardra,Ashlesha,Jyeshtha,Mula & Lagna@Ardra,Ashlesha,Jyeshtha,Mula} Birth star aur Lagna ke degree ka star dono Sharp hain :: Insaan har weakness dekh leta hai, isliye gentle bolna jaldi seekhna chahiye. ^ Modern practice =-4
 ## Conditions: nature aur animal
 %list gana-yoni
 !if {Moon@Ashwini,Mrigashira,Punarvasu,Pushya,Hasta,Swati,Anuradha,Shravana,Revati} Birth star ka gana Deva hai :: Insaan ko peace pasand hai, woh jaldi maaf karta hai aur use na kehna seekhna chahiye. ^ Kalaprakasika 13 =+1
@@ -68,13 +68,24 @@ Matching mein Nadi 2 logon ka rhythm dekhti hai. Iska blood group ya illness se 
 %kundli s=240 chart=ekansh || Ekansh ka Chandra Mrigashira ke pada 4 mein hai. // Type Gentle hai, gana Deva hai aur animal serpent hai.
 %reading chart=ekansh list=kind,kind-combos,gana-yoni
 !example **Client ke liye words:** "Aap aasani se dosti karte hain aur peace rakhte hain. Aap private baatein dheere share karte hain, aur yeh theek hai. Jab time chahiye ho, to logon ko bata dijiye."
-## Quick guide: Chapter 5
+## 5 groups short mein
 | Group | Kitne parts | Yeh yaad rakhiye |
 | Type | 7 | Isse sahi kaam pata chalta hai. |
 | Face | 3 | Isse kaam ki direction pata chalti hai. |
 | Gana | 3 | Isse nature pata chalti hai. |
 | Yoni | 14 | Isse instinct ek animal ki tarah dikhta hai. |
 | Nadi | 3 | Yeh sirf matching mein use hoti hai. |
+!together Chandra aur Lagna ka degree dono Light stars mein hain, aur gana Deva hai :: Support bahut bada hai. Quick aur helpful kaam insaan ko har field mein suit karta hai. ^ Modern practice
+!together Chandra aur Lagna ka degree dono Sharp stars mein hain :: Pressure bada hai. Galtiyan jaldi dikhti hain, isliye research ya repair ka kaam aur ghar par gentle tone chahiye. ^ Modern practice
+!together Star Fierce hai, aur gana Manushya hai :: Dono paas paas hain. Will strong hai aur soch practical hai, isliye saaf plan ke saath mushkil kaam achha chalta hai. ^ Modern practice
+!together Star Gentle hai, aur gana Rakshasa hai :: Star ka type soft manners dikhata hai, aur gana andar ki strong will. Chitra example hai, kyunki woh bahar se friendly aur andar se firm hai. ^ Modern practice
+!mistake "Rakshasa gana ka matlab bura insaan hai." :: Yeh word strong will aur freedom ka pyaar dikhata hai. Yeh temperament hai aur character ke baare mein kuch nahi batata.
+!mistake Koi nadi se health batata hai. :: Nadi sirf matching mein use hoti hai. Health ke questions doctor ke paas jaate hain.
+!mistake Koi group ko star se zyada weight deta hai. :: Group pehla impression deta hai. Star ki story, lord aur planets asli answer dete hain.
+!point Star ka type suitable kaam aur suitable days dikhata hai.
+!point Gana temperament dikhata hai, aur yoni instinct.
+!point Nadi sirf matching ke liye hai.
+!point Gana ya yoni line ka 1 point hota hai.
 ?? Kaun se 4 stars Fixed hain? :: Rohini, Uttara Phalguni, Uttara Ashadha aur Uttara Bhadrapada.
 ?? Language class ke pehle din ke liye kaun sa type sahi hai? :: Light ya Movable star sahi hai, kyunki dono learning ko support karte hain.
 ?? Kya Nadi illness batati hai? :: Nahi. Yeh stars ke 3 groups mein se ek hai, jo matching mein compare hota hai.

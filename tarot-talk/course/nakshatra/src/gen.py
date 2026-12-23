@@ -115,7 +115,7 @@ def chapter(i,hi):
         w("===");w(T(hi,f"## When another planet looks at a planet in {N}",f"## Jab doosra planet {N} ke planet ko dekhe"))
         w(f"%list {slug}-aspects")
         for k in asp:
-            a,b=(AB[x] for x in k.split("<"));en=person(d[k][0]);line("combo",f"{{{a}@{N} & {b}>{a}}}"+T(hi,f" {'The '+b if b in('Sun','Moon') else b} looks at {the(a)}",f" {P[b]} {P[a]} ko dekhta hai"),d[k][1] if hi else en,JK(i),tone(i,k,en),2)
+            a,b=(AB[x] for x in k.split("<"));en=person(d[k][0]);line("combo",f"{{{a}@{N} & {b}>{a}}}"+T(hi,f" {'The '+b if b in('Sun','Moon') else b} looks at {the(a)} in {N}",f" {P[b]} {N} ke {P[a]} ko dekhta hai"),d[k][1] if hi else en,JK(i),tone(i,k,en),2)
     elif "R" in d:
         r=[int(x)-1 for x in d["R"].split(",")];a=T(hi," and "," aur ").join(f"{NAK[x]} {{p{FIRST+x}}}" for x in r)
         w("!tip "+T(hi,f"Jyotish Kaumudi gives planets in {N} nearly the same aspect results as in {a}. Use the aspect lines there, and change them by the nature of {N}.",f"Jyotish Kaumudi mein {N} ke planets par nazar ke result lagbhag wahi hain jo {a} mein hain. Wahan ki nazar wali lines use kijiye, aur unhe {N} ki nature se badaliye."))
@@ -137,8 +137,46 @@ def chapter(i,hi):
                 f"%kundli s=215 chart={pn[0]} || {nm} ek made-up insaan hai, jiska Chandra {N} ke pada {pn[1]} mein hai. Birth star {N} hai, aur star lord {P[L]} hai. // Table mein is chapter ki har woh line hai jo is chart mein sach hai. Har line ke points likhe hain, aur {{p7}} ke 5 steps se answer milta hai."))
         w(f"%reading chart={pn[0]} list={slug},{slug}-combos,{slug}-padas"+(f",{slug}-aspects" if asp else ""))
     w("!example "+T(hi,f"**Words for the client:** \"{g('Y')}\"",f"**Client se yeh kahiye:** \"{g('Y')}\""))
+    for x in star_end(i,hi,d,slug): w(x)
     t="\n".join(o)+"\n"
     return re.sub(r"[^\n]+",lambda m:m[0] if m[0].startswith(("%kundli","%reading","%list","@level")) else clean_line(m[0]),t) if hi else t
+MIS={}
+for l in open(H+"/star_mistakes.txt",encoding="utf8"):
+    if l[0].isdigit(): n,r=l.rstrip("\n").split(" ",1);MIS.setdefault(int(n),[]).append(r.split(" || "))
+def star_end(i,hi,d,slug):
+    """Combined results, common mistakes and points to remember of one star, made from the lines of the star, so they always agree with the lists above them."""
+    N=NAK[i];L=LORD[i%9];P=HI[L] if hi else the(L);g=lambda k:d[k][hi];o=[];mp=" ^ Modern practice"
+    its=lambda k,n:" ".join((person(x) if not hi else x.strip()) for x in g(k).split(";")[:n])
+    tog=lambda e,h:o.append("!together "+(h if hi else e)+mp)
+    tog(f"The star lord, {P}, is strong, and a benefic is with the Moon or looks at it :: Support is much bigger, so the gifts are easy to see. {its('G',2)} {g('cSt')}",
+        f"Star lord {P} strong hai, aur ek benefic Chandra ke saath hai ya use dekhta hai :: Support bahut bada hai, isliye gifts aasani se dikhte hain. {its('G',2)} {g('cSt')}")
+    tog(f"The star lord, {P}, is weak, and a malefic is with the Moon or looks at it :: Pressure is much bigger, so the care side comes first. {its('C',2)} Begin with a small service. {g('A')}",
+        f"Star lord {P} weak hai, aur ek malefic Chandra ke saath hai ya use dekhta hai :: Pressure bahut bada hai, isliye care side pehle aati hai. {its('C',2)} Ek chhoti service se shuru kijiye. {g('A')}")
+    tog(f"The star lord, {P}, is strong, but a malefic is with the Moon or looks at it :: Both are equal and both are true. {g('cSt')} The hard side appears under pressure. {g('cMa')}",
+        f"Star lord {P} strong hai, par ek malefic Chandra ke saath hai ya use dekhta hai :: Dono barabar hain aur dono sach hain. {g('cSt')} Pressure mein mushkil side dikhti hai. {g('cMa')}")
+    tog(f"The star lord, {P}, is weak, but a benefic is with the Moon or looks at it :: Both are equal and both are true. {g('cWk')} Help is present at the same time. {g('cBe')}",
+        f"Star lord {P} weak hai, par ek benefic Chandra ke saath hai ya use dekhta hai :: Dono barabar hain aur dono sach hain. {g('cWk')} Saath mein help bhi present hai. {g('cBe')}")
+    neg=[(q,d[f"Mo{q}"]) for q in range(1,5) if f"Mo{q}" in d and tone(i,f"Mo{q}",person(d[f"Mo{q}"][0]))=="-"]
+    if neg:
+        q,x=neg[0];m=x[1] if hi else person(x[0])
+        tog(f"The Moon is in pada {q}, and the star lord, {P}, is strong :: The pada line has 1 point and the strong lord has 3, so the support stays bigger. {g('cSt')} The pada adds one task. {m}",
+            f"Chandra pada {q} mein hai, aur star lord {P} strong hai :: Pada line ka 1 point hai aur strong lord ke 3, isliye support bada rehta hai. {g('cSt')} Pada ek task jodta hai. {m}")
+    tog(f"The lord of house 10 is in {N}, but the birth star is {N} too and its lord is weak :: The field suits the person, and the start is slow. {g('c10')} {g('cWk')}",
+        f"House 10 ka lord {N} mein hai, par birth star bhi {N} hai aur uska lord weak hai :: Field suit karti hai, aur shuruaat slow hai. {g('c10')} {g('cWk')}")
+    tog(f"The dasha of {P} runs, and {P} is weak in the chart :: The theme of the star becomes active, and its results need more time. {g('cDa')} Plan small steps and give no big promise.",
+        f"{P} ki dasha chal rahi hai, aur chart mein {P} weak hai :: Star ki theme active hoti hai, aur results ko zyada time chahiye. {g('cDa')} Chhote steps plan kijiye aur bada promise mat kijiye.")
+    for m in MIS[i+1]: o.append("!mistake "+m[hi])
+    st=i*800;s0=st//1800;s1=(st+799)//1800;nav=[(i*4+q)%12 for q in range(4)];vg=[q+1 for q in range(4) if nav[q]==(st+q*200)//1800]
+    pt=lambda e,h:o.append("!point "+(h if hi else e));sg=SIGN[s0]
+    where=(f"{N} lies in {sg}" if s0==s1 else f"{N} begins in {sg} and ends in {SIGN[s1]}") if not hi else (f"{N} {sg} mein hai" if s0==s1 else f"{N} {sg} mein shuru hota hai aur {SIGN[s1]} mein khatam")
+    pt(f"{where}. Its lord is {P}, so a person who is born here begins life in the dasha of {P}.",f"{where}{'.' if s0==s1 else ' hota hai.'} Iska lord {P} hai, isliye yahan born insaan ki life {P} ki dasha se shuru hoti hai.")
+    pt(g("T"),g("T"))
+    nl=[SIGN[x] for x in nav]
+    pt(f"The four padas fall in the Navamsha signs {', '.join(nl[:3])} and {nl[3]}."+(f" Pada {vg[0]} is vargottama and firm." if vg else " None of them is vargottama."),
+       f"4 padas Navamsha ke signs {', '.join(nl[:3])} aur {nl[3]} mein aate hain."+(f" Pada {vg[0]} vargottama hai aur firm hai." if vg else " Inme se koi vargottama nahi hai."))
+    pt(f"The strength of {P} decides how easily the gifts of {N} come out.",f"{P} ki strength decide karti hai ki {N} ke gifts kitni aasani se bahar aate hain.")
+    pt(f"Good words for the client are these: \"{g('Y')}\"",f"Client ke liye achhe words yeh hain: \"{g('Y')}\"")
+    return o
 def clean_line(l):  # the codes in braces and the sources stay as they are
     return "".join(x if x.startswith("{") else clean_hi(x) for x in re.split(r"(\{[^}]*\})",l))
 LEVEL={0:("@level 2 | Nakshatras 1 to 9 | From the quick start of Ashwini to the deep water of Ashlesha. | tell the story, symbol and nature of each of these nine nakshatras; read all nine planets in their padas; weigh a chart whose Moon is in one of them; suggest safe prayer and service",

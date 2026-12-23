@@ -13,6 +13,16 @@
 | Quick notes | Three cards on a page needed letters that were too small | Two cards on a page |
 | Hinglish | Words outside the shared list, and "bail gaadi" for the ox cart | Everyday words of the list |
 
+## Second edition, 23 December 2026: the quick notes hold every topic
+| Where | What was wrong | Fix |
+|---|---|---|
+| Quick notes | Only cards and working tables, so most conditions of the course were missing | Every topic with conditions, special combinations, combined results, common mistakes and points to remember |
+| Course | No combined results and no common mistakes at the end of the chapters | Added to all chapters from 1 to 53 (the five readings have mistakes and points only) |
+| Aspect lines of the stars | "Mars looks at the Sun" did not name the star | "Mars looks at the Sun in Ashwini" |
+| Chapters 3 and 5 | Combinations printed up to ten star names | "The birth star and the star of the rising degree are both Fixed" |
+
+Compared by program: all 3,178 texts of the course lists and chapter ends are in the quick notes, in both languages.
+
 ## Left out on purpose
 - Lines of the old books about death, illness, childlessness, the character of women, caste and crime. Softer lines stand in their place where the subject is useful.
 - Nadi as a matter of blood or illness, and the loss lines of Rajju.

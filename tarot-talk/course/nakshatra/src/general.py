@@ -1,7 +1,7 @@
 """Copies the general chapters from src/general/NN.txt to en/NN.txt and fills in the parts that come from src/facts.py.
 %%GRID%% becomes the 63 lines "planet and lord of its pada"; {*=strong} and {L10#2,11,20} are written out as codes (see macro).
 Usage: python3 src/general.py"""
-import os,re,glob
+import os,re,glob,json
 from facts import *
 H=os.path.dirname(os.path.abspath(__file__));ROOT=os.path.dirname(H)
 SIGNS="Aries Taurus Gemini Cancer Leo Virgo Libra Scorpio Sagittarius Capricorn Aquarius Pisces".split()
@@ -17,6 +17,30 @@ def grid_lines(hi=0):
             tone,s=grid(p,l,hi)
             o.append("!if {%s} %s :: %s ^ Modern practice =%s1"%(pada_code(p,l),(f"{cap(the(p))} is in a pada of {the(l)}" if not hi else f"{HI[p]} {HI[l]} ke pada mein ho"),s,tone))
     return "\n".join(o)
+# end of every chapter: combined results, common mistakes, points to remember. src/ends.txt has them in both languages; the Hinglish goes to hi/words.json
+MARK=dict(T="together",M="mistake",P="point")
+def ends():
+    d={};n=0
+    for l in open(H+"/ends.txt",encoding="utf8"):
+        l=l.rstrip("\n")
+        if l.startswith("@"): n=int(l[1:]);d[n]=[]
+        elif l and l[:2]!="%%": e,h=l[2:].split(" || ");d[n].append((l[0],e,h))
+    return d
+ENDS=ends()
+def end_line(k,s): return f"!{MARK[k]} {s}"+(" ^ Modern practice" if k=="T" else "")
+# four chapters keep their short table under its own heading, in the others the points to remember take its place
+HEADS={5:("The five groups in short","5 groups short mein"),38:("The nine taras in short","9 taras short mein"),39:("The special stars in short","Special stars short mein"),44:("The four checks in short","4 checks short mein")}
+HEAD_HI=dict(HEADS.values())
+def with_end(n,t):
+    if n not in ENDS: return t
+    L=t.split("\n");i=next((k for k,l in enumerate(L) if l.startswith("## Quick guide")),None)
+    if i is not None:
+        j=i+1
+        while j<len(L) and L[j].startswith(("|","%listtop")): j+=1
+        L[i:j]=["## "+HEADS[n][0]]+L[i+1:j] if n in HEADS else []
+    q=next((k for k,l in enumerate(L) if l.startswith("??")),len(L) if L[-1] else len(L)-1)
+    L[q:q]=[end_line(k,e) for k,e,h in ENDS[n]]
+    return "\n".join(L)
 def pada_code(p,l):   # every pada whose Navamsha sign belongs to this lord
     return " or ".join(f"{p}@{NAK[k//4]} pada {k%4+1}" for k in range(108) if SIGNS[k%12] in OWN[l])
 LORDSORT="Sun Moon Mars Mercury Jupiter Venus Saturn Rahu Ketu".split()
@@ -41,4 +65,8 @@ if __name__=="__main__":
         t=open(f,encoding="utf8").read()
         t=t.replace("%%GRID%%",grid_lines()).replace("list=pada-grid,","list="+",".join("pada-grid-"+p.lower() for p in LORDSORT)+",")
         t=re.sub(r"\{([^{}]*[*#][^{}]*)\}",lambda m:macro(m) if re.match(r"[!*A-Z]",m.group(1)) and re.search(r"(^|[ &>])\*|#\d",m.group(1)) else m.group(0),t)
-        open(os.path.join(ROOT,"en",os.path.basename(f)),"w",encoding="utf8").write(t)
+        open(os.path.join(ROOT,"en",os.path.basename(f)),"w",encoding="utf8").write(with_end(int(os.path.basename(f)[:2]),t))
+    w=json.load(open(ROOT+"/hi/words.json",encoding="utf8"));w.update(HEAD_HI)
+    for rows in ENDS.values():
+        for k,e,h in rows: w[e]=h
+    json.dump(w,open(ROOT+"/hi/words.json","w",encoding="utf8"),ensure_ascii=False,indent=0)
