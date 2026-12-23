@@ -52,7 +52,7 @@ Aap hamesha fingers par count kar sakte hain, lekin yeh table zyada fast hai. Le
 ===
 ## Guru ki nazar har house par kya karti hai
 Nazar ka sirf 1 point hota hai, kyunki planet us house mein baitha nahi hai. Lekin jab woh kisi doosre signal se milti hai, tab important ho jaati hai.
-%list jupiter-aspects
+%list jupiter-aspects || Guru ki nazar
 !if {Jupiter>1} :: Insaan ka naam aur respect hoti hai, aur company achhi hoti hai. ^ Saravali 34.1-7 =+1
 !if {Jupiter>2} :: Savings aur speech ko protection milta hai, aur insaan paisa achhe kaam mein lagata hai. ^ Phaladeepika 15.1 =+1
 !if {Jupiter>3} :: Himmat ke saath samajh aati hai, aur mehnat success deti hai. Bhai-behen insaan ko support karte hain. ^ Bhavartha Ratnakara 3.4 =+1
@@ -67,7 +67,7 @@ Nazar ka sirf 1 point hota hai, kyunki planet us house mein baitha nahi hai. Lek
 !if {Jupiter>12} :: Paisa achhe kaam mein jaata hai, aur insaan saaf mind se sota hai. ^ Uttara Kalamrita 4.11 =+1
 ===
 ## Shani ki nazar har house par kya karti hai
-%list saturn-aspects
+%list saturn-aspects || Shani ki nazar
 !if {Saturn>1} :: Insaan serious aur patience wala hota hai, lekin life mein jaldi bojh feel karta hai. ^ Modern practice =~1
 !if {Saturn>2} :: Savings dheere badhti hain, aur family mein words dhyan se bolne chahiye. ^ Modern practice =-1
 !if {Saturn>3} :: Insaan practice se himmat seekhta hai, lekin bhai-behen ke rishte mein mehnat lagti hai. ^ Modern practice =~1
@@ -82,7 +82,7 @@ Nazar ka sirf 1 point hota hai, kyunki planet us house mein baitha nahi hai. Lek
 !if {Saturn>12} :: Insaan kharch par control seekhta hai, lekin rest kam milta hai. ^ Modern practice =~1
 ===
 ## Mangal ki nazar har house par kya karti hai
-%list mars-aspects
+%list mars-aspects || Mangal ki nazar
 !if {Mars>1} :: Insaan bold hota hai aur seedha bolta hai, lekin gussa jaldi aata hai. ^ Hora Ratnam 7.8 =~1
 !if {Mars>2} :: Words tez ho jaate hain, aur paisa jaldi mein kharch hota hai. ^ Modern practice =-1
 !if {Mars>3} :: Insaan mein himmat hoti hai, aur woh pehla step leta hai. ^ Brihat Parashara Hora Shastra 14.2 =+1
@@ -125,7 +125,7 @@ Mangal, Guru aur Shani ki teen teen nazar hoti hain. Planet ka nature wahi rehta
 !example Rohan ka Budh Sagittarius mein 9 degrees par hai, aur Guru 26 degrees par. Gap 17 degrees hai. Dono ek hi house mein hain, lekin paas nahi hain. Isliye usme samajh ke saath bolne ka gift hai, lekin **halka** hai. Har reading mein is baare mein honest rahiye.
 ===
 ## Do planets saath: kaam ki list
-%list pairs
+%list pairs || Do planets saath mein
 !if {Sun+Moon} :: Insaan ka iraada pakka hota hai aur kaam mein skill hota hai, lekin mind apne hi pressure se thak jaata hai. ^ Jataka Parijata 8.1 =~2
 !if {Sun+Mars} :: Insaan mein bahut energy aur himmat hoti hai, lekin gusse par control chahiye. ^ Saravali 15.3 =~2
 !if {Sun+Mercury} :: Insaan padhai aur kaam achhe se samajhta hai, meetha bolta hai aur achha naam paata hai. ^ Saravali 15.4 =+2
@@ -201,6 +201,23 @@ Jab do houses ke lords saath baithte hain ya sign exchange karte hain, to do baa
 Ab aapke paas teen tools hain. Kisi bhi house ko padhne ke liye teeno use kijiye.
 %flow Lord::Woh kahan baitha hai? > Guest::House mein kaun sa planet hai? > Nazar::House ko kaun dekh raha hai? > Line::Jo baat do ya teen baar aaye, woh boliye.
 !example Rohan ka house 7 padhte hain. **Lord** Guru hai, jo apne house mein strong hai. **Guests** Guru aur Budh hain, jo samajh aur baatcheet laate hain. **Nazar** house 10 se Shani ki hai, jo patience aur der laati hai. **Ek line:** "Wise life partner ka achha signal hai. Rishta jaldi mein nahi banega. Woh soch samajhkar badhega."
+!together {Jupiter>7 & Saturn>7} :: Shaadi patience ke saath aati hai aur uske saath protection bhi hoti hai. Woh der se ho sakti hai, aur lambi chal sakti hai. ^ Uttara Kalamrita 4.11
+!together {Jupiter>10 & Mars>10} :: Insaan himmat aur samajh dono se kaam karta hai, isliye log use bade kaam dete hain. ^ Modern practice
+!together {Saturn>4 & Mars>4} :: Ghar ko repair ya shaant rules chahiye, kyunki pressure aur garmi saath aate hain. ^ Modern practice
+!together Guru house ko dekhta hai, aur house ka lord house 6, 8 ya 12 mein hai :: Baat protected hai, lekin rasta lamba hai. ^ Phaladeepika 15.3 aur 15.5
+!together Do planets saath baithe hain, aur Guru dono ko dekhta hai :: Pair ka achha side aasani se dikhta hai, aur mushkil side soft ho jaata hai. ^ Uttara Kalamrita 4.11
+!together Do planets ek house mein hain, aur unke beech 12 degrees se zyada doori hai :: Dono ka ek doosre par asar kam hota hai, isliye pehle har planet ko alag padhiye. ^ Uttara Kalamrita 4.32
+!together Do lords ne signs exchange kiye hain, aur unme se ek house 6, 8 ya 12 ka lord hai :: Dono houses jud jaate hain, aur mushkil house doosre house par bojh daalta hai. ^ Phaladeepika 6.32
+!together Do lords saath baithe hain, aur unke saath malefic bhi baitha hai :: Is jodi ka result milta hai, lekin raste mein zyada kaam aur zyada stops hote hain. ^ Uttara Kalamrita 4.11
+!mistake Aap next house ko number 1 count karte hain. :: Planet ka apna house number 1 hota hai.
+!mistake Aap Rahu ya Ketu ki nazar count karte hain. :: Is par books ek raay nahi hain, isliye ise count mat kijiye.
+!mistake "Shani aapke house 7 ko dekhta hai, isliye aapki shaadi kabhi nahi hogi." :: Shani ki nazar delay aur duty dikhati hai. Iska matlab "na" nahi hota.
+!mistake Do planets padosi houses mein hain, aur aap unhe pair kehte hain. :: Conjunction ke liye same house chahiye, aur 12 degrees ke andar uska asar gehra hota hai.
+!point Har planet apne se saatve house ko dekhta hai.
+!point Mangal 4 aur 8 ko bhi dekhta hai, Guru 5 aur 9 ko, aur Shani 3 aur 10 ko.
+!point Guru ki nazar protect karti hai, Shani ki nazar test leti hai, aur Mangal ki nazar energy deti hai.
+!point Do planets jitne paas hote hain, ek doosre par unka asar utna gehra hota hai.
+!point Jo do planets signs exchange karte hain, woh apne houses ko jod dete hain.
 ## Quick guide: Chapter 10
 | Tool | Kya yaad rakhna hai |
 | Nazar | Saare planets 7 ko dekhte hain. Mangal ke liye 4 aur 8, Guru ke liye 5 aur 9, aur Shani ke liye 3 aur 10 bhi jodiye. |

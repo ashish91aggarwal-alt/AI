@@ -52,7 +52,7 @@ You can always count on your fingers, but this table is faster. Find the house o
 ===
 ## What Jupiter's aspect does to each house
 An aspect has only 1 point, because the planet is not in the house. But it is important when it agrees with another signal.
-%list jupiter-aspects
+%list jupiter-aspects || The aspect of Jupiter
 !if {Jupiter>1} :: The person is known, respected and keeps good company. ^ Saravali 34.1-7 =+1
 !if {Jupiter>2} :: The savings and the speech get protection, and the person uses money for good work. ^ Phaladeepika 15.1 =+1
 !if {Jupiter>3} :: Courage becomes wise, and efforts succeed. Siblings support the person. ^ Bhavartha Ratnakara 3.4 =+1
@@ -67,7 +67,7 @@ An aspect has only 1 point, because the planet is not in the house. But it is im
 !if {Jupiter>12} :: Money goes to good causes, and the person sleeps with a clear mind. ^ Uttara Kalamrita 4.11 =+1
 ===
 ## What Saturn's aspect does to each house
-%list saturn-aspects
+%list saturn-aspects || The aspect of Saturn
 !if {Saturn>1} :: The person is serious and patient, but feels a load early in life. ^ Modern practice =~1
 !if {Saturn>2} :: Savings grow slowly, and the family needs careful words. ^ Modern practice =-1
 !if {Saturn>3} :: The person learns courage by practice, but the bond with siblings needs effort. ^ Modern practice =~1
@@ -82,7 +82,7 @@ An aspect has only 1 point, because the planet is not in the house. But it is im
 !if {Saturn>12} :: The person learns to control spending, but rest is short. ^ Modern practice =~1
 ===
 ## What the aspect of Mars does to each house
-%list mars-aspects
+%list mars-aspects || The aspect of Mars
 !if {Mars>1} :: The person is bold and speaks plainly, but becomes angry quickly. ^ Hora Ratnam 7.8 =~1
 !if {Mars>2} :: Words become sharp, and money is spent in haste. ^ Modern practice =-1
 !if {Mars>3} :: The person has courage and takes the first step. ^ Brihat Parashara Hora Shastra 14.2 =+1
@@ -125,7 +125,7 @@ A [[conjunction|two or more planets sitting together in the same house; the Indi
 !example Rohan's Mercury is at 9 degrees of Sagittarius, and Jupiter is at 26 degrees. The gap is 17 degrees. They are in one house, but they are not close. So he has the gift of wise speech, but it is **mild**. Please be honest about this in every reading.
 ===
 ## Two planets together: a working list
-%list pairs
+%list pairs || Two planets together
 !if {Sun+Moon} :: The person is determined and skilled in work, but the mind becomes tired of its own pressure. ^ Jataka Parijata 8.1 =~2
 !if {Sun+Mars} :: The person has great energy and courage, but should control anger. ^ Saravali 15.3 =~2
 !if {Sun+Mercury} :: The person understands study and work well, speaks sweetly and gets a good name. ^ Saravali 15.4 =+2
@@ -201,6 +201,23 @@ When the lords of two houses sit together or exchange their signs, the two matte
 You have three tools now. Use all three to read any house.
 %flow Lord::Where does it sit? > Guest::Which planet is in the house? > Aspect::Who looks at the house? > Line::Say what comes up two or three times.
 !example Let us read Rohan's house 7. **The lord** is Jupiter, and it is strong in its own house. **The guests** are Jupiter and Mercury, which bring wisdom and conversation. **The aspect** comes from Saturn in house 10, and it brings patience and delay. **One line:** "There is a good signal for a wise spouse. The relationship will not be made in a hurry. It will grow with careful thought."
+!together {Jupiter>7 & Saturn>7} :: Marriage comes with patience and also with protection. It can be late, and it can last. ^ Uttara Kalamrita 4.11
+!together {Jupiter>10 & Mars>10} :: The person works with courage and also with good sense, so other people trust them with big tasks. ^ Modern practice
+!together {Saturn>4 & Mars>4} :: The home needs repairs or calm rules, because pressure and heat arrive together. ^ Modern practice
+!together Jupiter looks at a house, and the lord of the house is in house 6, 8 or 12 :: The matter is protected, but it takes a longer road. ^ Phaladeepika 15.3 and 15.5
+!together Two planets sit together, and Jupiter looks at both :: The good side of the pair becomes easy to see, and the difficult side becomes softer. ^ Uttara Kalamrita 4.11
+!together Two planets sit in one house, and they are more than 12 degrees apart :: They influence each other only a little, so read each planet on its own first. ^ Uttara Kalamrita 4.32
+!together Two lords exchange signs, and one of them owns house 6, 8 or 12 :: Both houses are joined, and the difficult house brings a load to the other one. ^ Phaladeepika 6.32
+!together Two lords sit together, and a malefic sits with them :: The union gives its result, but the path has more work and more stops. ^ Uttara Kalamrita 4.11
+!mistake You count the next house as number 1. :: The planet's own house is number 1.
+!mistake You give an aspect to Rahu or Ketu. :: The books do not agree on this, so do not count it.
+!mistake "Saturn looks at your house 7, so you will never marry." :: The aspect of Saturn shows delay and duty. It does not say no.
+!mistake You call two planets a pair because they are in neighbouring houses. :: A conjunction needs the same house, and it is deep when the planets are within 12 degrees.
+!point Every planet looks at the seventh house from itself.
+!point Mars also looks at 4 and 8, Jupiter at 5 and 9, and Saturn at 3 and 10.
+!point An aspect of Jupiter protects, an aspect of Saturn tests, and an aspect of Mars gives energy.
+!point The closer two planets are, the deeper is their effect on each other.
+!point Two planets that exchange signs join their two houses.
 ## Quick guide: Chapter 10
 | Tool | What to remember |
 | Aspect | All planets look at 7. Mars adds 4 and 8, Jupiter adds 5 and 9, and Saturn adds 3 and 10. |

@@ -15,7 +15,7 @@ Kuch houses ek se zyada groups mein aate hain. House 1 iska ek example hai.
 ====
 ### Koi bhi house: conditions jo hamesha kaam aati hain
 Pehle yeh lines seekhiye. Yeh barah ke barah houses mein kaam aati hain.
-%list any-house
+%list any-house || Koi bhi house
 !if House ka lord apne hi house mein hai :: Baat apne pairon par khadi hai. ^ Phaladeepika 15.1 =+3
 !if House ka lord apne house ko dekhta hai :: Owner door se bhi house ka dhyan rakhta hai, isliye baat achhi chalti hai. ^ Phaladeepika 15.1 =+1
 !if House ka lord angle ya trine mein hai :: Baat ko support milta hai, aur woh badhti hai. ^ Brihat Parashara Hora Shastra 24 =+3
@@ -37,7 +37,7 @@ Subah uthkar mirror dekhiye. Jo dikhta hai, wahi house 1 hai.
 |  |  |  |  |
 ====
 ### House 1: conditions aur unka matlab
-%list house1
+%list house1 || House 1
 !if {L1=strong} :: Insaan mein achhi energy hoti hai, woh apna mind jaanta hai aur jaldi recover karta hai. ^ Brihat Parashara Hora Shastra, Chapter 12 =+3
 !if {L1=weak} :: Insaan jaldi thak jaata hai, aur use routine, rest aur achhi company chahiye. ~~ {benefic>L1} ^ Brihat Parashara Hora Shastra, Chapter 12 =-3
 !if {benefic@1} :: Insaan pleasant hota hai, aur log uski help karte hain. ^ Phaladeepika 15.1 =+2
@@ -60,7 +60,7 @@ Sochiye ki family ki tijori aur dining table ek hi room mein hain. Hum jo bachat
 |  |  |  |  |
 ====
 ### House 2: conditions aur unka matlab
-%list house2
+%list house2 || House 2
 !if {L2=strong} :: Paisa tikta hai, aur family saath khadi rehti hai. ^ Brihat Parashara Hora Shastra, Chapter 13 =+3
 !if {L2=weak} :: Savings jaldi khatam hoti hain, isliye insaan ko fixed plan chahiye. ~~ {benefic>L2} ^ Brihat Parashara Hora Shastra, Chapter 13 =-3
 !if {benefic@2} :: Insaan meetha bolta hai aur aasaani se save karta hai. ^ Phaladeepika 15.1 =+2
@@ -83,7 +83,7 @@ Chhota bhai kehta hai, "Aap aage badhiye, hum saath hain." Himmat aur saath isi 
 |  |  |  |  |
 ====
 ### House 3: conditions aur unka matlab
-%list house3
+%list house3 || House 3
 !if {L3=strong} :: Insaan pehla step leta hai aur kaam poora karta hai. ^ Brihat Parashara Hora Shastra, Chapter 14 =+3
 !if {L3=weak} :: Insaan hichkichata hai, aur roz ke chhote steps uski help karte hain. ~~ {benefic>L3} ^ Brihat Parashara Hora Shastra, Chapter 14 =-3
 !if {benefic@3} :: Bhai-behen insaan ko support karte hain, aur insaan achha likhta ya bolta hai. ^ Phaladeepika 15.1 =+2
@@ -106,7 +106,7 @@ Thake hue din ke baad aap ghar aate hain, shoes utaarte hain aur baith jaate hai
 |  |  |  |  |
 ====
 ### House 4: conditions aur unka matlab
-%list house4
+%list house4 || House 4
 !if {L4=strong} :: Insaan ka ghar comfortable hota hai, aur mind calm rehta hai. ^ Brihat Parashara Hora Shastra, Chapter 15 =+3
 !if {L4=weak} :: Ghar mein shaanti aane mein time lagta hai, aur insaan ghar badalta hai. ~~ {benefic>L4} ^ Brihat Parashara Hora Shastra, Chapter 15 =-3
 !if {benefic@4} :: Ghar mein shaanti hoti hai, aur maa support karti hain. ^ Phaladeepika 15.1 =+2
@@ -129,7 +129,7 @@ Ek bachcha apni pehli drawing lekar aapke paas daudta hai. Jo kuch aapke andar s
 |  |  |  |  |
 ====
 ### House 5: conditions aur unka matlab
-%list house5
+%list house5 || House 5
 !if {L5=strong} :: Insaan aasaani se seekhta hai, aur bachche ya creative kaam khushi dete hain. ^ Brihat Parashara Hora Shastra, Chapter 16 =+3
 !if {L5=weak} :: Padhai aur bachchon ki baat mein patience chahiye. ~~ {benefic>L5} ^ Brihat Parashara Hora Shastra, Chapter 16 =-3
 !if {benefic@5} :: Insaan intelligent, kind aur creative hota hai. ^ Phaladeepika 15.1 =+2
@@ -152,7 +152,7 @@ Wrestler roz practice karta hai. Practice thakati hai, aur strength bhi banati h
 |  |  |  |  |
 ====
 ### House 6: conditions aur unka matlab
-%list house6
+%list house6 || House 6
 !if {L6=strong} :: Insaan rivals, loan aur roz ke kaam ko sambhal leta hai. ^ Brihat Parashara Hora Shastra, Chapter 17 =+3
 !if {L6=weak} :: Roz ka pressure insaan ko thaka deta hai, isliye routine important hai. ~~ {benefic>L6} ^ Brihat Parashara Hora Shastra, Chapter 17 =-3
 !if {benefic@6} :: Insaan pyaar se seva karta hai, lekin opponents iska fayda uthate hain. ^ Phaladeepika 15.1 =~2
@@ -175,7 +175,7 @@ House 7 house 1 ke bilkul saamne hai. Yeh woh doosra insaan hai jo aapke saamne 
 |  |  |  |  |
 ====
 ### House 7: conditions aur unka matlab
-%list house7
+%list house7 || House 7
 !if {L7=strong} :: Partner support deta hai, aur agreements tikte hain. ^ Brihat Parashara Hora Shastra, Chapter 18 =+3
 !if {L7=weak} :: Rishte ko zyada time aur samajh chahiye. ~~ {benefic>L7} ^ Brihat Parashara Hora Shastra, Chapter 18 =-3
 !if {benefic@7} :: Partner gentle hota hai, aur customers insaan ko pasand karte hain. ^ Phaladeepika 15.1 =+2
@@ -198,7 +198,7 @@ Purane ghar ka basement sochiye. Wahan andhera hai, aur kabhi kabhi logon ko wah
 |  |  |  |  |
 ====
 ### House 8: conditions aur unka matlab
-%list house8
+%list house8 || House 8
 !if {L8=strong} :: Insaan badlaav se nikal aata hai, aur gehri research kar sakta hai. ^ Brihat Parashara Hora Shastra, Chapter 19 =+3
 !if {L8=weak} :: Achanak badlaav insaan ko pareshan karte hain, isliye savings aur check-up important hain. ~~ {benefic>L8} ^ Brihat Parashara Hora Shastra, Chapter 19 =-3
 !if {benefic@8} :: Mushkil time mein insaan ko help milti hai. ^ Phaladeepika 15.1 =+2
@@ -221,7 +221,7 @@ Father aapke kandhe par haath rakhte hain. Kuch karne se pehle hi aapko confiden
 |  |  |  |  |
 ====
 ### House 9: conditions aur unka matlab
-%list house9
+%list house9 || House 9
 !if {L9=strong} :: Luck insaan ko support karta hai, aur teachers help karte hain. ^ Brihat Parashara Hora Shastra, Chapter 20 =+3
 !if {L9=weak} :: Luck der se aata hai, aur mehnat pehle aati hai. ~~ {benefic>L9} ^ Brihat Parashara Hora Shastra, Chapter 20 =-3
 !if {benefic@9} :: Insaan ke paas faith, achhe teachers aur help karne wale father hote hain. ^ Phaladeepika 15.1 =+2
@@ -244,7 +244,7 @@ House 10 aasman ka sabse upar wala part hai, jahan dopahar mein suraj hota hai. 
 |  |  |  |  |
 ====
 ### House 10: conditions aur unka matlab
-%list house10
+%list house10 || House 10
 !if {L10=strong} :: Insaan kaam mein aage badhta hai aur respect paata hai. ^ Brihat Parashara Hora Shastra, Chapter 21 =+3
 !if {L10=weak} :: Kaam ka rasta badalta hai, isliye doosra skill useful hai. ~~ {benefic>L10} ^ Brihat Parashara Hora Shastra, Chapter 21 =-3
 !if {benefic@10} :: Insaan ko honest kaam se achha naam milta hai. ^ Phaladeepika 15.1 =+2
@@ -267,7 +267,7 @@ Friends ke group mein good news aati hai. Ek wish poori hui hai, aur khushi baan
 |  |  |  |  |
 ====
 ### House 11: conditions aur unka matlab
-%list house11
+%list house11 || House 11
 !if {L11=strong} :: Insaan ki income regular hoti hai, aur friends kaam aate hain. ^ Brihat Parashara Hora Shastra, Chapter 22 =+3
 !if {L11=weak} :: Shuru mein mehnat zyada aur income kam hoti hai. ~~ {benefic>L11} ^ Brihat Parashara Hora Shastra, Chapter 22 =-3
 !if {benefic@11} :: Insaan ko achhe friends ke through aasaani se gain hota hai. ^ Phaladeepika 15.1 =+2
@@ -290,7 +290,7 @@ Din ka aakhri kaam light band karna hota hai. Chhod dena bhi ek skill hai.
 |  |  |  |  |
 ====
 ### House 12: conditions aur unka matlab
-%list house12
+%list house12 || House 12
 !if {L12=strong} :: Paisa achhi cheezon par kharch hota hai, aur insaan achha sota hai. ^ Brihat Parashara Hora Shastra, Chapter 23 =+3
 !if {L12=weak} :: Paisa aur energy dheere dheere nikal jaate hain, isliye insaan ko budget chahiye. ~~ {benefic>L12} ^ Brihat Parashara Hora Shastra, Chapter 23 =-3
 !if {benefic@12} :: Insaan achhe kaamon par kharch karta hai, aur rest enjoy karta hai. ^ Phaladeepika 15.1 =+2
@@ -338,6 +338,23 @@ Relative ke question ka answer do cheezon se milta hai. House batata hai ki rish
 !example Rohan apni maa ke baare mein poochta hai. House 4 mein Chandra aur Rahu hain, aur Chandra maa ka natural ruler bhi hai. Isliye maa uske mind mein bahut jagah leti hain, aur woh unki zaroorat se zyada chinta karta hai.
 !caution Father ke house par saari books ek nahi hain. Kuch books house 10 leti hain. Yahan hum house 9 lete hain.
 !remember Jo relatives is table mein nahi hain, jaise father ke bhai, unhe bhi aap dhoondh sakte hain. Unhe ginne ka tareeka Chapter 8 mein hai.
+!together House ko support hai, lekin uske lord par pressure hai :: Woh cheez life mein hoti hai, lekin use sambhalne mein zyada time aur mehnat lagti hai. ^ Phaladeepika 15.3
+!together House par pressure hai, lekin uske lord ko support hai :: Shuruaat mushkil hoti hai aur baad mein baat behtar hoti hai, kyunki lord use sambhalta hai. ^ Modern practice
+!together House aur uske lord ko support hai, lekin natural ruler par pressure hai :: Insaan ko cheez mil jaati hai, lekin woh use utna enjoy nahi karta jitna log sochte hain. ^ Modern practice
+!together {malefic@7 & Jupiter>7} :: Shaadi ki baat mein mehnat lagti hai, aur couple ko achhi advice time par mil jaati hai. ^ Uttara Kalamrita 4.11
+!together Ek hi house par benefics aur malefics dono ka asar hai :: Result mixed hota hai. Benefics zyada hon, to achha part bada hota hai. ^ Phaladeepika 15.2
+!together Malefic house 3, 6, 10 ya 11 mein hai, aur benefic use dekhta hai :: Insaan mehnat karta hai, aur log is mehnat ki respect karte hain. ^ Phaladeepika 1.17-1.18
+!together House khaali hai, aur uske lord ko support hai :: Baat chupchaap achhi chalti hai. Khaali house ka matlab life mein koi kami nahi hai. ^ Uttara Kalamrita 4.10-4.11
+!together House khaali hai, aur uske lord par pressure hai :: Is baat ke liye plan chahiye. Bolne se pehle natural ruler ko dekhiye. ^ Uttara Kalamrita 4.10-4.11
+!mistake "House 7 khaali hai, isliye shaadi nahi hogi." :: Khaali house normal hai. Uska lord, use dekhne wale planets aur uska natural ruler dekhiye.
+!mistake "House 8 ka matlab death hai." :: House 8 change, chhupi hui baatein aur gehri study dikhata hai. Aap death ki baat kabhi nahi karte.
+!mistake Aap ek question lete hain aur paanch houses padhne lagte hain. :: Pehle question ka ek main house chuniye.
+!mistake "House 6 mein malefic hai, isliye aapke bahut enemies hain." :: House 6 ka malefic aam taur par insaan ko tike rehne aur rivals se aage nikalne mein help karta hai.
+!point Houses 1, 4, 7 aur 10 angles hain, aur chart inhi par tika hota hai.
+!point Houses 1, 5 aur 9 trines hain, aur inse support milta hai.
+!point Houses 6, 8 aur 12 mehnat, change aur doori maangte hain. Kai professions mein yeh bahut kaam aate hain.
+!point Houses 3, 6, 10 aur 11 time ke saath behtar hote hain.
+!point Har baat ke liye teen cheezein padhiye. Yeh house, uska lord aur uska natural ruler hain.
 ====
 ## Quick guide: barah houses ek page par
 %data houses

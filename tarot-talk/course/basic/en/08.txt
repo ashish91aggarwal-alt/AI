@@ -23,7 +23,7 @@ Every planet except the Sun and the Moon owns two signs. Rahu and Ketu own none.
 ## Lord of house 1
 ### I myself: where do I go?
 The lord of house 1 is **you yourself**. Your energy goes to the house where this planet sits.
-%list lord1
+%list lord1 || The lord of house 1 in each house
 !if {L1@1} :: The person is intelligent, brave and a little restless. They depend on themselves and make their own way. ^ Brihat Parashara Hora Shastra 24.1 =+3
 !if {L1@2} :: The person moves towards income, study and respect. Their energy goes into building security for the family. ^ Brihat Parashara Hora Shastra 24.2 =+3
 !if {L1@3} :: The person has great courage and earns honour through effort. They grow when they take the first step. ^ Brihat Parashara Hora Shastra 24.3 =+3
@@ -41,7 +41,7 @@ The lord of house 1 is **you yourself**. Your energy goes to the house where thi
 ## Lord of house 2
 ### Money: where does it come from and where does it go?
 Who holds the key to the family safe? The lord of house 2 is that key.
-%list lord2
+%list lord2 || The lord of house 2 in each house
 !if {L2@1} :: The person earns by their own effort and has money of their own. They may disagree with the family about it. ^ Brihat Parashara Hora Shastra 24.13 =~3
 !if {L2@2} :: The person collects wealth and is proud of it. Savings stay in the family. ^ Brihat Parashara Hora Shastra 24.14 =+3
 !if {L2@3} :: The person earns through courage, writing or selling, and is careful about spending. ~~ {malefic+L2} ^ Brihat Parashara Hora Shastra 24.15 =+3
@@ -59,7 +59,7 @@ Who holds the key to the family safe? The lord of house 2 is that key.
 ## Lord of house 3
 ### Courage: where is it used?
 You are holding a hammer. The lord of house 3 shows where you will use it.
-%list lord3
+%list lord3 || The lord of house 3 in each house
 !if {L3@1} :: The person earns by their own effort and is brave and intelligent. They learn more by doing than from books. ^ Brihat Parashara Hora Shastra 24.25 =+3
 !if {L3@2} :: The person hesitates to begin, and income becomes slow because of this. Small brave steps every week help them. ^ Brihat Parashara Hora Shastra 24.26 =-3
 !if {L3@3} :: The person has the happiness of siblings, money and a cheerful nature. Courage comes easily to them. ^ Brihat Parashara Hora Shastra 24.27 =+3
@@ -77,7 +77,7 @@ You are holding a hammer. The lord of house 3 shows where you will use it.
 ## Lord of house 4
 ### Peace: where do I find it?
 Your peace of mind is in the same pocket as the key of your house.
-%list lord4
+%list lord4 || The lord of house 4 in each house
 !if {L4@1} :: The person has education, good qualities, land, vehicles and the love of the mother. Comfort comes to them easily. ^ Brihat Parashara Hora Shastra 24.37 =+3
 !if {L4@2} :: The person enjoys comfort, money, family life and respect. The home and the savings grow together. ^ Brihat Parashara Hora Shastra 24.38 =+3
 !if {L4@3} :: The person is generous, has helpers and earns by their own effort. They build a home through their own courage. ^ Brihat Parashara Hora Shastra 24.39 =+3
@@ -95,7 +95,7 @@ Your peace of mind is in the same pocket as the key of your house.
 ## Lord of house 5
 ### Intelligence and children: where do they lead?
 This house shows where a seed has been planted.
-%list lord5
+%list lord5 || The lord of house 5 in each house
 !if {L5@1} :: The person is learned and has the happiness of children. They solve problems with the mind. ^ Brihat Parashara Hora Shastra 24.49 =+3
 !if {L5@2} :: The person has respect, money and a family that stays together. Knowledge turns into income. ^ Brihat Parashara Hora Shastra 24.50 =+3
 !if {L5@3} :: The person is close to siblings and busy with their own work. They should share their knowledge and not only criticise. ^ Brihat Parashara Hora Shastra 24.51 =~3
@@ -113,7 +113,7 @@ This house shows where a seed has been planted.
 ## Lord of house 6
 ### Struggle: where does it happen?
 The lord of house 6 shows where the contest takes place. That house needs more effort.
-%list lord6
+%list lord6 || The lord of house 6 in each house
 !if {L6@1} :: The person becomes known and has money, and is brave in a contest. The body gets tired, and relatives may argue with them. ^ Brihat Parashara Hora Shastra 24.61 =~3
 !if {L6@2} :: The person is brave, speaks well and does well far from home. They should not carry the arguments of work into the family. ^ Brihat Parashara Hora Shastra 24.62 =~3
 !if {L6@3} :: Anger comes quickly, and siblings or helpers do not always support the person. Calm speech saves them much trouble. ~~ {benefic>L6} ^ Brihat Parashara Hora Shastra 24.63 =-3
@@ -131,7 +131,7 @@ The lord of house 6 shows where the contest takes place. That house needs more e
 ## Lord of house 7
 ### The spouse: which way does life turn?
 The lord of house 7 shows the direction that life takes after marriage.
-%list lord7
+%list lord7 || The lord of house 7 in each house
 !if {L7@1} :: The person is skilled and has to be braver in decisions. The partner is always in their mind. ^ Brihat Parashara Hora Shastra 24.73 =~3
 !if {L7@2} :: Money comes through the spouse. The person should stop delaying work. ^ Brihat Parashara Hora Shastra 24.74 =+3
 !if {L7@3} :: The spouse is brave, and the matter of children needs attention. Open talk keeps the bond strong. ^ Brihat Parashara Hora Shastra 24.75 =~3
@@ -149,7 +149,7 @@ The lord of house 7 shows the direction that life takes after marriage.
 ## Lord of house 8
 ### Change: where does it come?
 If the lights often go out in one room, you keep a torch there. The lord of house 8 shows which room it is.
-%list lord8
+%list lord8 || The lord of house 8 in each house
 !if {L8@1} :: The body gets tired, and small injuries are possible. The person should keep a routine and stay careful with vehicles. ~~ {benefic>L8} ^ Brihat Parashara Hora Shastra 24.85 =-3
 !if {L8@2} :: Income and energy go down at times, and lost money returns slowly. The person should not lend without paper. ~~ {benefic>L8} ^ Brihat Parashara Hora Shastra 24.86 =-3
 !if {L8@3} :: The person feels alone in effort and delays the first step. Siblings may not be able to help. ~~ {benefic>L8} ^ Brihat Parashara Hora Shastra 24.87 =-3
@@ -167,7 +167,7 @@ If the lights often go out in one room, you keep a torch there. The lord of hous
 ## Lord of house 9
 ### Luck: where does it open?
 The door of your luck is in this house. Work hard there, and you will feel the support.
-%list lord9
+%list lord9 || The lord of house 9 in each house
 !if {L9@1} :: The person is lucky, respected and learned. Help comes when they take the first step. ^ Brihat Parashara Hora Shastra 24.97 =+3
 !if {L9@2} :: The person is a scholar, liked by all, and has money and a family. Luck fills the family safe. ^ Brihat Parashara Hora Shastra 24.98 =+3
 !if {L9@3} :: The person has siblings, money and charm. Their luck grows through their own effort. ^ Brihat Parashara Hora Shastra 24.99 =+3
@@ -185,7 +185,7 @@ The door of your luck is in this house. Work hard there, and you will feel the s
 ## Lord of house 10
 ### Work: in which field?
 If you open a shop, in which market will it be? The lord of house 10 gives a signal.
-%list lord10
+%list lord10 || The lord of house 10 in each house
 !if {L10@1} :: The person is learned and known, and wealth grows day by day. Childhood health may be weak, and later life is happy. ^ Brihat Parashara Hora Shastra 24.109 =+3
 !if {L10@2} :: The person has money, honour and the support of the father. Work feeds the family well. ^ Brihat Parashara Hora Shastra 24.110 =+3
 !if {L10@3} :: The person is brave, truthful and speaks well. Work with writing, media, sales or siblings suits them. ^ Brihat Parashara Hora Shastra 24.111 =+3
@@ -203,7 +203,7 @@ If you open a shop, in which market will it be? The lord of house 10 gives a sig
 ## Lord of house 11
 ### Income: from where?
 At the end of the month, money comes in through one door. The lord of house 11 shows that door.
-%list lord11
+%list lord11 || The lord of house 11 in each house
 !if {L11@1} :: The person is honest, happy and always gains. Income comes through their own personality. ^ Brihat Parashara Hora Shastra 24.121 =+3
 !if {L11@2} :: The person has many kinds of wealth and gives to others. The income turns into savings. ^ Brihat Parashara Hora Shastra 24.122 =+3
 !if {L11@3} :: The person is skilled in all work and has the happiness of siblings. Income comes through effort and communication. ^ Brihat Parashara Hora Shastra 24.123 =+3
@@ -221,7 +221,7 @@ At the end of the month, money comes in through one door. The lord of house 11 s
 ## Lord of house 12
 ### Spending: on what?
 Look for the biggest expense in your bank statement. The lord of house 12 shows its name.
-%list lord12
+%list lord12 || The lord of house 12 in each house
 !if {L12@1} :: The person spends easily and gets tired quickly. A budget and regular sleep help them. ~~ {benefic>L12} ^ Brihat Parashara Hora Shastra 24.133 =-3
 !if {L12@2} :: The person spends on good work, speaks sweetly and is happy. Savings stay small without a plan. ^ Brihat Parashara Hora Shastra 24.134 =~3
 !if {L12@3} :: The person feels distant from siblings and works alone. They should share one task with someone every week. ~~ {benefic>L12} ^ Brihat Parashara Hora Shastra 24.135 =-3
@@ -287,6 +287,23 @@ Count these on your fingers. Cover the last column with your hand.
 | How is the marriage of my younger sister? | 3 | 7 | House 9 |
 | How are the gains of my spouse? | 7 | 11 | House 5 |
 !caution Do not talk about the death or the illness of a relative. Do not tell a client the private matters of a relative who has not asked you. Say, "Your brother can come with his own birth details if he wants a reading."
+!together The lord of a house is in an angle or a trine, and a malefic sits in the house itself :: The matter succeeds, but the person has to work for it at home and in daily life. ^ Modern practice
+!together The lord of a house is in house 6, 8 or 12, and a benefic sits in the house itself :: The matter comes slowly, and there is help on the way. ^ Phaladeepika 15.1 and 15.3
+!together The lord of a house is in house 6, 8 or 12, and Jupiter looks at the lord :: The difficulty is real, but the person finds a good adviser and a way out. ^ Uttara Kalamrita 4.11
+!together One planet owns two houses, and their results agree :: Both matters move together, so you can speak about them in one sentence. ^ Brihat Parashara Hora Shastra 24.145-148
+!together One planet owns two houses, and their results are different :: Both results can happen, each in its own part of life. ^ Brihat Parashara Hora Shastra 24.145-148
+!together One planet owns two houses, and their results are opposite :: Both results become mild, so do not say either of them with force. ^ Brihat Parashara Hora Shastra 24.145-148
+!together Three or more lords sit in the same house :: This house is the main subject of the chart, and many matters of life pass through it. ^ Modern practice
+!together {L2@11 & L11@12} :: The person earns well and also spends a lot, so savings must be taken out first. ^ Brihat Parashara Hora Shastra 24.23 and 24.132
+!mistake You read the lord of the house where the planet sits. :: First take the sign in the house of the question. Then find the lord of that sign, and see where it sits.
+!mistake "The lord of house 7 is in house 6, so the marriage will fail." :: The line shows that the couple needs clear rules for work and money. It does not decide a marriage.
+!mistake You read all 144 lines aloud to a client. :: Read only the lines that belong to the question, and say them in your own words.
+!mistake You mix the house of the client with the house of a relative in one sentence. :: Finish the reading of the client first. Then count the house of the relative again.
+!point "The lord of house A is in house B" means that the matter of A works through B.
+!point An empty house gives its answer through its lord.
+!point Take the house number, find its sign, find the lord of the sign and see where the lord sits.
+!point The house that appears most often tells the story of the chart.
+!point To count a house from another house, add the two numbers and take away 1. If the answer is more than 12, take away 12.
 ====
 ## Quick guide: Chapter 8
 %flow Question::Choose the house. > Number::Find the sign and its lord. > Follow::See where the lord sits. > Join::The matter of A works through B.

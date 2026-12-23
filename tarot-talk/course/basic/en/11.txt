@@ -91,7 +91,7 @@ In every condition list, the lines have points. When the planet of the line is s
 Two small limits keep the sum honest. The change is never more than 1, even if there is also a "Stronger" line. A condition that is present never falls below 1 point.
 !example Rohan's Jupiter is the lord of house 7 and it is in house 7. This line has +3. Jupiter is strong on the score card, so it becomes **+4**. In a chart where the same Jupiter is weak, the line would give +2.
 ## The condition of the planet itself
-%list strength-signals
+%list strength-signals || The condition of a planet
 !if A planet is strong on the score card :: Its good results come clearly, and its difficult results are easier to bear. ^ Saravali 5.25 =+1
 !if A planet is weak on the score card :: Its good results are small, and its difficult results need more care. ^ Saravali 5.27 =-1
 !if A planet is combust :: Its topic works in the shadow of another person, and credit comes late. ~~ the planet is in its own or exalted sign ^ Saravali 5.12 =-1
@@ -120,7 +120,7 @@ This table saves you the search. Look only at the row of the weak planet.
 | Venus | Virgo | Mercury | Jupiter | Mercury |
 | Saturn | Aries | Mars | Venus | Sun |
 ### The first way, planet by planet
-%list cancelled-debilitation
+%list cancelled-debilitation || A cancelled debilitation
 !combo {Sun=debilitated & Venus@1,4,7,10} :: The person becomes confident after they stop waiting for praise. ^ Phaladeepika 7.26 =+4
 !combo {Moon=debilitated & Mars@1,4,7,10} :: The person becomes emotionally strong after a difficult start. ^ Phaladeepika 7.26 =+4
 !combo {Mars=debilitated & Moon@1,4,7,10} :: The person learns to use anger as energy for work. ^ Phaladeepika 7.26 =+4
@@ -149,6 +149,24 @@ You made Tara's chart yourself in Chapter 3. Weigh two of her planets now.
 | Company and aspect | | |
 | Total and result | | |
 **Compare your answers:** **Venus** gets +2 for its own sign and +1 for house 1. It is 13 degrees away from the Sun, so it gets 0. Mars and Rahu sit with it, so it gets −1. The total is +2, and Venus is **strong**. **Mercury** gets +2 for its exalted sign and −1 for house 12. It is 9 degrees away from the Sun, so it is combust and gets −1. No planet sits with it or looks at it with points, so it gets 0. The total is 0, and Mercury is **middle**. It is also retrograde. Its results stay hidden, even though it is exalted.
+!together A planet is exalted, but it is in house 6, 8 or 12 :: The ability is great, but the person finds the right place for it late. ^ Phaladeepika 1.17 and 2.36
+!together A planet is debilitated, but it is in an angle or a trine :: The place is good and the beginning is slow. Practice brings the result. ^ Modern practice
+!together A planet is in its own sign, but it is combust :: The person does the work well and receives less credit for it. ^ Modern practice
+!together A planet is debilitated, and a benefic looks at it :: The weakness is lighter, because help comes from good people. ^ Uttara Kalamrita 4.11 and 4.14
+!together A planet is debilitated, and the debilitation is cancelled :: The beginning is difficult, and later the person rises through the same topic. ^ Phaladeepika 7.26 and 7.30
+!together {L1=strong & Moon=weak} :: The person is capable, but tires in the mind. Sleep and a routine bring the ability out. ^ Modern practice
+!together {L1=weak & Moon=strong} :: The mind is steady, while the body or the confidence needs support. Small steps work best. ^ Modern practice
+!together The planet of the question is strong, and the lord of house 1 is weak :: The chance is good, but the person must have the energy to use it. ^ Modern practice
+!mistake "Strong means good." :: A strong planet does its work loudly. The house and the rising sign decide if this work is easy.
+!mistake "Your Sun is debilitated." :: This word feels like an insult to a client. Say, "Your Sun needs a little support."
+!mistake "Your Mercury is combust, so it is finished." :: A combust planet works together with the Sun. It does the work and gets less credit.
+!mistake You call a planet weak and forget the four ways that cancel a debilitation. :: Check the four ways first. One of them is enough.
+!mistake You judge the strength after one check. :: Do all six checks and add the numbers.
+!point The check of the sign is the most important one.
+!point A total of +2 or more is strong, 0 or +1 is middle, and −1 or less is weak.
+!point In its own or exalted sign, a planet is strong even with +1.
+!point Retrograde is only a note, because the books do not agree on it.
+!point A weak planet does not say no. It says that this topic needs support.
 ===
 ## Quick guide: Chapter 11
 %data strength
