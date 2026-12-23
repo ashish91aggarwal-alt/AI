@@ -1,0 +1,199 @@
+@ch 40 | Ready reference | Yeh chapter padhne ke liye nahi, kholne ke liye hai. Har session mein paas rakhiye.
+@can Do minute mein koi bhi baat dhoondh lenge; Client ke saamne bina ghabraye table dekh payenge
+## Kya kahan milega
+| Table | Kis kaam ki |
+| Nau grah, barah rashi, barah ghar | Har reading |
+| Lagna aur uske swami | Pehla kadam |
+| Taakat, nazar | Vote 1 |
+| Nau dasha, unke andar nau samay | Vote 3 |
+| Guru, Shani ka gochar | Vote 3 |
+| 27 nakshatra | Milaan |
+| Yog, dosh, upay | Sahi shabd |
+| Laal rekha, helpline | Har session |
+!remember Client ke saamne table kholna sharm ki baat nahi. "Ek minute, main pakka dekh leta hoon" kehne wala bharosemand lagta hai.
+===
+## Nau grah
+%data grah_poora
+^ Phaladeepika 2.1-2.7, 15.15-16; Brihat Jataka 1.6, 1.13
+**Dosti:** Surya, Chandra, Mangal, Guru zyada tar aapas mein dost; Budh, Shukra, Shani aapas mein dost. Kuch apvaad hain, isliye poori dosti table {p5} se shuru hone wale chapter mein dekhiye.
+===
+## Barah rashi
+%data rashi
+^ Swami Brihat Jataka 1.6; chaal Brihat Jataka 1.11, Phaladeepika 1.9; tatva aam parampara
+===
+## Barah ghar
+%data ghar
+^ BPHS 11.2-11.13
+===
+## Kis lagna mein kaun kis ghar ka swami
+App wale chhote naam: **Su** Surya, **Mo** Chandra, **Ma** Mangal, **Me** Budh, **Ju** Guru, **Ve** Shukra, **Sa** Shani.
+{{MATRIX}}
+!samjho Kark lagna, ghar 10? Kark ki line, 10 ka column: **Ma**, yani Mangal. Bas itna.
+===
+## Har lagna: kaun madadgaar
+%data lagna_sab
+===
+## Yogkarak: har lagna ka sabse bada madadgaar
+%data yogkarak
+^ BPHS 34.19-44
+!caution "Parakhne wala" bura nahi hota: phal mehnat ke baad deta hai. Lagna ka swami aap khud hain, isliye uska alag column hai.
+===
+## Taakat aur nazar: ek page
+%data taakat
+
+| Grah | Kaun sa ghar dekhta hai |
+| Sab | Apne se 7 |
+| Mangal | 4, 7, 8 |
+| Guru | 5, 7, 9 |
+| Shani | 3, 7, 10 |
+
+| Ast ki doori (degree) | |
+| Chandra 12, Mangal 17, Budh 14 | Guru 11, Shukra 10, Shani 15 |
+^ Phaladeepika 2.23, 2.27, 2.36; Uttara Kalamrita 4.11-4.16; Brihat Jataka 2.19. Rahu aur Ketu ki nazar nahi ginte.
+!remember Neech dikhe to **neech bhang** zaroor dekhiye: us rashi ka swami ya wahan uchch hone wala grah lagna se 1, 4, 7, 10 mein?
+===
+## Dasha: 120 saal ka chakkar
+%dasha Ketu:7:7:#7b6248;Shukra:20:20:#b0588a;Surya:6:6:#c0701a;Chandra:10:10:#5a6a8f;Mangal:7:7:#a5331b;Rahu:18:18:#55486a;Guru:16:16:#a07a14;Shani:19:19:#22379a;Budh:17:17:#2f6b4f
+Aage nau page hain, har mahadasha ka ek. Unke andar ki lambai seedha ganit hai: **mahadasha ke saal x antardasha ke saal / 120**.
+!example Guru mahadasha (16) mein Shukra antardasha (20): 16 x 20 / 120 = 2.67 saal, yani 2 saal 8 mahine.
+!rule BPHS 47.2, 48.1 :: Antardasha ka grah mazboot aur achhe ghar mein ho to page ka pehla hissa zyada; kamzor ya 6, 8, 12 mein ho to savdhaani wala hissa zyada. ~n Page ke shabd **andaza** hain. Asli jawab us grah ke ghar aur swami se aata hai.
+!caution Client ko in pages se seedha mat padhiye. Pehle dekhiye ki uske chart mein woh grah kahan hai.
+{{DASHA}}
+^ Dasha ke saal BPHS 46.12-15; antardasha usi hisse ka seedha ganit
+===
+## Guru ka gochar: lagna se kis ghar mein
+| Ghar | Us saal kya khulta hai | Kaun se ghar dekhta hai |
+| 1 | Khud par bharosa, nayi shuruaat | 5, 7, 9 |
+| 2 | Bachat, parivar | 6, 8, 10 |
+| 3 | Himmat, chhoti yatra | 7, 9, 11 |
+| 4 | Ghar, gaadi, maa | 8, 10, 12 |
+| 5 | Bachche, padhai | 9, 11, 1 |
+| 6 | Mukabla, karz par kaam | 10, 12, 2 |
+| 7 | Rishta, saajhedaari | 11, 1, 3 |
+| 8 | Khoj, andar ka badlaav | 12, 2, 4 |
+| 9 | Kismat, guide, yatra | 1, 3, 5 |
+| 10 | Kaam ki nayi zimmedari | 2, 4, 6 |
+| 11 | Kamai, dost | 3, 5, 7 |
+| 12 | Daan, videsh, aaraam | 4, 6, 8 |
+^ Ghar ka vishay aur Guru ki nazar jodkar. Kitaab ki ginti Chandra se hai (Kalaprakasika 36): 2, 5, 7, 9, 11 mein sahara
+!remember Dono dekhiye. **Lagna se:** kis vishay mein. **Chandra se:** mann ko kaisa lagega.
+===
+## Shani ka gochar: lagna se kis ghar mein
+| Ghar | Kahan mehnat maangta hai | Kaun se ghar dekhta hai |
+| 1 | Sehat ki aadat, dheeraj | 3, 7, 10 |
+| 2 | Kharch ki list, meethi vaani | 4, 8, 11 |
+| 3 | Himmat badhti hai, mehnat ka phal | 5, 9, 12 |
+| 4 | Ghar ki marammat, maa | 6, 10, 1 |
+| 5 | Padhai mein niyam, bachche ko samay | 7, 11, 2 |
+| 6 | Mukable mein jeet, seva | 8, 12, 3 |
+| 7 | Rishte mein zimmedari | 9, 1, 4 |
+| 8 | Bade risk nahi, jaanch | 10, 2, 5 |
+| 9 | Pita, dharm, kaagaz | 11, 3, 6 |
+| 10 | Kaam ka imtihaan, pad | 12, 4, 7 |
+| 11 | Pakki kamai | 1, 5, 8 |
+| 12 | Kharch, neend, akela samay | 2, 6, 9 |
+^ Ghar ka vishay aur Shani ka swabhav jodkar. Chandra se: 3, 6, 11 achha; 12, 1, 2 Sade Sati; 4, 8 Dhaiya (Kalaprakasika 36, parampara)
+===
+## Kaun sa grah kis rashi mein, kab tak
+| Shani | Rashi |
+| 29 March 2025 se 3 June 2027 | Meen |
+| 3 June se 20 October 2027 | Mesh |
+| 20 October 2027 se 23 February 2028 | Meen |
+| 23 February 2028 se 8 August 2029 | Mesh |
+
+| Guru | Rashi |
+| 25 January 2027 tak | Simha |
+| 25 January se 26 June 2027 | Kark |
+| 26 June se 26 November 2027 | Simha |
+| 26 November 2027 se 28 February 2028 | Kanya |
+| 28 February se 24 July 2028 | Simha |
+| 24 July se 26 December 2028 | Kanya |
+| 26 December 2028 se 29 March 2029 | Tula |
+| 29 March se 25 August 2029 | Kanya |
+| 25 August 2029 se 25 January 2030 | Tula |
+
+| Janm Chandra | 3 June 2027 tak Shani |
+| Kumbh, Meen, Mesh | Sade Sati |
+| Dhanu, Simha | Dhaiya |
+^ Lahiri ayanamsha se. Aage ke saal ke liye app se naya table banaiye.
+===
+## 27 nakshatra: 1 se 14
+{{NAK1}}
+===
+## 27 nakshatra: 15 se 27
+{{NAK2}}
+^ Swami BPHS 46.12-14; gan aur nadi Muhurta Chintamani adhyay 6 ki parampara
+!remember Nadi ek ho to 8 mein se 0. Par nakshatra ek aur charan alag ho to kat jata hai (Chapter 24).
+===
+## Yog aur dosh: ek page
+| Naam | Kaise pehchanein | Kahiye |
+| Gajakesari | Guru Chandra se 1, 4, 7, 10 | Samajh, izzat |
+| Ruchaka | Mangal apni ya uchch rashi + kendra | Himmat |
+| Bhadra | Budh apni rashi + kendra | Buddhi |
+| Hamsa | Guru apni ya uchch rashi + kendra | Gyaan |
+| Malavya | Shukra apni ya uchch rashi + kendra | Sukh, kala |
+| Sasa | Shani apni ya uchch rashi + kendra | Netritva |
+| Raja yog | Kendra + trikon ke swami jude | Uchhaal |
+| Dhan yog | 2, 5, 9, 11 ke swami jude | Paisa |
+| Vipreet raja yog | 6, 8, 12 ka swami inhi gharon mein | Mushkil se jeet |
+| Amala | Ghar 10 mein shubh grah | Saaf naam |
+| Shubhakartari | Ghar 2 aur 12 dono mein shubh grah | Dono taraf raksha |
+| Sunapha, Anapha, Durudhara | Chandra ke agle, pichhle, dono gharon mein grah | Apni mehnat, sehat, sukh |
+| Kemadruma | Chandra ke dono taraf koi nahi | Akelapan; Guru ya kendra se kat jata hai |
+| Neech bhang | Neech rashi ka swami, ya wahan uchch hone wala grah, kendra mein | Der se jeet |
+| Mangal dosh | Mangal 1, 4, 7, 8, 12 | Josh; kaatne ke niyam dekhiye |
+| Kaal Sarp | Sab grah Rahu Ketu ke ek taraf | Purani kitaabon mein nahi; darr nahi |
+| Sade Sati | Shani Chandra se 12, 1, 2 | Zimmedari ka samay |
+^ Phaladeepika 6, BPHS 34, Hora Ratnam 5.414, Jyotishsar p.90
+===
+## Upay: ek page
+| Grah | Aadat | Seva ya daan |
+| Surya | Subah 10 minute dhoop | Buzurg ka ek kaam; gehun |
+| Chandra | Phone kamre ke bahar | Maa ko phone; chawal, doodh |
+| Mangal | 20 minute pasina | Bhai ki madad; masoor |
+| Budh | Roz ek page likhna | Bachche ko padhana; moong |
+| Guru | Hafte mein 20 page kitaab | Teacher ko dhanyavaad; chana dal |
+| Shukra | Roz ek sachchi tareef | Saaf kapde dena |
+| Shani | Ek routine, 40 din | Mazdoor ko samay par paisa; til, kambal |
+| Rahu | Do ghante phone band | Kambal |
+| Ketu | 5 minute saans | Kutte ko roti (door se) |
+!remember Ek grah, teen kaam, 40 din. Vrat aur ratna nahi. Poora tareeka Chapter 37 mein.
+===
+## Kahne ke shabd: 20 taiyaar vaakya
+| Kab | Vaakya |
+| Mazboot grah | "Yeh aapki sabse badi taakat hai." |
+| Kamzor grah | "Yahan thoda sahara chahiye, aur sahara yeh hai." |
+| High | "Saaf ishaara hai. Taiyari kijiye." |
+| Medium | "Achha ishaara hai, koshish ke saath." |
+| Low | "Abhi pakka nahi dikhta. Tab tak yeh ek kaam." |
+| Shaadi | "Marzi aapki, samay baad mein." |
+| Bachche | "Ummeed achhi hai, doctor ke saath." |
+| Naukri | "Yeh mahine badlaav ke liye behtar dikhte hain." |
+| Paisa | "Kharch se pehle ek din rukna seekhiye." |
+| Court | "Vakeel ki baat pehle." |
+| Darr | "Mujhe yahan darne wali baat nahi dikhti." |
+| Videsh | "Kaagaz pakke, phir ticket." |
+===
+| Kab | Vaakya |
+| Galti hui | "Meri samajh yahan galat thi." |
+| Pata nahi | "Yeh main saaf nahi dekh pa raha." |
+| Maut ka sawaal | "Yeh main nahi batata." |
+| Doosre par ilzaam | "Chart se yeh koi nahi bata sakta." |
+| Client roye | "Main yahin hoon. Aaraam se." |
+| Guarantee | "Guarantee nahi, imaandaari de sakta hoon." |
+| Ant | "Aap kya lekar ja rahe hain?" |
+| Vidaai | "Faisla aapka hai, aur aap kar sakte hain." |
+## Laal rekha: yeh kabhi nahi
+%cards 2 || {r}Mat boliye :: Maut ya umar; ladka ya ladki; "pakka"; kisi ka naam, ilzaam || {r}Mat kijiye :: Dawa band; mehngi puja, ratna; vashikaran; bina marzi doosre ka chart
+===
+## Madad ke number
+| Kab | Number |
+| Turant khatra, hinsa, aag, ambulance | **112** |
+| Mann ki gehri udaasi, khud ko nuksaan ka khayal | **14416** (Tele-MANAS, 24 ghante) |
+| Mahila ko madad, gharelu hinsa | **181** |
+| Muft kanooni madad | **15100** (NALSA) |
+| Online paisa thagi | **1930** |
+| Bachche ko khatra | **1098** |
+| Akele buzurg | **14567** |
+^ Bharat sarkar ki helpline, December 2026 mein jaanchi gayi. Har chhah mahine mein khud check kijiye, number badal sakte hain.
+!remember Yeh page phone mein photo karke rakhiye. Jis din chahiye hoga, us din dhoondhne ka samay nahi hoga.

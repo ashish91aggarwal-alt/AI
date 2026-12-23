@@ -1,0 +1,174 @@
+@ch 3 | The twelve houses of the chart | A chart looks confusing at first, because numbers and names are mixed together. In this chapter you will learn what every number means and where every planet goes.
+@can find any house in a North Indian chart; tell the number of a sign from the number of a house; explain where the sign number of each planet comes from; read the short names of the planets; place any planet in its correct house
+## The empty frame
+A North Indian chart is a square. It has two slanting lines and one diamond inside it. These lines make twelve boxes. Each box is called a [[house|one of the twelve boxes of a chart; each house covers one part of life, and the Hindi word is ghar]].
+%kundli s=290 houses hl=1y || **House 1** is the diamond at the top centre. It is yellow here. // From here we count **against the clock**. We go left first, then down, then right. // Houses 1, 4, 7 and 10 are the four big diamonds.
+!remember The place of a house never changes. The diamond at the top centre is **always** house 1, no matter whose chart it is.
+===
+## How to count with your finger
+%steps Put your finger on the top centre :: This is house 1. || Move to the left :: The two small triangles at the top left are houses 2 and 3. || Find the diamond on the left :: This is house 4. || Move down :: The two triangles at the bottom left are houses 5 and 6. The diamond at the bottom is house 7. || Go up on the right side :: The two triangles at the bottom right are houses 8 and 9. The diamond on the right is house 10. The two triangles at the top right are houses 11 and 12.
+!example Now do it yourself. Write the numbers 1 to 12 in this empty chart. Then compare it with the first chart of this chapter.
+%emptychart
+===
+## What the printed numbers mean
+Most beginners make their biggest mistake here. The charts you have seen so far were only for counting houses. In a real chart, the numbers inside the boxes are **not house numbers**. They are **sign numbers**.
+%kundli s=280 lagna=3 hl=1y,7b || The top centre has the number **3**. So the third sign, Gemini, is in house 1. // This is the rising sign. We say that this person has "Gemini rising". // House 7 is blue. It has the number **9**, which is Sagittarius.
+%cards 2 || {y}House number :: It is not printed anywhere. You know it from the position of the box. It is always in the same place. || {b}Sign number :: It is printed inside the box. It starts from a different place in every person's chart.
+!picture The flat numbers in a building never change. There is always a flat 1, a flat 2 and a flat 3. The family that lives in each flat can be different. The house is the flat, and the sign is the family that lives there.
+===
+## When you know the rising sign, you know every box
+Look at the number in house 1 and keep counting from there. After 12 comes 1 again.
+%kundli s=250 lagna=8 hl=1y || The top box has **8**, so Scorpio is rising. // House 2 has 9, house 3 has 10, house 4 has 11 and house 5 has 12. // House 6 then has 1, which is Aries.
+!tip To find the sign in any house, add the house number to the rising sign number and take away 1. If the answer is more than 12, take away 12.
+!example The rising sign is 8, and you want the sign in house 7. The sum is 8 + 7 − 1 = 14. This is more than 12, so 14 − 12 = 2. House 7 has Taurus. Look at the bottom diamond of the chart. It shows the number 2.
+### Try it yourself
+1. The rising sign is 1. Which sign is in house 10?
+2. The rising sign is 5. Which sign is in house 9?
+3. The rising sign is 11. Which sign is in house 4?
+**Answers:** 1. It is Capricorn (10). 2. It is Aries, because 5 + 9 − 1 = 13, and 13 − 12 = 1. 3. It is Taurus, because 11 + 4 − 1 = 14, and 14 − 12 = 2.
+===
+## The short names of the planets
+The boxes are small, so most apps do not print the full names. Some apps use English letters and some use Hindi letters.
+| Planet | English | Hindi | Planet | English | Hindi |
+| Sun | Su | सू | Venus | Ve | शु |
+| Moon | Mo | चं | Saturn | Sa | श |
+| Mars | Ma | मं | Rahu | Ra | रा |
+| Mercury | Me | बु | Ketu | Ke | के |
+| Jupiter | Ju | गु | Rising sign | As or Asc | ल |
+!caution "Ma" is Mars and "Mo" is the Moon. "Sa" is Saturn and "Su" is the Sun. Beginners mix these up more than any others.
+====
+## How to place a planet in a house
+You now know the boxes and the sign numbers. The next question is the most important one. How do we know which planet is written in which box?
+!remember A planet does not choose its house. On the day of birth, every planet is in some **sign**. Find the box that has the number of that sign. The planet is written in **that box**.
+%flow Planet::We take the Sun. > Its sign::It is in Scorpio. > Sign number::Scorpio is 8. > Find the box::Look for the number 8. > Write the name::This box is its house.
+!picture A postman has a letter for "the Sun, care of family number 8". He walks through the building and looks for the flat where family 8 lives. He finds family 8 in flat 6, so he leaves the letter in flat 6. The letter is the planet, the family is the sign, and the flat is the house.
+====
+## Where does the sign number of a planet come from?
+This number is **calculated** from the date, the time and the place of birth. You can let an app do it, but you should know what the app does.
+We will use one made-up person, **Rohan**, through the whole book. His details are below.
+%facts Date of birth: 6 December 1996; Time: 7:10 in the evening; Place: Lucknow; Setting: Lahiri ayanamsha
+### What the calculation does
+%steps Change the time to world time :: India is 5 hours and 30 minutes ahead of world time. So 7:10 in the evening in Lucknow is 1:40 in the afternoon in world time. || Find each planet in the sky :: Astronomers have measured how every planet moves. Their tables give its place on the round road for any moment. The place is written in degrees, from 0 to 360. These tables use the Western starting point. || Take away the ayanamsha :: The Indian starting point is different, as you read in {p2}. On Rohan's birth date the Lahiri ayanamsha was 23.8 degrees. So we take away 23.8. If the answer is below 0, we add 360. || Divide by 30 :: Each sign has 30 degrees. The full signs that are already over tell us which sign the planet is in now. || Read the sign number :: Add 1 to the number of full signs. This is the sign number. The degrees that are left show how far the planet has moved inside that sign.
+===
+### The Sun, worked out by hand
+%flow 254.7::This is the Western place of the Sun in degrees. > 254.7 − 23.8::We take away the ayanamsha. > 230.9::This is the Indian place. > 7 full signs::7 × 30 is 210. > Sign 8::The Sun is 20.9 degrees inside Scorpio.
+### All nine planets
+We used the same steps for every planet. The astronomy program Swiss Ephemeris gave the first column. Many astrology apps use the same program.
+| Planet | Western place | After taking away 23.8 | Full signs that are over | Sign number | Degrees inside the sign |
+| Sun | 254.7 | 230.9 | 7 | **8** Scorpio | 20.9 |
+| Moon | 202.5 | 178.7 | 5 | **6** Virgo | 28.7 |
+| Mars | 169.1 | 145.2 | 4 | **5** Leo | 25.2 |
+| Mercury | 272.8 | 249.0 | 8 | **9** Sagittarius | 9.0 |
+| Jupiter | 289.5 | 265.7 | 8 | **9** Sagittarius | 25.7 |
+| Venus | 226.7 | 202.9 | 6 | **7** Libra | 22.9 |
+| Saturn | 0.6 | 336.8 | 11 | **12** Pisces | 6.8 |
+| Rahu | 184.4 | 160.6 | 5 | **6** Virgo | 10.6 |
+| Ketu | 4.4 | 340.6 | 11 | **12** Pisces | 10.6 |
+!example Look at Saturn. Its place is 0.6, and 0.6 − 23.8 is −23.2. This is below 0, so we add 360 and get 336.8. Eleven full signs make 330 degrees. Saturn is in the twelfth sign, Pisces, at 6.8 degrees.
+!tip If your own sum is different by 0.1, do not worry. We print one decimal here, and the program uses many more. Some apps also calculate Rahu and Ketu in a slightly different way, so these two can differ by about one degree.
+===
+### Where does the rising sign come from?
+The rising sign needs the time **and** the place, because the eastern sky is different in every city. The program found that 102.8 degrees was rising in the east of Lucknow at that moment. The sum is 102.8 − 23.8 = 79.0. Two full signs make 60 degrees. So the third sign was rising, and Gemini had risen by about 19 degrees. This is why Rohan has **Gemini rising (3)**.
+### Two quick checks without any app
+**Check the Sun with the calendar.** The Sun enters each Indian sign on almost the same date every year.
+| The Sun enters | Around this date | The Sun enters | Around this date |
+| 1 Aries | 14 April | 7 Libra | 17 October |
+| 2 Taurus | 15 May | 8 Scorpio | 16 November |
+| 3 Gemini | 15 June | 9 Sagittarius | 16 December |
+| 4 Cancer | 16 July | 10 Capricorn | 14 January |
+| 5 Leo | 17 August | 11 Aquarius | 13 February |
+| 6 Virgo | 17 September | 12 Pisces | 14 March |
+Rohan was born on 6 December. This date is after 16 November and before 16 December, so his Sun must be in Scorpio. It moves about one degree a day. Twenty days had passed, so it must be near 20 degrees. The program gave 20.9 degrees.
+**Check the rising sign with the sunset.** At sunrise, the rising sign is the same as the sign of the Sun. At sunset, the opposite sign rises. On that day the Sun set in Lucknow at about 5:15. The sign opposite Scorpio is Taurus, so Taurus was rising then. Rohan was born almost two hours later, and one sign takes about two hours. The next sign after Taurus is Gemini. This agrees with the program.
+!remember **The app does the sum, and you check it.** If the Sun or the rising sign fails these two checks, the date, the time or the place was typed wrongly.
+Before apps, astrologers read the planets' positions from a printed yearly book. That book is called a [[panchang|a yearly book that gives the position of the Moon and the planets for each day]]. Many families still use it.
+====
+## Five steps to place the planets
+In an app, the list of planets and signs is usually called "Planets" or "Planetary positions". To place a planet in a house you need only its **sign number**. You do not need the degrees yet.
+%steps Write the rising sign number :: Write it in the top centre diamond. For Rohan it is 3. || Fill in the other numbers :: Start on the left and go against the clock. Write 4, 5, 6 and so on up to 12, and then 1 and 2. || Take one planet from the list :: Look at its sign number. For the Sun it is 8. || Find that number in the chart :: Put your finger on the box that has 8. || Write the planet's name there :: Then take the next planet, until all nine are placed.
+We will now do this for Rohan, one step at a time. Keep a paper and a pencil with you.
+### Steps 1 and 2: the rising sign and the numbers
+%kundli s=290 lagna=3 hl=1y || We write **3** at the top because Gemini is rising. // Then we go against the clock and write 4, 5, 6 up to 12. The last two boxes get 1 and 2. // There is no planet yet. We have only written which family lives in each flat.
+===
+### Steps 3, 4 and 5: the first planet, the Sun
+%kundli s=290 lagna=3 t=6:Sun hl=6g || The Sun has sign number **8**. // Find 8 in the chart. It is in the green triangle at the bottom left. // We write "Sun" there. // Now count the box. It is **house 6**. // So the Sun is **in house 6, in Scorpio**.
+### The second and third planets: the Moon and Mars
+%kundli s=290 lagna=3 t=6:Sun;4:Moon;3:Mars hl=4b,3g || The Moon has sign number **6**. The number 6 is in the left diamond, which is blue. This is **house 4**. // Mars has sign number **5**. The number 5 is in the green triangle at the upper left. This is **house 3**. // Please notice that the Moon's sign number is 6, but its house is 4. They are two different things.
+===
+### Two planets in one box: Mercury and Jupiter
+%kundli s=290 lagna=3 t=6:Sun;4:Moon;3:Mars;7:Mercury,Jupiter;5:Venus hl=7g,5b || Mercury has sign number **9**, and Jupiter also has **9**. Both go into the same box. This is **house 7**, which is green. // One box can hold any number of planets. // Venus has sign number **7**. The box with 7 is **house 5**, which is blue.
+### The last three: Saturn, Rahu and Ketu
+%kundli s=290 lagna=3 t=6:Sun;4:Moon,Rahu;3:Mars;7:Mercury,Jupiter;5:Venus;10:Saturn,Ketu hl=4p,10p || Saturn has sign number **12**. This is the right diamond, **house 10**. // Rahu has **6**. It joins the Moon in **house 4**. // Ketu has **12**. It joins Saturn in **house 10**. // Rahu and Ketu are exactly opposite each other, in the purple boxes. This is correct. // All nine planets are placed, and the chart is ready.
+!remember If no planet falls in a box, the box stays empty. There are twelve boxes and only nine planets, so **an empty house is completely normal**.
+====
+## A sum that gives you the house
+After you make a chart, use this sum to check it. Both answers must be the same.
+!tip **House = the planet's sign number − the rising sign number + 1.** If the answer is 0 or less, add 12.
+| Planet | Sign number | Sum (rising sign 3) | House |
+| Sun | 8 | 8 − 3 + 1 | 6 |
+| Moon | 6 | 6 − 3 + 1 | 4 |
+| Mars | 5 | 5 − 3 + 1 | 3 |
+| Mercury | 9 | 9 − 3 + 1 | 7 |
+| Jupiter | 9 | 9 − 3 + 1 | 7 |
+| Venus | 7 | 7 − 3 + 1 | 5 |
+| Saturn | 12 | 12 − 3 + 1 | 10 |
+| Rahu | 6 | 6 − 3 + 1 | 4 |
+| Ketu | 12 | 12 − 3 + 1 | 10 |
+!example **When the answer is 0 or less:** the rising sign is 8 (Scorpio), and the Moon is in sign 6 (Virgo). The sum is 6 − 8 + 1 = −1. Now add 12, and −1 + 12 = 11. The Moon is in **house 11**.
+!picture If you forget the sum, count on your fingers. Call the rising sign 1, the next sign 2, and go on until you reach the planet's sign. For Rohan, Gemini is 1, Cancer is 2, Leo is 3 and Virgo is 4. The Moon is in Virgo, so it is in house 4.
+===
+## The same planets in different houses
+Suppose Rohan had been born on the same day and in the same city, but at 7:10 in the **morning**. His planets would be in the same signs, because planets move very little in twelve hours. Only the Moon is fast, and it can sometimes enter the next sign. Here it did not. But in the morning Scorpio was rising in the east. So the rising sign would be **8** and not 3.
+%kundli s=350 lagna=8 t=1:Sun;11:Rahu,Moon;10:Mars;2:Mercury,Jupiter;12:Venus;5:Saturn,Ketu hl=1y,11b || The Sun is still in sign **8**. Now the number 8 is in the top centre, so the Sun has moved to **house 1**. // The Moon is still in sign **6**, but this box is now **house 11**.
+| Planet | Sign in both charts | Evening birth, rising sign 3 | Morning birth, rising sign 8 |
+| Sun | Scorpio (8) | House 6 | House 1 |
+| Moon | Virgo (6) | House 4 | House 11 |
+| Mars | Leo (5) | House 3 | House 10 |
+| Saturn | Pisces (12) | House 10 | House 5 |
+!remember The **date** decides the sign of each planet. The **time and the place** decide the rising sign. Together they decide the house of each planet.
+====
+## Your turn: make a full chart
+This is the list of **Tara**, another made-up person. You will meet her again in Chapter 11. Her rising sign is **Libra (7)**. First write the twelve numbers in the empty chart. Then place the planets one by one. The answer comes after the empty chart, so please do not look at it yet.
+| Planet | Sign | Which house? | Planet | Sign | Which house? |
+| Sun | Virgo (6) | ____ | Venus | Libra (7) | ____ |
+| Moon | Pisces (12) | ____ | Saturn | Aquarius (11) | ____ |
+| Mars | Libra (7) | ____ | Rahu | Libra (7) | ____ |
+| Mercury | Virgo (6) | ____ | Ketu | Aries (1) | ____ |
+| Jupiter | Scorpio (8) | ____ | | | |
+%emptychart
+====
+### Answer: your chart should look like this
+%kundli s=290 lagna=7 t=12:Sun,Mercury;6:Moon;1:Mars,Venus,Rahu;2:Jupiter;5:Saturn;7:Ketu hl=1y,12b,7p || Mars, Venus and Rahu have sign number 7. This is the rising sign, so they are in **house 1**. // The Sun and Mercury have 6. The sum is 6 − 7 + 1 = 0. Add 12, and you get **house 12**. // Ketu has 1. The sum is 1 − 7 + 1 = −5. Add 12, and you get **house 7**. // Jupiter is in house 2, Saturn is in house 5 and the Moon is in house 6. // Rahu is in house 1 and Ketu is in house 7, so they are opposite each other.
+!caution There are three common mistakes. **First,** people put a planet in the house that has the same number as its sign. They say, "The Sun is in sign 8, so it is in house 8." This is wrong. First find the box where 8 is written. **Second,** people fill the numbers in the direction of the clock. Always start on the left and go against the clock. **Third,** people forget Rahu or Ketu. Count nine planets at the end.
+!tip An app shows many charts. In the beginning open only the one called **"Lagna chart"**. Some apps call it "Rashi chart", "Birth chart" or "D1". In a chart called "Chalit" or "Moon chart", the planets can sit in other boxes. Please leave those charts for later.
+===
+## Now read a finished chart
+You can place planets now. The next skill is the reverse. Look at a finished chart, and read the house and the sign of each planet.
+%kundli s=250 lagna=3 t=4:Moon;7:Jupiter;10:Saturn hl=4b,7g,10y || Gemini (3) is rising. // The **Moon** is in house 4. The number there is 6, so its sign is Virgo. // **Jupiter** is in house 7. The number is 9, so its sign is Sagittarius. // **Saturn** is in house 10. The number is 12, so its sign is Pisces.
+!remember Always write two things about every planet: **which house** it is in and **which sign** it is in. Most of the rules in this book use these two facts.
+===
+## Charts that look different
+A South Indian chart has another shape. In that chart the signs stay in fixed places and the houses move. Both charts hold the same information. It is like one address written in two languages.
+| | North Indian chart | South Indian chart |
+| Shape | It has diamonds and triangles. | It has twelve square boxes. |
+| What stays fixed | Houses | Signs |
+| Where the rising sign is | It is always at the top centre. | It is in the box with a slanting line or the word "Lagna". |
+| Use in this book | We use this one everywhere. | You only need to recognise it. |
+!tip Always choose "North Indian style" in your app. When you look at the same kind of chart every day, your eyes learn it faster.
+## Quick guide: Chapter 3
+| What you want to find | How to find it |
+| House 1 | It is the diamond at the top centre. |
+| Other houses | Start on the left and count against the clock. |
+| Rising sign | It is the number printed in house 1. |
+| Sign in any house | Add the house number to the rising sign and take away 1. |
+| Sign number of a planet | Take away the ayanamsha, divide by 30 and add 1 to the full signs. |
+| Where a planet goes | It goes in the box that has its sign number. |
+| House of a planet | Take the rising sign from the planet's sign and add 1. If the answer is 0 or less, add 12. |
+?? Is the number inside a box a house number or a sign number? :: It is a sign number.
+?? Which house is the diamond at the bottom centre? :: It is house 7.
+?? The rising sign is 7. Which sign is in house 1? :: It is Libra.
+?? The rising sign is 7. Which sign is in house 6? :: The sum is 7 + 6 − 1 = 12, so it is Pisces.
+?? The rising sign is 4 and Jupiter is in sign 9. Which house is Jupiter in? :: The sum is 9 − 4 + 1 = 6, so it is in house 6.
+?? The rising sign is 10 and Saturn is in sign 2. Which house is Saturn in? :: The sum is 2 − 10 + 1 = −7. Add 12, and it is in house 5.
+?? A planet is at 100 degrees in the Indian count. What is its sign number? :: Three full signs make 90 degrees, so it is in sign 4, Cancer, at 10 degrees.
+?? Which planet has the short name "Ma"? :: It is Mars.
