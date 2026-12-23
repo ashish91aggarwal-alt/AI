@@ -1,0 +1,72 @@
+@ch 15 | Timing by dasha | The running planets must have a link with marriage before you name a period.
+@can list the marriage planets of a chart; find which antardashas can bring marriage; rank them from strong to weak
+
+>> You know from the basic course that a dasha shows which planet is speaking. For marriage the question becomes: which planets have the right to speak about it?
+
+A [[marriage planet|a planet that has a link with marriage in one chart, so its dasha can bring marriage]] is any planet from this list.
+
+| Link | Weight |
+| It is the lord of house 7. | High |
+| It sits in house 7. | High |
+| It is Venus. | High |
+| It looks at house 7 or sits with its lord. | Medium |
+| It is the lord of house 2 or the Moon. | Medium |
+| It owns the birth sign or the Navamsha sign that holds the lord of house 7. | Medium |
+| It is the lord of house 9 or 10, when the earlier periods have not worked. | Low |
+
+!rule B.V. Raman, How to Judge a Horoscope, volume 2, pages 25 and 26 :: Marriage may come in the dasha of the planet that owns the birth sign or the Navamsha sign of the lord of house 7, in that of Venus or the Moon, in that of the lord of house 2, or in that of a planet in house 7 or with its lord.
+
+!rule Phaladeepika 10.13 :: Marriage may come in the dasha of a planet that sits in house 7, looks at it or owns it.
+
+===
+## List the marriage planets
+%kundli s=220 chart=rohan hl=7b || We make the list for **Rohan**. // Go through every line of the first table and write the planet that fits.
+%data rel_rohan
+
+The Sun, Rahu and Ketu have no link. Jupiter has the most links, so its dasha is the best base for marriage.
+
+====
+## Read the two levels
+The mahadasha gives the background. The antardasha brings the event. For marriage, the lord of the antardasha usually matters more.
+
+%flow Mahadasha::Does it have a link? > Antardasha::Does it have a link? > Both linked::This is a strong period. > One linked::This is a possible period. > None linked::Wait for another period.
+
+^ P.V.R. Narasimha Rao, Lessons on Vedic Astrology, volume 2, page 95, for the weight of the antardasha
+
+Rohan's mahadasha of Jupiter runs from 17 February 2019 to 17 February 2035. Jupiter is the lord of house 7, so the whole period has a link. We only have to choose the antardasha.
+
+%data ads_rohan
+
+%steps Remove the weak ones :: Ketu, the Sun and Rahu have no link. || Rank the rest :: Venus is first. It is the natural ruler of marriage and is strong. The Moon is second. Mars is third. || Look at the dates :: Venus begins on 30 December 2026 and ends on 30 August 2029. || Write the result :: This is a strong period, because both levels are linked.
+
+===
+## A harder case
+%data ads_asha
+
+Asha's mahadasha and antardasha are both Saturn until 11 March 2029. Saturn looks at house 7. It also owns Capricorn, the Navamsha sign that holds Mars, the lord of house 7. So the period is linked, but Saturn is slow. The result is possible, and it comes with effort.
+
+After it comes Saturn with Mercury. Mercury has no link. That period is weaker for marriage, although it is not empty for the rest of life.
+
+!remember A period without a link does not forbid marriage. It means that the chart gives no special support at that time. People also marry in such periods.
+
+## When no good period is near
+%steps Look one level deeper :: Every antardasha has nine smaller parts called pratyantar dashas. A linked planet may rule a few months. || Look at the transit :: Chapter 16 shows how to do this. || Be honest :: Say that you see no strong support in the near future, and suggest what the client can do meanwhile.
+
+====
+## Find the pratyantar dates
+A pratyantar dasha is a part of an antardasha. Your app prints it. The rule for its length is simple: multiply the length of the antardasha by the years of the planet and divide by 120.
+
+%steps Take the antardasha :: Rohan's Venus antardasha lasts 32 months. || Take the planet :: Jupiter has 16 years. || Multiply and divide :: 32 times 16 is 512. Divided by 120 it is about 4 months and 8 days. || Place it :: The order begins with Venus and follows the usual sequence: Venus, Sun, Moon, Mars, Rahu, Jupiter, Saturn, Mercury, Ketu.
+
+!caution Do not name a week from this level. If the birth time is wrong by a few minutes, these small dates move by days or weeks.
+
+====
+## Practice
+%kundli s=225 chart=kabir || Kabir's list and his periods are printed below.
+%data ads_kabir
+
+?? Kabir's running period on 22 December 2026 is Mars with the Moon. Is it linked? :: Yes. Mars sits in house 7, and the Moon is a natural ruler and the lord of house 2. Both levels are linked.
+?? When does this period end? :: It ends on 13 July 2027.
+?? The next period is Rahu with Rahu. What do you say about it? :: Rahu has no link with marriage in his chart, so the support is weaker until 25 March 2030.
+?? Which later period is strong, and why? :: Rahu with Jupiter begins on 25 March 2030. Jupiter owns house 7 and looks at it.
+?? The mahadasha has a link and the antardasha has none. How do you describe it? :: It is a possible period, but not a strong one.

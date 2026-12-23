@@ -1,0 +1,68 @@
+@ch 9 | Ghar ka shape, height aur hisse | Kamre tay karne se pehle builder outline, khula yard, height aur material chunta hai.
+@can purane ghar ke types pehchanna; khula yard sahi jagah rakhna; floors, pillars aur windows check karna; building ka material sambhal kar chunna
+>> Purane ghar yard ke chaaron taraf lambe kamron ki tarah bante the. Aaj ke ghar mein bhi yeh idea kaam aata hai, kyunki yeh batata hai ki weight kahan rakhna hai aur khuli jagah kahan.
+## Ek se chaar wing wale ghar
+[[wing|yard ki ek side par kamron ka ek lamba block]] ko purani books mein shala kehte hain. Ghar mein ek, do, teen ya chaar wings ho sakti hain.
+%wings 4 || S :: Ek wing :: Khula yard north mein hai. || S,W :: Do wings :: Khula yard north aur east mein hai. || S,W,E :: Teen wings :: North side khuli rehti hai. || S,W,N,E :: Chaar wings :: Khula yard centre mein hai.
+!rule Vishwakarma Prakash 2.120-125 :: Do wings south aur west mein hoti hain. Teen wings south, west aur north mein hoti hain. Centre mein kuch nahi banate.
+!rule Vishwakarma Prakash 2.186-187 :: North wing ke bina teen wing wala ghar achha hai. East wing ke bina teen wing wala ghar bhi achha hai.
+!rule Vishwakarma Prakash 2.188-189 :: South wing ya west wing ke bina teen wing wala ghar nahi chunte.
+%flow Ek sawaal::Kaun si side khuli chhodi hai? > North ya east::Subah ki roshni andar aati hai, isliye plan achha hai. > South ya west::Weight galat side par hai, isliye plan weak hai.
+!example Rohan chhote garden ke saath L shape ka ghar chahte hain. Kamre south aur west mein hon, to garden north-east mein aata hai. Vishwakarma Prakash 2.172-173 mein is plan ka naam Siddhartha hai, aur wahan iski taareef hai.
+===
+## Kaun si wing pehle banti hai
+!rule Vishwakarma Prakash 2.171 :: Pehle south wing banaiye, phir west, phir north, aur aakhir mein east.
+Aaj bhi ghar alag-alag stage mein bane, to yahi order kaam karta hai. South-west hisse se shuru kijiye. North-east ko aakhir ke liye chhodiye, aur use halka rakhiye.
+%plan s=280 r=0,5,4,4,First,g;0,0,4,4.4,Third,y;4.6,5,4.4,4,Second,g;4.6,0,4.4,4.4,Open_or_last,b || **Pehle:** South-west hissa banta hai. // **Doosra:** Phir south-east hissa. // **Teesra:** Phir north-west hissa. // **Aakhir:** North-east khula rehta hai, ya end mein wahan halka kamra banta hai.
+## Ghar ke chaaron taraf khuli jagah
+| Side | Khuli jagah |
+| North | Yahan zyada jagah chhodiye. |
+| East | Yahan zyada jagah chhodiye. |
+| South | Kam jagah kaafi hai. |
+| West | Kam jagah kaafi hai. |
+!tip Road aur padosi se kitni distance chhodni hai, iske aapke city ke building rules hote hain. Woh rules hamesha pehle aate hain.
+===
+## Height aur floors
+%steps South-west ko ooncha rakhiye :: South aur west ka hissa north aur east se ooncha ho sakta hai. || Upar ka floor kam kijiye :: Upar wala floor apne neeche wale floor se thoda kam ooncha hota hai. || First floor ki jagah chuniye :: Ek hi hisse par upar ka floor banana ho, to south-west hissa chuniye. || North-east ko halka rakhiye :: Upar ke floor par north-east mein terrace ya balcony theek hai.
+!rule Vyavsayik Vastu by Pramod Kumar Sinha, page 85 :: Har upar wala floor apne neeche wale se one twelfth kam ooncha hota hai.
+!rule Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 148 :: First floor south-west hisse ke upar jaata hai. North-east mein balcony theek hai.
+!example Ground floor 12 feet ooncha hai. 12 ka one twelfth 1 foot hai, isliye upar wala floor 11 feet ooncha ho sakta hai.
+%plans 2 || r=0,3.6,5.4,5.4,Two_floors,g;5.4,3.6,3.6,5.4,One_floor,n;0,0,5.4,3.6,One_floor,n;5.4,0,3.6,3.6,Terrace,b :: Achha balance :: South-west ooncha hai. || r=5.4,0,3.6,3.6,Two_floors,r;0,0,5.4,3.6,One_floor,n;0,3.6,9,5.4,Open_yard,n :: Weak balance :: North-east ooncha hai.
+===
+## Pillar, beam aur seedhiyan
+%cards 2 || {b}Pillars :: Ghar ke centre mein ya main door ke theek saamne koi pillar nahi hota. || {b}Beams :: Bed, desk ya chulha bhaari beam ke theek neeche mat rakhiye. False ceiling use dhak sakti hai. || {b}Seedhiyan :: Chadhte time seedhiyan clockwise mudti hain. Woh centre mein kabhi nahi hotin. || {b}Pehla pillar :: Pehla pillar south-east mein khada karte hain.
+!rule Vishwakarma Prakash 7.50-52 :: Pehla pillar south-east mein jaata hai.
+!rule Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 147-148 and 173 :: Beam ke neeche mat baithiye. Seedhiyan clockwise mudti hain aur unke steps odd number mein hote hain.
+Pillars ke number par books alag baat kehti hain. Mayamata 15.56 ghar mein odd number chahti hai, aur Bhavan Bhaskar, page 60, even number chahti hai. Number engineer par chhod dijiye.
+## Windows aur hawa
+!rule Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 175 :: Saari windows ek hi height par rakhiye.
+%plan s=270 lab=N:Large_windows;E:Large;S:Small_windows;W:Small r=2.6,2.6,3.8,3.8,Air_moves_across,b || Badi windows north aur east mein hoti hain, taaki halki roshni andar aaye. // Chhoti windows south aur west mein hoti hain, jahan dopahar garam hoti hai. // Aamne-saamne ki deewaron par do windows hon, to hawa kamre ke aar-paar jaati hai.
+===
+## Building ka material
+%cards 2 || {g}Yeh chuniye :: Nayi bricks, achhi wood aur achha cement use kijiye. Ho sake to saare doors ek hi wood ke banaiye. || {y}Dhyan se :: Purani bricks aur purani wood mein cracks aur keede chhupe ho sakte hain. Builder se unhe test karwaiye.
+!rule Bhavan Bhaskar by Rajendra Kumar Dhawan, page 61 :: Nayi aur purani bricks milani nahi chahiye. Aur koi raasta na ho, to purani bricks neeche lagti hain.
+!rule Sampurna Vastushastra by Bhojraj Dwivedi, page 83 :: Jahan tak ho sake, saare doors ke liye ek hi kind ki wood lijiye.
+Mayamata 15 aur Samarangana Sutradhara, chapter 6, yeh bhi batati hain ki wood ke liye tree kaise chunte the. Aaj law kai trees ko protect karta hai, isliye legal wood hi khareediye.
+## Ghar mein pictures aur colours
+Samarangana Sutradhara, chapter 34, ghar ke andar pyaari pictures chahti hai. War, dukh aur jungli hamle ki pictures nahi chunte.
+| Kamra ya side | Aasaan choice |
+| North aur north-west | White aur cream |
+| East aur north-east | White, light yellow |
+| South-east | Cream, peach, orange |
+| South aur south-west | Cream, light brown |
+| Centre | White |
+!tip Halke colours zyada roshni failate hain, aur chhota kamra bada lagta hai. Colour table ek simple modern guide hai, aur family ki apni pasand pehle aati hai.
+===
+?? Ghar mein teen wings hain, aur east side khuli hai. Kya plan achha hai? :: Haan. Vishwakarma Prakash 2.186-187 ise accept karti hai.
+?? Family terrace par ek kamra banana chahti hai. Unhe kaun sa hissa chunna chahiye? :: Engineer haan kahe, to south-west hissa chunna chahiye.
+?? Ground floor 10 feet ooncha hai. Upar wala floor kitna ooncha ho? :: 10 feet ka one twelfth 10 inch hai, isliye upar wala floor lagbhag 9 feet 2 inch ooncha hoga.
+?? Bed ke upar beam hai. Sabse aasaan jawab kya hai? :: Bed hata dijiye. Woh na hat sake, to beam ko false ceiling se dhak dijiye.
+?? City ka rule south mein zyada khuli jagah maangta hai. Kaun sa rule chalega? :: City ka rule chalega.
+## Building ki quick guide
+| Hissa | Achhi practice |
+| Outline | Yeh rectangle hai, ya L shape jisme khula hissa north-east mein hai. |
+| Weight | South aur west zyada weight uthate hain. |
+| Upar ka floor | Yeh neeche wale floor se one twelfth kam ooncha hai. |
+| Seedhiyan | Yeh clockwise mudti hain aur centre se bahar hain. |
+| Windows | Badi windows north aur east mein hain. |
+| Material | Yeh achha, legal aur check kiya hua hai. |

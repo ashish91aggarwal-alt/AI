@@ -28,7 +28,9 @@ UNFRIENDLY = {"Horse": {"Cow", "Tiger", "Lion"}, "Elephant": {"Tiger"},
               "Lion": {"Horse", "Sheep", "Dog", "Cat", "Cow", "Tiger", "Deer"}}
 FRIENDLY = [{"Horse", "Serpent"}, {"Horse", "Deer"}, {"Horse", "Monkey"},
             {"Elephant", "Sheep"}, {"Elephant", "Serpent"}, {"Elephant", "Buffalo"},
-            {"Elephant", "Monkey"}, {"Sheep", "Cow"}, {"Sheep", "Buffalo"}, {"Sheep", "Mongoose"}]
+            {"Elephant", "Monkey"}, {"Sheep", "Cow"}, {"Sheep", "Buffalo"}, {"Sheep", "Mongoose"},
+            {"Cow", "Buffalo"}, {"Cow", "Deer"}, {"Cat", "Deer"},
+            {"Cat", "Monkey"}, {"Monkey", "Mongoose"}]
 VARNA = {3: 4, 7: 4, 11: 4, 0: 3, 4: 3, 8: 3, 1: 2, 5: 2, 9: 2, 2: 1, 6: 1, 10: 1}
 
 

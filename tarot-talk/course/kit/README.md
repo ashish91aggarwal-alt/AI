@@ -6,6 +6,7 @@ Read `RULES.md` before writing a word.
 2. For a course that follows the basic course, set `"knowsBasic": true` and list its own new words in `lexicon.json`, for example `[["pada lagna","pada lagnas?"]]`. The checker then wants each word explained with `[[word|meaning]]` before it is used.
 3. Charts: put `charts.json` in the course folder and point `"charts"` to that folder. `../basic/charts.json` holds the 20 made-up people of the basic course (Rohan, Meera, Kabir and others). New people: `charts.py`. Then run `python3 score.py <folder>`.
 4. Own tables: `facts.js` next to the pages, `module.exports=M=>({name:()=>["| A | B |","| 1 | 2 |"]})`, printed with `%data name`.
+   Own page parts: `comps.js` next to the pages, `module.exports=(K,M,W)=>({name:(text,format)=>html})`, used as `%name text`. Own styles: `book.css` next to the pages.
 5. Build: `export NODE_PATH=$(npm root -g); node make.js ../<course>/en` (whole book) or `... 3-4 part` (chapters 3 and 4 as `part.pdf`). The PDF goes to `../<course>/out/`.
 6. Look: `./sheet.sh book.pdf look.png 7 40 1-35`.
 
@@ -44,6 +45,9 @@ Read `RULES.md` before writing a word.
 House colours are fixed: 1, 5, 9 green; 4, 7, 10 blue; 6, 8, 12 red; 2, 3, 11 yellow. `p` (purple) and `n` (light brown) are free for anything else.
 
 A table whose first column holds only numbers gets a narrow first column, and a table with long first cells and short values gets a wide one. This happens by itself. Use `====` before answers that must start on their own page.
+
+## A course in two volumes
+Write `@volume 1 | Subtitle | One sentence for the cover.` as the first line of the first file, and `@volume 2 | ...` as the first line of the file where the second volume starts. The build then writes `NAME-volume-1.pdf` and `NAME-volume-2.pdf`. Each volume has its own cover and its own page numbers, and `%toc` lists only the chapters of its own volume, so put `@sec Contents` and `%toc` in both. A page number that points to the other volume is printed as "page 45 of Volume 1" without a link. `%glossary` at the end of Volume 1 prints the words up to that place, and at the end of Volume 2 it prints all words. Messages of the checker show the page as `2-45`. See `../basic/en/00.txt`, the end of `22.txt` and the start of `23.txt`.
 
 ## Practice sheet book
 Every course has one book of practice sheets with full answers. `example-practice/` shows every drill, `../basic/en-practice/` is a whole book, and `../basic/practice/` holds its 36 new made-up people, three for each rising sign.

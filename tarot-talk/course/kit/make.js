@@ -3,15 +3,19 @@
 const fs=require("fs"),path=require("path"),{chromium}=require("playwright");
 const args=process.argv.slice(2);if(!args[0]){console.log("node make.js <book folder> [0-99] [name]");process.exit(2);}
 const BD=path.resolve(args[0]),range=(args[1]||"0-99").split("-").map(Number),B=JSON.parse(fs.readFileSync(BD+"/book.json"));
-const out=args[2]||B.file||path.basename(BD),OUT=path.resolve(BD,B.out||"../out"),W={...require("./lang")[B.lang||"en"],...(B.words||{})};
+const out=args[2]||B.file||path.basename(BD),OUT=path.resolve(BD,B.out||"../out"),W={...require("./lang")[B.lang||"en"],...(B.words||{})}; // a book may rename the fixed words, for example "Level" to "Part"
 const TH=typeof B.theme==="object"?B.theme:JSON.parse(fs.readFileSync(__dirname+"/themes.json"))[B.theme||"basic"];
 const K=require("./comps")(TH,W);
+// a course may add its own drawings: "draw": "../draw.js" in book.json, a file that exports (theme, words, comps) => ({name(a,f){...}})
+if(B.draw)Object.assign(K.C,require(path.resolve(BD,B.draw))(TH,W,K));
 const shade=(hex,k)=>"#"+[1,3,5].map(i=>Math.round(parseInt(hex.substr(i,2),16)*(1-k)+(k<0?0:255*k*.55)).toString(16).padStart(2,"0")).join("");
 const LV=(B.levels||["Start"]).map((n,i)=>[TH.levels?TH.levels[i]:i%2?shade(TH.main,.22):TH.main,n]);
 // a book may bring its own facts (master.js), words that need explaining (lexicon.json) and extra style rules (style.json)
 const CD=path.resolve(BD,B.charts||"."),CJ=f=>fs.existsSync(CD+"/"+f)?JSON.parse(fs.readFileSync(CD+"/"+f)):{};
 const load=(f,d)=>fs.existsSync(BD+"/"+f)?JSON.parse(fs.readFileSync(BD+"/"+f)):d;
 const M=require("./master")(B.lang||"en",CJ("score.json"));if(fs.existsSync(BD+"/facts.js"))Object.assign(M.DATA,require(BD+"/facts.js")(M));
+// a book may also bring its own page parts: comps.js, module.exports=(K,M,W)=>({name:(text,format)=>html}), and its own book.css
+if(fs.existsSync(BD+"/comps.js"))Object.assign(K.C,require(BD+"/comps.js")(K,M,W));
 const ST=JSON.parse(fs.readFileSync(`${__dirname}/style-${B.lang||"en"}.json`)),SX=load("style.json",{});
 const STYLE={spelling:{...ST.spelling,...SX.spelling},banned:[...ST.banned,...(SX.banned||[])]};
 // a course for students who finished the basic course sets "knowsBasic": true and lists only its own new words in lexicon.json
@@ -34,9 +38,9 @@ function flush(){if(!quiz.length)return;const q=quiz,n0=qfrom;quiz=[];qfrom=1;
   push(`<h2 class="qz">${W.quiz}</h2>`,{keep:true});push(`<ol class="q" start="${n0}">${q.map(x=>`<li>${fmt(x[0])}</li>`).join("")}</ol>`,{keep:true});   // questions move with their answers, so both stay on one page
   push(`<div class="ans"><b>${W.answers}:</b> ${q.map((x,i)=>`<b>${i+n0}.</b> ${fmt(x[1])}`).join(" ")}</div>`);}
 // master facts and style gate: same names, spellings and facts on every page
-const expand=t=>t.replace(/^%data (\w+)$/gm,(_,k)=>{if(!M.DATA[k])throw Error("no data "+k);return M.DATA[k]().join("\n")+"\n";});
+const expand=t=>t.replace(/^%data (\w+)$/gm,(_,k)=>{if(!M.DATA[k])throw Error("no data "+k);return "\n"+M.DATA[k]().join("\n")+"\n";});
 const SPELL=new Map(Object.entries(STYLE.spelling).filter(([a,b])=>a!==b.toLowerCase())),BAN=STYLE.banned.map(([re,why])=>[new RegExp(re),why]);
-function lint(txt,file){txt.split("\n").forEach((l,i)=>{const w=file+":"+(i+1);if(l.startsWith("%%"))return;const body=l.replace(/^%\w+/,"");
+function lint(txt,file){txt.split("\n").forEach((l,i)=>{const w=file+":"+(i+1);if(l.startsWith("%%"))return;const body=(SX.titles||[]).reduce((b,t)=>b.split(t).join(""),l.replace(/^%\w+/,""));   // a book may bring its own set phrases as "titles" in style.json
   for(const x of (ST.titles||[]).reduce((b,t)=>b.split(t).join(""),body).replace(/\|[^\]|]*\]\]/g,"]]").match(/(?<![\w\/#])[A-Za-z]+(?![\w=])/g)||[]){const v=SPELL.get(x.toLowerCase());if(v)style.push(`${w} spelling ${x} -> ${v}`);}
   for(const [re,why] of BAN){const m=body.match(re)||body.match(new RegExp(re.source,"i"));if(m)style.push(`${w} "${m[0]}": ${why}`);}
   let m;if((m=l.match(/^%sign (\d+) \| (.+)$/))&&m[2].trim()!==M.SIGNWORD[m[1]-1])style.push(`${w} sign words differ from master.js: ${m[2]}`);
@@ -92,13 +96,13 @@ if(!NOLINT)stream.forEach((s,ix)=>{if(s.def){for(const [k,re] of LEX)if(new RegE
 const fdir=__dirname+"/fonts";
 const face=(fam,pkg,w,sub="latin",st="normal")=>`@font-face{font-family:"${fam}";font-weight:${w};font-style:${st};src:url(data:font/woff2;base64,${fs.readFileSync(`${fdir}/${pkg}-${sub}-${w}-${st}.woff2`).toString("base64")})}`;
 const fonts=[face("Cinzel","cinzel",600),face("Cinzel","cinzel",700),...[400,500,600,700].map(w=>face("Poppins","poppins",w)),face("Noto Sans Symbols","noto-sans-symbols",500,"symbols")].join("\n");
-const css=`:root{--main:${TH.main};--deep:${TH.deep};--gold:${TH.gold};--shine:${TH.shine};--paper:${TH.paper}}`+fs.readFileSync(__dirname+"/book.css","utf8")+(B.practice?"\n.gt tr:has(td:empty){height:39px}.gt tr:has(td:empty)>*{vertical-align:middle}":"")+(B.css||"");
+const css=`:root{--main:${TH.main};--deep:${TH.deep};--gold:${TH.gold};--shine:${TH.shine};--paper:${TH.paper}}`+fs.readFileSync(__dirname+"/book.css","utf8")+(B.practice?"\n.gt tr:has(td:empty){height:39px}.gt tr:has(td:empty)>*{vertical-align:middle}":"")+(B.css||"")+(fs.existsSync(BD+"/book.css")?fs.readFileSync(BD+"/book.css","utf8"):"");
 const cover=K.wheel(235,{gold:TH.shine,pale:"#fbf3da"});
 (async()=>{
  const b=await chromium.launch(),p=await b.newPage({viewport:{width:794,height:1123}});
  await p.setContent(`<!doctype html><html lang="${B.lang==="hi"?"hi-Latn":"en"}"><head><meta charset="utf-8"><title>${COVER[0]}: ${COVER[1]}, Tarot Talk By Sakshi</title><style>${fonts}\n${css}</style></head><body></body></html>`);
  await p.emulateMedia({media:"print"});await p.evaluate(()=>Promise.all([...document.fonts].map(f=>f.load())));
- const rep=await p.evaluate(({blocks,toc,LV,cover,mini,full,COVER,W,NOLINT})=>{
+ const rep=await p.evaluate(({blocks,toc,LV,cover,mini,full,COVER,W,NOLINT,names})=>{
   let pages=[],cur=null,inn=null;const H=()=>inn.clientHeight;
   const mk=(o)=>{const s=document.createElement("section");s.className="page"+(o.cls?" "+o.cls:"");s.style.setProperty("--pc",LV[o.level][0]);s.innerHTML=(o.level&&!o.cls?`<div class="tabs">${LV.slice(1).map((l,i)=>`<i style="background:${l[0]}" class="${i+1===o.level?"on":""}">${i+1}</i>`).join("")}</div>`:"")+`<div class="in"></div><footer><span>Tarot Talk By Sakshi</span><span>${o.run||""}</span><b></b></footer>`;document.body.appendChild(s);pages.push(s);cur=s;inn=s.querySelector(".in");s._o=o;s.dataset.vol=o.vol||0;return s;};
   const over=()=>{const l=inn.lastElementChild;return l&&l.offsetTop+l.offsetHeight>H()+1;};
@@ -149,10 +153,10 @@ const cover=K.wheel(235,{gold:TH.shine,pale:"#fbf3da"});
    if(l.offsetTop+l.offsetHeight>n.clientHeight+3)wide.push(lab(s)+": below the page end: "+l.textContent.slice(0,40));
    n.querySelectorAll("*").forEach(e=>{if(e.closest("svg"))return;const r=e.getBoundingClientRect();if(r.width&&(r.right>b.right+2||r.left<b.left-2))wide.push(lab(s)+":"+e.tagName+"."+e.className+":"+e.textContent.slice(0,30));if(["P","LI","TD","DD"].includes(e.tagName)&&!e.classList.contains("src")&&parseFloat(getComputedStyle(e).fontSize)<16)small.add(e.tagName+"."+e.className+":"+e.textContent.slice(0,30));});});
   // complete sentences only: running text must end like a sentence, a table cell of four or more words too
-  const half=[];if(!NOLINT)pages.forEach((s,i)=>{if(s._o.cls)return;s.querySelectorAll(".in p,.in ul>li,.in ol>li,.in td,.hf span").forEach(e=>{if(e.closest(".can,.lvl,.kcap,.facts,.src")||e.classList.contains("src")||e.querySelector("p"))return;const t=e.textContent.trim(),w=t.split(/\s+/).filter(x=>/[A-Za-z]/.test(x)).length,cell=e.tagName==="TD"||e.tagName==="SPAN";const list=/,/.test(t)&&t.split(/, | and | aur /).every(x=>x.split(" ").length<=4)||/^[A-Z][\w ]+ (Chapter )?\d+[\d.-]*(,|$)/.test(t);if(!w||/_{6}/.test(t)||cell&&(/^The person's own planet/.test(t)||/^Client ka apna planet/.test(t)||w<4||list||/^[+−\d]/.test(t))||/^[\w ,'()/+-]{1,28}:$/.test(t))return;if(!/[.?!:…]["”')]*$/.test(t))half.push(`page ${lab(s)}: ${t.slice(0,80)}`);});});
+  const half=[];if(!NOLINT)pages.forEach((s,i)=>{if(s._o.cls)return;s.querySelectorAll(".in p,.in ul>li,.in ol>li,.in td,.hf span").forEach(e=>{if(e.closest(".can,.lvl,.kcap,.facts,.src")||e.classList.contains("src")||e.querySelector("p"))return;const t=e.textContent.trim(),w=t.split(/\s+/).filter(x=>/[A-Za-z]/.test(x)).length,cell=e.tagName==="TD"||e.tagName==="SPAN";const list=/,/.test(t)&&t.split(/, | and | aur /).every(x=>x.split(" ").length<=4)||/^[A-Z][\w ]+ (Chapter )?\d+[\d.-]*(,|$)/.test(t);if(!w||/_{6}/.test(t)||cell&&(/^The person's own planet/.test(t)||/^Client ka apna planet/.test(t)||w<4||list||/^[+−\d]/.test(t))||/^[\w ,'()/+-]{1,28}:$/.test(t))return;if(cell&&!t.replace(new RegExp(`\\b(${names}|and|aur)\\b|[, ()\\d]`,"g"),""))return;if(!/[.?!:…]["”')]*$/.test(t))half.push(`page ${lab(s)}: ${t.slice(0,80)}`);});});
   document.querySelectorAll("[data-far]").forEach(e=>e.removeAttribute("href"));   // the volumes are separate files, so a link between them would go nowhere
   return {half,n:pages.length,vols:Object.entries(count).filter(x=>+x[0]),tall,wide:wide.slice(0,20),small:[...small].slice(0,10),fill,starts:toc.filter(x=>x.ch).map(x=>{const t=document.getElementById("ch"+x.ch);return x.ch+":"+(t?at(t):"-")}).join(" ")};
- },{blocks,toc,LV,cover,mini:K.kundli(150,{line:TH.shine,bg:TH.deep,sw:1.6}),full:range[0]===0,COVER,W:JSON.parse(JSON.stringify(W)),NOLINT});
+ },{blocks,toc,LV,cover,mini:K.kundli(150,{line:TH.shine,bg:TH.deep,sw:1.6}),full:range[0]===0,COVER,W:JSON.parse(JSON.stringify(W)),NOLINT,names:[...Object.values(W.planets),...W.signs].join("|")});
  // a book with any mistake found by the checks is only written as a draft, never as the real PDF
  const name=out+(rep.tall.length||rep.wide.length||rep.small.length||errs.length||style.length||rep.half.length?"-draft":"");
  fs.mkdirSync(OUT,{recursive:true});fs.writeFileSync(`${OUT}/${name}.html`,await p.content());

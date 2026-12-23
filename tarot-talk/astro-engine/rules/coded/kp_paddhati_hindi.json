@@ -1,0 +1,304 @@
+{
+ "file": "kp_paddhati_hindi",
+ "coder": "modern batch",
+ "live": true,
+ "live_note": "Drive modern run R8, checked and switched on 22 Dec 2026",
+ "new_vocab": {},
+ "entries": {
+  "kp_paddhati_hindi_1": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:significations",
+   "status": "not_built",
+   "needs": "house groups for this matter not in kp.judge",
+   "data": "good 1,2,3,6,10,11; bad 4,5,7,8,9,12",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "kp_paddhati_hindi_2": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "not_built",
+   "needs": "degree aspects of the sub lord onto the star lord's houses",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "kp_paddhati_hindi_3": {
+   "domain": "method",
+   "maps_to": "engine/kp_timing.py:ruling_planets",
+   "status": "not_built",
+   "needs": "strength ranking of ruling planets",
+   "data": "asc star > asc lord > Moon star > Moon sign > day",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "kp_paddhati_hindi_4": {
+   "domain": "method",
+   "maps_to": "engine/kp_timing.py:ruling_planets",
+   "status": "not_built",
+   "needs": "sub lord of each ruling planet and 8th/12th-from-house significations",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "kp_paddhati_hindi_5": {
+   "domain": "method",
+   "maps_to": "engine/kp_timing.py:ruling_planets",
+   "status": "not_built",
+   "needs": "retrograde state of the ruling planet's sub lord",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "kp_paddhati_hindi_6": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py:evaluate",
+   "status": "not_built",
+   "needs": "orb-based KP aspects",
+   "data": "applying/separating: Sun 12/17, Moon 8/12, others 6/8",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "kp_paddhati_hindi_7": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "not_built",
+   "needs": "1st cusp sub lord sitting in the star of an eclipsed planet",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "kp_paddhati_hindi_8": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "not_built",
+   "needs": "2nd cusp sub lord sitting in the star of an eclipsed planet",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "kp_paddhati_hindi_9": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "not_built",
+   "needs": "3rd cusp sub lord sitting in the star of an eclipsed planet",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "kp_paddhati_hindi_10": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "not_built",
+   "needs": "4th cusp sub lord sitting in the star of an eclipsed planet",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "kp_paddhati_hindi_11": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "not_built",
+   "needs": "5th cusp sub lord sitting in the star of an eclipsed planet",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "kp_paddhati_hindi_12": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "not_built",
+   "needs": "6th cusp sub lord sitting in the star of an eclipsed planet",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "kp_paddhati_hindi_13": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "not_built",
+   "needs": "7th cusp sub lord sitting in the star of an eclipsed planet",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "kp_paddhati_hindi_14": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "not_built",
+   "needs": "8th cusp sub lord sitting in the star of an eclipsed planet",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "kp_paddhati_hindi_15": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "not_built",
+   "needs": "9th cusp sub lord sitting in the star of an eclipsed planet",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "kp_paddhati_hindi_16": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "not_built",
+   "needs": "10th cusp sub lord sitting in the star of an eclipsed planet",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "kp_paddhati_hindi_17": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "not_built",
+   "needs": "11th cusp sub lord sitting in the star of an eclipsed planet",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "kp_paddhati_hindi_18": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "not_built",
+   "needs": "12th cusp sub lord sitting in the star of an eclipsed planet",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "kp_paddhati_hindi_19": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "not_built",
+   "needs": "call/contact house group 3, 9, 11 with negation by 6, 8, 12",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "kp_paddhati_hindi_20": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "not_built",
+   "needs": "star of the lagna lord's sub lord against badhaka/maraka/6/8/12",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "kp_paddhati_hindi_21": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "not_built",
+   "needs": "lagna sub lord's star lord occupying 1 or 11, or signifying 1 and 6",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "kp_paddhati_hindi_22": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "not_built",
+   "needs": "6th sub lord's star lord significations and planet link",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "kp_paddhati_hindi_23": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "not_built",
+   "needs": "8th sub lord's star lord significations",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "kp_paddhati_hindi_24": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:significations",
+   "status": "not_built",
+   "needs": "house groups for this matter not in kp.judge",
+   "data": "longevity houses of self and relatives: self 1,8,12; father 2,9,4; mother 3,6,9,10; brother 2,5,10",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "kp_paddhati_hindi_25": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:significations",
+   "status": "not_built",
+   "needs": "house groups for this matter not in kp.judge",
+   "data": "selling property: 3,5,11",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "kp_paddhati_hindi_26": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:significations",
+   "status": "not_built",
+   "needs": "house groups for this matter not in kp.judge",
+   "data": "money of self and parents: self 1,2,11; mother 1,2,5; father 7,9,10",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "kp_paddhati_hindi_27": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:significations",
+   "status": "not_built",
+   "needs": "house groups for this matter not in kp.judge",
+   "data": "communication and interview: 3,9,11",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "kp_paddhati_hindi_28": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:significations",
+   "status": "not_built",
+   "needs": "house groups for this matter not in kp.judge",
+   "data": "lottery win: 6,10,11",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "kp_paddhati_hindi_29": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:significations",
+   "status": "not_built",
+   "needs": "house groups for this matter not in kp.judge",
+   "data": "competition and speculation: competitive work 2,6,11; speculation 2,5,11; competition 2,6,10,11",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "kp_paddhati_hindi_30": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:significations",
+   "status": "not_built",
+   "needs": "house groups for this matter not in kp.judge",
+   "data": "promotion: 2,10,11",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "kp_paddhati_hindi_31": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:significations",
+   "status": "not_built",
+   "needs": "house groups for this matter not in kp.judge",
+   "data": "change of work or place: type of work 2,11,12; place 2,3,11",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "kp_paddhati_hindi_32": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:significations",
+   "status": "not_built",
+   "needs": "house groups for this matter not in kp.judge",
+   "data": "marital separation: 2,6,12",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "kp_paddhati_hindi_33": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:significations",
+   "status": "not_built",
+   "needs": "house groups for this matter not in kp.judge",
+   "data": "welfare of children: 2,5,9",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "kp_paddhati_hindi_34": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:significations",
+   "status": "not_built",
+   "needs": "house groups for this matter not in kp.judge",
+   "data": "living abroad: permanent 3,7,9,11; temporary 3,9,11,12",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "kp_paddhati_hindi_35": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:significations",
+   "status": "not_built",
+   "needs": "house groups for this matter not in kp.judge",
+   "data": "education level and place: home 4,11; higher at home 8,11; higher abroad 9,11,12",
+   "advisable": true,
+   "weight": 1.0
+  }
+ }
+}

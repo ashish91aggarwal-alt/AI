@@ -24,7 +24,7 @@ function aspectArrows(size,from,to){const id="m"+(++uid),c="#7A1F2B";const [x0,y
 const charts={};
 function drawChart(o){const size=+o.s||250;
   if(o.num1)return kundli(size,{fill:fills(o.hl),nums:{1:o.num1},numFont:16});   // an empty chart: only the number of the rising sign is printed
-  if(o.chart){const c=charts[o.chart];if(!c)throw Error("no chart "+o.chart);const z=o.zoom&&c[o.zoom],li=SIGNS.indexOf(z?z.lagna:c.lagna.sign);const tx={};c.planets.forEach(p=>{const h=z?z.planets[p.name][1]:p.house;(tx[h]=tx[h]||[]).push(NM[p.name]);});tx[1]=[W.rising,...(tx[1]||[])].map((t,i)=>i?t:{t,c:"#8a6a14"});
+  if(o.chart){const c=charts[o.chart];if(!c)throw Error("no chart "+o.chart);const z=o.zoom&&c[o.zoom],li=SIGNS.indexOf(z?z.lagna:c.lagna.sign);const tx={};c.planets.forEach(p=>{const h=z?z.planets[p.name][1]:p.house;(tx[h]=tx[h]||[]).push(NM[p.name]);});tx[1]=[/_(moon|sun)$/.test(o.chart)?(W.house1||"House 1"):W.rising,...(tx[1]||[])].map((t,i)=>i?t:{t,c:"#8a6a14"});
     const many=Math.max(...Object.values(tx).map(v=>v.length));return kundli(size,{fill:fills(o.hl),nums:D.allNums(li),numFont:14,text:tx,font:many>3?12.2:size>=250?14:12.6});}
   if(o.houses){const tx=Object.fromEntries([...Array(12)].map((_,i)=>[i+1,{t:String(i+1),f:20,w:700}]));return kundli(size,{fill:fills(o.hl),text:tx,extra:o.arrows?aspectArrows(size,+o.arrows.split(">")[0],o.arrows.split(">")[1].split(",").map(Number)):""});}
   return kundli(size,{fill:fills(o.hl),nums:o.lagna?D.allNums(+o.lagna-1):{},numFont:14,text:chartText(o.t),font:+o.f||14,extra:o.arrows?aspectArrows(size,+o.arrows.split(">")[0],o.arrows.split(">")[1].split(",").map(Number)):""});}

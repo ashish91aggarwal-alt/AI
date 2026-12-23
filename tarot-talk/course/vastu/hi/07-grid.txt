@@ -1,0 +1,72 @@
+@level 3 | Grid aur door | Aap plan par 81 squares banate hain aur unse main door ki jagah tay karte hain. | haath se 81 squares banana; har side ke bahar wale squares ke naam batana; kisi bhi main door ko judge karna; door ka size aur condition check karna
+@ch 7 | Vastu Purusha aur 81 squares | Purane builders har ghar ke neeche ek soye hue figure ko imagine karte the. Squares dikhate hain ki us figure ka kaun sa hissa kahan hai.
+@can Vastu Purusha ki story sunana; plan par 81 squares banana; centre aur andar ke squares dhoondhna; direction se square padhna
+>> Yeh chapter aapko ek map deta hai. Iska ek bahut practical kaam hai, aur woh hai main door ki jagah tay karna.
+## Story
+!rule Vishwakarma Prakash 1.5-13 and Brihat Samhita 53.2-3 :: Bahut pehle ek bahut bada being ne poori duniya ko dhak liya tha. Dare hue gods ne use zameen par ulta lita kar pakda, aur har god uski body ke ek hisse par baith gaya. Brahma ne uska naam Vastu rakha aur gods ko uska resident banaya.
+Yeh being [[Vastu Purusha|woh figure jise har plot aur ghar ke neeche ulta leta hua maante hain]] hai. Ghar ki common picture mein head north-east mein aur feet south-west mein hain.
+%purusha s=370 || **Head:** Head north-east mein hai. Is corner ko halka aur saaf rakhiye. // **Heart:** Brahma heart par baithte hain, yaani centre mein. Ise khula rakhiye. // **Feet:** Feet south-west mein hain. Weight yahan rakh sakte hain.
+!rule Vishwakarma Prakash 5.1-3 :: Vastu Purusha har plot mein ulta leta hai, aur uska head north-east ki taraf hai.
+Mayamata 7.49 apni 64 squares ki grid mein head ko east mein rakhti hai. Yeh course 81 squares aur north-east wala head leta hai, kyunki Vishwakarma Prakash 5.37 ghar shuru karne aur ghar mein jaane ke liye yahi grid deti hai.
+!caution Client ki body ki taraf ishaara karke use ghar ke kisi corner se kabhi mat jodiye. Yeh figure builder ka map hai. Yeh health test nahi hai.
+===
+## 81 squares banana
+%steps Naapiye :: Ghar ki har side ki andar ki lambai likhiye. || Nau se divide kijiye :: Har side ke nau barabar hisse bante hain. || Sides par mark kijiye :: Chaaron sides par har hisse ke end par chhota mark lagaiye. || Marks jodiye :: Aath lines aadi aur aath lines khadi banaiye. Ab aapke paas 81 squares hain. || Centre mein colour bhariye :: Beech mein teen by teen squares mein colour bhariye.
+!example Rohan ka hone wala ghar west se east 36 feet aur north se south 27 feet hai. 36 ko 9 se divide karne par 4 aata hai, aur 27 ko 9 se divide karne par 3. Plan par har square 4 feet chauda aur 3 feet gehra hai.
+%cards 2 || {n}Step 4: khaali squares :: Aapki drawing mein nau columns aur nau rows hain. || {p}Step 5: centre :: Beech ke nau squares Brahma ke hain.
+%grid s=300 mode=number
+Numbers plan ke north-east corner se shuru hote hain aur bahar ki taraf clockwise chalte hain. Bahar ki ring mein 32 squares hain.
+===
+## Har side par ginti
+Har side clockwise direction mein gini jaati hai, aur har ginti ek corner se shuru hoti hai. Pehle shuru hone wale chaar points yaad kijiye.
+| Side | Ginti kahan se shuru | Ginti kis taraf |
+| East | North-east corner | South |
+| South | South-east corner | West |
+| West | South-west corner | North |
+| North | North-west corner | East |
+Square ka chhota naam side ke pehle letter aur uske number se banta hai. E4 east side ka chautha square hai, jo north-east corner se gina gaya hai. S4 south side ka chautha square hai, jo south-east corner se gina gaya hai.
+!tip Ghar ke andar centre par khade hokar kisi bhi deewar ko dekhiye. Us deewar ki ginti hamesha aapke left hand se right hand ki taraf jaati hai.
+Ise ek baar apni body se check kijiye. Andar se east deewar ki taraf dekhiye. Aapka left hand north ki taraf hai, aur east ki ginti north se shuru hoti hai.
+## Ginti ki practice
+?? West ki ginti kahan se shuru hoti hai? :: South-west corner se shuru hoti hai.
+?? Ghar 45 feet chauda hai. Ek square kitna chauda hai? :: 45 ko 9 se divide karne par 5 aata hai, isliye ek square 5 feet chauda hai.
+?? Aap andar se north deewar dekh rahe hain. Kaun sa hand square N1 ke paas hai? :: Left hand N1 ke paas hai, kyunki ginti north-west se shuru hoti hai.
+===
+## Bahar ke squares ke naam
+Har square ek [[deity|kisi jagah ka khayal rakhne wala god]] ki seat hai. Saare naam ek saath yaad karna zaroori nahi hai. Chaar green squares sabse zyada kaam ke hain.
+%grid s=560 mode=outer hl=E4:g,S4:g,W4:g,N4:g
+Yaad rakhne wale chaar naam hain east mein Mahendra, south mein Grihakshata, west mein Pushpadanta aur north mein Bhallata.
+===
+## Andar ke squares
+%grid s=430 mode=inner
+Centre ke nau squares Brahma ke hain. Centre ke east mein Aryama, south mein Vivasvan, west mein Mitra aur north mein Prithvidhara hain. Centre aur bahar ki ring ke beech har corner mein do deities baithe hain.
+| Jagah | Deities |
+| North-east | Apa aur Apavatsa |
+| South-east | Savitra aur Savita |
+| South-west | Indra aur Indrajaya |
+| North-west | Rudra aur Rajayakshma |
+Bahar ki ring mein 32 aur andar 13, yaani total 45 deities hain.
+!rule Brihat Samhita 53.42-50 and Samarangana Sutradhara, chapter 11 :: 81 squares wale plot mein 45 deities hain. Battis bahar ki ring par aur terah andar hain.
+===
+## Deewar aur pillar kahan nahi hone chahiye
+!rule Mayamata 7.55 :: Vastu Purusha ki body pillars aur deewaron se dabni nahi chahiye.
+!rule Vishwakarma Prakash 7.108-110 :: Ghar ke centre mein pillar ya deewar mat banaiye.
+%plans 2 || r=3,3,3,3,Open,p :: Achha centre :: Beech ki jagah khaali hai. || r=3,3,3,3,,p o=4.5,4.5,Pillar,r :: Weak centre :: Beech mein pillar khada hai.
+Bani hui building mein pillar poori chhat ka weight utha sakta hai. Use mat chhediye. Uske aas-paas saaf rakhiye, achhi roshni rakhiye aur wahan storage mat kijiye.
+!caution Deewar ya pillar badla ja sakta hai ya nahi, yeh structural engineer hi bata sakta hai.
+## Andar ke squares ka modern use
+Unique Bajaj ki modern book Vastu Ki 45 Shaktiyan har square ke liye ghar ka ek use batati hai. Is table mein kuch aasaan use hain.
+| Square | Direction | Suggested use |
+| Prithvidhara | Andar ka north | Sitting ya study |
+| Aryama | Andar ka east | Sitting ya puja |
+| Vivasvan | Andar ka south | Kitchen ya bedroom |
+| Mitra | Andar ka west | Study ya bedroom |
+| Apa aur Apavatsa | North-east | Puja ya garden |
+| Savita aur Savitra | South-east | Kitchen ya dressing |
+| Indra aur Indrajaya | South-west | Study, skill work |
+| Rudra aur Rajayakshma | North-west | Library, guest room |
+!tip Yeh table modern reading hai. Pehle hamesha kamre ki direction check hoti hai, aur square uski baareek detail hai.
+?? Brahma ke kitne squares hain? :: Brahma ke nau squares hain.
+?? Total kitni deities hain? :: Total 45 deities hain, 32 bahar aur 13 andar.
+?? Bahar ke kaun se chaar naam yaad rakhne hain? :: Mahendra, Grihakshata, Pushpadanta aur Bhallata.
+?? Builder bilkul centre mein bhaari pillar rakhna chahta hai. Aap kya suggest karenge? :: Aap poochhenge ki kya engineer kuch bhi banne se pehle use drawing mein hata sakta hai.

@@ -1,0 +1,6367 @@
+{
+ "file": "bphs_45b",
+ "coder": "daily 2026-12-23",
+ "live": false,
+ "live_note": "The BPHS state depends on the ghati of birth (24 minutes) and every chart gets nine of these rules, so the random-chart base (rules/coded_base_rate.json) must be rebuilt before they are weighed. Read today through nakshatra_lore.shayanadi_verse.",
+ "new_vocab": {
+  "after_death_good": {
+   "theme": "longevity",
+   "tone": "+",
+   "client": false,
+   "en": "Classical text speaks of a good state after death",
+   "hi": "ग्रंथ मृत्यु के बाद सद्गति बताता है"
+  },
+  "child_loss": {
+   "theme": "children",
+   "tone": "-",
+   "client": false,
+   "en": "Classical text speaks of loss of a child",
+   "hi": "ग्रंथ संतान की हानि बताता है"
+  },
+  "enemy_trouble": {
+   "theme": "relations",
+   "tone": "-",
+   "client": false,
+   "en": "Trouble or worry from opponents",
+   "hi": "विरोधियों से परेशानी या चिंता"
+  },
+  "eye_trouble": {
+   "theme": "health",
+   "tone": "-",
+   "client": false,
+   "en": "Eye or sight trouble indicated",
+   "hi": "आँखों या दृष्टि की परेशानी का संकेत"
+  },
+  "health_issue": {
+   "theme": "health",
+   "tone": "-",
+   "client": false,
+   "en": "A health weakness is indicated",
+   "hi": "स्वास्थ्य में कमजोरी का संकेत"
+  },
+  "holy_death": {
+   "theme": "longevity",
+   "tone": "+",
+   "client": false,
+   "en": "Classical text speaks of an end at a holy place and liberation",
+   "hi": "ग्रंथ तीर्थ में देहांत और मोक्ष बताता है"
+  },
+  "illicit_relations": {
+   "theme": "relations",
+   "tone": "-",
+   "client": false,
+   "en": "Text speaks of relations outside marriage",
+   "hi": "ग्रंथ विवाह से बाहर संबंध बताता है"
+  },
+  "injury_risk": {
+   "theme": "health",
+   "tone": "-",
+   "client": false,
+   "en": "Risk of injury or falls",
+   "hi": "चोट या गिरने का खतरा"
+  },
+  "mother_loss": {
+   "theme": "family",
+   "tone": "-",
+   "client": false,
+   "en": "Classical text speaks of early loss of the mother",
+   "hi": "ग्रंथ माता की जल्दी हानि बताता है"
+  },
+  "skin_trouble": {
+   "theme": "health",
+   "tone": "-",
+   "client": false,
+   "en": "Skin trouble (itching, rashes, sores) indicated",
+   "hi": "त्वचा की परेशानी (खुजली, दाद, फोड़े) का संकेत"
+  },
+  "spouse_loss": {
+   "theme": "marriage",
+   "tone": "-",
+   "client": false,
+   "en": "Classical text speaks of loss or harm to the spouse",
+   "hi": "ग्रंथ जीवनसाथी की हानि या कष्ट बताता है"
+  },
+  "untimely_death": {
+   "theme": "longevity",
+   "tone": "-",
+   "client": false,
+   "en": "Classical text speaks of an untimely end",
+   "hi": "ग्रंथ अकाल मृत्यु बताता है"
+  },
+  "wealth_loss": {
+   "theme": "money",
+   "tone": "-",
+   "client": false,
+   "en": "Loss of saved wealth",
+   "hi": "जमा धन की हानि"
+  }
+ },
+ "entries": {
+  "bphs_45b_40_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Sun",
+      "Shayana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_issue",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_41_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Sun",
+      "Upaveshana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "poor_conduct",
+     "tone": "-"
+    },
+    {
+     "key": "limited_wealth",
+     "tone": "-"
+    },
+    {
+     "key": "argumentative",
+     "tone": "-"
+    },
+    {
+     "key": "hard_hearted",
+     "tone": "-"
+    },
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_42_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Sun",
+      "Netrapani"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "wise",
+     "tone": "+"
+    },
+    {
+     "key": "helpful",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_43_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Sun",
+      "Prakasha"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "generous",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "eloquent",
+     "tone": "+"
+    },
+    {
+     "key": "virtuous",
+     "tone": "+"
+    },
+    {
+     "key": "strong_constitution",
+     "tone": "+"
+    },
+    {
+     "key": "attractive",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_44_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Sun",
+      "Gamana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "lives_abroad",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_44_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Sun",
+      "Gamana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "low_mood",
+     "tone": "-"
+    },
+    {
+     "key": "low_energy",
+     "tone": "-"
+    },
+    {
+     "key": "limited_intellect",
+     "tone": "-"
+    },
+    {
+     "key": "limited_wealth",
+     "tone": "-"
+    },
+    {
+     "key": "timid",
+     "tone": "-"
+    },
+    {
+     "key": "short_tempered",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_45_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Sun",
+      "Agamana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "illicit_relations",
+     "tone": "-"
+    },
+    {
+     "key": "detached_from_family",
+     "tone": "-"
+    },
+    {
+     "key": "fond_of_travel",
+     "tone": "~"
+    },
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    },
+    {
+     "key": "gossip",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_46_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Sun",
+      "Sabha"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "helpful",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "virtuous",
+     "tone": "+"
+    },
+    {
+     "key": "owns_property",
+     "tone": "+"
+    },
+    {
+     "key": "strong_constitution",
+     "tone": "+"
+    },
+    {
+     "key": "loyal_friend",
+     "tone": "+"
+    },
+    {
+     "key": "kind",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_47_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Sun",
+      "Agama"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "enemy_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "fickle_minded",
+     "tone": "-"
+    },
+    {
+     "key": "poor_conduct",
+     "tone": "-"
+    },
+    {
+     "key": "proud",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_48_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Sun",
+      "Bhojana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_issue",
+     "tone": "-"
+    },
+    {
+     "key": "illicit_relations",
+     "tone": "-"
+    },
+    {
+     "key": "wealth_loss",
+     "tone": "-"
+    },
+    {
+     "key": "stretches_truth",
+     "tone": "-"
+    },
+    {
+     "key": "poor_conduct",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_49_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Sun",
+      "Nrityalipsa"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_50_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Sun",
+      "Kautuka"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "spiritual_seeker",
+     "tone": "+"
+    },
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "charming",
+     "tone": "+"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_50_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Sun",
+      "Kautuka"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "enemy_trouble",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_51_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Sun",
+      "Nidra"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "low_energy",
+     "tone": "-"
+    },
+    {
+     "key": "lives_abroad",
+     "tone": "~"
+    },
+    {
+     "key": "spouse_loss",
+     "tone": "-"
+    },
+    {
+     "key": "wealth_loss",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_52_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Moon",
+      "Shayana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "self_respecting",
+     "tone": "+"
+    },
+    {
+     "key": "low_energy",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_52_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Moon",
+      "Shayana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "passionate",
+     "tone": "-"
+    },
+    {
+     "key": "wealth_loss",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_53_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Moon",
+      "Upaveshana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_issue",
+     "tone": "-"
+    },
+    {
+     "key": "limited_intellect",
+     "tone": "-"
+    },
+    {
+     "key": "limited_wealth",
+     "tone": "-"
+    },
+    {
+     "key": "hard_hearted",
+     "tone": "-"
+    },
+    {
+     "key": "questionable_means",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_54_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Moon",
+      "Netrapani"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_issue",
+     "tone": "-"
+    },
+    {
+     "key": "talkative",
+     "tone": "-"
+    },
+    {
+     "key": "poor_conduct",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_55_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Moon",
+      "Prakasha"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_comforts",
+     "tone": "+"
+    },
+    {
+     "key": "pilgrimage",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_56_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Moon",
+      "Gamana"
+     ]
+    },
+    {
+     "paksha": "krishna"
+    }
+   ],
+   "traits": [
+    {
+     "key": "hard_hearted",
+     "tone": "-"
+    },
+    {
+     "key": "eye_trouble",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_56_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Moon",
+      "Gamana"
+     ]
+    },
+    {
+     "paksha": "shukla"
+    }
+   ],
+   "traits": [
+    {
+     "key": "timid",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_57_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Moon",
+      "Agamana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "self_respecting",
+     "tone": "+"
+    },
+    {
+     "key": "health_issue",
+     "tone": "-"
+    },
+    {
+     "key": "secretive",
+     "tone": "-"
+    },
+    {
+     "key": "poor_conduct",
+     "tone": "-"
+    },
+    {
+     "key": "limited_wealth",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_58_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Moon",
+      "Sabha"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "influential",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "attractive",
+     "tone": "+"
+    },
+    {
+     "key": "virtuous",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_58_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Moon",
+      "Sabha"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "romantic",
+     "tone": "~"
+    },
+    {
+     "key": "liked_by_women",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_59_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Moon",
+      "Agama"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "talkative",
+     "tone": "~"
+    },
+    {
+     "key": "virtuous",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_59_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Moon",
+      "Agama"
+     ]
+    },
+    {
+     "paksha": "krishna"
+    }
+   ],
+   "traits": [
+    {
+     "key": "multiple_marriages",
+     "tone": "-"
+    },
+    {
+     "key": "health_issue",
+     "tone": "-"
+    },
+    {
+     "key": "poor_conduct",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_60_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Moon",
+      "Bhojana"
+     ]
+    },
+    {
+     "paksha": "shukla"
+    }
+   ],
+   "traits": [
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    },
+    {
+     "key": "has_support",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "married",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true,
+   "note": "full Moon has no atom; coded as the bright fortnight at half weight"
+  },
+  "bphs_45b_60_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Moon",
+      "Bhojana"
+     ]
+    },
+    {
+     "paksha": "krishna"
+    }
+   ],
+   "traits": [
+    {
+     "key": "modest_comforts",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "bphs_45b_61_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Moon",
+      "Nrityalipsa"
+     ]
+    },
+    {
+     "paksha": "shukla"
+    }
+   ],
+   "traits": [
+    {
+     "key": "strong_constitution",
+     "tone": "+"
+    },
+    {
+     "key": "musical",
+     "tone": "+"
+    },
+    {
+     "key": "artistic",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_61_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Moon",
+      "Nrityalipsa"
+     ]
+    },
+    {
+     "paksha": "krishna"
+    }
+   ],
+   "traits": [
+    {
+     "key": "poor_conduct",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_62_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Moon",
+      "Kautuka"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "leadership",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_62_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Moon",
+      "Kautuka"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "many_relationships",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_63_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Moon",
+      "Nidra"
+     ]
+    },
+    {
+     "paksha": "shukla"
+    },
+    {
+     "with": [
+      "Moon",
+      "Jupiter"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "influential",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_63_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Moon",
+      "Nidra"
+     ]
+    },
+    {
+     "not": {
+      "with": [
+       "Moon",
+       "Jupiter"
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealth_loss",
+     "tone": "-"
+    },
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_64_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mars",
+      "Shayana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "injury_risk",
+     "tone": "-"
+    },
+    {
+     "key": "skin_trouble",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_65_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mars",
+      "Upaveshana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "strong_constitution",
+     "tone": "+"
+    },
+    {
+     "key": "influential",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_65_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mars",
+      "Upaveshana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "poor_conduct",
+     "tone": "-"
+    },
+    {
+     "key": "stretches_truth",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_66_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mars",
+      "Netrapani"
+     ]
+    },
+    {
+     "in_house": [
+      "Mars",
+      1
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "limited_wealth",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_66_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mars",
+      "Netrapani"
+     ]
+    },
+    {
+     "not": {
+      "in_house": [
+       "Mars",
+       1
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_67_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mars",
+      "Prakasha"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "virtuous",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_67_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mars",
+      "Prakasha"
+     ]
+    },
+    {
+     "in_house": [
+      "Mars",
+      5
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "child_loss",
+     "tone": "-"
+    },
+    {
+     "key": "spouse_loss",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_67_3": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mars",
+      "Prakasha"
+     ]
+    },
+    {
+     "with": [
+      "Mars",
+      "Rahu"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "career_changes",
+     "tone": "-"
+    },
+    {
+     "key": "low_status",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_68_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mars",
+      "Gamana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "restless",
+     "tone": "-"
+    },
+    {
+     "key": "skin_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "wealth_loss",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_69_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mars",
+      "Agamana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "virtuous",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "courageous",
+     "tone": "+"
+    },
+    {
+     "key": "impressive_presence",
+     "tone": "+"
+    },
+    {
+     "key": "protective",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_69_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mars",
+      "Agamana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "overcomes_rivals",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_70_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mars",
+      "Sabha"
+     ]
+    },
+    {
+     "dignity": [
+      "Mars",
+      "exalted"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "courageous",
+     "tone": "+"
+    },
+    {
+     "key": "virtuous",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_70_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mars",
+      "Sabha"
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mars",
+        5
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        9
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "study_obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_70_3": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mars",
+      "Sabha"
+     ]
+    },
+    {
+     "in_house": [
+      "Mars",
+      12
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    },
+    {
+     "key": "may_stay_single",
+     "tone": "-"
+    },
+    {
+     "key": "few_friends",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_70_4": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mars",
+      "Sabha"
+     ]
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "in_house": [
+         "Mars",
+         5
+        ]
+       },
+       {
+        "in_house": [
+         "Mars",
+         9
+        ]
+       },
+       {
+        "in_house": [
+         "Mars",
+         12
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "generous",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_71_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mars",
+      "Agama"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "poor_conduct",
+     "tone": "-"
+    },
+    {
+     "key": "health_issue",
+     "tone": "-"
+    },
+    {
+     "key": "timid",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_72_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mars",
+      "Bhojana"
+     ]
+    },
+    {
+     "strong": "Mars"
+    }
+   ],
+   "traits": [
+    {
+     "key": "enjoys_good_food",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_72_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mars",
+      "Bhojana"
+     ]
+    },
+    {
+     "weak": "Mars"
+    }
+   ],
+   "traits": [
+    {
+     "key": "poor_conduct",
+     "tone": "-"
+    },
+    {
+     "key": "low_status",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_73_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mars",
+      "Nrityalipsa"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "works_with_authority",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_74_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mars",
+      "Kautuka"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "curious",
+     "tone": "+"
+    },
+    {
+     "key": "many_friends",
+     "tone": "+"
+    },
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_74_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mars",
+      "Kautuka"
+     ]
+    },
+    {
+     "dignity": [
+      "Mars",
+      "exalted"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "virtuous",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_75_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mars",
+      "Nidra"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "short_tempered",
+     "tone": "-"
+    },
+    {
+     "key": "limited_intellect",
+     "tone": "-"
+    },
+    {
+     "key": "limited_wealth",
+     "tone": "-"
+    },
+    {
+     "key": "poor_conduct",
+     "tone": "-"
+    },
+    {
+     "key": "health_issue",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_76_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mercury",
+      "Shayana"
+     ]
+    },
+    {
+     "in_house": [
+      "Mercury",
+      1
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_issue",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_76_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mercury",
+      "Shayana"
+     ]
+    },
+    {
+     "not": {
+      "in_house": [
+       "Mercury",
+       1
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_77_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mercury",
+      "Upaveshana"
+     ]
+    },
+    {
+     "in_house": [
+      "Mercury",
+      1
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "virtuous",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_77_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mercury",
+      "Upaveshana"
+     ]
+    },
+    {
+     "in_house": [
+      "Mercury",
+      1
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Mercury",
+        "Sun"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Mercury",
+        "Sun"
+       ]
+      },
+      {
+       "with": [
+        "Mercury",
+        "Mars"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Mercury",
+        "Mars"
+       ]
+      },
+      {
+       "with": [
+        "Mercury",
+        "Saturn"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Mercury",
+        "Saturn"
+       ]
+      },
+      {
+       "with": [
+        "Mercury",
+        "Rahu"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Mercury",
+        "Rahu"
+       ]
+      },
+      {
+       "with": [
+        "Mercury",
+        "Ketu"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Mercury",
+        "Ketu"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "limited_wealth",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_77_3": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mercury",
+      "Upaveshana"
+     ]
+    },
+    {
+     "in_house": [
+      "Mercury",
+      1
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Mercury",
+        "Jupiter"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Mercury",
+        "Jupiter"
+       ]
+      },
+      {
+       "with": [
+        "Mercury",
+        "Venus"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Mercury",
+        "Venus"
+       ]
+      },
+      {
+       "with": [
+        "Mercury",
+        "Moon"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Mercury",
+        "Moon"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "the English puts the lagna on the whole sentence; the aspect halves may be meant for any house"
+  },
+  "bphs_45b_78_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mercury",
+      "Netrapani"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "self_respecting",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_78_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mercury",
+      "Netrapani"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "study_obstacles",
+     "tone": "-"
+    },
+    {
+     "key": "limited_intellect",
+     "tone": "-"
+    },
+    {
+     "key": "few_friends",
+     "tone": "-"
+    },
+    {
+     "key": "discontented",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_78_3": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mercury",
+      "Netrapani"
+     ]
+    },
+    {
+     "in_house": [
+      "Mercury",
+      5
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "works_with_authority",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_78_4": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mercury",
+      "Netrapani"
+     ]
+    },
+    {
+     "in_house": [
+      "Mercury",
+      5
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    },
+    {
+     "key": "more_daughters",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_79_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mercury",
+      "Prakasha"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "generous",
+     "tone": "+"
+    },
+    {
+     "key": "kind",
+     "tone": "+"
+    },
+    {
+     "key": "virtuous",
+     "tone": "+"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "wise",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_80_gamana": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mercury",
+      "Gamana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "lasting_wealth",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_80_agamana": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mercury",
+      "Agamana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "lasting_wealth",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_81_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mercury",
+      "Sabha"
+     ]
+    },
+    {
+     "dignity": [
+      "Mercury",
+      "exalted"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "virtuous",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "spiritual_seeker",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_82_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mercury",
+      "Agama"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "works_for_others",
+     "tone": "~"
+    },
+    {
+     "key": "steady_income",
+     "tone": "+"
+    },
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_83_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mercury",
+      "Bhojana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealth_loss",
+     "tone": "-"
+    },
+    {
+     "key": "losses_through_authority",
+     "tone": "-"
+    },
+    {
+     "key": "fickle_minded",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "health_issue",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_84_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mercury",
+      "Nrityalipsa"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    },
+    {
+     "key": "many_friends",
+     "tone": "+"
+    },
+    {
+     "key": "courageous",
+     "tone": "+"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_84_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mercury",
+      "Nrityalipsa"
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Mercury",
+        "Aries"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mercury",
+        "Leo"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mercury",
+        "Scorpio"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mercury",
+        "Capricorn"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mercury",
+        "Aquarius"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "many_relationships",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_85_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mercury",
+      "Kautuka"
+     ]
+    },
+    {
+     "in_house": [
+      "Mercury",
+      1
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "musical",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_85_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mercury",
+      "Kautuka"
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mercury",
+        7
+       ]
+      },
+      {
+       "in_house": [
+        "Mercury",
+        8
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "many_relationships",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_85_3": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mercury",
+      "Kautuka"
+     ]
+    },
+    {
+     "in_house": [
+      "Mercury",
+      9
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "virtuous",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_85_4": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mercury",
+      "Kautuka"
+     ]
+    },
+    {
+     "in_house": [
+      "Mercury",
+      9
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "after_death_good",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_86_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Mercury",
+      "Nidra"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_issue",
+     "tone": "-"
+    },
+    {
+     "key": "low_mood",
+     "tone": "-"
+    },
+    {
+     "key": "sibling_friction",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "wealth_loss",
+     "tone": "-"
+    },
+    {
+     "key": "low_status",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_87_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Jupiter",
+      "Shayana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "strong_constitution",
+     "tone": "+"
+    },
+    {
+     "key": "speaks_little",
+     "tone": "~"
+    },
+    {
+     "key": "complexion",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_87_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Jupiter",
+      "Shayana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "enemy_trouble",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_88_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Jupiter",
+      "Upaveshana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "talkative",
+     "tone": "-"
+    },
+    {
+     "key": "proud",
+     "tone": "-"
+    },
+    {
+     "key": "losses_through_authority",
+     "tone": "-"
+    },
+    {
+     "key": "enemy_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "skin_trouble",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_89_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Jupiter",
+      "Netrapani"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "musical",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_89_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Jupiter",
+      "Netrapani"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_issue",
+     "tone": "-"
+    },
+    {
+     "key": "limited_wealth",
+     "tone": "-"
+    },
+    {
+     "key": "passionate",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_90_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Jupiter",
+      "Prakasha"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "virtuous",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "impressive_presence",
+     "tone": "+"
+    },
+    {
+     "key": "pilgrimage",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_90_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Jupiter",
+      "Prakasha"
+     ]
+    },
+    {
+     "dignity": [
+      "Jupiter",
+      "exalted"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "influential",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_91_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Jupiter",
+      "Gamana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "adventurous",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "many_friends",
+     "tone": "+"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "spiritual_study",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_92_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Jupiter",
+      "Agamana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "has_support",
+     "tone": "+"
+    },
+    {
+     "key": "lasting_wealth",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_93_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Jupiter",
+      "Sabha"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "eloquent",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_94_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Jupiter",
+      "Agama"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "has_support",
+     "tone": "+"
+    },
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    },
+    {
+     "key": "married",
+     "tone": "+"
+    },
+    {
+     "key": "many_friends",
+     "tone": "+"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "virtuous",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_95_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Jupiter",
+      "Bhojana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "enjoys_good_food",
+     "tone": "+"
+    },
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    },
+    {
+     "key": "lasting_wealth",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_96_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Jupiter",
+      "Nrityalipsa"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "law_and_justice",
+     "tone": "+"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_97_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Jupiter",
+      "Kautuka"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "curious",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "influential",
+     "tone": "+"
+    },
+    {
+     "key": "kind",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "strong_constitution",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_98_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Jupiter",
+      "Nidra"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "limited_intellect",
+     "tone": "-"
+    },
+    {
+     "key": "limited_wealth",
+     "tone": "-"
+    },
+    {
+     "key": "less_religious",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_99_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Venus",
+      "Shayana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "strong_constitution",
+     "tone": "+"
+    },
+    {
+     "key": "health_issue",
+     "tone": "-"
+    },
+    {
+     "key": "short_tempered",
+     "tone": "-"
+    },
+    {
+     "key": "limited_wealth",
+     "tone": "-"
+    },
+    {
+     "key": "many_relationships",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_100_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Venus",
+      "Upaveshana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "fond_of_finery",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_100_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Venus",
+      "Upaveshana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "overcomes_rivals",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_101_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Venus",
+      "Netrapani"
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Venus",
+        1
+       ]
+      },
+      {
+       "in_house": [
+        "Venus",
+        7
+       ]
+      },
+      {
+       "in_house": [
+        "Venus",
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealth_loss",
+     "tone": "-"
+    },
+    {
+     "key": "eye_trouble",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_101_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Venus",
+      "Netrapani"
+     ]
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "in_house": [
+         "Venus",
+         1
+        ]
+       },
+       {
+        "in_house": [
+         "Venus",
+         7
+        ]
+       },
+       {
+        "in_house": [
+         "Venus",
+         10
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_102_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Venus",
+      "Prakasha"
+     ]
+    },
+    {
+     "any": [
+      {
+       "dignity": [
+        "Venus",
+        "own"
+       ]
+      },
+      {
+       "dignity": [
+        "Venus",
+        "exalted"
+       ]
+      },
+      {
+       "dignity": [
+        "Venus",
+        "friend"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_comforts",
+     "tone": "+"
+    },
+    {
+     "key": "artistic",
+     "tone": "+"
+    },
+    {
+     "key": "musical",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_103_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Venus",
+      "Gamana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "mother_loss",
+     "tone": "-"
+    },
+    {
+     "key": "detached_from_family",
+     "tone": "-"
+    },
+    {
+     "key": "enemy_trouble",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_104_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Venus",
+      "Agamana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "pilgrimage",
+     "tone": "+"
+    },
+    {
+     "key": "enthusiastic",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_104_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Venus",
+      "Agamana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_issue",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_105_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Venus",
+      "Sabha"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "virtuous",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "generous",
+     "tone": "+"
+    },
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_105_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Venus",
+      "Sabha"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "overcomes_rivals",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_106_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Venus",
+      "Agama"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "limited_wealth",
+     "tone": "-"
+    },
+    {
+     "key": "enemy_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "detached_from_family",
+     "tone": "-"
+    },
+    {
+     "key": "health_issue",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_107_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Venus",
+      "Bhojana"
+     ]
+    },
+    {
+     "not_in_sign": [
+      "Venus",
+      "Virgo"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_issue",
+     "tone": "-"
+    },
+    {
+     "key": "enemy_trouble",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_107_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Venus",
+      "Bhojana"
+     ]
+    },
+    {
+     "in_sign": [
+      "Venus",
+      "Virgo"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_108_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Venus",
+      "Nrityalipsa"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "writing_skill",
+     "tone": "+"
+    },
+    {
+     "key": "intelligent",
+     "tone": "+"
+    },
+    {
+     "key": "musical",
+     "tone": "+"
+    },
+    {
+     "key": "virtuous",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_109_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Venus",
+      "Kautuka"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "influential",
+     "tone": "+"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "lasting_wealth",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_110_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Venus",
+      "Nidra"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "works_for_others",
+     "tone": "~"
+    },
+    {
+     "key": "blames_others",
+     "tone": "-"
+    },
+    {
+     "key": "courageous",
+     "tone": "+"
+    },
+    {
+     "key": "talkative",
+     "tone": "-"
+    },
+    {
+     "key": "restless",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_111_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Saturn",
+      "Shayana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "late_bloomer",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_111_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Saturn",
+      "Shayana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "hard_childhood",
+     "tone": "-"
+    },
+    {
+     "key": "health_issue",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_112_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Saturn",
+      "Upaveshana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "enemy_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "skin_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "self_respecting",
+     "tone": "+"
+    },
+    {
+     "key": "losses_through_authority",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_113_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Saturn",
+      "Netrapani"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "good_spouse",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "many_friends",
+     "tone": "+"
+    },
+    {
+     "key": "skilful",
+     "tone": "+"
+    },
+    {
+     "key": "eloquent",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_114_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Saturn",
+      "Prakasha"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "virtuous",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "intelligent",
+     "tone": "+"
+    },
+    {
+     "key": "playful",
+     "tone": "+"
+    },
+    {
+     "key": "impressive_presence",
+     "tone": "+"
+    },
+    {
+     "key": "kind",
+     "tone": "+"
+    },
+    {
+     "key": "religious",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_115_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Saturn",
+      "Gamana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_115_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Saturn",
+      "Gamana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "questionable_means",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_116_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Saturn",
+      "Agamana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "limited_intellect",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    },
+    {
+     "key": "restless",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_117_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Saturn",
+      "Sabha"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "law_and_justice",
+     "tone": "+"
+    },
+    {
+     "key": "intelligent",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_118_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Saturn",
+      "Agama"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "losses_through_authority",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_118_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Saturn",
+      "Agama"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_issue",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_119_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Saturn",
+      "Bhojana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "enjoys_good_food",
+     "tone": "+"
+    },
+    {
+     "key": "fickle_minded",
+     "tone": "-"
+    },
+    {
+     "key": "easily_confused",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_119_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Saturn",
+      "Bhojana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "eye_trouble",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_120_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Saturn",
+      "Nrityalipsa"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "virtuous",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "courageous",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_121_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Saturn",
+      "Kautuka"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "artistic",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_121_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Saturn",
+      "Kautuka"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "enjoys_pleasures",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_122_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Saturn",
+      "Nidra"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "virtuous",
+     "tone": "+"
+    },
+    {
+     "key": "courageous",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_122_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Saturn",
+      "Nidra"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "overcomes_rivals",
+     "tone": "+"
+    },
+    {
+     "key": "many_relationships",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_123_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Rahu",
+      "Shayana"
+     ]
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "in_sign": [
+         "Rahu",
+         "Taurus"
+        ]
+       },
+       {
+        "in_sign": [
+         "Rahu",
+         "Gemini"
+        ]
+       },
+       {
+        "in_sign": [
+         "Rahu",
+         "Virgo"
+        ]
+       },
+       {
+        "in_sign": [
+         "Rahu",
+         "Aries"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "hard_life",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_123_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Rahu",
+      "Shayana"
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Rahu",
+        "Taurus"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Gemini"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Virgo"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Aries"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_124_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Rahu",
+      "Upaveshana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "works_with_authority",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_124_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Rahu",
+      "Upaveshana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "skin_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "limited_wealth",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_125_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Rahu",
+      "Netrapani"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "eye_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "enemy_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "wealth_loss",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_126_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Rahu",
+      "Prakasha"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "virtuous",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    },
+    {
+     "key": "charming",
+     "tone": "+"
+    },
+    {
+     "key": "gains_from_travel",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_127_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Rahu",
+      "Gamana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "many_children",
+     "tone": "+"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "generous",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_128_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Rahu",
+      "Agamana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "short_tempered",
+     "tone": "-"
+    },
+    {
+     "key": "limited_intellect",
+     "tone": "-"
+    },
+    {
+     "key": "limited_wealth",
+     "tone": "-"
+    },
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    },
+    {
+     "key": "tight_with_money",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_129_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Rahu",
+      "Sabha"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "tight_with_money",
+     "tone": "-"
+    },
+    {
+     "key": "virtuous",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_130_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Rahu",
+      "Agama"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "worrier",
+     "tone": "-"
+    },
+    {
+     "key": "enemy_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "detached_from_family",
+     "tone": "-"
+    },
+    {
+     "key": "wealth_loss",
+     "tone": "-"
+    },
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_131_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Rahu",
+      "Bhojana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "hard_life",
+     "tone": "-"
+    },
+    {
+     "key": "limited_intellect",
+     "tone": "-"
+    },
+    {
+     "key": "timid",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_132_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Rahu",
+      "Nrityalipsa"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_issue",
+     "tone": "-"
+    },
+    {
+     "key": "eye_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "enemy_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "wealth_loss",
+     "tone": "-"
+    },
+    {
+     "key": "less_religious",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_133_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Rahu",
+      "Kautuka"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "restless",
+     "tone": "-"
+    },
+    {
+     "key": "illicit_relations",
+     "tone": "-"
+    },
+    {
+     "key": "questionable_means",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_134_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Rahu",
+      "Nidra"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "virtuous",
+     "tone": "+"
+    },
+    {
+     "key": "married",
+     "tone": "+"
+    },
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    },
+    {
+     "key": "courageous",
+     "tone": "+"
+    },
+    {
+     "key": "proud",
+     "tone": "~"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_135_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Ketu",
+      "Shayana"
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Ketu",
+        "Taurus"
+       ]
+      },
+      {
+       "in_sign": [
+        "Ketu",
+        "Gemini"
+       ]
+      },
+      {
+       "in_sign": [
+        "Ketu",
+        "Virgo"
+       ]
+      },
+      {
+       "in_sign": [
+        "Ketu",
+        "Aries"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_135_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Ketu",
+      "Shayana"
+     ]
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "in_sign": [
+         "Ketu",
+         "Taurus"
+        ]
+       },
+       {
+        "in_sign": [
+         "Ketu",
+         "Gemini"
+        ]
+       },
+       {
+        "in_sign": [
+         "Ketu",
+         "Virgo"
+        ]
+       },
+       {
+        "in_sign": [
+         "Ketu",
+         "Aries"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_issue",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_136_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Ketu",
+      "Upaveshana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "skin_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "health_issue",
+     "tone": "-"
+    },
+    {
+     "key": "enemy_trouble",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_137_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Ketu",
+      "Netrapani"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "eye_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "enemy_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "losses_through_authority",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_138_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Ketu",
+      "Prakasha"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "virtuous",
+     "tone": "+"
+    },
+    {
+     "key": "lives_abroad",
+     "tone": "~"
+    },
+    {
+     "key": "enthusiastic",
+     "tone": "+"
+    },
+    {
+     "key": "works_with_authority",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_139_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Ketu",
+      "Gamana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "many_children",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "virtuous",
+     "tone": "+"
+    },
+    {
+     "key": "generous",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_140_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Ketu",
+      "Agamana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_issue",
+     "tone": "-"
+    },
+    {
+     "key": "wealth_loss",
+     "tone": "-"
+    },
+    {
+     "key": "gossip",
+     "tone": "-"
+    },
+    {
+     "key": "blames_others",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_141_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Ketu",
+      "Sabha"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "talkative",
+     "tone": "-"
+    },
+    {
+     "key": "proud",
+     "tone": "-"
+    },
+    {
+     "key": "tight_with_money",
+     "tone": "-"
+    },
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_142_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Ketu",
+      "Agama"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "poor_conduct",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "health_issue",
+     "tone": "-"
+    },
+    {
+     "key": "enemy_trouble",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_143_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Ketu",
+      "Bhojana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "limited_wealth",
+     "tone": "-"
+    },
+    {
+     "key": "health_issue",
+     "tone": "-"
+    },
+    {
+     "key": "restless",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_144_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Ketu",
+      "Nrityalipsa"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_issue",
+     "tone": "-"
+    },
+    {
+     "key": "eye_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "poor_conduct",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_145_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Ketu",
+      "Kautuka"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "many_relationships",
+     "tone": "-"
+    },
+    {
+     "key": "low_status",
+     "tone": "-"
+    },
+    {
+     "key": "poor_conduct",
+     "tone": "-"
+    },
+    {
+     "key": "restless",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_45b_146_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "avastha": [
+      "shayanadi_bphs",
+      "Ketu",
+      "Nidra"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "virtuous",
+     "tone": "+"
+    },
+    {
+     "key": "playful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_45b_147_1": {
+   "domain": "natal",
+   "weight": 1.0,
+   "advisable": true,
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "avastha": [
+          "shayanadi_bphs",
+          "Moon",
+          "Shayana"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "avastha": [
+          "shayanadi_bphs",
+          "Mercury",
+          "Shayana"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "avastha": [
+          "shayanadi_bphs",
+          "Jupiter",
+          "Shayana"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "avastha": [
+          "shayanadi_bphs",
+          "Venus",
+          "Shayana"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "note": "Moon and Mercury taken as benefics"
+  },
+  "bphs_45b_148_1": {
+   "domain": "method",
+   "weight": 1.0,
+   "advisable": false,
+   "maps_to": "engine/nakshatra_lore.py:shayanadi_verse",
+   "status": "partial",
+   "needs": "the affected house is the malefic's own house: a per-house trait list",
+   "data": {
+    "planets": [
+     "Sun",
+     "Mars",
+     "Saturn",
+     "Rahu",
+     "Ketu"
+    ],
+    "state": "Bhojana",
+    "effect": "house of the planet is harmed"
+   }
+  },
+  "bphs_45b_149_1": {
+   "domain": "natal",
+   "weight": 1.0,
+   "advisable": false,
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "avastha": [
+          "shayanadi_bphs",
+          "Sun",
+          "Nidra"
+         ]
+        },
+        {
+         "in_house": [
+          "Sun",
+          7
+         ]
+        },
+        {
+         "not": {
+          "aspected_by": [
+           "Sun",
+           "Mars"
+          ]
+         }
+        },
+        {
+         "not": {
+          "aspected_by": [
+           "Sun",
+           "Saturn"
+          ]
+         }
+        },
+        {
+         "not": {
+          "aspected_by": [
+           "Sun",
+           "Rahu"
+          ]
+         }
+        },
+        {
+         "not": {
+          "aspected_by": [
+           "Sun",
+           "Ketu"
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "avastha": [
+          "shayanadi_bphs",
+          "Mars",
+          "Nidra"
+         ]
+        },
+        {
+         "in_house": [
+          "Mars",
+          7
+         ]
+        },
+        {
+         "not": {
+          "aspected_by": [
+           "Mars",
+           "Sun"
+          ]
+         }
+        },
+        {
+         "not": {
+          "aspected_by": [
+           "Mars",
+           "Saturn"
+          ]
+         }
+        },
+        {
+         "not": {
+          "aspected_by": [
+           "Mars",
+           "Rahu"
+          ]
+         }
+        },
+        {
+         "not": {
+          "aspected_by": [
+           "Mars",
+           "Ketu"
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "avastha": [
+          "shayanadi_bphs",
+          "Saturn",
+          "Nidra"
+         ]
+        },
+        {
+         "in_house": [
+          "Saturn",
+          7
+         ]
+        },
+        {
+         "not": {
+          "aspected_by": [
+           "Saturn",
+           "Sun"
+          ]
+         }
+        },
+        {
+         "not": {
+          "aspected_by": [
+           "Saturn",
+           "Mars"
+          ]
+         }
+        },
+        {
+         "not": {
+          "aspected_by": [
+           "Saturn",
+           "Rahu"
+          ]
+         }
+        },
+        {
+         "not": {
+          "aspected_by": [
+           "Saturn",
+           "Ketu"
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "avastha": [
+          "shayanadi_bphs",
+          "Rahu",
+          "Nidra"
+         ]
+        },
+        {
+         "in_house": [
+          "Rahu",
+          7
+         ]
+        },
+        {
+         "not": {
+          "aspected_by": [
+           "Rahu",
+           "Sun"
+          ]
+         }
+        },
+        {
+         "not": {
+          "aspected_by": [
+           "Rahu",
+           "Mars"
+          ]
+         }
+        },
+        {
+         "not": {
+          "aspected_by": [
+           "Rahu",
+           "Saturn"
+          ]
+         }
+        },
+        {
+         "not": {
+          "aspected_by": [
+           "Rahu",
+           "Ketu"
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "avastha": [
+          "shayanadi_bphs",
+          "Ketu",
+          "Nidra"
+         ]
+        },
+        {
+         "in_house": [
+          "Ketu",
+          7
+         ]
+        },
+        {
+         "not": {
+          "aspected_by": [
+           "Ketu",
+           "Sun"
+          ]
+         }
+        },
+        {
+         "not": {
+          "aspected_by": [
+           "Ketu",
+           "Mars"
+          ]
+         }
+        },
+        {
+         "not": {
+          "aspected_by": [
+           "Ketu",
+           "Saturn"
+          ]
+         }
+        },
+        {
+         "not": {
+          "aspected_by": [
+           "Ketu",
+           "Rahu"
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ]
+  },
+  "bphs_45b_150_1": {
+   "domain": "natal",
+   "weight": 1.0,
+   "advisable": true,
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Sun",
+            "Nidra"
+           ]
+          },
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Sun",
+            "Shayana"
+           ]
+          }
+         ]
+        },
+        {
+         "in_house": [
+          "Sun",
+          5
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Mars",
+            "Nidra"
+           ]
+          },
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Mars",
+            "Shayana"
+           ]
+          }
+         ]
+        },
+        {
+         "in_house": [
+          "Mars",
+          5
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Saturn",
+            "Nidra"
+           ]
+          },
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Saturn",
+            "Shayana"
+           ]
+          }
+         ]
+        },
+        {
+         "in_house": [
+          "Saturn",
+          5
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Rahu",
+            "Nidra"
+           ]
+          },
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Rahu",
+            "Shayana"
+           ]
+          }
+         ]
+        },
+        {
+         "in_house": [
+          "Rahu",
+          5
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Ketu",
+            "Nidra"
+           ]
+          },
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Ketu",
+            "Shayana"
+           ]
+          }
+         ]
+        },
+        {
+         "in_house": [
+          "Ketu",
+          5
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ]
+  },
+  "bphs_45b_151_1": {
+   "domain": "natal",
+   "weight": 1.0,
+   "advisable": false,
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Sun",
+            "Nidra"
+           ]
+          },
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Sun",
+            "Shayana"
+           ]
+          }
+         ]
+        },
+        {
+         "in_house": [
+          "Sun",
+          8
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Mars",
+            "Nidra"
+           ]
+          },
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Mars",
+            "Shayana"
+           ]
+          }
+         ]
+        },
+        {
+         "in_house": [
+          "Mars",
+          8
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Saturn",
+            "Nidra"
+           ]
+          },
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Saturn",
+            "Shayana"
+           ]
+          }
+         ]
+        },
+        {
+         "in_house": [
+          "Saturn",
+          8
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Rahu",
+            "Nidra"
+           ]
+          },
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Rahu",
+            "Shayana"
+           ]
+          }
+         ]
+        },
+        {
+         "in_house": [
+          "Rahu",
+          8
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Ketu",
+            "Nidra"
+           ]
+          },
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Ketu",
+            "Shayana"
+           ]
+          }
+         ]
+        },
+        {
+         "in_house": [
+          "Ketu",
+          8
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "untimely_death",
+     "tone": "-"
+    }
+   ]
+  },
+  "bphs_45b_152_1": {
+   "domain": "natal",
+   "weight": 1.0,
+   "advisable": false,
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Sun",
+            "Nidra"
+           ]
+          },
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Sun",
+            "Shayana"
+           ]
+          }
+         ]
+        },
+        {
+         "in_house": [
+          "Sun",
+          8
+         ]
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Sun",
+            "Jupiter"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Sun",
+            "Jupiter"
+           ]
+          },
+          {
+           "with": [
+            "Sun",
+            "Venus"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Sun",
+            "Venus"
+           ]
+          },
+          {
+           "with": [
+            "Sun",
+            "Mercury"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Sun",
+            "Mercury"
+           ]
+          },
+          {
+           "with": [
+            "Sun",
+            "Moon"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Sun",
+            "Moon"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Mars",
+            "Nidra"
+           ]
+          },
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Mars",
+            "Shayana"
+           ]
+          }
+         ]
+        },
+        {
+         "in_house": [
+          "Mars",
+          8
+         ]
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Mars",
+            "Jupiter"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Mars",
+            "Jupiter"
+           ]
+          },
+          {
+           "with": [
+            "Mars",
+            "Venus"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Mars",
+            "Venus"
+           ]
+          },
+          {
+           "with": [
+            "Mars",
+            "Mercury"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Mars",
+            "Mercury"
+           ]
+          },
+          {
+           "with": [
+            "Mars",
+            "Moon"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Mars",
+            "Moon"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Saturn",
+            "Nidra"
+           ]
+          },
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Saturn",
+            "Shayana"
+           ]
+          }
+         ]
+        },
+        {
+         "in_house": [
+          "Saturn",
+          8
+         ]
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Saturn",
+            "Jupiter"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Saturn",
+            "Jupiter"
+           ]
+          },
+          {
+           "with": [
+            "Saturn",
+            "Venus"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Saturn",
+            "Venus"
+           ]
+          },
+          {
+           "with": [
+            "Saturn",
+            "Mercury"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Saturn",
+            "Mercury"
+           ]
+          },
+          {
+           "with": [
+            "Saturn",
+            "Moon"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Saturn",
+            "Moon"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Rahu",
+            "Nidra"
+           ]
+          },
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Rahu",
+            "Shayana"
+           ]
+          }
+         ]
+        },
+        {
+         "in_house": [
+          "Rahu",
+          8
+         ]
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Rahu",
+            "Jupiter"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Rahu",
+            "Jupiter"
+           ]
+          },
+          {
+           "with": [
+            "Rahu",
+            "Venus"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Rahu",
+            "Venus"
+           ]
+          },
+          {
+           "with": [
+            "Rahu",
+            "Mercury"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Rahu",
+            "Mercury"
+           ]
+          },
+          {
+           "with": [
+            "Rahu",
+            "Moon"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Rahu",
+            "Moon"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Ketu",
+            "Nidra"
+           ]
+          },
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Ketu",
+            "Shayana"
+           ]
+          }
+         ]
+        },
+        {
+         "in_house": [
+          "Ketu",
+          8
+         ]
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Ketu",
+            "Jupiter"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Ketu",
+            "Jupiter"
+           ]
+          },
+          {
+           "with": [
+            "Ketu",
+            "Venus"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Ketu",
+            "Venus"
+           ]
+          },
+          {
+           "with": [
+            "Ketu",
+            "Mercury"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Ketu",
+            "Mercury"
+           ]
+          },
+          {
+           "with": [
+            "Ketu",
+            "Moon"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Ketu",
+            "Moon"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "holy_death",
+     "tone": "+"
+    }
+   ]
+  },
+  "bphs_45b_153_1": {
+   "domain": "natal",
+   "weight": 1.0,
+   "advisable": false,
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Sun",
+            "Shayana"
+           ]
+          },
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Sun",
+            "Bhojana"
+           ]
+          }
+         ]
+        },
+        {
+         "in_house": [
+          "Sun",
+          10
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Mars",
+            "Shayana"
+           ]
+          },
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Mars",
+            "Bhojana"
+           ]
+          }
+         ]
+        },
+        {
+         "in_house": [
+          "Mars",
+          10
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Saturn",
+            "Shayana"
+           ]
+          },
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Saturn",
+            "Bhojana"
+           ]
+          }
+         ]
+        },
+        {
+         "in_house": [
+          "Saturn",
+          10
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Rahu",
+            "Shayana"
+           ]
+          },
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Rahu",
+            "Bhojana"
+           ]
+          }
+         ]
+        },
+        {
+         "in_house": [
+          "Rahu",
+          10
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Ketu",
+            "Shayana"
+           ]
+          },
+          {
+           "avastha": [
+            "shayanadi_bphs",
+            "Ketu",
+            "Bhojana"
+           ]
+          }
+         ]
+        },
+        {
+         "in_house": [
+          "Ketu",
+          10
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "hard_life",
+     "tone": "-"
+    }
+   ]
+  },
+  "bphs_45b_154_1": {
+   "domain": "natal",
+   "weight": 1.0,
+   "advisable": true,
+   "cond": [
+    {
+     "any": [
+      {
+       "avastha": [
+        "shayanadi_bphs",
+        "Moon",
+        "Kautuka"
+       ]
+      },
+      {
+       "avastha": [
+        "shayanadi_bphs",
+        "Moon",
+        "Prakasha"
+       ]
+      }
+     ]
+    },
+    {
+     "in_house": [
+      "Moon",
+      10
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ]
+  },
+  "bphs_45b_155_1": {
+   "domain": "method",
+   "weight": 1.0,
+   "advisable": true,
+   "maps_to": "engine/coded_weigh.py:resolve",
+   "status": "partial",
+   "needs": "planet strength is not yet a factor on the state rules"
+  }
+ }
+}

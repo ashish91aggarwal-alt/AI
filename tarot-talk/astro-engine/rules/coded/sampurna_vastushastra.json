@@ -1,0 +1,1644 @@
+{
+ "file": "sampurna_vastushastra",
+ "coder": "modern batch",
+ "live": true,
+ "live_note": "Drive modern run R13, checked and switched on 22 Dec 2026",
+ "new_vocab": {},
+ "entries": {
+  "sampurna_vastushastra_1#a": {
+   "domain": "vastu",
+   "element": "soil",
+   "cond": {
+    "test": "overnight water pit",
+    "water_left": true
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_1#b": {
+   "domain": "vastu",
+   "element": "soil",
+   "cond": {
+    "test": "overnight water pit",
+    "ground_cracked": true
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_2": {
+   "domain": "vastu",
+   "element": "soil",
+   "cond": {
+    "found": "cowrie"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_3": {
+   "domain": "vastu",
+   "element": "soil",
+   "cond": {
+    "found": "cotton rags"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_4": {
+   "domain": "vastu",
+   "element": "soil",
+   "cond": {
+    "found": [
+     "cow horn",
+     "conch",
+     "oyster shell",
+     "tortoise"
+    ]
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_5": {
+   "domain": "vastu",
+   "element": "soil",
+   "cond": {
+    "found": [
+     "stone",
+     "brick"
+    ]
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_6": {
+   "domain": "vastu",
+   "element": "soil",
+   "cond": {
+    "found": [
+     "ants or termites",
+     "husk",
+     "snake",
+     "egg",
+     "charcoal",
+     "potsherd",
+     "iron",
+     "skull or hair"
+    ]
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_7": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "name": "Pitamaha",
+    "high": "between east and south-east",
+    "low": "between west and north-west"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_8": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "name": "Supatha",
+    "high": "between south-east and south",
+    "low": "between north-west and north"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_9": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "name": "Dirghayu",
+    "high": "between south-west and south",
+    "low": "between north and north-east"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_10": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "name": "Punyaka",
+    "high": "between south-west and west",
+    "low": "between north-east and east"
+   },
+   "effect": "good",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_11": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "name": "Apatha",
+    "high": "between north-west and west",
+    "low": "between east and south-east"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_12": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "name": "Rogakar",
+    "high": "between north-west and north",
+    "low": "between south-east and south"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_13": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "name": "Argala",
+    "high": "between north-east and north",
+    "low": "between south-west and south"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_14": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "name": "Shmashana",
+    "high": "between north-east and east",
+    "low": "between west and south-west"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_15": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "name": "Shyenaka",
+    "high": "south-west, north-east and north-west",
+    "low": "south-east"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_16": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "name": "Svamukha",
+    "high": "north-east, south-east and west",
+    "low": "south-west"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_17": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "name": "Brahma-vastu",
+    "high": "south-west, south-east and north-east",
+    "low": "east and north-west"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_18": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "name": "Sthavara",
+    "high": "south-east",
+    "low": "south-west, north-east and north-west"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_19": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "name": "Sthandila",
+    "high": "south-west",
+    "low": "south-east, north-west and north-east"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_20": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "name": "Shandula",
+    "high": "north-east",
+    "low": "south-east, south-west and north-west"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_21": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "name": "Susthana",
+    "high": "south-west and north-east",
+    "low": "north-west"
+   },
+   "effect": "good",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_22": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "name": "Sutala",
+    "high": "south-west, north-west and west",
+    "low": "east"
+   },
+   "effect": "good",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_23": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "name": "Shvamukha",
+    "high": "north-east, east and south-east",
+    "low": "west"
+   },
+   "effect": "good",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_24": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "any_of": [
+     "gate larger than main door",
+     "gate out of proportion with boundary wall"
+    ]
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_25": {
+   "domain": "vastu",
+   "element": "well",
+   "cond": {
+    "shadow": "own house on well"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_26": {
+   "domain": "vastu",
+   "element": "tree",
+   "cond": {
+    "tree": "dry or stump",
+    "pos": "front of door"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_27": {
+   "domain": "vastu",
+   "element": "tree",
+   "cond": {
+    "tree": "forked",
+    "pos": "across road"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_28": {
+   "domain": "vastu",
+   "element": "tree",
+   "cond": {
+    "pos": "house between or ringed by large trees"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_29": {
+   "domain": "vastu",
+   "element": "entry",
+   "cond": {
+    "path": "shared by two houses"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_30": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "object": "pond or pit",
+    "pos": "front of door"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_31": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "use": "business",
+    "wall": "higher than building"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_32": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "object": "ruin",
+    "pos": "front"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_33": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "new_door": "close to existing door"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_34": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "wood": "same for all doors"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_35": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "count_of": [
+     "doors except main",
+     "windows",
+     "ventilators",
+     "cupboards"
+    ],
+    "count": "even, not ending in 0"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_36": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "opens": "outward"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_37": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "use": "commercial",
+    "feature": "parking and lawn",
+    "zone": "NE"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_38": {
+   "domain": "vastu",
+   "element": "entry",
+   "cond": {
+    "use": "commercial",
+    "gates": "separate entry and exit"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_39": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "use": "commercial",
+    "ground_floor": "taller"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_40": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "use": "commercial",
+    "roof_fittings": "even height"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_41": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "height": "over 45 ft",
+    "feature": "lightning conductor"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_42": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "use": "commercial",
+    "roof": "unequal towers"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_43": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "facing": "E",
+    "projects": "beyond road line"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_44": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "facing": "S",
+    "projects": "beyond road line"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_45": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "facing": "W",
+    "projects": "beyond road line"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_46": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "facing": "N",
+    "projects": "beyond road line"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_47": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "buy_adjoining": [
+     "E",
+     "N",
+     "NE"
+    ]
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_48": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "buy_adjoining": [
+     "W",
+     "S"
+    ]
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_49": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "sell": "north-east parcel"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_50": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "shape": "narrow between two large plots"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_51": {
+   "domain": "vastu",
+   "element": "entry",
+   "cond": {
+    "path_leads": [
+     "ESE",
+     "SW"
+    ]
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_52": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "water": "neighbours' water flows in"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_53": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "measured corner diagonals",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_54": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "feature": "platform",
+    "zone": "E",
+    "level": "below floor"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_55": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "feature": "platform",
+    "zone": "E",
+    "level": "above floor"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_56": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "feature": "platform",
+    "zone": "W",
+    "level": "high"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_57": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "feature": "platform",
+    "zone": "W",
+    "level": "low"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 0.5
+  },
+  "sampurna_vastushastra_58": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "feature": "platform",
+    "zone": "N",
+    "level": "below floor"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_59": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "feature": "platform",
+    "zone": "N",
+    "level": "above floor"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_60": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "feature": "platform",
+    "zone": "S",
+    "level": "above floor"
+   },
+   "effect": "good",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_61": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "feature": "platform",
+    "zone": "S",
+    "level": "below floor"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 0.5
+  },
+  "sampurna_vastushastra_62": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "object": "rubbish or mounds",
+    "zone": "E"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_63": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "object": "junk or mounds",
+    "zone": "N"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_64": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "open_space": "none",
+    "zone": "E"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_65": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "open_space": "none on N, open on S"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_66": {
+   "domain": "remedy",
+   "target": {
+    "condition": "letting part of a house"
+   },
+   "steps": [
+    {
+     "text": "Live in the higher portion, let the lower one, and keep it occupied or use it yourself.",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_67": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "feature": "portico",
+    "zone": "W",
+    "pillars": "none or floor not lower"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_68": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "water_exit": "W"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_69": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "water_exit": "NE",
+    "water": "washing"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_70": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "wall": "east-side",
+    "faces": "south-east"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_71": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "wall": "west-side",
+    "faces": "south-west"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 0.5
+  },
+  "sampurna_vastushastra_72": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "wall": "west-side",
+    "faces": "north-west"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 0.5
+  },
+  "sampurna_vastushastra_73": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "wall": "north-side",
+    "faces": "north-west"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_74": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "wall": "south-side",
+    "faces": "south-east"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 0.5
+  },
+  "sampurna_vastushastra_75": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "wall": "south-side",
+    "faces": "south-west"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 0.5
+  },
+  "sampurna_vastushastra_76": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "wall": "north-side",
+    "faces": "north-east"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_77": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "road_strike": "east of north-east"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_78": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "road_strike": "north of north-east"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_79": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "road_strike": "south of south-east"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_80": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "road_strike": "east of south-east"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_81": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "road_strike": "north of north-west"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_82": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "room_zone": "NE",
+    "entry_from": [
+     "W",
+     "S"
+    ],
+    "exit": "none on east"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_83": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "feature": "portico",
+    "zone": [
+     "E",
+     "N"
+    ],
+    "plot": "NE corner",
+    "unless": "portico runs up to the north-east"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_84": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "rounded_corner": "NE"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_85": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "rounded_corner": [
+     "SW",
+     "NW"
+    ]
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_86": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "zone": "SW",
+    "work": "slow rebuild"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_87": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "window_zone": "SW",
+    "unless": "window also in NE"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_88": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "zone": [
+     "S-SW",
+     "W-SW"
+    ]
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_89": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "toilet or bath",
+    "zone": "SW"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_90": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "cattle shed",
+    "zone": "NW",
+    "attach": "west wall only"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_91": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "kitchen stove",
+    "zone": "NW of NW room"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_92": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "twin": "split by common wall"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_93": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "use": "shop",
+    "facing": "E"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_94": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "use": "shop",
+    "facing": "W"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_95": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "use": "shop",
+    "facing": "N"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_96": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "use": "shop",
+    "facing": "S",
+    "planetary_periods": "weak"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_97": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "shop or seat facing south (book gives the result only for a south-facing shop or seat)",
+   "traits": [
+    {
+     "key": "career_growth",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_98": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "use": "shop",
+    "shape": "triangular or irregular"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_99": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "use": "shop",
+    "object": "pit or drain",
+    "pos": "front"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_100": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "use": "shop",
+    "sill": "raised or sloping"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_101": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "use": "shop",
+    "floor": "uneven or steep"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_102": {
+   "domain": "muhurta",
+   "event": "shop_opening",
+   "good": {
+    "lagna": [
+     "Taurus",
+     "Leo",
+     "Scorpio",
+     "Aquarius"
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_103": {
+   "domain": "muhurta",
+   "event": "shop_opening",
+   "good": {
+    "nakshatra": [
+     "Pushya"
+    ],
+    "lagna": [
+     "Libra"
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0,
+   "note": "also needs a good Moon; the book allows Libra or another good lagna"
+  },
+  "sampurna_vastushastra_104": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "time of day (forenoon) for opening",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_105": {
+   "domain": "remedy",
+   "target": {
+    "condition": "setting up a shop"
+   },
+   "steps": [
+    {
+     "text": "Place Ganesha right of your seat, or above it with Lakshmi.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_106": {
+   "domain": "remedy",
+   "target": {
+    "condition": "opening a business"
+   },
+   "steps": [
+    {
+     "text": "Bring a new seat with white or yellow cover, new account book and pen, and worship them.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_107": {
+   "domain": "remedy",
+   "target": {
+    "condition": "cash and account keeping"
+   },
+   "steps": [
+    {
+     "text": "Mark a right-turning swastika on cash box, purse, passbook and cheque book.",
+     "kind": "ritual",
+     "cost": "free"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_108": {
+   "domain": "remedy",
+   "target": {
+    "condition": "cash box"
+   },
+   "steps": [
+    {
+     "text": "Keep five lotus seeds and five whole turmeric roots in the cash box.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_109": {
+   "domain": "remedy",
+   "target": {
+    "condition": "opening the shop each day"
+   },
+   "steps": [
+    {
+     "text": "Bow to your chosen and family deities and offer flowers, incense and lamp.",
+     "kind": "prayer",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_110": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "use": "shop",
+    "deity": "Ganesha",
+    "faces": "S"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_111": {
+   "domain": "remedy",
+   "target": {
+    "condition": "business growth"
+   },
+   "steps": [
+    {
+     "text": "Give a sixth or tenth of net profit to welfare work.",
+     "kind": "daan",
+     "cost": "costly"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_112": {
+   "domain": "remedy",
+   "target": {
+    "condition": "evil eye on business"
+   },
+   "steps": [
+    {
+     "text": "On Saturday hang a lemon with seven green chillies on the outer pillars of the shop.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_113": {
+   "domain": "remedy",
+   "target": {
+    "condition": "shop not saving money"
+   },
+   "steps": [
+    {
+     "text": "Fix a Ganesha image on both faces of the door lintel.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_114": {
+   "domain": "remedy",
+   "target": {
+    "condition": "repeated losses, theft, fire or official trouble"
+   },
+   "steps": [
+    {
+     "text": "Install a consecrated yantra (Indrani, Mars, Yama-kilaka or Sun) as advised.",
+     "kind": "ritual",
+     "cost": "costly"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_115": {
+   "domain": "remedy",
+   "target": {
+    "condition": "quarrel between business partners"
+   },
+   "steps": [
+    {
+     "text": "Have the Sri Lakshmi Sahasranama recited at the business premises.",
+     "kind": "mantra",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_116": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "Sun's sign at the time of establishment and in the birth chart",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_117": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "use": "factory",
+    "aux_machines": [
+     "N",
+     "E"
+    ],
+    "switches": "NW"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_118": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "use": "factory",
+    "object": "large machine",
+    "zone": [
+     "NE",
+     "centre"
+    ]
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_119": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "use": "office",
+    "room": "middle managers",
+    "zone": [
+     "N",
+     "E"
+    ]
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_120": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "use": "office",
+    "room": "store",
+    "zone": "SE"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_121": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "build_order": "S/W first, then N/E"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_122": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "number of stair steps (odd, remainder 2 on division by 3)",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_123": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "bedroom",
+    "bed": "deep in corner"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_124": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "store",
+    "adjacent": "bedroom"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_125": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "deity": [
+     "Ganesha",
+     "Kubera",
+     "Durga",
+     "Bhairava",
+     "Matrikas"
+    ],
+    "faces": "S"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_126": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "deity": "Hanuman",
+    "faces": "SW"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_127": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "position": {
+     "E": "parts 3-4 from NE",
+     "W": "parts 4-5 from SW"
+    }
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_128": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "position": {
+     "N": "parts 4-5 from NW",
+     "S": "parts 4-5 from SE"
+    }
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_129": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "roads": "N+E+S"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_130": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "roads": "N+S+W"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_131": {
+   "domain": "muhurta",
+   "event": "griha_pravesh",
+   "good": {
+    "nakshatra": [
+     "Uttara Phalguni",
+     "Uttara Ashadha",
+     "Uttara Bhadrapada",
+     "Anuradha",
+     "Rohini",
+     "Mrigashira",
+     "Chitra",
+     "Revati",
+     "Dhanishta",
+     "Shatabhisha",
+     "Pushya",
+     "Ashwini",
+     "Hasta"
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_132": {
+   "domain": "remedy",
+   "target": {
+    "condition": "house consecration"
+   },
+   "steps": [
+    {
+     "text": "Spend a tenth of the building cost on the consecration rites.",
+     "kind": "ritual",
+     "cost": "costly"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_133": {
+   "domain": "vastu",
+   "element": "entry",
+   "cond": {
+    "use": "hotel",
+    "aligned": "door, reception, cash desk"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_134": {
+   "domain": "omen",
+   "observe": "main door banged hard at dawn",
+   "cond": {},
+   "effect": "quarrel_same_day",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_135": {
+   "domain": "remedy",
+   "target": {
+    "condition": "household routine"
+   },
+   "steps": [
+    {
+     "text": "Let the eldest of the family rise and get ready first.",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "sampurna_vastushastra_136": {
+   "domain": "omen",
+   "observe": "youngest member up and bathed first",
+   "cond": {},
+   "effect": "mishap_that_day",
+   "advisable": false,
+   "weight": 1.0
+  }
+ }
+}
