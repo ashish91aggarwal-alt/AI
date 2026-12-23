@@ -24,6 +24,7 @@ const EN={
  strength:[["1. Sign","Exalted or own sign gives +2. A friend's sign gives +1.","Debilitated gives −2. An enemy's sign gives −1."],["2. House","Houses 1, 2, 4, 5, 7, 9, 10 and 11 give +1. The Sun, Mars and Saturn also get +1 in houses 3 and 6.","Houses 8 and 12 give −1. The Moon, Mercury, Jupiter and Venus also get −1 in house 6."],["3. Distance from the Sun","A planet that is not combust gets 0.","A combust planet gets −1."],["4. Company and aspect","Jupiter, Venus or a growing Moon gives +1.","Mars, Saturn, Rahu or Ketu gives −1."],["Total","A total of +2 or more is **Strong**. In an exalted or own sign, +1 is also **Strong**. Any other total of 0 or +1 is **Middle**.","A total of −1 or less is **Weak**."]],
 };
 const HI={...EN,
+ group:["Angle aur trine","Koi group nahi","Growth","Angle","Trine","Difficult aur growth","Angle","Difficult","Trine","Angle aur growth","Growth","Difficult"],
  word:{Sun:"Respect",Moon:"Mind",Mars:"Himmat",Mercury:"Dimaag",Jupiter:"Samajh",Venus:"Pyaar",Saturn:"Mehnat",Rahu:"Hunger",Ketu:"Chhodna"},
  rules:{Sun:"Father, soul aur government",Moon:"Maa, neend aur feelings",Mars:"Bhai, zameen aur energy",Mercury:"Padhai, baat aur business",Jupiter:"Bachche, paisa aur salah",Venus:"Life partner, comfort aur vehicle",Saturn:"Job, delay aur service",Rahu:"Foreign, nayi cheezein aur confusion",Ketu:"Research, meditation"},
  sign:["Pehla kadam","Tikne wala comfort","Baat aur jodi","Ghar aur care","Stage aur pride","Sudhaar aur service","Balance aur rishte","Gehrai aur secrets","Door ka target","Pahaad ki chadhai","Crowd aur ideas","Samundar"],
@@ -60,7 +61,7 @@ module.exports=(lang,score={})=>{const X=lang==="hi"?HI:EN,W=require("./lang")[l
  const sg=v=>v>0?`+${v}`:v<0?`−${-v}`:"0";
  for(const [n,s] of Object.entries(score)){const cells=(p,place)=>p.why?[...(place?[`${p.house}, ${R[p.sign]}`]:[]),`${sg(p.r)} ${X.why[p.why]}`,place?sg(p.hv):`${sg(p.hv)} (${X.inh(p.house).toLowerCase()})`,sg(p.burnt),[p.plus.length?"+1 "+p.plus.map(q=>P[q]).join(", "):"",p.minus.length?"−1 "+p.minus.map(q=>P[q]).join(", "):""].filter(Boolean).join("; ")||"0",sg(p.total),X.res[p.res]]:[`${p.house}, ${R[p.sign]}`,`${h.lord}: ${P[p.lord]}`,"","","","",X.as(P[p.lord])];
   const hd=place=>row([h.planet,...(place?[`${h.house}, ${h.sign.toLowerCase()}`]:[]),h.sign,h.house,h.near,h.with,h.total,h.res]);
-  D["score_"+n]=()=>[hd(false),...s.planets.filter(p=>p.why).map(p=>row([P[p.p],...cells(p,false)]))];
+  D["score_"+n]=()=>[row([h.planet+"{12}",h.sign+"{21}",h.house+"{17}",h.near+"{10}",h.with+"{20}",h.total+"{8}",h.res+"{12}"]),...s.planets.filter(p=>p.why).map(p=>row([P[p.p],...cells(p,false)]))];
   D["report_"+n]=()=>[hd(true),...s.planets.map(p=>row([P[p.p],...cells(p,true)]))];
   D["houses_"+n]=()=>[row([h.house,h.sign,h.wherelord,h.sits,h.sees]),...s.houses.map((x,i)=>row([`${x.h} (${HOUSE[i][0]})`,R[x.sign],`${P[x.lord]}, ${X.inh(x.lordHouse).toLowerCase()}`,x.sits.map(k=>P[k]).join(", ")||X.empty,x.sees.map(k=>P[k]).join(", ")||X.nobody]))];}
  Object.assign(D,require("./reference")(lang,{P,R,SW,LAG,DIG,HOUSE,X,row,who,yk:l=>typeof STAR[l]==="string"?STAR[l]:null}));

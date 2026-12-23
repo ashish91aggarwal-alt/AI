@@ -38,7 +38,7 @@ function flush(){if(!quiz.length)return;const q=quiz,n0=qfrom;quiz=[];qfrom=1;
   push(`<h2 class="qz">${W.quiz}</h2>`,{keep:true});push(`<ol class="q" start="${n0}">${q.map(x=>`<li>${fmt(x[0])}</li>`).join("")}</ol>`,{keep:true});   // questions move with their answers, so both stay on one page
   push(`<div class="ans"><b>${W.answers}:</b> ${q.map((x,i)=>`<b>${i+n0}.</b> ${fmt(x[1])}`).join(" ")}</div>`);}
 // master facts and style gate: same names, spellings and facts on every page
-const expand=t=>t.replace(/^%data (\w+)$/gm,(_,k)=>{if(!M.DATA[k])throw Error("no data "+k);return "\n"+M.DATA[k]().join("\n")+"\n";});
+const expand=t=>t.replace(/^%data (\w+)$(?=(\n\|\|)?)/gm,(_,k,cap)=>{if(!M.DATA[k])throw Error("no data "+k);return "\n"+M.DATA[k]().join("\n")+(cap?"":"\n");});   // a chart from %data keeps the "|| caption" line that follows it
 const SPELL=new Map(Object.entries(STYLE.spelling).filter(([a,b])=>a!==b.toLowerCase())),BAN=STYLE.banned.map(([re,why])=>[new RegExp(re),why]);
 function lint(txt,file){txt.split("\n").forEach((l,i)=>{const w=file+":"+(i+1);if(l.startsWith("%%"))return;const body=(SX.titles||[]).reduce((b,t)=>b.split(t).join(""),l.replace(/^%\w+/,""));   // a book may bring its own set phrases as "titles" in style.json
   for(const x of (ST.titles||[]).reduce((b,t)=>b.split(t).join(""),body).replace(/\|[^\]|]*\]\]/g,"]]").match(/(?<![\w\/#])[A-Za-z]+(?![\w=])/g)||[]){const v=SPELL.get(x.toLowerCase());if(v)style.push(`${w} spelling ${x} -> ${v}`);}
@@ -77,8 +77,8 @@ function parse(txt,file){txt=expand(txt);if(!NOLINT)lint(txt,file);const L=txt.s
     else if(l.startsWith("|")){const rows=[l];while(i<L.length&&L[i].startsWith("|")){rows.push(L[i].trimEnd());i++;}
       const cell=r=>r.replace(/\[\[([^|\]]+)\|/g,"[[$1\u0001").replace(/^\||\|$/g,"").split("|").map(x=>fmt(x.replace(/\u0001/g,"|").trim()));const h=cell(rows[0]);
       const pb=blocks[blocks.length-1];if(pb&&/^<p>/.test(pb.html)&&pb.html.length<260)pb.keep=true;   // a short line that introduces a table stays with it
-      const plain=x=>x.replace(/<[^>]+>/g,"").length,body=rows.slice(1).map(cell),lead=h.length<5&&body.some(c=>plain(c[0])>32)&&body.every(c=>c.slice(1).every(x=>plain(x)<13));   // long first column with short values beside it
-      push(`<table class="gt n${h.length}${lead?" lead":body.length&&h.length<5&&body.every(c=>/^\d{1,2}$/.test(c[0]))?" num":""}"><thead><tr>${h.map(x=>{const w=x.match(/^(.*)\{(\d+)\}$/);return w?`<th style="width:${w[2]}%">${w[1]}</th>`:`<th>${x}</th>`;}).join("")}</tr></thead><tbody>${rows.slice(1).map(r=>{const c=cell(r);if(c.length!==h.length)throw Error(where+" table columns "+r);return `<tr${c.slice(1).every(x=>!x)?' class="fill"':''}><th>${c[0]}</th>${c.slice(1).map(x=>`<td>${x}</td>`).join("")}</tr>`}).join("")}</tbody></table>`,{table:true});}
+      const plain=x=>x.replace(/<[^>]+>/g,"").length,body=rows.slice(1).map(cell),lead=!h.some(x=>/\{\d+/.test(x))&&h.length<5&&body.some(c=>plain(c[0])>32)&&body.every(c=>c.slice(1).every(x=>plain(x)<13));   // long first column with short values beside it
+      const tall=(h.join(" ").match(/\{\d+\/(\d+)\}/)||[])[1];push(`<table${tall?` style="--h:${tall}px"`:""} class="gt n${h.length}${lead?" lead":body.length&&h.length<5&&body.every(c=>/^\d{1,2}$/.test(c[0]))?" num":""}"><thead><tr>${h.map(x=>{const w=x.match(/^(.*)\{(\d+)(?:\/\d+)?\}$/);return w?`<th style="width:${w[2]}%">${w[1]}</th>`:`<th>${x}</th>`;}).join("")}</tr></thead><tbody>${rows.slice(1).map(r=>{const c=cell(r);if(c.length!==h.length)throw Error(where+" table columns "+r);return `<tr${c.slice(1).every(x=>!x)?' class="fill"':''}><th>${c[0]}</th>${c.slice(1).map(x=>`<td>${x}</td>`).join("")}</tr>`}).join("")}</tbody></table>`,{table:true});}
     else if(l.startsWith("@")||l.startsWith("!")||l.startsWith("?"))throw Error(where+" bad line "+l.slice(0,60));
     else push(`<p>${fmt(l)}</p>`);
     if(!l.startsWith("@volume")&&!l.startsWith("@level")&&!l.startsWith("@ch")&&!l.startsWith("@sec")&&!l.startsWith("%toc"))stream.push({txt:L.slice(i0,Math.max(i,i0+1)).join(" ").trim(),where});
@@ -96,7 +96,7 @@ if(!NOLINT)stream.forEach((s,ix)=>{if(s.def){for(const [k,re] of LEX)if(new RegE
 const fdir=__dirname+"/fonts";
 const face=(fam,pkg,w,sub="latin",st="normal")=>`@font-face{font-family:"${fam}";font-weight:${w};font-style:${st};src:url(data:font/woff2;base64,${fs.readFileSync(`${fdir}/${pkg}-${sub}-${w}-${st}.woff2`).toString("base64")})}`;
 const fonts=[face("Cinzel","cinzel",600),face("Cinzel","cinzel",700),...[400,500,600,700].map(w=>face("Poppins","poppins",w)),face("Noto Sans Symbols","noto-sans-symbols",500,"symbols")].join("\n");
-const css=`:root{--main:${TH.main};--deep:${TH.deep};--gold:${TH.gold};--shine:${TH.shine};--paper:${TH.paper}}`+fs.readFileSync(__dirname+"/book.css","utf8")+(B.practice?"\n.gt tr:has(td:empty){height:39px}.gt tr:has(td:empty)>*{vertical-align:middle}":"")+(B.css||"")+(fs.existsSync(BD+"/book.css")?fs.readFileSync(BD+"/book.css","utf8"):"");
+const css=`:root{--main:${TH.main};--deep:${TH.deep};--gold:${TH.gold};--shine:${TH.shine};--paper:${TH.paper}}`+fs.readFileSync(__dirname+"/book.css","utf8")+(B.practice?"\n.gt tr:has(td:empty){height:var(--h,39px)}.gt tr:has(td:empty)>*{vertical-align:middle}":"")+(B.css||"")+(fs.existsSync(BD+"/book.css")?fs.readFileSync(BD+"/book.css","utf8"):"");
 const cover=K.wheel(235,{gold:TH.shine,pale:"#fbf3da"});
 (async()=>{
  const b=await chromium.launch(),p=await b.newPage({viewport:{width:794,height:1123}});

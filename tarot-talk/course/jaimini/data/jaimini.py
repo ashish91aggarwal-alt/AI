@@ -1,5 +1,5 @@
 """Works out every Jaimini fact printed in the course from charts.json: jaimini.json for the tables, and extra charts (Navamsha,
-Karakamsha, Arudha Lagna, Upapada) added to charts.json. Hora and Ghati Lagna need pyswisseph.   Usage: python jaimini.py   (in this folder)
+Karakamsha, Arudha Lagna, Upapada) added to charts.json. Hora and Ghati Lagna need pyswisseph.   Usage: python jaimini.py [folder with charts.json and people.json, normally this one]
 
 Conventions, one for the whole book:
 - seven karakas, Sun to Saturn (Jaimini Upadesa Sutras 1.1.19 names this school; K. N. Rao uses it)
@@ -9,7 +9,7 @@ Conventions, one for the whole book:
   sub-periods start from the next sign and the sign of the main period comes last. BPHS 46.155-167 agrees on direction and years.
 The engine's jaimini.py takes the direction from the rising sign itself; BPHS 46.167 and K. N. Rao take it from the ninth sign, so this file does its own count."""
 import json,os,sys,re
-HERE=os.path.dirname(os.path.abspath(__file__));ENG=os.path.join(HERE,"../../../astro-engine")
+BASE=os.path.dirname(os.path.abspath(__file__));ENG=os.path.join(BASE,"../../../astro-engine");HERE=next((a for a in sys.argv[1:] if os.path.isdir(a)),BASE)
 S="Aries Taurus Gemini Cancer Leo Virgo Libra Scorpio Sagittarius Capricorn Aquarius Pisces".split()
 LORD="Mars Venus Mercury Moon Sun Mercury Venus Mars Jupiter Saturn Saturn Jupiter".split()
 SEVEN="Sun Moon Mars Mercury Jupiter Venus Saturn".split();NINE=SEVEN+["Rahu","Ketu"]

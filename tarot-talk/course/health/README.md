@@ -6,3 +6,7 @@
 - Build: `export NODE_PATH=$(npm root -g); node ../kit/make.js en` or `hi`. A `-draft.pdf` means that messages are left to fix.
 - Finished PDFs: `/mnt/project-files/astro-course/health-course/`.
 - `hi/style.json` allows the words Shastra, Prashna and Gochar, because they are parts of book titles.
+- Quick notes: `en-quick/`, `hi-quick/` (14 pages each). The page numbers in them point to the main book, so check them if the main book gets longer or shorter.
+- Practice sheets: `en-practice/`, `hi-practice/`. `practice/people.json` holds the 24 practice people. Run `python health.py practice` after a change to it. `drills.js` makes the sums and answers in both languages.
+- Build these like the main book, for example `node ../kit/make.js en-practice`.
+- `LEDGER.md` lists the facts that changed after the first edition.

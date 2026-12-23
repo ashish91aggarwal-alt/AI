@@ -17,5 +17,5 @@ const HI={...EN,code:"hi",planets:{Sun:"Surya",Moon:"Chandra",Mars:"Mangal",Merc
  scale:[["High","Teeno votes haan bolte hain."],["Medium","Do votes haan bolte hain."],["Low","Ek ya koi vote haan nahi bolta."]],
  halves:["Surya ka half","Chandra ka half"],sky:"Earth (hum yahan hain)",horizon:"Birth ke time yahan jo sign ug raha hai, wahi Lagna (rising sign) hai",waxing:"Badhta Chandra →",waning:"Ghatta Chandra →",
  body:["Sir","Face aur gala","Arms aur shoulders","Chest","Upper pet","Kamar aur intestines","Lower pet","Private parts","Thighs","Knees","Calves aur ankles","Feet"],
- practice:{...EN.practice,what:"Kya practice hogi",min:"minutes",learn:"Pehle yeh seekhiye",chapter:n=>`Chapter ${n.replace(/, (\d+)$/," aur $1")}`,date:"Date",form:"Khaali form"}};
+ practice:{...EN.practice,what:"Kya practice hogi",min:"minutes",learn:"Pehle seekhiye",chapter:n=>`Chapter ${n.replace(/, (\d+)$/," aur $1")}`,date:"Date",form:"Khaali form"}};
 module.exports={en:EN,hi:HI};

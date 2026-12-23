@@ -1,0 +1,18 @@
+@level 1 | Small drills | You repeat one small step many times. Speed comes later. | find a star from a degree; count between two stars; give the points of every kuta without looking twice; judge Mars in a minute
+@ch 1 | Stars and counting | Every match begins with two Moons and a careful count.
+!tip Keep the table of starting degrees from Chapter 3 beside you. After two sheets you will know most of it.
+%sheets
+## One line worked out
+%steps Find the last start :: The Moon is at Virgo 14°13′. Hasta starts at Virgo 10°00′, and Chitra starts at Virgo 23°20′. So the star is Hasta. || Subtract :: 14°13′ minus 10°00′ is 4°13′. || Read the pada :: 4°13′ lies between 3°20′ and 6°40′, so this is pada 2. || Count between stars :: From Hasta (13) to Krittika (3) you calculate 3 minus 13 plus 1. This is minus 9. Add 27 and the count is 18.
+%sheet easy | 3 | 15 | From the Moon to the star
+Find the nakshatra, subtract its starting degree and read the pada.
+%drill moonstar n=18 seed=11
+%sheet medium | 3 | 12 | Stars near a border
+A star often begins in one sign and ends in the next. Write both the sign and the star with care.
+%drill moonstar n=18 seed=93
+%sheet easy | 3, 6 | 15 | Count from star to star
+Subtract the first number from the second and add 1. If the result is below 1, add 27.
+%drill starcount n=16 seed=14
+%sheet easy | 3, 10 | 10 | Count from sign to sign
+%drill signcount n=20 seed=15
+@@ The two counts of one line always add up to 14, except when the signs are the same. Then both counts are 1.

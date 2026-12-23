@@ -2,7 +2,7 @@
 Usage: python3 sources.py <book folder> <folder of the source list>   (language comes from book.json; edit T and the BOOKS list for a new course)"""
 import re,glob,json,sys
 src,dst=sys.argv[1:3];hi=json.load(open(src+"/book.json")).get("lang")=="hi"
-BOOKS=[("Brihat Parashara Hora Shastra","Rishi Parashara","o"),("Brihat Jataka","Varahamihira","o"),("Brihat Samhita","Varahamihira","o"),("Saravali","Kalyana Varma","o"),("Phaladeepika","Mantreswara","o"),("Uttara Kalamrita","Kalidasa","o"),("Hora Ratnam","Balabhadra","o"),("Jataka Parijata","Vaidyanatha Dikshita","o"),("Jataka Tatva","Mahadeva","o"),("Bhavartha Ratnakara","Ramanujacharya","o"),("Chamatkar Chintamani","Bhatta Narayana","o"),("Laghu Parashari","Parashara tradition","o"),("Deva Keralam","Achyuta","o"),("Prasna Marga","Kerala tradition","o"),("Kalaprakasika","Narasimha","o"),("Muhurta Chintamani","Rama Daivajna","o"),("Matsya Purana","Purana","o"),("Rigveda","Vedic rishis","o"),("Yavanajataka","Sphujidhvaja","o"),("Tetrabiblos","Ptolemy","o"),("Jyotishsar","Shukdeva","o"),
+BOOKS=[("Brihat Parashara Hora Shastra","Rishi Parashara","o"),("Brihat Jataka","Varahamihira","o"),("Brihat Samhita","Varahamihira","o"),("Saravali","Kalyana Varma","o"),("Phaladeepika","Mantreswara","o"),("Uttara Kalamrita","Kalidasa","o"),("Hora Ratnam","Balabhadra","o"),("Jataka Parijata","Vaidyanatha Dikshita","o"),("Jataka Tatva","Mahadeva","o"),("Bhavartha Ratnakara","Ramanujacharya","o"),("Chamatkar Chintamani","Bhatta Narayana","o"),("Laghu Parashari","Parashara tradition","o"),("Deva Keralam","Achyuta","o"),("Prasna Marga","Kerala tradition","o"),("Kalaprakasika","Narasimha","o"),("Muhurta Chintamani","Rama Daivajna","o"),("Matsya Purana","Purana","o"),("Sarvartha Chintamani","Venkatesha","o"),("Vishnu Purana","Purana","o"),("Brahma Purana","Purana","o"),("Shiva Purana","Purana","o"),("Bhagavata Purana","Purana","o"),("Mahabharata","Sage Vyasa, by tradition","o"),("Tattva Bodha","Adi Shankara, by tradition","o"),("Rigveda","Vedic rishis","o"),("Yavanajataka","Sphujidhvaja","o"),("Tetrabiblos","Ptolemy","o"),("Jyotishsar","Shukdeva","o"),
 ("How to Judge a Horoscope 1","B. V. Raman","m"),("How to Judge a Horoscope 2","B. V. Raman","m"),("Astrology of Professions","A. K. Gour","m"),("Phalit Rajendra","Brajesh Pathak","m"),("Lessons 2","P. V. R. Narasimha Rao","m"),("KP Reader","K. S. Krishnamurti","m"),("Saral Jyotish 5","V. P. Goel","m"),("Kaalsarp Dosh","Future Point","m")]
 FULL={"Lessons 2":"Lessons on Vedic Astrology 2","KP Reader":"KP Reader 5, 6"}
 use={b[0]:{} for b in BOOKS};rules=trad=0
@@ -23,14 +23,16 @@ for f in sorted(glob.glob(src+"/[0-9]*.txt")):
             seg=re.sub(r"[Hh]ouses? \d+(?![.\d]*\d)(?:(?:, | and | aur )\d+(?!\.?\d))*"," ",seg);k=m[0];use[k].setdefault("",set()).add(ch)
             if k=="KP Reader":continue
             page=False;sec=""
-            for t in re.finditer(r"(section [A-Z])|(p\.|Chapter )?((?:[IVX]+(?:\.|, ))?\d+(?:\.\w+)?)((?:-| to | se )\d+(?:\.\d+)?)?",seg):
-                if t[1]:sec=t[1]+" ";continue
+            for t in re.finditer(r"(section [A-Z]|[A-Z]\w+ Khanda|[A-Z]\w+ Parva)|(p\.|Chapter )?((?:[IVX]+(?:\.|, ))?\d+(?:\.\w+){0,2})((?:-| to | se )\d+(?:\.\d+)?)?",seg):
+                if t[1]:
+                    if t[1].endswith("Parva"):use[k].setdefault(t[1],set()).add(ch)
+                    sec=t[1]+" ";continue
                 if t[2]=="p.":page=True
                 if t[3].isdigit() and not t[2] and not sec and not page:
                     if dot:continue
                     sec0="Chapter "
                 else:sec0=sec
-                r=("p." if page else t[2] or sec0)+t[3]+(t[4] or "").replace(" to ","-").replace(" se ","-")
+                r=("p." if page else (sec0 if sec0.endswith("Khanda ") else "")+t[2] if t[2] else sec0)+t[3]+(t[4] or "").replace(" to ","-").replace(" se ","-")
                 use[k].setdefault(r,set()).add(ch)
 key=lambda r:[int(x) for x in re.findall(r"\d+",r)]
 T=dict(sec="Where each rule comes from",a="The book has **{n} boxes with the name \"Rule\"**. {b} of them come directly from an outside book. {t} of them have the words \"Common tradition\", because the custom is widely used and we did not find one verse for it. A box with the name \"Tip\" is practical advice, and it is not a rule from a book.",r="**How to read the numbers:** 24.13 is verse 13 of Chapter 24, and p.246 is page 246. The last column gives the chapters of our course.",c="Old books were printed in many editions. In your translation, the number of a verse can be one or two higher or lower.",old="The old books",new="The modern books",newt="The rules of these books are written in our own words, together with the page number.",h=["Book and author","Verses or pages","Our chapters"],whole="Whole book",out="Facts from outside these books",oh=["What","Where it comes from"],

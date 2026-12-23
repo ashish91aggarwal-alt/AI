@@ -1,22 +1,64 @@
-@ch 37 | Glossary aur books | Is book ka har special word yahan us page ke saath hai jahan woh samjhaya gaya hai.
-@can kisi word ka matlab dekh payenge; kisi rule ke peeche ki book dhoondh payenge
-## Glossary
-%glossary
-## Kaun si books use hui hain
-Is book mein rules simple words mein diye gaye hain. Verse ya page number se aap unhe check kar sakte hain.
-| Book | Kis ke liye use hui |
-| Agni Purana, Chapter 121 | Moon signs ki doori aur friendly lords iske rules se hain. |
-| Bharatiya Jyotish by Nemichandra Shastri | Elements aur do charts ki comparison iske rules se hain. |
-| Brihat Parashara Hora Shastra | House 7, dono charts mein same combination aur Ashtakavarga iske rules se hain. |
-| Happiness in Married Life by D. P. Saxena | Love match wali baat isse li gayi hai. |
-| How to Judge a Horoscope, Volume 2, by B. V. Raman | Planets ki comparison aur Mangal ke units isse hain. |
-| Jyotish Sarva Sangrah | Aath kuta, cancellation aur Mangal dosha iske rules se hain. |
-| Jyotishsar | Aath kuta, pass line aur Mangal dosha iske rules se hain. |
-| Kalaprakasika, Chapters 13 and 14 | Ten agreements aur wedding date iske rules se hain. |
-| KP Reader 4 by K. S. Krishnamurti | Star matching ki limits aur Mangal ke cancellation isse hain. |
-| Manglik Dosh: Karan aur Nivaran by Rekha Kalpdev | Mangal dosha ka matlab aur uska naram hona isse hai. |
-| Phalit Rajendra | Partner ke chart se support wala rule isse hai. |
-| Prasna Marga, Chapters 17, 20 and 21 | Matching ka order, Moon links aur pyaar ki jagah iske rules se hain. |
-## Aakhri baat
-Match making mein aap do logon ki ek important time par help karte hain. Dhyan se giniye, pyaar se boliye aur choice unhi par chhodiye.
-!caution Astrology ek traditional belief system hai. Iske saath koi guarantee nahi aati. Health, law aur safety ke liye hamesha doctor, lawyer ya helpline ke paas bhejiye.
+@ch 37 | Ready reference | Yeh woh tables hain jo aapko reading ke time chahiye.
+@can koi bhi number jaldi dhoondh payenge; chapters phir se padhe bina in pages ko use kar payenge
+## Matching ke liye 27 nakshatras
+%data naks
+## Har nakshatra kahan se shuru hota hai
+%data nakstart
+## Aath kuta
+%data kutas
+| Kuta | Chhota rule |
+| **Varna** | Groom ka rank bride ke barabar ya zyada ho to 1 point milta hai. |
+| **Vashya** | Same group 2 deta hai, Human aur Lion 0 dete hain, aur baaki sab 1 dete hain. |
+| **Tara** | Dono taraf giniye aur nine se divide kijiye. 3, 5 ya 7 bache to 0 milta hai. Baaki par 1½ milta hai. |
+| **Yoni** | Animals ka table use kijiye. |
+| **Graha Maitri** | Dono lords ko dono taraf se dekhiye. |
+| **Gana** | Same group 6 deta hai. Deva aur Manushya 5, Deva aur Rakshasa 1, aur Manushya aur Rakshasa 0 dete hain. |
+| **Bhakoot** | Doori 2 aur 12, 5 aur 9, ya 6 aur 8 ho to 0 milta hai. Baaki par 7 milte hain. |
+| **Nadi** | Alag groups 8 dete hain aur same group 0 deta hai. |
+====
+## Yoni ke points
+%data yonigrid
+## Graha Maitri ke points
+%data maitri
+## Cancellation ek nazar mein
+| Dosha | Kab cancel hota hai |
+| **Bhakoot** | Moon signs ka lord ek ho, ya lords dono taraf se friends hon. |
+| **Nadi** | Star same ho aur pada alag hon, ya Moon sign same ho aur stars alag hon. |
+| **Gana, Rajju aur Vedha** | Lord ek ho ya lords friends hon, ya Moon signs aamne saamne hon. |
+| **Mangal dosha, sign se** | Mangal Aries, Scorpio, Capricorn, Leo ya Aquarius mein ho. |
+| **Mangal dosha, planet se** | Guru Mangal ke saath ho ya use dekhe, ya Chandra Mangal ke saath ho. |
+## Kaun se signs house mein Mangal dosha cancel karte hain
+%data marshouse
+## Rajju ke groups
+%data rajjus
+## Vedha ke opposed stars
+%data vedhas
+Mrigashira, Chitra aur Dhanishta bhi ek doosre ke opposed hain.
+## India ki helplines
+| Number | Kis ke liye |
+| 112 | Yeh kisi bhi emergency ke liye hai. |
+| 181 | Yeh violence jhelne wali women ke liye hai. |
+| 1098 | Yeh bachchon ke liye hai. |
+| 14416 | Yeh mental stress ke liye hai. |
+| 15100 | Yeh free legal aid ke liye hai. |
+| 1930 | Yeh internet fraud ke liye hai. |
+## Moon points ki jagahen
+%data moonav
+## Stars ke chhote checks
+%data starelements
+Same element milta hai. Air fire ke saath milta hai, aur earth water, fire aur air ke saath. Water aur fire nahi milte. Baaki saare pairs beech ke hain.
+%data starbirds
+Same bird achha sign hai.
+%data starfamilies
+Alag star families milti hain.
+## Doori ka table
+| Doori | Bhakoot | D9 ke saath D9 | Shukra, Mangal aur Guru |
+| 1 aur 1 | 7 | Haan | Achhi |
+| 2 aur 12 | 0 | Nahi | List mein nahi |
+| 3 aur 11 | 7 | Haan | Achhi |
+| 4 aur 10 | 7 | Aadha | List mein nahi |
+| 5 aur 9 | 0 | Haan | Achhi |
+| 6 aur 8 | 0 | Nahi | List mein nahi |
+| 7 aur 7 | 7 | Haan | List mein nahi |
+## Final ginti
+%flow Stars::Check 1 se 3 ko 2 points chahiye. > Charts::Check 4 se 9 ko 4 points chahiye. > Time::Check 10 poora haan hona chahiye. > Support::3 votes High, 2 Medium, aur 1 ya 0 Low hai.

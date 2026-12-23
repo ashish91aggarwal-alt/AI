@@ -1,83 +1,71 @@
-@ch 20 | Reductions, pinda and kakshya | The dots are reduced to find the core, and a sign is cut in eight parts to find the days.
-@can do both reductions; calculate the pinda of a planet; find the good weeks inside a long transit; use a prastara table for timing
->> This chapter is for students who like exact work. The app does the sums, but one example by hand shows you what the numbers mean.
-## First reduction: the trikona groups
-Signs of the same element form a group: Aries, Leo and Sagittarius; Taurus, Virgo and Capricorn; Gemini, Libra and Aquarius; Cancer, Scorpio and Pisces. This step is called [[Trikona Shodhana|the first reduction of dots inside each group of three signs]].
-%steps Find the smallest number in the group :: Rohan's Sun has 6 in Aries, 5 in Leo and 2 in Sagittarius. The smallest is 2. || Take it away from all three :: 4, 3 and 0 are left. || If one sign has 0 :: Do nothing in that group. || Do this for all four groups :: The table shows the result.
-| Group | Before | After |
-| Aries, Leo, Sagittarius | 6, 5, 2 | 4, 3, 0 |
-| Taurus, Virgo, Capricorn | 5, 6, 1 | 4, 5, 0 |
-| Gemini, Libra, Aquarius | 4, 3, 4 | 1, 0, 1 |
-| Cancer, Scorpio, Pisces | 2, 6, 4 | 0, 4, 2 |
-^ Phaladeepika 24.16 and Jataka Parijata 10.37
+@ch 20 | The total of all dots | Twelve numbers show at a glance which houses carry a life.
+@can read the total of each house; compare houses with each other; use the totals for plans and transits
+>> Add the seven charts sign by sign. The result is the Sarvashtakavarga. There are always 337 dots, so an average house has 28.
+!rule Phaladeepika 24.37 :: Signs with 30 or more dots are good, 25 to 30 are in the middle, and signs below 25 are difficult.
+%kundli s=320 lagna=3 cap=count t=1:31;2:28;3:31;4:34;5:30;6:32;7:21;8:21;9:25;10:25;11:29;12:30 || **Rohan's totals.** The big numbers are dots. // Highest: house 4 with 34 and house 6 with 32. // Lowest: house 7 and house 8 with 21.
+%steps Mark the three highest houses :: They show where life gives support. || Mark the three lowest houses :: They show where care and planning are needed. || Read the main house of the question :: Compare it with 28. || Look at who sits there :: A planet in a house with many dots works with ease.
 ===
-## Second reduction: two signs of one lord
-Mars, Mercury, Jupiter, Venus and Saturn rule two signs each. This step compares the two signs. It is called [[Ekadhipatya Shodhana|the second reduction, between the two signs of one lord]].
-| Case | What to do |
-| One of the two signs has 0 | Nothing changes. |
-| Planets sit in both signs | Nothing changes. |
-| Both signs are empty and equal | Both become 0. |
-| Both signs are empty and not equal | The larger number becomes the smaller one. |
-| One sign has a planet, and its number is equal or larger | The empty sign becomes 0. |
-| One sign has a planet, and its number is smaller | The empty sign takes the smaller number. |
-^ Phaladeepika 24.18-22
-"Planets" are the seven planets from the Sun to Saturn. Rahu and Ketu do not count.
-**Rohan's Sun.**
-| Lord | Signs | After step 1 | Who sits there | Result |
-| Mars | Aries and Scorpio | 4 and 4 | The Sun is in Scorpio. | Aries becomes 0. |
-| Venus | Taurus and Libra | 4 and 0 | Venus is in Libra. | Nothing changes. |
-| Mercury | Gemini and Virgo | 1 and 5 | The Moon is in Virgo. | Gemini becomes 0. |
-| Jupiter | Sagittarius and Pisces | 0 and 2 | Both signs have planets. | Nothing changes. |
-| Saturn | Capricorn and Aquarius | 0 and 1 | Both signs are empty. | Nothing changes. |
-The final row is: Taurus 4, Leo 3, Virgo 5, Scorpio 4, Aquarius 1 and Pisces 2. All other signs have 0.
+## Eight comparisons
+### 1. House 11 and house 12
+If house 11 has more dots than house 12, gains can stay larger than spending. Rohan has 29 and 30. The two are nearly equal, so money comes and goes. He needs automatic saving.
+### 2. House 11 and house 10
+If house 11 has more dots than house 10, the work pays more than its effort. Rohan has 29 and 25. This is good.
+### 3. House 1 and house 12
+If house 1 has more dots than house 12, the person keeps some energy for the self. Rohan has 31 and 30.
+!rule Phaladeepika 24.38 :: When house 11 has more dots than house 10, house 12 has fewer than house 11, and house 1 has more than house 12, the person enjoys comfort and wealth.
+### 4. House 6 and house 7
+House 6 stands for service and house 7 for open trade. Rohan has 32 and 21. Service suits him more than business with a partner. D10 said the same.
+### 5. The four goals of life
+Add three houses for each goal.
+| Goal | Houses | Rohan | Meera |
+| Duty and meaning | 1, 5, 9 | 31 + 30 + 25 = 86 | 23 + 30 + 29 = 82 |
+| Money and work | 2, 6, 10 | 28 + 32 + 25 = 85 | 24 + 27 + 37 = 88 |
+| Wishes and people | 3, 7, 11 | 31 + 21 + 29 = 81 | 23 + 22 + 35 = 80 |
+| Peace and letting go | 4, 8, 12 | 34 + 21 + 30 = 85 | 31 + 31 + 25 = 87 |
+Rohan looks for meaning first. Meera looks for work and security first. The differences are small, so speak of a tendency.
+### 6. The directions
+Fire signs stand for the east, earth signs for the south, air signs for the west and water signs for the north. Add the three signs of each element. The highest sum shows the direction where the person finds more support.
+%data savdir
+Rohan's highest sum is in the west, but the four numbers are almost equal. The direction does not matter much for him. For Meera the south is a little better.
+^ Jataka Parijata 10.56 and 10.67. The four goals come from modern teaching.
+### 7. House 9 and house 10
+House 9 is luck and house 10 is effort at work. If house 10 has more dots, own work brings more than luck. If house 9 has more, the person should listen to teachers and accept help. Rohan has 25 and 25, so both sides have the same small support. Meera has 29 and 37. Her work carries her, and she should not wait for a lucky chance.
+^ Modern practice
+### 8. Three stages of life
+Divide the twelve houses into three groups of four and add their dots.
+| Stage | Houses | Rohan | Meera |
+| Childhood and early youth | 1 to 4 | 31 + 28 + 31 + 34 = 124 | 23 + 24 + 23 + 31 = 101 |
+| The middle years | 5 to 8 | 30 + 32 + 21 + 21 = 104 | 30 + 27 + 22 + 31 = 110 |
+| Later life | 9 to 12 | 25 + 25 + 29 + 30 = 109 | 29 + 37 + 35 + 25 = 126 |
+Rohan had much support at the beginning. The middle years ask more of him, and later it becomes easier. Meera's life opens step by step, and her later years have the most support.
+!rule Brihat Parashara Hora Shastra 72.9-10 :: Houses 1 to 4 stand for childhood, 5 to 8 for youth and adult life and 9 to 12 for old age. The part with more benefics is the happier one.
+Check the benefics as well as the dots. Rohan has Venus, Mercury and Jupiter in houses 5 to 8. Three benefics lift his middle years, although the dots are fewer.
+!caution Some teachers begin the first group with house 12, and then the sums change. For Rohan they become 120, 117 and 100. Speak only about a clear difference of 15 or more dots, and never tell a client that the best years are over.
+^ Jataka Parijata 10.57-58
 ===
-## The pinda
-[[Pinda|the final number of a planet in Ashtakavarga, made from signs and planets]] means a ball in which everything is pressed together.
-These are the numbers of the signs.
-| Aries 7 | Taurus 10 | Gemini 8 | Cancer 4 | Leo 10 | Virgo 5 |
-| Libra 7 | Scorpio 8 | Sagittarius 9 | Capricorn 5 | Aquarius 11 | Pisces 12 |
-These are the numbers of the planets.
-| Sun | Moon | Mars | Mercury | Jupiter | Venus | Saturn |
-| 5 | 5 | 8 | 5 | 10 | 7 | 5 |
-^ Phaladeepika 24.23-26
-%steps Sign part :: Multiply each reduced number by the number of its sign: 4 × 10 + 3 × 10 + 5 × 5 + 4 × 8 + 1 × 11 + 2 × 12 = 162. || Planet part :: Multiply the reduced number by the number of each planet that sits in the sign: Sun 4 × 5, Moon 5 × 5, Mars 3 × 8, Saturn 2 × 5. The sum is 79. || Add :: 162 + 79 = 241. This is the pinda of the Sun.
-%data red_rohan
-In the table the columns 1 to 12 are the signs from Aries to Pisces.
-### What is the pinda for?
-A larger pinda shows a planet that keeps its support after all reductions. Rohan's Sun has 241 and Mars has 224. These two are his most resistant planets. The Moon has only 73. His feelings depend on the people around him.
-!caution The old books also use the pinda to count years of life and to find hard days for parents. These uses are not taught here. Never give such a date to anyone.
+## The totals and a transit
+!rule Phaladeepika 23.20 :: A planet that passes through a sign with more than 28 dots gives good results. In a sign with fewer dots the results become smaller in the same measure.
+| Slow planet on 22 December 2026 | House for Rohan | Total | How to read it |
+| Jupiter in Leo | 3 | 31 | Courage and learning get help. |
+| Saturn in Pisces | 10 | 25 | Work is heavy. He should plan small steps. |
+| Rahu in Capricorn | 8 | 21 | Sudden changes tire him. He should avoid loans and risks. |
+Use the total for the house, and the planet's own dot chart for the planet. Saturn has only 2 dots of its own in Pisces. Both numbers say the same: this period needs patience.
+!tip A period feels easiest when three things agree: the dasha lord is strong, the slow planet passes a sign with many dots, and the planet has 4 or more dots of its own there.
+## When the dots and the planets disagree
+Rohan's house 7 has only 21 dots, but Jupiter sits there in its own sign. The planet gives the promise of a good partner. The few dots say that the marriage needs time and care every week, because help from outside is small.
+!caution Never call a house "dead" because it has few dots. The number shows support and not fate.
 ===
-## Kakshya: eight parts of a sign
-A slow planet stays in a sign for a year or more. The [[kakshya|one eighth of a sign, 3 degrees 45 minutes wide, led by one observer]] tells which weeks are the good ones.
-| Part | Degrees | Lord |
-| 1 | 0° to 3° 45′ | Saturn |
-| 2 | 3° 45′ to 7° 30′ | Jupiter |
-| 3 | 7° 30′ to 11° 15′ | Mars |
-| 4 | 11° 15′ to 15° | Sun |
-| 5 | 15° to 18° 45′ | Venus |
-| 6 | 18° 45′ to 22° 30′ | Mercury |
-| 7 | 22° 30′ to 26° 15′ | Moon |
-| 8 | 26° 15′ to 30° | Rising sign |
-!rule Phaladeepika 23.16 and 23.19 :: A dot gives its fruit while the planet passes the part of the sign that belongs to the observer who gave the dot.
-### Worked example: Jupiter in Leo for Rohan
-Take the prastara table of Jupiter from Chapter 18 and read the column of Leo, which is column 5.
-%data kakjup
-Jupiter helps Rohan in five of the eight parts. On 22 December 2026 it stands at 2° 38′ of Leo in the part of Saturn, and Saturn gave a dot. He can start a course now.
-===
-### All planets today
-%data kak_rohan
-**Reading.** Saturn is in the part of the Sun without a dot. For the next weeks he should not expect praise from a senior. It changes when Saturn passes 15° of Pisces and enters the part of Venus, because Venus gave a dot.
-%steps Find the sign and the degree of the transit planet :: Use your app for the date. || Find the part :: Use the table of eight parts. || Look at the prastara of that planet :: See if the lord of the part gave a dot in this sign. || Write yes or no :: "Yes" weeks are good for action. "No" weeks are good for preparation.
-## Practice
-Jupiter is at 24° of a sign. A client's prastara for Jupiter shows dots in this sign from the Sun, the Moon and Venus. Is this a good week?
-**Answer.** 24° lies in part 7, and its lord is the Moon. The Moon gave a dot. The week is good.
+## Practice: Meera
+%data sav_meera
+Answer these questions before you read on. Which house is the strongest? Is house 11 higher than house 12? Which house needs care in marriage?
+**Answer.** House 10 has 37 dots and house 11 has 35. Work and gains carry her life. House 12 has 25, so she can save well. House 7 has 22 and house 1 has 23. She gives much to work and little to herself and to marriage. **The sentence:** "Your career has strong support. Please keep fixed hours for yourself and for your partner, because these two areas do not grow by themselves."
 ## Quick guide
-| Tool | Use it for |
-| First reduction | It removes what all three signs of a group share. |
-| Second reduction | It removes what both signs of one lord share. |
-| Pinda | It compares the lasting support of the planets. |
-| Kakshya | It finds the good weeks inside a long transit. |
-?? A group has the numbers 3, 0 and 5. What is left after the first reduction? :: 3, 0 and 5. One sign has 0, so nothing changes.
-?? Capricorn has 3 and Aquarius has 2, and both signs are empty. What is left? :: The larger number becomes the smaller one, so both have 2.
-?? Which part of a sign belongs to Venus? :: The fifth part, from 15° to 18° 45′.
-?? How long does Saturn stay in one kakshya? :: Saturn moves about 1 degree in a month. It needs about four months for 3° 45′, and longer when it is retrograde.
+| Total | Words for a client |
+| 30 and more | "Life helps you here. Take the lead." |
+| 25 to 29 | "This works when you stay regular." |
+| Below 25 | "Go slowly here, plan well and ask for help." |
+?? What is the average number of dots of a house? :: 337 ÷ 12 = 28.1.
+?? The three stages have 98, 109 and 130 dots. What do you say? :: The support grows with age. The person builds slowly and has the easiest time in later life.
+?? House 11 has 24 and house 12 has 33. What advice do you give? :: Spending is likely to be larger than gains. The person needs a budget, automatic saving and careful promises.
+?? Saturn passes a sign with 34 dots. Is this a bad time? :: Not in general. The house has much support. Saturn brings duty, and the work brings results.
+?? Why must you also look at the planet's own chart in a transit? :: The total speaks about the house. The planet's own dots tell if this planet does well there.

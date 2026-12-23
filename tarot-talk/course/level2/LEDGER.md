@@ -12,12 +12,19 @@
 | Wording | A few lines used pictures in words ("full room with a thin floor"). | They say the fact directly. | Read once as a student. |
 | Spelling (Hinglish) | The same word was spelled two ways: poochta and poochhta, rukaavat and rukawat, jeet-ta and jeetta, mehengi and mehngi. | One spelling is used everywhere. | Search for these pairs before a build. |
 | Pure Hindi (Hinglish) | Words such as bhavishyavani, raksha, ekatra, pavitra, kismat and majboot stood in a few lines. | They are now prediction, protect, focused, holy, luck and strong. | `style-hi.json` and a word search. |
-| English left over (Hinglish) | "Question", "Yes", "No", "None" and "Living practice" stood in Hinglish tables. | They are Sawaal, haan, nahi, koi nahi and aaj ke astrologers ki practice. | Tables come from `hi/facts.js`. |
+| English left over (Hinglish) | "Question", "Yes", "No", "None" and "Living practice" stood in Hinglish tables. | They are question, haan, nahi, koi nahi and aaj ke astrologers ki practice. | Tables come from `hi/facts.js`. |
 | Numbers (Hinglish) | Numbers, planets, signs and months could change in translation. | Every line was compared with its English line by script. No wrong value was found. | Run the comparison again after an edit. |
+| Length | One book had become too long for the new topics. | The course is now two volumes with 50 chapters. The chapter numbers run through both. | `volumes.py` splits the text and adds the volume to every cross reference. |
+| Word list (Hinglish) | Older words such as sawaal, jawab, madad, aadat and kismat stood in 297 places. | They are question, answer, help, habit and luck now. | `kit/style-hi.json` stops the build. |
+| Practice answers | Hand-written answers could differ from the engine. | Most sheets are made from the engine data together with their answers. Special lagnas, Gulika, the panchang, arudhas and Ithasala were also calculated again by hand for some lines. | `practice-drills.js` makes the sheet and its answer from the same number. |
+| Practice sheet | The sheet about a debilitated planet used other rules than chapter 26. | It uses the ways of recovery of chapter 26. | Read both side by side after an edit. |
+| Layout (practice) | Calendars were wider than the page, and wide yoga tables could not be read. | Columns have fixed widths, and six small charts replace one table. | Every page was looked at. |
+| Two spellings (Hinglish) | Mangal dosh and Mangal dosha both stood in the new books. | Mangal dosha is used, as in the volumes. | The words of each new book are compared with the words of the volumes. |
+| Numbers (Hinglish) | Numbers could change in the practice book and the quick notes. | Every line was compared with its English line by script. No wrong value was found. | Run the comparison again after an edit. |
 
-## Engine faults found, not changed
-- `engine/rare_more.py`, `tajika_balas`: exaltation strength is counted from the start of the sign and not from the exact degree.
-- Yoni points: five animal pairs get 2 where the common table gives 3. The course uses the common table.
+## Engine faults found
+- `engine/rare_more.py`, `tajika_balas`: exaltation strength is counted from the start of the sign and not from the exact degree. This is not changed yet. The course uses the exact degree.
+- Yoni points: five animal pairs got 2 where the common table gives 3. This is corrected in the engine now, and the course always used the common table.
 
 ## Not checked
 Verses come from the engine's rule files. They were not compared again with printed books.

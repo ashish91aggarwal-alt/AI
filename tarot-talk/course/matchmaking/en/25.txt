@@ -1,43 +1,28 @@
-@level 6 | The answer | This part brings all the checks to one sheet and teaches you to speak about the result. | fill the match sheet; decide when the checks disagree; talk to a couple and their families; compare several proposals; handle special cases
-@ch 25 | The match sheet with ten checks | You have learnt every check. Now you put them on one page.
-@can fill the sheet with yes, half and no; count the three votes; name the support as High, Medium or Low
->> A [[match sheet|one page with ten checks and three votes for a couple]] keeps you fair. You fill it in the same way for every couple, so your mood and the family's wishes cannot change it.
-## The ten checks
-| Check | Yes | Half | No |
-| **1.** 36 points | The total is 18 or more. | There is no half here. | The total is below 18. |
-| **2.** Bhakoot and Nadi | Neither has a zero that stays. | One zero is not cancelled. | Both zeros are not cancelled. |
-| **3.** Rajju and Vedha | Both agree or are excused. | One does not agree. | Neither agrees. |
-| **4.** Mangal dosha of both | The pair is balanced. | One has it, and the other chart gives support. | One has it without support. |
-| **5.** His marriage signals | He has 2½ or more. | He has 1½ or 2. | He has 1 or less. |
-| **6.** Her marriage signals | She has 2½ or more. | She has 1½ or 2. | She has 1 or less. |
-| **7.** Moon points of both | Both get 4 or more. | Only one gets 4 or more. | Both get less than 4. |
-| **8.** One chart on the other | Three small checks agree. | Two of them agree. | One or none agrees. |
-| **9.** D9 with D9 | The distance is good. | It is 4 and 10, or the lords help. | It is 2 and 12, or 6 and 8. |
-| **10.** The next five years | No year is weak for both. | One or two years are weak for both. | Three or more years are weak for both. |
-A yes counts 1, a half counts ½ and a no counts 0.
-## The three votes
-In the basic course the three votes were the birth chart, the zoom chart and time. A match has two people, so the votes are arranged in this way.
-%cards 3 || {b}Stars :: Checks 1, 2 and 3 use only the birth stars and Moon signs. This vote is yes when they add up to 2 or more. || {p}Charts :: Checks 4 to 9 use the full charts and the D9 charts. This vote is yes when they add up to 4 or more. || {n}Time :: Check 10 uses the dashas. This vote is yes only when the check is a full yes.
-%cards 3 || {g}Three votes say yes :: The support is High. || {y}Two votes say yes :: The support is Medium. || {r}One vote or none says yes :: The support is Low.
-!tip This sheet is a working tool. The single rules in it come from the books that you have read about in each chapter. The way of adding them does not come from an old book. Say so if another astrologer asks you.
-## Aarav and Ishita, filled by hand
-%data main_sheet
-%data main_result
-All three votes say yes, so the support is High. This is no promise. It means that most of the checks agree with the match.
-!remember Write the support as High, Medium or Low. Never turn it into a percentage of happiness.
-## A sheet you can copy
-| Check | Vote | Your answer |
-| <span style="white-space:nowrap">**1.** 36 points</span> | Stars | |
-| <span style="white-space:nowrap">**2.** Bhakoot and Nadi</span> | Stars | |
-| <span style="white-space:nowrap">**3.** Rajju and Vedha</span> | Stars | |
-| <span style="white-space:nowrap">**4.** Mangal dosha of both</span> | Charts | |
-| <span style="white-space:nowrap">**5.** His marriage signals</span> | Charts | |
-| <span style="white-space:nowrap">**6.** Her marriage signals</span> | Charts | |
-| <span style="white-space:nowrap">**7.** Moon points of both</span> | Charts | |
-| <span style="white-space:nowrap">**8.** One chart on the other</span> | Charts | |
-| <span style="white-space:nowrap">**9.** D9 with D9</span> | Charts | |
-| <span style="white-space:nowrap">**10.** The next five years</span> | Time | |
-?? A couple has yes, half and half in checks 1, 2 and 3. What does the Stars vote say? :: The sum is 2, so the vote says yes.
-?? The Charts checks add up to 3½. What does this vote say? :: It says no, because it needs 4.
-?? Two votes say yes. What is the support? :: The support is Medium.
-?? The birth time of one person is unknown. Which checks can you fill? :: You can fill checks 1, 2 and 3. The others need the birth time in full or in part, so you do not count the votes.
+@ch 25 | Two dashas side by side | A couple can carry one heavy year when only one partner is tired.
+@can write the dashas of two people in one table; mark the years that are heavy for both; suggest a sensible time for big steps
+>> The last check is about time. You put the dasha of both people into one table and look for the years in which both have little strength.
+## The method
+%steps List five years :: Write the next five years in the first column. || Write the running dasha :: For each person, write the mahadasha and the antardasha that run on 1 July of that year. || Judge the antardasha lord :: Take its result from the birth chart: Strong, Middle or Weak. || Mark the shared weak years :: A year counts only when the antardasha lords of both people are Weak.
+Rahu and Ketu have no score card of their own. Use the result of the planet that rules the sign in which they stand.
+!tip The date of 1 July is only a simple way to choose one dasha for a year. If an antardasha changes in the middle of a year, read both halves when you speak to the couple.
+## Aarav and Ishita
+%data main_years
+In 2027 Ishita's antardasha lord Venus is Weak, and Aarav's lord is Middle. In 2029 Aarav's lord Jupiter is Weak, and Ishita's lord is Middle. No year is Weak for both. So the answer is yes.
+!example You could add this for Aarav. "In 2030 and 2031 you have the antardasha of Saturn, and Saturn is Strong in your chart. These two years support steady steps, such as saving for a home."
+%cards 3 || {g}No shared weak year :: Write a yes on the final sheet. || {y}One or two shared weak years :: Write a half on the final sheet. || {r}Three or more shared weak years :: Write a no on the final sheet.
+## What to do with a heavy year
+- When one partner has a weak year, the other partner takes over some of the duties.
+- When both have a weak year, they avoid new loans and large changes in that year.
+- They keep a small sum aside for such a year.
+!caution A weak year does not predict illness, loss of a job or separation. It only says that more patience will help.
+## Changes of mahadasha
+Some families fear a match in which both people change their mahadasha at the same time.
+!rule KP Reader 4, chapter on the meeting of two dashas :: When both charts change their dasha at the same time, this is no reason to reject the match. Both lives then change direction together.
+The change itself is worth a talk. Vikram, for example, moves from Rahu to Jupiter by the middle of 2030. His interests may shift from quick success to study and family. Pooja should know this, and he should tell her when he feels it.
+%data high_years
+?? In which year are both antardasha lords of Nikhil and Sneha Weak? :: Both are Weak in 2027.
+?? What do you write on the final sheet? :: There is one shared weak year, so you write a half.
+?? What do you advise for that year? :: They should avoid a large loan and keep the wedding costs small.
+?? Divya's antardasha lord is Rahu, and Rahu stands in Scorpio. Whose result do you use? :: You use the result of Mars, because Mars rules Scorpio.
+## Quick guide to Part 5
+%steps Each chart alone :: Add four signals: the lord of house 7, Venus, the planets touching house 7 and the lord of house 7 in D9. || One chart on the other :: Check the lords of the rising signs, the Moon link, and the soft and hard places. || D9 with D9 :: Use the distance between the two rising signs. || Time :: Look for years in which both antardasha lords are Weak.
