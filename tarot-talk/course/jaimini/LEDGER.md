@@ -59,6 +59,8 @@ The combined results, mistakes and points are modern practice. They repeat rules
 | 13, 15, 17, 22, 26 to 30, 32 and 33 (both) | Added | Remedies were not named in these chapters | Each topic names the numbers from the set that fit it |
 | 36 and 37 (both) | Added | Two worked readings without gochar and antardasha tables | Six complete consultations: occupation, own business, study, in-laws, a marriage that parents refuse, moving to a son. Each has the chart by hand, the reading, both dashas, gochar, weighing, answers and remedies |
 | 29 (both) | Added | In-laws in two lines | Nine conditions of the in-laws with their tests |
+| 37 (both) | Fact | Saturn returns to Aries on 24 February 2028 | It is 23 February 2028, as in the transit table |
+| 36 and 37 (both) | Added | Two clients have the Moon near the edge of a sign without a note | A step that checks the birth time |
 | 38 to 41 (both) | Order | Chapters 35, 36, 37 and 39 | Practice charts, final test, reference and glossary come after the consultations |
 | Quick notes (both) | Added | No set of remedies and no clients | The complete set of remedies and the questions, answers and remedies of the six clients |
 
