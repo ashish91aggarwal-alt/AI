@@ -159,5 +159,39 @@ check("with Saturn is Kshudhita", "Kshudhita" in mood("Venus", dict(base, Venus=
 check("benefic aspect is Mudita", "Mudita" in mood("Saturn", base, {("Jupiter", "Saturn")}))
 check("Sun and a malefic together is Kshobhita", "Kshobhita" in mood("Mercury", dict(base, Mars=45)))
 
+# 23 Dec: BPHS 45.40-155 states, BPHS 66 and 68 tables, BPHS 72 totals
+# Santhanam's example: Sun in Krittika (3), 3rd navamsa, birth star Krittika, 30 gh 33 vigh (31st ghati), Scorpio lagna -> Netrapani
+check("shayanadi example", L.shayanadi_state(1, 3, 3, 3, 31, 8) == "Netrapani")
+check("shayanadi remainder 0 is Nidra", L.shayanadi_state(1, 1, 1, 1, 2, 8) == "Nidra")
+NINE = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"]
+check("all 108 states have a verse", all(L.shayanadi_verse(p, s, True)["lines"] for p in NINE for s in L.SHAYANADI_STATES))
+v = L.shayanadi_verse("Jupiter", "Sabha")["lines"]
+check("Jupiter Sabha", len(v) == 1 and v[0]["ref"] == "BPHS 45.93" and "learning" in v[0]["text"], v)
+check("held back hidden", L.shayanadi_verse("Sun", "Shayana")["lines"] == [] and L.shayanadi_verse("Sun", "Shayana", True)["lines"][0]["held_back"])
+import av_reduced as AR
+from strength import AV as _AV, AV_TOTALS as _T, ashtakavarga as _ak
+so = {"Sun": 9, "Moon": 2, "Mars": 1, "Mercury": 10, "Jupiter": 10, "Venus": 10, "Saturn": 7, "Lagna": 10}
+B = AR.ashtakavarga_bphs(so)
+check("BPHS totals", all(sum(B["bav"][p]) == n for p, n in _T.items()) and sum(B["bav"]["Lagna"]) == 49, {p: sum(r) for p, r in B["bav"].items()})
+check("BPHS sav", sum(B["sav"]) == 337 and sum(B["sav_with_lagna"]) == 386)
+M = _ak(so)
+check("only Moon and Venus differ", {p for p in _AV if B["bav"][p] != M["bav"][p]} <= {"Moon", "Venus"})
+check("main tables untouched", _AV["Moon"]["Jupiter"] == [1, 4, 7, 8, 10, 11, 12] and _AV["Venus"]["Mars"] == [3, 5, 6, 9, 11, 12])
+# Santhanam's worked chart (signs from Aries = 0): his Sun row, and his pinda totals 148 (Sun), 115 (Jupiter), 197 (Saturn)
+check("Sun row of the example", M["bav"]["Sun"] == [4, 3, 4, 6, 5, 2, 3, 6, 5, 5, 3, 2], M["bav"]["Sun"])
+occ = {so[p] for p in CL.SEVEN}
+def yoga_pinda(row):
+    e = AR.ekadhipatya_bphs(CL.trikona_shodhana(row), occ)
+    return sum(e[s] * (CL.RASHI_GUNAKA[s] + sum(CL.GRAHA_GUNAKA[q] for q in CL.SEVEN if so[q] == s)) for s in range(12))
+check("pinda of the example", [yoga_pinda(M["bav"][p]) for p in ("Sun", "Jupiter", "Saturn")] == [148, 115, 197])
+check("smaller occupied: subtract vs set equal", AR.ekadhipatya_bphs([1] + [0] * 6 + [3] + [0] * 4, {0})[7] == 2
+      and CL.ekadhipatya_shodhana([1] + [0] * 6 + [3] + [0] * 4, {0})[7] == 1)
+sv = [31, 30, 25, 24, 28, 28, 28, 28, 28, 28, 30, 29]          # Aries lagna: lagna 31, 10th 28, 11th 30, 12th 29
+b = L.sav_house_bands(sv, 0)
+check("SAV bands", [b["bands"][h] for h in (1, 2, 3, 4)] == ["raised", "middling", "middling", "weakened"], b)
+check("SAV wealth sign", b["wealth_and_comfort"] and not L.sav_house_bands([28] * 12, 0)["wealth_and_comfort"])
+lt = L.life_thirds({"Jupiter": 1, "Venus": 4, "Saturn": 2, "Sun": 5, "Moon": 8, "Mars": 9, "Rahu": 10})["parts"]
+check("life thirds", [lt[k]["lean"] for k in lt] == ["easier", "mixed", "needs more effort"], lt)
+
 print("FAIL\n" + "\n".join(fails) if fails else f"nakshatra lore: all checks passed")
 sys.exit(1 if fails else 0)

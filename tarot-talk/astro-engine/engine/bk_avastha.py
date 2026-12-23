@@ -23,7 +23,8 @@ engine/points_more.py (Shayanadi, BPHS 45 formula) or engine/classical.py (lajji
    Trishita  - in a water sign, joined/aspected by a malefic or an enemy, and no benefic aspect
    Results: 17.3-5 (by house) and 17.6-11 (dasha of a planet in each mood), in rules/corpus/bhava_kutuhalam_b.json.
 Results of the 12 states are in rules/corpus/bhava_kutuhalam_a.json (ch.11-12). The coded atom is
-{"avastha": [system, planet, state]} with system "shayanadi_bk" | "cheshta_bk" | "garvitadi_bk" (engine/coded_eval.py).
+{"avastha": [system, planet, state]} with system "shayanadi_bk" | "cheshta_bk" | "garvitadi_bk" | "shayanadi_bphs"
+(engine/coded_eval.py); the last is the engine's own BPHS 45 state, read by rules/coded/bphs_45b.json.
 """
 from __future__ import annotations
 
@@ -157,6 +158,10 @@ def attach(c, b=None, v=None, name_vowel=None):
         av["shayanadi_bk"] = {p: {x["state"]} for p, x in sh.items()}
         if name_vowel:
             av["cheshta_bk"] = {p: {x["sub"]} for p, x in sh.items() if "sub" in x}
+        # the engine's own reading (BPHS 45.30-37) for rules/coded/bphs_45b.json; that file is "live": false
+        import points_more
+        names = points_more.SHAYANADI
+        av["shayanadi_bphs"] = {p: {STATES[names.index(x)]} for p, x in points_more.special(b)["shayanadi"]["states"].items()}
     c.avastha = av
     return c
 

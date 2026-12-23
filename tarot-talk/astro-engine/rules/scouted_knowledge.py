@@ -58,6 +58,15 @@ ADOPTED = [
   "BPHS 11.14-16 (Santhanam), rules/corpus/bphs_11_41_42_45.json, coded", "BPHS read-list audit (topic_queue)", "engine/nakshatra_lore.py house_wellbeing"),
  ("lajjitadi_verse_fix", "A", "Six moods of a planet now follow the verse: Garvita only in exaltation or moolatrikona, Kshudhita also with Saturn, Mudita also with a benefic, Kshobhita also with a malefic or an enemy's aspect",
   "BPHS 45.11-18 (Santhanam)", "BPHS read-list audit (topic_queue)", "engine/classical.py avasthas (was marked verse_to_verify)"),
+ # 23 Dec 2026 daily run
+ ("shayanadi_verse", "A", "What each planet gives in each of its twelve states, e.g. Jupiter in Sabha: eloquent, wealthy, learned; many verses are held back (illness, poverty, harsh labels). Needs a birth time good to the ghati; not weighed in reports yet",
+  "BPHS 45.40-146 (Santhanam), rules/corpus/bphs_45b.json, coded", "BPHS read-list audit (topic_queue)", "engine/nakshatra_lore.py shayanadi_verse, shayanadi_state"),
+ ("sav_house_bands", "A", "Total Ashtakavarga points: above 30 a house is raised, 25-30 middling, under 25 weakened; 11th above 10th, 12th below 11th and the lagna highest is the text's sign of wealth and comfort",
+  "BPHS 72.3-8 (Santhanam), rules/corpus/bphs_66_72.json, coded", "BPHS read-list audit (topic_queue)", "engine/nakshatra_lore.py sav_house_bands"),
+ ("life_thirds", "A", "Houses 1-4 childhood, 5-8 youth and adulthood, 9-12 old age: the part with more benefics is easier, equal numbers mixed",
+  "BPHS 72.9-10 (Santhanam), rules/corpus/bphs_66_72.json, coded", "BPHS read-list audit (topic_queue)", "engine/nakshatra_lore.py life_thirds"),
+ ("av_bphs_tables", "A", "The lagna's own Ashtakavarga (49 points), and BPHS's different points for the Moon and Venus, kept as the fallback to the Brihat Jataka tables; also BPHS's subtracting form of the same-lord reduction",
+  "BPHS 66.16-68, 68.1-5 (Santhanam); his worked pindas 148, 115 and 197 reproduced", "BPHS read-list audit (topic_queue)", "engine/av_reduced.py ashtakavarga_bphs, ekadhipatya_bphs; rules/variants.py"),
 ]
 
 # Already in the engine before scouting (counted, nothing to add)
@@ -80,6 +89,8 @@ KNOWN = [
  ("ashwini_basics", "Ashwini is the 1st star, in Aries (Mars), lord Ketu", "engine/chart.py NAKSHATRAS, rules/remedy_universe.py (officiallovegautam DY1n_IsT3mb)"),
  ("shayanadi_calc", "Twelve states of a planet (shayanadi) by star, planet and navamsa number (BPHS 45.30-37); the sub-state is built only on the Bhava Kutuhalam reading", "engine/points_more.py special, engine/bk_avastha.py (sub-state)"),
  ("baladi_jagradadi", "Five age states by 6-degree parts and the awake / dreaming / asleep states (BPHS 45.3-6); 22 Dec: debilitated now counts as asleep; old state still 0.25 where the verse says negligible", "engine/classical.py avasthas"),
+ ("lagna_lord_12_houses", "Lagna lord in each house: the reel's list agrees in the main with BPHS 24.1-12 for the 2nd, 3rd, 9th, 10th and 11th; the text's own lines are kept (e.g. 5th: honourable but quick to anger; 8th: scholar)", "engine/nakshatra_lore.py bhava_lord_verse (officiallovegautam DWzED2UkyWp)"),
+ ("av_reductions_pinda", "Trikona and same-lord reductions, sign and planet factors, yoga pinda (BPHS 67-69)", "engine/classical.py av_pinda, engine/av_reduced.py; verses now in rules/corpus/bphs_66_72.json"),
 ]
 
 # Not adopted, with the reason (so the daily run does not pick them up again)
@@ -100,4 +111,8 @@ REJECTED = [
  ("medical_case_reading", "Disease reading from D1/D30 nakshatra loops: health diagnosis is outside what we give"),
  ("trik_mahadasha_upheaval", "'Any 6th/8th/12th mahadasha brings major upheaval': blanket fear claim; BPHS judges a dasha by its lord's placement, strength and yogas (dusthana lords can even give Viparita results). The seva remedies went to the remedy scout"),
  ("ashwini_presence_heals", "'Just being near an Ashwini native heals people' and 'medicine daan on Tuesday will surely speed life like a rocket (yakeen maniye)': unproven claim and a guarantee; the daan went to the remedy scout"),
+ ("shani_ten_signs", "Ten everyday signs (fewer friends, more duties, liking solitude...) that Saturn's dasha or Sade Sati will be '100% excellent': a guarantee, no text gives such signs; the texts judge Saturn by placement, strength and points"),
+ ("lagna_lord_every_wish", "Lagna lord in the 11th 'fulfils every wish' and in the 7th 'fortune rises after marriage': BPHS 24.11 gives steady gains and fame, 24.7 gives a benefic lagna lord wandering or want unless strong; text wins"),
+ ("lagna_lord_12_foreign", "Lagna lord in the 12th as 'settling abroad': BPHS 24.12 speaks of fruitless spending and lack of ease when no benefic helps, not of foreign lands; text wins"),
+ ("prarabdha_fool", "'Who does not accept prarabdha is the biggest fool; nothing is in our hands': no chart rule in it, and fatalistic wording"),
 ]
