@@ -121,9 +121,11 @@ Object.assign(g,{
  kpdata(k){const c=kpd().cases[k];return [`| ${t("Planet","Planet")} | ${t("Place","Jagah")} | House | Star lord | ${t("Houses by star lord","Star lord se houses")} | ${t("Houses by itself","Khud se houses")} |`,...c.planets.map(p=>`| ${N(p[0])}${p[6]?" (R)":""} | ${p[1]} ${p[2]} | ${p[3]} | ${N(p[4])} | ${p[7].join(", ")} | ${p[8].join(", ")||t("none","koi nahi")} |`),"",`| House | ${t("Starts at","Shuru")} | Sub lord | House | ${t("Starts at","Shuru")} | Sub lord |`,...[0,1,2,3,4,5].map(i=>[c.cusps[i],c.cusps[i+6]].map(x=>`${x[0]} | ${x[1]} ${x[2]} | ${N(x[5])}`).join(" | ")).map(x=>`| ${x} |`),""];},
  kpanswer(k){return kpans(k);},
 });
+const K0={t,N,The,the,and,ctx,deg,ptable,testRows,answer,reading,LEV,cases,charts,when,head,jd,hi,sumT};Object.assign(g,require("./client-gen")(K0));
 const run=txt=>txt.replace(/^%g (\w+) ?(.*)$/gm,(_,n,a)=>{if(!g[n])throw Error("no macro "+n);return g[n](...a.trim().split(/\s+/).filter(Boolean)).join("\n");}).replace(/^(@@ )?!say (.+)$/gm,(_,a,s)=>`${a||""}!example ${t("What you can say","Aap yeh keh sakte hain")} :: ${s}`);
 return {run,g,jd,ctx,charts,cases,score,t,N,the,The,and,or,deg,q,head,ptable,testRows,answer,tell,timing,dirText,meetText,stepText,sumT,when,hl,cite,M,Cn,reading,line,LEV,COL,ST,sig,R1,linkText,J,C,G,X,TITLE,hi,first};};
 if(require.main===module)for(const b of process.argv.slice(2)){const lang=b.slice(0,2),kind=b.slice(3)||"main",set=kind==="practice"?"practice":"main",K=module.exports(lang,set),D=path.join(__dirname,b),S=path.join(__dirname,"src",b);
  const extra=fs.existsSync(`${__dirname}/${kind}-gen.js`)?require(`./${kind}-gen.js`)(K,module.exports(lang,"main")):{};Object.assign(K.g,extra);
  fs.mkdirSync(D,{recursive:true});fs.readdirSync(D).filter(f=>/\.txt$/.test(f)).forEach(f=>fs.unlinkSync(D+"/"+f));
- for(const f of fs.readdirSync(S).filter(f=>/\.txt$/.test(f)))fs.writeFileSync(D+"/"+f,K.run(fs.readFileSync(S+"/"+f,"utf8")));console.log(b,fs.readdirSync(S).length,"files");}
+ // every client gets a file of its own, because the kit finds a client by its line in the file
+ for(const f of fs.readdirSync(S).filter(f=>/\.txt$/.test(f)))K.run(fs.readFileSync(S+"/"+f,"utf8")).split(/^(?=@client )/m).forEach((x,i)=>fs.writeFileSync(`${D}/${f.replace(".txt",i?String.fromCharCode(96+i)+".txt":".txt")}`,x));console.log(b,fs.readdirSync(S).length,"files");}

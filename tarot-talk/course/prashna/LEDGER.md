@@ -13,6 +13,8 @@
 | Hinglish practice book | "videsh", "opposite houses" and "promised" beside "foreign", "ulte houses" and "banti hai" | One name for one thing |
 | Whole course and guide | Combined results, common mistakes and points to remember were missing as parts of each chapter | Added to Chapters 1 to 41 in one order, and the guide prints all of it from the course |
 | Combined results | Five of the first pairs, such as Jupiter and Saturn in one house in 2026, did not occur in 1321 test charts | Changed to pairs that do occur |
+| Remedies | The remedies stood in one short chapter, and the topics had none | 84 numbered remedies in 18 chapters, each with its condition, reason, time and care, and the complete set in the guide |
+| Client examples | The solved questions had no birth chart, dasha, gochar or remedy | Chapter 42 teaches these parts by hand, and Chapter 43 has six complete consultations |
 
 ## How it was checked
 - The checker of the course kit gives no messages for the six books.
@@ -21,3 +23,4 @@
 - Not checked: the other 81 condition lines have only the builder's own calculation. Verse numbers come from the rule files and were not compared with printed books. Minutes on the sheets are estimates.
 - Every condition, combined result, mistake and point of Chapters 1 to 41 was compared with the guide in both languages, and none is missing.
 - The combined results join two lines of the lists. The meaning of a pair is modern practice and not a verse.
+- The dashas, the gochar and the points of the six consultations were worked out a second time by `check.py`, with no difference. The clients are made up. The points of the birth layer are modern practice.

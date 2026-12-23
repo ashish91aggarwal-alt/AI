@@ -1,28 +1,32 @@
-@level 8 | Practice | You do the whole method alone | Solve six complete questions.; Test yourself.; Find every table quickly.
-@ch 42 | Six solved questions from start to end | You solve each chart first and compare your steps after that.
->> Cover the steps with a sheet of paper. Look only at the question and the chart. Do the four tests, then the list, then the answer. After that compare each step.
-@can Solve a question without help.; Find the step in which a mistake happened.; Say the answer in five sentences.
-## Before you begin
-Keep the condition finder of Chapter 44 on {p44} beside you. Write your points for each test on paper. If your sum is different by half a point, find the test that differs. If your final answer is different, see whether you moved by more than one step.
-===
-%g case f1
-===
-%g case f2
-===
-%g case f3
-===
-%g case f4
-===
-%g case f5
-===
-%g case f6
-## Where do mistakes come from
-| Mistake | How to avoid it |
-| You used the look of a house for the meeting of two lords. | For two lords use the count of signs and the orb. |
-| You took the wrong planet as the faster one. | Use the order Moon, Mercury, Venus, Sun, Mars, Jupiter, Saturn. |
-| You counted a combination and its single parts. | Count the combination once. |
-| You moved the answer by two steps. | Move it by one step at most. |
-| You gave a time for a Low answer. | Give a next step in place of a time. |
-?? Which question of this chapter moved one step because of the list? :: The question about the second interview moved from Low to Medium.
-?? In which question did a messenger help? :: A messenger helped in the question about the missing file.
-?? Which question of this chapter was Low? :: The question about the money given to a friend was Low.
+@level 8 | Full consultations | Two charts, one client | Read a birth chart beside a question chart.; Find the main dasha, the internal dasha and the gochar.; Lead a client from the first sentence to the remedy.
+@ch 42 | The birth chart, the dasha and the gochar | You make each part by hand once and then weigh it.
+>> Many clients know their birth time and bring one question. Then you use two charts. The question chart answers the matter. The birth chart, the dasha and the gochar show how much support the topic has in the life of the person.
+@can Make a birth chart and check it by hand.; Work out the main and the internal dasha.; Weigh the birth layer beside the question chart.
+## Part 1: Make the birth chart
+The example is Aditya, a young man who chooses his work. You meet him again in Chapter 43. Type his birth details into the app first, and then check the houses with this table.
+%make chart=b_aditya
+## Part 2: Work out the main dasha
+%g cbalance aditya
+%g calldasha aditya
+## Part 3: Work out the internal dasha
+Each main dasha has nine internal dashas. The first one belongs to the lord of the main dasha. Multiply the years of both planets and divide by 10, and you get the months.
+%g csubs aditya
+On 13 February 2026 Aditya is in the main dasha of Jupiter and in the internal dasha of the Sun.
+## Part 4: Read the gochar
+[[Gochar|the place of the planets on a day, counted from the birth chart]] needs no new chart. The question chart already shows where the planets are today. Count the slow planets twice: from the birth rising sign for the topic, and from the birth Moon for the feeling of the time.
+%gochar chart=b_aditya date=2026-02-13
+## Part 5: Weigh the birth layer
+The [[birth layer|the birth chart, the dasha and the gochar together]] has its own points. A planet is [[linked|it owns a house or sits in it]] with a house when it owns this house or sits in it. For Rahu and Ketu only the house in which they sit counts.
+%g birthlist base
+%g birthlist dasha
+%g birthlist gochar
+Add the two lines about the rising sign of the question from Chapter 39 on {p39}. When the support is double the pressure or more, the birth layer is supported. When the pressure is double the support or more, it is slow. Between the two it is mixed.
+## Part 6: Join it with the question chart
+The question chart keeps its answer. The birth layer decides how you say it.
+%g birthsay
+!caution These points are a modern working method and not a verse of an old book. They put your thoughts in order, and they do not fix the future of a person.
+%g extra 42
+?? The main dasha is Saturn and the internal dasha is Mercury. How long is the internal dasha? :: 19 times 17 is 323, and divided by 10 it is about 32 months.
+?? The birth Moon is in Taurus, and Jupiter is in Cancer today. Which house is it from the Moon? :: It is house 3, because you count Taurus as one.
+?? The birth layer has support 9 and pressure 4. What is it called? :: It is supported, because 9 is more than double of 4.
+?? The question chart gives Low, and the birth layer is supported. What do you say? :: You say that this one offer does not fit, and that the topic itself is good in the person's life.

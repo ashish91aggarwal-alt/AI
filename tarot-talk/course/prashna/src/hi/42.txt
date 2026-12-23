@@ -1,28 +1,32 @@
-@level 8 | Practice | Aap poora method akele karte hain | Chhe poore questions solve karna.; Khud ko test karna.; Har table jaldi dhoondhna.
-@ch 42 | Shuru se end tak chhe solved questions | Pehle aap chart solve karte hain, phir apne steps compare karte hain.
->> Steps ko paper se dhak dijiye. Sirf question aur chart dekhiye. Chaar tests kijiye, phir list, phir answer. Uske baad har step compare kijiye.
-@can Bina help ke question solve karna.; Woh step dhoondhna jismein galti hui.; Paanch lines mein answer dena.
-## Shuru karne se pehle
-Chapter 44 ka condition finder {p44} par hai. Use paas rakhiye. Har test ke points paper par likhiye. Aapka sum aadhe point se alag ho, to woh test dhoondhiye jismein farak hai. Final answer alag ho, to dekhiye ki aap ek step se zyada to nahi badle.
-===
-%g case f1
-===
-%g case f2
-===
-%g case f3
-===
-%g case f4
-===
-%g case f5
-===
-%g case f6
-## Galtiyan kahan se aati hain
-| Galti | Isse kaise bachein |
-| Aapne do lords ke milne ke liye house wali nazar use ki. | Do lords ke liye signs ka count aur orb use kijiye. |
-| Aapne galat planet ko faster maana. | Yeh order use kijiye: Chandra, Budh, Shukra, Surya, Mangal, Guru, Shani. |
-| Aapne combination aur uske alag parts, dono count kiye. | Combination ko ek baar count kijiye. |
-| Aapne answer do steps badla. | Zyada se zyada ek step badaliye. |
-| Aapne Low answer ke saath time diya. | Time ki jagah agla step dijiye. |
-?? Is chapter ka kaun sa question list ki wajah se ek step badla? :: Doosre interview wala question Low se Medium hua.
-?? Kis question mein messenger ne help ki? :: Missing file wale question mein messenger ne help ki.
-?? Is chapter ka kaun sa question Low tha? :: Friend ko diye gaye paise wala question Low tha.
+@level 8 | Poore consultations | Do charts, ek client | Question chart ke saath birth chart padhna.; Main dasha, internal dasha aur transit nikaalna.; Client ko pehle sentence se remedy tak le jaana.
+@ch 42 | Birth chart, dasha aur transit | Har part aap ek baar haath se banate hain, phir weigh karte hain.
+>> Kai clients ko apna birth time pata hota hai aur woh ek question laate hain. Tab aap do charts use karte hain. Question chart baat ka answer deta hai. Birth chart, dasha aur transit dikhate hain ki insaan ki life mein us topic ko kitna support hai.
+@can Birth chart banana aur haath se check karna.; Main aur internal dasha nikaalna.; Question chart ke saath birth layer ko weigh karna.
+## Part 1: Birth chart banaiye
+Example Aditya hai, ek young man jo apna kaam chun raha hai. Chapter 43 mein aap unse phir milenge. Pehle unki birth details app mein type kijiye, phir is table se houses check kijiye.
+%make chart=b_aditya
+## Part 2: Main dasha nikaaliye
+%g cbalance aditya
+%g calldasha aditya
+## Part 3: Internal dasha nikaaliye
+Har main dasha mein nau internal dashas hoti hain. Pehli usi planet ki hoti hai jiski main dasha hai. Dono planets ke saal multiply kijiye aur 10 se divide kijiye, to months milte hain.
+%g csubs aditya
+13 February 2026 ko Aditya Guru ki main dasha aur Surya ki internal dasha mein hain.
+## Part 4: Transit padhiye
+[[Transit|kisi din planets ki jagah, birth chart se count ki hui]] ke liye naya chart nahi chahiye. Question chart pehle se dikhata hai ki aaj planets kahan hain. Slow planets ko do baar count kijiye: topic ke liye birth ke Lagna se, aur time kaisa lagega yeh jaanne ke liye birth ke Chandra se.
+%gochar chart=b_aditya date=2026-02-13
+## Part 5: Birth layer ko weigh kijiye
+[[Birth layer|birth chart, dasha aur transit saath mein]] ke apne points hote hain. Planet kisi house se [[linked|house ka lord hai ya us house mein hai]] hota hai jab woh us house ka lord ho ya usmein ho. Rahu aur Ketu ke liye sirf woh house count hota hai jismein woh hain.
+%g birthlist base
+%g birthlist dasha
+%g birthlist gochar
+Chapter 39 ({p39}) se question ke Lagna wali do lines jodiye. Support pressure se double ya zyada ho, to birth layer supported hai. Pressure support se double ya zyada ho, to birth layer slow hai. Beech mein ho, to mixed hai.
+## Part 6: Question chart ke saath jodiye
+Question chart ka answer wahi rehta hai. Birth layer decide karti hai ki aap use kaise kahenge.
+%g birthsay
+!caution Yeh points kaam karne ka modern method hain, kisi purani book ka verse nahi. Inse aapki soch order mein aati hai, aur insaan ka future fix nahi hota.
+%g extra 42
+?? Main dasha Shani ki hai aur internal dasha Budh ki. Internal dasha kitni lambi hai? :: 19 × 17 = 323 hota hai, aur 10 se divide karne par lagbhag 32 months.
+?? Birth ka Chandra Taurus mein hai, aur aaj Guru Cancer mein hai. Chandra se yeh kaun sa house hai? :: House 3, kyunki Taurus ko ek count karte hain.
+?? Birth layer mein support 9 aur pressure 4 hai. Ise kya kehte hain? :: Supported, kyunki 9, 4 ke double se zyada hai.
+?? Question chart Low deta hai, aur birth layer supported hai. Aap kya kahenge? :: Aap kahenge ki yeh ek offer fit nahi hai, aur yeh topic insaan ki life mein achha hai.

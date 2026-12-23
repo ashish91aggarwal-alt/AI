@@ -147,6 +147,31 @@ for key,e in js.items():
         if (base,min(2,max(0,base+step)))!=(e["base"],e["level"]):bad.append(key+" level")
         x=c.ruler(e["H"]);m=(c.sg[x]-(c.asc+e["H"]-2)%12-1)%12+1;v=m*{1:1,2:3,0:2}[c.sg[x]%3];u="days" if c.h(x)>=7 else "months"
         if (v,u)!=(e["time"],e["unit"]):bad.append(f"{key} time {v} {u} against {e['time']} {e['unit']}")
+# the consultations: main and internal dasha, gochar and every line of the birth layer, worked out from the Swiss Ephemeris and not from birth.js
+LAY=json.loads(subprocess.run(["node","-e",r"""const X=require("./ctx"),B=require("./birth"),T=require("./clients"),fs=require("fs"),r=f=>JSON.parse(fs.readFileSync("main/"+f+".json")),c=r("charts"),s=r("score"),o={};
+for(const k in T){const m=c["q_"+k].birth.match(/^(\d+)\/(\d+)\/(\d+)/),on=m[3]+"-"+m[2].padStart(2,"0")+"-"+m[1].padStart(2,"0"),z=B.judge(c["b_"+k],X(c["b_"+k],s["b_"+k]),X(c["q_"+k],s["q_"+k]),T[k].H,on);o[k]={H:T[k].H,on,main:z.d.main.l,sub:z.d.sub.l,end:B.iso(z.d.sub.e),pts:z.fired.map(f=>f.s*f.p),res:z.res};}console.log(JSON.stringify(o))"""],cwd=D,capture_output=True,text=True,check=True).stdout)
+SEQ=[("Ketu",7),("Venus",20),("Sun",6),("Moon",10),("Mars",7),("Rahu",18),("Jupiter",16),("Saturn",19),("Mercury",17)]
+for k,e in LAY.items():
+    ch=json.load(open(f"{D}/main/charts.json"));sc=json.load(open(f"{D}/main/score.json"));b=Chart(ch["b_"+k],js["main/b_"+k]["burnt"],sc["b_"+k]);q=Chart(ch["q_"+k],js["main/q_"+k]["burnt"],sc["q_"+k])
+    d,t,_=ch["b_"+k]["birth"].split(" ",2);born=dt.datetime.strptime(d+" "+t,"%d/%m/%Y %H:%M");u=born-dt.timedelta(hours=5.5);moon=sw.calc_ut(sw.julday(u.year,u.month,u.day,u.hour+u.minute/60),1,sw.FLG_SIDEREAL|sw.FLG_MOSEPH)[0][0]
+    i,part=int(moon//(40/3))%9,moon%(40/3)/(40/3);at=born-dt.timedelta(days=part*SEQ[i][1]*365.25);now=dt.datetime.fromisoformat(e["on"]);M=S_=None
+    for n1 in range(9):
+        p,y=SEQ[(i+n1)%9];stop=at+dt.timedelta(days=y*365.25)
+        if at<=now<stop:
+            M=p
+            for n2 in range(9):
+                p2,y2=SEQ[(i+n1+n2)%9];nx=at+dt.timedelta(days=y*y2/120*365.25)
+                if at<=now<nx:S_=p2;end=nx
+                at=nx
+            break
+        at=stop
+    if (M,S_)!=(e["main"],e["sub"]) or abs((end-dt.datetime.fromisoformat(e["end"])).days)>2:bad.append(f"{k} dasha {M} {S_} {end:%Y-%m-%d} against {e['main']} {e['sub']} {e['end']}")
+    H=e["H"];sg=(b.asc+H-2)%12+1;lord=RULER[sg];ln=lambda p,hs:b.h(p) in hs or any(b.ruler(h)==p for h in hs);mo=lambda p:(q.sg[p]-b.sg["Moon"])%12+1;pl=lambda p:(q.sg[p]-b.asc)%12+1
+    good=any(b.h(p)==H or b.looks(p,H) for p in b.kind);ill=any(b.h(p)==H or b.looks(p,H) for p in b.bad);see=lambda p,z:pl(p)==H or (H-pl(p))%12+1 in z
+    P_=[2]*good+[-2]*(ill and not good)+[2]*(b.tot[lord]>=2)+[-2]*(b.tot[lord]<=-1)+[3]*ln(M,{H})+[-2]*ln(M,{6,8,12})+[2]*ln(S_,{H})+[-1]*ln(S_,{6,8,12})+[2]*(mo("Jupiter") in(2,5,7,9,11))+[1]*see("Jupiter",(5,7,9))+[2]*(mo("Saturn") in(3,6,11))+[-2]*(mo("Saturn") in(12,1,2))+[-1]*(mo("Saturn") in(4,8))+[-1]*see("Saturn",(3,7,10))
+    r1,r2=(q.asc-b.asc)%12+1,(q.asc-b.sg["Moon"])%12+1;P_+=[2]*(r1 in(2,3,6,10,11) or r2 in(2,3,6,10,11))+[-2]*(r1 in(6,8,12))
+    if sorted(P_)!=sorted(e["pts"]):bad.append(f"{k} birth layer {P_} against {e['pts']}")
+print(len(LAY),"consultations: dashas, gochar and birth layer worked out a second time")
 al={s for e in js.values() for s in e["all"]}
 print(f"{len(js)} charts, {sum('topic' in e for e in js.values())} judged questions, {len(seen)} of {len(al)} condition lines read a second time ({n} comparisons), {len(bad)} differences");print("\n".join(bad[:40]))
 if cities:print("rising sign not compared for:",", ".join(sorted(cities)))
