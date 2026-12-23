@@ -1,43 +1,47 @@
-@ch 20 | Placing one chart on the other | You take the planets of one person and find their houses in the chart of the other.
-@can count the planets of one person from the rising sign of the other; find soft and hard places; explain which house of life the partner enters
->> When two people meet, each brings their planets into the other's life. This chapter shows you how to draw that.
-## The method
-A [[chart overlay|the planets of one person placed in the houses of the other person's chart]] is simple to make. Keep the rising sign of the first person. Then place the planets of the second person by their signs.
-%steps Take the rising sign :: Use Ishita's rising sign, which is Cancer. This is house 1. || Take one planet of the partner :: Aarav's Venus is in Taurus. || Count :: Cancer is 1, Leo is 2, and so on. Taurus is 11. || Write :: Aarav's Venus falls in Ishita's house 11.
-### Aarav's planets in Ishita's houses
-%kundli s=300 lagna=4 t=1:Mercury;2:Mars;3:Jupiter;5:Rahu;8:Saturn;10:Moon;11:Venus,Ketu;12:Sun hl=8r,11y || House 1 is Cancer, because Ishita has Cancer rising. // The planets belong to Aarav. // His Venus reaches house 11, the house of friendship and hopes. // His Saturn reaches house 8, the house of change and private matters.
-### Ishita's planets in Aarav's houses
-%kundli s=300 lagna=7 t=3:Mercury,Venus;4:Sun,Jupiter;6:Moon,Saturn,Ketu;12:Mars,Rahu hl=4b,6r || House 1 is Libra, because Aarav has Libra rising. // The planets belong to Ishita. // Her Sun and Jupiter reach house 4, the house of home. // Her Moon and Saturn reach house 6, the house of daily duties and disputes.
-## Soft and hard places
-Look at five planets only. The others change little.
-| Planet of the partner | Place | Name |
-| The Moon, Venus or Jupiter | It falls in house 1, 5, 7, 9 or 11. | It is a [[soft place|a house in which the partner's kind planet brings ease]]. |
-| Mars or Saturn | It falls in house 1, 7 or 8. | It is a [[hard place|a house in which the partner's harsh planet brings pressure]]. |
-Here is the full list for this couple.
-%data main_over
-There is 1 soft place and 1 hard place. The two sides are equal, so soft does not win.
-## What each planet brings
-| Planet of the partner | In a soft place | In a hard place |
-| **Moon** | The partner understands your moods. | This planet has no hard place in the count. |
-| **Venus** | The partner brings affection and pleasure. | This planet has no hard place in the count. |
-| **Jupiter** | The partner gives good advice. | This planet has no hard place in the count. |
-| **Mars** | This planet has no soft place in the count. | The partner pushes you and may start arguments. |
-| **Saturn** | This planet has no soft place in the count. | The partner may seem strict or cold. |
-!rule Bharatiya Jyotish, pages 407 and 408 :: When the bride's Moon falls in house 6 or 8 of the groom's chart, the couple is more likely to quarrel.
-Ishita's Moon falls in Aarav's house 6. So he may treat her feelings as a problem to solve. She may only want him to listen.
-!example You could say this to Aarav. "When Ishita is upset, ask her one question first: do you want advice, or do you want me to listen?"
-!tip No old book gives this exact list of soft and hard places. It joins three common ideas: kind planets are welcome in the trine houses and in houses 7 and 11, and harsh planets press on houses 1, 7 and 8. Use it as one of three small checks. You will find the other two in {p21} and {p22}.
-## Which house of life does the partner enter?
-| House | What the partner's planets touch |
-| 1 | They touch your body, your confidence and your style. |
-| 2 | They touch your savings, your food and your family. |
-| 4 | They touch your home and your peace of mind. |
-| 5 | They touch romance, play and ideas about children. |
-| 7 | They touch the partnership itself. |
-| 10 | They touch your work and your name. |
-| 12 | They touch your sleep, your privacy and your spending. |
-%kundli s=280 chart=pooja || This is Pooja's chart. // Vikram has Cancer rising. // Read the sign of each of her planets here, and count its house from Cancer.
-?? In which house of Vikram's chart does Pooja's Venus fall? :: From Cancer to Pisces the count is 9, so it falls in house 9. This is a soft place.
-?? In which houses do her Moon and Jupiter fall? :: Scorpio is house 5 from Cancer. Both are in soft places.
-?? In which house does her Mars fall? :: Cancer is his rising sign, so her Mars falls in house 1. This is a hard place.
-?? In which house does her Saturn fall? :: Aquarius is house 8 from Cancer. This is a hard place.
+@level 5 | Two full charts | This part goes beyond the Moon. You read the marriage side of each chart, place one chart on the other, and compare the D9 charts and the coming years. | judge the marriage side of a chart with four signals; place the planets of one person in the houses of the other; compare two D9 charts; put two dashas side by side
+@ch 20 | The marriage side of each chart | Before you compare two charts, read each of them alone.
+@can read four signals of marriage in one chart; add them to one result; compare the two sides without blaming anyone
+>> A strong partner can support a person whose own chart is less steady. To see this, you first need one clear result for each chart.
+!rule Prasna Marga 20.3 and 20.54 :: Marriage is judged from house 7, its lord, the planets in it or looking at it, and Venus. The rule is the same for a man and a woman.
+## Four signals
+| Signal | 1 point | ½ point | 0 points |
+| **Lord of house 7** | It is Strong. | It is Middle. | It is Weak. |
+| **Venus** | It is Strong. | It is Middle. | It is Weak. |
+| **Planets touching house 7** | Only soft planets sit there or look at it. | Both kinds do, or none does. | Only harsh planets do. |
+| **Lord of house 7 in D9** | It is well placed. | It is in house 3. | It is debilitated, or it is in house 6, 8 or 12. |
+The results Strong, Middle and Weak come from the score card that you learnt in the basic course. In the third signal, the soft planets are Jupiter, Venus and a waxing Moon. The harsh planets are Mars, Saturn, Rahu and Ketu. The Sun, Mercury and a waning Moon are left out of this signal.
+In the fourth signal, take the rising sign of the D9 chart and find the lord of house 7 there. It is well placed in its own sign or its sign of exaltation. It is also well placed in houses 1, 2, 4, 5, 7, 9, 10 and 11 if it is not debilitated.
+%cards 3 || {g}2½ to 4 points :: The answer is yes. The chart supports marriage. || {y}1½ or 2 points :: The answer is half. The chart supports marriage with some effort. || {r}0 to 1 point :: The answer is no. This person needs patience and a kind partner.
+!tip The four signals come from the rules on marriage. The points are a practical way to add them, so that you treat both charts in the same way.
+## Aarav's side
+%kundli s=280 chart=aarav hl=7b || House 7 is Aries, and its lord Mars is in house 11. // The Moon sits in house 7, and it is waning. // Saturn in house 5 looks at house 7 with its third aspect.
+%data score_aarav
+%kundli s=280 lagna=2 t=1:Sun,Jupiter,Ketu;3:Mercury;5:Mars;7:Saturn,Rahu;12:Moon,Venus hl=5g,7b || This is Aarav's D9 chart with Taurus rising. // House 7 is Scorpio, and its lord Mars stands in house 5, in Virgo.
+%steps The lord of house 7 :: Mars is Middle, so it gives ½. || Venus :: Venus is in its own sign and it is Strong, so it gives 1. || Planets touching house 7 :: Saturn looks at it and no soft planet does, so this gives 0. || D9 :: Mars is in house 5 and it is not debilitated, so it gives 1. || Add :: The total is 2½, so the answer is yes.
+## Ishita's side
+%kundli s=280 chart=ishita hl=7b || House 7 is Capricorn, and its lord Saturn is in house 9. // Jupiter and the Sun sit in house 7.
+%data score_ishita
+%kundli s=280 lagna=7 t=2:Moon;4:Sun;5:Jupiter;6:Mars,Rahu;9:Mercury;10:Venus;12:Saturn,Ketu hl=6r,7b || This is Ishita's D9 chart with Libra rising. // House 7 is Aries, and its lord Mars stands in house 6.
+%steps The lord of house 7 :: Saturn is Middle, so it gives ½. || Venus :: Venus is Weak, so it gives 0. || Planets touching house 7 :: Jupiter is there and no harsh planet touches the house, so this gives 1. || D9 :: Mars is in house 6, so it gives 0. || Add :: The total is 1½, so the answer is half.
+## Compare the two sides
+%data main_side
+His chart supports marriage more easily than hers. Her Venus is weak, so she may find it hard to ask for affection. His Venus is strong, so he can show it easily. This is a good pair of facts to share with them, because each can help the other.
+!rule Brihat Parashara Hora Shastra 18.1 :: The lord of house 7 in its own sign or its sign of exaltation gives full happiness from the partner.
+!rule Prasna Marga 20.24 :: A partner of good nature is shown when house 7 is occupied or seen by its lord or by soft planets, and when the lord of house 7 and Venus are well placed.
+## Three signs of strain
+Families sometimes bring a list of "divorce yogas". No single planet can end a marriage. The books do name some placements that ask for more patience, and you should know them.
+!rule How to Judge a Horoscope, Volume 2, page 69 :: Mars in house 7 without a look from a soft planet shows quarrels and misunderstandings.
+!rule How to Judge a Horoscope, Volume 2, page 69 :: Saturn in house 8 with the aspect of Mars makes it harder to understand each other.
+!rule How to Judge a Horoscope, Volume 2, page 70 :: A strong harsh planet in house 4 disturbs peace at home unless a soft planet looks at it.
+| Sign of strain | A useful agreement |
+| Mars in house 7 | We stop a quarrel after twenty minutes and finish it the next day. |
+| Saturn in house 8 with Mars | We say what is wrong, and we do not stay silent for days. |
+| A harsh planet in house 4 | We keep one evening each week free from visitors and work. |
+Aarav and Ishita have none of the three. His house 7 holds the Moon, and Saturn is in house 5. Her house 8 is empty, and so is her house 4.
+!caution Never use the words "divorce yoga" with a client. A placement can ask for patience. It cannot decide what two people will do.
+!caution A weak side is no fault and no reason to reject a person. Speak about it only to that person, and turn it into one helpful habit.
+%kundli s=280 chart=karan hl=7b || Karan's lord of house 7 is Jupiter, and it is Middle. // His Venus is Weak. // Mars sits in house 7, and Saturn looks at it from house 5. // In his D9 chart, the lord of house 7 stands in house 8.
+?? How many points does the marriage side of Karan get? :: Jupiter gives ½, Venus gives 0, the harsh planets give 0 and the D9 gives 0. The total is ½.
+?? What is the answer for this side? :: The answer is no, which means that he needs patience and a kind partner.
+?? What can you tell Karan? :: You can tell him that anger and distance may come up in a marriage, and that a fixed hour for calm talk will help him.
+?? House 7 has no planet and no planet looks at it. How many points does this signal give? :: It gives ½.

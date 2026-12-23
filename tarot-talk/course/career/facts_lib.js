@@ -1,6 +1,6 @@
 // Career tables made from facts.json (facts.py) and score.json. Used by both editions, so a number can never differ between them.
-const F=require("./facts.json"),SN="Aries Taurus Gemini Cancer Leo Virgo Libra Scorpio Sagittarius Capricorn Aquarius Pisces".split(" "),SEVEN="Sun Moon Mars Mercury Jupiter Venus Saturn".split(" "),ALL=[...SEVEN,"Rahu","Ketu"];
-module.exports=T=>M=>{const {row,P,R,SW,own,role,score}=M,D={},sg=s=>R[SN.indexOf(s)],pl=a=>a.map(p=>P[p]).join(", ")||T.empty,nm=n=>n[0].toUpperCase()+n.slice(1);
+const SN="Aries Taurus Gemini Cancer Leo Virgo Libra Scorpio Sagittarius Capricorn Aquarius Pisces".split(" "),SEVEN="Sun Moon Mars Mercury Jupiter Venus Saturn".split(" "),ALL=[...SEVEN,"Rahu","Ketu"];
+module.exports=(T,F=require("./facts.json"))=>M=>{const {row,P,R,SW,own,role,score}=M,D={},sg=s=>R[SN.indexOf(s)],pl=a=>a.map(p=>P[p]).join(", ")||T.empty,nm=n=>n[0].toUpperCase()+n.slice(1);
  const date=s=>{const [y,m,d]=s.split("-").map(Number);return `${d} ${T.months[m-1]} ${y}`;};
  const typed=(size,lagna,houseOf,hl)=>{const h={};ALL.forEach(p=>(h[houseOf(p)]=h[houseOf(p)]||[]).push(P[p]));return `%kundli s=${size} lagna=${lagna}${hl?" hl="+hl:""} t=${Object.entries(h).map(([k,v])=>k+":"+v.join(",")).join(";")}`;};
  D.navtable=()=>[row([T.sign,...[1,2,3,4,5,6,7,8,9].map(i=>T.part+" "+i)]),...R.map((r,i)=>row([`${i+1} ${r}`,...[...Array(9).keys()].map(k=>(i*9+k)%12+1)]))];

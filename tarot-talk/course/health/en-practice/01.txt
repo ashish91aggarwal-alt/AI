@@ -1,0 +1,17 @@
+@level 1 | Drills | You will repeat one small skill at a time until your hand knows it. | find a part of the body in seconds; work out ages, zoom chart signs and Gulika; do the sums of time without a mistake
+@ch 1 | Maps of the body | Twelve signs, twelve houses and three thirds. These are the first tables that a health reader must know by heart.
+%sheets
+%sheet easy | 3 | 10 | Fill the two maps
+%drill blankbody
+%sheet easy | 3 | 15 | House, sign and part
+%drill bodyparts n=12 seed=11
+%sheet easy | 3 | 10 | From the part back to the chart
+%drill partback n=10 seed=12
+%sheet easy | 4 | 10 | The table of thirds from memory
+%drill blankthirds
+%sheet easy | 4 | 15 | Which third is rising?
+%drill thirdparts n=12 seed=13
+%sheet medium | 3, 4 | 20 | Harsh planets on the body: Farida
+%drill maps chart=farida
+%sheet medium | 3, 4 | 20 | Harsh planets on the body: Bharat
+%drill maps chart=bharat

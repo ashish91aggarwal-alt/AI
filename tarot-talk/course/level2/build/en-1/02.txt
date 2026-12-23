@@ -1,0 +1,56 @@
+@ch 2 | Friendship in five levels | Two planets may be friends by nature and still stand badly for each other in one chart.
+@can find the temporary friends of a planet; join natural and temporary friendship; read the five levels
+>> In the basic course a planet liked, disliked or ignored another planet, and this never changed. Level 2 adds a second layer that depends on the chart in front of you.
+## Natural friendship again
+[[Natural friendship|the fixed liking or dislike between two planets, the same in every chart]] is the list you already know. It is printed here so that you can work with it.
+%data natural
+^ Brihat Parashara Hora Shastra, chapter 3
+Read each row from the left. The Moon has no enemy, but Mercury, Venus and Saturn do not all like the Moon back. Friendship may differ in the two directions.
+## Temporary friendship
+[[Temporary friendship|liking or dislike that comes only from where two planets sit in this chart]] comes from distance. A planet likes those who sit close on either side.
+!rule Brihat Parashara Hora Shastra, chapter 3 :: Count from a planet. A planet in sign 2, 3, 4, 10, 11 or 12 from it is its temporary friend. A planet in sign 1, 5, 6, 7, 8 or 9 from it is its temporary enemy.
+%kundli s=280 houses hl=2y,3y,4b,10b,11y,12r cap=count || Put the planet in box 1. The coloured boxes 2, 3, 4, 10, 11 and 12 hold its temporary friends. // The white boxes 1, 5, 6, 7, 8 and 9 hold its temporary enemies. A planet in the same sign is a temporary enemy too. // Temporary friendship is always the same in both directions. If A stands third from B, then B stands eleventh from A, and both numbers are in the friendly group.
+===
+## Joining the two layers
+The joined result is called [[compound friendship|natural and temporary friendship added together, in Sanskrit panchadha maitri]]. It has five levels.
+| Natural | Temporary | Result |
+| Friend | Friend | Great friend |
+| Friend | Enemy | Neutral |
+| Neutral | Friend | Friend |
+| Neutral | Enemy | Enemy |
+| Enemy | Friend | Neutral |
+| Enemy | Enemy | Great enemy |
+!remember Give a friend +1, a neutral 0 and an enemy −1. Add the two layers. The result is +2 for a great friend, +1 for a friend, 0 for neutral, −1 for an enemy and −2 for a great enemy.
+## Worked example: how does Rohan's Jupiter see the others?
+%kundli s=280 chart=rohan hl=7b || Jupiter sits in Sagittarius in house 7. Count from house 7. // The Sun in house 6 is 12th from Jupiter. The Moon in house 4 is 10th. Mars in house 3 is 9th. Mercury in house 7 is in the same sign. Venus in house 5 is 11th. Saturn in house 10 is 4th.
+| Planet | Natural | Counted from Jupiter | Temporary | Result |
+| Sun | Friend | 12 | Friend | Great friend |
+| Moon | Friend | 10 | Friend | Great friend |
+| Mars | Friend | 9 | Enemy | Neutral |
+| Mercury | Enemy | 1 | Enemy | Great enemy |
+| Venus | Enemy | 11 | Friend | Neutral |
+| Saturn | Neutral | 4 | Friend | Friend |
+===
+## The full table for Rohan
+Read each row from the left: "How the Sun sees the Moon", and so on.
+%data rel_rohan
+## What the five levels are used for
+- **The sign a planet sits in.** Look at how the planet sees the lord of that sign. Rohan's Moon sits in Virgo, the sign of Mercury. The Moon sees Mercury as a great friend, so the Moon is comfortable there.
+- **The strength table** in Chapter 6 gives marks for each of the five levels.
+- **Dashas** in Chapter 30 in Volume 2 compare the mahadasha lord with the antardasha lord.
+- **Company.** Rohan's Jupiter and Mercury sit together in house 7 and see each other with little warmth. He may argue with a partner about facts and beliefs, even though both planets want a good marriage.
+!caution A great enemy does not make a planet bad for the person. It says that the two topics pull against each other and need more patience.
+===
+## Practice: Meera
+%kundli s=280 chart=meera || **Meera** was born on 14 August 1992 at 6:45 in the morning in Jaipur. // Find how her Moon sees each of the other planets. Count signs from the Moon, note the temporary friendship, and add the natural layer.
+%data relrow_meera_Moon
+## Quick guide
+| Step | What to do |
+| 1 | Note the natural friendship from the list. |
+| 2 | Count signs from the planet to the other planet. |
+| 3 | Signs 2, 3, 4, 10, 11 and 12 give a temporary friend. All other signs give a temporary enemy. |
+| 4 | Add +1, 0 or −1 for each layer and read the level from +2 to −2. |
+?? Can two natural friends become great enemies? :: No. A natural friend starts at +1. The lowest it can reach is 0, which is neutral.
+?? In Rohan's chart, how does Saturn see Mercury, and why? :: Mercury is a natural friend of Saturn. Counted from Saturn in house 10, Mercury in house 7 is 10th, so it is also a temporary friend. The result is a great friend.
+?? Two planets sit in the same sign. What is their temporary friendship? :: They are temporary enemies, because sign 1 is in the enemy group.
+?? Why can the table be different in the two directions? :: The temporary layer is the same both ways, but the natural layer may differ. The Moon likes Mercury, while Mercury treats the Moon as an enemy.

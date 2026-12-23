@@ -1,28 +1,42 @@
-@ch 24 | Two dashas side by side | A couple can carry one heavy year when only one partner is tired.
-@can write the dashas of two people in one table; mark the years that are heavy for both; suggest a sensible time for big steps
->> The last check is about time. You put the dasha of both people into one table and look for the years in which both have little strength.
-## The method
-%steps List five years :: Write the next five years in the first column. || Write the running dasha :: For each person, write the mahadasha and the antardasha that run on 1 July of that year. || Judge the antardasha lord :: Take its result from the birth chart: Strong, Middle or Weak. || Mark the shared weak years :: A year counts only when the antardasha lords of both people are Weak.
-Rahu and Ketu have no score card of their own. Use the result of the planet that rules the sign in which they stand.
-!tip The date of 1 July is only a simple way to choose one dasha for a year. If an antardasha changes in the middle of a year, read both halves when you speak to the couple.
-## Aarav and Ishita
-%data main_years
-In 2027 Ishita's antardasha lord Venus is Weak, and Aarav's lord is Middle. In 2029 Aarav's lord Jupiter is Weak, and Ishita's lord is Middle. No year is Weak for both. So the answer is yes.
-!example You could add this for Aarav. "In 2030 and 2031 you have the antardasha of Saturn, and Saturn is Strong in your chart. These two years support steady steps, such as saving for a home."
-%cards 3 || {g}No shared weak year :: Write a yes on the final sheet. || {y}One or two shared weak years :: Write a half on the final sheet. || {r}Three or more shared weak years :: Write a no on the final sheet.
-## What to do with a heavy year
-- When one partner has a weak year, the other partner takes over some of the duties.
-- When both have a weak year, they avoid new loans and large changes in that year.
-- They keep a small sum aside for such a year.
-!caution A weak year does not predict illness, loss of a job or separation. It only says that more patience will help.
-## Changes of mahadasha
-Some families fear a match in which both people change their mahadasha at the same time.
-!rule KP Reader 4, chapter on the meeting of two dashas :: When both charts change their dasha at the same time, this is no reason to reject the match. Both lives then change direction together.
-The change itself is worth a talk. Vikram, for example, moves from Rahu to Jupiter by the middle of 2030. His interests may shift from quick success to study and family. Pooja should know this, and he should tell her when he feels it.
-%data high_years
-?? In which year are both antardasha lords of Nikhil and Sneha Weak? :: Both are Weak in 2027.
-?? What do you write on the final sheet? :: There is one shared weak year, so you write a half.
-?? What do you advise for that year? :: They should avoid a large loan and keep the wedding costs small.
-?? Divya's antardasha lord is Rahu, and Rahu stands in Scorpio. Whose result do you use? :: You use the result of Mars, because Mars rules Scorpio.
-## Quick guide to Part 5
-%steps Each chart alone :: Add four signals: the lord of house 7, Venus, the planets touching house 7 and the lord of house 7 in D9. || One chart on the other :: Check the lords of the rising signs, the Moon link, and the soft and hard places. || D9 with D9 :: Use the distance between the two rising signs. || Time :: Look for years in which both antardasha lords are Weak.
+@ch 24 | D9 with D9, and one life topic at a time | The D9 is the zoom chart of marriage. In a match you compare two of them.
+@can compare the rising signs of two D9 charts; compare the two charts on money, home, family and work; prepare questions for the couple
+>> In {p20} you used each D9 chart alone. Now place the two D9 rising signs next to each other.
+## Why the birth time matters here
+The D9 rising sign changes about every 13 minutes. If the birth time is off by a quarter of an hour, this check can change. Use it only when the time is certain.
+## The distance between the two D9 rising signs
+| Distance | Answer |
+| 1 and 1, 3 and 11, 5 and 9, or 7 and 7 | Write a yes. |
+| 4 and 10 | Write a half. |
+| 2 and 12, or 6 and 8 | Write a no. Write a half if both signs have the same lord, or lords who are friends from both sides. |
+!tip This comparison is a popular practice among working astrologers. No verse for it is quoted here. That is why it is only one check of ten.
+### Aarav and Ishita
+%kundli s=260 lagna=2 t=1:Sun,Jupiter,Ketu;3:Mercury;5:Mars;7:Saturn,Rahu;12:Moon,Venus hl=1g || This is Aarav's D9 chart. Taurus is rising, and its lord is Venus.
+%kundli s=260 lagna=7 t=2:Moon;4:Sun;5:Jupiter;6:Mars,Rahu;9:Mercury;10:Venus;12:Saturn,Ketu hl=1g || This is Ishita's D9 chart. Libra is rising, and its lord is also Venus.
+%data main_d9
+From Taurus to Libra the count is 6, and from Libra to Taurus it is 8. This distance would give a no. But Venus rules both signs, so you write a half.
+## Compare the charts by topic
+A couple does not live inside a score. They share money, a home, two families and their time. Compare one house at a time, and use the lord of that house in both charts.
+| Topic | House | Question for the couple |
+| Speech and savings | 2 | Who will keep the accounts, and how much will you save each month? |
+| Home and parents | 4 | Where will you live, and who will live with you? |
+| Romance and children | 5 | Do both of you want children, and when? |
+| Daily work and loans | 6 | Which loans does each of you have at the time of marriage? |
+| The partnership | 7 | How will you take a decision when you disagree? |
+| In-laws | 8 | How often will you visit each family? |
+| Career | 10 | Will both of you work, and will one of you move for work? |
+| Rest and spending | 12 | How much time alone does each of you need? |
+!caution House 5 is used here only to start a talk. Never say anything about whether a couple can have children.
+## Aarav and Ishita by topic
+%data houses_aarav
+%data houses_ishita
+| Topic | Aarav | Ishita | What to talk about |
+| Money, house 2 | The lord Mars is Middle, and Rahu sits in the house. | The lord Sun is Middle, and the house is empty. | He may take risks with money. They should agree on a limit. |
+| Home, house 4 | The lord Saturn is Strong. | The lord Venus is Weak. | He can carry more of the work at home. |
+| Work, house 10 | The lord Moon is Middle. | The lord Mars is Middle. | Both can build a career, so they should plan the city early. |
+| Rest, house 12 | The lord Mercury is Weak. | The lord Mercury is Weak. | Both may sleep badly under stress. They need a fixed bedtime. |
+!tip Choose the two topics with the largest gap. Two clear topics help a couple more than twelve small remarks.
+%data mars_d9
+?? What is the distance between the D9 rising signs of Karan and Divya? :: Aries and Gemini are 3 and 11 apart.
+?? What do you write on the final sheet? :: You write a yes.
+?? The D9 rising signs are Leo and Virgo. What do you write? :: The distance is 2 and 12. The lords are the Sun and Mercury, and the Sun sees Mercury as neutral. So you write a no.
+?? A birth time was given as "around six". Do you use this check? :: No. The D9 rising sign changes about every 13 minutes.

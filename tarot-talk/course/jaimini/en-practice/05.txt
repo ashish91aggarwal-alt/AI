@@ -1,0 +1,86 @@
+@level 3 | The Arudhas | You find all twelve Arudhas for twelve charts, one for each rising sign, and you read them. | find any Arudha by hand; use both corrections without a mistake; read income and spending; read the Upapada kindly
+@ch 5 | Finding the Arudhas | One chart takes about twenty minutes at first. After twelve charts it takes ten.
+%sheets
+%sheet easy | 14 | 15 | Ten single Arudhas
+%drill image n=10 seed=41
+%sheet easy | 14 | 15 | Ten Arudhas that need a correction
+%drill image n=10 seed=42 fix=1
+%sheet medium | 14 | 25 | Twelve Arudhas for Aries rising: Alka
+%drill arudha chart=alka
+%sheet medium | 14 | 25 | Twelve Arudhas for Taurus rising: Bharat
+%drill arudha chart=bharat
+%sheet medium | 14 | 25 | Twelve Arudhas for Gemini rising: Daksha
+%drill arudha chart=daksha
+%sheet medium | 14 | 25 | Twelve Arudhas for Cancer rising: Firoz
+%drill arudha chart=firoz
+%sheet medium | 14 | 25 | Twelve Arudhas for Leo rising: Girish
+%drill arudha chart=girish
+%sheet medium | 14 | 25 | Twelve Arudhas for Virgo rising: Heena
+%drill arudha chart=heena
+%sheet medium | 14 | 25 | Twelve Arudhas for Libra rising: Jatin
+%drill arudha chart=jatin
+%sheet medium | 14 | 25 | Twelve Arudhas for Scorpio rising: Komal
+%drill arudha chart=komal
+%sheet medium | 14 | 25 | Twelve Arudhas for Sagittarius rising: Lalit
+%drill arudha chart=lalit
+%sheet medium | 14 | 25 | Twelve Arudhas for Capricorn rising: Madhavi
+%drill arudha chart=madhavi
+%sheet medium | 14 | 25 | Twelve Arudhas for Aquarius rising: Naveen
+%drill arudha chart=naveen
+%sheet medium | 14 | 25 | Twelve Arudhas for Pisces rising: Pallavi
+%drill arudha chart=pallavi
+====
+%answers
+@ch 6 | Reading the Arudhas | Use the tables that you made in Set 5.
+%sheets
+%sheet medium | 15 | 20 | Visible income and spending of Girish
+%drill frompoint chart=girish at=al places=2,7,11,12
+Where does his money come from, and where does it go?
+%blank 3
+@@ **Income:** The Moon and Mars sit in the eleventh. Money comes through the public, food or care, and through land, machines or sport.
+@@ 
+@@ **Spending:** Jupiter and Venus sit in the twelfth, and Rahu looks at it. The money goes to taxes, fees and dues. He should keep every receipt and pay taxes on time.
+%sheet medium | 15 | 20 | Visible income and spending of Heena
+%drill frompoint chart=heena at=al places=2,7,11,12
+Where does her money come from, and where does it go?
+%blank 3
+@@ **Income:** The Sun and Mercury sit in the eleventh, and the Moon looks at it. Money comes through government or managers, through writing or accounts, and through the public.
+@@ 
+@@ **Spending:** Venus sits in the twelfth, and five planets look at it. The money goes to taxes, fees, papers and relatives. She needs a written budget more than a higher salary.
+%sheet medium | 16 | 20 | How far is each topic from the image?
+%drill distance chart=daksha,madhavi
+%sheet medium | 17 | 20 | The bond in the chart of Alka
+%drill frompoint chart=alka at=ul places=1,2,7
+What do you say about the bond? Name one thing that keeps it alive.
+%blank 3
+@@ **The bond:** Mars sits on the Upapada, so there is heat in daily life. Mercury and Jupiter look at it, so talking and good advice protect the bond.
+@@ 
+@@ **What keeps it alive:** Ketu sits in the second from it. The couple has to spend time together on purpose, for example one meal every day without a phone.
+%sheet medium | 17 | 20 | The bond in the chart of Jatin
+%drill frompoint chart=jatin at=ul places=1,2,7
+What do you say about the bond? Name one thing that keeps it alive.
+%blank 3
+@@ **The bond:** Rahu sits on the Upapada, so the two families may come from different backgrounds. The Moon, Mercury and Venus look at it and bring warmth.
+@@ 
+@@ **What keeps it alive:** Only Mars looks at the second from it. The couple can protect the bond when they never decide anything in anger.
+%sheet medium | 17 | 20 | The bond in the chart of Lalit
+%drill frompoint chart=lalit at=ul places=1,2,7
+What do you say about the bond? Name one thing that keeps it alive.
+%blank 3
+@@ **The bond:** Mercury, Jupiter and Venus sit on the Upapada with the Sun. The bond is warm, and the families approve of it.
+@@ 
+@@ **What keeps it alive:** Mars looks at the second from it. Small arguments about money can grow, so a shared budget helps.
+%sheet hard | 15, 18 | 25 | Truth and image
+Write what is true, what people see and one useful step.
+| No. | Rising lord | Arudha Lagna | What you tell the client{50} |
+| 1 | Strong | It has benefics. | |
+| 2 | Strong | It is empty, and only Saturn looks at it. | |
+| 3 | Weak | It has Venus and Jupiter. | |
+| 4 | Weak | It has Ketu, and no benefic looks at it. | |
+@@ | No. | What is true and what people see | One useful step |
+@@ | 1 | The person is able, and people know it. | They can use their name to help a junior. |
+@@ | 2 | The person is able, and people do not see it yet. | They can show finished work and ask for credit. |
+@@ | 3 | The person looks successful and feels unsure inside. | They can build one skill quietly and keep savings. |
+@@ | 4 | The person has to build skill first and name later. | They can begin with one small and steady effort. |
+====
+%answers

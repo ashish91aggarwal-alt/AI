@@ -1,0 +1,27 @@
+@level 1 | Small drills | One skill is repeated ten times or more on each sheet, until you do not need the table. | name every owner and every condition; find looks and sleeping planets; use the clocks of Lal Kitab
+@ch 1 | Houses and planets | These sheets train the tables of Part 1 of the course.
+%sheets
+%sheet easy | 3 | 10 | From the sign to the house
+Count the rising sign as 1. Write the house of the planet in the Lal Kitab chart.
+%drill tohouse n=14 seed=11
+%sheet easy | 4, 6 | 10 | Owners and fixed houses
+Write the owner of the house and the planet that has its fixed house there.
+%drill owners n=12 seed=12
+%sheet easy | 6 | 12 | Condition of a planet
+Is the planet in its own, fixed, exalted or debilitated house? If it has no home there, write that.
+%drill homes n=18 seed=13
+%sheet medium | 6 | 12 | Condition of a planet, second round
+Work from memory first. Then check with the table of Chapter 6.
+%drill homes n=18 seed=14
+%sheet easy | 7 | 12 | Friend, enemy or equal
+Read both rows of the table, because friendship can go one way.
+%drill rel n=14 seed=15
+%sheet medium | 7 | 15 | A planet in the house of another
+Name the owner of the house. Then write what the planet calls this owner.
+%drill guest n=12 seed=16
+%sheet easy | 5 | 10 | Which planet does it belong to?
+Write the planet of each person, thing or kind of work.
+%drill belongs n=20 seed=17
+%sheet medium | 5 | 8 | The day begins at sunrise
+In all these births the Sun rose at about 6 AM. Write the weekday that Lal Kitab counts.
+%drill weekday n=10 seed=18

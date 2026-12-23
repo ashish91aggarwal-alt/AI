@@ -1,0 +1,32 @@
+@level 1 | Drills | One skill is repeated until it is easy. | count signs, houses and degrees quickly; know the tables of every school by heart
+@ch 1 | Jaimini signs and karakas | These sheets belong to Chapters 2 to 5 of the course.
+%sheets
+%sheet easy | 2 | 10 | Which signs does a sign look at?
+%drill looks n=12 seed=3
+%sheet easy | 2 | 12 | Do two planets look at each other?
+%drill seeeach n=10 seed=4
+%sheet medium | 2 | 20 | Who looks at the four angle houses: Aarav
+%drill signlooks chart=aarav
+%sheet easy | 3 | 12 | Rank the seven planets
+%drill rank seed=2
+%sheet medium | 3 | 20 | The karakas of Damini
+%drill karakas chart=damini
+%sheet medium | 3 | 20 | The karakas of Omar
+%drill karakas chart=omar
+%sheet medium | 3, 4 | 20 | Rahu as the eighth karaka, and the karakamsa
+%drill rahu8 n=5 seed=2
+%drill karakamsa n=8 seed=5
+%sheet medium | 4 | 25 | Turn the chart for Bina
+%drill fromkar chart=bina
+%sheet medium | 4 | 25 | Turn the chart for Ketan
+%drill fromkar chart=ketan
+%sheet easy | 5 | 10 | Which houses support a house?
+%drill argala n=8 seed=2
+%sheet medium | 5 | 15 | Support for the house of work: Heena
+%drill argalachart chart=heena house=10
+%sheet medium | 5 | 15 | Support for the house of home: Lata
+%drill argalachart chart=lata house=4
+%sheet easy | 5 | 12 | Count to the arudha
+%drill arudha n=12 seed=6
+%sheet hard | 5, 7 | 30 | All twelve arudhas of Juhi
+%drill arudhas chart=juhi

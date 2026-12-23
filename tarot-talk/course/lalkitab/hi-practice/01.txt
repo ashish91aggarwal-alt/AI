@@ -1,0 +1,27 @@
+@level 1 | Chhote drills | Har sheet par ek hi skill das ya zyada baar aati hai, jab tak table ki zaroorat na rahe. | har owner aur har condition batana; nazar aur soye planets dhoondhna; Lal Kitab ki clocks use karna
+@ch 1 | Houses aur planets | Yeh sheets course ke Part 1 ki tables ki practice hain.
+%sheets
+%sheet easy | 3 | 10 | Sign se house tak
+Lagna, yani rising sign, ko 1 giniye. Lal Kitab chart mein planet ka house likhiye.
+%drill tohouse n=14 seed=11
+%sheet easy | 4, 6 | 10 | Owners aur fixed houses
+House ka owner likhiye, aur woh planet jiska fixed house wahan hai.
+%drill owners n=12 seed=12
+%sheet easy | 6 | 12 | Planet ki condition
+Kya planet apne own, fixed, exalted ya debilitated house mein hai? Wahan uska koi ghar na ho, to wahi likhiye.
+%drill homes n=18 seed=13
+%sheet medium | 6 | 12 | Planet ki condition, doosra round
+Pehle yaad se kijiye. Phir Chapter 6 ki table se check kijiye.
+%drill homes n=18 seed=14
+%sheet easy | 7 | 12 | Friend, enemy ya equal
+Table ki dono rows padhiye, kyunki dosti ek taraf ki bhi ho sakti hai.
+%drill rel n=14 seed=15
+%sheet medium | 7 | 15 | Doosre ke house mein baitha planet
+House ke owner ka naam likhiye. Phir likhiye ki planet is owner ko kya maanta hai.
+%drill guest n=12 seed=16
+%sheet easy | 5 | 10 | Yeh kis planet ka hai?
+Har rishte, cheez ya kaam ka planet likhiye.
+%drill belongs n=20 seed=17
+%sheet medium | 5 | 8 | Din sunrise se shuru hota hai
+In sab births mein sunrise lagbhag 6 AM par hua. Lal Kitab ke hisaab se weekday likhiye.
+%drill weekday n=10 seed=18

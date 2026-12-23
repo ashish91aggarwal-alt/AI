@@ -1,46 +1,49 @@
-@ch 21 | Planet to planet | This chapter compares the same planets in both charts, such as his Moon with her Moon.
-@can compare Sun, Moon, Venus, Mars and Jupiter across two charts; find a Moon link; turn each result into one line of advice
->> The overlay used houses. This chapter uses only signs, so most of it works even when a birth time is uncertain.
-## Five pairs of planets
-Count the distance from sign to sign, as you did for Bhakoot.
-%data main_pairs
-!rule How to Judge a Horoscope, Volume 2, page 69 :: The union is favourable when Venus, Mars and Jupiter of one chart are in the same sign or in signs 5 and 9, or 3 and 11, from the same planets of the other chart.
-!rule How to Judge a Horoscope, Volume 2, page 69 :: Strong attachment is shown when the two Suns and the two Moons are not 2 and 12 from each other.
-| Pair | What it compares | Good distance |
-| **Sun and Sun** | It compares pride, aims and values. | Any distance except 2 and 12. |
-| **Moon and Moon** | It compares moods and daily habits. | Any distance except 2 and 12. |
-| **Venus and Venus** | It compares taste, affection and pleasure. | The same sign, 5 and 9, or 3 and 11. |
-| **Mars and Mars** | It compares energy, anger and speed. | The same sign, 5 and 9, or 3 and 11. |
-| **Jupiter and Jupiter** | It compares beliefs and advice. | The same sign, 5 and 9, or 3 and 11. |
-### Aarav and Ishita
-- Their Suns are 6 and 8 apart. This is outside the weak pair 2 and 12, so it is accepted here.
-- Their Moons are 2 and 12 apart. Their moods move at different speeds.
-- Their Venus signs are 6 and 8 apart. They show love in different ways.
-- Their Mars signs are 2 and 12 apart. One gets angry while the other has already calmed down.
-- Their Jupiter signs are 5 and 9 apart. They respect the same kind of advice.
-!example You could say this to both. "You share the same ideas about right and wrong. Your moods do not rise and fall together. So do not decide anything while one of you is still angry."
-## Mars, Venus and Saturn across the charts
-!rule How to Judge a Horoscope, Volume 2, page 69 :: When the Mars of one person is in the twelfth sign from the Venus of the other, there is attachment, but private life lacks ease.
-!rule How to Judge a Horoscope, Volume 2, page 69 :: When the Venus of one person is in the sign of the other person's Saturn, the partner is serious and hard-working.
-Neither of these is true for Aarav and Ishita. His Venus is in Taurus and her Mars is in Virgo. Her Venus is in Sagittarius and his Mars is in Leo. The twelfth sign from Taurus is Aries, and the twelfth sign from Sagittarius is Scorpio.
-## The Moon link
-Some positions of the partner's Moon are praised in several books. Call any of them a [[Moon link|a strong tie between the Moon sign of one person and the chart of the other]].
-%steps Moon and rising sign :: The Moon sign of one person is the rising sign of the other. || Moon and the lord of house 7 :: The Moon sign of one person holds the other person's lord of house 7, or it is the sign in which that lord is exalted. || Moon and Venus :: The Moon sign of one person holds the other person's Venus. || Moon and the lord of the rising sign :: The Moon sign of one person holds the other person's lord of the rising sign. || Opposite rising signs :: The two rising signs are 7 and 7 from each other.
-!rule How to Judge a Horoscope, Volume 2, page 70 :: Marriage is stable when the Moon sign of one partner is the rising sign of the other.
-!rule Prasna Marga 20.47 and 20.48 :: There is harmony when the partner's Moon sign is the sign of the lord of house 7, its sign of exaltation, the sign of Venus or the sign of the lord of the rising sign.
-!tip The book does not list opposite rising signs among the Moon links. They are added here because each person's rising sign is then the other person's house 7. One link of the five is enough for a yes.
-### Do Aarav and Ishita have a Moon link?
-| Question | Answer |
-| Is Ishita's Moon sign Pisces the rising sign of Aarav? | No, he has Libra rising. |
-| Does Pisces hold his lord of house 7, his Venus or his lord of the rising sign? | No. His Mars is in Leo and his Venus is in Taurus. Venus is also the lord of his rising sign. |
-| Is Pisces the sign in which his lord of house 7 is exalted? | No. Mars is exalted in Capricorn. |
-| Is Aarav's Moon sign Aries the rising sign of Ishita? | No, she has Cancer rising. |
-| Does Aries hold her lord of house 7, her Venus or her lord of the rising sign? | No. Her Saturn and her Moon are in Pisces, and her Venus is in Sagittarius. |
-| Is Aries the sign in which her lord of house 7 is exalted? | No. Saturn is exalted in Libra. |
-| Are the rising signs opposite? | No. Libra and Cancer are 4 and 10 apart. |
-There is no Moon link, so this small check says no.
-%kundli s=280 chart=gagan hl=8r || Gagan has the Moon in Capricorn. // Simran has Taurus rising, so the lord of her house 7 is Mars.
-?? In which sign is Mars exalted? :: Mars is exalted in Capricorn.
-?? Do Gagan and Simran have a Moon link? :: Yes. His Moon is in Capricorn, where her lord of house 7 is exalted.
-?? Two people have the Sun in Gemini and in Cancer. Is this distance favoured? :: No. The Suns are 2 and 12 apart.
-?? Which of these comparisons work without a birth time? :: The five pairs of planets work without it. The Moon links with the rising sign and with the lord of house 7 need the birth time.
+@ch 21 | Placing one chart on the other | You take the planets of one person and find their houses in the chart of the other.
+@can count the planets of one person from the rising sign of the other; find soft and hard places; explain which house of life the partner enters
+>> When two people meet, each brings their planets into the other's life. This chapter shows you how to draw that.
+## The method
+A [[chart overlay|the planets of one person placed in the houses of the other person's chart]] is simple to make. Keep the rising sign of the first person. Then place the planets of the second person by their signs.
+%steps Take the rising sign :: Use Ishita's rising sign, which is Cancer. This is house 1. || Take one planet of the partner :: Aarav's Venus is in Taurus. || Count :: Cancer is 1, Leo is 2, and so on. Taurus is 11. || Write :: Aarav's Venus falls in Ishita's house 11.
+### Aarav's planets in Ishita's houses
+%kundli s=300 lagna=4 t=1:Mercury;2:Mars;3:Jupiter;5:Rahu;8:Saturn;10:Moon;11:Venus,Ketu;12:Sun hl=8r,11y || House 1 is Cancer, because Ishita has Cancer rising. // The planets belong to Aarav. // His Venus reaches house 11, the house of friendship and hopes. // His Saturn reaches house 8, the house of change and private matters.
+### Ishita's planets in Aarav's houses
+%kundli s=300 lagna=7 t=3:Mercury,Venus;4:Sun,Jupiter;6:Moon,Saturn,Ketu;12:Mars,Rahu hl=4b,6r || House 1 is Libra, because Aarav has Libra rising. // The planets belong to Ishita. // Her Sun and Jupiter reach house 4, the house of home. // Her Moon and Saturn reach house 6, the house of daily duties and disputes.
+## Soft and hard places
+Look at five planets only. The others change little.
+| Planet of the partner | Place | Name |
+| The Moon, Venus or Jupiter | It falls in house 1, 5, 7, 9 or 11. | It is a [[soft place|a house in which the partner's kind planet brings ease]]. |
+| Mars or Saturn | It falls in house 1, 7 or 8. | It is a [[hard place|a house in which the partner's harsh planet brings pressure]]. |
+Here is the full list for this couple.
+%data main_over
+There is 1 soft place and 1 hard place. The two sides are equal, so soft does not win.
+## What each planet brings
+| Planet of the partner | In a soft place | In a hard place |
+| **Moon** | The partner understands your moods. | This planet has no hard place in the count. |
+| **Venus** | The partner brings affection and pleasure. | This planet has no hard place in the count. |
+| **Jupiter** | The partner gives good advice. | This planet has no hard place in the count. |
+| **Mars** | This planet has no soft place in the count. | The partner pushes you and may start arguments. |
+| **Saturn** | This planet has no soft place in the count. | The partner may seem strict or cold. |
+!rule Bharatiya Jyotish, pages 407 and 408 :: When the bride's Moon falls in house 6 or 8 of the groom's chart, the couple is more likely to quarrel.
+Ishita's Moon falls in Aarav's house 6. So he may treat her feelings as a problem to solve. She may only want him to listen.
+!example You could say this to Aarav. "When Ishita is upset, ask her one question first: do you want advice, or do you want me to listen?"
+!tip No old book gives this exact list of soft and hard places. It joins three common ideas: kind planets are welcome in the trine houses and in houses 7 and 11, and harsh planets press on houses 1, 7 and 8. Use it as one of three small checks. You will find the other two in {p22} and {p23}.
+## Where does the lord of house 7 land?
+The lord of house 7 speaks for marriage in each chart. So it is worth seeing where it falls in the chart of the partner.
+%steps His side :: Aarav's lord of house 7 is Mars in Leo. From Ishita's rising sign Cancer, Leo is house 2, the house of family and savings. || Her side :: Ishita's lord of house 7 is Saturn in Pisces. From Aarav's rising sign Libra, Pisces is house 6, the house of daily duties and disputes.
+!rule Astro-secrets and Krishnamurti Padhdhati, Part 1, page 50 :: The lord of house 7 of one person should not be linked with house 6 or house 12 of the partner's chart.
+Ishita's Saturn touches Aarav's house 6. Her Moon falls there too, so two facts now point to the same subject. Small daily duties can turn into disputes. They should divide the work at home in the first month and write it down.
+!tip This is a rule of one modern author. It does not change the sheet. Use it when it repeats something that another check has already shown.
+## Which house of life does the partner enter?
+| House | What the partner's planets touch |
+| 1 | They touch your body, your confidence and your style. |
+| 2 | They touch your savings, your food and your family. |
+| 4 | They touch your home and your peace of mind. |
+| 5 | They touch romance, play and ideas about children. |
+| 7 | They touch the partnership itself. |
+| 10 | They touch your work and your name. |
+| 12 | They touch your sleep, your privacy and your spending. |
+%kundli s=280 chart=pooja || This is Pooja's chart. // Vikram has Cancer rising. // Read the sign of each of her planets here, and count its house from Cancer.
+?? In which house of Vikram's chart does Pooja's Venus fall? :: From Cancer to Pisces the count is 9, so it falls in house 9. This is a soft place.
+?? In which houses do her Moon and Jupiter fall? :: Scorpio is house 5 from Cancer. Both are in soft places.
+?? In which house does her Mars fall? :: Cancer is his rising sign, so her Mars falls in house 1. This is a hard place.
+?? In which house does her Saturn fall? :: Aquarius is house 8 from Cancer. This is a hard place.

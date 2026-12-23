@@ -1,83 +1,71 @@
-@ch 20 | Reductions, pinda aur kakshya | Core nikaalne ke liye dots reduce hote hain, aur din nikaalne ke liye sign eight parts mein baanta jaata hai.
-@can dono reductions karna; planet ka pinda nikaalna; lambe transit ke andar achhe weeks dhoondna; timing ke liye prastara table use karna
->> Yeh chapter un students ke liye hai jinhe exact kaam pasand hai. App hisaab kar deti hai, lekin haath se kiya ek example dikhata hai ki numbers ka matlab kya hai.
-## Pehli reduction: trikona groups
-Same element ke signs ek group banate hain: Aries, Leo aur Sagittarius; Taurus, Virgo aur Capricorn; Gemini, Libra aur Aquarius; Cancer, Scorpio aur Pisces. Is step ko [[Trikona Shodhana|three signs ke har group ke andar dots ki pehli reduction]] kehte hain.
-%steps Group ka sabse chhota number dhoondiye :: Rohan ke Surya ke Aries mein 6, Leo mein 5 aur Sagittarius mein 2 hain. Sabse chhota 2 hai. || Use teeno mein se ghataiye :: 4, 3 aur 0 bachte hain. || Agar kisi sign mein 0 ho :: Us group mein kuch mat kijiye. || Chaaron groups ke liye yahi kijiye :: Table result dikhati hai.
-| Group | Pehle | Baad mein |
-| Aries, Leo, Sagittarius | 6, 5, 2 | 4, 3, 0 |
-| Taurus, Virgo, Capricorn | 5, 6, 1 | 4, 5, 0 |
-| Gemini, Libra, Aquarius | 4, 3, 4 | 1, 0, 1 |
-| Cancer, Scorpio, Pisces | 2, 6, 4 | 0, 4, 2 |
-^ Phaladeepika 24.16 aur Jataka Parijata 10.37
+@ch 20 | Saare dots ka total | Twelve numbers ek nazar mein dikhate hain ki life kin houses par tiki hai.
+@can har house ka total padhna; houses ko aapas mein compare karna; plans aur transits ke liye totals use karna
+>> Seven charts ko sign by sign jodiye. Result Sarvashtakavarga hai. Hamesha 337 dots hote hain, isliye average house ke 28 hote hain.
+!rule Phaladeepika 24.37 :: 30 ya zyada dots wale signs achhe hain, 25 se 30 wale middle hain, aur 25 se kam wale mushkil hain.
+%kundli s=320 lagna=3 cap=count t=1:31;2:28;3:31;4:34;5:30;6:32;7:21;8:21;9:25;10:25;11:29;12:30 || **Rohan ke totals.** Bade numbers dots hain. // Sabse zyada: house 4 mein 34 aur house 6 mein 32 hain. // Sabse kam: house 7 aur house 8 mein 21 hain.
+%steps Three sabse bade houses mark kijiye :: Yeh dikhate hain ki life kahan support deti hai. || Three sabse chhote houses mark kijiye :: Yeh dikhate hain ki kahan care aur planning chahiye. || Question ka main house padhiye :: Use 28 se compare kijiye. || Dekhiye wahan kaun baitha hai :: Zyada dots wale house mein planet aasaani se kaam karta hai.
 ===
-## Doosri reduction: ek lord ke do signs
-Mangal, Budh, Guru, Shukra aur Shani do-do signs ke lord hain. Yeh step un do signs ko compare karta hai. Ise [[Ekadhipatya Shodhana|ek lord ke do signs ke beech ki doosri reduction]] kehte hain.
-| Case | Kya karein |
-| Do mein se ek sign mein 0 hai | Kuch nahi badalta. |
-| Dono signs mein planets hain | Kuch nahi badalta. |
-| Dono signs khaali aur barabar hain | Dono 0 ho jaate hain. |
-| Dono signs khaali hain aur barabar nahi hain | Bada number chhote number jitna ho jaata hai. |
-| Ek sign mein planet hai, aur uska number barabar ya bada hai | Khaali sign 0 ho jaata hai. |
-| Ek sign mein planet hai, aur uska number chhota hai | Khaali sign chhota number le leta hai. |
-^ Phaladeepika 24.18-22
-Yahan "planets" ka matlab Surya se Shani tak ke seven planets hai. Rahu aur Ketu count nahi hote.
-**Rohan ka Surya.**
-| Lord | Signs | Step 1 ke baad | Wahan kaun baitha hai | Result |
-| Mangal | Aries aur Scorpio | 4 aur 4 | Surya Scorpio mein hai. | Aries 0 ho jaata hai. |
-| Shukra | Taurus aur Libra | 4 aur 0 | Shukra Libra mein hai. | Kuch nahi badalta. |
-| Budh | Gemini aur Virgo | 1 aur 5 | Chandra Virgo mein hai. | Gemini 0 ho jaata hai. |
-| Guru | Sagittarius aur Pisces | 0 aur 2 | Dono signs mein planets hain. | Kuch nahi badalta. |
-| Shani | Capricorn aur Aquarius | 0 aur 1 | Dono signs khaali hain. | Kuch nahi badalta. |
-Final row yeh hai: Taurus 4, Leo 3, Virgo 5, Scorpio 4, Aquarius 1 aur Pisces 2. Baaki sab signs mein 0 hai.
+## Eight comparisons
+### 1. House 11 aur house 12
+House 11 ke dots house 12 se zyada hon, to gains kharch se zyada reh sakte hain. Rohan ke 29 aur 30 hain. Dono lagbhag barabar hain, isliye paisa aata hai aur chala jaata hai. Unhe automatic saving chahiye.
+### 2. House 11 aur house 10
+House 11 ke dots house 10 se zyada hon, to kaam mehnat se zyada deta hai. Rohan ke 29 aur 25 hain. Yeh achha hai.
+### 3. House 1 aur house 12
+House 1 ke dots house 12 se zyada hon, to insaan apne liye kuch energy bacha leta hai. Rohan ke 31 aur 30 hain.
+!rule Phaladeepika 24.38 :: Jab house 11 ke dots house 10 se zyada hon, house 12 ke house 11 se kam hon, aur house 1 ke house 12 se zyada hon, to insaan ko comfort aur paisa milta hai.
+### 4. House 6 aur house 7
+House 6 service ka hai aur house 7 khule trade ka. Rohan ke 32 aur 21 hain. Partner ke saath business se zyada service unhe suit karti hai. D10 ne bhi yahi kaha tha.
+### 5. Life ke four goals
+Har goal ke liye three houses jodiye.
+| Goal | Houses | Rohan | Meera |
+| Duty aur meaning | 1, 5, 9 | 31 + 30 + 25 = 86 | 23 + 30 + 29 = 82 |
+| Paisa aur kaam | 2, 6, 10 | 28 + 32 + 25 = 85 | 24 + 27 + 37 = 88 |
+| Wishes aur log | 3, 7, 11 | 31 + 21 + 29 = 81 | 23 + 22 + 35 = 80 |
+| Shaanti aur chhod paana | 4, 8, 12 | 34 + 21 + 30 = 85 | 31 + 31 + 25 = 87 |
+Rohan sabse pehle meaning dhoondte hain. Meera sabse pehle kaam aur security dekhti hain. Fark chhota hai, isliye ise sirf jhukaav kahiye.
+### 6. Directions
+Fire signs east ke hain, earth signs south ke, air signs west ke aur water signs north ke. Har element ke three signs jodiye. Sabse bada total woh direction dikhata hai jahan insaan ko zyada support milta hai.
+%data savdir
+Rohan ka sabse bada total west mein hai, lekin chaaron numbers lagbhag barabar hain. Unke liye direction se zyada fark nahi padta. Meera ke liye south thoda behtar hai.
+^ Jataka Parijata 10.56 aur 10.67. Four goals modern teaching se aaye hain.
+### 7. House 9 aur house 10
+House 9 luck hai, aur house 10 kaam ki mehnat. House 10 mein zyada dots hon, to apna kaam luck se zyada deta hai. House 9 mein zyada hon, to client ko teachers ki baat sunni chahiye aur help leni chahiye. Rohan ke 25 aur 25 hain, isliye dono sides ko same, thoda support hai. Meera ke 29 aur 37 hain. Unka kaam unhe aage le jaata hai, isliye unhe kisi lucky chance ka wait nahi karna chahiye.
+^ Modern practice
+### 8. Life ke teen stages
+Twelve houses ko four-four ke teen groups mein baantiye, aur unke dots jodiye.
+| Stage | Houses | Rohan | Meera |
+| Bachpan aur youth ki shuruaat | 1 se 4 | 31 + 28 + 31 + 34 = 124 | 23 + 24 + 23 + 31 = 101 |
+| Beech ke saal | 5 se 8 | 30 + 32 + 21 + 21 = 104 | 30 + 27 + 22 + 31 = 110 |
+| Baad ki life | 9 se 12 | 25 + 25 + 29 + 30 = 109 | 29 + 37 + 35 + 25 = 126 |
+Rohan ko shuru mein bahut support mila. Beech ke saal unse zyada maangte hain, aur baad mein aasan hota hai. Meera ki life dheere dheere khulti hai, aur unke baad ke saalon mein sabse zyada support hai.
+!rule Brihat Parashara Hora Shastra 72.9-10 :: Houses 1 se 4 bachpan ke hain, 5 se 8 youth aur adult life ke, aur 9 se 12 old age ke. Jis part mein zyada benefics hon, woh zyada khush hota hai.
+Dots ke saath benefics bhi check kijiye. Rohan ke Shukra, Budh aur Guru houses 5 se 8 mein hain. Teen benefics unke beech ke saalon ko uthate hain, bhale hi dots kam hain.
+!caution Kuch teachers pehla group house 12 se shuru karte hain, aur tab totals badal jaate hain. Rohan ke totals 120, 117 aur 100 ho jaate hain. Sirf 15 ya zyada dots ke saaf fark par boliye, aur client se kabhi mat kahiye ki achhe saal beet gaye.
+^ Jataka Parijata 10.57-58
 ===
-## Pinda
-[[Pinda|Ashtakavarga mein planet ka final number, jo signs aur planets se banta hai]] ka matlab hai ek gola jisme sab kuch dabakar ek kar diya gaya ho.
-Yeh signs ke numbers hain.
-| Aries 7 | Taurus 10 | Gemini 8 | Cancer 4 | Leo 10 | Virgo 5 |
-| Libra 7 | Scorpio 8 | Sagittarius 9 | Capricorn 5 | Aquarius 11 | Pisces 12 |
-Yeh planets ke numbers hain.
-| Surya | Chandra | Mangal | Budh | Guru | Shukra | Shani |
-| 5 | 5 | 8 | 5 | 10 | 7 | 5 |
-^ Phaladeepika 24.23-26
-%steps Sign wala part :: Har reduced number ko uske sign ke number se multiply kijiye: 4 × 10 + 3 × 10 + 5 × 5 + 4 × 8 + 1 × 11 + 2 × 12 = 162. || Planet wala part :: Reduced number ko us sign mein baithe har planet ke number se multiply kijiye: Surya 4 × 5, Chandra 5 × 5, Mangal 3 × 8, Shani 2 × 5. Total 79 hai. || Jodiye :: 162 + 79 = 241. Yeh Surya ka pinda hai.
-%data red_rohan
-Table mein columns 1 se 12 Aries se Pisces tak ke signs hain.
-### Pinda kis kaam aata hai?
-Bada pinda dikhata hai ki saari reductions ke baad bhi planet ka support bacha rehta hai. Rohan ke Surya ka 241 aur Mangal ka 224 hai. Yeh unke do sabse tikne wale planets hain. Chandra ka sirf 73 hai. Unki feelings aas-paas ke logon par depend karti hain.
-!caution Purani books pinda se life ke years ginti hain aur parents ke mushkil din bhi nikaalti hain. Yeh use yahan nahi sikhaya gaya. Aisi date kabhi kisi ko mat dijiye.
+## Totals aur transit
+!rule Phaladeepika 23.20 :: 28 se zyada dots wale sign se guzarne wala planet achhe results deta hai. Kam dots wale sign mein results usi hisaab se chhote hote hain.
+| 22 December 2026 ko slow planet | Rohan ka house | Total | Kaise padhein |
+| Guru Leo mein | 3 | 31 | Himmat aur learning ko help milti hai. |
+| Shani Pisces mein | 10 | 25 | Kaam bhaari hai. Unhe chhote steps plan karne chahiye. |
+| Rahu Capricorn mein | 8 | 21 | Achanak badlaav unhe thakate hain. Unhe loans aur risk se bachna chahiye. |
+House ke liye total use kijiye, aur planet ke liye uska apna dot chart. Pisces mein Shani ke apne sirf 2 dots hain. Dono numbers ek hi baat kehte hain: is period mein patience chahiye.
+!tip Period sabse aasaan tab lagta hai jab three baatein agree karein: dasha lord strong ho, slow planet zyada dots wale sign se guzre, aur wahan planet ke apne 4 ya zyada dots hon.
+## Jab dots aur planets agree na karein
+Rohan ke house 7 mein sirf 21 dots hain, lekin wahan Guru apne sign mein baitha hai. Planet achhe partner ka promise deta hai. Kam dots batate hain ki shaadi ko har hafte time aur care chahiye, kyunki bahar se help kam hai.
+!caution Kam dots ki wajah se kisi house ko kabhi "dead" mat kahiye. Number support dikhata hai, luck nahi.
 ===
-## Kakshya: sign ke eight parts
-Slow planet ek sign mein ek saal ya zyada rehta hai. [[kakshya|sign ka eighth part, 3 degrees 45 minutes ka, jiska lord ek observer hai]] batata hai ki kaun se weeks achhe hain.
-| Part | Degrees | Lord |
-| 1 | 0° se 3° 45′ | Shani |
-| 2 | 3° 45′ se 7° 30′ | Guru |
-| 3 | 7° 30′ se 11° 15′ | Mangal |
-| 4 | 11° 15′ se 15° | Surya |
-| 5 | 15° se 18° 45′ | Shukra |
-| 6 | 18° 45′ se 22° 30′ | Budh |
-| 7 | 22° 30′ se 26° 15′ | Chandra |
-| 8 | 26° 15′ se 30° | Lagna |
-!rule Phaladeepika 23.16 aur 23.19 :: Dot apna fal tab deta hai jab planet sign ke us part se guzre jo dot dene wale observer ka hai.
-### Example: Rohan ke liye Leo mein Guru
-Chapter 18 se Guru ki prastara table lijiye aur Leo ka column padhiye, jo column 5 hai.
-%data kakjup
-Guru Rohan ko eight mein se five parts mein help karta hai. 22 December 2026 ko woh Leo ke 2° 38′ par Shani ke part mein hai, aur Shani ne dot diya hai. Woh abhi course shuru kar sakte hain.
-===
-### Aaj ke saare planets
-%data kak_rohan
-**Reading.** Shani Surya ke part mein hai aur wahan dot nahi hai. Agle kuch hafton mein unhe senior se tareef expect nahi karni chahiye. Yeh tab badalta hai jab Shani Pisces ke 15° paar karke Shukra ke part mein aata hai, kyunki Shukra ne dot diya hai.
-%steps Transit planet ka sign aur degree nikaaliye :: Us date ke liye apni app use kijiye. || Part nikaaliye :: Eight parts ki table use kijiye. || Us planet ki prastara dekhiye :: Dekhiye ki part ke lord ne is sign mein dot diya hai ya nahi. || Haan ya nahi likhiye :: "Haan" wale weeks action ke liye achhe hain. "Nahi" wale weeks taiyaari ke liye achhe hain.
-## Practice
-Guru kisi sign ke 24° par hai. Client ki Guru ki prastara mein is sign mein Surya, Chandra aur Shukra ke dots hain. Kya yeh achha week hai?
-**Jawab.** 24° part 7 mein aata hai, aur uska lord Chandra hai. Chandra ne dot diya hai. Week achha hai.
+## Practice: Meera
+%data sav_meera
+Aage padhne se pehle in questions ke answer dijiye. Kaun sa house sabse strong hai? Kya house 11 house 12 se upar hai? Shaadi mein kis house ko care chahiye?
+**Answer.** House 10 mein 37 aur house 11 mein 35 dots hain. Kaam aur gains unki life ko sambhalte hain. House 12 mein 25 hain, isliye woh achhi saving kar sakti hain. House 7 mein 22 aur house 1 mein 23 hain. Woh kaam ko bahut deti hain, aur khud ko aur shaadi ko kam. **Client se sentence:** "Aapke career ko strong support hai. Apne liye aur apne partner ke liye fixed time rakhiye, kyunki yeh do areas apne aap nahi badhte."
 ## Quick guide
-| Tool | Kis kaam ka hai |
-| Pehli reduction | Yeh woh hata deti hai jo group ke teeno signs mein common hai. |
-| Doosri reduction | Yeh woh hata deti hai jo ek lord ke dono signs mein common hai. |
-| Pinda | Yeh planets ke tikne wale support ko compare karta hai. |
-| Kakshya | Yeh lambe transit ke andar achhe weeks dikhata hai. |
-?? Ek group ke numbers 3, 0 aur 5 hain. Pehli reduction ke baad kya bachta hai? :: 3, 0 aur 5 bachte hain. Ek sign mein 0 hai, isliye kuch nahi badalta.
-?? Capricorn mein 3 aur Aquarius mein 2 hain, aur dono signs khaali hain. Kya bachta hai? :: Bada number chhote jitna ho jaata hai, isliye dono mein 2 hain.
-?? Sign ka kaun sa part Shukra ka hai? :: Fifth part Shukra ka hai, 15° se 18° 45′ tak.
-?? Shani ek kakshya mein kitna time rehta hai? :: Shani ek month mein lagbhag 1 degree chalta hai. 3° 45′ ke liye use lagbhag four months lagte hain, aur retrograde ho to zyada time lagta hai.
+| Total | Client ke liye words |
+| 30 aur upar | "Life yahan aapki help karti hai. Aage badhiye." |
+| 25 se 29 | "Aap regular rahenge, to yeh kaam karega." |
+| 25 se kam | "Yahan dheere chaliye, achhi planning kijiye aur help maangiye." |
+?? Ek house ke average dots kitne hain? :: 337 ÷ 12 = 28.1.
+?? Teen stages mein 98, 109 aur 130 dots hain. Aap kya kahenge? :: Support umar ke saath badhta hai. Client dheere dheere banate hain, aur baad ki life sabse aasan hoti hai.
+?? House 11 mein 24 aur house 12 mein 33 hain. Aap kya advice denge? :: Kharch gains se zyada ho sakta hai. Insaan ko budget, automatic saving aur soch kar kiye gaye promises chahiye.
+?? Shani 34 dots wale sign se guzar raha hai. Kya yeh kharab time hai? :: Aam taur par nahi. House ko bahut support hai. Shani duty laata hai, aur kaam results laata hai.
+?? Transit mein planet ka apna chart bhi kyun dekhna chahiye? :: Total house ke baare mein batata hai. Planet ke apne dots batate hain ki yeh planet wahan achha karta hai ya nahi.

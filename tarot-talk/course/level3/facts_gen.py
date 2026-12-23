@@ -1,6 +1,6 @@
 """Works out every worked example of the Level 3 course with the astro engine and writes facts.json (tables) for facts.js.
 Usage: python facts_gen.py   (needs pyswisseph; people come from ../basic/people.json)
-Chara dasha here follows Brihat Parashara Hora Shastra 46.167: the order is taken from the ninth sign."""
+Chara dasha here follows Brihat Parashara Hora Shastra 46.167: the order is taken from the ninth sign. The years follow K. N. Rao: no year is added or taken away for an exalted or debilitated lord."""
 import sys,os,json
 from datetime import datetime,timedelta
 H=os.path.dirname(os.path.abspath(__file__));ENG=os.path.join(H,"../../astro-engine");sys.path[:0]=[ENG+"/engine",ENG+"/rules"]
@@ -8,7 +8,7 @@ import swisseph as swe
 from chart import BirthData,vedic_chart,navamsa_sign,SIGNS,SIGN_LORD
 import jaimini as J,kp,kp_timing as KT,lal_kitab_rules as LK,extra_dashas as ED,vastu_layout as VL,prashna as PR
 from links import LK_PAKKA_GHAR
-P=json.load(open(H+"/../basic/people.json"));P.pop("_today",None);TODAY="2026-12-22"
+P=json.load(open(H+"/../basic/people.json"));P.pop("_today",None);P.update({k:v for k,v in globals().get("MORE_PEOPLE",{}).items() if k!="_today"});TODAY="2026-12-22"   # MORE_PEOPLE comes from practice_gen.py
 NINE="Sun Moon Mars Mercury Jupiter Venus Saturn Rahu Ketu".split()
 T={}                                      # name -> rows
 def dms(x): x=x%30;d=int(x);m=int((x-d)*60);return f"{d}°{m:02d}'"
@@ -35,8 +35,6 @@ J.sign_lord_jaimini=stronger_lord
 def years(s,so,L):
     lord=stronger_lord(s,so);ls=so[lord];fwd=s in J.ODD_FOOTED;c=((ls-s) if fwd else (s-ls))%12;note="";y=c or 12
     if not c: note="own sign, 12 years"
-    if c and ls==J.EXALT_SIGN[lord]: y+=1;note="exalted, one more"
-    elif c and ls==(J.EXALT_SIGN[lord]+6)%12: y-=1;note="debilitated, one less"
     return lord,ls,fwd,c,y,note
 def chara(n):
     v,L,so,a=ch(n);fwd=((a+8)%12) in J.ODD_FOOTED;t=birth_dt(n);R=[];out=[]
@@ -253,5 +251,30 @@ def star28(l):
 T["sbc_rays"]=[["Nakshatra of the planet","Straight line","One slanting line","Other slanting line"]]+[[s_,J_(rays(s_)["front"]),J_(rays(s_)["one side"]),J_(rays(s_)["other side"])] for side in RIM for s_ in side]
 T["sbc_now"]=[["Planet","Nakshatra","Nakshatra straight across"]]+[[p,star28(L[p]),rays(star28(L[p]))["front"][-1]] for p in NINE]
 F["sbc_hit_Chitra"]={k:[p for p in NINE if k in sum(rays(star28(L[p])).values(),[])] for k in ("Chitra","r","Virgo")};F["sbc_now_rays"]={p:[star28(L[p]),rays(star28(L[p]))] for p in NINE}
-json.dump({"T":{k:v for k,v in T.items() if v},"F":F},open(H+"/facts.json","w"),indent=0,default=str,ensure_ascii=False)
-print(len(T),"tables")
+# ---------------------------------------------------------------- three more questions, nadiamsha, the western chart
+pr("exam","Will I pass the exam?",datetime(2026,12,30,7,45),*D);pr("theft","Will my stolen bicycle be found?",datetime(2027,1,5,9,0),*D);pr("flat","Will I be able to buy this flat?",datetime(2027,1,4,15,30),*D)
+def nadi_no(l):
+    """Deva Keralam III (Venkatesa) 5729-5730: movable signs count forward, fixed signs backward, dual signs from the 76th."""
+    i=int((l%30)/0.2)+1;s=int(l//30)%3;return i if s==0 else 151-i if s==1 else (i+74)%150+1
+def dms2(x): x=x%30;s=round(x*3600);return f"{s//3600}° {s%3600//60:02d}' {s%60:02d}\""
+rows=[["Birth time","Rising degree","Part from the start of the sign","Number of the nadiamsha"]]
+y,m,d,h,mi,la,lo,_=P["rohan"]
+for k in range(-2,3):
+    b=datetime(y,m,d,h,mi)+timedelta(minutes=k);l=vedic_chart(BirthData(b.year,b.month,b.day,b.hour,b.minute,5.5,la,lo))["lagna"]["longitude"]
+    rows.append([f"{b.hour%12 or 12}:{b.minute:02d}",f"{SIGNS[int(l//30)]} {dms2(l)}",str(int((l%30)/0.2)+1),str(nadi_no(l))])
+T["nadiamsa_rohan"]=rows
+u=datetime(y,m,d,h,mi)-timedelta(hours=5.5);jd=swe.julday(u.year,u.month,u.day,u.hour+u.minute/60);W10=[("Sun",swe.SUN),("Moon",swe.MOON),("Mercury",swe.MERCURY),("Venus",swe.VENUS),("Mars",swe.MARS),("Jupiter",swe.JUPITER),("Saturn",swe.SATURN),("Uranus",swe.URANUS),("Neptune",swe.NEPTUNE),("Pluto",swe.PLUTO)]
+swe.set_sid_mode(swe.SIDM_LAHIRI);ay_=swe.get_ayanamsa_ut(jd);tr={n:swe.calc_ut(jd,k,swe.FLG_MOSEPH)[0][0] for n,k in W10};asc_,mc_=swe.houses(jd,la,lo,b"P")[1][:2]
+W={**tr,"Rising degree":asc_,"Midheaven":mc_}
+T["west_rohan"]=[["Point","Place in this course","Place in a western chart"]]+[[n,pos(x-ay_),pos(x)] for n,x in W.items()]
+ASPW=((0,8,"conjunction"),(60,4,"sextile"),(90,6,"square"),(120,6,"trine"),(180,8,"opposition"));F["west_asp"]=[]
+names=list(tr)
+for i,a_ in enumerate(names):
+    for b_ in names[i+1:]:
+        g=abs((tr[a_]-tr[b_]+180)%360-180)
+        for x,o_,nm in ASPW:
+            if abs(g-x)<=o_: F["west_asp"].append([a_,b_,nm,round(g,1),round(abs(g-x),1)])
+F["west"]={"ayan":ay_,**{n:pos(x) for n,x in W.items()}}
+if __name__=="__main__":
+    json.dump({"T":{k:v for k,v in T.items() if v},"F":F},open(H+"/facts.json","w"),indent=0,default=str,ensure_ascii=False)
+    print(len(T),"tables")

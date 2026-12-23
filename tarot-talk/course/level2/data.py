@@ -1,5 +1,6 @@
 """Works out every Level 2 number for the made-up people of the course with the astro engine and writes data.json.
-Usage: python data.py   (needs pyswisseph)"""
+Usage: python data.py   (needs pyswisseph)
+Practice book: L2_PEOPLE=practice python data.py reads practice/people.json and writes practice/data.json and practice/charts.json (run kit/charts.py and kit/score.py on that folder first)."""
 import sys, os, json
 from datetime import datetime, timedelta
 HERE = os.path.dirname(os.path.abspath(__file__)); ENG = os.path.join(HERE, "../../astro-engine")
@@ -8,7 +9,8 @@ from chart import BirthData, vedic_chart, SIGNS, NAKSHATRAS
 import strength as S, classical as C, vargas as V, points_more as PM, annual as A, tajika_more as TM, extra_dashas as X
 import yoga_registry as Y, nakshatra_lore as N, daily as D, transits as T, jaimini as J, rare_more as R
 Y._engine_yogas = lambda key: ()          # the report builder's own list is slow and repeats the rule set
-B = json.load(open(os.path.join(HERE, "../basic/people.json"))); TODAY = B.pop("_today"); NOW = datetime.fromisoformat(TODAY) + timedelta(hours=12)
+OUT = os.path.join(HERE, os.environ.get("L2_PEOPLE", "")); SRC = OUT if os.environ.get("L2_PEOPLE") else os.path.join(HERE, "../basic")
+B = json.load(open(os.path.join(SRC, "people.json"))); TODAY = B.pop("_today"); NOW = datetime.fromisoformat(TODAY) + timedelta(hours=12)
 
 def one(name, t):
     y, m, d, H, M, la, lo, pl = t
@@ -82,13 +84,17 @@ if __name__ == "__main__":
     from multiprocessing import Pool
     names = sys.argv[1:] or list(B)
     with Pool() as pool: out = dict(zip(names, pool.starmap(one, [(k, B[k]) for k in names], chunksize=1)))
-    base = json.load(open(os.path.join(HERE, "../basic/charts.json"))); ch = dict(base)
+    base = json.load(open(os.path.join(SRC, "charts.json"))); ch = dict(base)
     for k, o in out.items():
         for v in V.VARGA_FN: ch[f"{k}_{v}"] = signs_chart({p: o["vargas"][p][v] for p in o["vargas"]})
         ch[f"{k}_year"] = chart_of(o["year_lon"], o["year_lon"]["Lagna"])
         ch[f"{k}_moon"] = chart_of(o["lon"], o["lon"]["Moon"]); ch[f"{k}_sun"] = chart_of(o["lon"], o["lon"]["Sun"])
         c = chart_of(o["lon"], o["lon"]["Lagna"]); [p.update(house=o["chalit"][p["name"]]) for p in c["planets"]]; ch[f"{k}_chalit"] = c
         ch[f"{k}_transit"] = chart_of(SKY["now"], o["lon"]["Lagna"])
-    json.dump(ch, open(os.path.join(HERE, "charts.json"), "w"), indent=0)
+    json.dump(ch, open(os.path.join(OUT, "charts.json"), "w"), indent=0)
     out["_sky"] = SKY
-    json.dump(out, open(os.path.join(HERE, "data.json"), "w"), default=str); print(len(out))
+    pairs = os.path.join(SRC, "couples.json")
+    if os.path.exists(pairs):          # practice couples, first the groom and then the bride
+        import matching as MT
+        out["_match"] = {f"{a}_{b}": MT.ashtakoota(out[a]["lon"]["Moon"], out[b]["lon"]["Moon"]) for a, b in json.load(open(pairs))}
+    json.dump(out, open(os.path.join(OUT, "data.json"), "w"), default=str); print(len(out))

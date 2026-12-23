@@ -1,113 +1,89 @@
-@level 7 | Transits and the yearly chart | A dasha names the topic. A transit and the yearly chart show the months. | test a transit in five steps; use vedha, latta and murti; find the months when Jupiter and Saturn agree; build and read a yearly chart
-@ch 32 | Transits in five steps | A planet in a good house can still be blocked.
-@can count a transit from the Moon; find the blocking house; use dots and nakshatras; say when a transit gives its result
->> In the basic course you looked at the sign where a slow planet stands today. Now you test whether it can really give its result. We use the sky of 22 December 2026.
-%data sky_now
-## The order of work
-%steps Look at the dasha :: A transit can only bring what the dasha allows. || Count from the Moon :: Is the planet in a good house from the birth Moon? || Look for a block :: Is another planet in the blocking house? || Look at the dots :: How many dots does the sign have in the planet's own Ashtakavarga? || Look at the exact point :: When does the planet cross the degree of a birth planet?
+@ch 32 | Conditional dashas and the Kalachakra | Some dashas are used only for special charts. One of them moves through signs.
+@can test the conditions of eight special dashas; calculate one of them; find the ruling sign for a Moon position; read the sign as a house
+>> The old text describes many dasha systems. It also says for whom each one is meant. If the condition is not fulfilled, leave the system aside.
+!rule Brihat Parashara Hora Shastra 46.2-5 :: Vimshottari is the most suitable dasha for people in general. The others are for special cases.
+## The conditions
+| Dasha | Total years | Use it when |
+| Shodashottari | 116 | The rising sign is in the hora of the Moon and the birth is in the dark half, or in the hora of the Sun and the bright half. |
+| Dwadashottari | 112 | The rising sign falls in a Navamsha of Venus. |
+| Panchottari | 105 | Cancer rises, and the Dwadashamsha also falls in Cancer. |
+| Shatabdika | 100 | The rising sign is vargottama. |
+| Chaturashiti-sama | 84 | The lord of house 10 sits in house 10. |
+| Dwisaptati-sama | 72 | The lord of house 1 sits in house 1 or 7. |
+| Shashtihayani | 60 | The Sun sits in house 1. |
+| Shattrimsha-sama | 36 | The birth is by day in the hora of the Sun, or by night in the hora of the Moon. |
+^ Brihat Parashara Hora Shastra 46.24-43
+The hora is the half of a sign from the D2 chart.
 ===
-## Good houses and blocking houses
-A [[vedha|a block: another planet in a fixed house stops the good result of a transit]] works like a car parked in front of a gate. The table gives the good houses from the Moon. The number after the arrow is the blocking house, also from the Moon.
-| Planet | Good house → blocking house |
-| Sun | 3→9, 6→12, 10→4, 11→5 |
-| Moon | 1→5, 3→9, 6→12, 7→2, 10→4, 11→8 |
-| Mars | 3→12, 6→9, 11→5 |
-| Mercury | 2→5, 4→3, 6→9, 8→1, 10→8, 11→12 |
-| Jupiter | 2→12, 5→4, 7→3, 9→10, 11→8 |
-| Venus | 1→8, 2→7, 3→1, 4→10, 5→9, 8→5, 9→11, 11→3, 12→6 |
-| Saturn | 3→12, 6→9, 11→5 |
-| Rahu and Ketu | 3→12, 6→9, 11→5 |
-^ Phaladeepika, Chapter 26
-Three pairs never block each other: the Sun and Saturn, the Moon and Mercury, and Rahu and Ketu.
-!tip The rule also helps in the other direction. If a planet stands in the blocking house and another planet stands in the good house, the hard result is stopped too. This is called reverse vedha.
+### Order and years
+Count from the first nakshatra to the birth nakshatra, or the other way where it is written. Divide by the number of lords. The remainder gives the first lord.
+| Dasha | Count | Lords and years |
+| Shodashottari | Count from Pushya to birth, and divide by 8. | Sun 11, Mars 12, Jupiter 13, Saturn 14, Ketu 15, Moon 16, Mercury 17 and Venus 18. |
+| Dwadashottari | Count from birth to Revati, and divide by 8. | Sun 7, Jupiter 9, Ketu 11, Mercury 13, Rahu 15, Mars 17, Saturn 19 and Moon 21. |
+| Panchottari | Count from Anuradha to birth, and divide by 7. | Sun 12, Mercury 13, Saturn 14, Mars 15, Venus 16, Moon 17 and Jupiter 18. |
+| Shatabdika | Count from Revati to birth, and divide by 7. | Sun 5, Moon 5, Venus 10, Mercury 10, Jupiter 20, Mars 20 and Saturn 30. |
+| Chaturashiti-sama | Count from Swati to birth, and divide by 7. | Sun, Moon, Mars, Mercury, Jupiter, Venus and Saturn have 12 each. |
+| Dwisaptati-sama | Count from Mula to birth, and divide by 8. | Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn and Rahu have 9 each. |
+| Shashtihayani | The nakshatras are given in groups of three and four. | Jupiter, Sun and Mars have 10 each. Moon, Mercury, Venus, Saturn and Rahu have 6 each. |
+| Shattrimsha-sama | Count from Shravana to birth, and divide by 8. | Moon 1, Sun 2, Jupiter 3, Mars 4, Mercury 5, Saturn 6, Venus 7 and Rahu 8. |
 ===
-## Step by step: Rohan on 22 December 2026
-His Moon is in Virgo. Virgo is house 1 of this count.
-| Planet | Sign | House from the Moon | Good? | Block |
-| Sun | Sagittarius | 4 | No | None |
-| Mars | Leo | 12 | No | None |
-| Mercury | Sagittarius | 4 | Yes | House 3 is empty, so it is free. |
-| Jupiter | Leo | 12 | No | None |
-| Venus | Libra | 2 | Yes | House 7 holds Saturn, so Venus is blocked. |
-| Saturn | Pisces | 7 | No | None |
-| Rahu | Capricorn | 5 | No | None |
-| Ketu | Cancer | 11 | Yes | House 5 holds Rahu, but this pair never blocks. |
-**Read it.** Mercury helps with papers, home and calls. Venus would bring money and sweet words, but Saturn holds it back. So a payment may be late. Jupiter and Mars in house 12 cost money and sleep. He should keep the days before the new year calm.
-### Now look at the dots
-%data kak_rohan
-Saturn in Pisces has no dot on 22 December. The whole sign has only 2 dots in Saturn's Ashtakavarga. Its transit gives duty and little reward. Jupiter in Leo has 5 dots. Although house 12 is not a good house, 5 dots soften the result: the expense has a good purpose.
-!rule Phaladeepika 23.20 :: A transit through a sign with more than 28 dots in the total Ashtakavarga gives good results. With fewer dots the trouble grows in proportion.
+## Step by step: Rohan's Shodashottari
+%steps Test the condition :: Gemini rises at 18°56'. In an odd sign the second half is the hora of the Moon. The Moon stands about 308 degrees ahead of the Sun, so it is the dark half. The condition is fulfilled. || Count from Pushya to Chitra :: Pushya 1, Ashlesha 2, Magha 3, Purva Phalguni 4, Uttara Phalguni 5, Hasta 6, Chitra 7. || Find the first lord :: 7 is Mercury with 17 years. || Find the rest at birth :: 60 per cent of 17 years are 10.2 years, so Mercury ends in February 2007. || Add the next lords :: Venus has 18 years until February 2025. The Sun has 11 years until February 2036.
+### All systems that are valid for Rohan
+%data cond_rohan
+**Read it.** The Sun appears twice. It rules house 3 and sits in house 6. The Moon appears once and sits in house 4. Effort, service and competition belong to these years. This fits his exchange between house 3 and house 6. The conditional dashas add one idea: he earns the new career step by hard work.
+!tip For a normal consultation, Vimshottari and one second system are enough. Use conditional dashas in study, or when both main systems disagree.
 ===
-## What the slow planets do in each house from the Moon
-| House | Jupiter | Saturn | Rahu |
-| 1 | It brings expense and change of place. | It brings heavy work and tiredness. | It brings unclear direction. |
-| 2 | It brings money and family joy. | It brings tight money. | It brings careless speech. |
-| 3 | It brings obstacles in work. | It brings gain and courage. | It brings courage and success. |
-| 4 | It brings unrest at home. | It brings pressure at home. | It brings unrest at home. |
-| 5 | It brings children, learning, joy. | It brings worry about plans. | It brings confused choices. |
-| 6 | It brings work and small debts. | Rivals become weak. | Rivals become weak. |
-| 7 | It brings marriage, travel, respect. | It brings distance in partnership. | It brings strange partners. |
-| 8 | It brings tiredness and delay. | It brings slow change. | It brings fear and secrets. |
-| 9 | It brings luck and progress. | It brings doubt in belief. | It brings doubt in belief. |
-| 10 | It brings change of post. | It brings much work, little praise. | It brings sudden work. |
-| 11 | It brings gain and a wish fulfilled. | It brings gain and position. | It brings gain from new fields. |
-| 12 | It brings expense and travel. | It brings expense and little sleep. | It brings foreign places and expense. |
-^ Phaladeepika, Chapter 26, in careful words
-## Which part of the sign counts?
-A planet does not work equally in the whole sign.
-| Planets | Strongest part of the sign |
-| Sun and Mars | The first 10 degrees are strongest. |
-| Jupiter and Venus | The middle 10 degrees are strongest. |
-| Moon and Saturn | The last 10 degrees are strongest. |
-| Mercury and Rahu | The whole sign works equally. |
-^ Phaladeepika, Chapter 26
+## Kalachakra: a dasha of signs
+In the [[Kalachakra dasha|a dasha system in which signs rule the periods, found from the pada of the Moon]] a sign rules the period and not a planet. The exact pada of the Moon decides everything. So the birth time must be exact to a few minutes.
+!rule Brihat Parashara Hora Shastra 46.52-93 :: Each pada has a row of nine signs. The years of a sign come from its lord.
+| Lord | Sun | Moon | Mars | Mercury | Jupiter | Venus | Saturn |
+| Years for one sign | 5 | 21 | 7 | 9 | 10 | 16 | 4 |
+### Which group?
+| Group | Nakshatras |
+| A | Ashwini, Krittika, Punarvasu, Ashlesha, Hasta, Swati, Mula, Uttara Ashadha, Purva Bhadrapada and Revati. |
+| B | Bharani, Pushya, Chitra, Purva Ashadha and Uttara Bhadrapada. |
+| C | Rohini, Magha, Vishakha and Shravana. |
+| D | Mrigashira, Ardra, Purva Phalguni, Uttara Phalguni, Anuradha, Jyeshtha, Dhanishta and Shatabhisha. |
+Groups A and B run forward. Groups C and D run backward.
+### The rows of nine signs
+The signs are written as numbers. 1 is Aries and 12 is Pisces.
+%data kalrows
 ===
-## Transits of the lords
-This method is easy and useful. It counts from the lords of the houses and not from the Moon.
-!rule Phaladeepika 16.31-32 :: A house gives its result when the lord of house 1 passes a trikona from the lord of that house. It also gives good results when Jupiter passes a trikona from the sign or the Navamsha sign of the lord.
-%steps Choose the house :: Rohan asks about marriage: house 7. || Find its lord :: Jupiter in Sagittarius. || Name the three trikona signs :: Sagittarius, Aries and Leo. || When does Jupiter pass them? :: Jupiter is in Leo until 25 January 2027 and again from 26 June to 26 November 2027.
-**Sentence for Rohan:** "The months from July to November 2027 are the most open time for a talk about marriage." The dasha of Venus supports it.
+## Step by step: Rohan
+%steps Find group and pada :: The Moon is in Chitra, pada 2. This is group B, second row: 11, 10, 9, 1, 2, 3, 4, 5, 6 with 85 years. || How much of the pada has passed? :: The Moon stands at 28°40' of Virgo. Pada 2 begins at 26°40'. It has passed 2 degrees of 3°20', which is 60 per cent. || Change it into years :: 60 per cent of 85 years are 51 years. || Take away whole signs :: Aquarius 4, Capricorn 4, Sagittarius 10, Aries 7, Taurus 16 and Gemini 9 are 50 years. One year of Cancer has passed. || Find the first period :: Cancer has 21 years, so about 20 years are left at birth.
+%data kal_rohan
+After the last sign of the row comes the first sign of the next pada.
+### Read the sign as a house
+The sign becomes the topic. Virgo is Rohan's house 4 and holds the Moon and Rahu. From 2021 to 2030 home, property, mother and peace of mind are in the foreground. Libra is his house 5 and holds Venus in its own sign. From 2030 the topic changes to children, creative work and joy.
+| Sign of the period is house | Result in careful words |
+| 1, 5, 9 | Growth, learning, children and faith come forward. |
+| 2, 11 | Money, food, family and friends come forward. |
+| 3, 6 | Courage, work and competition come forward. |
+| 4, 7, 10 | Home, partner and career come forward. |
+| 8, 12 | Change, expense and rest come forward. |
+^ Brihat Parashara Hora Shastra 46.129-154, in short form
+### Jumps
+In some rows the next sign is not a neighbour. These places are called jumps. They mark a change of direction.
+| Jump | Example |
+| Frog | One sign is left out, as from Virgo to Cancer. |
+| Monkey | The order turns back, as from Cancer to Leo in such a row. |
+| Lion | It is a long jump, as from Pisces to Scorpio or from Sagittarius to Aries. |
+^ Brihat Parashara Hora Shastra 46.96-100
+!caution Old lines about jumps speak of falls and danger. In a consultation say, "A new direction begins here." Ask the person to avoid hasty steps in those months.
 ===
-## Latta: a kick at a nakshatra
-A [[latta|a count from the nakshatra of a moving planet that touches a birth nakshatra]] is counted in nakshatras. Begin with the nakshatra of the moving planet as number 1.
-| Planet | Count | Direction |
-| Sun | 12 | forward |
-| Mars | 3 | forward |
-| Jupiter | 6 | forward |
-| Saturn | 8 | forward |
-| Mercury | 7 | backward |
-| Venus | 5 | backward |
-| Rahu | 9 | backward |
-| Moon | 22 | backward |
-^ Common teaching in the books on muhurta
-**Example.** Jupiter is in Ashlesha, number 9. Count six nakshatras forward: 9, 10, 11, 12, 13, 14. Number 14 is Chitra. This is Rohan's birth nakshatra. Jupiter stands in Ashlesha from 25 January to 26 June 2027. In these months he should not sign large contracts on trust alone. A latta is a small sign. It never decides alone.
-===
-## Murti: the metal of a transit
-The [[murti|the metal of a transit, taken from the Moon's place at the moment when a planet enters a sign]] shows how smooth a transit feels. Take the moment when a slow planet enters a sign. In which house from the birth Moon does the Moon stand at that moment?
-| Moon stands in house | Metal | Result |
-| 1, 6, 11 | Gold | It is very good. |
-| 2, 5, 9 | Silver | It is good. |
-| 3, 7, 10 | Copper | It is middle. |
-| 4, 8, 12 | Iron | It is hard. |
-^ Common teaching in the books on transits
-| Entry | Moon in | Rohan | Meera | Kabir | Tara |
-| Jupiter in Cancer, 25 January 2027 | Leo | Iron | Copper | Gold | Gold |
-| Saturn in Aries, 3 June 2027 | Aries | Iron | Copper | Silver | Silver |
-| Jupiter in Leo, 26 June 2027 | Aquarius | Gold | Gold | Copper | Iron |
-| Jupiter in Virgo, 26 November 2027 | Libra | Silver | Silver | Copper | Iron |
-**Check Rohan.** On 3 June 2027 the Moon is in Aries. From Virgo, Aries is house 8. House 8 is iron. Saturn will also be in house 8 from his Moon. Both signs agree: from June 2027 he needs rest, clear papers and patience.
-===
-## Practice: Kabir
-Kabir's Moon is in Leo. Test Jupiter and Saturn on 22 December 2026.
-**Answer.** Jupiter in Leo is in house 1 from his Moon. This is not a good house: change of place and expense. Leo has only 2 dots in his Jupiter Ashtakavarga, so there is little support. Saturn in Pisces is in house 8 from his Moon, which is slow and heavy. But Pisces has 4 dots in his Saturn Ashtakavarga, so duty brings some reward. Advice: no quick change of job, and good sleep.
-## Quick guide
-| Step | Question | Tool |
-| 1 | Does the dasha allow it? | Vimshottari |
-| 2 | Is the house from the Moon good? | Good houses |
-| 3 | Is it blocked? | Vedha |
-| 4 | How many dots are there? | Ashtakavarga |
-| 5 | Which months are strongest? | Degree |
-?? Saturn is in the third house from the Moon. The Sun is in the twelfth. Is Saturn blocked? :: No. House 12 is the blocking house, but the Sun and Saturn never block each other.
-?? Venus is in house 5 from the Moon, and Mars is in house 9. What happens? :: House 9 is the blocking house for Venus in 5, so Venus cannot give fully.
-?? Jupiter is in a good house, but the dasha speaks only of work. A client asks about marriage. What do you say? :: The transit alone is too weak. The good result shows more in work.
-?? When is Saturn strongest inside a sign? :: In the last 10 degrees.
+## Which system do you choose?
+| Question | Main system | Second witness |
+| General timing | Vimshottari | Yogini |
+| Rahu is in an angle from the lord of house 1 | Vimshottari | Ashtottari |
+| The birth time is very exact | Vimshottari | Kalachakra |
+| The condition of a special dasha is fulfilled | Vimshottari | The special dasha is used. |
+| A certain year | Vimshottari | The chart of one year from {c36} is used. |
+!remember More systems do not make a date certain. A test of about 10,000 dated events showed no clear advantage of any timing method over chance. Use timing to prepare and to choose, and never to frighten or to promise.
+## Practice
+The Moon stands at 5 degrees of Aries. Find group, pada, row and the first Kalachakra period.
+**Answer.** 5 degrees of Aries is Ashwini, pada 2, because each pada has 3°20'. Ashwini is group A. The second row is 10, 11, 12, 8, 7, 6, 4, 5, 3 with 85 years. Pada 2 begins at 3°20'. The Moon has passed 1°40', which is one half. Half of 85 is 42.5 years. Capricorn 4, Aquarius 4, Pisces 10, Scorpio 7 and Libra 16 are 41 years. So 1.5 years of Virgo have passed. Virgo has 9 years, and 7.5 years are left at birth.
+?? The Sun is in house 1. Which special dasha may be used? :: Shashtihayani.
+?? Which special dasha is used when the lord of house 10 is in house 10? :: Chaturashiti-sama.
+?? How many years does Leo rule in Kalachakra? :: 5 years, because the Sun rules Leo.
+?? The birth time is known only to the hour. Can you use Kalachakra? :: No. In one hour the Moon can move into another pada.

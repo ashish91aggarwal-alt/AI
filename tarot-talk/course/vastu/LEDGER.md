@@ -11,3 +11,8 @@
 | Hindi planet names ran over the numbers in small charts. | Charts are larger and names smaller in the Hinglish edition. | View every chart page after a language change. |
 | Charts typed by hand kept English planet names in Hinglish. | `hinglish.py` changes them. | Check charts typed by hand in both languages. |
 | PDF files were committed. | `out/` is ignored. | PDFs go to the shared folder. |
+| The north arrow covered door E1 and the north-east label on plans. | The arrow moves to the left corner for those plans. | View plans with doors in every corner. |
+| A practice answer put a water pot in a room that is a toilet. | Nothing is added in a toilet or bathroom, only cleaning. | Read the room before the planet's task. |
+| A practice answer rejected a day with a middle star count. | A middle count is kept, as in the course. | Test each answer rule against the course table. |
+| The starting chart sheet had planets in places that cannot happen together. | The sheet uses a possible chart. | Mercury and Venus stay near the Sun, and the tithi must fit the Moon. |
+| The Hinglish practice book used its own words for pit, tenant and middle. | It uses pit, kirayedar and beech ka, as in the course. | Search the main book for a word before using a new one. |

@@ -1,0 +1,15 @@
+# Ledger of changes, 23 December 2026
+
+| Chapter | Before | Now | Why |
+|---|---|---|---|
+| 30 | The year lord of Harish was Saturn. | It is Mercury. | The engine (`tajika_balas`) uses a stand-in for the yearly strength. `health.py` now counts Pancha Vargiya Bala itself (`yearly()`). The plan for the year was changed to match. |
+| 6 | Only the old areas of the planets. | Old and modern areas stand side by side. | Clients bring the modern list. Only the old areas count as pointers. |
+| 7 | Three humours. | Five elements were added, read from the score card. | Brihat Parashara Hora Shastra 3.20 and 76.2 to 76.5. |
+| 13 | Four feelings of Prashna Marga. | Three gunas and help for addiction were added. | Brihat Parashara Hora Shastra 3.22; national helplines. |
+| 17 | D9, D3 and D30. | D27 was added, with a chart by hand. | Brihat Parashara Hora Shastra 6.24 to 6.26 and 7.1 to 7.8. |
+| 29 | Sade Sati in general. | The modern body list by month, and how to answer it. | It frightens clients and has no old verse. |
+| 31 | Four houses of the question chart. | Five more houses as family tasks. | Modern practice, marked as such. |
+| 33 | Seasons. | Fasting days, and who must not fast. | Safety. |
+| 40 | Helplines. | 14446 and 1800 11 2356 were added. | They are for alcohol, drugs and tobacco. |
+
+Left out on purpose: names of illnesses per planet, length of life or of an illness, time of death, sex of a child, gemstones.

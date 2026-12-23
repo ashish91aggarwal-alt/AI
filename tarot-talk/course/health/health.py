@@ -1,6 +1,7 @@
 """Works out the extra facts the health course prints: Ashtakavarga, Shadbala, planetary ages, Gulika, D3, D30, sub-periods, slow transits,
 one yearly chart and one question chart. Reads ../basic/people.json, writes health.json and adds the two extra charts to charts.json.
-Run with a Python that has pyswisseph:   python health.py"""
+Run with a Python that has pyswisseph:   python health.py            the main book
+                                         python health.py practice   the practice sheet book, from practice/people.json"""
 import sys, os, json
 from datetime import datetime, timedelta
 H = os.path.dirname(os.path.abspath(__file__)); E = os.path.join(H, "../../astro-engine")
@@ -9,13 +10,16 @@ import swisseph as swe
 from chart import BirthData, vedic_chart, kp_chart, SIGNS, _planet_longitudes
 from strength import shadbala, ashtakavarga, d3, d30, AV
 from classical import upagrahas
-import annual, charts as kitcharts, score as kitscore
+from vargas import d27
+import annual, tajika_more, strength, charts as kitcharts, score as kitscore
 
 TODAY = "2026-12-22"; kitcharts.TODAY = TODAY
+PRACTICE = "practice" in sys.argv[1:]; SRC, OUT = (H + "/practice", H + "/practice") if PRACTICE else (H + "/../basic", H)
 CASES = "harish kavita geeta dev suresh anita om nisha meera arjun".split()
 AGES = ["infant", "youth", "adult", "old", "worn"]
-people = {k: v for k, v in json.load(open(H + "/../basic/people.json")).items() if k != "_today"}
-charts = {k: v for k, v in json.load(open(H + "/../basic/charts.json")).items()}
+people = {k: v for k, v in json.load(open(SRC + "/people.json")).items() if k != "_today"}
+if PRACTICE: CASES = list(people)
+charts = {k: kitcharts.build(tuple(people[k])) for k in CASES} if PRACTICE else json.load(open(SRC + "/charts.json"))
 bd = lambda t: BirthData(t[0], t[1], t[2], t[3], t[4], 5.5, t[5], t[6], place=t[7])
 out = {}
 for n in CASES:
@@ -28,6 +32,7 @@ for n in CASES:
     ads = [[m["lord"], s["lord"], str(s["start"])[:10], str(s["end"])[:10]] for m in c["vimshottari"]["mahadashas"] for s in m["sub"] if str(s["end"])[:10] > TODAY and str(s["start"])[:10] < "2032-01-01"]
     out[n] = dict(L=L, deg=round(c["lagna"]["longitude"] % 30, 1), third=int(c["lagna"]["longitude"] % 30 // 10) + 1, sav=byh(av["sav"]), bav={p: byh(av["bav"][p]) for p in av["bav"]}, sign_of=so,
         shad={p: [round(sb[p]["rupas"], 1), sb[p]["required_rupas"], round(sb[p]["ratio"], 2)] for p in sb}, ages=ages, gulika=[SIGNS.index(g["sign"]), g["house"]],
+        d27=dict(L=d27(c["lagna"]["longitude"]), p={p: [d27(x), (d27(x) - d27(c["lagna"]["longitude"])) % 12 + 1] for p, x in lon.items()}),
         d30=dict(L=t30, p={p: [d30(x), (d30(x) - t30) % 12 + 1] for p, x in lon.items()}), d3=dict(L=t3, p={p: [d3(x), (d3(x) - t3) % 12 + 1] for p, x in lon.items()}), ads=ads,
         lon={p: round(x % 30, 1) for p, x in lon.items()})
 # Saturn, Jupiter and Rahu by sign, 2026 to 2031
@@ -39,9 +44,26 @@ def ingress(p, a, z):
         t += timedelta(days=1)
     return res
 sky = {p: ingress(p, datetime(2026, 1, 1), datetime(2031, 12, 31)) for p in ("Saturn", "Jupiter", "Rahu")}
-v = annual.varshaphal(bd(people["harish"]), 2026)
-rb = v["_birth"]; year = {k: v[k] for k in ("age", "return_moment_local", "varsha_lagna", "muntha_sign", "muntha_house", "year_lord", "year_lord_candidates")}
-charts["harishyear"] = kitcharts.build((rb.year, rb.month, rb.day, rb.hour, rb.minute, rb.lat, rb.lon, "Patna"))
+def yearly(t, y):
+    """the year of a person. The engine picks the year lord by Shadbala. Tajika Neelakanthi 1.62 to 1.64 uses the five-fold strength (of 20),
+    with exaltation counted from the exact degree, and only a candidate that looks at the rising sign of the year (not in house 2, 6, 8 or 12)."""
+    v = annual.varshaphal(bd(t), y); vc = v["_chart"]; L = int(vc["lagna"]["longitude"] // 30); lon = {p["name"]: p["longitude"] for p in vc["planets"]}
+    pv = tajika_more.tajika_more(bd(t), y)["balas"]["pancha_vargiya"]; marks = {}
+    for p in dict.fromkeys(v["year_lord_candidates"].values()):
+        u = 20 * (180 - abs((lon[p] - strength.DEEP_EXALT[p] + 180) % 360 - 180)) / 180
+        marks[p] = [round((pv[p]["total"] - pv[p]["uchcha"] + u) / 4, 1), (int(lon[p] // 30) - L) % 12 + 1]
+    see = [p for p in marks if marks[p][1] not in (2, 6, 8, 12)]
+    o = {k: v[k] for k in ("age", "return_moment_local", "varsha_lagna", "muntha_sign", "muntha_house", "year_lord_candidates")}
+    rb = v["_birth"]
+    return o | dict(marks=marks, year_lord=max(see or marks, key=lambda p: marks[p][0])), kitcharts.build((rb.year, rb.month, rb.day, rb.hour, rb.minute, rb.lat, rb.lon, t[7]))
+# the Moon on the mornings of early 2027, for sheets that choose a day: nakshatra (0 to 26) and sign at 9:00
+def moon(t):
+    l = _planet_longitudes(swe.julday(t.year, t.month, t.day, 3.5), swe.SIDM_LAHIRI, False)["Moon"][0]; return [int(l / (40 / 3)), int(l // 30)]
+if PRACTICE:
+    days = {(datetime(2027, 1, 4) + timedelta(days=i)).date().isoformat(): moon(datetime(2027, 1, 4) + timedelta(days=i)) for i in range(60)}
+    json.dump(charts, open(OUT + "/charts.json", "w"), indent=0); json.dump({k: kitscore.chart(c) for k, c in charts.items()}, open(OUT + "/score.json", "w"))
+    json.dump(dict(cases=out, sky=sky, AV=AV, days=days), open(OUT + "/health.json", "w"), indent=0); print(len(out), "practice people"); sys.exit()
+year, charts["harishyear"] = yearly(people["harish"], 2026)
 charts["question"] = kitcharts.build((2026, 12, 21, 11, 10, 28.6139, 77.209, "Delhi"))
 kp = kp_chart(bd(people["harish"]))
 json.dump({k: charts[k] for k in CASES + ["harishyear", "question"]}, open(H + "/charts.json", "w"), indent=0)
