@@ -1,0 +1,1810 @@
+{
+ "file": "bphs_66_72",
+ "coder": "daily 2026-12-23",
+ "new_vocab": {},
+ "entries": {
+  "bphs_66_72_66_1": {
+   "domain": "method",
+   "maps_to": "engine/nakshatra_lore.py:house_wellbeing",
+   "status": "partial",
+   "needs": "dignity and placement of the aspecting benefic",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_66_2": {
+   "domain": "method",
+   "maps_to": "engine/nakshatra_lore.py:house_wellbeing",
+   "status": "partial",
+   "needs": "dignity and placement of the aspecting malefic",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_66_3": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:ashtakavarga",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_66_4": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:ashtakavarga",
+   "status": "built",
+   "note": "later books and the engine call the good points bindus",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_66_t_sun": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:ashtakavarga",
+   "status": "built",
+   "data": {
+    "Sun": [
+     1,
+     2,
+     4,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "Moon": [
+     3,
+     6,
+     10,
+     11
+    ],
+    "Mars": [
+     1,
+     2,
+     4,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "Mercury": [
+     3,
+     5,
+     6,
+     9,
+     10,
+     11,
+     12
+    ],
+    "Jupiter": [
+     5,
+     6,
+     9,
+     11
+    ],
+    "Venus": [
+     6,
+     7,
+     12
+    ],
+    "Saturn": [
+     1,
+     2,
+     4,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "Lagna": [
+     3,
+     4,
+     6,
+     10,
+     11,
+     12
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_66_t_moon": {
+   "domain": "method",
+   "maps_to": "engine/av_reduced.py:ashtakavarga_bphs",
+   "status": "built",
+   "data": {
+    "Sun": [
+     3,
+     6,
+     7,
+     8,
+     10,
+     11
+    ],
+    "Moon": [
+     1,
+     3,
+     6,
+     7,
+     9,
+     10,
+     11
+    ],
+    "Mars": [
+     2,
+     3,
+     5,
+     6,
+     10,
+     11
+    ],
+    "Mercury": [
+     1,
+     3,
+     4,
+     5,
+     7,
+     8,
+     10,
+     11
+    ],
+    "Jupiter": [
+     1,
+     2,
+     4,
+     7,
+     8,
+     10,
+     11
+    ],
+    "Venus": [
+     3,
+     4,
+     5,
+     7,
+     9,
+     10,
+     11
+    ],
+    "Saturn": [
+     3,
+     5,
+     6,
+     11
+    ],
+    "Lagna": [
+     3,
+     6,
+     10,
+     11
+    ]
+   },
+   "note": "kept as the fallback table; the engine's main table follows Brihat Jataka 9",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_66_t_mars": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:ashtakavarga",
+   "status": "built",
+   "data": {
+    "Sun": [
+     3,
+     5,
+     6,
+     10,
+     11
+    ],
+    "Moon": [
+     3,
+     6,
+     11
+    ],
+    "Mars": [
+     1,
+     2,
+     4,
+     7,
+     8,
+     10,
+     11
+    ],
+    "Mercury": [
+     3,
+     5,
+     6,
+     11
+    ],
+    "Jupiter": [
+     6,
+     10,
+     11,
+     12
+    ],
+    "Venus": [
+     6,
+     8,
+     11,
+     12
+    ],
+    "Saturn": [
+     1,
+     4,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "Lagna": [
+     1,
+     3,
+     6,
+     10,
+     11
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_66_t_mercury": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:ashtakavarga",
+   "status": "built",
+   "data": {
+    "Sun": [
+     5,
+     6,
+     9,
+     11,
+     12
+    ],
+    "Moon": [
+     2,
+     4,
+     6,
+     8,
+     10,
+     11
+    ],
+    "Mars": [
+     1,
+     2,
+     4,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "Mercury": [
+     1,
+     3,
+     5,
+     6,
+     9,
+     10,
+     11,
+     12
+    ],
+    "Jupiter": [
+     6,
+     8,
+     11,
+     12
+    ],
+    "Venus": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     8,
+     9,
+     11
+    ],
+    "Saturn": [
+     1,
+     2,
+     4,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "Lagna": [
+     1,
+     2,
+     4,
+     6,
+     8,
+     10,
+     11
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_66_t_jupiter": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:ashtakavarga",
+   "status": "built",
+   "data": {
+    "Sun": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "Moon": [
+     2,
+     5,
+     7,
+     9,
+     11
+    ],
+    "Mars": [
+     1,
+     2,
+     4,
+     7,
+     8,
+     10,
+     11
+    ],
+    "Mercury": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     9,
+     10,
+     11
+    ],
+    "Jupiter": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     10,
+     11
+    ],
+    "Venus": [
+     2,
+     5,
+     6,
+     9,
+     10,
+     11
+    ],
+    "Saturn": [
+     3,
+     5,
+     6,
+     12
+    ],
+    "Lagna": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_66_t_venus": {
+   "domain": "method",
+   "maps_to": "engine/av_reduced.py:ashtakavarga_bphs",
+   "status": "built",
+   "data": {
+    "Sun": [
+     8,
+     11,
+     12
+    ],
+    "Moon": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     8,
+     9,
+     11,
+     12
+    ],
+    "Mars": [
+     3,
+     4,
+     6,
+     9,
+     11,
+     12
+    ],
+    "Mercury": [
+     3,
+     5,
+     6,
+     9,
+     11
+    ],
+    "Jupiter": [
+     5,
+     8,
+     9,
+     10,
+     11
+    ],
+    "Venus": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     8,
+     9,
+     10,
+     11
+    ],
+    "Saturn": [
+     3,
+     4,
+     5,
+     8,
+     9,
+     10,
+     11
+    ],
+    "Lagna": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     8,
+     9,
+     11
+    ]
+   },
+   "note": "kept as the fallback table; the engine's main table follows Brihat Jataka 9",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_66_t_saturn": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:ashtakavarga",
+   "status": "built",
+   "data": {
+    "Sun": [
+     1,
+     2,
+     4,
+     7,
+     8,
+     10,
+     11
+    ],
+    "Moon": [
+     3,
+     6,
+     11
+    ],
+    "Mars": [
+     3,
+     5,
+     6,
+     10,
+     11,
+     12
+    ],
+    "Mercury": [
+     6,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "Jupiter": [
+     5,
+     6,
+     11,
+     12
+    ],
+    "Venus": [
+     6,
+     11,
+     12
+    ],
+    "Saturn": [
+     3,
+     5,
+     6,
+     11
+    ],
+    "Lagna": [
+     1,
+     3,
+     4,
+     6,
+     10,
+     11
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_66_t_lagna": {
+   "domain": "method",
+   "maps_to": "engine/av_reduced.py:ashtakavarga_bphs",
+   "status": "built",
+   "data": {
+    "Sun": [
+     3,
+     4,
+     6,
+     10,
+     11,
+     12
+    ],
+    "Moon": [
+     3,
+     6,
+     10,
+     11,
+     12
+    ],
+    "Mars": [
+     1,
+     3,
+     6,
+     10,
+     11
+    ],
+    "Mercury": [
+     1,
+     2,
+     4,
+     6,
+     8,
+     10,
+     11
+    ],
+    "Jupiter": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11
+    ],
+    "Venus": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     8,
+     9
+    ],
+    "Saturn": [
+     1,
+     3,
+     4,
+     6,
+     10,
+     11
+    ],
+    "Lagna": [
+     3,
+     6,
+     10,
+     11
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_67_1": {
+   "domain": "method",
+   "maps_to": "engine/classical.py:trikona_shodhana",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_67_2": {
+   "domain": "method",
+   "maps_to": "engine/classical.py:trikona_shodhana",
+   "status": "built",
+   "note": "the English verse is loosely worded; the worked example subtracts the least figure",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_68_1": {
+   "domain": "method",
+   "maps_to": "engine/classical.py:ekadhipatya_shodhana",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_68_2": {
+   "domain": "method",
+   "maps_to": "engine/classical.py:ekadhipatya_shodhana",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_68_3": {
+   "domain": "method",
+   "maps_to": "engine/classical.py:ekadhipatya_shodhana",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_68_4": {
+   "domain": "method",
+   "maps_to": "engine/av_reduced.py:ekadhipatya_bphs",
+   "status": "built",
+   "note": "Phaladeepika 24.17, Jataka Parijata 10.42 and Hora Ratnam 8 set the empty sign equal to the smaller; the engine keeps that as its main way",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_68_5": {
+   "domain": "method",
+   "maps_to": "engine/classical.py:ekadhipatya_shodhana",
+   "status": "built",
+   "note": "rule 4 says only \"reduce the empty one\"; rule 6 and the worked example give zero",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_69_1": {
+   "domain": "method",
+   "maps_to": "engine/classical.py:av_pinda",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_69_2": {
+   "domain": "method",
+   "maps_to": "engine/classical.py:av_pinda",
+   "status": "built",
+   "data": [
+    7,
+    10,
+    8,
+    4,
+    10,
+    5,
+    7,
+    8,
+    9,
+    5,
+    11,
+    12
+   ],
+   "note": "the scan prints 6 for Virgo and Capricorn in the verse but uses 5 for Capricorn in the table and the example; read as 5",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_69_3": {
+   "domain": "method",
+   "maps_to": "engine/classical.py:av_pinda",
+   "status": "built",
+   "data": {
+    "Jupiter": 10,
+    "Mars": 8,
+    "Venus": 7,
+    "Sun": 5,
+    "Moon": 5,
+    "Mercury": 5,
+    "Saturn": 5
+   },
+   "note": "the scan prints 6 in the verse for the Sun, Moon, Mercury and Saturn but 5 in the table and the example; read as 5",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_70_k_sun": {
+   "domain": "method",
+   "maps_to": "engine/notes_layer.py:karaka_bindus",
+   "status": "partial",
+   "needs": "a full matter list per planet",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_70_k_moon": {
+   "domain": "method",
+   "maps_to": "engine/notes_layer.py:karaka_bindus",
+   "status": "partial",
+   "needs": "a full matter list per planet",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_70_k_mars": {
+   "domain": "method",
+   "maps_to": "engine/notes_layer.py:karaka_bindus",
+   "status": "partial",
+   "needs": "a full matter list per planet",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_70_k_mercury": {
+   "domain": "method",
+   "maps_to": "engine/notes_layer.py:karaka_bindus",
+   "status": "partial",
+   "needs": "a full matter list per planet",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_70_k_jupiter": {
+   "domain": "method",
+   "maps_to": "engine/notes_layer.py:karaka_bindus",
+   "status": "partial",
+   "needs": "a full matter list per planet",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_70_k_venus": {
+   "domain": "method",
+   "maps_to": "engine/notes_layer.py:karaka_bindus",
+   "status": "partial",
+   "needs": "a full matter list per planet",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_70_k_saturn": {
+   "domain": "method",
+   "maps_to": "engine/notes_layer.py:karaka_bindus",
+   "status": "partial",
+   "needs": "a full matter list per planet",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_70_k_saturn2": {
+   "domain": "method",
+   "maps_to": "engine/notes_layer.py:karaka_bindus",
+   "status": "not_built",
+   "needs": "held back",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_70_k_venus2": {
+   "domain": "method",
+   "maps_to": "engine/notes_layer.py:karaka_bindus",
+   "status": "not_built",
+   "needs": "held back",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_70_1": {
+   "domain": "method",
+   "maps_to": "engine/av_reduced.py:av_reduced",
+   "status": "not_built",
+   "needs": "product of points and yoga pinda, remainders by 27 and 12, then Saturn transit",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_70_2": {
+   "domain": "method",
+   "maps_to": "engine/av_reduced.py:av_reduced",
+   "status": "not_built",
+   "needs": "product of points and yoga pinda, remainders by 27 and 12, then Saturn transit",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_70_3": {
+   "domain": "method",
+   "maps_to": "engine/av_reduced.py:av_reduced",
+   "status": "not_built",
+   "needs": "product of points and yoga pinda, remainders by 27 and 12, then Saturn transit",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_70_4": {
+   "domain": "method",
+   "maps_to": "engine/av_reduced.py:av_reduced",
+   "status": "not_built",
+   "needs": "product of points and yoga pinda, remainders by 27 and 12, then Saturn transit and the father conditions",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_70_5": {
+   "domain": "method",
+   "maps_to": "engine/matching.py:match",
+   "status": "not_built",
+   "needs": "needs the father's chart beside the native's",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_70_6": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha_lord_of": 4
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "traits": [
+    {
+     "key": "father_wellbeing",
+     "tone": "+"
+    }
+   ]
+  },
+  "bphs_66_72_70_7": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "partial",
+   "needs": "house lord counted from the Moon (lagna and 11th halves are plain lord_in)",
+   "data": {
+    "lord_in": [
+     [
+      4,
+      1
+     ],
+     [
+      4,
+      11
+     ]
+    ],
+    "lord_from_moon": [
+     [
+      4,
+      10
+     ],
+     [
+      4,
+      11
+     ]
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true,
+   "traits": [
+    {
+     "key": "close_to_parents",
+     "tone": "+"
+    }
+   ]
+  },
+  "bphs_66_72_70_8": {
+   "domain": "method",
+   "maps_to": "engine/matching.py:match",
+   "status": "not_built",
+   "needs": "needs the father's chart beside the native's",
+   "weight": 1.0,
+   "advisable": true,
+   "traits": [
+    {
+     "key": "inheritance",
+     "tone": "+"
+    }
+   ]
+  },
+  "bphs_66_72_70_9": {
+   "domain": "method",
+   "maps_to": "engine/matching.py:match",
+   "status": "not_built",
+   "needs": "needs the father's chart beside the native's",
+   "weight": 1.0,
+   "advisable": true,
+   "traits": [
+    {
+     "key": "virtuous",
+     "tone": "+"
+    }
+   ]
+  },
+  "bphs_66_72_70_10": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      10,
+      1
+     ]
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "traits": [
+    {
+     "key": "influential",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ]
+  },
+  "bphs_66_72_70_11": {
+   "domain": "transit",
+   "cond": {
+    "transit": "Sun",
+    "own_bindus_min": 5
+   },
+   "note": "more than half of eight taken as 5 or more",
+   "weight": 1.0,
+   "advisable": true,
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ]
+  },
+  "bphs_66_72_70_12": {
+   "domain": "method",
+   "maps_to": "engine/muhurta.py:find_muhurta",
+   "status": "not_built",
+   "needs": "points of the Sun's Ashtakavarga in the sign Jupiter transits",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_70_13": {
+   "domain": "transit",
+   "cond": {
+    "transit": "Moon",
+    "own_bindus_min": 0,
+    "own_bindus_max": 3
+   },
+   "weight": 1.0,
+   "advisable": true,
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ]
+  },
+  "bphs_66_72_70_14": {
+   "domain": "method",
+   "maps_to": "engine/notes_layer.py:karaka_bindus",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_70_15": {
+   "domain": "method",
+   "maps_to": "engine/av_reduced.py:av_reduced",
+   "status": "not_built",
+   "needs": "product of points and yoga pinda, remainders by 27 and 12, then Saturn transit",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_70_16": {
+   "domain": "method",
+   "maps_to": "engine/notes_layer.py:karaka_bindus",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_70_17": {
+   "domain": "method",
+   "maps_to": "engine/av_reduced.py:av_reduced",
+   "status": "partial",
+   "needs": "points after trine reduction of the transited sign as a transit condition",
+   "weight": 1.0,
+   "advisable": true,
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    },
+    {
+     "key": "close_to_siblings",
+     "tone": "+"
+    },
+    {
+     "key": "happy_marriage",
+     "tone": "+"
+    }
+   ]
+  },
+  "bphs_66_72_70_18": {
+   "domain": "method",
+   "maps_to": "engine/av_reduced.py:av_reduced",
+   "status": "partial",
+   "needs": "points after trine reduction of the transited sign as a transit condition",
+   "weight": 1.0,
+   "advisable": false,
+   "traits": [
+    {
+     "key": "siblings_struggle",
+     "tone": "-"
+    }
+   ]
+  },
+  "bphs_66_72_70_18b": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:ashtakavarga",
+   "status": "not_built",
+   "needs": "held back",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_70_19": {
+   "domain": "method",
+   "maps_to": "engine/av_reduced.py:av_reduced",
+   "status": "not_built",
+   "needs": "product of points and yoga pinda, remainders by 27 and 12, then Saturn transit",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_70_20": {
+   "domain": "transit",
+   "cond": {
+    "transit": "Mercury",
+    "own_bindus_min": 5
+   },
+   "weight": 1.0,
+   "advisable": true,
+   "traits": [
+    {
+     "key": "many_friends",
+     "tone": "+"
+    },
+    {
+     "key": "happy_family",
+     "tone": "+"
+    }
+   ]
+  },
+  "bphs_66_72_70_21": {
+   "domain": "method",
+   "maps_to": "engine/av_reduced.py:av_reduced",
+   "status": "not_built",
+   "needs": "product of points and yoga pinda, remainders by 27 and 12, then Saturn transit",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_70_22": {
+   "domain": "method",
+   "maps_to": "engine/notes_layer.py:karaka_bindus",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_70_23": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:ashtakavarga",
+   "status": "partial",
+   "needs": "points in the 5th from Jupiter in Jupiter's Ashtakavarga as a condition",
+   "weight": 1.0,
+   "advisable": false,
+   "traits": [
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    }
+   ]
+  },
+  "bphs_66_72_70_24": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:ashtakavarga",
+   "status": "not_built",
+   "needs": "points in the 5th from Jupiter in Jupiter's Ashtakavarga",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_70_25": {
+   "domain": "method",
+   "maps_to": "engine/av_reduced.py:av_reduced",
+   "status": "not_built",
+   "needs": "product of points and yoga pinda, remainders by 27 and 12, then Saturn transit",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_70_26": {
+   "domain": "transit",
+   "cond": {
+    "transit": "Venus",
+    "own_bindus_min": 5
+   },
+   "weight": 1.0,
+   "advisable": true,
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "owns_property",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "married",
+     "tone": "+"
+    }
+   ]
+  },
+  "bphs_66_72_70_27": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:ashtakavarga",
+   "status": "not_built",
+   "needs": "direction of a sign as a report value",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_70_28": {
+   "domain": "method",
+   "maps_to": "engine/av_reduced.py:av_reduced",
+   "status": "not_built",
+   "needs": "product of points and yoga pinda, remainders by 27 and 12, then Saturn transit",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_70_29": {
+   "domain": "method",
+   "maps_to": "engine/av_reduced.py:av_reduced",
+   "status": "not_built",
+   "needs": "counting between the lagna and Saturn",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_70_30": {
+   "domain": "method",
+   "maps_to": "engine/av_reduced.py:av_reduced",
+   "status": "not_built",
+   "needs": "product of points and yoga pinda, remainders by 27 and 12, then Saturn transit",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_70_31": {
+   "domain": "transit",
+   "cond": {
+    "transit": "Saturn",
+    "own_bindus_min": 5
+   },
+   "weight": 1.0,
+   "advisable": true,
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ]
+  },
+  "bphs_66_72_70_32": {
+   "domain": "transit",
+   "cond": {
+    "transit": "Saturn",
+    "own_bindus_min": 0,
+    "own_bindus_max": 3
+   },
+   "weight": 1.0,
+   "advisable": true,
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ]
+  },
+  "bphs_66_72_71_1": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:ashtakavarga",
+   "status": "not_built",
+   "note": "the scan garbles the figures for 1, 4, 6 and 7 points; read as the usual 1.5 and 7.5 days, 4 and 6 years",
+   "needs": "held back",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_71_2": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:ashtakavarga",
+   "status": "not_built",
+   "needs": "held back",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_72_1": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:ashtakavarga",
+   "status": "built",
+   "note": "Santhanam's worked example also adds the lagna's own table (386 points in all, not 337); the engine adds the seven planets",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_72_2": {
+   "domain": "method",
+   "maps_to": "engine/nakshatra_lore.py:sav_house_bands",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_72_3": {
+   "domain": "method",
+   "maps_to": "engine/muhurta.py:find_muhurta",
+   "status": "partial",
+   "needs": "total points of the sign the Moon transits",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_72_4": {
+   "domain": "method",
+   "maps_to": "engine/nakshatra_lore.py:sav_house_bands",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_72_5": {
+   "domain": "method",
+   "maps_to": "engine/nakshatra_lore.py:sav_house_bands",
+   "status": "built",
+   "note": "for the 6th, 8th and 12th the translator adds that few points help and many hurt (his note, not the verse)",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_66_72_72_6": {
+   "domain": "method",
+   "maps_to": "engine/nakshatra_lore.py:sav_house_bands",
+   "status": "built",
+   "note": "Jataka Parijata 10.56 asks only lagna above 12th (engine/wealth.py surp.sav_10_11_12); this verse asks the lagna to be the highest",
+   "weight": 1.0,
+   "advisable": true,
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_comforts",
+     "tone": "+"
+    }
+   ]
+  },
+  "bphs_66_72_72_7": {
+   "domain": "method",
+   "maps_to": "engine/nakshatra_lore.py:life_thirds",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true,
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ]
+  },
+  "bphs_66_72_72_8": {
+   "domain": "method",
+   "maps_to": "engine/nakshatra_lore.py:life_thirds",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": false,
+   "traits": [
+    {
+     "key": "hard_life",
+     "tone": "-"
+    }
+   ]
+  },
+  "bphs_66_72_72_m7": {
+   "domain": "remedy",
+   "target": {
+    "condition": "Sun transits a sign with this many total points",
+    "sav_points": [
+     0,
+     7
+    ]
+   },
+   "steps": [
+    {
+     "text": "gold and two hill-shaped heaps of sesame",
+     "kind": "daan",
+     "cost": "costly"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_72_m8": {
+   "domain": "remedy",
+   "target": {
+    "condition": "Sun transits a sign with this many total points",
+    "sav_points": [
+     8,
+     8
+    ]
+   },
+   "steps": [
+    {
+     "text": "tuladana of camphor",
+     "kind": "daan",
+     "cost": "costly"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_72_m9": {
+   "domain": "remedy",
+   "target": {
+    "condition": "Sun transits a sign with this many total points",
+    "sav_points": [
+     9,
+     9
+    ]
+   },
+   "steps": [
+    {
+     "text": "a chariot with seven horses",
+     "kind": "daan",
+     "cost": "costly"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_72_m10": {
+   "domain": "remedy",
+   "target": {
+    "condition": "Sun transits a sign with this many total points",
+    "sav_points": [
+     10,
+     10
+    ]
+   },
+   "steps": [
+    {
+     "text": "armour with a vajra",
+     "kind": "daan",
+     "cost": "costly"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_72_m11": {
+   "domain": "remedy",
+   "target": {
+    "condition": "Sun transits a sign with this many total points",
+    "sav_points": [
+     11,
+     11
+    ]
+   },
+   "steps": [
+    {
+     "text": "a gold image of the Moon",
+     "kind": "daan",
+     "cost": "costly"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_72_m12": {
+   "domain": "remedy",
+   "target": {
+    "condition": "Sun transits a sign with this many total points",
+    "sav_points": [
+     12,
+     12
+    ]
+   },
+   "steps": [
+    {
+     "text": "land with standing crops",
+     "kind": "daan",
+     "cost": "costly"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_72_m13": {
+   "domain": "remedy",
+   "target": {
+    "condition": "Sun transits a sign with this many total points",
+    "sav_points": [
+     13,
+     13
+    ]
+   },
+   "steps": [
+    {
+     "text": "a Shaligram stone",
+     "kind": "daan",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_72_m14": {
+   "domain": "remedy",
+   "target": {
+    "condition": "Sun transits a sign with this many total points",
+    "sav_points": [
+     14,
+     14
+    ]
+   },
+   "steps": [
+    {
+     "text": "a gold Varaha image",
+     "kind": "daan",
+     "cost": "costly"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_72_m15": {
+   "domain": "remedy",
+   "target": {
+    "condition": "Sun transits a sign with this many total points",
+    "sav_points": [
+     15,
+     15
+    ]
+   },
+   "steps": [
+    {
+     "text": "an elephant",
+     "kind": "daan",
+     "cost": "costly"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_72_m16": {
+   "domain": "remedy",
+   "target": {
+    "condition": "Sun transits a sign with this many total points",
+    "sav_points": [
+     16,
+     16
+    ]
+   },
+   "steps": [
+    {
+     "text": "a gold Kalpavriksha",
+     "kind": "daan",
+     "cost": "costly"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_72_m17": {
+   "domain": "remedy",
+   "target": {
+    "condition": "Sun transits a sign with this many total points",
+    "sav_points": [
+     17,
+     17
+    ]
+   },
+   "steps": [
+    {
+     "text": "a cow and jaggery",
+     "kind": "daan",
+     "cost": "costly"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_72_m18": {
+   "domain": "remedy",
+   "target": {
+    "condition": "Sun transits a sign with this many total points",
+    "sav_points": [
+     18,
+     18
+    ]
+   },
+   "steps": [
+    {
+     "text": "a cow, jewels, land and gold",
+     "kind": "daan",
+     "cost": "costly"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_72_m19": {
+   "domain": "remedy",
+   "target": {
+    "condition": "Sun transits a sign with this many total points",
+    "sav_points": [
+     19,
+     19
+    ]
+   },
+   "steps": [
+    {
+     "text": "worship of the family deity",
+     "kind": "prayer",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_72_m20": {
+   "domain": "remedy",
+   "target": {
+    "condition": "Sun transits a sign with this many total points",
+    "sav_points": [
+     20,
+     20
+    ]
+   },
+   "steps": [
+    {
+     "text": "worship of Goddess Saraswati",
+     "kind": "prayer",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "the verse says loss of intelligence / wisdom; softened on purpose, the free prayer is the point"
+  },
+  "bphs_66_72_72_m21": {
+   "domain": "remedy",
+   "target": {
+    "condition": "Sun transits a sign with this many total points",
+    "sav_points": [
+     21,
+     21
+    ]
+   },
+   "steps": [
+    {
+     "text": "a hill-shaped heap of grain",
+     "kind": "daan",
+     "cost": "costly"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_72_m22": {
+   "domain": "remedy",
+   "target": {
+    "condition": "Sun transits a sign with this many total points",
+    "sav_points": [
+     22,
+     22
+    ]
+   },
+   "steps": [
+    {
+     "text": "gold",
+     "kind": "daan",
+     "cost": "costly"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_72_m23": {
+   "domain": "remedy",
+   "target": {
+    "condition": "Sun transits a sign with this many total points",
+    "sav_points": [
+     23,
+     23
+    ]
+   },
+   "steps": [
+    {
+     "text": "a gold image of the Sun",
+     "kind": "daan",
+     "cost": "costly"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_72_m24": {
+   "domain": "remedy",
+   "target": {
+    "condition": "Sun transits a sign with this many total points",
+    "sav_points": [
+     24,
+     24
+    ]
+   },
+   "steps": [
+    {
+     "text": "ten cows",
+     "kind": "daan",
+     "cost": "costly"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_72_m25": {
+   "domain": "remedy",
+   "target": {
+    "condition": "Sun transits a sign with this many total points",
+    "sav_points": [
+     25,
+     25
+    ]
+   },
+   "steps": [
+    {
+     "text": "worship of Goddess Saraswati",
+     "kind": "prayer",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "the verse says loss of intelligence / wisdom; softened on purpose, the free prayer is the point"
+  },
+  "bphs_66_72_72_m26": {
+   "domain": "remedy",
+   "target": {
+    "condition": "Sun transits a sign with this many total points",
+    "sav_points": [
+     26,
+     26
+    ]
+   },
+   "steps": [
+    {
+     "text": "gold",
+     "kind": "daan",
+     "cost": "costly"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_72_m27": {
+   "domain": "remedy",
+   "target": {
+    "condition": "Sun transits a sign with this many total points",
+    "sav_points": [
+     27,
+     27
+    ]
+   },
+   "steps": [
+    {
+     "text": "Sri Sukta japa",
+     "kind": "mantra",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_72_m28": {
+   "domain": "remedy",
+   "target": {
+    "condition": "Sun transits a sign with this many total points",
+    "sav_points": [
+     28,
+     28
+    ]
+   },
+   "steps": [
+    {
+     "text": "a havan for the Sun",
+     "kind": "homa",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_72_m29": {
+   "domain": "remedy",
+   "target": {
+    "condition": "Sun transits a sign with this many total points",
+    "sav_points": [
+     29,
+     29
+    ]
+   },
+   "steps": [
+    {
+     "text": "ghee, clothes and gold",
+     "kind": "daan",
+     "cost": "costly"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_66_72_72_m30": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:ashtakavarga",
+   "status": "partial",
+   "data": {
+    "sav_points": 30
+   },
+   "needs": "total points of the sign the Sun transits as a condition",
+   "weight": 1.0,
+   "advisable": true,
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ]
+  },
+  "bphs_66_72_72_9": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:ashtakavarga",
+   "status": "partial",
+   "needs": "total points of the transited sign as a condition",
+   "weight": 1.0,
+   "advisable": true,
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ]
+  },
+  "bphs_66_72_72_10": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:ashtakavarga",
+   "status": "partial",
+   "needs": "total points of the transited sign as a condition",
+   "weight": 1.0,
+   "advisable": true,
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "owns_property",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ]
+  },
+  "bphs_66_72_72_11": {
+   "domain": "method",
+   "maps_to": "engine/muhurta.py:find_muhurta",
+   "status": "not_built",
+   "needs": "total points of the Moon sign as the first test",
+   "weight": 1.0,
+   "advisable": true
+  }
+ }
+}

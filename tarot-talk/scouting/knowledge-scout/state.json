@@ -142,6 +142,23 @@
    "coverage_after": "85%",
    "build": null,
    "note": "teacher slot 1 handle search failed; checker set 17 rules advise false, recoded neutral vastu lines as reference"
+  },
+  {
+   "date": "2026-12-23",
+   "by": "daily",
+   "teacher": "officiallovegautam",
+   "vidiq_credits": 30,
+   "reels_watched": 3,
+   "claims": 10,
+   "adopted": 4,
+   "known": 2,
+   "rejected": 4,
+   "remedies_to_remedy_scout": 0,
+   "topic": "corpus: BPHS 45.40-155 results of the twelve states (bphs_45b, 164 rules, 80 advise true) and ch.66-72 Ashtakavarga (bphs_66_72, 101 rules, 59 advise true); read and coded in one pass + independent checker, coded 265/265",
+   "build": "nakshatra_lore.shayanadi_verse, shayanadi_state, sav_house_bands, life_thirds; av_reduced.ashtakavarga_bphs (with the lagna's own table) and ekadhipatya_bphs; two fallbacks in rules/variants.py; bk_avastha.attach fills shayanadi_bphs",
+   "coverage_before": "85%",
+   "coverage_after": "85%",
+   "note": "skipped the reel list call (9 reels were queued, 6 left); vidIQ balance 3371 before, 3341 after; coverage unchanged because these chapters were already (wrongly) counted read. bphs_45b is live: false until the random-chart base is rebuilt. Checker fixes applied: Mercury table 5th house (Sun, not Saturn), weak-Mars line split off, 4th from Mercury added, Moon-day rule coded as the avoid half, courtesan and death halves held back, invented good_spouse and happy_marriage traits dropped, 'always / never leaves' promises softened, 27-point month held back. Engine's Moon and Venus Ashtakavarga tables follow Brihat Jataka 9, not BPHS 66 (now a named fallback)"
   }
  ]
 }

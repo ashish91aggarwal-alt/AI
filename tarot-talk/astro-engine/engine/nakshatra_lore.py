@@ -414,6 +414,68 @@ def house_wellbeing(chart, house):
             "not_tested": "defeat in planetary war", "tier": "A", "source": "BPHS 11.14-16 (Santhanam)"}
 
 
+_BPHS45 = None
+SHAYANADI_STATES = ["Shayana", "Upaveshana", "Netrapani", "Prakasha", "Gamana", "Agamana", "Sabha", "Agama",
+                    "Bhojana", "Nrityalipsa", "Kautuka", "Nidra"]
+
+
+def shayanadi_state(planet_no, nakshatra_no, navamsa_no, janma_no, ghati_no, lagna_no):
+    """BPHS 45.30-37: star x planet x navamsa number + birth star + running ghati + lagna, by 12 (0 = the 12th).
+    Same formula as points_more.special, kept pure so the book's example can be tested."""
+    r = (nakshatra_no * planet_no * navamsa_no + janma_no + ghati_no + lagna_no) % 12
+    return SHAYANADI_STATES[(r or 12) - 1]
+
+
+def shayanadi_verse(planet, state, include_held_back=False):
+    """BPHS 45.40-146: what a planet gives in one of its twelve states. Reads rules/corpus/bphs_45b.json.
+    Lines with a condition (house, sign, Moon phase, company) carry it in `when`; the reader checks it.
+    The state changes with the ghati of birth (24 minutes), so it needs a well-known birth time."""
+    global _BPHS45
+    import json
+    if state not in SHAYANADI_STATES:
+        raise ValueError("unknown state " + str(state))
+    if planet not in ("Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"):
+        raise ValueError("unknown planet " + str(planet))
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    if _BPHS45 is None:
+        _BPHS45 = json.load(open(os.path.join(root, "rules", "corpus", "bphs_45b.json"), encoding="utf-8"))["rules"]
+    sys.path.insert(0, os.path.join(root, "rules"))
+    from corpus_loader import gate_hits
+    lines = []
+    for r in _BPHS45:
+        if r["planet"] == planet and r.get("state") == state:
+            ok = r["advise"] and not gate_hits(r)
+            if ok or include_held_back:
+                lines.append({"text": r["content"], "ref": r["ref"], "when": r.get("when"), "held_back": not ok})
+    return {"rule": "planet in a shayanadi state (BPHS 45)", "planet": planet, "state": state, "lines": lines,
+            "tier": "A", "source": "BPHS 45.40-146 (Santhanam)", "conf": "uncertain: depends on the ghati of birth"}
+
+
+def sav_house_bands(sav, asc_sign):
+    """BPHS 72.3-8: a house or sign with more than 30 points is raised, 25-30 middling, under 25 weakened; and the
+    wealth sign: 11th above 10th, 12th below 11th, lagna the highest of all. sav: 12 totals from Aries."""
+    pts = {h: sav[(asc_sign + h - 1) % 12] for h in range(1, 13)}
+    band = lambda n: "raised" if n > 30 else "middling" if n >= 25 else "weakened"
+    wealth = pts[11] > pts[10] and pts[12] < pts[11] and pts[1] == max(pts.values())
+    return {"rule": "house strength by total Ashtakavarga points", "points": pts,
+            "bands": {h: band(n) for h, n in pts.items()}, "wealth_and_comfort": wealth,
+            "tier": "A", "source": "BPHS 72.3-8 (Santhanam)"}
+
+
+def life_thirds(house_of):
+    """BPHS 72.9-10: houses 1-4 childhood, 5-8 youth and adulthood, 9-12 old age; the part with more benefics is
+    happier, equal numbers mixed. house_of: planet -> house. A lean only, never a promise; the hard half of the
+    verse is returned as 'needs more effort'. Moon counted as a benefic and Mercury as a benefic (no phase or company test)."""
+    ben = {"Moon", "Mercury", "Jupiter", "Venus"}
+    out = {}
+    for name, lo in (("childhood", 1), ("youth and adulthood", 5), ("old age", 9)):
+        here = [p for p, h in house_of.items() if lo <= h <= lo + 3]
+        b, m = [p for p in here if p in ben], [p for p in here if p not in ben]
+        out[name] = {"houses": [lo, lo + 3], "benefics": b, "malefics": m,
+                     "lean": "easier" if len(b) > len(m) else "needs more effort" if len(m) > len(b) else "mixed"}
+    return {"rule": "three parts of life", "parts": out, "tier": "A", "source": "BPHS 72.9-10 (Santhanam)"}
+
+
 def lore_for_chart(chart):
     moon = next(p for p in chart["planets"] if p["name"] == "Moon")
     j = moon["nakshatra_no"]

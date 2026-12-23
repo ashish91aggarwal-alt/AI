@@ -44,6 +44,13 @@ check("unknown -> None", CE.evaluate(e, c) is None)
 BK.attach(c, b, v)
 sun = next(iter(c.avastha["shayanadi_bk"]["Sun"]))
 check("attached state", CE.evaluate({"domain": "natal", "cond": [{"avastha": ["shayanadi_bk", "Sun", sun]}]}, c) is True)
+import points_more
+ps = points_more.special(b)["shayanadi"]["states"]
+check("engine BPHS state attached", all(points_more.SHAYANADI.index(ps[p]) == BK.STATES.index(next(iter(c.avastha["shayanadi_bphs"][p])))
+      and points_more.SHAYANADI[i].replace("-l", "l").startswith(st) for p in BK.NINE for i, st in enumerate(BK.STATES)), ps)
+check("BPHS 45 state rules not live", not any(i.startswith("bphs_45b") for i in CE.coded()))
+n45 = [i for i, e in CE.coded(include_held=True).items() if i.startswith("bphs_45b") and e["domain"] == "natal" and CE.evaluate(e, c) is None]
+check("BPHS 45 state rules all readable once attached", n45 == [], n45[:5])
 check("other state false", CE.evaluate({"domain": "natal", "cond": [{"avastha": ["shayanadi_bk", "Sun",
       next(s for s in BK.STATES if s != sun)]}]}, c) is False)
 
