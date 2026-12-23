@@ -1,0 +1,43 @@
+@level 1 | By hand | You practise the numbers of a panchang. | change positions into numbers; calculate the five parts; find end times; read a calendar
+@ch 1 | The numbers of the sky | Every panchang begins with two positions. These sheets make the four sums easy.
+%sheets
+%sheet easy | 2 | 10 | From sign and degrees to one number
+%drill degsum n=12 seed=1
+%sheet easy | 2 | 10 | From one number back to the sign
+%drill degback n=12 seed=2
+%sheet easy | 2, 6 | 15 | Names of the tithis
+%drill tithis n=14 seed=3
+%sheet easy | 2, 11 | 15 | Names of the karanas
+%drill karanas n=14 seed=4
+%sheet easy | 9 | 15 | Fourteen stars
+%drill stars n=14 seed=5
+%sheet medium | 2, 10 | 15 | Find the yoga
+%drill yoganames n=12 seed=6
+%sheet medium | 2 | 25 | Four parts from two positions
+%drill five n=8 seed=7
+%sheet medium | 2 | 25 | Four parts once more
+%drill five n=8 seed=8
+%sheet medium | 3 | 20 | When does it end?
+%drill endtime n=10 seed=9
+%sheet medium | 2, 3 | 15 | Find the mistake in the sum
+Each student made one mistake. Write what the student should do.
+| Number{10/62} | What the student did{45} | What is correct? |
+| 1 | The Sun is at 300 and the Moon is at 40. The student wrote a distance of 260. |  |
+| 2 | The distance is 100. The student wrote 100 ÷ 12 = 8.33, so the eighth tithi runs. |  |
+| 3 | The student used 13 degrees for the length of a nakshatra. |  |
+| 4 | The student subtracted the Sun from the Moon for the yoga. |  |
+| 5 | The student used the speed of the Moon alone for the end of the tithi. |  |
+| 6 | The birth was at 04:30 on Tuesday, before sunrise, and the student wrote Tuesday. |  |
+| 7 | The student read a position of 5 degrees 30 minutes as 5.30. |  |
+| 8 | The student called tithi number 24 the bright ninth. |  |
+@@ | Number | Correct step |
+@@ | 1 | 40 + 360 - 300 = 100, because the Moon is ahead of the Sun by a part of the circle. |
+@@ | 2 | Eight tithis are finished, so the ninth tithi runs. |
+@@ | 3 | One nakshatra is 13 degrees 20 minutes, which is 13.333 degrees. |
+@@ | 4 | The yoga needs the sum of both positions. |
+@@ | 5 | The tithi needs the speed of the Moon minus the speed of the Sun. |
+@@ | 6 | The day begins at sunrise, so the weekday of the birth is Monday. |
+@@ | 7 | 30 minutes are half a degree, so the number is 5.50. |
+@@ | 8 | 24 - 15 = 9, and numbers above 15 belong to the dark half. It is the dark ninth. |
+====
+%answers

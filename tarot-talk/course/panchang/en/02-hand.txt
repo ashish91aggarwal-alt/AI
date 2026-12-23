@@ -1,0 +1,68 @@
+@ch 2 | The panchang by hand | Two numbers are enough to find four of the five parts. You need the position of the Sun and the position of the Moon.
+@can write a planet's position as one number; calculate the tithi, karana, nakshatra and yoga; check an app page
+>> A tithi sounds difficult until you draw it. The Sun and the Moon walk on the same circle. The Moon is faster, and the panchang only measures the distance between them.
+## Step 1: write each position as one number
+The circle has 360 degrees, and every sign has 30 degrees. Count the finished signs, multiply by 30, and add the degrees inside the present sign.
+The Sun stands at 5.92 degrees in Aquarius on 19 February 2027 at sunrise in Delhi. Ten signs are finished before Aquarius. 10 × 30 = 300, and 300 + 5.92 = 305.92.
+The Moon stands at 9.43 degrees in Cancer. Three signs are finished before Cancer. 3 × 30 = 90, and 90 + 9.43 = 99.43.
+%data deg_a
+!tip An app shows 5 degrees 55 minutes. Divide the minutes by 60 to get a decimal: 55 ÷ 60 = 0.92.
+===
+## Step 2: the tithi
+%angle day=a || **The blue area is the distance from the Sun to the Moon.** // Subtract the Sun from the Moon: 99.43 - 305.92 is less than zero. // Add one full circle: 99.43 + 360 - 305.92 = **153.51**.
+One tithi is 12 degrees, because 360 ÷ 30 = 12.
+%steps Divide by 12 :: 153.51 ÷ 12 = 12.79. || Take the finished tithis :: Twelve tithis are finished. || Add 1 :: The thirteenth tithi is running. || Name it :: Numbers 1 to 15 belong to the bright half, and numbers 16 to 30 belong to the dark half. Number 13 is the bright thirteenth, Trayodashi.
+!tip For a number above 15, subtract 15. Number 26 becomes the dark eleventh, because 26 - 15 = 11.
+## Step 3: the karana
+One karana is 6 degrees, because it is half of a tithi.
+%steps Divide by 6 :: 153.51 ÷ 6 = 25.59. || Add 1 to the finished ones :: The twenty-sixth karana is running. || Read the name :: The next table gives the name for every half tithi. The full moon is [[Purnima|the fifteenth tithi of the bright half, the full moon]], and the new moon is [[Amavasya|the fifteenth tithi of the dark half, the new moon]]. The karana in bold letters is [[Vishti|a karana that people avoid for a new start]].
+===
+%data karanahalves
+The first half of the bright thirteenth is Kaulava, and the second half is Taitila. Number 26 is an even number, so it is the second half. The karana is Taitila.
+## Step 4: the nakshatra
+One nakshatra is 13 degrees 20 minutes, which is 13.333 degrees.
+%steps Divide the Moon by 13.333 :: 99.43 ÷ 13.333 = 7.46. || Add 1 to the finished ones :: The eighth nakshatra is running. || Read the name :: Number 8 is Pushya.
+===
+## Step 5: the yoga
+%steps Add the Sun and the Moon :: 305.92 + 99.43 = 405.35. || Take away a full circle if needed :: 405.35 - 360 = 45.35. || Divide by 13.333 :: 45.35 ÷ 13.333 = 3.40. || Add 1 and read the name :: The fourth yoga is running, and number 4 is Saubhagya.
+%data yogas
+The nine yogas in bold letters are treated as difficult for a new start.
+!rule Kalaprakasika 33 :: The nine difficult yogas are Vishkumbha, Atiganda, Shula, Ganda, Vyaghata, Vajra, Vyatipata, Parigha and Vaidhriti.
+!remember Subtract for the tithi and add for the yoga. The nakshatra needs only the Moon.
+===
+## Do it yourself: 24 November 2027 in Mumbai
+%data deg_b
+%blank
+Cover the next lines and calculate the four parts.
+%steps Tithi :: 166.42 + 360 - 217.27 = 309.15. Then 309.15 ÷ 12 = 25.76, so number 26 is running. It is the dark eleventh, Ekadashi. || Karana :: 309.15 ÷ 6 = 51.53, so number 52 is running. It is the second half of the dark eleventh, Balava. || Nakshatra :: 166.42 ÷ 13.333 = 12.48, so number 13 is running. It is Hasta. || Yoga :: 217.27 + 166.42 = 383.69, and 383.69 - 360 = 23.69. Then 23.69 ÷ 13.333 = 1.78, so number 2 is running. It is Priti.
+%data day_b
+===
+## What does a result near the border mean?
+%list border | Conditions while you calculate
+!if The division gives a number just above a whole number :: The part has only just begun, so it will run for many hours. ^ Modern practice =+1
+!if The division gives a number just below a whole number :: The part ends soon, so calculate its end time before you choose an hour. ^ Modern practice =-1
+!if The app and your result differ by one tithi :: One of the two positions belongs to another time, city or ayanamsa, so check these three settings first. ^ Modern practice =-2
+!if The app and your result agree in all four parts :: The settings are correct, and you can trust the rest of the page. ^ Modern practice =+3
+!if The Moon has gone less than 12 degrees from the Sun :: The first tithi of the bright half is running, and the Moon is still too thin to help a new start. ^ Kalaprakasika 33 =-2
+!if The distance lies between 168 and 180 degrees :: Purnima is running, and the Moon is at its brightest. ^ Common tradition =+2
+!combo The distance is above 348 degrees and the Sun and the Moon share one nakshatra :: The new moon is very near, so rest and prayer fit better than a launch. ^ Atharvana Jyotisha 6.6 =-4
+### Weighing the check
+Your four results agree with the app, but the tithi number was 12.98, just below a whole number.
+%reading list=border rows=2,4
+The settings are fine, and the tithi will change soon. The next chapter shows how to find that minute.
+!together Your four results agree with the app, and one number lies just below a whole number :: The settings are right, but this part ends soon, so its end time is calculated first. ^ Modern practice
+!together The tithi differs from the app, and the nakshatra agrees :: The Moon is right, so the position of the Sun and the subtraction are checked again. ^ Modern practice
+!together The nakshatra differs from the app, and the tithi agrees :: The ayanamsa is checked first, because it moves the star but not the distance between the Moon and the Sun. ^ Modern practice
+!together The support is at least double the pressure :: The calculation is steady, and you can go on to the end times. ^ Modern practice
+!together The pressure is at least double the support :: The settings are checked again before any line of the day is read. ^ Modern practice
+!together Support and pressure are close to each other :: The part is right but close to its border, so its end time is calculated. ^ Modern practice
+!mistake The finished number is taken as the running part. :: One is added, because the next part is already running.
+!mistake The Sun is subtracted although the Moon has the smaller number. :: In this case 360 is added to the Moon before the subtraction.
+!mistake The minutes of an app are written as a decimal. :: The minutes are divided by 60 first, so 55 minutes become 0.92 degrees.
+!point The tithi is divided by 12, the karana by 6, and the nakshatra and the yoga by 13.333.
+!point The tithi needs a subtraction, the yoga needs a sum, and the nakshatra needs only the Moon.
+!point The Lahiri ayanamsa and the right city come before every calculation.
+?? The Sun is at 40 degrees and the Moon is at 100 degrees. Which tithi is running? :: The distance is 60 degrees. 60 ÷ 12 = 5, so five tithis are finished and the sixth begins at this moment.
+?? The Moon is at 200 degrees. Which nakshatra is it? :: 200 ÷ 13.333 = 15.00, so fifteen are finished and the sixteenth, Vishakha, begins.
+?? The Sun is at 300 and the Moon is at 20. What is the distance? :: 20 + 360 - 300 = 80 degrees.
+?? Why does the yoga need no subtraction? :: The yoga is made from the sum of both positions, and only a full circle is taken away when the sum passes 360.

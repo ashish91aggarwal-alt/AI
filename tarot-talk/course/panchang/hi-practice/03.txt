@@ -1,0 +1,38 @@
+@ch 3 | Calendar | Aap khoyi hui tithis, repeat hui tithis aur months ke naam dhoondhte hain.
+%sheets
+%sheet easy | 3 | 15 | Khoyi hui aur repeat hui tithis
+%drill lostrep from=0 to=4
+%sheet easy | 3 | 15 | Chaar aur weeks
+%drill lostrep from=4 to=8
+%sheet easy | 4 | 15 | Ek din aur do month ke naam
+%drill months n=10 seed=1
+%sheet medium | 4 | 15 | Kya extra month hai?
+Lunar month ko ek Sankranti chahiye. Har month ka kind likhiye: normal month, extra month ya do Sankrantis wala month.
+| Number{10/60} | New moon | Beech mein Sankranti | Agla new moon | Month ka kind |
+| 1 | 17 May 2026 | koi nahi | 15 June 2026 |  |
+| 2 | 15 June 2026 | 15 June ko, uske baad koi nahi | 14 July 2026 |  |
+| 3 | 4 June 2027 | 15 June 2027 | 4 July 2027 |  |
+| 4 | example month, din 1 | din 1 aur din 29 | din 30 |  |
+| 5 | example month, din 1 | din 15 | din 30 |  |
+@@ | Number | Month ka kind |
+@@ | 1 | Yeh extra month hai, kyunki Surya kisi naye sign mein nahi jaata. Yeh extra Jyeshtha tha. |
+@@ | 2 | Yeh normal month hai, kyunki isme ek Sankranti hai. |
+@@ | 3 | Yeh normal month hai. |
+@@ | 4 | Isme do Sankrantis hain. Aisa month bahut rare hai, aur achhi ceremonies ke liye chhod diya jaata hai. |
+@@ | 5 | Yeh normal month hai. |
+%sheet medium | 3, 4 | 15 | Client ke question ka answer dijiye
+Har question ke liye ek ya do complete sentences likhiye.
+| Number{9/100} | Question | Aapka answer{55} |
+| 1 | "Mere calendar mein is week paanchvi tithi kyun nahi hai?" |  |
+| 2 | "Mera app do din Ekadashi dikhata hai. Kya app kharab hai?" |  |
+| 3 | "Pune wali aunt Shravana kehti hain. Varanasi wali aunt Bhadrapada kehti hain. Kaun sahi hai?" |  |
+| 4 | "Kya extra month bura month hai?" |  |
+| 5 | "Tithi 09:20 par badalti hai. Main 10:00 par sign karta hoon. Kaun si tithi gini jaati hai?" |  |
+@@ | Number | Achha answer |
+@@ | 1 | "Paanchvi tithi ek sunrise ke baad shuru hui aur agle sunrise se pehle khatam ho gayi. Calendar sirf sunrise ki tithi print karta hai." |
+@@ | 2 | "Chandra slow tha, isliye Ekadashi ne do sunrises ko touch kiya. Aapka app sahi hai." |
+@@ | 3 | "Dono sahi hain. Dark half ke do naam hain, kyunki west mein month new moon par khatam hota hai aur north mein full moon par." |
+@@ | 4 | "Nahi. Weddings aur ghar mein entry wait karti hain, aur prayer, padhai aur gifts chalte rehte hain." |
+@@ | 5 | "Nayi tithi gini jaati hai, kyunki jab aap sign karte hain tab wahi chal rahi hai." |
+====
+%answers

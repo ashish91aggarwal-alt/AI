@@ -1,0 +1,64 @@
+@level 1 | Din ke paanch parts | Aap seekhte hain ki din ke paanch facts kya hain, aur pencil se sab calculate karte hain. | panchang page padhna; paanch parts calculate karna; unka end time nikaalna; month aur season ka naam batana
+@ch 1 | Panchang aapko kya batata hai | Panchang ek din ke baare mein paanch facts deta hai. Yeh chapter unse milwata hai aur dikhata hai ki app page par woh kahan hote hain.
+@can din ke paanch parts ke naam lena; batana ki har part kis cheez se banta hai; bina help ke app page padhna
+>> Aap calendar app kholte hain aur Friday, 19 February dekhte hain. Yeh ek fact hai. Indian din ka page usi din ke chaar aur facts deta hai, aur yeh bhi batata hai ki woh kis time badalte hain.
+Panchang word ke do hisse hain: "panch" ka matlab paanch aur "anga" ka matlab part. Paanchon parts aasmaan ke sirf do bodies se aate hain, Surya aur Chandra.
+%cards 2 || {y}Weekday :: Yeh sunrise se aata hai. Har weekday ek planet ka hota hai. || {b}Tithi :: [[tithi|Surya se dur jaate Chandra ke 30 steps mein se ek]] dikhati hai ki Chandra Surya se kitna dur aa chuka hai. || {g}Nakshatra :: Yeh dikhata hai ki Chandra aasmaan ke kis hisse mein hai. 27 nakshatras aap pehle se jaante hain. || {r}Yoga :: [[yoga|Surya aur Chandra ki positions jodkar bane 27 steps mein se ek]] Surya aur Chandra ki positions jodne se banta hai. || {p}Karana :: [[karana|tithi ka aadha hissa]] aadhi tithi hoti hai, isliye ek tithi mein do karana hote hain.
+!caution Birth chart mein yoga word ka doosra matlab hota hai, wahan yeh planets ka combination hai. Is course mein iska matlab hamesha daily yoga hai, jab tak line mein "planet combination" na likha ho.
+## Din sunrise se kyun shuru hota hai
+Wall clock par date aadhi raat ko badalti hai. Panchang mein weekday sunrise par badalta hai. Isliye Friday ko 04:00 baje paida hue baby ka weekday Thursday hota hai.
+!tip Sunrise se pehle ke birth ke baare mein extra dhyan se poochiye. Un hours mein clock ki date aur panchang ka weekday alag hote hain.
+===
+## Ek asli din ka page
+Lunar month ke do halves hote hain. [[bright half|woh 15 tithis jinme Chandra badhta hai, new moon se full moon tak]] badhte Chandra ka time hai. [[dark half|woh 15 tithis jinme Chandra chhota hota hai, full moon se new moon tak]] full moon ke baad ka time hai.
+%data day_a
+Ise upar se padhiye. Phir times dekhiye. Terahvi tithi 11:15 par khatam hoti hai, isliye 10:00 baje khulne wali dukaan aur 12:00 baje khulne wali dukaan ki tithi alag hai, jabki Friday wahi hai. Isliye sirf date kabhi kaafi nahi hoti.
+%line day=a || **Ek din, chaar strips mein.** Har strip sunrise se shuru hoti hai aur agle sunrise par khatam hoti hai. // Colour badalne ka matlab nayi tithi, naya nakshatra, yoga ya karana hai. // Chhota number badalne ka time hai.
+!remember Parts na aadhi raat ko badalte hain, na sunrise par. Har part apne time par khatam hota hai, aur woh time din ke beech mein bhi ho sakta hai.
+===
+## App page ke words
+| App ki line | Yeh kya hai |
+| Shukla Paksha | Yeh bright half hai. |
+| Krishna Paksha | Yeh dark half hai. |
+| Tithi up to 11:15 | Tithi 11:15 par khatam hoti hai, aur tab agli shuru hoti hai. |
+| Sunrise aur sunset | Yeh times ek city ke hote hain, isliye city sahi hona chahiye. |
+| [[Rahu Kaal|din ki roshni ka aathvan hissa, jisme log nayi shuruaat nahi karte]] | Yeh din ka aathvan hissa hai jisme log nayi shuruaat nahi karte. Chapter 20 ise samjhata hai. |
+| [[Abhijit|din ka beech ka muhurta, dopahar ke aas-paas]] | Yeh din ka beech ka muhurta hai. Chapter 17 ise samjhata hai. |
+| Lagna table | Yeh rising signs ki list hai, unke time ke saath. |
+## App mein chaar settings check kijiye
+%steps City :: Woh city chuniye jahan kaam hoga. || Ayanamsa :: Lahiri chuniye. [[ayanamsa|stars par bane zodiac aur seasons par bane zodiac ke beech ka fasla]] basic course mein app setting ke roop mein samjhaya gaya tha. || Month style :: Apni family ka style chuniye. Chapter 4 dono styles dikhata hai. || Clock :: 24 hour clock chuniye, taaki subah aur shaam kabhi mix na ho.
+===
+## Har part kaam ko kya deta hai?
+!rule Atharvana Jyotisha 7.11-13 :: Tithi paisa deti hai, nakshatra protection deta hai, karana kaam poora karwata hai, aur muhurta profit deta hai.
+!rule Atharvana Jyotisha 7.21-23 :: Tithi ek baar gini jaati hai, nakshatra chaar baar, weekday aath baar, karana solah baar, yoga battees baar aur Chandra sau baar.
+!rule Atharvana Jyotisha 7.14-16 :: Jab tithi ya nakshatra favourable na ho, to baaki parts par rely kijiye.
+Doosra rule Kalaprakasika se alag book ka hai, aur uska order bhi alag hai. Sabse important baat par dono agree karti hain: Chandra ki strength tithi se pehle aati hai.
+%list limbs | Achhe ya weak part ka matlab
+!if Tithi kaam ko suit karti hai :: Kaam se gain aur paisa milta hai. ^ Atharvana Jyotisha 7.11-13 =+2
+!if Nakshatra kaam ko suit karta hai :: Kaam chalne tak insaan ko protection milti hai. ^ Atharvana Jyotisha 7.11-13 =+3
+!if Karana kaam ko suit karta hai :: Kaam end tak pahunchta hai aur beech mein nahi rukta. ^ Atharvana Jyotisha 7.11-13 =+2
+!if Us hour ka muhurta kaam ko suit karta hai :: Kaam aakhir mein profit deta hai. ^ Atharvana Jyotisha 7.11-13 =+1
+!if Chandra insaan ke liye strong hai :: Poora din insaan ko support karta hai, aur chhoti kamiyon ka asar kaafi kam ho jaata hai. ^ Atharvana Jyotisha 7.21-23 =+3
+!if Chandra insaan ke liye weak hai :: Us din mind settle nahi hota, isliye nayi shuruaat ke liye doosri date chahiye. ^ Atharvana Jyotisha 7.7 =-3
+!if Ek din teen tithis ya teen nakshatras ko chhoota hai :: Din apna nature badalta rehta hai, isliye important shuruaat doosre din rakhi jaati hai. ^ Kalaprakasika 33 =-2
+!combo Tithi, nakshatra, karana aur muhurta, sab kaam ko suit karte hain :: Chaaron helpers present hain, aur kaam normal mehnat se success tak pahunchta hai. ^ Atharvana Jyotisha 7.11-13 =+5
+!combo Chandra strong hai, insaan shaant hai aur saath dene wale log ready hain :: Tithi average ho, tab bhi shuruaat achhi hai. ^ Atharvana Jyotisha 7.17-18 =+4
+### Ek simple din ko weigh karna
+Ek friend class shuru karna chahta hai. Nakshatra padhai ko suit karta hai, aur Chandra friend ke liye strong hai. Tithi padhai ko suit nahi karti, isliye uske points nahi judte. Din teen tithis ko chhoota hai.
+%reading list=limbs rows=2,5,7
+!together Star kaam ko suit karta hai, aur tithi nahi karti :: Kaam ho sakta hai, kyunki star ka weight tithi se zyada hai. ^ Atharvana Jyotisha 7.21-23
+!together Chandra insaan ke liye weak hai, aur baaki parts achhe hain :: Din general mein achha hai, lekin yeh insaan naye start ke liye doosri date leta hai. ^ Atharvana Jyotisha 7.7
+!together Do helpers achhe hain, aur din teen tithis ko touch karta hai :: Support sach mein hai, lekin din badalta rehta hai, isliye important start doosre din hota hai. ^ Kalaprakasika 33
+!together Support kam se kam pressure ka double hai :: Din kaam ki help karta hai, aur client ko batate hain ki sabse zyada help kahan se hai. ^ Modern practice
+!together Pressure kam se kam support ka double hai :: Doosra din chunte hain, aur client ko batate hain ki kaun sa part weak hai. ^ Modern practice
+!together Support aur pressure ek doosre ke paas hain :: Chhota kaam ho sakta hai, aur bada kaam ek saaf din ka wait karta hai. ^ Modern practice
+!mistake Weekday ko midnight par badalte hain. :: Panchang ka weekday sunrise par badalta hai.
+!mistake Sirf date ke saath likhi tithi padhte hain. :: End time bhi padhte hain, kyunki agli tithi dopahar se pehle shuru ho sakti hai.
+!mistake Yoga word ko planets ke combination ke saath mix karte hain. :: Day page par yoga ka matlab Surya aur Chandra se bana daily yoga hai.
+!point Paanch parts hain weekday, tithi, nakshatra, yoga aur karana.
+!point Har part apne time par khatam hota hai, isliye city aur hour hamesha likhte hain.
+!point Tithi se pehle Chandra ki strength check karte hain.
+?? Panchang kin do bodies se banta hai? :: Paanchon parts Surya aur Chandra se bante hain.
+?? Ek baby Friday ko 04:00 baje, sunrise se pehle paida hua. Aap kaun sa weekday likhenge? :: Aap Thursday likhenge, kyunki weekday sunrise par badalta hai.
+?? Page par likha hai "tithi 13 up to 11:15". 15:00 baje kaun si tithi chal rahi hai? :: 15:00 baje chaudahvi tithi chal rahi hai.
+?? Ek tithi mein kitne karana hote hain? :: Ek tithi mein do karana hote hain.

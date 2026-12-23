@@ -1,0 +1,144 @@
+@ch 43 | Date ke peeche ka birth chart | Muhurta kisi kaam ki achhi shuruaat hai. Birth chart, dasha aur transit dikhate hain ki yeh kaam abhi insaan ka hai ya nahi.
+@can event ka house chunna; uska lord padhna; mahadasha aur antardasha jodna; Chandra se transit ginna; sabko ek answer mein laana
+>> Do log ek hi achhe hour mein dukaan kholte hain. Ek ka time trade ka hai, aur doosre ka time aaram ka. Hour ek hi hai, aur result alag hai.
+## Fixed order mein chaar questions
+%steps Kya yeh birth chart mein hai? :: Event ka house, uska lord aur usmein baithe planets padhiye. || Kya life ka sahi time hai? :: Mahadasha aur antardasha padhiye. || Kya aaj ka sky help karta hai? :: Birth Chandra se Guru, Shani, Rahu aur Ketu giniye. || Kaun sa din aur hour? :: Event ki lists se muhurta search kijiye.
+!remember Order kabhi nahi badalta. Achha hour woh nahi de sakta jo birth chart aur dasha mein nahi hai. Jo unmein hai, use woh saaf shuruaat deta hai.
+## Event ka house
+| Event | House | Natural ruler | Aur kya check karte hain |
+| Job aur promotion | 10 aur 6 | Surya, Shani | House 11 income dikhata hai. |
+| Dukaan aur trade | 7 aur 10 | Budh | House 11 income dikhata hai. |
+| Wedding | 7 | Shukra, Guru | House 2 nayi family dikhata hai. |
+| Ghar aur flat | 4 | Mangal, Chandra | House 12 kharcha dikhata hai, aur house 6 loan dikhata hai. |
+| Padhai | 5 aur 4 | Budh, Guru | House 9 higher study dikhata hai. |
+| Lambi journey aur pilgrimage | 9 aur 12 | Guru | House 4 ghar wapas aana dikhata hai. |
+| Partner ki mother | 10 | Chandra | Yeh house 7 se gina hua house 4 hai. |
+^ Common tradition
+===
+## Mahadasha aur antardasha ka calculation
+Chandra ka star pehli mahadasha deta hai. Star ka jo part baaki hai, woh uski length deta hai. Ritika ke birth par Chandra 168.72 degrees par tha, Hasta mein.
+%steps Guzra hua part nikaaliye. :: Hasta 160.00 degrees par shuru hota hai. 168.72 minus 160.00 barabar 8.72 degrees. || Star ki length se divide kijiye. :: 8.72 divided by 13.333 barabar 0.654. Yani star ka 65.4 percent guzar chuka hai. || Baaki part lijiye. :: 1 minus 0.654 barabar 0.346. || Lord ke saalon se multiply kijiye. :: Hasta ka lord Chandra hai, jiske 10 saal hain. 0.346 ko 10 se multiply karne par 3.46 saal aate hain. Yeh saadhe teen saal se thoda kam hai. || Birth date mein jodiye. :: 5 February 1999 mein yeh time jodne par 22 July 2002 aata hai. Is din Chandra ki dasha khatam hoti hai, aur Mangal ke 7 saal shuru hote hain. || Aage badhiye. :: Mangal July 2009 tak chalta hai. Phir Rahu ke 18 saal July 2027 tak chalte hain.
+^ Brihat Parashara Hora Shastra 46.12-16
+[[Antardasha|mahadasha ke andar ka chhota time]] mahadasha ko phir se divide karti hai. Dono planets ke saal multiply kijiye aur 120 se divide kijiye.
+%steps Rahu aur Mangal :: 18 saal ko 7 saal se multiply karne par 126 aata hai. 120 se divide karne par 1.05 saal aate hain. || Din aur months mein :: 1.05 saal yaani ek saal aur 18 din. || Result :: Mangal Rahu ki aakhri antardasha hai. Yeh 3 July 2026 se 22 July 2027 tak chalti hai.
+^ Brihat Parashara Hora Shastra 48
+!tip App yeh dates ek second mein deta hai. Teen charts ka calculation haath se kijiye, aur aap samajh jaayenge ki app kya dikhata hai.
+===
+## Kaam, trade aur income ka house
+Yeh lists birth chart use karti hain. Line tabhi ginte hain jab aap use chart mein dekhte hain.
+%list chartwork | Birth chart mein kaam, trade aur income
+!if {L10@10} :: Insaan kaam mein skilled hai, aur bade log uski respect karte hain. ^ Brihat Parashara Hora Shastra 24.118 =+3
+!if {L10@1,4,7} :: Kaam life ke beech mein hai, aur doosre log mehnat dekhte hain. ^ Brihat Parashara Hora Shastra 24.109, 24.112 aur 24.115 =+3
+!if {L10@5,9,11} :: Kaam se luck, knowledge ya achhi income aati hai. ^ Brihat Parashara Hora Shastra 24.113, 24.117 aur 24.119 =+3
+!if {L10@6,8,12} :: Kaam mein breaks aur delays aate hain, isliye change se pehle reserve chahiye. ^ Brihat Parashara Hora Shastra 24.114, 24.116 aur 24.120 =-3
+!if {L7@7,10,11} :: Customers aur partners kaam ko support karte hain. ^ Brihat Parashara Hora Shastra 24.79, 24.82 aur 24.83 =+2
+!if {Mars@10} :: Insaan himmat se kaam karta hai aur team lead kar sakta hai. ^ Saravali 30.35 =+2
+!if {Mercury=strong} :: Accounts, baat-cheet aur trade is insaan ke liye aasaan hain. ^ Brihat Parashara Hora Shastra 47 =+1
+!if {Mercury=weak} :: Accounts aur papers kisi aur ko bhi check karne chahiye. ^ Brihat Parashara Hora Shastra 47 =-1
+!if {L11=weak} :: Income dheere aati hai, isliye fixed kharche chhote rehte hain. ^ Common tradition =-1
+!combo {L10@10 & Jupiter@10} :: Kaam ki khud respect hoti hai, aur woh achhi salah se badhta hai. ^ Brihat Parashara Hora Shastra 24.118 =+4
+===
+## Ghar aur family ka house
+%list charthome | Birth chart mein ghar, flat aur family
+!if {L4@4} :: Insaan ka apne ghar se strong bond hai. ^ Brihat Parashara Hora Shastra 24.40 =+3
+!if {L4@1,7,10} :: Ghar mehnat se aur doosre logon ke saath milta hai. ^ Brihat Parashara Hora Shastra 24.37 aur How to Judge a Horoscope 1, page 170 =+3
+!if {L4@5,9,11} :: Property aur comfort saalon ke saath badhte hain. ^ Brihat Parashara Hora Shastra 24.41, 24.45 aur 24.47 =+3
+!if {L4@6,8,12} :: Insaan lambe time tak doosron ke ghar mein rehta hai, ya ghar mein bahut mehnat lagti hai. ^ Jataka Parijata 12.141 =-3
+!if {Jupiter@4} :: Ghar friendly hai aur guests ke liye khula hai. ^ Hora Ratnam 3.64 =+2
+!if {Saturn@4} :: Ghar ki shaanti der se aati hai, aur purana ghar ya purani duty uska part hai. ^ Bhavartha Ratnakara 4.9 =-2
+!if {Mars@4 or Rahu@4} :: Ghar mein bechaini hai, isliye papers aur repairs do baar check hote hain. ^ Common tradition =-2
+!if {L10@7} :: Partner ki mother shaadi ke bahut paas hain. ^ Common tradition =~1
+!if {L7=weak} :: Partner ke liye do sides ke beech saaf position lena mushkil hai. ^ Common tradition =-1
+!combo {L4@4 & Saturn@4} :: Alag aur shaant ghar patience aur order se milta hai. ^ Brihat Parashara Hora Shastra 24.40 =+4
+!combo {Jupiter@4 & L4=own} :: Ghar ka house protected hai, aur khareedne ka base achha hai. ^ Hora Ratnam 3.64 =+4
+===
+## Shaadi ka house
+%list chartwed | Birth chart mein shaadi
+!if {L7@1,4,7,10} :: Shaadi life ke beech mein hai. ^ How to Judge a Horoscope 2, pages 9 to 11 =+3
+!if {L7@5,9,11} :: Partner se luck, achhi samajh ya friends ka bada circle aata hai. ^ How to Judge a Horoscope 2, page 11 =+3
+!if {L7@6,8,12} :: Pehle saalon mein couple ko patience aur saaf baat-cheet chahiye. ^ Brihat Parashara Hora Shastra 24.78 =-3
+!if {Jupiter>7} :: Achhi salah shaadi ko protect karti hai. ^ Common tradition =+1
+!if {Saturn>7} :: Shaadi duty ke saath aati hai, aur shaant steady pyaar use suit karta hai. ^ Common tradition =-1
+!if {Venus=strong} :: Pyaar aur comfort dikhana aasaan hai. ^ Brihat Parashara Hora Shastra 47 =+1
+!if {Venus=weak} :: Pyaar roz ke chhote kaamon mein dikhana hota hai. ^ Brihat Parashara Hora Shastra 47 =-1
+!combo {dasha=L7 & Jupiter>7} :: Yeh time shaadi ka hai, aur Guru use protect karta hai. ^ Uttara Kalamrita 6.22-23 =+4
+===
+## Padhai ka house aur journey ka house
+%list chartstudy | Birth chart mein padhai
+!if {L5@1,5,9} :: Insaan khushi se seekhta hai aur knowledge ke liye jaana jaata hai. ^ Brihat Parashara Hora Shastra 24.49, 24.53 aur 24.57 =+3
+!if {L5@6,8,12} :: Padhai ko fixed plan aur helper chahiye. ^ Common tradition =-3
+!if {L4@1} :: Seekhna insaan ka part hai. ^ Brihat Parashara Hora Shastra 24.37 =+2
+!if {Mercury@1} :: Mind words aur numbers mein quick hai. ^ Common tradition =+2
+!if {Mars@10 & Rahu@10} :: Machines, computers aur naye fields insaan ko kaam mein attract karte hain. ^ Common tradition =+2
+!if {Sun@12} :: Government job ke liye doosron se zyada mehnat lagti hai. ^ Common tradition =-1
+!combo {L1@1 & Mercury@1} :: Insaan ki apni mehnat padhai ko chalati hai. ^ Brihat Parashara Hora Shastra 24.1 =+4
+%list chartway | Birth chart mein pilgrimage, bade log aur lambi journeys
+!if {L9@1,4,9} :: Faith, bade log aur journeys insaan ke dil ke paas hain. ^ Brihat Parashara Hora Shastra 24.97, 24.100 aur 24.105 =+3
+!if {L9@11} :: Achha luck saalon ke saath badhta hai, aur insaan bade logon ki seva karta hai. ^ Brihat Parashara Hora Shastra 24.107 =+3
+!if {L9@6,8,12} :: Journeys aur vidhi ko zyada time aur zyada help chahiye. ^ Common tradition =-3
+!if {Jupiter@1} :: Achhi samajh aur faith insaan ko guide karte hain. ^ Common tradition =+2
+!if {Saturn@12} :: Insaan lambe raston se thak jaata hai, isliye aaram ke din plan karte hain. ^ Common tradition =-2
+!if {Ketu@12} :: Shaant aur holy jagahon se shaanti milti hai. ^ Common tradition =+2
+!combo {L9@11 & Jupiter@1} :: Pilgrimage khushi deti hai aur family ko saath laati hai. ^ Brihat Parashara Hora Shastra 24.107 =+4
+===
+## Dasha: kya yeh time event ka hai?
+%list chartdasha | Chalti dasha kaun se houses ko saamne laati hai
+!if {dasha=L1} :: Insaan nayi shuruaat karta hai. ^ Uttara Kalamrita 6.22-23 =+2
+!if {dasha=L2} :: Paisa aur family topic hain. ^ Uttara Kalamrita 6.22-23 =~1
+!if {dasha=L3} :: Apni mehnat, chhoti trips aur siblings topic hain. ^ Uttara Kalamrita 6.22-23 =~1
+!if {dasha=L4} :: Ghar, padhai aur mother topic hain. ^ Uttara Kalamrita 6.22-23 =+2
+!if {dasha=L5} :: Padhai, bachche aur creative kaam topic hain. ^ Uttara Kalamrita 6.22-23 =+2
+!if {dasha=L6} :: Service, loans aur competition topic hain. ^ Uttara Kalamrita 6.22-23 =-2
+!if {dasha=L7} :: Shaadi, partners aur customers topic hain. ^ Uttara Kalamrita 6.22-23 =+2
+!if {dasha=L8} :: Changes aate hain, isliye patience aur savings chahiye. ^ Uttara Kalamrita 6.22-23 =-2
+!if {dasha=L9} :: Bade log, faith aur lambi journeys topic hain. ^ Uttara Kalamrita 6.22-23 =+2
+!if {dasha=L10} :: Kaam aur position topic hain. ^ Uttara Kalamrita 6.22-23 =+2
+!if {dasha=L11} :: Income aur friends topic hain. ^ Uttara Kalamrita 6.22-23 =+2
+!if {dasha=L12} :: Kharche, distance aur aaram topic hain. ^ Uttara Kalamrita 6.22-23 =-2
+!combo {dasha=L9 & L9@1,4,7,10} :: Yeh aage badhne ke sabse achhe times mein se ek hai. ^ Brihat Parashara Hora Shastra 48.9-13 =+4
+!combo {dasha=L10 & L10@1,5,9} :: Is time mein kaam badhta hai. ^ Brihat Parashara Hora Shastra 48.9-13 =+4
+Do houses ka lord planet dono topics laata hai. Client ke question wala topic chuniye, aur doosre ko side note ki tarah batiye.
+===
+## Transit: kya aaj ka sky help karta hai?
+[[Transit|planets ki aaj ki movement, jise birth chart se ginte hain]] birth Chandra ke sign se gina jaata hai. Is sign ko number 1 kahiye.
+%list chartgochar | Birth Chandra se gine hue slow planets
+!if Guru birth Chandra se sign 2, 5, 7, 9 ya 11 mein chal raha hai :: Guru doors kholta hai, aur achhi salah time par aati hai. ^ Jyotish Sarva Sangrah, page 51 =+2
+!if Guru birth Chandra se sign 1, 3, 4, 6, 8, 10 ya 12 mein chal raha hai :: Guru kam help deta hai, isliye insaan dhyan se plan karta hai. ^ Jyotish Sarva Sangrah, page 51 =-1
+!if Shani birth Chandra se sign 3, 6 ya 11 mein chal raha hai :: Steady kaam result laata hai. ^ Jyotish Sarva Sangrah, page 51 =+2
+!if Shani birth Chandra se sign 12, 1 ya 2 mein chal raha hai :: Yeh Sade Sati hai. Duty bhaari hai, aur dheere aur honest steps success paate hain. ^ Common tradition =-2
+!if Shani birth Chandra se sign 4 ya 8 mein chal raha hai :: Insaan ko aaram aur patience chahiye, aur bada risk wait karta hai. ^ Common tradition =-2
+!if Shani birth Chandra se sign 5, 7, 9 ya 10 mein chal raha hai :: Kaam aur log saaf rules maangte hain. ^ Jyotish Sarva Sangrah, page 51 =-1
+!if Rahu birth Chandra se sign 3, 6 ya 11 mein chal raha hai :: Himmat aur naye contacts insaan ko support karte hain. ^ Jyotish Sarva Sangrah, page 51 =+1
+!if Ketu birth Chandra se sign 3, 6 ya 11 mein chal raha hai :: Ek purani problem ki strength kam hoti hai. ^ Jyotish Sarva Sangrah, page 51 =+1
+!if Slow planet weak jagah mein chal raha hai, aur birth chart mein woh apne ya exalted sign mein hai :: Uska transit asli nuksan nahi deta. ^ Kalaprakasika 36 =+1
+!combo Dasha topic ko saamne laati hai, aur Guru achhi jagah par hai :: Yeh event ka sabse achha time hai. ^ Common tradition =+5
+!combo Dasha topic ko saamne laati hai, aur Shani sign 12, 1 ya 2 mein hai :: Event hota hai, zyada kaam aur chhote steps ke saath. ^ Common tradition =~4
+!combo Dasha topic ko nahi chhooti, aur Guru weak jagah par hai :: Insaan taiyaari karta hai aur baad mein shuru karta hai. ^ Common tradition =-5
+!rule Kalaprakasika 36 :: Surya aur Mangal sign mein aate hi result dikhate hain. Guru aur Shukra beech mein, aur Shani aur Rahu end ke paas result dikhate hain.
+===
+## Chaaron answers ek saath
+| Birth chart | Dasha | Transit | Date ke baare mein aap kya kehte hain |
+| achha | achhi | achha | Sabse achhi date dijiye, aur insaan ko poori shuruaat karne dijiye. |
+| achha | achhi | weak | Achhi date dijiye, aur insaan ko chhote part se shuru karne dijiye. |
+| achha | weak | achha | Trial ya taiyaari ke liye date dijiye. |
+| weak | achhi | achha | Event ke chhote aur safe form ke liye date dijiye. |
+| weak | weak | koi bhi | Event ki jaldi mat kijiye. Taiyaari kijiye, seekhiye aur baad mein phir dekhiye. |
+^ Modern practice
+!tip Pehle life ka answer dijiye aur phir date ka. Jo client sirf date sunta hai, woh maanta hai ki date sab decide karti hai.
+!together Birth chart aur dasha event ko support karte hain, aur transit weak hai :: Event chhote form mein shuru hota hai, aur transit badalne par badhta hai. ^ Common tradition
+!together Transit achha hai, aur dasha topic ko nahi chhooti :: Yeh time trial ko suit karta hai, aur bada step dasha ka wait karta hai. ^ Common tradition
+!together Sade Sati chal rahi hai, aur dasha event ki hai :: Event nahi rukta. Insaan chhote steps leta hai aur zyada aaram karta hai. ^ Common tradition
+!together Support pressure ka kam se kam double hai :: Event is time ka hai, isliye aap sabse achha hour search karte hain. ^ Modern practice
+!together Pressure support ka kam se kam double hai :: Insaan taiyaari karta hai, aur abhi koi bada step shuru nahi hota. ^ Modern practice
+!together Support aur pressure ek doosre ke paas hain :: Event chhote aur safe form mein shuru hota hai. ^ Modern practice
+!mistake Birth chart padhne se pehle date search karte hain. :: Birth chart, dasha aur transit pehle aate hain, aur date sabse baad mein.
+!mistake "Aapki Sade Sati chal rahi hai, isliye aap shaadi nahi kar sakte." :: Sade Sati kisi event ko nahi rokti. Woh duty, patience aur aaram maangti hai.
+!mistake Transit sirf rising sign se ginte hain. :: Transit birth Chandra se ginte hain, aur rising sign sirf topic dikhata hai.
+!mistake Ek question ke liye poore barah houses padhte hain. :: Event ka house, uska lord aur uska natural ruler kaafi hain.
+!point Birth chart topic dikhata hai, dasha time dikhati hai, transit help dikhata hai, aur muhurta pehla step deta hai.
+!point Achha hour woh nahi de sakta jo dasha mein nahi hai.
+!point Weak transit step ko chhota karta hai, use rokta nahi hai.
+?? Dukaan ke liye aap kaun sa house padhte hain? :: Customers ke liye house 7 aur kaam ke liye house 10 padhte hain, aur house 11 income dikhata hai.
+?? 16 saal ki mahadasha mein 16 saal wale planet ki antardasha hai. Antardasha kitni lambi hai? :: 16 ko 16 se multiply karne par 256 aata hai. 120 se divide karne par 2.13 saal aate hain.
+?? Birth Chandra Virgo mein hai, aur Guru Cancer mein hai. Yeh kaun si jagah hai? :: Cancer Virgo se sign 11 hai, isliye Guru insaan ko support karta hai.
+?? Dasha wedding ko support karti hai, aur Shani Chandra se sign 1 mein hai. Aap kya kehte hain? :: Aap kehte hain ki wedding ho sakti hai. Couple simple feast plan karta hai aur poora aaram leta hai.

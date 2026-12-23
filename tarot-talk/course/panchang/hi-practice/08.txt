@@ -1,0 +1,22 @@
+@ch 8 | Kya din is insaan ka hai? | Do gintiyan is question ka answer deti hain: tara aur Chandra.
+%sheets
+%sheet easy | 21 | 15 | Tara giniye
+%drill tara n=12 seed=1
+%sheet easy | 21 | 15 | Tara ek baar aur giniye
+%drill tara n=12 seed=2
+%sheet medium | 22 | 20 | Chandra giniye
+%drill moonpos n=10 seed=3
+%sheet medium | 22 | 20 | Chandra ek baar aur giniye
+%drill moonpos n=10 seed=4
+%sheet medium | 22 | 15 | Journey ke liye ghata table
+%drill ghata n=8 seed=5
+%sheet hard | 21, 22 | 25 | Chaar log aur chaar dates
+%drill twopeople people=bhavna,naveen,varun,amit days=h1,h3,h5,h7
+%sheet hard | 21, 22 | 25 | Chaar aur log aur chaar dates
+%drill twopeople people=madhu,yamini,bela,charu days=h2,h6,h9,h12
+%sheet medium | 21 | 15 | Tara aur uska round
+%drill condmean list=taralist,tararound n=10 seed=6
+%sheet medium | 22 | 15 | Chandra ke baare mein aur
+%drill condmean list=moonmore n=8 seed=7
+====
+%answers

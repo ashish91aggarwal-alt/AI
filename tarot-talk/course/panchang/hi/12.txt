@@ -1,0 +1,65 @@
+@ch 12 | Poora birth panchang padhna | Ab aap birth ke paanchon parts ka matlab jaante hain. Yeh chapter unhe jodkar ek chhoti reading banata hai.
+@can birth ke paanch parts nikaalna; unhe weigh karna; paanch sentences mein reading likhna; difficult lines ko kind rakhna
+>> Birth panchang book ke pehle page jaisa hai. Yeh insaan ka mood deta hai. Kahani ke chapters birth chart mein hain.
+## Padhne ka order
+%steps Weekday :: Yeh dikhata hai ki insaan duniya mein kaise kaam karta hai. || Tithi aur month ka half :: Yeh emotional nature dikhate hain. || Nakshatra :: Yeh mind ki habits dikhata hai. 27 birth stars aapne basic course mein seekhe the. || Yoga :: Yeh talent aur style dikhata hai. || Karana :: Yeh dikhata hai ki insaan kaam kaise karta hai. || Jodiye :: Jo baat do ya zyada parts mein repeat ho, use likhiye. Repeat hui line single line se strong hoti hai.
+!rule Jataka Parijata 9.128 :: Birth ka season, month, month ka half, weekday, tithi, nakshatra, yoga aur karana, sab saath mein padhe jaate hain.
+!rule Hora Ratnam 2.623-625 :: Weekday ka result us weekday ke lord ki dasha mein dikhta hai.
+%data births
+===
+## Case 1: Kavita
+%data birth_kavita
+%kundli s=270 chart=kavita || **Budh Wednesday ka lord hai.** // Pushya mein Chandra care karne wala aur shaant mind dikhata hai.
+Har part ko Chapter 5, 6, 7, 10 aur 11 ki lists mein dhoondhiye.
+%reading list=weekbirth,groupbirth,tithibirth,yogabirth,karanabirth rows=4,13,18,42,64
+**Reading.** "Aap aasaani se seekhte hain, aur aapka bolna aur likhna pleasant hai. Aap friends enjoy karte hain aur khule dil se dete hain. Aap steady hain, aur log aapki baat par trust karte hain. Aap cheezein jaldi bhi shuru karte hain, isliye har naye step se pehle chhota plan banaiye. Bade logon ke saath soft words chuniye, to aapki knowledge ki respect hogi."
+Reading difficult lines ko last mein batati hai, aur har ek ke saath kuch aisa aata hai jo insaan kar sakta hai.
+===
+## Case 2: Om
+%data birth_om
+%kundli s=270 chart=om || **Surya aur Chandra saath hain,** kyunki birth new moon par hai. // Surya Sunday ka lord hai.
+%reading list=weekbirth,groupbirth,tithibirth,halfbirth,yogabirth,karanabirth rows=1,14,30,34,49,73
+Om ka birth new moon par hua. Purna group padhai aur sach deta hai, aur yoga kaam poora karne ki strength deta hai. Chandra mein roshni nahi hai, isliye aaram important hai.
+**Reading.** "Aap brave hain, aur jitna bolte hain usse zyada jaante hain. Kuch naya shuru karne se pehle aapko time chahiye, isliye khud ko ek start date aur ek chhota pehla step dijiye. Shuru karne ke baad aap kaam achhe se poora karte hain. Purana gussa aapki energy leta hai, isliye jaldi hi ek trusted insaan se baat kijiye."
+!caution Bachche ke liye sirf woh habits bataiye jinhe parents support kar sakte hain. Birth panchang se shaadi, health ya career ki baat mat kijiye.
+===
+## Birth ke special combinations
+%list birthcombo | Birth ke do ya zyada parts saath mein
+!combo Weekday, tithi aur yoga, teenon ki lines achhi hain :: Achha nature bachpan se aasaani se dikhta hai, aur insaan ko bina maange help milti hai. ^ Mansagari, results of the birth panchang =+5
+!combo Birth Thursday ya Wednesday ko hai, aur tithi Purna ya Nanda mein hai :: Padhai do parts mein repeat hoti hai, isliye study, teaching ya writing strong side banti hai. ^ Mansagari, results of the birth panchang =+4
+!combo Birth Tuesday ya Sunday ko hai, aur tithi Jaya mein hai :: Himmat repeat hoti hai, isliye jahan faisla lena ho wahan insaan achha karta hai. ^ Mansagari, results of the birth panchang =+4
+!combo Birth Friday ko hai, aur tithi barahvi ya chhathi hai :: Restlessness repeat hoti hai, isliye paise aur time ke liye likha hua plan chahiye. ^ Mansagari, results of the birth panchang =-3
+!combo Birth Saturday ko hai, aur tithi Rikta mein hai :: Hard bolna aur criticism repeat hote hain, isliye soft words main practice hain. ^ Mansagari, results of the birth panchang =-3
+!combo Karana Vanija hai, aur birth Wednesday ya Friday ko hai :: Trade repeat hota hai, isliye khareedna, bechna aur contracts insaan ko suit karte hain. ^ Mansagari, results of the birth panchang =+4
+!combo Karana Kaulava hai, aur yoga Priti, Sukarma ya Sadhya hai :: Friendship repeat hoti hai, isliye insaan logon ke through kamata hai. ^ Mansagari, results of the birth panchang =+4
+!combo Birth dark half mein new moon ke paas hai, aur karana Naga ya Vishti hai :: Life ki shuruaat steady company aur routine maangti hai. ^ Mansagari, results of the birth panchang =-3
+!if Difficult part akela hai, aur baaki teen parts achhe hain :: Difficult part ek chhoti habit hai, aur achhe parts lead karte hain. ^ Modern practice =+2
+!if Birth chart birth panchang se ulta kehta hai :: Birth chart lead karta hai, kyunki woh birth ka time aur saare planets use karta hai. ^ Modern practice =~1
+===
+## Khud kijiye: Dev
+%data birth_dev
+Aage padhne se pehle har part ke liye ek line likhiye.
+%blank
+Monday intelligence, shaanti aur meetha bolna deta hai. Dark half ki barahvi tithi travel ka love aur restless mind deti hai. Bhadra group relatives mein respect deta hai. Priti activity deta hai aur Dev ko sabka pasandida banata hai. Kaulava friendship deta hai.
+Dev ke paas Kaulava aur Priti ka combination hai, isliye friendship unki sabse strong line hai.
+%reading list=birthcombo rows=7,9
+**Reading.** "Aap shaanti se bolte hain, aur log aapke saath kaam karna pasand karte hain. Aapko movement pasand hai, isliye aisa kaam chuniye jisme travel ya meetings hon. Agla kaam shuru karne se pehle ek kaam poora kijiye."
+## Birth panchang ka mushkil part
+Birth panchang badla nahi ja sakta, aur use repair ki zaroorat nahi hai. Insaan phir bhi birth ke weekday ko week ka ek fixed point bana sakta hai.
+!rem birth-weekday | Birth panchang ka ek part insaan ko bechain karta hai :: Apne birth ke weekday par ek achhi habit rakhiye, jaise walk, saaf desk ya bina phone ka ek hour. ~w Birth ka weekday har week wapas aata hai. Is din ki ek fixed habit bechain mind ko ek steady jagah deti hai. ~d Aise saat weekdays par kijiye. ^ Modern practice
+!together Birth ke do parts ek hi quality repeat karte hain :: Yeh quality pehle batate hain, kyunki repeat hui line zyada strong hoti hai. ^ Modern practice
+!together Ek part difficult hai, aur teen parts achhe hain :: Difficult part ko chhoti habit ki tarah batate hain. ^ Modern practice
+!together Birth panchang aur birth chart ulti baat kehte hain :: Birth chart lead karta hai, aur panchang mood jodta hai. ^ Modern practice
+!together Support kam se kam pressure ka double hai :: Insaan ka nature friendly aur helpful hai, aur yeh pehle batate hain. ^ Modern practice
+!together Pressure kam se kam support ka double hai :: Insaan ko routine aur achhi company chahiye, aur yeh ek achhi quality ke saath batate hain. ^ Modern practice
+!together Support aur pressure ek doosre ke paas hain :: Insaan mein dono sides hain, isliye har side ek sentence mein batate hain. ^ Modern practice
+!mistake Paanch lines ek ke baad ek padh kar suna dete hain. :: Unhe jod kar kuch sentences ki ek chhoti reading banate hain.
+!mistake Birth panchang se health, shaadi ya career ka promise karte hain. :: Yeh sirf insaan ka nature aur habits batata hai.
+!mistake Difficult line pehle batate hain. :: Achhi lines pehle aati hain, aur difficult line kisi aisi cheez ke saath jo insaan kar sakta hai.
+!point Order hai weekday, tithi aur month ka half, nakshatra, yoga aur karana.
+!point Jo baat do ya zyada parts repeat karte hain, wahi main message hai.
+!point Bachche ke liye sirf woh habits batate hain jinhe parents support kar sakte hain.
+?? Kaun sa part pehle padha jaata hai? :: Weekday pehle padha jaata hai, kyunki woh dikhata hai ki insaan duniya mein kaise kaam karta hai.
+?? Birth panchang mein line strong kaise hoti hai? :: Line tab strong hoti hai jab do ya zyada parts use repeat karte hain.
+?? Weekday ka result kis dasha mein dikhta hai? :: Yeh us weekday ke lord ki dasha mein dikhta hai.
+?? Jab chart aur panchang agree na karein, to aap kya karte hain? :: Aap birth chart ko lead karne dete hain.

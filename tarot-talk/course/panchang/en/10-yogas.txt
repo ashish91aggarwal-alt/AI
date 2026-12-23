@@ -1,0 +1,80 @@
+@ch 10 | The twenty-seven yogas | The daily yoga is made from the sum of the Sun and the Moon. It colours a birth, and nine yogas are avoided for new work.
+@can name the nine difficult yogas; read a yoga at birth; use only the free part of a difficult yoga; explain why a hard yoga is not a hard life
+>> The names already tell a story. Priti means affection, Vriddhi means growth and Shula means a spear. The old books mostly follow the name, but not always.
+%data yogas
+!remember Count from 1 to 27 with your own calculation from Chapter 2. An app prints the same name.
+===
+## The yoga at birth
+%list yogabirth | Born in this yoga
+!if The birth yoga is Vishkumbha :: The person has a good appearance, good fortune and skill. ^ Mansagari, results of the birth yoga =+2
+!if The birth yoga is Priti :: The person is liked, active and quick to see the main point. Own interest comes first at times. ^ Mansagari, results of the birth yoga =+2
+!if The birth yoga is Ayushman :: The person has energy, wealth and the mind of a poet. Pride needs care. ^ Mansagari, results of the birth yoga =+2
+!if The birth yoga is Saubhagya :: The person is skilled and becomes a trusted adviser. ^ Mansagari, results of the birth yoga =+2
+!if The birth yoga is Shobhana :: The person is attractive and fights for a cause. Worry comes with every task. ^ Mansagari, results of the birth yoga =~2
+!if The birth yoga is Atiganda :: The old lines are harsh and are not told to a client. The person needs a calm home and steady support. ^ Mansagari, results of the birth yoga =-1
+!if The birth yoga is Sukarma :: The person does good deeds, is gentle and is loved by all. ^ Mansagari, results of the birth yoga =+2
+!if The birth yoga is Dhriti :: The person is steady, learned and happy, and earns a good name. ^ Mansagari, results of the birth yoga =+2
+!if The birth yoga is Shula :: The person is religious and skilled with knowledge and money. ^ Mansagari, results of the birth yoga =~2
+!if The birth yoga is Ganda :: The person has courage, enjoys life and keeps promises. ^ Mansagari, results of the birth yoga =~2
+!if The birth yoga is Vriddhi :: The person has a large circle, wealth and strength. ^ Mansagari, results of the birth yoga =+2
+!if The birth yoga is Dhruva :: The person is steady in action and has a firm mind. ^ Mansagari, results of the birth yoga =+2
+!if The birth yoga is Vyaghata :: The person knows a lot and finishes what is started. ^ Mansagari, results of the birth yoga =+2
+!if The birth yoga is Harshana :: The person is cheerful, learned and very fortunate. ^ Mansagari, results of the birth yoga =+2
+!if The birth yoga is Vajra :: The person is brave, has many skills and holds on firmly. ^ Mansagari, results of the birth yoga =+2
+!if The birth yoga is Siddhi :: The person succeeds in most tasks and is generous. Sad phases come and go. ^ Mansagari, results of the birth yoga =+2
+!if The birth yoga is Vyatipata :: Life asks for effort, and this effort can make an excellent person. ^ Mansagari, results of the birth yoga =~2
+!if The birth yoga is Variyana :: The person stands out and is skilled in craft, music or dance. ^ Mansagari, results of the birth yoga =+2
+!if The birth yoga is Parigha :: The person raises the name of the family and speaks well. ^ Mansagari, results of the birth yoga =+2
+!if The birth yoga is Shiva :: Good things come to the person, and the mind is wise. ^ Mansagari, results of the birth yoga =+2
+!if The birth yoga is Siddha :: The person helps others to succeed and has good company. ^ Mansagari, results of the birth yoga =+2
+!if The birth yoga is Sadhya :: The person reaches the goal slowly and is a friend to all. ^ Mansagari, results of the birth yoga =+2
+!if The birth yoga is Shubha :: The person is wealthy, learned and giving. ^ Mansagari, results of the birth yoga =+2
+!if The birth yoga is Shukla :: The person is skilled in the arts and loved by many. ^ Mansagari, results of the birth yoga =+2
+!if The birth yoga is Brahma :: The person is a scholar and searches for inner knowledge. ^ Mansagari, results of the birth yoga =+2
+!if The birth yoga is Indra :: The person is happy, virtuous and able to lead. ^ Mansagari, results of the birth yoga =+2
+!if The birth yoga is Vaidhriti :: The person pleases others and still feels little thanks. Energy needs care. ^ Mansagari, results of the birth yoga =-2
+!tip Seven of the nine difficult yogas carry good lines for a birth. A yoga that is hard for a wedding day is not a hard yoga for a life.
+===
+## The yoga for a work
+!rule Kalaprakasika 33 :: Vishkumbha, Atiganda, Shula, Ganda, Vyaghata, Vajra, Vyatipata, Parigha and Vaidhriti are avoided for a new start.
+Vyatipata and Vaidhriti are avoided for their whole length. For the other seven, many calendars avoid only the first part. One ghati is 24 minutes.
+| Yoga | Part that is avoided | In hours |
+| Vishkumbha | first 3 ghatis | 1 hour 12 minutes |
+| Shula | first 5 ghatis | 2 hours |
+| Ganda, Atiganda | first 6 ghatis | 2 hours 24 minutes |
+| Vyaghata, Vajra | first 9 ghatis | 3 hours 36 minutes |
+| Parigha | first half | about 12 hours |
+| Vyatipata, Vaidhriti | the whole yoga | about 24 hours |
+^ Common tradition
+%list yogawork | The yoga at the time of a start
+!if The yoga is Vyatipata :: The day is left out for good works. ~~ the start is after noon ^ Kalaprakasika 33 =-3
+!if The yoga is Vaidhriti :: The day is left out for good works. ~~ the start is after noon ^ Kalaprakasika 33 =-3
+!if The yoga is one of the other seven difficult ones, and its first part is running :: The start waits until the first part is over. ^ Common tradition =-3
+!if The yoga is one of the other seven difficult ones, and its first part is over :: The time can be used when the star and the rising sign are good. ^ Common tradition =-1
+!if The yoga is Parigha, and its second half is running :: The second half is accepted. ^ Common tradition =~1
+!if The yoga is not one of the nine :: The yoga does not disturb the start. ^ Kalaprakasika 33 =+1
+!if The yoga is Siddhi, Siddha, Sadhya, Shubha or Shukla :: The name itself means success or goodness, and the start is supported. ^ Common tradition =+2
+!combo The yoga is Vyatipata or Vaidhriti, and the start is after noon :: The flaw becomes lighter after midday, and a simple work is possible. ^ Kalaprakasika 34 =-1
+!combo The yoga is difficult, and the karana is Vishti at the same time :: Two blocking parts meet, so the start is moved to another day. ^ Brihat Samhita 100.1-2 =-5
+===
+### A worked weighing: a wedding on 23 April 2027
+%line day=wed1 show=yoga,karana,nakshatra || **Red means that the part blocks a start.** Vyatipata runs until 14:13, and Vishti begins at 15:55.
+At 11:00 the yoga is Vyatipata. The star Anuradha is a wedding star, but the yoga blocks the hour.
+%reading list=yogawork rows=1
+Only a short window from 14:13 to 15:55 is free from both red parts. Chapter 26 checks whether this window has a good rising sign.
+!together The yoga is difficult, and its first part is over :: One point of pressure stays, so a good star and a good rising sign can carry the hour. ^ Common tradition
+!together The yoga is Vyatipata, and the star is a wedding star :: The yoga blocks the hour, so the star cannot be used until the yoga ends. ^ Kalaprakasika 33
+!together The yoga has a good name, and the karana is Vishti :: Vishti is heavier, so the start waits until it ends. ^ Modern practice
+!together The support is at least double the pressure :: The yoga does not disturb the work, or it helps a little. ^ Modern practice
+!together The pressure is at least double the support :: The yoga blocks the hour, so the start waits until it ends. ^ Modern practice
+!together Support and pressure are close to each other :: Only a simple work starts in this yoga, and only after its first part. ^ Modern practice
+!mistake A birth in a difficult yoga is told as a bad birth. :: Seven of the nine difficult yogas carry good lines for a birth.
+!mistake All nine yogas are avoided for their whole length. :: Only Vyatipata and Vaidhriti are avoided from beginning to end.
+!mistake The daily yoga is found by a subtraction. :: The positions of the Sun and the Moon are added.
+!point There are 27 yogas, and nine of them are difficult for a new start.
+!point The list for a birth and the list for a work are never mixed.
+!point The yoga and the karana are checked together, because two blocks can meet.
+?? Which two yogas are avoided for their whole length? :: Vyatipata and Vaidhriti are avoided for their whole length.
+?? Shula begins at 09:00. When does its avoided part end by the common custom? :: It ends at 11:00, because 5 ghatis are 2 hours.
+?? A client was born in Vyaghata and is afraid of it. What do you say? :: You say that Mansagari praises this birth yoga for wide knowledge and for finishing tasks.
+?? How do you calculate the yoga? :: You add the positions of the Sun and the Moon and divide by 13.333 degrees.

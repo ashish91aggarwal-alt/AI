@@ -1,0 +1,38 @@
+@ch 3 | The calendar | You find lost tithis, repeated tithis and the names of the months.
+%sheets
+%sheet easy | 3 | 15 | Lost and repeated tithis
+%drill lostrep from=0 to=4
+%sheet easy | 3 | 15 | Four more weeks
+%drill lostrep from=4 to=8
+%sheet easy | 4 | 15 | One day and two month names
+%drill months n=10 seed=1
+%sheet medium | 4 | 15 | Is there an extra month?
+A lunar month needs one Sankranti. Write the kind of each month: a normal month, an extra month or a month with two Sankrantis.
+| Number{10/60} | New moon | Sankranti in between | Next new moon | Kind of month |
+| 1 | 17 May 2026 | none | 15 June 2026 |  |
+| 2 | 15 June 2026 | 15 June and none after it | 14 July 2026 |  |
+| 3 | 4 June 2027 | 15 June 2027 | 4 July 2027 |  |
+| 4 | an example month, day 1 | day 1 and day 29 | day 30 |  |
+| 5 | an example month, day 1 | day 15 | day 30 |  |
+@@ | Number | Kind of month |
+@@ | 1 | It is an extra month, because the Sun enters no new sign. It was an extra Jyeshtha. |
+@@ | 2 | It is a normal month, because it holds one Sankranti. |
+@@ | 3 | It is a normal month. |
+@@ | 4 | It holds two Sankrantis. Such a month is very rare, and it is left out for good ceremonies. |
+@@ | 5 | It is a normal month. |
+%sheet medium | 3, 4 | 15 | Answer the question of a client
+Write one or two complete sentences for each question.
+| Number{9/100} | Question | Your answer{55} |
+| 1 | "Why does my calendar have no fifth tithi this week?" |  |
+| 2 | "My app shows Ekadashi on two days. Is it broken?" |  |
+| 3 | "My aunt in Pune says Shravana. My aunt in Varanasi says Bhadrapada. Who is right?" |  |
+| 4 | "Is an extra month a bad month?" |  |
+| 5 | "The tithi changes at 09:20. I sign at 10:00. Which tithi counts?" |  |
+@@ | Number | A good answer |
+@@ | 1 | "The fifth tithi began after one sunrise and ended before the next one. A calendar prints only the tithi of the sunrise." |
+@@ | 2 | "The Moon was slow, so Ekadashi touched two sunrises. Your app is right." |
+@@ | 3 | "Both are right. The dark half has two names, because the west ends the month at the new moon and the north ends it at the full moon." |
+@@ | 4 | "No. Weddings and home entries wait, and prayer, study and gifts go on." |
+@@ | 5 | "The new tithi counts, because it runs when you sign." |
+====
+%answers
