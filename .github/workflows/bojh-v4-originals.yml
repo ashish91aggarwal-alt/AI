@@ -1,0 +1,47 @@
+name: Export original BOJH V4 footage
+on:
+  push:
+    branches: ['video/kashi-poetry-montage']
+    paths: ['.github/workflows/bojh-v4-originals.yml']
+permissions:
+  contents: read
+jobs:
+  originals:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - name: Download full unmodified stock files
+        run: |
+          mkdir -p originals
+          python3 - <<'PY'
+          import concurrent.futures, urllib.request, pathlib, json, hashlib
+          ids=[3903719,26524715,19956329,11760272,1793318,18227144,35853610,20597715]
+          def fetch(n):
+            p=pathlib.Path('originals')/f'{n}.mp4'
+            url=f'https://www.pexels.com/download/video/{n}/'
+            req=urllib.request.Request(url,headers={'User-Agent':'ShaniEditorialReview/1.0'})
+            try:
+              with urllib.request.urlopen(req,timeout=35) as r,p.open('wb') as f:
+                if 'text/html' in r.headers.get('Content-Type',''): raise ValueError('not video')
+                size=0
+                while True:
+                  b=r.read(1048576)
+                  if not b:break
+                  size+=len(b)
+                  if size>250*1024*1024:raise ValueError('size limit')
+                  f.write(b)
+              if p.stat().st_size<10000:raise ValueError('too small')
+              return {'id':n,'file':p.name,'bytes':size,'sha256':hashlib.file_digest(p.open('rb'),'sha256').hexdigest(),'source':f'https://www.pexels.com/video/{n}/','license':'https://www.pexels.com/license/'}
+            except Exception as e:
+              p.unlink(missing_ok=True)
+              return {'id':n,'error':str(e)}
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex: results=list(ex.map(fetch,ids))
+          pathlib.Path('originals/sources.json').write_text(json.dumps(results,indent=2))
+          print(results,flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: BOJH-V4-originals
+          path: originals/
+          retention-days: 1
+          compression-level: 0
