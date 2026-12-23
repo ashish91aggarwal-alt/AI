@@ -57,6 +57,47 @@ Birth chart mein Mahadasha ke planet se Antardasha ke planet tak giniye.
 %kundli s=280 chart=suresh hl=10b || Woh poochta hai, "Mera kaam itna bhaari kyun hai?" // Pehle uske work planets ki list banaiye. // Phir periods padhiye.
 %data dasha_suresh
 **Answer.** Budh house 10 ka lord hai aur Chandra se dasve sign ka bhi lord hai. Chandra, Guru aur Shani house 10 mein hain. Surya Budh ke saath hai aur uska livelihood planet hai. Shukra Amatyakaraka hai. Mahadasha Shani ki hai, jo house 10 mein hai aur Strong hai. Yani period khud duty laata hai. House 10 ke lord Budh ki Antardasha 5 May 2027 tak hai, aur tab tak kaam sabse zyada rahega. Ketu uski list mein nahi hai. 5 May 2027 se 12 June 2028 tak woh kuch duties doosron ko dene ki koshish kar sakta hai.
+## Conditions aur unka matlab
+Pehle Mahadasha ka lord check kijiye, phir Antardasha ka lord.
+%list ch24 | Dasha ke andar ki conditions
+!if Surya ki Mahadasha ho aur Surya house 10 mein ho :: Success, steady mind aur honour milta hai. ^ Sarvartha Chintamani 13.47 =+3
+!if Chandra ki Mahadasha ho aur Chandra house 10 mein ho :: Achha naam badhta hai aur insaan achha seekhta hai. ^ Sarvartha Chintamani 13.87 =+3
+!if Mangal apne sign mein ho aur uski Mahadasha ho :: Zameen, command aur income milti hai. ^ Sarvartha Chintamani 14.6 =+3
+!if Budh dignified ho ya house 5, 9 ya 11 mein ho aur uski Mahadasha ho :: Knowledge, official support aur business profit milta hai. ^ Brihat Parashara Hora Shastra 47.62 =+3
+!if Guru dignified ho ya house 5, 9 ya 10 mein ho aur uski Mahadasha ho :: High post aur recognition milti hai. ^ Brihat Parashara Hora Shastra 47.45 =+3
+!if Shukra house 6, 8 ya 12 mein ho aur uski Mahadasha ho :: Business mein nuksan hota hai, isliye partners aur stock par dhyan dijiye. ^ Brihat Parashara Hora Shastra 47.83 =-3
+!if Shani benefic ke saath ho aur uski Mahadasha ho :: Government, iron, oil ya dark goods se luck badhta hai. ^ Sarvartha Chintamani 15.107 =+3
+!if Surya ki Mahadasha mein Guru ki Antardasha ho aur Guru house 9 ya 10 ka lord ho :: High post aur vehicles milte hain. ^ Brihat Parashara Hora Shastra 52.34 =+2
+!if Mangal ki Mahadasha mein strong Chandra ki Antardasha ho :: Promotion aur family ki khushi milti hai. ^ Brihat Parashara Hora Shastra 54.70 =+2
+!if Budh ki Mahadasha mein achhe placed Shani ki Antardasha ho :: High post aur steady position milti hai. ^ Brihat Parashara Hora Shastra 58.67 =+2
+!if Shukra ki Mahadasha mein achhe placed Guru ki Antardasha ho :: Khoyi hui position wapas aati hai aur respect badhti hai. ^ Brihat Parashara Hora Shastra 60.45 =+2
+!if Ketu ki Mahadasha mein achhe placed Shukra ki Antardasha ho :: Khoyi hui position wapas aati hai. ^ Brihat Parashara Hora Shastra 59.7 =+2
+!if Rahu ki Mahadasha mein Guru ki Antardasha ho aur Guru combust ya house 6, 8 ya 12 mein ho :: Kuch time ke liye authority kam hoti hai, isliye achhe naam ko bachayiye. ^ Brihat Parashara Hora Shastra 55.13 =-2
+!if Shani ki Mahadasha mein Budh ki Antardasha ho :: Farming, trade aur achhe conduct se income aur naam milta hai. ^ Jataka Parijata 18.124 =+2
+!if Shani ki Mahadasha mein Shukra ki Antardasha ho :: Farming, sea trade aur friends se fayda hota hai. ^ Phaladeepika 21.51 =+2
+!if Mahadasha aur Antardasha ke lords ek doosre se house 3 aur 11 mein hon :: Career mein rise aata hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 260 =+3
+%list ch24-special | Do period lords ke special combinations
+!combo Shukra aur Shani dono bahut strong hon aur ek ka period doosre ke andar chale :: Kuch time ke liye paisa tight hota hai. ^ Uttara Kalamrita 6.28 =-4
+!combo Shukra aur Shani ka period ek doosre ke andar chale, aur dono mein se ek hi strong ho :: Strong wala apna achha result deta hai. ^ Uttara Kalamrita 6.28 =+4
+!combo Mangal aur Guru strong aur achhe placed hon aur ek ka period doosre ke andar chale :: Position, khushi aur celebration aata hai. ^ Uttara Kalamrita 6.31 =+4
+!combo Rahu ya Ketu house 1, 3, 4, 7 ya 10 mein us lagna ke sabse achhe planet ke saath ho :: Uska period position aur comfort deta hai. ^ Uttara Kalamrita 6.18 =+4
+!combo {L4@10 & L10@10 & dasha=L4} House 4 aur 10 ke lords house 10 mein saath hon aur house 4 ke lord ka period chale :: High government post ko support milta hai. ^ How to Judge a Horoscope, Volume 1, by B.V. Raman, page 178 =+4
+## Ek example tol kar
+Maan lijiye ki Shukra ki Mahadasha chal rahi hai aur Shukra house 6 mein hai. Antardasha ka lord usse house 11 mein hai.
+%reading list=ch24 rows=6,16
+**Aap kya bolenge:** "Yeh job mein upar jaane ka achha time hai, par shop mein paisa lagane ka achha time nahi hai."
+!together Chalte hue period mein support bahut bada hai :: Yeh apply karne, poochhne aur results dikhane ka time hai. ^ Modern practice
+!together Chalte hue period mein pressure bahut bada hai :: Abhi ki post ko safe rakhiye, aur time ko seekhne mein lagaiye. ^ Modern practice
+!together Do period lords ka support aur pressure barabar ke paas hai :: Results parts mein aate hain. Agli Antardasha dikhati hai ki kaun si side badhegi. ^ Modern practice
+!together Mahadasha lord kaam ke liye achha ho aur Antardasha lord hard ho :: Achha frame bana rehta hai. Bade step ke liye agli Antardasha ka wait kijiye. ^ Modern practice
+!together Mahadasha lord hard ho aur Antardasha lord kaam ke liye achha ho :: Chhota rise aata hai. Isme course poora kijiye ya team badliye. ^ Modern practice
+!together Ek planet rise aur trouble dono de sakta ho :: Woh dono deta hai. Jis house se zyada strong link ho, uska result pehle dikhta hai. ^ Modern practice
+!mistake Achhi Mahadasha start hote hi aap job ka promise karte hain. :: Boliye ki applications aur mehnat ka rasta aasaan hoga.
+!mistake Aap Mahadasha padhte hain aur Antardasha bhool jaate hain. :: Antardasha dikhati hai ki abhi kya active hai.
+!mistake Aap Shani ya Rahu se client ko dara dete hain. :: Dekhiye ki planet kin houses ka lord hai aur kahan baitha hai.
+!point Period career ko tab touch karta hai jab uska planet work planets ki list mein ho.
+!point Do lords ke beech 3 aur 11 ka distance growth ke liye best hai.
+!point Period wahi result laata hai jo chart mein pehle se ho.
 ?? Work planets ki list mein pehla planet kaun sa hai? :: House 10 ka lord pehla hai.
 ?? Upar jaane ke liye do period lords ke beech best distance kya hai? :: 3 aur 11 ka distance best hai.
 ?? Period ka lord list mein nahi hai. Iska kya matlab hai? :: Us period ka main subject kaam nahi hai. Kaam bina bade badlaav ke chal sakta hai.
@@ -93,7 +134,7 @@ House ko Lagna se bhi giniye. House 10 mein Shani duty aur test laata hai. House
 %data trsat_meera
 %data trjup_meera
 Pisces ka Shani Taurus par nazar daalta hai, jo usse teesra sign hai. Aries ka Shani Taurus ya Leo ko touch nahi karta. Leo ka Guru Shukra ke saath aata hai. Virgo ka Guru Taurus par nazar daalta hai, jo usse nauva sign hai. Cancer ka Guru dono ko touch nahi karta.
-%flow 26 January 2027 tak::Shani Pisces mein aur Guru Leo mein. Dono touch karte hain. > 21 October 2027 se 24 February 2028::Shani phir se Pisces mein. Guru pehle Leo mein, phir Virgo mein. Dono touch karte hain.
+%flow 25 January 2027 tak::Shani Pisces mein aur Guru Leo mein. Dono touch karte hain. > 20 October 2027 se 23 February 2028::Shani phir se Pisces mein. Guru pehle Leo mein, phir Virgo mein. Dono touch karte hain.
 ===
 ## Teen fine checks
 ### Bindu
@@ -120,8 +161,45 @@ Yeh planets achhe period ke andar ek week chunne mein help karte hain.
 %kundli s=280 chart=arjun hl=10b || Aquarius uska house 10 hai. // Uska lord Shani Aries mein hai. // Woh months dhoondhiye jab Shani aur Guru dono Aquarius ya Aries ko touch karte hain.
 %data trsat_arjun
 %data trjup_arjun
-**Answer.** Pisces ka Shani Taurus, Virgo aur Sagittarius par nazar daalta hai, isliye touch nahi karta. Aries ka Shani birth chart ke Shani ki jagah par aata hai, isliye touch karta hai. Leo ka Guru Aquarius par aur Aries par bhi nazar daalta hai, isliye dono ko touch karta hai. Pehla common time 27 June 2027 se 21 October 2027 tak hai. Doosra 29 February 2028 se 25 July 2028 tak hai. Exams, interviews aur applications ke liye yeh achhe months hain.
+**Answer.** Pisces ka Shani Taurus, Virgo aur Sagittarius par nazar daalta hai, isliye touch nahi karta. Aries ka Shani birth chart ke Shani ki jagah par aata hai, isliye touch karta hai. Leo ka Guru Aquarius par aur Aries par bhi nazar daalta hai, isliye dono ko touch karta hai. Pehla common time 26 June 2027 se 20 October 2027 tak hai. Doosra 28 February 2028 se 24 July 2028 tak hai. Exams, interviews aur applications ke liye yeh achhe months hain.
 !caution Achhe months zyada mehnat karne ka time hain. Client ko dates ke saath ek task bhi dijiye: "June se October 2027 ke beech apne papers ready rakhiye aur zyada jagah apply kijiye."
+## Conditions aur unka matlab
+Is list ke saare houses Lagna se gine gaye hain. Transit chhota hint hai, isliye ek single line ka sirf 1 point hai.
+%list ch25 | Lagna se work houses mein transit
+!if Guru apne liye achhe sign mein house 10 se guzre :: Promotion, profit aur useful contacts milte hain. ^ Gochar Vichar, page 22 =+1
+!if Guru apne liye mushkil sign mein house 10 se guzre :: Transfer ki baat shuru hoti hai, isliye position bachayiye. ^ Gochar Vichar, page 22 =-1
+!if Guru achhe sign mein house 3 se guzre :: Seniors khush hote hain aur promotion ko support milta hai. ^ Gochar Vichar, page 16 =+1
+!if Guru achhe sign mein house 9 se guzre :: Study poori hoti hai aur government job ko support milta hai. ^ Gochar Vichar, page 21 =+1
+!if Shani achhe sign mein house 6 se guzre :: Struggle ke baad naya business, kam karz aur authority aati hai. ^ Gochar Vichar, page 19 =+1
+!if Shani lagna se house 8 se guzre :: Kaam kuch time ke liye ruk sakta hai. Papers clean aur savings ready rakhiye. ^ Gochar Vichar, page 21 =-1
+!if Shani apne liye achhe sign mein house 1 se guzre :: Ruka hua kaam poora hota hai aur influence badhta hai. ^ Gochar Vichar, page 14 =+1
+!if Surya achhe sign mein house 10 se guzre :: Ek mahine ke liye honour aur clear thinking aati hai. ^ Gochar Vichar, page 22 =+1
+!if Mangal Aries, Taurus, Virgo ya Sagittarius mein house 10 se guzre :: Jaldi success aur seniors ka support milta hai. ^ Gochar Vichar, page 22 =+1
+!if Mangal house 7 se guzre :: Partners mein jaldi jhagda hota hai, isliye naye partnership papers thoda roke rakhiye. ^ Gochar Vichar, page 9 =-1
+!if Budh apne liye achhe sign mein house 10 se guzre :: Office papers order mein aate hain. ^ Gochar Vichar, page 22 =+1
+!if Budh Capricorn, Aries, Taurus, Leo ya Sagittarius mein house 10 se guzre :: Writing aur accounts mein galti hoti hai, isliye sab do baar check kijiye. ^ Gochar Vichar, page 22 =-1
+!if Surya achhe sign mein house 3 se guzre :: Kaam jaldi hota hai aur nayi job aa sakti hai. ^ Gochar Vichar, page 16 =+1
+%list ch25-special | Transit ke special combinations
+!combo Shani aur Guru dono house 10 ya uske lord ko touch karein :: Pehli salary ya koi bada step aksar in mahinon mein aata hai. ^ Astrology of Professions, by A.K. Gour, page 40 =+2
+!combo Planet Chandra se achhi jagah par guzre, aur us sign mein uske kai bindu hon :: Naya kaam start karne ka time achha hai. ^ Phaladeepika 23.22 =+2
+!combo Guru ya Shani Chandra se achhi jagah par ho, aur doosra planet block karne wali jagah par ho :: Achha result tab tak wait karta hai jab tak block karne wala planet aage na badhe. ^ Prasna Marga 22.48 and 22.49 =~1
+## Ek example tol kar
+Maan lijiye ki Guru achhe sign mein house 10 se, Mangal house 7 se aur Surya house 3 se guzar raha hai.
+%reading list=ch25,ch25-special rows=1,10,13
+**Aap kya bolenge:** "Is mahine naye role ke liye apply kijiye. Partnership paper Mangal ke aage badhne ke baad sign kijiye."
+!together Transits mein support bahut bada hai :: Period bhi saath de to in mahinon mein applications aur meetings kijiye. ^ Modern practice
+!together Transits mein pressure bahut bada hai :: Purana kaam poora kijiye aur papers check kijiye. Naya risk wait kar sakta hai. ^ Modern practice
+!together Transits mein support aur pressure barabar ke paas hai :: Kaam bhi badhega aur log notice bhi karenge. Fast planets se week choose kijiye. ^ Modern practice
+!together Guru house 10 ko support kare aur Shani pressure de :: Insaan ko bada role milta hai, zyada kaam ke saath. ^ Prasna Marga 22.35; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 26; Modern practice
+!together Chandra se place achhi ho, par doosra planet use block kare :: Blocking planet ke hatne tak achha result ruka rehta hai. ^ Prasna Marga 22.35; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 26; Modern practice
+!together Chandra se place hard ho, par uski blocking place mein doosra planet ho :: Hard result chhota ho jaata hai. ^ Prasna Marga 22.35; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 26; Modern practice
+!together Achha transit aise period mein aaye jiska kaam se link na ho :: Achhi meeting ya offer milta hai, poora change nahi aata. ^ Prasna Marga 22.35; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 26; Modern practice
+!mistake Aap dasha ke bina transit padhte hain. :: Pehle dekhiye ki period kaam ko support karta hai kya.
+!mistake Aap sirf Chandra se ginte hain. :: Lagna se bhi giniye.
+!mistake Aap date dete hain par kaam nahi batate. :: Months ke saath ek kaam bhi bataiye.
+!point Window tab complete hoti hai jab Shani aur Guru dono house 10 ya uske lord ko touch karein.
+!point Chandra se Guru 2, 5, 7, 9 aur 11 mein achha hai, aur Shani 3, 6 aur 11 mein.
+!point Sign mein zyada bindu hon to transit strong hota hai.
 ?? Chandra se kaun si jagah Shani ke liye achhi hain? :: 3, 6 aur 11 achhi hain.
 ?? Guru house 10 ko touch karta hai aur Shani nahi karta. Kya yeh time achhe months mein count hoga? :: Nahi. Dono planets ko house 10 ya uske lord ko touch karna chahiye.
 ?? Ek sign mein planet ke 2 bindu hain. Wahan transit se kya expect karenge? :: Kam support expect karenge, chahe jagah achhi ho.
@@ -139,7 +217,7 @@ Yeh planets achhe period ke andar ek week chunne mein help karte hain.
 ## Promotion
 !rule How to Judge a Horoscope, Volume 1, by B.V. Raman, page 141 :: Surya aur Shani ke periods house 3 ko influence karein to promotion la sakte hain.
 !rule Astrology of Professions, by A.K. Gour, page 48 :: Amatyakaraka ke saath baithe planets, ya jin par Amatyakaraka ki nazar hai, unke periods upar jaane ko favour karte hain. Us time period ke lords aksar house 10, 6 ya 1 se guzarte hain.
-%steps Amatyakaraka check kijiye :: Meera ke liye yeh Guru hai, aur Guru ki Mahadasha 11 October 2027 tak hai. Yeh yes hai. || House 11 check kijiye :: Iske 35 points hain. Yeh yes hai. || Transit check kijiye :: Guru Leo se, yani uske house 1 se, 26 January 2027 tak guzarta hai. Phir 27 June 2027 se 27 November 2027 tak wahin hota hai. Yeh yes hai. || Achhe months batayiye :: Promotion maangne ke best months 27 June 2027 se 11 October 2027 tak hain.
+%steps Amatyakaraka check kijiye :: Meera ke liye yeh Guru hai, aur Guru ki Mahadasha 11 October 2027 tak hai. Yeh yes hai. || House 11 check kijiye :: Iske 35 points hain. Yeh yes hai. || Transit check kijiye :: Guru Leo se, yani uske house 1 se, 25 January 2027 tak guzarta hai. Phir 26 June 2027 se 26 November 2027 tak wahin hota hai. Yeh yes hai. || Achhe months batayiye :: Promotion maangne ke best months 26 June 2027 se 11 October 2027 tak hain.
 !example "Meera, June 2027 ke end se October ke shuru tak aapka chart bade role ko support karta hai. June mein review meeting maangiye. Teen results likhkar le jaaiye: aapne kya better kiya, kitna time bacha, aur kisko fayda hua."
 ## Transfer aur jagah badalna
 !rule Vedic Astrology lessons, by P.V.R. Narasimha Rao, page 93 :: D10 ke house 3 ya house 8 se jude planet ke period mein job change ho sakta hai.
@@ -150,7 +228,7 @@ Meera ka D10 reliable hai. Uske house 3 mein Surya aur Shukra hain. House 6 mein
 %data dasha_kavita
 %data trsat_kavita
 %data trjup_kavita
-**Answer.** Birth chart: Budh Strong hai aur house 1 ka Mangal drive deta hai, isliye yeh yes hai. Dasha: Shukra lambe pause ko samjhata hai, kyunki woh weak hai aur house 8 mein hai. House 5 ka Rahu 8 February 2028 tak hai aur learning ko suit karta hai. Guru 8 February 2028 se shuru hota hai. Woh Lagna ka lord hai, uska Amatyakaraka hai aur livelihood batata hai, isliye us date se yeh yes hai. Transit: Pisces ka Shani Virgo par nazar daalta hai, aur Aries ka Shani Gemini par, jahan Budh hai. Isliye Shani poore time uske kaam ko touch karta hai. Guru 27 November 2027 se 29 February 2028 tak Virgo mein hai. Dono 27 November 2027 se 29 February 2028 tak touch karte hain.
+**Answer.** Birth chart: Budh Strong hai aur house 1 ka Mangal drive deta hai, isliye yeh yes hai. Dasha: Shukra lambe pause ko samjhata hai, kyunki woh weak hai aur house 8 mein hai. House 5 ka Rahu 8 February 2028 tak hai aur learning ko suit karta hai. Guru 8 February 2028 se shuru hota hai. Woh Lagna ka lord hai, uska Amatyakaraka hai aur livelihood batata hai, isliye us date se yeh yes hai. Transit: Pisces ka Shani Virgo par nazar daalta hai, aur Aries ka Shani Gemini par, jahan Budh hai. Isliye Shani poore time uske kaam ko touch karta hai. Guru 26 November 2027 se 28 February 2028 tak Virgo mein hai. Dono 26 November 2027 se 28 February 2028 tak touch karte hain.
 !example "Kavita, 2027 ko seekhne mein aur do teen chhote students ya clients lene mein use kijiye. November 2027 ke end se February 2028 tak aapka chart proper start ko achha support deta hai. Tab tak aapke paas aise log honge jo aapko recommend kar sakein."
 ===
 ## Planet kis age mein mature hota hai
@@ -179,6 +257,40 @@ Imran ka birth 8 July 1997 ko hua tha. Budh uske house 10 ka lord hai aur Surya 
 %steps Kya strong rehta hai :: House 10 ke Shukra aur Guru taste, fairness aur advice dete hain. || Kaun sa period aata hai :: Guru 6 July 2028 tak hai. Uske baad unke Lagna ka lord Shani shuru hota hai. || Kaam kahan hota hai :: Shani house 4 mein hai, jo ghar, zameen aur basic schooling ka house hai. || Teen lines dijiye :: Woh ghar se advice de sakte hain, koi skill sikha sakte hain, ya chhoti property ya community project sambhal sakte hain.
 !example "Harish ji, aapka chart rukne ko nahi bolta. Woh ghar ke paas aur apni speed se kaam karne ko bolta hai. Hafte mein do subah advice ya teaching aapko achhe se suit karegi."
 !tip Kaam batane se pehle health, pension aur rest ki wish ke baare mein poochiye. Kuch log shaant life deserve karte hain aur unhe aur kuch nahi chahiye.
+## Conditions aur unka matlab
+Client jis step ke baare mein pooch raha hai, uski condition dekhiye.
+%list ch26 | Har career step ki conditions
+!if {dasha=L10 & L10@3 & L10+L3} House 10 ke lord ka period chale aur woh house 3 mein house 3 ke lord ke saath ho :: Jaldi promotions aate hain. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 262 =+2
+!if {dasha=L5 & L5@11 & L5+L11} House 5 ke lord ka period chale aur woh house 11 mein house 11 ke lord ke saath ho :: Nayi job ya business profit milta hai. ^ How to Judge a Horoscope, Volume 1, by B.V. Raman, page 225 =+2
+!if {dasha=L11 & L11+L10 or dasha=L11 & L11<>L10 or dasha=L11 & L11>L10 or dasha=L11 & L10>L11} House 11 ke lord ka period chale aur uska house 10 se link ho :: Mehnat ko recognition milti hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 379 =+2
+!if House 9 ke lord ka period Mangal ke saath chale :: Uniform wali service mein high rank ko support milta hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 199 =+2
+!if {dasha=Saturn & rising=Taurus,Gemini} Shani house 9 ka lord ho aur uska period chale :: Law officer ki post ko support milta hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 199 =+2
+!if Agli Mahadasha ka lord abhi wale lord se house 12 mein ho :: Profession mein bada change aata hai. ^ KP Astrology: The Hidden Secrets, by Rahul Kaushik, page 35 =~2
+!if Chalu planets house 2, 6, 10 aur 11 ke liye bolein :: Career mein rise aata hai. ^ KP Astrology: The Hidden Secrets, by Rahul Kaushik, page 35 =+2
+!if Chalu planets house 5, 8 aur 12 ke liye bolein :: Kaam mein dhyan chahiye, isliye resign mat kijiye. ^ KP Astrology: The Hidden Secrets, by Rahul Kaushik, page 35 =-2
+!if Chalu planets house 7, 5, 9 aur saath mein 2, 6, 10, 11 ke liye bolein :: Insaan job chhod kar business shuru karta hai. ^ KP Astrology: The Hidden Secrets, by Rahul Kaushik, page 37 =~2
+!if Transit mein Amatyakaraka chalu Chara Dasha sign ko chhuye :: Pehli salary ko support milta hai. ^ Astrology of Professions, by A.K. Gour, page 40 =+1
+!if Period lords transit mein house 1, 6 aur 10 ya unke lords ko chhuyein :: Rise dikhne lagta hai. ^ Astrology of Professions, by A.K. Gour, page 48 =+1
+%list ch26-special | Bade change ke special combinations
+!combo {L10@8 & L10=strong & dasha=L10} House 10 ka strong lord house 8 mein ho aur uska period chale :: Suspension ya pause aata hai, phir insaan wapas aata hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 264 =~4
+!combo House 8 ka lord achhe placed ho aur house 5 aur 10 ke lords ke saath ho :: Insaan kisi ke jaane ke baad uski post sambhalta hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 263 =+4
+!combo {L10+L12 & L10@12 & benefic@12 & dasha=L10} House 10 ka lord house 12 mein house 12 ke lord aur benefics ke saath ho aur uska period chale :: Second career care, hospital ya closed institution mein ho sakta hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 266 =+4
+## Ek example tol kar
+Maan lijiye ki client promotion ke baare mein poochta hai aur yeh teen lines present hain.
+%reading list=ch26 rows=3,7,11
+**Aap kya bolenge:** "Time aapko support kar raha hai. Is saal ke apne results likhiye aur abhi baat kijiye."
+!together Is step ka support bahut bada hai :: Months aur kaam bataiye, aur client ko action lene boliye. ^ Modern practice
+!together Is step par pressure bahut bada hai :: Step wait kar sakta hai. Jo skill ya paper kam hai, woh bataiye. ^ Modern practice
+!together Is step ka support aur pressure barabar ke paas hai :: Pehle chhota step lijiye, jaise naya task ya chhota trial. ^ Modern practice
+!together Birth chart promotion na dikhaye aur transit bahut achha ho :: Taareef ya naya task expect kijiye. Naye title ka promise mat kijiye. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 26; Modern practice
+!together Birth chart aur dasha rise ko support karein aur transit hard ho :: Rise delay ke saath aata hai. Papers abhi ready kijiye. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 26; Modern practice
+!together Birth chart, dasha aur transit teeno step ko support karein :: Mahine batayiye aur unme apply karne ki advice dijiye. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 26; Modern practice
+!mistake Aap har step ke liye same test use karte hain. :: Pehli job, transfer aur promotion ke houses alag hain.
+!mistake Aap ek vote se time bata dete hain. :: Teen mein se kam se kam do votes chahiye.
+!mistake Aap young client ko kisi age tak wait karne bolte hain. :: Age ko kam weight dijiye aur dasha dekhiye.
+!point Teen votes birth chart, dasha aur transit hain.
+!point Har window ke saath client ke liye ek kaam hona chahiye.
+!point Break ke baad lambe wait se chhota paid start behtar hai.
 ?? Client 30 saal ka hai aur Shani house 10 ka lord hai. Kya aap 36 tak wait karne ko bolenge? :: Nahi. Age ka weight chhota hai, aur achhi dasha result pehle la sakti hai.
 ?? Time ke clear answer ke liye kitne votes chahiye? :: Teen mein se kam se kam do votes chahiye.
 ?? B.V. Raman house 3 ke through promotion kin periods mein batate hain? :: Surya aur Shani ke periods mein.
@@ -228,6 +340,40 @@ Imran ka birth 8 July 1997 ko hua tha. Budh uske house 10 ka lord hai aur Surya 
 !caution Jise harass kiya ja raha hai, us insaan se kabhi mat boliye ki "yeh aapke stars ki wajah se hai". Zimmedaar woh hai jo harass karta hai. Aapka kaam hai client par trust karna, shaant rehna aur sahi number dena.
 ## Job jaane ke baad
 %steps Pehla hafta :: Rest kijiye, papers jama kijiye aur chhe mahine ka paisa giniye. || Doosra hafta :: Aise bees logon ko likhiye jo aapka kaam jaante hain. || Har din :: Do ghante applications kijiye aur ek ghanta kuch seekhiye. || Chart ke saath :: Aane wala supportive period aur kaam ki teen lines dikhaiye. Purane chart mein galti mat dhoondhiye.
+## Conditions aur unka matlab
+Yeh list apne liye use kijiye. Client ko line ki advice sunni chahiye, hard condition nahi.
+%list ch27 | Kaam ki problem ke peeche ki conditions
+!if {Saturn+L8 & Saturn@10} Shani house 10 mein house 8 ke lord ke saath ho :: Senior harsh hota hai, isliye likhit records rakhiye. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 257 =-3
+!if {L10+L8 & L10@10} House 10 ka lord house 8 ke lord ke saath house 10 mein ho :: Mehnat dikhti nahi, aur shortcut se legal problem aati hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 82 =-3
+!if {L10+L6+Saturn} House 10 ka lord house 6 ke lord aur Shani ke saath ho :: Insaan doosron ka kaam uthata hai aur use limit set karni hoti hai. ^ Sarvartha Chintamani 8.30 =-3
+!if {malefic@10 & malefic>10 & L10=weak} House 10 mein malefics hon, us par malefics ki nazar ho aur uska lord weak ho :: Insaan ke achhe naam ko care chahiye. ^ Jataka Parijata 15.64 =-3
+!if {Sun@10 & Saturn@10} :: Kaam par mood down hota hai. Rest aur ek trusted colleague help karte hain. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 255 =-2
+!if House 3 ka lord afflicted ho aur house 10 ka lord house 3 mein ho :: Siblings ya teammates se competition career ko slow karta hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 246 =-2
+!if {L10@4 & malefic+L10 or L10@4 & malefic>L10} House 4 mein baithe house 10 ke lord ko malefics afflict karein :: Jaldi ke faisle naam ko nuksan dete hain. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 263 =-3
+!if Period retrograde, debilitated ya haare hue planet ka ho :: Kaam mein stress hota hai, isliye bade changes mat kijiye. ^ Astrology of Professions, by A.K. Gour, page 52 =-2
+!if Period lords house 5, 6, 8 ya 12 se guzrein :: Un mahino mein job ki problem shuru ho sakti hai. ^ Astrology of Professions, by A.K. Gour, page 52 =-1
+!if Surya, Budh, Shani ya Rahu ki Mahadasha mein Mangal ki Antardasha chale :: Books position jaane ki warning deti hain. Gussa calm aur papers complete rakhiye. ^ Phaladeepika 21.5 =-2
+%list ch27-special | Problem ko kya kam karta hai
+!if {L10+Jupiter or L10+Venus or Jupiter>L10 or Venus>L10} Guru ya Shukra house 10 ke lord ke saath ho ya us par nazar daale :: Senior ya adviser se help milti hai. ^ Brihat Parashara Hora Shastra 21.4 =+3
+!if House 10 ke debilitated lord ka debilitation cancel ho :: Insaan ek baar girta hai aur phir zyada upar jaata hai. ^ Phaladeepika 7.28 =+4
+!if {L1=strong} House 1 ka lord strong ho :: Insaan problem se jaldi recover karta hai. ^ Modern practice =+2
+!if House 11 strong ho :: Friends aur contacts se agla opportunity aata hai. ^ Modern practice =+2
+## Ek example tol kar
+Suresh ko kaam bahut heavy lagta hai. Yahan Chapter 2 ki list bhi jodi gayi hai, kyunki problem ko hamesha support ke saath tolna chahiye.
+%reading chart=suresh list=ch2,ch2-special,ch27,ch27-special
+**Aap kya bolenge:** "Kaam par aapki jagah strong hai. Pressure strict senior aur zyada tasks se aata hai, isliye likhit records rakhiye aur limits tay kijiye."
+!together Soft karne wali lines problem se bahut badi hain :: Hard phase nikal jaata hai. Calm baat aur written records suggest kijiye. ^ Modern practice
+!together Problem soft karne wali lines se bahut badi hai :: Savings, papers aur doosre plan ki baat kijiye, pakke loss ki kabhi nahi. ^ Modern practice
+!together Problem aur support barabar ke paas hain :: Insaan reh sakta hai, par protection bhi chahiye. Kaam par limits tay kijiye. ^ Modern practice
+!together Ek hard sign ho aur do soft karne wale signs hon :: Mushkil phase ki baat kijiye, nuksan ki nahi. ^ Modern practice
+!together Teen hard signs hon aur kuch bhi soft na kare :: Savings, papers aur second plan ki baat kijiye. Nuksan ki date mat batayiye. ^ Modern practice
+!together Chart calm dikhe, par client insult ya danger bataye :: Client par trust kijiye. Pehle is chapter ki help list use kijiye. ^ Modern practice
+!mistake Aap hard line client ko suna dete hain. :: Uske saath wali salah dijiye.
+!mistake Aap chart se batate hain ki galti kiski hai. :: Chart sirf dikhata hai ki client ko pressure kahan lagta hai.
+!mistake Client danger ki baat kare tab bhi aap planet dhoondhte hain. :: Pehle sahi helpline dijiye.
+!point Problem ko Chapter 2 ke support ke saath toliye.
+!point Hard planet ke saath benefic ho to result soft hota hai.
+!point Zyada hard periods mein written records aur doosra plan kaam aate hain.
 ?? Kya chart dikhata hai ki conflict mein galti kiski hai? :: Nahi. Woh sirf dikha sakta hai ki client ko pressure kahan feel hota hai.
 ?? House 10 se aathva house kaun sa hai? :: House 5 hai.
 ?? Client batati hain ki senior unhe unki marzi ke against touch karta hai. Aap kya karenge? :: Reading rokenge, unki baat maanenge, aur unhe Internal Committee, SHe-Box, 181 aur 112 ke baare mein batayenge.
@@ -273,13 +419,50 @@ Sab Lagna par nazar daalte hain. Surya ke points sabse zyada hain, isliye Surya 
 ## Example: 15 August 2027 se Meera ka saal
 %data ch_year_meera_2027
 || Yearly Lagna Cancer hai. // Muntha bhi Cancer mein hai, isliye house 1 mein hai. // Year lord Surya hai, house 1 mein. // Aries house 10 hai. Shani wahan baitha hai. Uska lord Mangal house 3 mein hai.
-%steps Tone :: House 1 ka Muntha achha hai. Mehnat se result aata hai. || Change :: Muntha aur yearly Lagna dono Cancer mein hain, jo movable sign hai. Role ya jagah badal sakti hai. || Year lord :: House 1 ka Surya authority laata hai aur use saamne aane ko bolta hai. House 7 ke Chandra ke points lagbhag utne hi hain, aur woh customers aur agreements jodta hai. || Kaam :: House 10 ka Shani duty aur test laata hai. Shani Aries mein debilitated hai, isliye pehle months slow lag sakte hain. || House 10 ka lord :: House 3 ka Mangal himmat, applications aur chhoti trips pasand karta hai. || Teeno methods saath mein :: Transit ke achhe months 21 October 2027 se 24 February 2028 tak hain, aur woh isi saal ke andar aate hain.
+%steps Tone :: House 1 ka Muntha achha hai. Mehnat se result aata hai. || Change :: Muntha aur yearly Lagna dono Cancer mein hain, jo movable sign hai. Role ya jagah badal sakti hai. || Year lord :: House 1 ka Surya authority laata hai aur use saamne aane ko bolta hai. House 7 ke Chandra ke points lagbhag utne hi hain, aur woh customers aur agreements jodta hai. || Kaam :: House 10 ka Shani duty aur test laata hai. Shani Aries mein debilitated hai, isliye pehle months slow lag sakte hain. || House 10 ka lord :: House 3 ka Mangal himmat, applications aur chhoti trips pasand karta hai. || Teeno methods saath mein :: Transit ke achhe months 20 October 2027 se 23 February 2028 tak hain, aur woh isi saal ke andar aate hain.
 !example "Meera, August 2027 se shuru hone wala saal naye role ya kaam ki nayi jagah ko support karta hai. Shuru mein responsibility badhegi. October 2027 se February 2028 ke beech apply kijiye, aur sign karne se pehle nayi duties dhyan se padhiye."
 ## Practice: 8 July 2026 se Imran ka saal
 %data ch_year_imran_2026
 || Yearly Lagna Aquarius hai. // Muntha Aquarius mein hai. // Year lord Budh hai. // Tone, house 2, house 5 aur house 10 padhiye.
 **Answer.** Muntha house 1 mein hai, isliye mehnat se result aata hai. Aquarius fixed sign hai, isliye saal tikne aur banane ko support karta hai. Budh apne sign mein house 5 mein Surya ke saath hai. Isse trade skills, writing aur planning ko support milta hai. House 2 ka Shani use paise mein careful rehne ko bolta hai. House 10 Scorpio hai, aur uska lord Mangal house 4 se us par nazar daalta hai, isliye woh ghar se shop ka kaam kar sakta hai. Saal uske plan se match karta hai: job ke saath seekhna aur test karna, aur kharcha kam rakhna.
 !caution Yearly Lagna lagbhag do ghante mein badalta hai, aur kabhi woh sign ke edge par hota hai. Degree check kijiye. Woh 1 se kam ya 29 se zyada ho to birth time ko do minute aage aur peeche karke chart phir se banaiye. Uske baad hi houses par trust kijiye.
+## Conditions aur unka matlab
+Pehle year lord nikaaliye aur dekhiye ki uske saath kaun sa planet hai.
+%list ch28 | Year lord ke saath doosra planet
+!if Year lord Budh Guru ke saath ho :: Writing, teaching aur trade se fayda aur respect milti hai. ^ Varshphal, by S.P. Gaur, page 69 =+3
+!if Year lord Guru Budh ke saath ho :: Study aur dimaag ka kaam success paata hai. ^ Varshphal, by S.P. Gaur, page 70 =+3
+!if Year lord Shukra Budh ke saath ho :: Smart kaam se paisa badhta hai. ^ Varshphal, by S.P. Gaur, page 71 =+3
+!if Year lord Shukra Guru ke saath ho :: Promotion aur zyada income milti hai. ^ Varshphal, by S.P. Gaur, page 71 =+3
+!if Year lord Mangal Shani ke saath ho :: Energy kam hoti hai, isliye rest aur achhi company chahiye. ^ Varshphal, by S.P. Gaur, page 69 =-3
+!if Year lord Surya Shani ke saath ho :: Rivals pareshan karte hain, isliye seniors se polite rahiye. ^ Varshphal, by S.P. Gaur, page 67 =-3
+!if Year lord Mangal weak ho :: Jhagde se kaam ka nuksan hota hai, isliye argument se bachiye. ^ Varshphal, by S.P. Gaur, page 68 =-3
+!if Year lord Shukra weak ho :: Trade slow hota hai, isliye stock kam rakhiye. ^ Varshphal, by S.P. Gaur, page 71 =-3
+!if Year lord Shani weak ho :: Business mein caution chahiye aur izzat bachani hoti hai. ^ Varshphal, by S.P. Gaur, page 71 =-3
+!if Yearly chart ke house 1 mein Guru ho :: Business growth, promotion aur wealth aati hai. ^ Varshphal, by S.P. Gaur, page 98 =+2
+!if Yearly chart ke house 7 mein Budh, Guru, Shukra ya Chandra ho :: Partnership aur kaam ke travel se profit hota hai. ^ Varshphal, by S.P. Gaur, page 106 =+2
+!if Yearly chart ke house 2 mein Budh ho :: Baat karne aur trade se paisa aata hai. ^ Varshphal, by S.P. Gaur, page 101 =+2
+!if Yearly chart ke house 3 mein Shani ho :: Courage aur official support badhta hai. ^ Varshphal, by S.P. Gaur, page 102 =+2
+!if Yearly chart ke house 10 mein Shani ho :: Job aur factory ke kaam se fayda hota hai, aur rules dhyan se follow karne hote hain. ^ Varshphal, by S.P. Gaur, page 112 =~2
+!if Muntha ka Budh se link ho :: Media, trade aur friendship behtar hoti hai. ^ Varshphal, by S.P. Gaur, page 24 =+2
+%list ch28-special | Yearly chart ke special combinations
+!combo Yearly chart ke house 1 aur 10 ke lords exact link ki taraf badh rahe hon aur dono strong hon :: Saal ka kaam poora hota hai. ^ Tajika Neelakanthi 2.62 =+4
+!combo Dono lords link ki taraf badhein, par ek combust, debilitated ya retrograde ho :: Kaam atakta hai, isliye second attempt plan kijiye. ^ Tajika Neelakanthi 2.62 =-4
+## Ek example tol kar
+Maan lijiye ki Guru year lord hai aur uske saath Budh hai, aur yearly chart ke house 10 mein Shani hai.
+%reading list=ch28 rows=2,14
+**Aap kya bolenge:** "Yeh saal course ya certificate ke liye achha hai. Office ke rules dhyan se follow kijiye."
+!together Yearly chart mein support bahut bada hai :: Dasha saath de to yeh saal naye role ke liye achha hai. ^ Modern practice
+!together Yearly chart mein pressure bahut bada hai :: Is saal ko training, order aur savings ke liye use kijiye. ^ Modern practice
+!together Yearly chart mein support aur pressure barabar ke paas hai :: Saal mein achhe aur heavy dono mahine hain. Transits se unhe dhoondhiye. ^ Modern practice
+!together Year achha ho aur dasha hard ho :: Year relief deta hai. Naya phase shuru nahi karta. ^ Modern practice
+!together Muntha weak ho aur year lord strong ho :: Thakan ke baad bhi kaam success paata hai. ^ Modern practice
+!together Muntha achhi ho aur year lord weak ho :: Chances aate hain aur unhe use karne ke liye insaan ko prepare karna hota hai. ^ Modern practice
+!mistake Aap birth chart ke bina yearly chart padhte hain. :: Saal wahi dikhata hai jo birth chart aur dasha allow karte hain.
+!mistake Aap Muntha ko calendar year se ginte hain. :: Birthday se poore hue saal giniye.
+!mistake Ek weak saal dekhkar aap career badalne bolte hain. :: Weak saal ko training aur savings ke liye use kijiye.
+!point Muntha yearly chart ke houses 9, 10 aur 11 mein best hai.
+!point Strong year lord saal ka main kaam sambhalta hai.
+!point Ek doosre ki taraf badhne wale do lords kaam poora karwate hain.
 ?? Yearly chart kab shuru hota hai? :: Birthday ke paas, jab Surya apne birth degree par wapas aata hai.
 ?? Taurus Lagna wale insaan ke 26 saal poore hote hain. Muntha kahan hai? :: 26 ko 12 se divide kijiye. 2 bachta hai. Taurus ke do signs baad Cancer hai.
 ?? Kya achha saal kuch aisa la sakta hai jise birth chart support nahi karta? :: Nahi. Yearly chart sirf dikhata hai ki chart ka result us saal kaise aata hai.
@@ -318,6 +501,31 @@ Doosra client Delhi mein 13 March 2027 ko dopahar 2:20 baje poochta hai: "Kya mu
 || House 1 ka lord aur house 10 ka lord dhoondhiye. // Dono kahan baithe hain? // Phir house 7 aur Chandra ko dekhiye.
 **Answer.** Lagna Cancer hai, isliye Chandra house 1 ka lord hai. Aries house 10 hai, isliye Mangal house 10 ka lord hai. Chandra house 10 mein hai aur Mangal house 1 mein. Dono ne houses exchange kiye hain. Shukra house 7 mein hai aur Guru house 1 mein. House 7 ka Rahu contract ko dhyan se dekhne ko bolta hai. Answer supportive hai: "Signs achhe hain. Papers ready kijiye, contract padhiye, aur written offer aane ke baad hi resign kijiye."
 !remember Question ka chart ek hi question ka answer deta hai. Birth chart ke nature aur skills ki jagah yeh nahi le sakta.
+## Conditions aur unka matlab
+Us moment ka chart lijiye jab question poocha gaya.
+%list ch29 | Question chart ki aur conditions
+!if House 1 ka lord angle mein ho aur house 6 ya 12 ke lord ki taraf na badhe :: Abhi ki job bani rehti hai. ^ Prashna Tantra 2.56 =+3
+!if Question chart ke house 1 mein benefics hon :: Position jaldi behtar hoti hai. ^ Prasna Marga 8.29 =+2
+!if House 1, 2, 7 aur 8 mein malefics hon :: Abhi ki service strain deti hai. Poochhiye ki client pehle kya badal sakta hai. ^ Prashna Tantra 3.70 =-2
+%list ch29-special | Question chart ke special combinations
+!combo House 1 ka lord retrograde ho aur house 3 ya 9 ke planet ki taraf badhe :: Naya employer milta hai. ^ Prashna Tantra 2.56 =+4
+!combo House 1 ka lord ya Chandra house 1 mein ho, house 10 ke lord ki taraf badhe aur house 10 par achhi nazar ho :: Jis position ka question hai, woh milti hai. ^ Prashna Tantra 2.108 =+4
+## Ek example tol kar
+Maan lijiye ki client poochta hai, "Kya meri job rahegi?" House 1 ka lord angle mein hai, aur house 1, 2, 7 aur 8 mein malefics hain.
+%reading list=ch29,ch29-special rows=1,3
+**Aap kya bolenge:** "Chart dikhata hai ki job chalti rahegi, aur woh aapko thakati hai. Wahan sabse pehle aap kya badal sakte hain?"
+!together Question chart mein support bahut bada hai :: Baat achhi chal rahi hai. Is ek opening ka next step bataiye. ^ Modern practice
+!together Question chart mein pressure bahut bada hai :: Boliye "is raste se nahi", aur doosri opening dhoondhiye. ^ Modern practice
+!together Question chart mein support aur pressure barabar ke paas hai :: Boliye "abhi turant nahi". Result ke liye beech mein koi insaan ya zyada time chahiye. ^ Modern practice
+!together Lords milte hon, par Chandra weak ho :: Result late ya chhote form mein aata hai. ^ Tajika Neelakanthi 2.53; Modern practice
+!together Question chart yes kahe aur birth chart support na dikhaye :: Sirf is ek opening ki baat kijiye. Badi advice birth chart se rakhiye. ^ Tajika Neelakanthi 2.53; Modern practice
+!together Client wahi question doosre din phir poochhe :: Pehla chart rakhiye. Baar baar poochhne se answer clear nahi hota. ^ Tajika Neelakanthi 2.53; Modern practice
+!mistake Answer pasand na aaye to aap naya chart banate hain. :: Ek question ka ek hi chart banta hai.
+!mistake Aap client ke message ka time lete hain. :: Woh time lijiye jab aap question samajhte hain.
+!mistake Aap is chart se client ka poora nature batane lagte hain. :: Sirf poochhe gaye question ka answer dijiye.
+!point House 1 question poochhne wala hai, aur house 10 post hai.
+!point Dono lords milein, ek doosre ko dekhein ya houses exchange karein.
+!point Chandra dono lords ke beech message le jaata hai.
 ?? Question ke chart mein message kaun sa planet le jaata hai? :: Chandra le jaata hai.
 ?? Job ke question ke liye kin do lords ko compare karte hain? :: House 1 ke lord aur house 10 ke lord ko.
 ?? Client agle din wahi question phir se poochna chahta hai. Aap kya karenge? :: Pyaar se mana karenge. Dobara tabhi poochte hain jab baat mein kuch badla ho.
@@ -350,7 +558,7 @@ Meera ke birth ke time Chandra Aquarius mein, 23rd nakshatra Dhanishta mein tha.
 Job join karne ki list strict hai. Chhote tasks ke liye har weekday ka apna use hai. Do purani books milti julti lists deti hain.
 | Weekday | Purani books ke tasks | Aaj kaam mein use |
 | Sunday | Rulers ki service, medicine, vehicles, khareedna aur bechna likha hai. | Senior officer se meeting ki taiyari kijiye. |
-| Monday | Food, milk, kapda, water aur planting likha hai. | Food, water ya garden ka kaam shuru kijiye. |
+| Monday | Food, milk, clothes, water aur planting likha hai. | Food, water ya garden ka kaam shuru kijiye. |
 | Tuesday | Fire, metal, machines, exercise aur army lead karna likha hai. | Machines repair kijiye aur mushkil task poora kijiye. |
 | Wednesday | Study, writing, drawing, crafts, messages aur treaties likhe hain. | Applications bhejiye aur misunderstanding door kijiye. |
 | Thursday | Worship, study, ghar ka kaam aur travel likha hai. | Course shuru kijiye aur teacher se salah lijiye. |
@@ -393,6 +601,36 @@ Kavita Wednesday, 1 December 2027 ko tuition ke baare mein das families ko likhn
 ## Practice
 Client ka birth 4th nakshatra Rohini mein hua tha, aur Chandra Taurus mein tha. Company Friday, 19 February 2027 ka din deti hai. Chandra Cancer mein, Pushya mein hai, aur bright half ki 13th tithi hai. Kya yeh achha joining day hai?
 **Answer.** Pushya list mein hai. 13th tithi aur Friday allowed hain. Rohini se Pushya tak 4, 5, 6, 7 aur 8 ginte hain, yani 5. 5 bache to avoid karte hain. Chandra Taurus se teesre sign mein hai, jo achha hai. Chaar checks pass hote hain aur ek nahi. Din theek hai, aur company ne ise chuna hai, isliye client ko join karna chahiye.
+## Conditions aur unka matlab
+Do possible days compare karte time yeh lines check kijiye.
+%list ch30 | Chune hue din ki conditions
+!if Course ke start par Budh angle mein ho :: Student teacher ban sakta hai. ^ Muhurta Chintamani 5.51 =+2
+!if Course ke start par Guru angle mein ho :: Student scholar banta hai. ^ Muhurta Chintamani 5.51 =+2
+!if Course ke start par Chandra angle mein ho :: Study trade tak le jaati hai. ^ Muhurta Chintamani 5.51 =+2
+!if Course ke start par Surya angle mein ho :: Study government service tak le jaati hai. ^ Muhurta Chintamani 5.51 =+2
+!if Weekday us planet ka ho jo us din strong hai :: Us planet ka kaam achha chalta hai. ^ Muhurta Chintamani 3.19 =+1
+!if Planned hour mein Rahu Kalam chale :: Ek ghanta pehle ya baad mein shuru kijiye. ^ Kalaprakasika 33 =-1
+!if Din ka birth star count 3, 5 ya 7 ho :: Joining ke liye us din se bachiye. ^ Kalaprakasika 33 =-2
+!if Birth star count 2, 4, 6, 8 ya 9 ho :: Din insaan ko support karta hai. ^ Kalaprakasika 33 =+2
+%list ch30-special | Din ke special combinations
+!combo Nakshatra, tithi, weekday, birth star aur Chandra sab pass hon :: Din job join karne ke liye achha hai. ^ Modern practice =+4
+!combo Taurus, Gemini, Leo, Libra ya Scorpio rise kare, aur tithi 4th, 6th, 8th, 9th, 12th ya 14th na ho :: Time shop ya pehli sale ke liye achha hai. ^ Kalaprakasika 21 =+3
+## Ek example tol kar
+Maan lijiye ki ek teacher course shuru karna chahta hai. Budh angle mein hai aur birth star count 4 hai, par planned time par Rahu Kalam hai.
+%reading list=ch30,ch30-special rows=1,6,8
+**Aap kya bolenge:** "Din achha hai. Dedh ghanta baad shuru kijiye."
+!together Din ka support bahut bada hai :: Yeh din use kijiye, aur pehle paper ke liye achhi hora choose kijiye. ^ Modern practice
+!together Din par pressure bahut bada hai :: Date free ho to doosra din choose kijiye. ^ Modern practice
+!together Din ka support aur pressure barabar ke paas hai :: Din chal sakta hai. Faisla practical zaroorat se kijiye. ^ Modern practice
+!together Nakshatra achha ho aur weekday average ho :: Din use kijiye. Nakshatra ka weight zyada hai. ^ Modern practice
+!together Calendar se din achha ho, par client ke birth star ke liye achha na ho :: Date free ho to doosra din chuniye. ^ Modern practice
+!together Company ne date fix ki ho aur do checks fail hon :: Usi date par join kijiye aur calm hora chuniye. ^ Modern practice
+!mistake Achhe din ke liye aap client ko offer delay karne bolte hain. :: Company ki di hui date par join karne boliye.
+!mistake Aap calendar dekhte hain aur birth star bhool jaate hain. :: Client ke birth nakshatra se bhi giniye.
+!mistake Aap sochte hain ki achha din bura contract theek kar dega. :: Pehle papers padhiye, phir din choose kijiye.
+!point Paanch checks nakshatra, tithi, weekday, birth star aur Chandra hain.
+!point Birth star ke remainder 3, 5 aur 7 avoid kiye jaate hain.
+!point Pehle papers, phir din, aur sabse last mein hora aati hai.
 ?? Job join karne ke liye kaun si tithi avoid karte hain? :: 4th, 9th aur 14th tithi aur new Moon avoid karte hain.
 ?? Thursday ka pehla hora kis planet ka hota hai? :: Guru ka hota hai, kyunki Thursday Guru ka din hai.
 ?? Mangal ke hora ke baad kiska hora aata hai? :: Surya ka hora aata hai.

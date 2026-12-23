@@ -60,6 +60,43 @@ Table ka right side dhak dijiye aur planet ka naam bataiye.
 | "Agar yeh achha nahi dikhta, to main ise bhej nahi sakti." | Shukra |
 | "Mujhe numbers dijiye, main poori story bata doonga." | Budh |
 !tip Chart kholne se pehle planet ko suniye. Client ke apne words aur sabse strong planet match karein, to aapki reading ko do taraf se support milta hai.
+## Conditions aur unka matlab
+Pehle score table mein sabse strong planet dekhiye. Phir dekhiye ki woh house 10 se kaise juda hai.
+%list ch3 | Poore chart mein sabse aage rehne wala planet
+!if Guru ya Budh sabse strong ho aur house 10 se juda ho :: Insaan dimaag ka kaam karta hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 251 =+2
+!if Shukra sabse strong ho aur house 10 se juda ho :: Insaan art, beauty ya comfort ka kaam karta hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 251 =+2
+!if Surya, Chandra ya Mangal sabse strong ho aur house 10 se juda ho :: Insaan paise, zameen, administration ya practical matters ka kaam karta hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 251 =+2
+!if Shani sabse strong ho aur house 10 se juda ho :: Insaan lagataar mehnat se upar aata hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 251 =+2
+!if Sirf Rahu ya Ketu house 10 se juda ho :: Kaam fixed routine wala hota hai, jab tak house 10 ka lord strong na ho. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 251 =~1
+!if Guru aage ho aur Surya ya Mangal uske saath ho :: Insaan gehra sochta hai aur government ya badi body ke liye kaam karta hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 252 =+2
+!if Budh aage ho aur Surya ya Mangal uske saath ho :: Insaan ka mind scientific hota hai aur woh government ya badi body ke liye kaam karta hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 252 =+2
+!if Budh aur Mangal dono house 10 par asar daalein :: Insaan ko technical aur scientific kaam suit karta hai. ^ Jataka Parijata 15.57; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 269 =+2
+!if Shani own ya exalted sign mein house 1, 4, 7 ya 10 mein ho aur us par house 10 ke lord ki nazar ho :: Government ya badi body insaan ko honour deti hai. ^ Sarvartha Chintamani 9.20 =+2
+!if Mangal weak ho aur house 10 se uska koi link na ho :: Insaan ke ideas achhe hote hain, par use action lene wala partner chahiye. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 348 =-2
+%list ch3-special | Planets ke special combinations
+!combo {Mars=own & Mars@angle or Mars=exalted & Mars@angle} Mangal own ya exalted sign mein house 1, 4, 7 ya 10 mein ho :: Yeh Ruchaka Yoga hai, aur isse command, courage aur leadership milti hai. ^ Phaladeepika 6.4 =+4
+!combo {Mercury=own & Mercury@angle or Mercury=exalted & Mercury@angle} Budh own ya exalted sign mein house 1, 4, 7 ya 10 mein ho :: Yeh Bhadra Yoga hai, aur isse speech, study aur trade ki skill milti hai. ^ Phaladeepika 6.4 =+4
+!combo {Jupiter=own & Jupiter@angle or Jupiter=exalted & Jupiter@angle} Guru own ya exalted sign mein house 1, 4, 7 ya 10 mein ho :: Yeh Hamsa Yoga hai, aur isse knowledge aur achhe conduct se respect milti hai. ^ Phaladeepika 6.4 =+4
+!combo {Venus=own & Venus@angle or Venus=exalted & Venus@angle} Shukra own ya exalted sign mein house 1, 4, 7 ya 10 mein ho :: Yeh Malavya Yoga hai, aur isse charm, comfort aur arts mein success milti hai. ^ Phaladeepika 6.4 =+4
+!combo {Saturn=own & Saturn@angle or Saturn=exalted & Saturn@angle} Shani own ya exalted sign mein house 1, 4, 7 ya 10 mein ho :: Yeh Sasa Yoga hai, aur isse bahut workers par authority milti hai. ^ Phaladeepika 6.4 =+4
+!combo {Jupiter@Moon1,4,7,10 & Moon@Jupiter1,4,7,10} Chandra aur Guru ek doosre se house 1, 4, 7 ya 10 mein hon :: Yeh Gajakesari Yoga hai, aur insaan meeting mein achha bolta hai aur respect paata hai. ^ Phaladeepika 6.16 =+4
+!combo Lagna ya Chandra se house 3, 6, 10 aur 11 mein benefics hon :: Yeh Vasumati Yoga hai, aur apne kaam se paisa lagataar aata hai. ^ Phaladeepika 6.19 =+4
+## Ek example tol kar
+Riya ke do strong planets angles mein hain.
+%reading chart=riya list=ch3,ch3-special
+**Aap kya bolenge:** "Aap jaldi seekhti hain aur achha samjhati hain, aur log aapki knowledge ki respect karte hain. Aisa kaam chuniye jahan dono use hon."
+!together Support bahut bada hai, aur ek planet sabse alag dikhta hai :: Kaam ki pehli line isi planet ki skill par banaiye. ^ Modern practice
+!together Pressure bahut bada hai, aur main planet weak hai :: Skill ko seekhne wali cheez ki tarah bataiye, aur pehla course bataiye. ^ Modern practice
+!together Do planets ka support aur pressure barabar ke paas hai :: Aisa kaam dhoondhiye jismein dono use hon, aur hard planet ko chhota part dijiye. ^ Modern practice
+!together Sabse strong planet aur house 10 wala planet alag kaam batayein :: Sabse strong planet skill batata hai. House 10 wala planet batata hai ki log insaan ko kaise dekhte hain. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 250; Uttara Kalamrita 4.2; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 288
+!together Special yoga ho, par uska planet weak ho :: Yoga chhota result deta hai. Skill boliye aur high rank ki baat mat kijiye. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 250; Uttara Kalamrita 4.2; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 288
+!together Kai special yogas hon :: Woh success ki height badhate hain. Woh profession ka naam nahi batate. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 250; Uttara Kalamrita 4.2; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 288
+!mistake Aap ek planet ko ek hi profession bana dete hain. :: Pehle skill bataiye, phir kai fields dijiye.
+!mistake Aap purani books ke harsh words client ko suna dete hain. :: Un words ke peeche ka kaam ka style bataiye.
+!mistake Aap Rahu aur Ketu ko kaam ke liye bura maante hain. :: Dekhiye ki woh kis house mein hain aur unke sign ka lord kaun hai.
+!point Planet dikhata hai ki insaan kaise kaam karta hai, aur house dikhata hai kahan.
+!point Ek hi planet kai professions mein dikhta hai.
+!point Client ke apne words mein planet suniye.
 ?? Meera kehti hai ki use kharab process theek karna pasand hai aur slow meetings se chidh hoti hai. Kaun sa planet bol raha hai? :: Yahan Mangal bol raha hai. Woh jaldi action leta hai aur cheezein theek karta hai.
 ?? Livelihood ki purani lists mein kin do planets ka verse nahi hai? :: Rahu aur Ketu ka nahi hai. Unki lists modern hain.
 ?? "Accountant" se pehle "words aur numbers ka kaam" kyun bolna chahiye? :: Planet kaam karne ka tareeka dikhata hai. Ek hi tareeka kai professions mein hota hai.
@@ -103,6 +140,42 @@ Dekhiye, profession dekhne se pehle hi kitna pata chal gaya. Meera mein roz ke k
 %kundli s=280 chart=arjun hl=10b,6r,7b || Arjun ka Lagna Taurus hai. // Teen columns khud bhariye. // Phir table mein uske score card se match kijiye.
 %data score_arjun
 **Answer.** Strong planets hain Surya +2 ke saath, Mangal +3 ke saath, aur Shukra +1 ke saath, kyunki Shukra apne sign mein hai. Middle planets hain Chandra aur Guru 0 ke saath, aur Budh +1 ke saath. Shani −3 ke saath Weak hai aur house 9 aur 10 ka lord hai. Taurus ke liye Shani star planet hai. Yani uske kaam ka sabse helpful planet hi sabse zyada care maangta hai.
+## Conditions aur unka matlab
+Yeh lines house 10 ke lord aur khud house 10 ki condition batati hain.
+%list ch4 | House 10 ki strength ka matlab
+!if {L10=exalted & L10+Jupiter or L10=exalted & Jupiter>L10} House 10 ka lord exalted ho aur Guru uske saath ho ya us par nazar daale :: Insaan achha kaam karta hai aur uske liye honour paata hai. ^ Brihat Parashara Hora Shastra 21.14 =+3
+!if {L10=weak} :: Kaam mein rukawat aati hai aur insaan ko doosron se zyada time lagta hai. ^ Brihat Parashara Hora Shastra 21.3 =-3
+!if {L10=weak & !malefic+L10 & !malefic>L10} House 10 ka lord weak ho, par koi malefic use na chhuye :: Uske period mein medium success aur medium paisa milta hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 266 =~2
+!if House 10 ka lord do benefics ke beech mein ho :: Insaan ka achha naam hota hai aur use apni izzat ka khayal rehta hai. ^ Jataka Parijata 15.63 =+3
+!if {L10=debilitated or L10=enemy} House 10 ka lord debilitated ho ya enemy ke sign mein ho :: Insaan baar baar plan badalta hai aur use discipline banana hota hai. ^ Jataka Parijata 15.2 =-3
+!if {L10=exalted & L10@difficult} House 10 ka lord exalted ho, par house 6, 8 ya 12 mein ho :: Insaan achha kaam shuru karta hai aur adhoora chhod deta hai. Use kaam poora karna sikhaiye. ^ Jataka Parijata 15.10; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 286 =-3
+!if {L10@difficult & malefic@10 or L10@difficult & malefic>10} House 10 ka lord house 6, 8 ya 12 mein ho aur malefics house 10 ko chhuyein :: Kaafi time tak mehnat reward se zyada hoti hai. ^ Phaladeepika 6.67 =-3
+!if {Moon+Rahu & Saturn>Moon or Mercury+Rahu & Saturn>Mercury} Chandra ya Budh ke saath Rahu ho aur us par Shani ki nazar ho :: High pressure post insaan ko thaka deti hai. Calm aur clear role suit karta hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 249 =-2
+!if House 9 aur house 10 mein benefics hon, aur unke lords aur Guru strong hon :: Insaan achha kaam karta hai aur log uska example lete hain. ^ Jataka Parijata 15.11; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 286 =+2
+!if Planet birth chart mein debilitated ho aur Navamsha mein exalted ho :: Start slow hota hai, aur uske period mein trade ya farming se success aati hai. ^ Jataka Parijata 18.169 =+2
+!if Kai planets birth chart se zyada Navamsha mein strong hon :: Insaan jo bhi profession chune, usme grow karta hai. ^ Astrology of Professions, by A.K. Gour, page 27 =+2
+%list ch4-special | Strength ke special combinations
+!combo Do planets own ya exalted sign mein hon aur ek doosre se house 1, 4, 7 ya 10 mein hon :: Dono ek doosre ki help karte hain. Dasve place wala sabse zyada help karta hai. ^ Brihat Jataka 22.1 =+4
+!combo {L11@10 & L10=strong & Jupiter>L10} House 11 ka lord house 10 mein ho, house 10 ka lord strong ho aur us par Guru ki nazar ho :: Insaan apne kaam se famous hota hai. ^ Brihat Parashara Hora Shastra 21.19 =+4
+!combo {L10@9 & L1@10 & Moon@5} House 10 ka lord house 9 mein, house 1 ka lord house 10 mein aur Chandra house 5 mein ho :: Insaan jaana maana hota hai. ^ Brihat Parashara Hora Shastra 21.19 =+4
+## Ek example tol kar
+Arjun ke house 10 ka lord weak hai. Dekhiye ki support aur pressure saath mein kaise dikhte hain.
+%reading chart=arjun list=ch2,ch2-special,ch4,ch4-special
+**Aap kya bolenge:** "Aapka kaam upar jaa sakta hai, par use aapke friends se zyada time aur discipline chahiye. Ek plan poora kijiye, phir doosra shuru kijiye."
+!together Strength ki lines mein support bahut bada hai :: Insaan badi zimmedari wali post sambhal sakta hai. Growth steady rehti hai. ^ Modern practice
+!together Strength ki lines mein pressure bahut bada hai :: Career ko time, training aur ek fixed plan chahiye. ^ Modern practice
+!together House 10 ke lord ka support aur pressure barabar ke paas hai :: Result slow start ke baad aata hai. Aisa pehla step dijiye jo aasaani se poora ho. ^ Modern practice
+!together Do planets barah degrees ke andar yoga banayein :: Yoga kaam karta hai. Degrees same hon to sabse strong hota hai. ^ Uttara Kalamrita 4.32; Uttara Kalamrita 4.2; Modern practice
+!together Do planets ek sign mein hon, par barah degrees se zyada door hon :: Har planet ko alag padhiye. Pair ka result promise mat kijiye. ^ Uttara Kalamrita 4.32; Uttara Kalamrita 4.2; Modern practice
+!together Achhe yoga mein combust ya debilitated planet ho, ya house 6, 8 ya 12 ka lord ho :: Yoga thoda kharab hota hai. Apni baat ko ek level kam kijiye. ^ Uttara Kalamrita 4.32; Uttara Kalamrita 4.2; Modern practice
+!together Purana verse aur modern list alag baat kahein :: Purane verse ko aage rakhiye. Job ka naam modern list se lijiye. ^ Uttara Kalamrita 4.32; Uttara Kalamrita 4.2; Modern practice
+!together Teen ya zyada rules ek hi kaam batayein :: Confidence se boliye. Akela ek rule possibility hai. ^ Uttara Kalamrita 4.32; Uttara Kalamrita 4.2; Modern practice
+!mistake Aap bolte hain ki weak planet matlab career nahi. :: Boliye ki is planet ko zyada time aur support chahiye.
+!mistake Aap strength dekhte hain aur bhool jaate hain ki planet kin houses ka lord hai. :: Score card ke baad dono career checks kijiye.
+!mistake Aap cancelled debilitation dekhkar jaldi success expect karte hain. :: Slow start aur baad mein growth expect kijiye.
+!point Strong planet kaam achhe se sambhalta hai, aur pressure bhi.
+!point Do alag roles wala planet dono results deta hai.
+!point Strength dikhati hai ki result kitni aasaani se aayega, aur house subject dikhata hai.
 ?? Planet house 10 ka lord hai aur testing planet bhi hai. Use kya kehte hain? :: Use contested planet kehte hain. Yeh kaam ke saath friction bhi deta hai.
 ?? Debilitation ko cancelled bolne se pehle kitni conditions chahiye? :: Kam se kam do conditions chahiye.
 ?? Shukra combust ho to kya aap extra warning jodenge? :: Nahi. Uttara Kalamrita ke mutabik Shukra aur Shani apni strength rakhte hain.
