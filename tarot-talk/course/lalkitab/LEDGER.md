@@ -25,3 +25,29 @@ Checks: `node lk.js NAME`, `node year.js NAME YEAR`, `node check.js en` (planet 
 | Ch 27, 33, 36, 38 (English: Ch 14, 33) | Answers fell on the page after their questions | The practice starts on a new page |
 
 Checks: `node pairs.js` (both editions have the same drawings, tables, sources and numbers line by line), a comparison of planet names line by line, `node check.js hi`, the kit's checker, and every page looked at as a picture.
+
+## Second round: additions, quick notes and practice book
+
+| Place | Mistake or gap | Fix |
+| --- | --- | --- |
+| Ch 16 | The act for the Moon in house 6 suggested a public water place, but page 300 of Goswami and Vashisth leaves this gift out | The act is now milk for the father |
+| Ch 25 | Many popular lines about a planet in a house were not discussed | New section: every line was looked up in the 1941 book and in Goswami and Vashisth |
+| Ch 31 | Short lists of six debts exist beside the nine debts of the 1952 book | New section compares them |
+| Ch 32 | The rules about gifts that are left out were missing | New section with page 300 of Goswami and Vashisth |
+| Ch 36, 19 | The line about a fault in the home temple was not answered | New section; the old chapters on Jupiter do not contain the line |
+| Practice, sheet 60 | Saturn was used as a helper although it is exalted and so fixed | The reason is now the rule about exalted planets, Lal Kitab 1952, page 152 |
+| Practice, sheet 66 | A remedy was given to Venus, whose result is fixed | The act goes to the Moon, which is always open to a remedy |
+| Practice, sheet 61 | Mars in house 4 was called doubtful | It is debilitated and fixed, so its helper is used |
+| Practice, Ekta | The birth time stood on the border of two signs | New birth time |
+
+The answers of the drills are worked out by `drills.js` from `lk.js`, so they follow the tables of the book. `quick.sh en` writes the page numbers for the quick notes.
+
+### Hinglish round
+
+| Place | Mistake or gap | Fix |
+| --- | --- | --- |
+| All chapters, words-hi.js, drills.js | Words from the refreshed word list were still old, such as sawaal, jawab, kismat, aadat, madad, kamzor | Replaced everywhere: question, answer, luck, habit, help, weak |
+| Ch 16, 19, 25, 31, 32, 36 | The additions of the English edition were missing | Same additions, same sources |
+| Practice, Set 5 | Moon chart was called Chandra chart | Moon chart, as in Ch 29 |
+| Practice, drills | Month and mahina were both used | Mahina everywhere |
+| Practice, Sets 5 and 8 | Two planet names touched in the head of a narrow table | Smaller head in both editions |

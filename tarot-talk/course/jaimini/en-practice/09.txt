@@ -1,0 +1,39 @@
+@level 5 | Topics | You look for patterns of status and lack, and you work out the special rising signs. | recognise a raja yoga in a chart; find equal malefics in the second and eighth; work out the Hora Lagna and the Varnada Lagna
+@ch 9 | Patterns and special rising signs | Check every condition before you name a pattern.
+%sheets
+%sheet medium | 24 | 25 | Three patterns in the chart of Daksha
+%kundli s=300 chart=daksha || Daksha has the rising sign Gemini. // Check each pattern of the table. Write the planets, and then write yes or no.
+| No. | Pattern{44} | What you find{34} | Yes or no |
+| 1 | The lord of house 10 looks at house 1 from its own or exalted sign. | | |
+| 2 | Houses 1 and 7 have benefics. | | |
+| 3 | The Moon and Venus look at each other. | | |
+| 4 | The lords of houses 1 and 10 exchange their signs. | | |
+| 5 | Saturn and Ketu are in house 2. | | |
+%blank 2
+@@ | No. | What you find | Answer |
+@@ | 1 | House 10 is Pisces. Its lord Jupiter is in Sagittarius, its own sign, and looks at Gemini. | Yes |
+@@ | 2 | Venus is in house 1. The Moon and Jupiter are in house 7. | Yes |
+@@ | 3 | Venus is in Gemini and the Moon is in Sagittarius. Both signs are dual. | Yes |
+@@ | 4 | Mercury is in Aries and Jupiter is in Sagittarius. | No |
+@@ | 5 | Saturn and Ketu are together, but they are in house 10. | No |
+@@ **A sentence for Daksha:** Your work can bring you respect, and good partners help you to rise. The chance needs steady effort, and it gives most in the periods of these signs.
+%sheet medium | 24 | 20 | Equal malefics in the second and eighth
+Count the malefics in the second and in the eighth from the starting point.
+%grid 2 s=250 chart=alka_al :: **A.** Alka from the Arudha Lagna. || s=250 chart=bharat_al :: **B.** Bharat from the Arudha Lagna. || s=250 chart=lalit :: **C.** Lalit from the rising sign. || s=250 chart=daksha_al :: **D.** Daksha from the Arudha Lagna.
+| Chart{12} | Malefics in the second | Malefics in the eighth | Does the pattern form?{36} |
+| A | | | |
+| B | | | |
+| C | | | |
+| D | | | |
+@@ | Chart | Second and eighth | Answer |
+@@ | A | Ketu is in the second, and Rahu is in the eighth. | Yes. It is the mild form that many charts have. |
+@@ | B | The second is empty, and the Sun is in the eighth. | No. The numbers are not equal. |
+@@ | C | The Sun is in the second, and the eighth is empty. | No. The numbers are not equal. |
+@@ | D | Saturn and Ketu are in the second, and Rahu is in the eighth. | No. The numbers are not equal. |
+@@ **A sentence for Alka:** Money can slip away in small amounts, so put a fixed part aside on the day you are paid.
+%sheet medium | 25 | 30 | Special rising signs of three people
+%drill special chart=bharat,daksha,jatin
+%sheet easy | 25 | 15 | Eight Varnada Lagnas
+%drill varnada n=8 seed=61
+====
+%answers

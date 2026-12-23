@@ -1,0 +1,57 @@
+@ch 2 | Land and surroundings | You check the shape, the level, the soil and the road before anything else.
+%sheets
+%sheet easy | 4 | 10 | Length and width
+%drill ratio n=8 seed=2
+%sheet easy | 4 | 10 | Test the corners
+%drill cornertest n=7 seed=6
+%sheet easy | 5 | 15 | Where does the water run?
+%drill slope seed=7
+%sheet medium | 5 | 15 | Three pits
+Three families tested their soil with the same pit of 18 inches. Write the result of each test and one sentence for the family.
+| Family | After refilling | Water at sunrise | My result{40} |
+| Family 1 | Two baskets of soil are left. | A little water is still there. |  |
+| Family 2 | The pit is just full. | A little water is still there. |  |
+| Family 3 | The pit is not full. | The pit is dry. |  |
+What do you say to Family 3 about a loan for construction next week?
+%blank 2
+@@ | Family | Result |
+@@ | Family 1 | The land is of the best kind, and it passes the water test. |
+@@ | Family 2 | The land is of the middle kind, and it passes the water test. |
+@@ | Family 3 | The land is weak in both tests. |
+@@ **For Family 3:** "Please wait for a soil report from an engineer before you take the loan. The pit gives an old sign only, and the engineer can tell you how much weight the ground can carry."
+%sheet medium | 6 | 15 | Is it an obstruction?
+%drill vedha n=9 seed=11
+%sheet medium | 6 | 15 | Roads that strike a plot
+Write good or fault for each road. Then write one free step for every fault.
+| Number | Where the road ends | Good or fault? | Free step{40} |
+| 1 | It ends at the east side, near the north-east. |  |  |
+| 2 | It ends near the south-west corner. |  |  |
+| 3 | It ends at the north side, near the north-east. |  |  |
+| 4 | It comes straight into the main door. |  |  |
+| 5 | It ends at the south side, near the south-east. |  |  |
+@@ | Number | Reading | What you say |
+@@ | 1 | Good | One modern book praises this road. |
+@@ | 2 | Fault | A strong wall and thick plants reduce the dust and the noise. |
+@@ | 3 | Good | One modern book praises this road. |
+@@ | 4 | Fault | A solid gate or a small turn in the path keeps the lights and the dust away. |
+@@ | 5 | Good | One modern book calls it helpful. |
+%sheet hard | 4, 5, 6 | 30 | Choose one plot from three
+A family can buy one of these plots. All three have the same price and clear papers. The blue arrow shows where the water runs.
+%plans 3 || road=N,E flow=SW>NE :: Plot A :: It is 60 feet long and 40 feet wide. || road=W flow=NE>SW :: Plot B :: It is 45 feet long and 40 feet wide. || road=E flow=W>E shape=0,0:9,0:9,6:6,6:6,9:0,9 ghost :: Plot C :: It is 50 feet long and 40 feet wide.
+| Point | Plot A | Plot B | Plot C |
+| Length divided by width |  |  |  |
+| Shape |  |  |  |
+| Slope |  |  |  |
+| Roads |  |  |  |
+| First, second or third |  |  |  |
+**My sentence for the family:**
+%blank 2
+@@ | Point | Plot A | Plot B | Plot C |
+@@ | Length divided by width | 1.5 | 1.13 | 1.25 |
+@@ | Shape | Full rectangle | Full rectangle | South-east cut |
+@@ | Slope | North-east, best | South-west, avoid | East, good |
+@@ | Roads | Two, good | One, accepted | One, accepted |
+@@ | Choice | First | Third | Second |
+@@ **One good answer:** "Plot A has the best slope and a full shape. Plot C is also usable if the home is built as a rectangle inside it. In Plot B the level must be changed first, so ask an engineer about the cost." An engineer must test the soil of any plot that they choose.
+====
+%answers

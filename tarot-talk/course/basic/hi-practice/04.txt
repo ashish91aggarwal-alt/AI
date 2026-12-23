@@ -1,0 +1,74 @@
+@ch 4 | Nakshatra, time aur zoom charts | Yeh sheets Chapters 13 se 18 ke saath hain. Ek simple calculator paas rakhiye.
+@can Chandra ka nakshatra dhoondhna; dasha nikaalna; transit padhna; D9 mein planet ka sign dhoondhna; dosh ko shaanti se check karna
+%sheets
+%sheet easy | 13 | 10 | Nakshatras ke lords
+%drill naknumber n=14 seed=51
+%sheet medium | 13 | 20 | Chandra se nakshatra
+%drill nakshatra n=14 seed=52
+%sheet medium | 13 | 20 | Chandra se nakshatra, phir se
+%drill nakshatra n=14 seed=53
+%sheet medium | 2, 13 | 20 | Western se Indian jagah
+%drill western n=14 seed=54
+%sheet easy | 14 | 10 | Nau dashas
+Saal likhiye. Phir likhiye ki agli mahadasha kaun si hai.
+| Number | Mahadasha | Saal | Agli mahadasha |
+| 1 | Shukra |  |  |
+| 2 | Chandra |  |  |
+| 3 | Rahu |  |  |
+| 4 | Shani |  |  |
+| 5 | Ketu |  |  |
+| 6 | Surya |  |  |
+| 7 | Mangal |  |  |
+| 8 | Guru |  |  |
+| 9 | Budh |  |  |
+**Saare saal jodiye. Total kitna hai?**
+%blank 1
+@@ | Number | Mahadasha | Saal | Agli mahadasha |
+@@ | 1 | Shukra | 20 | Surya |
+@@ | 2 | Chandra | 10 | Mangal |
+@@ | 3 | Rahu | 18 | Guru |
+@@ | 4 | Shani | 19 | Budh |
+@@ | 5 | Ketu | 7 | Shukra |
+@@ | 6 | Surya | 6 | Chandra |
+@@ | 7 | Mangal | 7 | Rahu |
+@@ | 8 | Guru | 16 | Shani |
+@@ | 9 | Budh | 17 | Ketu |
+@@ Total 120 saal hai.
+%sheet hard | 14 | 20 | Birth ke time ki pehli dasha
+%drill firstdasha n=12 seed=55
+%sheet medium | 14 | 20 | Antardasha kitni lambi hai
+%drill antardasha n=15 seed=56
+%sheet easy | 15 | 15 | Aaj ke Guru aur Shani
+%drill transit n=15 seed=57
+%sheet medium | 15 | 15 | Achhe transits
+%drill goodtransit n=14 seed=58
+%sheet medium | 17 | 20 | Mangal dosh check kijiye
+%drill mangal n=12 seed=59
+%sheet hard | 18 | 25 | D9 ka sign
+%drill navamsha n=14 seed=60
+%sheet hard | 18 | 25 | D9 ka sign, phir se
+%drill navamsha n=14 seed=61
+%sheet medium | 13 to 18 | 15 | True ya false?
+True ke liye T aur false ke liye F likhiye. Har galat line ko last column mein theek kijiye.
+| Number | Line{46} | T ya F{10} | Meri correction |
+| 1 | Ek nakshatra 13 degrees aur 20 minutes ka hota hai. | | |
+| 2 | Birth nakshatra Surya ka nakshatra hota hai. | | |
+| 3 | Har insaan ki life Ketu ki dasha se shuru hoti hai. | | |
+| 4 | Sade Sati saadhe saat saal chalti hai. | | |
+| 5 | Shani Chandra se house 11 mein achha hota hai. | | |
+| 6 | Gajakesari ke liye Guru Chandra se angle mein chahiye. | | |
+| 7 | Mangal house 6 mein ho, to insaan manglik hota hai. | | |
+| 8 | Birth chart aur D9 mein planet ka sign same ho, to woh vargottama hota hai. | | |
+| 9 | D10 bachchon ka zoom chart hai. | | |
+| 10 | Akela transit bada event de sakta hai. | | |
+@@ | Number | T ya F | Sahi line |
+@@ | 1 | T | Usme 3 degrees aur 20 minutes ke chaar padas hote hain. |
+@@ | 2 | F | Woh **Chandra** ka nakshatra hota hai. |
+@@ | 3 | F | Pehli dasha birth nakshatra ke lord ki hoti hai. |
+@@ | 4 | T | Shani Chandra se houses 12, 1 aur 2 se guzarta hai. |
+@@ | 5 | T | Woh houses 3 aur 6 mein bhi achha hota hai. |
+@@ | 6 | T | Guru Chandra se house 1, 4, 7 ya 10 mein hota hai. |
+@@ | 7 | F | Houses 1, 4, 7, 8 aur 12 hain. |
+@@ | 8 | T | Aisa planet zyada strong hota hai. |
+@@ | 9 | F | D10 kaam dikhata hai, aur D7 bachche dikhata hai. |
+@@ | 10 | F | Birth chart aur dasha ka support bhi chahiye. |

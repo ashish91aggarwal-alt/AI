@@ -91,3 +91,16 @@ dt{background:var(--c);border:1px solid #cdb983;border-radius:7px;text-align:cen
 
 .gt tr.fill{height:46px}.gt tr.fill th,.gt tr.fill td{vertical-align:middle}h3.cont{font-size:16px;opacity:.8;margin-top:0!important}
 .gt thead .term{color:inherit}
+/* condition lists: condition, meaning, points */
+.gt.ifs thead th:nth-child(1){width:33%}.gt.ifs thead th:nth-child(3){width:78px;text-align:center}.gt.ifs tbody th{font-weight:600;width:33%;line-height:1.38}.gt.ifs tbody td:nth-child(3){text-align:center;vertical-align:middle}.gt.ifs td p{line-height:1.42}.gt.ifs .im{margin-top:3px}.gt.ifs .im.up>b{color:#1f6b43}.gt.ifs .im.dn>b{color:#a0461c}.gt.ifs .im.no>b{color:#5b5b66}.gt.ifs cite{display:inline;margin-left:5px}.gt td>.pt{margin:1px 0}
+.gt.co thead th{background:var(--deep)}.gt.co tbody th{background:#fff6df}
+.pt{display:inline-block;min-width:42px;padding:3px 8px;border-radius:14px;color:#fff;font-size:16px;line-height:1.3;white-space:nowrap}.pt.up{background:#1f6b43}.pt.dn{background:#a32a2a}.pt.mx{background:#7a6330}
+/* practice sheets */
+.grid{display:grid;gap:14px 18px;margin:12px 0}.grid>div{display:flex;flex-direction:column;align-items:center}.grid p{align-self:stretch;margin-top:5px;line-height:1.38}
+.shh{display:flex;gap:16px;align-items:center;border-bottom:3px solid var(--pc);padding-bottom:9px;margin-bottom:12px}.shh>i{font:700 24px/50px Cinzel;min-width:50px;height:50px;border-radius:50%;background:var(--pc);color:#fff;text-align:center}.shh h2{margin:0!important;font-size:22px;color:var(--main)}.shh .src{margin-top:3px;font-size:14.5px}.shh s{display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--gold);margin:0 9px 3px}
+.shh b{color:#2f6b4f}.shh.medium b{color:#8a6a14}.shh.hard b{color:#a5331b}.shh.form b{color:#5b4a3a}
+.anh{display:flex;gap:12px;align-items:center;border-top:2px solid #dcc995;padding-top:9px}.anh i{font:700 16px/32px Cinzel;min-width:32px;height:32px;border-radius:50%;background:var(--pc);color:#fff;text-align:center}.anh small{margin-left:auto;font:400 14px Poppins;color:#6d5a45}
+.marks{display:flex;gap:12px;margin:12px 0}.marks>div{flex:1;border:1.5px solid #dcc995;border-radius:9px;background:#fffdf7;padding:7px 12px;font-weight:600}.marks i{display:block;height:26px;border-bottom:1.5px dotted #a8956a}
+.tick>div{display:grid;grid-template-columns:22px 1fr;gap:12px;margin:9px 0;line-height:1.42}.tick i{width:20px;height:20px;border:1.8px solid var(--pc);border-radius:4px;background:#fff;margin-top:2px}
+
+.volno{font:600 22px Cinzel;color:var(--shine);letter-spacing:2px;margin:0 0 4px}
