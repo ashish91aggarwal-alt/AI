@@ -136,7 +136,8 @@ for n in P:
         g=lambda ks:J_(q for q in NINE if q!=p and (so[q]-so[p])%12 in ks);rows.append([p,SIGNS[so[p]],g((0,4,8)),g((1,)),g((11,)),g((6,))])
     T["nadi_"+n]=rows;F[n]["exch"]=[(p,q) for i,p in enumerate(NINE[:7]) for q in NINE[i+1:7] if SIGN_LORD[so[p]]==q and SIGN_LORD[so[q]]==p]
     F[n]["nadi_deg"]={p:dms(L[p]) for p in NINE};F[n]["empty_after"]=[p for p in NINE if not any((so[q]-so[p])%12==11 for q in NINE)]
-def tl(p,d): j=swe.julday(d.year,d.month,d.day,0);swe.set_sid_mode(swe.SIDM_LAHIRI);return swe.calc_ut(j,p,swe.FLG_MOSEPH|swe.FLG_SIDEREAL)[0][0]
+# the sign at the end of the Indian day, so the date is the day on which the planet changes sign in India
+def tl(p,d): j=swe.julday(d.year,d.month,d.day,18.5);swe.set_sid_mode(swe.SIDM_LAHIRI);return swe.calc_ut(j,p,swe.FLG_MOSEPH|swe.FLG_SIDEREAL)[0][0]
 for nm,p in (("Jupiter",swe.JUPITER),("Saturn",swe.SATURN)):
     rows=[["Sign entered","Date"]];d=datetime(2026,1,1);s0=int(tl(p,d)//30)
     while d<datetime(2033,1,1):
@@ -145,7 +146,7 @@ for nm,p in (("Jupiter",swe.JUPITER),("Saturn",swe.SATURN)):
     T["ingress_"+nm]=rows
 rows=[["Round","Age when it begins","When it begins for Rohan"]];v,L,so,a=ch("rohan");s=so["Jupiter"];d=birth_dt("rohan");i=1;rows.append(["1","0",nice(d)]);last=d
 while i<6:
-    d+=timedelta(days=2)
+    d+=timedelta(days=1)
     if (d-last).days>3000 and int(tl(swe.JUPITER,d)//30)==s: i+=1;rows.append([str(i),str(int((d-birth_dt("rohan")).days/365.25)),nice(d)]);last=d
 T["jup_rounds_rohan"]=rows
 # ---------------------------------------------------------------- Lal Kitab

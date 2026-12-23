@@ -44,7 +44,15 @@ Sabse achha teacher aapki apni notebook hai.
 | Kya hua | Ek saal baad likhiye, agar client batana chahe. |
 %steps Event se pehle likhiye :: Baad mein likha note nahi ginte. || Galat answer bhi likhiye :: Log hits yaad rakhte hain aur misses bhool jaate hain. || 50 readings ke baad giniye :: High Low se zyada baar sach nikle, to aapka method aapke kaam ka hai. || Ek time mein ek cheez badaliye :: Tab pata chalega ki kisse help mili.
 !caution Client ki birth details rakhne se pehle permission lijiye. Notebook mein naam mat likhiye, jaise aapne basic course ke Chapter 36 mein seekha tha.
-====
+!mistake Rule ke sirf hits ginna. :: Misses bhi likhiye, kyunki log hits yaad rakhte hain aur misses bhool jaate hain.
+!mistake Event ke baad answer likhna. :: Event se pehle date ke saath likhiye.
+!mistake Rule aadhe events mein fit ho, isliye us par trust karna. :: Use unhi charts aur galat birth times ke saath compare kijiye.
+!mistake Kai rules ek saath badalna. :: Ek cheez badaliye, tab pata chalega ki kisse help mili.
+!point Is book ka koi timing rule bada test pass nahi kar paya hai.
+!point Bahut saare tests mein kuch achhe results luck se bhi aate hain. Unhe naye logon par phir test kijiye.
+!point Season dijiye, batayiye ki aap kitne sure hain, aur ek plan jodiye jo har haal mein kaam aaye.
+!point Birth details rakhne se pehle permission lijiye, aur notebook mein naam mat likhiye.
+===
 ## Practice
 ?? Rule real time par 100 mein se 40 events par lagta hai aur galat time par 100 mein se 41 par. Kya usne koi power dikhayi? :: Nahi. Real times galat times se behtar nahi hain.
 ?? Aap 100 rules test karte hain aur teen achhe dikhte hain. Aap kya karenge? :: Un teeno ko naye logon par dobara test kijiye, kyunki kuch achhe results luck se aa jaate hain.

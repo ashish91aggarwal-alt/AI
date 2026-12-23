@@ -44,6 +44,50 @@ Har side mein ek hasta badhane se achhe results do se paanch ho jaate hain.
 Nakshatra kaise judge karein? Owner ke nakshatra se ghar ke nakshatra tak giniye aur 9 se divide kijiye. Remainder 3, 5 aur 7 nahi lete. Remainder 1, 2 aur 8 medium hain. Baaki achhe hain.
 !example Chitra se Purva Bhadrapada tak ginti 12 hai. Barah ko 9 se divide karne par 3 bachta hai. Chitra se Ardra tak ginti 20 hai, aur 20 ko 9 se divide karne par 2 bachta hai.
 !tip Yeh numbers sirf planning ke time ke liye hain. Safety, light, building law aur budget pehle aate hain. Do safe plans ka kharch barabar ho, tab calculation chunne mein help kar sakti hai.
+## Conditions aur unka matlab
+### Main door ki side kya laati hai
+%list c24-a
+!if Door east side mein hai :: Books ise success aur comfort padhti hain. ^ Books neeche =+3
+!if Door north side mein hai :: Books ise prosperity aur achhe results padhti hain. ^ Books neeche =+3
+!if Door west side mein hai :: Success zyada mehnat ke baad aati hai. ^ Books neeche =~3
+!if Door south side mein hai :: Achhe part par ho to yeh service, food, police aur medical kaam wale logon ko suit karta hai. ~+ Door wall ke achhe hisse par hai. ^ Books neeche =~3
+!if Door corner mein hai :: Books ko yeh pasand nahi, kyunki building ke corner ko strength chahiye. ~~ Entrance bright, khula aur saaf hai. ^ Books neeche =-3
+^ Rajendra Kumar Dhawan, Bhavan Bhaskar, page 57, Pramod Kumar Sinha, Vyavsayik Vastu, page 41, aur Vishwakarma Prakash 7.22
+### Door aur owner ka sign
+| Condition{36} | Matlab |
+| Owner ka sign Leo, Scorpio ya Pisces hai. | East ka door owner ko suit karta hai. |
+| Owner ka sign Cancer, Virgo ya Capricorn hai. | South ka door owner ko suit karta hai. |
+| Owner ka sign Gemini, Libra ya Sagittarius hai. | West ka door owner ko suit karta hai. |
+| Owner ka sign Aries, Taurus ya Aquarius hai. | North ka door owner ko suit karta hai. |
+^ Jyotish evam Vastu, chapter 5, page 6
+### Door ki haalat
+%list c24-c
+!if Main door baaki doors se bada hai :: Ghar ka face achha hai. ^ Books neeche =+2
+!if Door andar khulta hai :: Books ko yeh pasand hai. ^ Books neeche =+2
+!if Theek saamne sookha ped, gaddha ya pole hai :: Andar aane ki jagah disturb hoti hai, isliye ho sake to use hataiye. ~x Woh house ki height se 2 guna zyada door hai. ^ Books neeche =-2
+!if Rukawat side mein ya ghar ke peeche hai :: Koi fault nahi hai. ^ Books neeche =~2
+!if Rukawat ghar ki height ke do guna se zyada door hai :: Koi fault nahi hai. ^ Books neeche =~2
+!if Door awaaz karta hai ya mushkil se khulta hai :: Kuch aur dekhne se pehle use theek karwaiye. ^ Books neeche =-2
+^ Rajendra Kumar Dhawan, Bhavan Bhaskar, page 59 aur 63, Bhojraj Dwivedi, Sampurna Vastushastra, page 72, 77 aur 197, aur Vishwakarma Prakash 7.97-98. Aakhri line aaj ki practice hai.
+### Special combinations
+%list c24-p
+!combo Door achhe part par hai aur uski side owner ke sign ko bhi suit karti hai :: Naye ghar ke liye yeh sabse achhi choice hai. ^ Aaj ki practice =+4
+!combo Door weak part par hai par entrance bright, khula aur saaf hai :: Family achhe se reh sakti hai. ^ Aaj ki practice =+4
+!together Support pressure se bahut bada hai :: Door ya plan achhi jagah par hai, isliye kuch badalne ki zaroorat nahi hai. ^ Aaj ki practice
+!together Pressure support se bahut bada hai :: Entrance ko saaf, bright aur khula rakhiye. Naye plan mein deewar ka behtar part chun sakte hain. ^ Aaj ki practice
+!together Support aur pressure paas paas hain :: Door wahin reh sakta hai. Achhi light aur khaali rasta kaafi hain. ^ Aaj ki practice
+!together Deewar ka achha part aur owner ka sign alag baat kehte hain :: Deewar ka achha part chuniye. ^ Aaj ki practice
+!together Calculations aur budget alag baat kehte hain :: Budget chuniye. ^ Aaj ki practice
+!together Calculations aur building law alag baat kehte hain :: Law ko follow kijiye. ^ Aaj ki practice
+!together Ghar pehle se bana hua hai :: Calculations ko chhod dijiye. ^ Vishwakarma Prakash 2.47
+!mistake Deewar ke parts bahar se ginna. :: Andar khade hokar deewar ki taraf dekhiye, aur left se right giniye.
+!mistake Rent wale flat ka door badalna. :: Entrance ko saaf, bright aur khula rakhiye.
+!mistake Bane hue ghar ke liye calculations use karna. :: Inhe sirf tab use kijiye jab ghar plan ho raha ho.
+!mistake Door ke parts ke daraane wale naam dohrana. :: Achhe parts ki baat kijiye, aur baaki ko chhod dijiye.
+!point Har deewar aath barabar parts mein divide hoti hai, aur door ka beech wala point part decide karta hai.
+!point Income ka number expense ke number se bada hona chahiye.
+!point Building law, safety, light aur budget har calculation se pehle aate hain.
+!point Door kisi aur part par ho, tab bhi family us ghar mein achhi tarah reh sakti hai.
 ===
 ## Practice
 ?? East side ki deewar 32 feet lambi hai. Door ka beech North-East corner se 14 feet door hai. Yeh kaun sa part hai? :: Har part 4 feet chauda hai. 14 ko 4 se divide karne par saadhe teen aata hai, isliye door chauthe part mein hai. Yeh best jagah hai.

@@ -31,7 +31,7 @@ Ashwini Ketu ka nakshatra hai, isliye uska pehla sub bhi Ketu ka hai. Order hai 
 ### Sub lord haath se nikaaliye
 %steps Nakshatra dhoondhiye :: Dekhiye ki woh kahan se shuru hota hai aur uska lord kaun hai. || Ghataiye :: Planet ki degree mein se nakshatra ki shuruaat ghataiye. || Subs jodiye :: Nakshatra lord se shuru kijiye aur apne number ke paar hone tak lambai jodte jaaiye. || Lord padhiye :: Aapka number jis sub mein aata hai, wahi sub lord deta hai.
 !example Rohan ka Shukra Libra ki 23 degree par hai. Vishakha Libra ki 20 degree se shuru hota hai aur Guru ka hai. Farak 3 degree hai. Guru ka sub 1 degree 46 minutes 40 seconds par khatam hota hai. Shani ka sub 3 degree 53 minutes 20 seconds par khatam hota hai. Isliye Shukra ka sub lord Shani hai.
-27 nakshatras mein nau-nau subs hain, yani 243. Chhe subs ek sign se doosre sign mein jaate hain, isliye unhe do-do ginte hain. Is tarah poori table mein 249 numbers hain. Yeh table Chapter 43 mein {p43} par hai.
+27 nakshatras mein nau-nau subs hain, yani 243. Chhe subs ek sign se doosre sign mein jaate hain, isliye unhe do-do ginte hain. Is tarah poori table mein 249 numbers hain. Yeh table Chapter 45 mein {p45} par hai.
 ===
 ## Rohan ke planets
 %data kpl_rohan
@@ -43,7 +43,43 @@ Ashwini Ketu ka nakshatra hai, isliye uska pehla sub bhi Ketu ka hai. Order hai 
 | Sub lord | Yeh batata hai ki question ke liye result achha hai ya bura. | Yeh nal kholne wala haath hai. |
 ^ K. S. Krishnamurti, Krishnamurti Paddhati Reader 2 aur Reader 3
 !caution Ek sub 40 minutes of degree jitna chhota ho sakta hai. Lagna itni doori teen minute se kam time mein paar kar leta hai. Is system ko minute tak sahi birth time chahiye. Time andaaze se ho, to Chapter 14 ka number method use kijiye.
-====
+## Conditions aur unka matlab
+### Star lord aur sub lord saath mein
+%list c10-a
+!if Star lord question ke liye achha hai aur sub lord bhi achha hai :: Result aata hai aur insaan usse khush hota hai. ~~ Planet debilitated hai. ^ K. S. Krishnamurti, Krishnamurti Paddhati Reader 3 =+3
+!if Star lord question ke liye achha hai aur sub lord achha nahi hai :: Baat shuru hoti hai, par us mein loss ya disappointment hota hai. ^ K. S. Krishnamurti, Krishnamurti Paddhati Reader 3 =-3
+!if Star lord achha nahi hai aur sub lord achha hai :: Insaan ko thode time ka aaram milta hai, jabki aage ka time mushkil rehta hai. ^ K. S. Krishnamurti, Krishnamurti Paddhati Reader 3 =~3
+!if Star lord aur sub lord dono question ke against hain :: Is planet se result ki expectation mat rakhiye. ^ K. S. Krishnamurti, Krishnamurti Paddhati Reader 3 =-3
+### Is school mein planet ki strength
+%list c10-b
+!if Planet exalted hai ya own sign mein hai :: Result bada hota hai. Woh question ke liye achha ya bura, dono ho sakta hai. ^ K. S. Krishnamurti, Krishnamurti Paddhati Reader 6 =~2
+!if Planet debilitated hai :: Result chhota hota hai. Woh question ke liye achha ya bura, dono ho sakta hai. ^ K. S. Krishnamurti, Krishnamurti Paddhati Reader 6 =~2
+!if Debilitated planet ka star lord exalted hai :: Woh keemti result deta hai. ^ K. S. Krishnamurti, Krishnamurti Paddhati Reader 6 =+2
+!if Exalted planet ka star lord debilitated hai :: Woh limited result deta hai. ^ K. S. Krishnamurti, Krishnamurti Paddhati Reader 6 =-2
+!if Birth chart mein planet retrograde hai :: Kuch nahi badalta, isliye use baaki planets ki tarah padhiye. ^ K. S. Krishnamurti, Krishnamurti Paddhati Reader 6 =~2
+### Cusp ke paas ki jagah
+| Condition{36} | Matlab |
+| Planet agle cusp se 3 degrees 20 minutes se kam pehle hai. | Woh agle house ka result bhi deta hai. |
+| Sub lord ke apne nakshatras mein koi planet nahi hai. | Woh us cusp ke house ka strong giver ban jaata hai. |
+| Do planets ek nakshatra mein 2 degrees ke andar hain. | Woh apna result share karte hain. |
+| Do planets 2 degrees se zyada door hain. | Woh bahut kam mix hote hain. |
+^ Tin Win, KP for Beginners, page 68, aur M. P. Shanmugam, Astro Secrets, page 84
+!together Support pressure se bahut bada hai :: Planet mein apna result dene ki power hai, aur sub lord use confirm karta hai. ^ Aaj ki practice
+!together Pressure support se bahut bada hai :: Planet dheere bolta hai, isliye chhota result maaniye. ^ Aaj ki practice
+!together Support aur pressure paas paas hain :: Teen lords mein se ek help karta hai aur ek rokta hai. Final baat sub lord ki maaniye. ^ Aaj ki practice
+!together Planet apne hi nakshatra mein hai :: Uska sub lord star lord ki jagah le leta hai. ^ Suresh Shahasane, Krishnamurti Phaladesh Pranali part 2, page 12
+!together Planet apne hi nakshatra aur apne hi sub mein hai :: Agla chhota part star lord ki jagah le leta hai. ^ Suresh Shahasane, Krishnamurti Phaladesh Pranali part 2, page 12
+!together Planet, star lord aur sub lord alag-alag baat kehte hain :: Star lord subject batata hai aur sub lord final baat kehta hai. ^ K. S. Krishnamurti, Krishnamurti Paddhati Readers 3 aur 6
+!together Planet ki strength aur sub lord ka faisla alag hain :: Sub lord ko follow kijiye. Strength sirf yeh dikhati hai ki kitna aayega. ^ K. S. Krishnamurti, Krishnamurti Paddhati Readers 3 aur 6
+!mistake App ko Lahiri setting par chhod dena. :: Krishnamurti setting aur Placidus houses chuniye.
+!mistake Har house ko 30 degree dena. :: Cusps ki table se padhiye ki har house kahan se shuru hota hai.
+!mistake Is drawing ke box se planet ka sign padhna. :: Sign degrees wali table se padhiye.
+!mistake Andaaze wale birth time ke saath sub lords use karna. :: Chapter 14 ka number method use kijiye.
+!point Planet source dikhata hai, star lord subject dikhata hai, aur sub lord decide karta hai.
+!point Sub ki lambai Vimshottari dasha mein uske planet ke saalon ke hisaab se hoti hai.
+!point Lagna ki degree chhote sub ko teen minutes se kam mein paar karti hai, isliye time minute tak sahi hona chahiye.
+!point Planet basic chart mein ek house mein aur yahan doosre house mein ho sakta hai.
+===
 ## Practice
 ?? Is system mein sign aur house mein kya farak hai? :: Sign hamesha 30 degree ka hota hai. House apne cusp se agle cusp tak hota hai, isliye uska size badal sakta hai.
 ?? Rohan ka Shani yahan house 9 mein aur basic chart mein house 10 mein kyun hai? :: Basic chart mein poora Pisces house 10 hai. Is chart mein house 10 Pisces mein 7 degree 59 minutes se shuru hota hai, aur Shani usse pehle hai.

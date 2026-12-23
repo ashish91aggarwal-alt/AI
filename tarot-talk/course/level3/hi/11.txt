@@ -32,9 +32,59 @@ Rahu aur Ketu kisi sign ke lord nahi hain. Woh agent ki tarah kaam karte hain.
 !example Rohan ka Rahu Virgo mein Chandra ke saath hai. Uska star lord Chandra hai, jo house 4 mein baitha hai aur house 2 ka lord hai. Isliye uske strong houses 4 aur 2 hain. Virgo ka lord Budh house 6 mein hai aur house 1 aur 4 ka lord hai. Isliye house 1 aur 6 uske weaker houses hain.
 ## Planet apne hi nakshatra mein
 Jab planet khud apna star lord ho, to uske saare results khud usi se aate hain. Rohan ka Shani Shani ke nakshatra mein hai. Woh sirf house 8 aur 9 deta hai, aur unhe strongly deta hai.
-## Meera ke chart par practice
-%kundli s=280 lagna=5 t=1:Guru,Shukra;4:Rahu;6:Chandra,Shani;10:Mangal,Ketu;12:Surya,Budh || Yeh Krishnamurti system mein Meera ka chart hai. // Unka Budh Cancer mein hai aur uska star lord Shani hai. // Shani house 6 mein baitha hai aur house 6 aur 7 ka lord hai. Budh house 12 mein baitha hai aur house 2 aur 11 ka lord hai.
-%data sig_meera
+## Conditions aur unka matlab
+### Period mein star lord ka house kya laata hai
+Yeh list us planet ke liye padhiye jiska main period ya sub-period chal raha hai. Dekhiye ki uska star lord kis house mein baitha hai aur kin houses ka lord hai.
+| Condition{36} | Matlab |
+| Star lord house 1 deta hai. | Result insaan ki apni mehnat se aata hai. |
+| Star lord house 2 deta hai. | Paisa, family life aur speech active hote hain. |
+| Star lord house 3 deta hai. | Travel, writing, agencies aur bhai-behen active hote hain. |
+| Star lord house 4 deta hai. | Ghar, vehicle, maa aur padhai active hote hain. |
+| Star lord house 5 deta hai. | Bachche, art, love aur speculation active hote hain. |
+| Star lord house 6 deta hai. | Service, loans aur contests active hote hain, aur aksar paisa aata hai. |
+| Star lord house 7 deta hai. | Partner, clients aur business active hote hain. |
+| Star lord house 8 deta hai. | Insurance, inheritance aur achanak badlav active hote hain. |
+| Star lord house 9 deta hai. | Lambi journeys, teachers aur higher study active hote hain. |
+| Star lord house 10 deta hai. | Kaam, naam aur position active hote hain. |
+| Star lord house 11 deta hai. | Gains, friends aur wishes active hote hain. |
+| Star lord house 12 deta hai. | Kharch, investments aur foreign jagahein active hoti hain. |
+^ K. S. Krishnamurti, Krishnamurti Paddhati Reader 3
+### Star lord se achhe results
+%list c11-b
+!if Star lord Surya hai aur house 10 ya 11 deta hai :: Insaan ko promotion, government ka support aur self-confidence milta hai. ^ Books neeche =+2
+!if Star lord Chandra hai aur house 3 ya 7 deta hai :: Insaan travel karta hai, achhi sales karta hai aur kai cheezon mein invest karta hai. ^ Books neeche =+2
+!if Star lord Mangal hai aur house 6 ya 10 deta hai :: Insaan contests jeetta hai aur zameen, tools ya business se kamata hai. ^ Books neeche =+2
+!if Star lord Budh hai aur house 3 ya 11 deta hai :: Insaan ko writing, agencies, maths aur friends se gain hota hai. ^ Books neeche =+2
+!if Star lord Guru hai aur house 2, 6 ya 11 deta hai :: Insaan achha kamata hai, loan aasaani se paata hai aur banks ya advice se gain karta hai. ^ Books neeche =+2
+!if Star lord Shukra hai aur house 4, 7 ya 10 deta hai :: Insaan ko achha ghar, cash profit aur respect milti hai. ^ Books neeche =+2
+!if Star lord Shani hai aur house 3 ya 10 deta hai :: Insaan purane saamaan, iron, cement aur lagataar devotion mein success paata hai. ^ Books neeche =+2
+!if Star lord Ketu hai aur house 3, 6 ya 10 deta hai :: Insaan mein intuition hoti hai, woh disputes jeetta hai aur use authority pasand hoti hai. ^ Books neeche =+2
+^ Suresh Shahasane, Krishnamurti Phaladesh Pranali part 2, page 22 se
+### Special combinations
+%list c11-p
+!combo Planet house 2 deta hai aur uska sub lord house 6 deta hai :: Insaan loan leta hai. ^ K. S. Krishnamurti, Krishnamurti Paddhati Reader 3 =~4
+!combo Planet house 2 deta hai aur uska sub lord house 8 ya 12 deta hai :: Insaan loan deta hai ya loan lautata hai. ^ K. S. Krishnamurti, Krishnamurti Paddhati Reader 3 =~4
+!combo Planet house 2 deta hai aur uska sub lord house 11 deta hai :: Paisa insaan ke paas tikta hai. ^ K. S. Krishnamurti, Krishnamurti Paddhati Reader 3 =+4
+!combo Planet house 2 deta hai aur uska sub lord house 4 aur 11 deta hai :: Insaan ghar ya vehicle khareedta hai. ^ K. S. Krishnamurti, Krishnamurti Paddhati Reader 3 =+4
+!combo Planet house 7 deta hai aur uska sub lord house 2 ya 11 deta hai :: Milan ya shaadi hoti hai. ^ K. S. Krishnamurti, Krishnamurti Paddhati Reader 3 =+4
+!combo Planet house 7 deta hai aur uska sub lord house 6 ya 12 deta hai :: Doori ya separation aata hai. ^ K. S. Krishnamurti, Krishnamurti Paddhati Reader 3 =-4
+!together Support pressure se bahut bada hai :: Planet apne period mein apne strong houses ka result la sakta hai. ^ Aaj ki practice
+!together Pressure support se bahut bada hai :: Is planet ka period results se pehle duties laata hai. ^ Aaj ki practice
+!together Support aur pressure paas paas hain :: Period results aur duties dono laata hai. Sub lord dikhata hai ki kaun sa tikta hai. ^ Aaj ki practice
+!together House ke andar ek planet hai aur uska lord kahin aur hai :: Andar wale planet ko zyada weight dijiye. ^ K. S. Krishnamurti, Krishnamurti Paddhati Readers 3 aur 5 aur M. P. Shanmugam, Astro Secrets, page 315
+!together Ek planet us planet ke nakshatra mein hai jo house ke andar hai :: Is planet ko sabse zyada weight dijiye. ^ K. S. Krishnamurti, Krishnamurti Paddhati Readers 3 aur 5 aur M. P. Shanmugam, Astro Secrets, page 315
+!together Rahu ya Ketu kisi planet ke sign mein hai :: Us planet se pehle Rahu ya Ketu ko lijiye. ^ K. S. Krishnamurti, Krishnamurti Paddhati Readers 3 aur 5 aur M. P. Shanmugam, Astro Secrets, page 315
+!together Rahu aur Ketu dono ek planet ke liye kaam karte lagte hain :: Rahu result ko zyada strong tareeke se laata hai. ^ K. S. Krishnamurti, Krishnamurti Paddhati Readers 3 aur 5 aur M. P. Shanmugam, Astro Secrets, page 315
+!together Ek planet ke paas help karne wale aur rokne wale, dono houses hain :: Uska sub lord batata hai ki kaun sa side jeetta hai. ^ K. S. Krishnamurti, Krishnamurti Paddhati Readers 3 aur 5 aur M. P. Shanmugam, Astro Secrets, page 315
+!mistake Star lord ke house se pehle planet ka apna house padhna. :: Star lord se shuru kijiye. Planet khud doosre number par aata hai.
+!mistake House ke lord ko uska sabse strong planet samajhna. :: Yaad rakhiye ki lord fourth aur sabse weak grade hai.
+!mistake Khaali house mein pehle do grades dhoondhna. :: Seedha uske lord ke nakshatras par jaaiye, phir lord par.
+!mistake Rahu aur Ketu ko baaki planets ki tarah padhna. :: Pehle unke saath wale planets padhiye, phir unka star lord aur phir unka sign lord.
+!point Planet sabse pehle apne star lord ka result deta hai.
+!point Pehla grade woh planet hai jo house mein baithe planet ke nakshatra mein ho.
+!point Strong houses star lord se aate hain, aur weaker houses planet se khud aate hain.
+!point Help karne wale aur rokne wale houses ke beech sub lord decide karta hai.
+===
 ?? Meera ke Budh ke strong houses kaun se hain? :: Star lord Shani house 6 mein baitha hai aur house 6 aur 7 ka lord hai. Isliye strong houses 6 aur 7 hain.
 ?? Uske weaker houses kaun se hain? :: Budh house 12 mein baitha hai aur house 2 aur 11 ka lord hai. Isliye weaker houses 2, 11 aur 12 hain.
 ?? Meera ke Mangal ke liye aap pehle kya padhenge? :: Uska star lord Chandra house 6 mein baitha hai. Isliye house 6, yani service aur mehnat, pehle aata hai.
