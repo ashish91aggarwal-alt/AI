@@ -53,5 +53,19 @@ Ek family inme se ek plot khareed sakti hai. Teeno ka price ek jaisa hai aur pap
 @@ | Roads | Do, achhi | Ek, theek | Ek, theek |
 @@ | Choice | First | Third | Second |
 @@ **Ek achha answer:** "Plot A ki slope sabse achhi hai aur shape poora hai. Plot C bhi chalega, agar ghar uske andar ek rectangle mein bane. Plot B mein pehle level badalna padega, isliye engineer se kharcha poochiye." Family jo bhi plot chune, uski mitti ka test engineer se zaroor hona chahiye.
+%sheet easy | 4 | 15 | Plot ki shape ka matlab
+%drill condmean list=shapes n=10 seed=32
+%sheet easy | 5 | 15 | Slope aur mitti ka matlab
+%drill condmean list=slopes,soil n=10 seed=33
+%sheet easy | 6 | 15 | Roads aur aas-paas ka matlab
+%drill condmean list=roads,around,trees n=10 seed=34
+%sheet medium | 4, 5, 6 | 15 | Zameen ke special combinations
+%drill condmean list=shapes-combos,land-combos,around-combos n=8 seed=35
+%sheet hard | 4, 5, 6, 26 | 25 | Pehle plot ko weigh kijiye
+Ek family yahan agle saal ghar banana chahti hai.
+%drill homeweigh list=shapes,slopes,soil,land-combos,roads,around,trees rows=2,49,55,69,81 cover=19,27
+%sheet hard | 4, 5, 6, 26 | 25 | Doosre plot ko weigh kijiye
+Seller kehta hai ki yeh plot bahut sasta mil raha hai.
+%drill homeweigh list=shapes,soil,land-combos,roads,around rows=15,42,53,59,65 cover=21
 ====
 %answers

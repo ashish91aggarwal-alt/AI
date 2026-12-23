@@ -30,5 +30,16 @@ A family wants to begin at this hour. The owner has Leo rising. Check the five p
 @@ | Kind planets | Jupiter is in house 1, Mercury and Venus are in house 4 and the Moon is in house 7. | Good |
 @@ | Hard planets | The Sun is in house 3, Mars is in house 6 and Saturn is in house 11. | Good |
 @@ **Your answer:** "The day and the rising sign are good, but house 8 should be empty. Let us look at another hour or another day." At another hour the houses change, so you check the whole chart again.
+%sheet easy | 19, 20 | 15 | What the parts of a day mean
+%drill condmean list=day-parts,suits n=10 seed=52
+%sheet medium | 21 | 20 | What a starting chart means
+%drill condmean list=start-chart,start-strength n=12 seed=53
+%sheet medium | 22 | 15 | What an entry chart means
+%drill condmean list=entry-chart n=7 seed=54
+%sheet medium | 19, 20, 21, 22 | 20 | Special combinations of dates
+%drill condmean list=suits-combos,day-combos,start-combos,entry-combos n=10 seed=55
+%sheet hard | 20, 26 | 20 | Weigh a day
+The owner wants to begin on this day because the workers are free.
+%drill homeweigh list=day-parts,day-combos rows=8,11,17 cover=2,9
 ====
 %answers

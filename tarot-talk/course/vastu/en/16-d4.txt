@@ -32,6 +32,34 @@ One part of the rising sign is 7.5 degrees wide, and the rising sign crosses it 
 ## Another way to make a D4
 V. P. Goel's Saral Jyotish 6, page 38, also describes a cyclical D4 for property. It counts the parts in a continuous row through the zodiac. This course uses the Parashara D4, because it is the common setting in most free apps. Write the method in your notes, and do not mix two D4 charts in one reading.
 ===
+## If this is present, it means this
+Check the birth time first. After that, read house 4 of the D4 with this list.
+%list d4 | What the D4 tells you
+!if Benefics join or look at house 4 and its lord in the D4 :: Fixed property is supported. ^ Saral Jyotish, page 68 =+3
+!if The lord of house 4 of the D4 is in house 1, 4, 5, 7, 9 or 10 of the D4 :: Property has a firm place in the zoom chart. ^ Modern practice =+3
+!if The lord of house 4 of the D4 is in house 6, 8 or 12 of the D4 :: Property needs loans, repairs or a move before it settles. ~~ a benefic looks at it ^ Modern practice =-3
+!if Mars is in house 4 of the D4 :: Land is possible, and the building work needs patience. ^ Modern practice =~2
+!if Saturn is in house 4 of the D4 :: An old or a slowly built home suits the person. ^ Modern practice =~2
+!if Jupiter or Venus is in house 4 of the D4 :: Comfort at home gets support. ~~ the planet is debilitated ^ Saral Jyotish, page 68 =+2
+!if The rising degree is within one degree of 7.5, 15 or 22.5 :: The rising sign of the D4 can be wrong, so do not use its houses. ^ Modern practice =~1
+%list d4-combos | Special combinations of the birth chart and the D4
+!combo Jupiter is weak, and a malefic is in house 4 of the D4 :: Property may come, but life in it is less comfortable. ^ Saral Jyotish, page 68 =-3
+!combo An exalted planet is linked with house 4 of the D4 :: The home is grand, and it is owned only when the aspects support it. ^ Saral Jyotish, page 73 =+4
+!combo The birth chart supports a home, and the D4 also supports it :: The answer is a clear yes. ^ Modern practice =+5
+!combo The birth chart supports a home, and the D4 does not :: The wish is present, but the property needs more effort. ^ Modern practice =~3
+!combo The birth chart does not support a home, and the D4 does :: Help may come, but the birth chart keeps the larger weight. ^ Modern practice =~3
+!combo Neither chart supports a home :: Renting is the better plan now. Check the time again when a new dasha begins. ^ Modern practice =-4
+!combo The same planet rules house 4 in the birth chart and in the D4 :: This one planet carries the whole subject, so its strength decides. ^ Modern practice =+3
+!together The same planet rules house 4 in the birth chart and in the D4 (+3). The lord of house 4 of the D4 is in house 1, 4, 5, 7, 9 or 10 of the D4 (+3). Jupiter or Venus is in house 4 of the D4 (+2) :: One planet carries the whole subject, and the D4 supports it in two ways. If the birth chart also agrees, the answer is a clear yes. **Support is 8, and pressure is 0.** ^ Modern practice
+!together The birth chart supports a home, and the D4 does not (±3). Saturn is in house 4 of the D4 (±2) :: The wish is real, and it needs more work. An older home can suit the person. **Support is 5, and pressure is 5.** ^ Modern practice
+!together Neither chart supports a home (−4). Mars is in house 4 of the D4 (±2) :: Both charts ask for patience. Renting is the better plan for now. **Support is 2, and pressure is 6.** ^ Modern practice
+!mistake You read the D4 without the birth chart :: The birth chart speaks first, and the D4 confirms it.
+!mistake You trust the D4 houses when the birth time is only a guess :: Check the birth time and the distance from a border first.
+!mistake You use the strength of the birth chart inside the D4 :: In the D4 you look at sign, house and company.
+!point The D4 is for home, land and property only.
+!point Close to 7.5, 15 or 22.5 degrees, give the D4 less weight.
+!point When the charts differ, the birth chart keeps more weight.
+===
 ## Practice
 %kundli s=290 lagna=7 t=1:Mars hl=4b || Geeta's D4 has Libra as the rising sign. Only Mars is shown here. The lord of birth house 4 is Mars, and it is in house 1 of the D4. The lord of house 4 of this D4 is Saturn, and it is also in house 1.
 ?? A planet is at 4 degrees of Taurus. Which D4 sign does it get? :: It is in the first part, so it stays in Taurus.

@@ -53,6 +53,44 @@ Tukde ko pehchanne ka ek practical tareeka aadhe ka hai. Bahar nikla hissa apni 
 ## Paas wali zameen khareedna
 !rule Sampurna Vastushastra by Bhojraj Dwivedi, page 99 :: Apne plot se lagi east ya north ki zameen khareedne layak hai. North-east ka tukda zyada price par bhi theek hai.
 !rule Sampurna Vastushastra by Bhojraj Dwivedi, page 154 :: Apne ghar ke north-east mein khuli zameen ho, to use mat bechiye.
+===
+## Agar yeh ho, to iska matlab yeh hai
+Plot ki outline dekhiye, aur jo line us par fit ho use dhoondhiye.
+%list shapes | Shape kya batati hai
+!if Plot square hai :: Yeh ghar ke liye sabse achhi shape hai. ^ Vishwakarma Prakash 1.27; Manasara 4.2; Samarangana Sutradhara, chapter 8 =+3
+!if Plot rectangle hai, aur uski length width ke double se zyada nahi hai :: Yeh ek comfortable ghar ko support karta hai. ^ Mayamata 3.1; Manasara 35.18; Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 83 =+3
+!if Plot ki length width ke double se zyada hai :: Yeh ghar ko achha support nahi deta, isliye chhote hisse par building banaiye. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 86; Vyavsayik Vastu by Pramod Kumar Sinha, page 95 =-2
+!if Plot front mein patla aur peeche chauda hai :: Family ko comfort, property aur peace milta hai. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 87 =+2
+!if Plot front mein chauda aur peeche patla hai :: Yeh ghar ke liye weak hai aur business ke liye achha hai. ~x chauda front north-east ki taraf khulta hai ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 79 =-2
+!if Plot mein teen sides hain :: Family life ko kam support milta hai, isliye purani books ghar ke liye yeh plot nahi chuntin. ^ Vishwakarma Prakash 1.28; Mayamata 3.12; Manasara 4.23 =-3
+!if Plot cart, drum ya soop jaisa dikhta hai :: Comfort aur savings kam hote hain, isliye purani books ghar ke liye yeh plot nahi chuntin. ^ Vishwakarma Prakash 1.28 aur 1.44; Mayamata 3.14; Manasara 4.23 =-3
+!if Plot gol hai :: Vishwakarma Prakash ise accept karti hai, lekin Mayamata aur Manasara ghar ke liye ise nahi chuntin. ^ Vishwakarma Prakash 1.27; Mayamata 3.12; Manasara 4.23 =~1
+!if Plot mein chhe ya aath barabar sides hain :: Ek modern book ise lucky aur progress ke liye achha maanti hai. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 86 =+1
+!if Plot beech mein utha hua hai :: Mayamata aur Manasara ise nahi chuntin, aur ek modern book ise energy aur anaaj ke liye achha maanti hai. ^ Mayamata 3.12; Manasara 4.23; Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 154 =~1
+!if Plot beech mein dhansa hua hai :: Wahan paani jama hota hai aur centre geela rehta hai, isliye ghar ke liye yeh plot nahi chunte. ~! Building banane se pehle yeh jagah bharkar level ki ja sakti hai. ^ Mayamata 3.14 =-2
+!if North-east side right angle se thodi lambi hai :: Yahi ek extra corner hai jo ghar ki help karta hai. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 55; Vyavsayik Vastu by Pramod Kumar Sinha, page 95 =+2
+!if South-east side lambi hai :: Behas aur chhoti pareshaniyan jaldi hoti hain. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 89 =-2
+!if South-west ya north-west side lambi hai :: Extra hissa help nahi karta, isliye use building ke bahar rakhiye. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 55 =-1
+!if Plot ki shape tedhi medhi hai :: Uske square hisse par building banaiye, aur baaki hissa deewar se alag kar dijiye. ~~ main building square hisse par khadi hai ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 55 =-2
+!if Plot ke corners chaar main directions ki taraf hain :: Fayda kam hai, jab tak north-east par road na ho. ^ Vyavsayik Vastu by Pramod Kumar Sinha, page 62 =~1
+!if Ek side lambi hai aur saamne wali side chhoti hai, chimte jaisi :: Dono sides ghar ka balance bigaadti hain, isliye yeh plot chhod dijiye. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 87 =-2
+!if North ya east side ki padosi zameen bik rahi hai :: Ise khareedna achha hai, aur north-east wale hisse ki value sabse zyada hai. ^ Sampurna Vastushastra by Bhojraj Dwivedi, page 99 =+2
+%list shapes-combos | Shape ke special combinations
+!combo Aise plot ka chauda front north-east ki taraf khulta hai :: Weakness hat jaati hai, aur plot achha ho jaata hai. ^ Vyavsayik Vastu by Pramod Kumar Sinha, page 72 =+4
+!combo Plot square hai, uske corners rope test pass karte hain, aur south-west ooncha hai :: Shape, corner aur height, teenon ghar ko support karte hain. Shape ki yeh sabse strong reading hai. ~~ ek road main door se seedhi takraati hai ^ Vishwakarma Prakash 1.27; Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 188 =+5
+!combo Plot lamba hai, front mein patla hai, aur uska peechhla hissa south-west mein hai :: Weight peeche rakha ja sakta hai, isliye lambi shape ka nuksan kam hota hai. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 87; Vishwakarma Prakash 13.43 =+2
+!combo North-east corner missing hai, aur south-west corner lamba hai :: Halki side chhoti hai aur bhaari side badi hai. South-west ka extra hissa building ke bahar rakhiye. ~~ north aur east mein khuli jagah hai ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 55 aur 188 =-4
+!combo Plot ke do corners missing hain :: Outline do sides par weak hai, isliye uske andar ke sabse bade rectangle par building banaiye. ~~ missing corners north-east ya south-west ke nahi hain ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 55 =-4
+!together Plot rectangle hai, aur uski length width ke double se zyada nahi hai (+3). Plot front mein patla aur peeche chauda hai (+2). North-east side right angle se thodi lambi hai (+2) :: Plot ki outline teen tarah se family home ko support karti hai. **Support 7 hai, aur pressure 0 hai.** ^ Modern practice
+!together Plot square hai (+3). Plot beech mein dhansa hua hai (−2) :: Outline bahut achhi hai, lekin beech mein paani bharta hai. Building se pehle use bharkar barabar kijiye. **Support 3 hai, aur pressure 2 hai.** ^ Modern practice
+!together Plot ki length width ke double se zyada hai (−2). South-east side lambi hai (−2). Plot ki shape tedhi medhi hai (−2) :: Shape teen tarah se weak hai. Uske andar ek achhe rectangle par building banaiye, ya doosra plot dekhiye. **Support 0 hai, aur pressure 6 hai.** ^ Modern practice
+!mistake Ek corner thoda lamba hone par aap plot ko mana kar dete hain :: Extra part ko building ke bahar rakhiye aur rectangle ko padhiye.
+!mistake Aap har badhe hue corner ko achha maante hain :: Bas badha hua north-east accept hota hai.
+!mistake Aap ajeeb shape ka daraane wala result bolte hain :: Yeh bataiye ki kya mushkil hai aur plot kaise use ho sakta hai.
+!point Square sabse achhi shape hai, aur width ke double tak ka rectangle achha hai.
+!point Front mein patla plot ghar ke liye achha hai, aur chauda front business ke liye achha hai.
+!point Right angle ko 3 aur 4 feet ki sides aur 5 feet ki tirchhi line se check kijiye.
+===
 ## Practice
 %plans 3 || shape=0,2:9,2:9,7:0,7 :: Plot A || shape=0,0:9,0:9,9 :: Plot B || shape=0,0:9,0:9,9:3.2,9:3.2,5.8:0,5.8 ghost :: Plot C
 ?? Ghar ke liye aap kaun sa plot chunenge? :: Plot A rectangle hai, isliye teeno mein sabse achha hai.

@@ -52,5 +52,24 @@ You see these things on a visit. Write one free step for each.
 @@ | Tap and stove | Keep a clear gap, and place a small wooden board or a plant between them. |
 @@ | Wasted food | Write for one week how much is left, and then cook less. |
 @@ | Wet floor | Repair the leak, dry the floor and keep the door closed. |
+%sheet easy | 10 | 15 | What the kitchen, prayer place and water mean
+%drill condmean list=kitchen,prayer,water n=12 seed=39
+%sheet easy | 11 | 15 | What the bedroom, study and sitting room mean
+%drill condmean list=sleep,study,living n=12 seed=40
+%sheet easy | 12 | 15 | What the toilet, stairs and small places mean
+%drill condmean list=toilet,stairs,small-parts n=12 seed=41
+%sheet medium | 13 | 15 | What the sixteen zones mean
+%drill condmean list=zones,zones-combos n=10 seed=42
+%sheet medium | 10, 11, 12 | 20 | Special combinations of the rooms
+%drill condmean list=kitchen-combos,rooms-combos,spaces-combos n=10 seed=43
+%sheet hard | 10, 26 | 20 | Weigh a kitchen
+The person who cooks feels tired and irritated in this kitchen.
+%drill homeweigh list=kitchen,kitchen-combos rows=6,7,8,11 cover=2
+%sheet hard | 11, 26 | 20 | Weigh a bedroom
+A couple says that their sleep breaks every night.
+%drill homeweigh list=sleep rows=3,9,12,13 down=3
+%sheet hard | 12, 26 | 20 | Weigh a toilet in the north-east
+The family saw a frightening video about this corner.
+%drill homeweigh list=toilet,stairs,spaces-combos rows=6,7,14,23 cover=3
 ====
 %answers

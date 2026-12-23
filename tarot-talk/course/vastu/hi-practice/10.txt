@@ -56,5 +56,33 @@ Kitni baar jagah aapas mein badalni padegi?
 @@ | Pantry | South-east | Bani hui pantry wahin rehti hai, aur use sookha aur saaf rakhte hain. |
 @@ | Administration | East | Yeh team pehle se sahi jagah par hai. |
 @@ Do baar jagah badalne se chhah mein se chaar points theek ho jaate hain. Kisi deewar, pipe ya wire ko haath nahi lagta.
+%sheet hard | 8, 10, 11, 12, 26 | 30 | Ghar 1 ko weigh kijiye
+%drill planweigh plan=1
+%sheet hard | 8, 10, 11, 12, 26 | 30 | Ghar 2 ko weigh kijiye
+%drill planweigh plan=2
+%sheet hard | 8, 10, 11, 12, 26 | 30 | Ghar 3 ko weigh kijiye
+%drill planweigh plan=3
+%sheet hard | 8, 10, 11, 12, 26 | 30 | Ghar 4 ko weigh kijiye
+%drill planweigh plan=4
+%sheet hard | 8, 10, 11, 12, 26 | 30 | Ghar 5 ko weigh kijiye
+%drill planweigh plan=5
+%sheet hard | 8, 10, 11, 12, 26 | 30 | Ghar 6 ko weigh kijiye
+%drill planweigh plan=6
+%sheet hard | 8, 10, 11, 12, 26 | 30 | Ghar 7 ko weigh kijiye
+%drill planweigh plan=7
+%sheet hard | 8, 10, 11, 12, 26 | 30 | Ghar 8 ko weigh kijiye
+%drill planweigh plan=8
+%sheet medium | 23 | 15 | Flat kya batata hai
+%drill condmean list=flats,flats-combos n=10 seed=56
+%sheet medium | 24 | 15 | Shop aur office kya batate hain
+%drill condmean list=shops,offices n=12 seed=57
+%sheet medium | 24, 25 | 15 | Workplaces ke combinations
+%drill condmean list=shops-combos,workplaces,trade-combos n=10 seed=58
+%sheet hard | 23, 26 | 20 | Rent ke flat ko weigh kijiye
+Family ko kal shaam tak decide karna hai.
+%drill homeweigh list=flats,flats-combos rows=1,3,9,11,14 cover=5
+%sheet hard | 24, 26 | 20 | Shop ko weigh kijiye
+Ek shop owner kehte hain ki naye customers andar nahi aate.
+%drill homeweigh list=shops,offices,shops-combos rows=10,12,23,24 cover=5,8,11
 ====
 %answers

@@ -55,6 +55,53 @@ Chhoti si Ganesha picture ya paper garland kaafi hai. Kuch mehnga lena zaroori n
 !rule Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 192 :: South-east door ke lagbhag teen feet andar rakhi screen entry ko mod deti hai.
 !rule Vishwakarma Prakash 7.42 :: Naya door banane ke liye purani deewar mat todiye.
 ===
+## Agar yeh ho, to iska matlab yeh hai
+Pehle tape se square dhoondhiye. Phir yeh list use kijiye.
+%list doors | Door ka square kya batata hai
+!if Door Jayanta, E3, par hai :: Isse bahut paisa milta hai. ~~ road, ped ya pole door ki seedhi line mein hai ^ Brihat Samhita 53.71 =+3
+!if Door Mahendra, E4, par hai :: Owner ko achha naam aur strength milti hai, aur kaam ke result aate hain. ~~ road, ped ya pole door ki seedhi line mein hai ^ Samarangana Sutradhara, chapter 24; Mayamata 30.44; Manasara 36.66 =+3
+!if Door Grihakshata, S4, par hai :: Ghar khush rehta hai, aur wahan paisa aur khana hota hai. ~~ road, ped ya pole door ki seedhi line mein hai ^ Samarangana Sutradhara, chapter 24; Mayamata 30.44; Manasara 36.66 =+3
+!if Door Pushpadanta, W4, par hai :: Isse success milti hai. ~~ road, ped ya pole door ki seedhi line mein hai ^ Samarangana Sutradhara, chapter 39; Mayamata 30.44; Manasara 36.66 =+3
+!if Door Bhallata, N4, par hai :: Family ka paisa aur comfort badhta hai. ~~ road, ped ya pole door ki seedhi line mein hai ^ Mayamata 27.132; Samarangana Sutradhara, chapter 39; Manasara 38.29 =+3
+!if Door Mukhya, N3, par hai :: Manasara ise main door ke liye accept karti hai. ~~ road, ped ya pole door ki seedhi line mein hai ^ Manasara 36.66 =+3
+!if Door Bhujaga, N6, par hai :: Ek modern book ise chunti hai, lekin purani lists nahi chuntin. ^ Vastu Ki 45 Shaktiyan by Unique Bajaj =~1
+!if Door Vitatha, S3, par hai :: Owner ke liye decision lena mushkil hota hai, aur woh doosron par depend karta hai. ~~ kitchen aur main bedroom achhi jagah par hain ^ Vastu Ki 45 Shaktiyan by Unique Bajaj =-2
+!if Door side wale square par hai, jaise E2, S2, W2 ya N2 :: Yeh side door ke liye sahi hai, main door ke liye nahi. ^ Mayamata 30.51 =~1
+!if Door deewar ke exact beech mein hai :: Paisa bina zaroorat kharch hota hai aur chhote jhagde badhte hain, isliye purani books ise nahi chuntin. ~~ naapa hua point achhe square par aata hai ^ Vishwakarma Prakash 7.85; Mayamata 26.199; Vyavsayik Vastu by Pramod Kumar Sinha, page 84 =-3
+!if Door bilkul corner mein hai :: Entrance ke paas strong deewar nahi hai, isliye ghar ko kam support milta hai. ^ Vishwakarma Prakash 7.86; Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 189 =-3
+!if Door Varuna, W5, par hai :: Yeh achha square hai, aur growth ko support karta hai. ~~ road, ped ya pole door ki seedhi line mein hai ^ Brihat Samhita 53.71 =+3
+!if Door Aditi, N7, par hai :: Brihat Samhita mein yeh achha square hai. ~~ road, ped ya pole door ki seedhi line mein hai ^ Brihat Samhita 53.71 =+3
+%list door-parts | Facing aur door khud kya batate hain
+!if Ghar ka face east mein hai :: Isse success aur comfort milta hai. ^ Bhavan Bhaskar by Rajendra Kumar Dhawan, page 57 =+2
+!if Ghar ka face north mein hai :: Isse comfort aur prosperity milti hai. ^ Bhavan Bhaskar by Rajendra Kumar Dhawan, page 57 =+2
+!if Ghar ka face west mein hai :: Extra mehnat ke baad success aati hai. ~+ door W4 ya W5 par hai ^ Bhavan Bhaskar by Rajendra Kumar Dhawan, page 57 =~2
+!if Door khulte time drum ya flute jaisi awaaz karta hai :: Yeh achha door hai, aur yeh logon ka welcome karta hai. ^ Mayamata 30.33 =+1
+!if Door karaahta ya cheekhta hai :: Ise oil aur repair chahiye. ^ Mayamata 30.33 =-1
+!if Door apne aap khulta ya band hota hai :: Ghar ki steadiness kam hoti hai, isliye frame ko level karwaiye. ^ Mayamata 30.37 =-2
+!if Door wahin rukta hai jahan aap chhodte hain :: Yeh achha door hai. ^ Mayamata 30.47 =+1
+!if Ghar ka doosra door main door se bada hai :: Main door ki importance kam ho jaati hai. ^ Bhavan Bhaskar by Rajendra Kumar Dhawan, page 59 =-1
+!if Ghar mein ek main door hai, aur us par swastik ya Ganesha hai :: Entrance poora hai. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 177 =+1
+!if Door andar ki taraf khulta hai :: Entry achhi hai. ^ Mayamata 27.37; Sampurna Vastushastra by Bhojraj Dwivedi, page 197 =+1
+!if Purane door ke paas naya door kaata gaya hai :: Isse deewar weak hoti hai aur comfort nahi milta. ^ Vishwakarma Prakash 7.42; Sampurna Vastushastra by Bhojraj Dwivedi, page 83 =-2
+!if Aapka door doosre ghar ke peechhle hisse ki taraf khulta hai :: Do families ke beech doori badhti hai. ^ Samarangana Sutradhara, chapter 48 =-1
+!if Door ke seedhe saamne sookha ped hai :: Yeh weak sign hai, isliye permission lekar use hatwaiye. ^ Sampurna Vastushastra by Bhojraj Dwivedi, page 72 =-1
+%list door-combos | Main door ke special combinations
+!combo Ghar ka face south mein hai, aur door S4 par hai :: Achha square decide karta hai, isliye door accept hota hai. ^ Samarangana Sutradhara, chapter 24; Mayamata 30.44; Manasara 38.20 =+4
+!combo Ghar ka face south mein hai, aur door S1, S3 ya S8 par hai :: Square weak hai, isliye is south door ko care chahiye. Akeli direction iski wajah nahi hai. ~~ entrance saaf hai aur wahan achhi roshni hai ^ Vastu Ki 45 Shaktiyan by Unique Bajaj; Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 189 =-4
+!combo Door achhe square par hai, lekin road us se takraati hai :: Square support karta hai, aur road disturb karti hai. Plant ya raste ke mod se seedhi line tod dijiye. ^ Vishwakarma Prakash 7.79; Samarangana Sutradhara, chapter 24 =~4
+!combo Door weak square par hai, aur woh awaaz karta hai aur apne aap hilta bhi hai :: Weak square aaj nahi badal sakta, lekin frame theek ho sakta hai. Pehle use repair kijiye. ~x frame level hai aur hinges shaant hain ^ Mayamata 30.33 aur 30.37 =-4
+!combo Door achhe square par hai, andar khulta hai aur wahin rukta hai jahan aap chhodte hain :: Jagah, movement aur balance, teenon achhe hain. ~~ uske saamne joote aur tooti cheezein padi hain ^ Mayamata 27.37 aur 30.47; Samarangana Sutradhara, chapter 39 =+5
+!combo Front door weak hai, aur doosra door achhe square par hai :: Family aasani se kar sake, to achhe door ko roz ka entrance banaiye. ^ Mayamata 30.51 =+2
+!together Door achhe square par hai, andar khulta hai aur wahin rukta hai jahan aap chhodte hain (+5). Ghar ka face east mein hai (+2) :: Square, movement aur facing, teenon achhe hain. Family ko pehle yahi bataiye. **Support 7 hai, aur pressure 0 hai.** ^ Modern practice
+!together Ghar ka face south mein hai, aur door S4 par hai (+4). Door apne aap khulta ya band hota hai (−2). Door karaahta ya cheekhta hai (−1) :: South door accept hota hai, aur frame ko repair chahiye. Kabze mein oil daaliye aur frame level kijiye. **Support 4 hai, aur pressure 3 hai.** ^ Modern practice
+!together Door deewar ke exact beech mein hai (−3). Ghar ka doosra door main door se bada hai (−1). Ghar ka face north mein hai (+2) :: Door ki jagah weak hai. Entrance roshan rakhiye, aur aasan ho to doosra door use kijiye. **Support 2 hai, aur pressure 4 hai.** ^ Modern practice
+!mistake Ghar south-facing hai, isliye aap use kharab kehte hain :: Pehle square dhoondhiye. S4 achha square hai.
+!mistake Aap door ke kinaare tak naapte hain :: Starting corner se door ke beech tak naapiye.
+!mistake Aap flat ke liye building ka gate padhte hain :: Flat ka door hi main door hai.
+!point Ghar ki har side par ek achha square hota hai.
+!point Facing se zyada weight square ka hota hai.
+!point Jo door aaram se khule aur wahin ruke jahan aap chhodte hain, woh achha door hai.
+===
 ## Practice
 %plans 3 || grid=9 door=E4 :: Ghar 1 || grid=9 door=N5:n :: Ghar 2 || grid=9 door=S6:y :: Ghar 3
 ?? Ghar 1 ke door ka square aur quality bataiye. :: Yeh E4, yaani Mahendra hai, aur yeh achha square hai.

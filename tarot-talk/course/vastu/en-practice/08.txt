@@ -31,5 +31,29 @@
 %drill careplan chart=mahima
 %sheet medium | 18 | 25 | A care plan for Komal
 %drill careplan chart=komal
+%sheet medium | 15 | 25 | Which conditions does Aarti have?
+%drill condfind list=lord4,planets4,looks4,home-support,home-care chart=aarti n=10 seed=61
+%sheet medium | 15 | 25 | Which conditions does Bhavesh have?
+%drill condfind list=lord4,planets4,looks4,home-support,home-care chart=bhavesh n=10 seed=62
+%sheet medium | 15 | 25 | Which conditions does Esha have?
+%drill condfind list=lord4,planets4,looks4,home-support,home-care,lords-in-4 chart=esha n=10 seed=63
+%sheet medium | 15, 17 | 25 | Which conditions does Naveen have?
+%drill condfind list=lord4,planets4,looks4,home-support,home-care,moving,moving-combos chart=naveen n=10 seed=64
+%sheet medium | 17 | 25 | Will Heena move home?
+%drill condfind list=moving,moving-combos,home-time chart=heena n=8 seed=65
+%sheet medium | 15 | 25 | Which conditions does Komal have?
+%drill condfind list=lord4,planets4,looks4,home-support,home-care,lords-in-4 chart=komal n=10 seed=66
+%sheet hard | 15, 26 | 35 | Weigh the home life of Irfan
+%drill condweigh list=lord4,planets4,looks4,home-support,home-care chart=irfan rows=3
+%sheet hard | 15, 26 | 35 | Weigh the home life of Champa
+%drill condweigh list=lord4,planets4,looks4,home-support,home-care chart=champa rows=4
+%sheet hard | 15, 26 | 35 | Weigh the home life of Girish
+%drill condweigh list=lord4,planets4,looks4,home-support,home-care chart=girish rows=6
+%sheet hard | 15, 26 | 35 | Weigh the home life of Faisal
+%drill condweigh list=lord4,planets4,looks4,home-support,home-care chart=faisal rows=5
+%sheet hard | 15, 26 | 35 | Weigh the home life of Dilip
+%drill condweigh list=lord4,planets4,looks4,home-support,home-care chart=dilip rows=6
+%sheet hard | 15, 26 | 35 | Weigh the home life of Mahima
+%drill condweigh list=lord4,planets4,looks4,home-support,home-care chart=mahima rows=7
 ====
 %answers

@@ -56,5 +56,33 @@ How many exchanges do you need?
 @@ | Pantry | South-east | A fixed pantry stays where it is, and it is kept dry and clean. |
 @@ | Administration | East | It already sits in its place. |
 @@ Two exchanges solve four of the six points. No wall, pipe or wire is touched.
+%sheet hard | 8, 10, 11, 12, 26 | 30 | Weigh Home 1
+%drill planweigh plan=1
+%sheet hard | 8, 10, 11, 12, 26 | 30 | Weigh Home 2
+%drill planweigh plan=2
+%sheet hard | 8, 10, 11, 12, 26 | 30 | Weigh Home 3
+%drill planweigh plan=3
+%sheet hard | 8, 10, 11, 12, 26 | 30 | Weigh Home 4
+%drill planweigh plan=4
+%sheet hard | 8, 10, 11, 12, 26 | 30 | Weigh Home 5
+%drill planweigh plan=5
+%sheet hard | 8, 10, 11, 12, 26 | 30 | Weigh Home 6
+%drill planweigh plan=6
+%sheet hard | 8, 10, 11, 12, 26 | 30 | Weigh Home 7
+%drill planweigh plan=7
+%sheet hard | 8, 10, 11, 12, 26 | 30 | Weigh Home 8
+%drill planweigh plan=8
+%sheet medium | 23 | 15 | What a flat tells you
+%drill condmean list=flats,flats-combos n=10 seed=56
+%sheet medium | 24 | 15 | What a shop and an office tell you
+%drill condmean list=shops,offices n=12 seed=57
+%sheet medium | 24, 25 | 15 | Combinations of workplaces
+%drill condmean list=shops-combos,workplaces,trade-combos n=10 seed=58
+%sheet hard | 23, 26 | 20 | Weigh a rented flat
+The family must decide by tomorrow evening.
+%drill homeweigh list=flats,flats-combos rows=1,3,9,11,14 cover=5
+%sheet hard | 24, 26 | 20 | Weigh a shop
+A shop owner says that new customers do not come in.
+%drill homeweigh list=shops,offices,shops-combos rows=10,12,23,24 cover=5,8,11
 ====
 %answers

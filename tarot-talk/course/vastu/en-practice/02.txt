@@ -53,5 +53,19 @@ A family can buy one of these plots. All three have the same price and clear pap
 @@ | Roads | Two, good | One, accepted | One, accepted |
 @@ | Choice | First | Third | Second |
 @@ **One good answer:** "Plot A has the best slope and a full shape. Plot C is also usable if the home is built as a rectangle inside it. In Plot B the level must be changed first, so ask an engineer about the cost." An engineer must test the soil of any plot that they choose.
+%sheet easy | 4 | 15 | What the shape of a plot means
+%drill condmean list=shapes n=10 seed=32
+%sheet easy | 5 | 15 | What the slope and the soil mean
+%drill condmean list=slopes,soil n=10 seed=33
+%sheet easy | 6 | 15 | What the roads and the surroundings mean
+%drill condmean list=roads,around,trees n=10 seed=34
+%sheet medium | 4, 5, 6 | 15 | Special combinations of the land
+%drill condmean list=shapes-combos,land-combos,around-combos n=8 seed=35
+%sheet hard | 4, 5, 6, 26 | 25 | Weigh the first plot
+A family wants to build here next year.
+%drill homeweigh list=shapes,slopes,soil,land-combos,roads,around,trees rows=2,49,55,69,81 cover=19,27
+%sheet hard | 4, 5, 6, 26 | 25 | Weigh the second plot
+The seller says that this plot is a bargain.
+%drill homeweigh list=shapes,soil,land-combos,roads,around rows=15,42,53,59,65 cover=21
 ====
 %answers

@@ -35,5 +35,19 @@ Haan ya nahi likhiye. Number rising sign ki degree hai.
 %drill housemap n=12 seed=4
 %sheet medium | 18 | 20 | Chaar links
 %drill links n=10 seed=6
+%sheet easy | 15 | 15 | House 4 ka lord twelve houses mein
+%drill condmean list=lord4 n=12 seed=45
+%sheet easy | 15 | 15 | House 4 mein doosre lords
+%drill condmean list=lords-in-4 n=11 seed=46
+%sheet easy | 15 | 15 | House 4 ke planets aur house 4 par nazar
+%drill condmean list=planets4,looks4 n=12 seed=47
+%sheet medium | 15 | 20 | Ghar ko support karne wale special combinations
+%drill condmean list=home-support n=10 seed=48
+%sheet medium | 15 | 20 | Ghar kaise milta hai, aur kahan care chahiye
+%drill condmean list=home-path,home-care n=10 seed=49
+%sheet medium | 16, 17 | 20 | D4, shifting aur time
+%drill condmean list=d4,d4-combos,moving,moving-combos,home-time,time-combos n=12 seed=50
+%sheet medium | 18 | 20 | Jab chart aur ghar saath bolte hain
+%drill condmean list=planet-direction,join-combos n=10 seed=51
 ====
 %answers

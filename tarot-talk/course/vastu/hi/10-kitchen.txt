@@ -59,6 +59,51 @@ Mangal aag ka planet hai, isliye aaj ke teachers kitchen ki haalat ko ghar ke Ma
 ## Height ke saath tank ka rule kyun badalta hai
 Underground tank khokhli jagah hai, isliye woh plot ki neechi side par jaata hai. Neechi side north-east hai. Overhead tank bhaari weight hai, isliye woh bhaari side par jaata hai. Bhaari side south-west hai.
 %plans 2 || r=2.4,2.4,4.2,4.2,Home,p o=7.7,1.7,Underground,b :: Zameen ke neeche :: Ise neechi north-east side par rakhiye. || r=0,0,9,9,Roof,n o=1.8,6.9,Overhead,b :: Chhat par :: Ise bhaari south-west side par rakhiye.
+===
+## Agar yeh ho, to iska matlab yeh hai
+Chulha, puja ki jagah aur paani ki har jagah mark kijiye. Phir unki lines yahan dhoondhiye.
+%list kitchen | Kitchen kya batata hai
+!if Kitchen south-east mein hai :: Fire apni jagah par hai, aur khane aur comfort ko support milta hai. ~~ chulhe ke paas paani rakha hai ^ Vishwakarma Prakash 2.94; Mayamata 26.215; Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 129 =+3
+!if Kitchen north-west mein hai :: Yeh accept hai, aur ghar mein guests aur movement zyada ho sakte hain. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 129; Sampurna Vastushastra by Bhojraj Dwivedi, page 172 =+1
+!if Kitchen north ya north-east mein hai :: Manasara ise accept karti hai, aur modern books accept nahi kartin. ^ Manasara 36.26 =~2
+!if Kitchen kisi aur jagah hai :: Kitchen se kam comfort milta hai, isliye chulha uske south-east corner mein rakhiye. ~~ chulha kamre ke south-east part mein hai ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 129 aur 209 =-2
+!if Khana banane wale ka face east mein hai :: Khade hone ka yeh sahi tareeka hai. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 129 =+1
+!if Chulha aur paani saath saath hain :: Fire aur paani ek doosre ko disturb karte hain, aur gussa jaldi aata hai. ~~ beech mein sookha gap ya wooden board hai ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 209 =-2
+!if Peene ka paani kitchen ke north-east mein hai :: Yeh apni sahi jagah par hai. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 129; Mayamata 27.100 =+1
+!if Bhaari shelves south aur west ki deewar par hain :: Weight sahi sides par hai. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 129 =+1
+%list prayer | Puja ki jagah kya batati hai
+!if Puja ki jagah north-east mein hai :: Puja ko apni sabse achhi jagah mili hai. ~~ wahan boxes, joote ya purani cheezein rakhi hain ^ Vishwakarma Prakash 2.94; Mayamata 26.216; Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 176 =+3
+!if Murtiyon ka face east ya west mein hai :: Yeh sahi tareeke se rakhi hain. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 114 =+1
+!if Puja ki jagah south mein hai :: Puja ko halki aur shaant side nahi milti. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 113 =-2
+!if Toilet puja ki jagah ke upar ya neeche hai :: Puja ki jagah ke aas paas ki safai kam ho jaati hai, isliye shelf ko doosri jagah rakhiye. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 113 =-2
+!if Puja ki shelf kitchen mein hai :: Kitchen ke north-east corner mein yeh accept hai. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 193 =+1
+!if Puja ki jagah bedroom mein hai :: Yeh aakhri choice hai, isliye curtain lagaiye. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 113 aur 193 =-1
+%list water | Paani kya batata hai
+!if Well ya bore north-east mein hai :: Isse prosperity aati hai. ^ Brihat Samhita 54.98; Mayamata 26.216; Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 116 =+3
+!if Well exact north-east diagonal par ya gate ke saamne hai :: Paani main lines ke raste mein aata hai, isliye yeh fault hai. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 116 =-1
+!if Well east ya north side ke beech mein hai :: Yeh achhi second choice hai. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 116 =+2
+!if Ghar ke centre mein paani hai :: Saare purane teachers ise mana karte hain. ~! Peene ke paani ka chhota pot yahan count nahi hota. ^ Vishwakarma Prakash 8.16 =-3
+!if Roof tank south-west mein hai :: Iska weight ghar ko support karta hai. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 179; Vyavsayik Vastu by Pramod Kumar Sinha, page 96 =+2
+!if Roof tank north-east mein hai :: Isse halka corner bhaari ho jaata hai, isliye ise hatane ka plan banaiye. ~+ tank leak karta hai ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 118 =-2
+!if Use kiya hua paani north, east ya north-east se bahar jaata hai :: Paani ka flow sahi hai. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 175; Sampurna Vastushastra by Bhojraj Dwivedi, page 155 =+2
+%list kitchen-combos | Fire, puja aur paani ke special combinations
+!combo Kitchen south-east mein hai, khana banane wale ka face east mein hai, aur peene ka paani kamre ke north-east mein hai :: Fire, khana banane wala aur paani, teenon apni jagah par hain. ~~ chulha aur tap ek doosre se lage hue hain ^ Vishwakarma Prakash 2.94; Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 129 =+5
+!combo Kitchen south-east mein, puja ki jagah north-east mein, aur main bedroom south ya south-west mein hai :: Teen sabse important kamre purane plan ke hisaab se hain. ~~ centre band hai ^ Muhurta Chintamani 12.21; Vishwakarma Prakash 2.94 =+5
+!combo Kitchen north-west mein hai, aur chulha uske south-east part mein hai :: Kamra second choice hai, aur chulha use theek kar deta hai. Kitchen achha kaam karta hai. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 129; Vyavsayik Vastu by Pramod Kumar Sinha, page 110 =+3
+!combo Kitchen north-east mein hai, aur puja ki shelf usi kamre mein hai :: Shelf ko kamre ke north-east corner mein rakhiye, aur chulha dur, south-east corner mein. ~+ dustbin shelf ke neeche hai ^ Manasara 36.26; Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 193 =~3
+!combo Puja ki jagah toilet ke neeche hai, aur us kamre mein seelan bhi hai :: Shelf ko north ya east ki sookhi deewar par le jaaiye. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 113 =-4
+!combo Zameen ke neeche ka paani north-east mein hai, aur roof tank south-west mein hai :: Khokhla hissa neechi side par hai, aur weight bhaari side par hai. ~~ dono mein se ek tank leak karta hai ^ Mayamata 26.216; Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 179 =+5
+!combo Roof tank north-east mein hai, aur woh leak karta hai :: Weight aur seelan ek hi corner mein aate hain. Leak isi week theek karwaiye. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 118 =-4
+!together Kitchen south-east mein, puja ki jagah north-east mein, aur main bedroom south ya south-west mein hai (+5). Roof tank south-west mein hai (+2). Chulha aur paani saath saath hain (−2) :: Main kamre sahi hain. Chulhe aur tap ke beech sookhi jagah rakhiye. **Support 7 hai, aur pressure 2 hai.** ^ Modern practice
+!together Kitchen north-west mein hai, aur chulha uske south-east part mein hai (+3). Puja ki jagah south mein hai (−2). Roof tank north-east mein hai (−2) :: Kitchen achha kaam karta hai, lekin puja aur tank weak jagah par hain. Pehle shelf hataiye, kyunki yeh free hai. **Support 3 hai, aur pressure 4 hai.** ^ Modern practice
+!together Roof tank north-east mein hai, aur woh leak karta hai (−4). Ghar ke centre mein paani hai (−3). Peene ka paani kitchen ke north-east mein hai (+1) :: Is ghar ki problem paani hai. Har doosre step se pehle leak theek karwaiye. **Support 1 hai, aur pressure 7 hai.** ^ Modern practice
+!mistake Aap family ko kitchen dobara banane ko kehte hain :: Abhi wale kitchen ke south-east corner mein chulha rakhiye.
+!mistake Aap north ke kitchen ko bada dosh kehte hain :: Yahan books alag hain, kyunki Manasara ise accept karti hai.
+!mistake Aap well aur roof tank ko mix kar dete hain :: Zameen ke neeche ka paani north-east mein aur roof tank south-west mein hota hai.
+!point Kitchen ke liye pehli jagah south-east hai, aur doosri north-west hai.
+!point Khana banate time face east mein hota hai, aur chulha paani se dur rehta hai.
+!point Puja ki jagah saaf aur halki hoti hai, aur wahan bills ya boxes nahi hote.
+===
 ?? Khana banate time cook west ki taraf dekhta hai. Aap kaun sa chhota badlaav batayenge? :: Gas line se ho sake, to chulha east deewar par le jaana, taaki cook east ki taraf dekhe.
 ?? Chhat ka tank north-east mein hai. Common advice kya hai? :: Jab tank badlein, tab use south-west ya west mein lagaiye, aur koi leak ho to abhi theek kijiye.
 ?? Chulha aur sink ek doosre ko chhu rahe hain. Free sudhaar kya hai? :: Saaf gap rakhiye, ya beech mein wooden board rakhiye.

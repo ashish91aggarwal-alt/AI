@@ -39,5 +39,17 @@ Write one honest sentence for each client.
 @@ | E8 | "Let us see whether a second door or gate stands in E3 or E4. The main door still stays in use." |
 @@ | Hinge | "Put a drop of oil on it. This is a small repair." |
 @@ | Two facings | "We read the flat as west-facing, because the flat door is your main door." |
+%sheet easy | 8 | 15 | What the square of the door means
+%drill condmean list=doors n=10 seed=36
+%sheet easy | 8 | 15 | What the facing and the door itself mean
+%drill condmean list=door-parts n=10 seed=37
+%sheet medium | 8 | 15 | Special combinations of the main door
+%drill condmean list=door-combos n=6 seed=38
+%sheet hard | 8, 26 | 20 | Weigh a south door
+A neighbour frightened this family because the home faces south.
+%drill homeweigh list=doors,door-parts,door-combos rows=18,20,23,27 cover=3
+%sheet hard | 8, 26 | 20 | Weigh a west door
+The home faces west, and the owner works for long hours.
+%drill homeweigh list=doors,door-parts rows=4,16,21,26 up=16 down=4
 ====
 %answers
