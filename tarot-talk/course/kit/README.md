@@ -110,6 +110,7 @@ The points tell **what** to say. The three votes of the basic course (birth char
 | `%reading chart=meera list=a,b` | the worked weighing of a chart: every line of these lists that is true, its points, the sum and the answer. Nothing is typed by hand |
 | `%reading list=a rows=1,3 up=3 down=1 off=2` | the same for lists in free words: numbers of the lines that are present, and which are stronger, weaker or cancelled |
 | `%housesum chart=meera` | support, pressure and answer of all twelve houses in one table. The book needs lists with the names `house1`, `lord1` to `house12`, `lord12` |
+| `%guide ch=24` | everything of one chapter for the quick guide, see "Quick guide" |
 | `%listtop list=a,b n=8` | short table for the quick guide: the lines with the most points. Also `ch=24` for all lists of a chapter |
 | `%drill condmean list=a n=8 seed=1` | practice: write the meaning of each condition. `high=62` makes every row 62 pixels high, so that there is room to write |
 | `%drill condfind list=a,b chart=divya n=8` | practice: which of these conditions are in this chart |
@@ -118,6 +119,39 @@ The points tell **what** to say. The three votes of the basic course (birth char
 In `book.json` of the quick guide and of the practice book set `"mainBook": "../en"` (or `"../hi"`), so that they print the lines of the main book and can never differ from it.
 
 After a build the program prints how many condition lines every chapter has and which chapters have none. A line without a source, points or a known code stops the build. In a second language `translate.py` copies the codes, sources and points, so only the meaning needs words.
+
+## End of a chapter: combined results, common mistakes, points to remember
+Ashish asked for this on 23 December 2026. Every chapter with condition lists ends with these three parts, in this order. Write them in the **main book**. The builder prints the headings, so do not write one yourself.
+
+```
+!together {L7=strong & Venus=weak} :: The marriage itself stands well, but the couple has to show love in small daily ways. ^ Modern practice
+!together Support and pressure are close to each other :: Say that both are true. Use the dasha to say when each one is felt. ^ Modern practice
+!mistake "Mars is in house 7, so the marriage will break." :: One line is never an answer. First look for Jupiter and for the lord of house 7.
+!point House 7, its lord and Venus are read together.
+```
+
+| Line | What to write |
+| --- | --- |
+| `!together` | what several conditions say when they come together or disagree: codes as in a condition line (two or more), or your own words. It has a source and no points, because each condition already has its points in a list. Every chapter needs the cases "support is much bigger", "pressure is much bigger" and "both are close", in the words of its topic, and the pairs that disagree most often |
+| `!mistake wrong :: right` | what a beginner says or does, and the right way |
+| `!point` | one sentence that the student should know by heart |
+
+A chapter without condition lists needs only `!mistake` and `!point`.
+
+## Quick guide
+The quick guide has every topic of the main book, always in this order: conditions with meaning and points, special combinations, combined results, common mistakes, points to remember. One line prints all of it from the main book, so the two can never differ:
+
+```
+@sec Marriage
+%guide ch=24
+```
+
+- `ch=24,25` puts two chapters under one heading. `skip=name,name` leaves out lists, for example worked lists of one person.
+- The first line names the lesson and its page: "Full lesson: Chapter 24, page 26 of Volume 2". A complete build of the main book without mistakes writes the pages into its `pages.json`, so **build the main book first** and commit that file.
+- Lines that differ only in the house, the sign or the planet become one short table. "Stronger", "Weaker" and "Cancelled" are printed too.
+- You can put short tables of your own ("Look at", "Ask", "Send to", "Never") between `@sec` and `%guide`.
+- The build stops when a chapter has no `!together`, `!mistake` or `!point`, and it writes only a draft when a chapter of the main book is missing in the guide. Chapters that do not belong there (final test, glossary) are named in `book.json`: `"guideSkip": [39, 41]`.
+- `example-lists/en-guide` and `example-lists/hi-guide` show it.
 
 ## A course in two volumes
 Write `@volume 1 | Subtitle | One sentence for the cover.` as the first line of the first file, and `@volume 2 | ...` as the first line of the file where the second volume starts. The build then writes `NAME-volume-1.pdf` and `NAME-volume-2.pdf`. Each volume has its own cover and its own page numbers, and `%toc` lists only the chapters of its own volume, so put `@sec Contents` and `%toc` in both. A page number that points to the other volume is printed as "page 45 of Volume 1" without a link. `%glossary` at the end of Volume 1 prints the words up to that place, and at the end of Volume 2 it prints all words. Messages of the checker show the page as `2-45`. See `../basic/en/00.txt`, the end of `22.txt` and the start of `23.txt`.

@@ -24,7 +24,7 @@ const COVER=[B.title,B.subtitle,B.blurb],CH=CJ("charts.json");Object.assign(K.ch
 const NOLINT=!!B.nolint,paint=h=>h.replace(/#7A1F2B/g,TH.main).replace(/#A8801A/g,TH.gold);
 const pagesOf=d=>fs.readdirSync(d).filter(f=>/^\d.*\.txt$/.test(f)).sort(),files=pagesOf(BD);
 // condition lists (conds.js). A quick guide or practice book names its main book, "mainBook": "../en", and prints lines from the lists there
-const MB=path.resolve(BD,B.mainBook||"."),CO=require("./conds")({W,B,charts:CH,score:CJ("score.json"),main:pagesOf(MB).map(f=>[f,fs.readFileSync(MB+"/"+f,"utf8")])});
+const MB=path.resolve(BD,B.mainBook||".");B.pages=fs.existsSync(MB+"/pages.json")?JSON.parse(fs.readFileSync(MB+"/pages.json")):{};const CO=require("./conds")({W,B,charts:CH,score:CJ("score.json"),main:pagesOf(MB).map(f=>[f,fs.readFileSync(MB+"/"+f,"utf8")])});
 const PR=B.practice?require("./practice")({M,W,B,BD,charts:CH,conds:CO}):null;
 // chapter -> volume, so that "page 45 of Volume 1" gets enough room before the real number is known
 const CHV={};{let v=0;for(const f of files)for(const l of fs.readFileSync(BD+"/"+f,"utf8").split("\n")){let m;if(m=l.match(/^@volume (\d)/))v=+m[1];else if(m=l.match(/^@ch (\d+)/))CHV[m[1]]=v;}}
@@ -62,6 +62,7 @@ function parse(txt,file){txt=expand(txt);if(!NOLINT)lint(txt,file);const L=txt.s
     else if(m=l.match(/^@sec (.+)$/)){ch={n:0,t:m[1]};const id="sec"+blocks.length;toc.push({sec:id,t:m[1],lv:level,vol});push(`<h1 class="sec" id="${id}">${m[1]}</h1>`,{brk:true,keep:true});}
     else if(m=l.match(/^@can (.+)$/))push(`<div class="can"><b>${W.can}:</b><ul>${m[1].split(";").map(x=>`<li>${x.trim()}</li>`).join("")}</ul></div>`);
     else if(l==="===")push("",{pb:true});else if(l==="====")push("",{pb:true,hard:true});
+    else if(l.startsWith("#### "))push(`<h4 class="gh">${fmt(l.slice(5))}</h4>`,{keep:true});
     else if(l.startsWith("### "))push(`<h3>${fmt(l.slice(4))}</h3>`,{keep:true});
     else if(l.startsWith("## "))push(`<h2>${fmt(l.slice(3))}</h2>`,{keep:true});
     else if(l.startsWith(">> "))push(`<p class="lead">${fmt(l.slice(3))}</p>`);
@@ -69,6 +70,8 @@ function parse(txt,file){txt=expand(txt);if(!NOLINT)lint(txt,file);const L=txt.s
     else if(m=l.match(/^%list [\w-]+(?: \| (.+))?$/)){if(m[1])push(`<h3>${fmt(m[1])}</h3>`,{keep:true});}
     else if(m=l.match(/^!(if|combo) /)){const g=[[l,where]];while(i<L.length&&L[i].startsWith(`!${m[1]} `)){g.push([L[i].trimEnd(),file+":"+(i+1)]);i++;}
       const pb=blocks[blocks.length-1];if(pb&&/^<p>/.test(pb.html)&&pb.html.length<260)pb.keep=true;push(CO.table(g,fmt),{table:true});}
+    else if(m=l.match(/^!(together|mistake|point) /)){const g=[[l,where]];while(i<L.length&&L[i].startsWith(`!${m[1]} `)){g.push([L[i].trimEnd(),file+":"+(i+1)]);i++;}
+      const tag=B.mainBook?"h3":"h2";push(`<${tag}>${CO.NOTE[m[1]]}</${tag}>`,{keep:true});push(CO.notes(g,fmt),{table:m[1]!=="point"});}
     else if(m=l.match(/^!(\w+) (.+)$/)){let b=m[2],src="",weak="";const k=m[1];if(!NAMES[k])throw Error(where+" box "+k);const c=b.indexOf("::");if(c>0){src=b.slice(0,c).trim();b=b.slice(c+2).trim();}const w=b.search(/~[~+!n]/);let wl=W.weak["~~"];if(w>0){wl=W.weak[b.substr(w,2)];weak=b.slice(w+2).trim();b=b.slice(0,w).trim();}
       push(`<div class="box ${k}"><h4>${NAMES[k]}</h4><p>${b.split("//").map(x=>fmt(x.trim())).join("</p><p>")}</p>${weak?`<p class="wk"><b>${wl}:</b> ${fmt(weak)}</p>`:""}${src?`<cite>${fmt(src)}</cite>`:""}</div>`);}
     else if(m=l.match(/^\?\? (.+?) :: (.+)$/))quiz.push([m[1],m[2]]);
@@ -76,6 +79,7 @@ function parse(txt,file){txt=expand(txt);if(!NOLINT)lint(txt,file);const L=txt.s
       if(m[1]==="quizfrom"){qfrom=+a;continue;}
       if(m[1]==="glossary"){glossary();continue;}
       if(m[1]==="answerhead"){const [n,h]=a.split(" | ");push(`<h2 class="anh" id="an${n}" data-t="${h}"><i>${n}</i>${h}<small>${fmt(W.practice.sheet+": {s"+n+"}")}</small></h2>`,{keep:true});continue;}
+      if(m[1]==="lesson"){push(`<p class="src lsn"><b>${W.lesson}:</b> ${a}</p>`,{keep:true});continue;}
       if(m[1]==="toc"){push("",{toc:true});continue;}
       if(!K.C[m[1]])throw Error(where+" component "+m[1]);push(K.C[m[1]](a,fmt));}
     else if(l.startsWith("- ")||/^\d+\. /.test(l)){const ol=!l.startsWith("- "),it=[l];while(i<L.length&&(ol?/^\d+\. /:/^- /).test(L[i])){it.push(L[i]);i++;}push(`<${ol?'ol class="q"':"ul"}>${it.map(x=>`<li>${fmt(x.replace(/^(- |\d+\. )/,""))}</li>`).join("")}</${ol?"ol":"ul"}>`);}
@@ -101,13 +105,13 @@ if(!NOLINT)stream.forEach((s,ix)=>{if(s.def){for(const [k,re] of LEX)if(new RegE
 const fdir=__dirname+"/fonts";
 const face=(fam,pkg,w,sub="latin",st="normal")=>`@font-face{font-family:"${fam}";font-weight:${w};font-style:${st};src:url(data:font/woff2;base64,${fs.readFileSync(`${fdir}/${pkg}-${sub}-${w}-${st}.woff2`).toString("base64")})}`;
 const fonts=[face("Cinzel","cinzel",600),face("Cinzel","cinzel",700),...[400,500,600,700].map(w=>face("Poppins","poppins",w)),face("Noto Sans Symbols","noto-sans-symbols",500,"symbols")].join("\n");
-const css=`:root{--main:${TH.main};--deep:${TH.deep};--gold:${TH.gold};--shine:${TH.shine};--paper:${TH.paper}}`+fs.readFileSync(__dirname+"/book.css","utf8")+(B.practice?"\n.gt tr:has(td:empty){height:var(--h,39px)}.gt tr:has(td:empty)>*{vertical-align:middle}":"")+(B.css||"")+(fs.existsSync(BD+"/book.css")?fs.readFileSync(BD+"/book.css","utf8"):"");
+const css=`:root{--main:${TH.main};--deep:${TH.deep};--gold:${TH.gold};--shine:${TH.shine};--paper:${TH.paper}}`+fs.readFileSync(__dirname+"/book.css","utf8")+(B.practice?"\n.gt tr:has(td:empty){height:var(--h,39px)}.gt tr:has(td:empty)>*{vertical-align:middle}":"")+(B.mainBook&&!B.practice?"\n.gt td,.gt th{padding:5px 9px}.gt{line-height:1.36}.gt.nte p{margin:0}":"")+(B.css||"")+(fs.existsSync(BD+"/book.css")?fs.readFileSync(BD+"/book.css","utf8"):"");
 const cover=K.wheel(235,{gold:TH.shine,pale:"#fbf3da"});
 (async()=>{
  const b=await chromium.launch(),p=await b.newPage({viewport:{width:794,height:1123}});
  await p.setContent(`<!doctype html><html lang="${B.lang==="hi"?"hi-Latn":"en"}"><head><meta charset="utf-8"><title>${COVER[0]}: ${COVER[1]}, Tarot Talk By Sakshi</title><style>${fonts}\n${css}</style></head><body></body></html>`);
  await p.emulateMedia({media:"print"});await p.evaluate(()=>Promise.all([...document.fonts].map(f=>f.load())));
- const rep=await p.evaluate(({blocks,toc,LV,cover,mini,full,COVER,W,NOLINT,names})=>{
+ const rep=await p.evaluate(({blocks,toc,LV,cover,mini,full,COVER,W,NOLINT,names,guide})=>{
   let pages=[],cur=null,inn=null;const H=()=>inn.clientHeight;
   const mk=(o)=>{const s=document.createElement("section");s.className="page"+(o.cls?" "+o.cls:"");s.style.setProperty("--pc",LV[o.level][0]);s.innerHTML=(o.level&&!o.cls?`<div class="tabs">${LV.slice(1).map((l,i)=>`<i style="background:${l[0]}" class="${i+1===o.level?"on":""}">${i+1}</i>`).join("")}</div>`:"")+`<div class="in"></div><footer><span>Tarot Talk By Sakshi</span><span>${o.run||""}</span><b></b></footer>`;document.body.appendChild(s);pages.push(s);cur=s;inn=s.querySelector(".in");s._o=o;s.dataset.vol=o.vol||0;return s;};
   const over=()=>{const l=inn.lastElementChild;return l&&l.offsetTop+l.offsetHeight>H()+1;};
@@ -134,9 +138,9 @@ const cover=K.wheel(235,{gold:TH.shine,pale:"#fbf3da"});
    if(k.table&&over()){ // a table that fits on one page moves there whole; a longer one is split by rows, with its heading repeated
      const pv0=[];let q=e.previousElementSibling;while(q&&q.dataset.keep){pv0.unshift(q);q=q.previousElementSibling;}
      const top=(pv0[0]||e).offsetTop/H(),need=e.offsetHeight+pv0.reduce((s,x)=>s+x.offsetHeight+16,0);
-     if(q&&top>(e.classList.contains("ifs")?.8:.5)&&need<H()-20){mk(k);pv0.forEach(c=>inn.appendChild(c));inn.appendChild(e);if(!over())continue;}
+     if(q&&top>(guide||e.classList.contains("ifs")?.8:.5)&&need<H()-20){mk(k);pv0.forEach(c=>inn.appendChild(c));inn.appendChild(e);if(!over())continue;}
      const rows=[...e.querySelectorAll("tbody>tr")];const headHTML=e.querySelector("thead").outerHTML,cls=e.className;let tb=e.querySelector("tbody");rows.forEach(r=>r.remove());let moved=false;
-     for(const r of rows){tb.appendChild(r);if(over()){r.remove();const first=!tb.children.length;const old=tb.closest("table");let hd=null;const hs=[...inn.querySelectorAll('h1.sec,h2,h3')].filter(x=>!x.closest('.box,.ks,.gb,.lvl'));const ht=!first&&hs.length?(e=>e.dataset.t||e.textContent.replace(/ \([^()]*\)$/,''))(hs.pop()):'';if(first){const pv=old.previousElementSibling;if(pv&&pv.dataset.keep)hd=pv;}mk(k);if(hd)inn.appendChild(hd);if(ht)add(`<h3 class="cont">${ht} (${W.cont})</h3>`);if(first)old.remove();const n=add(`<table class="${cls}">${headHTML}<tbody></tbody></table>`);tb=n.querySelector("tbody");tb.appendChild(r);}}
+     for(const r of rows){tb.appendChild(r);if(over()){r.remove();const first=!tb.children.length;const old=tb.closest("table");let hd=null;const hs=[...inn.querySelectorAll('h1.sec,h2,h3,h4.gh')].filter(x=>!x.closest('.box,.ks,.gb,.lvl'));const ht=!first&&hs.length?(e=>e.dataset.t||e.textContent.replace(/ \([^()]*\)$/,''))(hs.pop()):'';if(first){const pv=old.previousElementSibling;if(pv&&pv.dataset.keep)hd=pv;}mk(k);if(hd)inn.appendChild(hd);if(ht)add(`<h3 class="cont">${ht} (${W.cont})</h3>`);if(first)old.remove();const n=add(`<table class="${cls}">${headHTML}<tbody></tbody></table>`);tb=n.querySelector("tbody");tb.appendChild(r);}}
      continue;}
    if(k.keep)e.dataset.keep=1;
    if(over()){const carry=[];let pv=e.previousElementSibling;while(pv&&pv.dataset.keep){carry.unshift(pv);pv=pv.previousElementSibling;}
@@ -160,10 +164,11 @@ const cover=K.wheel(235,{gold:TH.shine,pale:"#fbf3da"});
   // complete sentences only: running text must end like a sentence, a table cell of four or more words too
   const half=[];if(!NOLINT)pages.forEach((s,i)=>{if(s._o.cls)return;s.querySelectorAll(".in p,.in ul>li,.in ol>li,.in td,.hf span").forEach(e=>{if(e.closest(".can,.lvl,.kcap,.facts,.src")||e.classList.contains("src")||e.querySelector("p"))return;const t=e.textContent.trim(),w=t.split(/\s+/).filter(x=>/[A-Za-z]/.test(x)).length,cell=e.tagName==="TD"||e.tagName==="SPAN";const list=/,/.test(t)&&t.split(/, | and | aur /).every(x=>x.split(" ").length<=4)||/^[A-Z][\w ]+ (Chapter )?\d+[\d.-]*(,|$)/.test(t);if(!w||/_{6}/.test(t)||cell&&(/^The person's own planet/.test(t)||/^Client ka apna planet/.test(t)||w<4||list||/^[+−\d]/.test(t))||/^[\w ,'()/+-]{1,28}:$/.test(t))return;if(cell&&!t.replace(new RegExp(`\\b(${names}|and|aur)\\b|[, ()\\d]`,"g"),""))return;if(!/[.?!:…]["”')]*$/.test(e.querySelector("cite")?t.slice(0,-e.querySelector("cite").textContent.length).trim():t))half.push(`page ${lab(s)}: ${t.slice(0,80)}`);});});
   document.querySelectorAll("[data-far]").forEach(e=>e.removeAttribute("href"));   // the volumes are separate files, so a link between them would go nowhere
-  return {half,n:pages.length,vols:Object.entries(count).filter(x=>+x[0]),tall,wide:wide.slice(0,20),small:[...small].slice(0,10),fill,starts:toc.filter(x=>x.ch).map(x=>{const t=document.getElementById("ch"+x.ch);return x.ch+":"+(t?at(t):"-")}).join(" ")};
- },{blocks,toc,LV,cover,mini:K.kundli(150,{line:TH.shine,bg:TH.deep,sw:1.6}),full:range[0]===0,COVER,W:JSON.parse(JSON.stringify(W)),NOLINT,names:[...Object.values(W.planets),...W.signs].join("|")});
+  return {half,n:pages.length,vols:Object.entries(count).filter(x=>+x[0]),tall,wide:wide.slice(0,20),small:[...small].slice(0,10),fill,at:Object.fromEntries(toc.filter(x=>x.ch).map(x=>{const t=document.getElementById("ch"+x.ch);return [x.ch,t?[+pg(t).dataset.vol,at(t)]:0];}).filter(x=>x[1])),starts:toc.filter(x=>x.ch).map(x=>{const t=document.getElementById("ch"+x.ch);return x.ch+":"+(t?at(t):"-")}).join(" ")};
+ },{blocks,toc,LV,cover,mini:K.kundli(150,{line:TH.shine,bg:TH.deep,sw:1.6}),full:range[0]===0,COVER,W:JSON.parse(JSON.stringify(W)),NOLINT,names:[...Object.values(W.planets),...W.signs].join("|"),guide:!!B.mainBook&&!B.practice});
  // a book with any mistake found by the checks is only written as a draft, never as the real PDF
- const name=out+(rep.tall.length||rep.wide.length||rep.small.length||errs.length||style.length||rep.half.length?"-draft":"");
+ const miss=range[1]>=99?CO.left():[];
+ const name=out+(miss.length||rep.tall.length||rep.wide.length||rep.small.length||errs.length||style.length||rep.half.length?"-draft":"");
  fs.mkdirSync(OUT,{recursive:true});fs.writeFileSync(`${OUT}/${name}.html`,await p.content());
  const pdf=f=>p.pdf({path:`${OUT}/${f}.pdf`,format:"A4",printBackground:true,preferCSSPageSize:true,outline:true,tagged:true,timeout:300000});
  if(rep.vols.length<2)await pdf(name);
@@ -172,6 +177,8 @@ const cover=K.wheel(235,{gold:TH.shine,pale:"#fbf3da"});
  console.log("pages",rep.n,...rep.vols.map(([v,n])=>`| volume ${v}: ${n}`),"| chapters start",rep.starts);console.log("low fill:",rep.fill.filter(x=>x[1]<55).map(x=>x.join("=")).join(" "));
  if(!B.mainBook&&CO.lists.length){const n=CO.count(),no=toc.filter(x=>x.ch&&!n[x.ch]).map(x=>x.ch);console.log(`condition lines: ${Object.values(n).reduce((a,b)=>a+b,0)} (${Object.entries(n).map(x=>x.join(":")).join(" ")})${no.length?" | chapters without a list: "+no.join(", "):""}`);}
  if(rep.tall.length)console.log("TOO TALL",rep.tall);if(rep.wide.length)console.log("WIDE",rep.wide);if(rep.small.length)console.log("SMALL",rep.small);if(errs.length)console.log("TERMS\n"+errs.join("\n"));if(style.length)console.log("STYLE "+style.length+"\n"+style.join("\n"));
+ if(miss.length)console.log("CHAPTERS THAT THE QUICK GUIDE LEAVES OUT",miss.join(", "));
  if(rep.half.length)console.log("NOT A FULL SENTENCE "+rep.half.length+"\n"+rep.half.slice(0,60).join("\n"));
- if(rep.tall.length||rep.wide.length||rep.small.length||errs.length||style.length||rep.half.length)process.exitCode=1;
+ if(name!==out)process.exitCode=1;
+ else if(!B.mainBook&&!B.practice&&range[0]===0&&range[1]>=99&&Object.keys(rep.at).length)fs.writeFileSync(BD+"/pages.json",JSON.stringify(rep.at)+"\n");   // the quick guide prints these pages
 })();

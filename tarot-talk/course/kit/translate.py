@@ -5,7 +5,7 @@ python3 translate.py check <en folder> <hi folder>         missing lines, and nu
 Words are kept in <hi folder>/words.json; a line that was translated once is used again everywhere."""
 import sys,re,json,os,glob,subprocess
 cmd,en,hi=sys.argv[1:4];W=hi+"/words.json";mem=json.load(open(W)) if os.path.exists(W) else {}
-IF=re.compile(r"^(!(?:if|combo) (?:\{[^{}]+\} :: )?)(.*?)((?: ~[+~x] \{[^{}]+\})* \^ [^^]*? =[+\-~]\d)$") # a condition line: the code, the words, and what is the same in every language (conditions in braces, source, points)
+IF=re.compile(r"^(!(?:if|combo|together) (?:\{[^{}]+\} :: )?)(.*?)((?: ~[+~x] \{[^{}]+\})* \^ [^^]*?(?: =[+\-~]\d)?)$") # a condition line: the code, the words, and what is the same in every language (conditions in braces, source, points)
 CODES=lambda s:sorted(re.findall(r"\{(?![psa]\d)[^{}]*[@>=+][^{}]*\}",s))
 PRE=re.compile(r"^(%(?:kundli|aspect) [^|]*?(?:\|\| ?|$)|!rule .*? :: |%(?:cards \d \|\| |steps |flow |vs |facts )|%list [\w-]+ \| |%sheet \w+ \| [^|]* \| [^|]* \| |!\w+ |@can |@ch \d+ \| |@level \d+ \| |@volume \d \| |@sec |##+ |>> |\?\? |- |\d+\. |\| )")
 BOOK=r"Brihat Parashara Hora Shastra|Brihat Jataka|Brihat Samhita|Saravali|Phaladeepika|Uttara Kalamrita|Hora Ratnam|Jataka Parijata|Jataka Tatva|Bhavartha Ratnakara|Chamatkar Chintamani|Laghu Parashari|Deva Keralam|Prasna Marga|Kalaprakasika|Muhurta Chintamani|Matsya Purana|Jyotishsar|B\. V\. Raman, How to Judge a Horoscope|P\. V\. R\. Narasimha Rao, Lessons 2|A\. K\. Gour, Astrology of Professions|Phalit Rajendra|KP Reader|Saral Jyotish|Sarvartha Chintamani"
@@ -60,7 +60,7 @@ def auto(l):
         for a,b in [(r"\bRising sign\b","Lagna"),(r"\bsame all day\b","din bhar same"),(r"\bcan change\b","badal sakta hai"),(r"\b(\d+) hours\b",r"\1 ghante"),(r":to (\w{3} \d{4})\b",r":\1 tak")]:r=re.sub(a,b,r)
         return r
     l=l.rstrip("\n")
-    if not l.strip() or re.match(r"^(===+|%(data|list [\w-]+$|reading|listtop|housesum|drill|sheets|answers|marks|tick|blank|toc|glossary|quizfrom|emptychart|sky|horizon|zodiac|body|orbs|halves|phases|scale|naks|dasha)\b.*)$",l):return l
+    if not l.strip() or re.match(r"^(===+|%(data|list [\w-]+$|reading|listtop|housesum|guide|drill|sheets|answers|marks|tick|blank|toc|glossary|quizfrom|emptychart|sky|horizon|zodiac|body|orbs|halves|phases|scale|naks|dasha)\b.*)$",l):return l
     if l.startswith("^ "):
         r=src(l[2:]);return "^ "+r if r else None
     if l.startswith("| "):
@@ -73,7 +73,8 @@ RS=[(", in which the Moon is the natural ruler of the mind",", jisme Chandra min
 def tail(l): # source and points of a condition line, which nobody has to translate
     m=IF.match(l)
     if not m:return ""
-    marks,s=m[3].split(" ^ ",1);s,p=s.rsplit(" =",1);return f"{marks} ^ {src(s) or s.replace(' and ',' aur ')} ={p}"
+    marks,s=m[3].split(" ^ ",1);p=re.search(r" =[+\-~]\d$",s);p=p[0] if p else "";s=s[:len(s)-len(p)]
+    return f"{marks} ^ {src(s) or s.replace(' and ',' aur ')}{p}"
 def pre(l):
     m=IF.match(l)
     if m:return m[1],m[2]

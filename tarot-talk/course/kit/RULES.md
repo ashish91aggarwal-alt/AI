@@ -65,7 +65,7 @@ An outside reviewer found 19 types in the first edition. Read the finished book 
 Keep a ledger: chapter, type, before, after. See `../beginner/full/ledger.py` for the PDF version.
 
 ## 5. Order of work
-1. Make the contents list. Each chapter needs a promise, an explanation, a worked example, rules with sources, condition lists with special combinations and a worked weighing, practice with answers, and a quick guide page.
+1. Make the contents list. Each chapter needs a promise, an explanation, a worked example, rules with sources, condition lists with special combinations and a worked weighing, practice with answers, and at the end combined results, common mistakes and points to remember. The quick guide prints all of it with `%guide` (README, "Quick guide").
 2. Write the English chapters. Build often: `node make.js <book folder> 0-5`.
 3. Clear every message from the checker. A book with any message is written only as `NAME-draft.pdf`.
 4. Look at every page as a picture (`sheet.sh`). Text checks cannot see an overlap.
