@@ -1,7 +1,7 @@
 """Works out every matching fact for the couples of the match making course.
 Reads people.json, charts.json, score.json and couples.json in this folder, writes match.json (printed by facts.js).
 The kuta tables follow engine/matching.py; the yoni middle scores follow the grid most apps use (the engine list of friendly animals is shorter).
-Usage: python match.py            (needs pyswisseph, like kit/charts.py)"""
+Usage: python match.py [folder]   (the folder of another set of people, such as practice; needs pyswisseph, like kit/charts.py)"""
 import sys,os,json
 H=os.path.dirname(os.path.abspath(__file__));ENG=os.environ.get("ASTRO_ENGINE",os.path.join(H,"../../astro-engine"))
 sys.path[:0]=[os.path.join(ENG,d) for d in("engine","rules")]
@@ -143,6 +143,7 @@ def couple(g,b,R,J,S):
     votes=[A>=2,B>=4,ck["time"]>=1];res=["Low","Low","Medium","High"][sum(votes)]
     return dict(groom=g,bride=b,kuta=k,stars=st,mangal=[m1,m2],mangal_balance=bal,side=[s1,s2],moonav=[av1,av2],moon_pts=[mb1,mb2],cross=x,d9=dict(sign=[d1,d2],dist=dd,lords=[q1,q2],friends=fr),more=more(a,c,ma,mb,x,st["points"]),years=[y1,y2],both=both,checks=ck,sums=[A,B],votes=votes,result=res)
 if __name__=="__main__":
+    H=os.path.abspath(sys.argv[1]) if len(sys.argv)>1 else H
     L=lambda f:json.load(open(os.path.join(H,f)));PE,J,S,C=L("people.json"),L("charts.json"),L("score.json"),L("couples.json")
     R={k:raw(v) for k,v in PE.items() if k!="_today"};out={k:couple(v[0],v[1],R,J,S) for k,v in C.items()}
     json.dump(dict(grid=GRID,animals=ANIMAL,couples=out),open(os.path.join(H,"match.json"),"w"));
