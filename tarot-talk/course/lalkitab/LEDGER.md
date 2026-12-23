@@ -70,3 +70,14 @@ The answers of the drills are worked out by `drills.js` from `lk.js`, so they fo
 | Quick notes, both editions | The notes were grouped by table, and combined results, mistakes and points were missing | One place for each chapter, always in the order of the book, printed from the book itself |
 | Quick notes, both editions | The page of the lesson was typed by hand | The build of the main book writes it |
 | Quick notes, both editions | The extra notes beside 564 conditions stood only in the main book | They are printed as "Note" in both books |
+
+## 23 December 2026: remedies and client consultations
+| Place | Before | Now |
+| --- | --- | --- |
+| Whole course, both editions | Remedies stood in strips, tables and boxes without a common list | 187 numbered remedies (`!rem`) form one closed set. The quick notes print all of them, and every remedy box names its number |
+| Ch 15 to 23, both editions | The act for each house was the last line of each strip and had no reason | One table of remedies after the strips, with the reason for each |
+| Ch 36 to 40, both editions | Home and work had no remedies, the other topics had a few | Remedies for home, marriage, in-laws, work, money, children and fear |
+| Ch 44, both editions | The course had two full readings and no transits or dasha beside them | Eight complete consultations. All tables come from `consult/facts.js`, the text from `consult/en.txt` and `consult/hi.txt` (`node consult/build.js en`) |
+| Old Ch 44 to 47 | Practice charts, test, reference, books | They are now Ch 45 to 48 |
+| Weighing (`cond/lists.js`) | A line that already says that the planet sleeps lost one more point for sleep | It is counted once |
+| Weighing (`cond/lists.js`) | "The support is at least double" was printed when one side was 0 | "There is only support" or "There is only pressure" |

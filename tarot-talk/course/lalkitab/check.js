@@ -1,5 +1,5 @@
 // node check.js en : lists every "planet in house N" of the text that does not fit the chart drawn last above it, so that a person can look at each one
-const fs=require("fs"),L=require("./lk"),d=process.argv[2]||"en",C=JSON.parse(fs.readFileSync(__dirname+"/../basic/charts.json"));
+const fs=require("fs"),L=require("./lk"),d=process.argv[2]||"en",C={...JSON.parse(fs.readFileSync(__dirname+"/../basic/charts.json")),...require("./consult/facts").charts};
 const HI=d==="hi"?{Surya:"Sun",Chandra:"Moon",Mangal:"Mars",Budh:"Mercury",Guru:"Jupiter",Shukra:"Venus",Shani:"Saturn",Rahu:"Rahu",Ketu:"Ketu"}:null,P=HI?Object.keys(HI):L.P9;
 const names=Object.keys(C).filter(n=>!/^p\d/.test(n)),cap=n=>n[0].toUpperCase()+n.slice(1);
 const re=HI?new RegExp(`(${P.join("|")})[^.|?]{0,22}? (?:house )(\\d+)`,"g"):new RegExp(`(${P.join("|")})[^.|?:]{0,28}? in (?:house )?(\\d+)`,"g");

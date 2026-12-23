@@ -3,7 +3,7 @@
 //   node build.js en show    prints the conditions that have no code
 //   node build.js en weigh rohan 10     prints one weighing
 const fs=require("fs"),path=require("path"),L=require("../lk"),[lang="en",cmd,a1,a2]=process.argv.slice(2),C=require("./lists").open(lang),recap=require("./recap")(lang),D=path.join(__dirname,"..",lang),hi=lang==="hi";
-const charts=JSON.parse(fs.readFileSync(path.join(__dirname,"../../basic/charts.json"))),rows=C.lists.flatMap(l=>l.rows),free=rows.filter(r=>!r.code);
+const charts={...JSON.parse(fs.readFileSync(path.join(__dirname,"../../basic/charts.json"))),...require("../consult/facts").charts},rows=C.lists.flatMap(l=>l.rows),free=rows.filter(r=>!r.code);
 if(cmd==="show"){console.log(free.map(r=>r.ch+": "+r.words).join("\n"));process.exit();}
 if(cmd==="weigh"){console.log(C.print(L.teva(charts[a1]),+a2).join("\n"));process.exit();}
 const T=hi?["Agar yeh ho, to yeh matlab","Special combinations"]:["If this is present, it means this","Special combinations"];
