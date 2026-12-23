@@ -1,0 +1,56 @@
+@ch 2 | Panchang haath se | Paanch mein se chaar parts nikaalne ke liye do numbers kaafi hain. Aapko Surya ki position aur Chandra ki position chahiye.
+@can planet ki position ko ek number mein likhna; tithi, karana, nakshatra aur yoga calculate karna; app page check karna
+>> Tithi tab tak mushkil lagti hai jab tak aap use draw nahi karte. Surya aur Chandra ek hi circle par chalte hain. Chandra tez hai, aur panchang bas dono ke beech ka fasla naapta hai.
+## Step 1: har position ko ek number mein likhiye
+Circle mein 360 degrees hote hain, aur har sign mein 30 degrees. Poore ho chuke signs giniye, 30 se multiply kijiye, aur abhi wale sign ke degrees jodiye.
+19 February 2027 ko Delhi mein sunrise par Surya Aquarius mein 5.92 degrees par hai. Aquarius se pehle das signs poore hain. 10 × 30 = 300, aur 300 + 5.92 = 305.92.
+Chandra Cancer mein 9.43 degrees par hai. Cancer se pehle teen signs poore hain. 3 × 30 = 90, aur 90 + 9.43 = 99.43.
+%data deg_a
+!tip App 5 degrees 55 minutes dikhata hai. Decimal ke liye minutes ko 60 se divide kijiye: 55 ÷ 60 = 0.92.
+===
+## Step 2: tithi
+%angle day=a || **Blue area Surya se Chandra tak ka fasla hai.** // Chandra mein se Surya ghataiye: 99.43 - 305.92 zero se kam hai. // Ek poora circle jodiye: 99.43 + 360 - 305.92 = **153.51**.
+Ek tithi 12 degrees ki hoti hai, kyunki 360 ÷ 30 = 12.
+%steps 12 se divide kijiye :: 153.51 ÷ 12 = 12.79. || Poori ho chuki tithis lijiye :: Barah tithis poori ho chuki hain. || 1 jodiye :: Terahvi tithi chal rahi hai. || Naam likhiye :: Number 1 se 15 bright half ke hain, aur number 16 se 30 dark half ke. Number 13 bright half ki terahvi tithi hai, Trayodashi.
+!tip 15 se upar ke number mein se 15 ghataiye. Number 26 dark half ki gyarahvi tithi banta hai, kyunki 26 - 15 = 11.
+## Step 3: karana
+Ek karana 6 degrees ka hota hai, kyunki yeh aadhi tithi hai.
+%steps 6 se divide kijiye :: 153.51 ÷ 6 = 25.59. || Poore ho chuke number mein 1 jodiye :: Chhabbeesvan karana chal raha hai. || Naam padhiye :: Agla table har aadhi tithi ka naam deta hai. Full moon ko [[Purnima|bright half ki pandrahvi tithi, full moon]] kehte hain, aur new moon ko [[Amavasya|dark half ki pandrahvi tithi, new moon]]. Bold letters wala karana [[Vishti|ek karana jisme log nayi shuruaat nahi karte]] hai.
+===
+%data karanahalves
+Bright half ki terahvi tithi ka pehla half Kaulava hai, aur doosra half Taitila. Number 26 even number hai, isliye yeh doosra half hai. Karana Taitila hai.
+## Step 4: nakshatra
+Ek nakshatra 13 degrees 20 minutes ka hota hai, yani 13.333 degrees.
+%steps Chandra ko 13.333 se divide kijiye :: 99.43 ÷ 13.333 = 7.46. || Poore ho chuke number mein 1 jodiye :: Aathvan nakshatra chal raha hai. || Naam padhiye :: Number 8 Pushya hai.
+===
+## Step 5: yoga
+%steps Surya aur Chandra ko jodiye :: 305.92 + 99.43 = 405.35. || Zaroorat ho to poora circle ghataiye :: 405.35 - 360 = 45.35. || 13.333 se divide kijiye :: 45.35 ÷ 13.333 = 3.40. || 1 jodiye aur naam padhiye :: Chautha yoga chal raha hai, aur number 4 Saubhagya hai.
+%data yogas
+Bold letters wale nau yogas nayi shuruaat ke liye difficult maane jaate hain.
+!rule Kalaprakasika 33 :: Nau difficult yogas Vishkumbha, Atiganda, Shula, Ganda, Vyaghata, Vajra, Vyatipata, Parigha aur Vaidhriti hain.
+!remember Tithi ke liye ghataiye aur yoga ke liye jodiye. Nakshatra ko sirf Chandra chahiye.
+===
+## Khud kijiye: Mumbai mein 24 November 2027
+%data deg_b
+%blank
+Agli lines ko dhak lijiye aur chaaron parts calculate kijiye.
+%steps Tithi :: 166.42 + 360 - 217.27 = 309.15. Phir 309.15 ÷ 12 = 25.76, isliye number 26 chal raha hai. Yeh dark half ki gyarahvi tithi hai, Ekadashi. || Karana :: 309.15 ÷ 6 = 51.53, isliye number 52 chal raha hai. Yeh dark half ki gyarahvi tithi ka doosra half hai, Balava. || Nakshatra :: 166.42 ÷ 13.333 = 12.48, isliye number 13 chal raha hai. Yeh Hasta hai. || Yoga :: 217.27 + 166.42 = 383.69, aur 383.69 - 360 = 23.69. Phir 23.69 ÷ 13.333 = 1.78, isliye number 2 chal raha hai. Yeh Priti hai.
+%data day_b
+===
+## Border ke paas wale result ka kya matlab hai?
+%list border | Calculate karte time ki conditions
+!if Divide karne par number poore number se thoda upar aata hai :: Part abhi shuru hua hai, isliye yeh kai ghante chalega. ^ Modern practice =+1
+!if Divide karne par number poore number se thoda neeche aata hai :: Part jaldi khatam hoga, isliye hour chunne se pehle uska end time nikaliye. ^ Modern practice =-1
+!if App aur aapke result mein ek tithi ka farak hai :: Do positions mein se ek kisi aur time, city ya ayanamsa ki hai, isliye pehle yeh teen settings check kijiye. ^ Modern practice =-2
+!if App aur aapka result chaaron parts mein same hai :: Settings sahi hain, aur aap baaki page par trust kar sakte hain. ^ Modern practice =+3
+!if Chandra Surya se 12 degrees se kam dur gaya hai :: Bright half ki pehli tithi chal rahi hai, aur Chandra abhi itna patla hai ki nayi shuruaat ko help nahi karta. ^ Kalaprakasika 33 =-2
+!if Fasla 168 aur 180 degrees ke beech hai :: Purnima chal rahi hai, aur Chandra sabse zyada bright hai. ^ Common tradition =+2
+!combo Fasla 348 degrees se upar hai aur Surya aur Chandra ek hi nakshatra mein hain :: New moon bahut paas hai, isliye launch se behtar aaram aur prayer hai. ^ Atharvana Jyotisha 6.6 =-4
+### Check ko weigh karna
+Aapke chaaron results app se match karte hain, lekin tithi ka number 12.98 tha, yani poore number se thoda neeche.
+%reading list=border rows=2,4
+Settings theek hain, aur tithi jaldi badlegi. Agla chapter dikhata hai ki woh minute kaise nikaalte hain.
+?? Surya 40 degrees par hai aur Chandra 100 degrees par. Kaun si tithi chal rahi hai? :: Fasla 60 degrees hai. 60 ÷ 12 = 5, isliye paanch tithis poori hain aur chhathi isi pal shuru hoti hai.
+?? Chandra 200 degrees par hai. Kaun sa nakshatra hai? :: 200 ÷ 13.333 = 15.00, isliye pandrah poore hain aur solahvan, Vishakha, shuru hota hai.
+?? Surya 300 par hai aur Chandra 20 par. Fasla kitna hai? :: 20 + 360 - 300 = 80 degrees.
+?? Yoga mein ghatane ki zaroorat kyun nahi hai? :: Yoga dono positions ke total se banta hai, aur poora circle tabhi ghataya jaata hai jab total 360 se upar jaaye.

@@ -1,0 +1,68 @@
+@ch 23 | Start ka rising sign | Rising sign lagbhag har do ghante mein badalta hai. Yeh muhurta ka sabse strong part hai, aur achhe din ko exact hour bana deta hai.
+@can din ke rising signs ki list banana; movable, fixed ya dual chunna; start ke houses check karna; nau ka remainder use karna
+>> Aapko achha din mil gaya hai. Ab koi poochta hai, "Kis time par?" Answer rising sign hai.
+## Ek din mein barah signs
+Sunrise par Surya ka sign rise hota hai. Phir agla sign aata hai, aur 24 ghante mein saare barah signs ek baar rise hote hain.
+%data lagna_a
+19 February 2027 ko Surya Aquarius ke 5.92 degrees par hai. 06:56 par Aquarius rise ho raha hai, aur 08:10 par chala jaata hai.
+%steps Surya ke sign ka naam likhiye :: Yahi sunrise par rise hota hai. || Is sign ka bacha hissa andaaz se nikaliye :: Surya 30 mein se 6 degrees poore kar chuka hai, isliye sign ka lagbhag paanch mein se chaar hissa bacha hai. || Har agle sign ke liye lagbhag do ghante jodiye :: India mein Pisces aur Aries jaldi rise hote hain, aur Leo se Scorpio tak dheere. || App se check kijiye :: Final time ke liye apne city ka exact table use kijiye.
+!caution Wedding ya ghar mein entry kabhi andaaz se fix mat kijiye. App ka table aur city sahi hone chahiye.
+===
+## Movable, fixed aur dual signs
+| Kind | Signs | Kaam |
+| Movable | Aries, Cancer, Libra, Capricorn | Travel aur chhote kaam ko suit karte hain. |
+| Fixed | Taurus, Leo, Scorpio, Aquarius | Ghar, dukaan aur savings ko suit karte hain. |
+| Dual | Gemini, Virgo, Sagittarius, Pisces | Padhai, wedding aur trade ko suit karte hain. |
+%list lagnakind | Rising sign ka kind
+!if Sign fixed hai, aur kaam saalon tak tikna chahiye :: Kaam ko firm base milta hai. ^ Kalaprakasika 26 =+3
+!if Sign movable hai, aur kaam ghar mein entry hai :: Family jaldi phir se shift ho sakti hai, isliye yeh sign use nahi hota. ^ Kalaprakasika 26 =-3
+!if Sign movable hai, aur kaam journey hai :: Movement aasaan hai, aur insaan wapas aata hai. ^ Kalaprakasika 29 =+2
+!if Sign dual hai, aur kaam padhai ya seekhna hai :: Mind flexible hai. ^ Kalaprakasika 6 =+3
+!if Sign Gemini, Virgo ya Libra hai, aur kaam wedding hai :: Wedding ke liye yeh teen sabse achhe signs hain. ^ Kalaprakasika 14 =+3
+!if Sign Aries, Scorpio, Capricorn ya Pisces hai, aur kaam wedding hai :: Book in signs ko chhod deti hai. ^ Kalaprakasika 14 =-3
+!if Sign insaan ke birth rising sign ya Moon sign se aathvan hai :: Wedding aur sacred thread ke liye is sign se bachte hain. ^ Jyotishsar, page 106 =-3
+!if Sign insaan ke Moon sign se dasvan ya gyarahvan hai :: Success aur gain ghar ko support karte hain. ^ Kalaprakasika 26 =+2
+===
+## Start ke houses
+Chune hue minute ka chart banaiye. Rising sign house 1 hai. Phir planets check kijiye.
+!rule Brihat Samhita 98.18 :: Kaam achha khatam hota hai jab harsh planets house 3, 6 aur 11 mein hon, house 8 aur house 12 khaali hon, aur Guru ya Shukra house 1 ya central house mein ho.
+%list lagnahouse | Start ke chart mein planets
+!if Guru house 1 mein hai :: Guru bahut saari kamiyon ko dhak deta hai. ^ Kalaprakasika 34 =+4
+!if Shukra house 1 mein hai :: Shukra kai kamiyan dhak deta hai aur khushi laata hai. ^ Kalaprakasika 34 =+3
+!if Budh house 1 mein hai, bina kisi harsh planet ke :: Achhe words aur achhe papers kaam ko support karte hain. ^ Kalaprakasika 34 =+2
+!if Guru, Shukra ya Budh house 4, 5, 7, 9 ya 10 mein hai, aur kaam wedding nahi hai :: Benefic planet poore chart ko support karta hai. ^ Kalaprakasika 34 =+2
+!if Harsh planet house 3, 6 ya 11 mein hai :: Harsh planet insaan ke liye problems ke against kaam karta hai. ^ Brihat Samhita 98.18 =+2
+!if Harsh planet house 1 mein hai :: Start mushkil hai, aur log argue karte hain. ^ Jyotishsar, page 102 =-3
+!if House 8 khaali hai :: Kaam mein koi chhupi rukawat nahi hai. ^ Brihat Samhita 98.18 =+2
+!if Harsh planet house 8 mein hai :: Kaam achanak ruk sakta hai. ~x kaam wedding hai, jahan kuch books wahan Shani ko accept karti hain ^ Kalaprakasika 26 =-3
+!if House 7 khaali hai, aur kaam wedding hai :: Partner ki jagah free hai, jaisa wedding rules maangte hain. ^ Kalaprakasika 14 =+3
+!if Koi planet house 7 mein hai, aur kaam wedding hai :: Partner ki jagah disturb hoti hai. ^ Brihat Samhita 103.7 =-3
+!if Chandra start ke house 6, 8 ya 12 mein hai :: Chandra apna support kho deta hai, isliye doosra sign chuna jaata hai. ^ Jyotishsar, page 103 =-3
+!if Chandra start ke house 2, 3, 5, 9, 10 ya 11 mein hai :: Peace, paisa aur achhe results aate hain. ^ Jyotish Sarva Sangrah, page 92 =+2
+!if Chandra se house 7 mein koi planet hai, aur kaam wedding hai :: Couple ka mind doosri direction mein khinchta hai. ^ Jyotish Sarva Sangrah, pages 77 aur 78 =-2
+!combo House 2 aur house 12, dono mein harsh planets hain :: Rising sign unke beech phans jaata hai. Ise Kartari kehte hain, aur sign chhod diya jaata hai. ~x inme se kisi house mein ya rising sign mein benefic planet hai ^ Jyotishsar, page 106 =-4
+!combo Guru house 1 mein hai, aur harsh planets house 3, 6 ya 11 mein hain :: Kisi bhi shuruaat ke liye yeh sabse achhe charts mein se ek hai. ^ Brihat Samhita 98.18 =+5
+!combo Navamsa chart mein bhi rising sign wahi sign hai :: Sign firm ho jaata hai, aur harsh nazar ka force kam hota hai. ^ Kalaprakasika 34 =+3
+===
+## Nau ka remainder
+Panchaka word ka doosra matlab rising sign ke liye ek chhota calculation hai.
+%steps Poori hui tithis ka number likhiye :: Bright half ki chaudahvi tithi par 13 tithis poori hain. || Rising sign ka number jodiye :: Taurus 2 hai. Total 15 hai. || 9 se divide kijiye :: 15 ÷ 9 ka remainder 6 hai. || Table padhiye :: Remainder 6 se bachte hain.
+| Remainder | Kis kaam mein bachte hain |
+| 1 | Wedding mein isse bachte hain. |
+| 2 | Building shuru karne mein isse bachte hain. |
+| 4 | Government service mein isse bachte hain. |
+| 6 | Khareedne aur travel mein isse bachte hain. |
+| 8 | Sacred thread mein isse bachte hain. |
+| 0, 3, 5, 7 | Yeh chaar remainders free hain. |
+^ Jyotishsar, page 191. 4 aur 6 ka use common tradition se hai.
+Kalaprakasika 29 ka doosra method weekday aur star ko bhi jodta hai. Ek hi method use kijiye, aur use sirf 1 point dijiye.
+### Weighing ka example: 21 May 2027 ko 06:30 par Suresh
+Ahmedabad mein Taurus 05:56 se 07:38 tak rise hota hai.
+%kundli s=300 lagna=2 t=1:Surya,Budh;3:Guru,Ketu;4:Mangal;7:Chandra;9:Rahu;11:Shani;12:Shukra || **Taurus fixed sign hai,** isliye ghar ko firm base milta hai. // House 8, Sagittarius, khaali hai. // Chandra house 7 mein hai. Yeh wedding ka rule hai, ghar ka nahi. // Shani house 11 mein hai, jahan harsh planet help karta hai. // Surya house 1 mein hai, aur Mangal house 4 mein.
+%reading list=lagnakind,lagnahouse rows=1,13,14,15
+Support 7 hai aur pressure 3. House 1 mein Surya weak point hai, isliye family start ko shaant rakhe aur chhoti baaton par argue na kare.
+?? Naye ghar ko kis kind ka sign suit karta hai? :: Fixed sign suit karta hai, yani Taurus, Leo, Scorpio ya Aquarius.
+?? Harsh planets kahan help karte hain? :: Woh house 3, 6 aur 11 mein help karte hain.
+?? Chhah tithis poori hain, aur Gemini rise ho raha hai. Remainder kya hai? :: 6 + 3 = 9, aur 9 ÷ 9 ka remainder 0 hai. Yeh remainder free hai.
+?? House 7 kyun important hai? :: Yeh partner ki jagah hai, isliye wedding chart mein ise khaali rakhte hain.
+?? Kartari kya hai? :: House 2 aur house 12 mein harsh planets hote hain, isliye rising sign unke beech phans jaata hai.
