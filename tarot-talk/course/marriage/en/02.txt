@@ -90,7 +90,53 @@ Now read houses 6 and 8 from the place of house 7. House 6 comes just before hou
 
 !remember A house does not cause an event. It shows the part of life where you should ask a question.
 
-===
+====
+## From the condition to its meaning
+Every line in these lists has one exact condition and one exact meaning. The other chapters use the same form.
+%steps Find the condition :: Look at the chart, and mark each line that is present. || Read the meaning :: Say the first sentence. The second one adds detail. || Look at what changes it :: "Stronger", "Weaker" and "Cancelled" tell you when the meaning grows, becomes smaller or falls away. || Note the points :: Plus means support, minus means pressure, and plus with minus means both. Three points are heavy, two are medium, and one is a small hint.
+!remember A [[benefic|a planet that helps gently: Jupiter, Venus or a growing Moon]] is what this book calls a helper. A [[malefic|a planet that presses and teaches: the Sun, Mars, Saturn, Rahu or Ketu]] is a hard planet. A strong planet gives more support and less pressure, and a weak planet does the opposite. This is true for every line.
+%list house7 | House 7: who sits there and who looks at it
+!if {benefic@7} :: The partner is kind, and married life has support. ~~ {malefic@7} ~n A benefic that owns house 6, 8 or 12 gives a smaller help. ^ Phaladeepika 10.1 =+2
+!if {benefic>7} :: Good will returns after every quarrel. ~~ {malefic@7} ^ Phaladeepika 10.1 =+1
+!if {malefic@7} :: The bond needs patience, care and clear rules. ~~ {benefic>7} ~x {L7@7} ^ Phaladeepika 10.4 =-2
+!if {malefic>7} :: Outside duties or strong opinions reach the couple. ~~ {benefic>7} ~x {L7>7} ^ Phaladeepika 10.4 =-1
+!if {L7@7} :: House 7 protects itself, even when a malefic is near. ^ Brihat Parashara Hora Shastra 18.1 =+3
+!if {L7>7} :: The lord watches its own house, so the house keeps its promise. ^ Phaladeepika 10.1 =+3
+!if {7=empty} :: The house works through its lord, so read the lord first. ^ Modern practice =~1
+!if House 7 stands between two benefics in houses 6 and 8 :: The partner is protected by good people. ^ Modern practice =+2
+!if House 7 stands between two malefics in houses 6 and 8 :: Outside pressure reaches the couple. ~~ {benefic>7} ^ Phaladeepika 10.4 =-2
+!if Three or more malefics sit in house 7 :: The first bond is under strong pressure and needs help early. ~~ {Jupiter>7} ^ Jataka Tattva K.73 =-3
+%list houses-of-marriage | The other houses of marriage
+!if {benefic@2} :: The new family settles well, and words at home are kind. ~~ {malefic>2} ^ Prasna Marga 14.52 =+2
+!if {malefic@2} :: Speech, money or family customs cause strain. ~~ {benefic>2} ^ Prasna Marga 14.52 =-2
+!if {malefic@4} :: Peace at home is disturbed. ~~ {benefic>4} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 70 =-2
+!if {benefic@4} :: The home is comfortable, and people like to return to it. ~~ {malefic>4} ^ Mansagari 2, Venus in house 4 =+2
+!if {benefic@5} :: Affection is easy to show. ~~ {malefic>5} ^ Modern practice =+2
+!if {malefic@5 & malefic@7} :: Marriage comes later, and romance needs time. ~~ {Jupiter>7} ^ Modern practice =-2
+!if {L11@7} :: Gains come through the partner's relatives. ^ Brihat Parashara Hora Shastra 24.127 =+3
+!if {L11=strong} :: Friends and relatives help the wish for marriage. ^ Modern practice =+1
+!if {L12@angle or L12@trine} :: Private life has comfort. ~~ {malefic>L12} ^ Phalit Rajendra (Brajesh Pathak), page 146 =+1
+!if {L12@6,8} :: Rest, privacy or expenses disturb the couple. ~~ {benefic>L12} ^ Phalit Rajendra (Brajesh Pathak), page 146 =-1
+!if Mars, Saturn, Rahu and Ketu all touch house 8 :: The couple may marry against the custom of their families. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 76 =~1
+%list house7-combos | Special combinations
+!combo {benefic@7 & benefic@2} :: The bond is good, and the family life after it is steady too. ^ Phaladeepika 10.1 =+4
+!combo {benefic@7 & malefic@2} :: The couple is happy with each other, and the wider family needs care. ~~ {benefic>2} ^ Prasna Marga 14.52 =~3
+!combo {malefic@7 & benefic@2} :: The support of the family holds the couple together in a hard phase. ^ Prasna Marga 14.52 =~3
+!combo {malefic@7 & malefic@2} :: Both the bond and the family life need clear rules. ~~ {Jupiter>7} ^ Prasna Marga 14.52 =-4
+!combo {7=empty & Jupiter>7} :: No guest disturbs the house, and Jupiter protects it. ^ Jataka Tattva K.108 =+3
+!combo The lords of houses 2, 7 and 11 sit together or exchange signs :: The wish, the promise and the new family work together. This is one of the best signs. ^ Modern practice =+5
+!combo House 7 is supported from the rising sign but not from the Moon :: Life looks settled from outside, and the feelings need attention. ^ Phaladeepika 10.1 =~3
+!combo House 7 is supported from the Moon but not from the rising sign :: The couple feels close, and outside duties disturb them. ^ Phaladeepika 10.1 =~3
+## How to weigh this topic
+- The lord of house 7 comes first. A lord that protects its own house weighs more than a malefic guest.
+- A planet inside the house weighs more than a planet that looks at it.
+- House 2 comes last. It changes the result of house 7 by one step, up or down.
+## The same lists in a real chart
+**Rohan's chart.** These are the lines that are present, with their points.
+%reading chart=rohan list=house7,houses-of-marriage,house7-combos
+**Asha's chart.** These are the lines that are present, with their points.
+%reading chart=asha list=house7,houses-of-marriage,house7-combos
+====
 ## Practice
 %kundli s=230 chart=leela || **Leela** was born with Scorpio rising. Use this chart for the first three questions.
 

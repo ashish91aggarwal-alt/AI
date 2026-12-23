@@ -66,7 +66,48 @@ Count how common it is. Mars stands in one of twelve houses, and six of them are
 
 !remedy Mars becomes useful through movement and service. Exercise every day, help someone on Tuesday with your own hands, and do not send angry messages at night. Those who wish may read the Hanuman Chalisa. All of this is free.
 
-===
+====
+## From the condition to its meaning
+%list mars-houses | Mars in each house of the dosha
+!if {Mars@1} :: The person decides quickly and wants to win. ~~ {Jupiter>Mars} ~x {Mars=own or Mars=exalted} ^ Jyotishsar, page 90 =-2
+!if {Mars@2} :: Words become sharp, and money is a hot topic. ~~ {Jupiter>Mars} ~x {Mars=own or Mars=exalted or Mars@Gemini,Virgo} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 70 =-1
+!if {Mars@4} :: Peace at home and property need calm handling. ~~ {Jupiter>Mars} ~x {Mars=own or Mars=exalted} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 70 =-2
+!if {Mars@7} :: The two people argue openly. ~~ {Jupiter>Mars} ~x {Mars=own or Mars=exalted or Mars@Cancer} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 70 =-3
+!if {Mars@8} :: Anger stays hidden, and shared money can trigger it. ~~ {Jupiter>Mars} ~x {Mars=own or Mars=exalted or Mars@Sagittarius,Pisces} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 70 =-3
+!if {Mars@12} :: Expenses, sleep and private life are disturbed. ~~ {Jupiter>Mars} ~x {Mars=own or Mars=exalted or Mars@Taurus,Libra} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 70 =-2
+!if {Mars@3,5,6,9,10,11} :: Mars is not in a house of Mangal dosha from the rising sign. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 70 =+3
+%list dosha-mild | What makes the dosha mild
+!if {Mars=own or Mars=exalted} :: Mars behaves with discipline, so the dosha is mild. ^ Manglik Dosh (Rekha Kalpdev), page 3 =+3
+!if {rising=Cancer,Leo} :: Mars is the best helper of the chart, so the dosha is mild. ^ Modern practice =+3
+!if {Mars+Jupiter or Jupiter>Mars} :: The heat is guided. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 70 =+3
+!if {Mars+Moon} :: One modern book cancels the dosha here. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 70 =+1
+!if {Mars@Leo,Aquarius} :: One modern book does not count Mars in these signs. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 70 =+1
+!if {Jupiter@1,7 or Venus@1,7} :: The dosha is removed when this planet is strong. ~~ {Jupiter=weak} ^ Phalit Rajendra (Brajesh Pathak), page 171 =+2
+!if {L7@7} :: The lord protects its own house, so the dosha is removed. ^ Phalit Rajendra (Brajesh Pathak), page 171 =+3
+!if Both partners have Mars in these houses :: The two charts balance each other. ^ Brihat Parashara Hora Shastra 80.49 =+3
+!if The partner has Saturn or Rahu in house 1, 4, 7, 8 or 12 :: The match is easier. ^ Phalit Rajendra (Brajesh Pathak), page 171 =+1
+%list dosha-count | From how many places is it seen?
+!if It is seen from the rising sign, the Moon and Venus :: The heat is a real theme, so teach one habit for anger. ^ K.P. Reader 4 (K.S. Krishnamurti), Mars and marriage =-3
+!if It is seen from two places :: The heat appears in some situations. ^ K.P. Reader 4 (K.S. Krishnamurti), Mars and marriage =-2
+!if It is seen from one place only :: It is a small point. ^ K.P. Reader 4 (K.S. Krishnamurti), Mars and marriage =-1
+!if It is not seen from any place :: There is no Mangal dosha. ^ K.P. Reader 4 (K.S. Krishnamurti), Mars and marriage =+3
+%list dosha-combos | Special combinations
+!combo {Mars@7 & Mars=own & Jupiter>7 or Mars@7 & Mars=exalted & Jupiter>7} :: The partner is strong and protective. There is no reason for fear. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 70 =+5
+!combo {Mars@8 & Saturn>Mars & !Jupiter>Mars} :: Hidden anger is heavy. The couple needs clear rules for money and quarrels. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 69 =-4
+!combo {Mars@2 & Mercury=weak} :: The tone of voice is the real problem. ~~ {Jupiter>Mars} ^ Modern practice =-3
+!combo {Mars@4 & Moon=weak} :: Work stress comes home. A quiet hour in the evening helps. ~~ {Jupiter>Mars} ^ Modern practice =-3
+!combo {Mars@12 & Venus=strong} :: Private life is passionate, and spending needs a plan. ^ Modern practice =~3
+## How to weigh this topic
+- One heavy exception is enough to call the dosha mild. Two smaller exceptions do the same.
+- Books differ on the rank of the rising sign, the Moon and Venus. Name the number of places.
+- Mars alone never decides a match. Read house 7, its lord and Venus first.
+!example Farah has only 2 points of pressure, and no line removes them. So the dosha is a small matter in her chart: she decides quickly, and she agrees early on how the couple will handle anger. Rohan has no pressure at all.
+## The same lists in a real chart
+**Farah's chart.** These are the lines that are present, with their points.
+%reading chart=farah list=mars-houses,dosha-mild,dosha-combos
+**Rohan's chart.** These are the lines that are present, with their points.
+%reading chart=rohan list=mars-houses,dosha-mild,dosha-combos
+====
 ## Practice
 %kundli s=225 chart=vikram || **Vikram** has Leo rising. Mars is in Taurus in house 10. The Moon is in Scorpio and Venus is in Aquarius.
 

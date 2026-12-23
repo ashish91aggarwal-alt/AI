@@ -72,6 +72,45 @@ A client asks in Delhi on 21 December 2026 at 2:30 PM: "A proposal has come. Wil
 
 !tip When a client asks the same question again and again, the real need is often reassurance. Ask what has changed since the last time. If nothing has changed, do not make a new chart.
 
+====
+## From the condition to its meaning
+%list from-the-moon | Reading from the Moon
+!if {benefic@Moon7} :: The marriage has good support in feeling. ~~ {malefic@Moon7} ^ Brihat Jataka 23.1 =+2
+!if {malefic@Moon7} :: The heart expects pressure in a close bond. ~~ {benefic@Moon7} ^ Brihat Jataka 23.1 =-2
+!if {Venus@Moon7} :: Affection is important, and the partner is pleasant. ^ Phaladeepika 10.1 =+2
+!if {Jupiter@Moon7} :: The partner gives emotional security. ^ Phaladeepika 10.1 =+2
+!if {Mars@Moon7} :: Feelings become hot in close bonds. ~~ {Jupiter>Mars} ^ Modern practice =-2
+!if {Saturn@Moon7} :: The marriage is late or serious. ~~ {Jupiter>Saturn} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 26 =-2
+!if The lord of house 7 from the Moon is exalted or in its own sign :: The partner is a strong support. ^ Phaladeepika 10.1 =+3
+!if The lord of house 7 from the Moon is debilitated or combust :: The person expects care and receives it slowly. ^ Phaladeepika 10.4 =-3
+%list question-yes | The question chart: signs of yes
+!if The lords of houses 1 and 7 move towards an exact aspect :: The two sides come together. ^ Prashna Tantra 2.67 =+3
+!if The lord of house 7 moves towards the lord of house 1 or the Moon :: The other side takes the first step. ^ Prashna Tantra 2.62 =+3
+!if The lord of house 1 or the Moon is in house 7 :: The person must make the effort. ^ Prashna Tantra 2.63 =+3
+!if The lords of houses 1 and 7 exchange signs :: The proposal has strong support. ^ Happiness in Married Life (D.P. Saxena), page 75 =+4
+!if Taurus, Cancer or Libra is rising, and a benefic is in it or looks at it :: The answer leans to yes. ^ Kalaprakasika 13 =+2
+!if The Moon is in house 3, 5, 6, 7 or 11, and Jupiter looks at it :: The proposal moves forward. ^ Shatpanchasika 7.2 =+2
+!if A quick planet looks at both lords, but the lords do not look at each other :: A third person makes the match. ^ Prashna Tantra 4.58 =+2
+%list question-no | The question chart: signs of delay or no
+!if The lords of houses 1 and 7 have no link :: The two sides do not meet at this time. ^ Modern practice =-2
+!if The lord of house 7 is combust or with a malefic :: The other side has a problem. ~~ a benefic looks at it ^ Prashna Tantra 2.65 =-3
+!if The lord of house 3 is a malefic that disturbs the two lords :: A brother, a sister or a message creates the obstacle. ^ Prashna Tantra 2.65 =-1
+!if The lord of house 4 is a malefic that disturbs the two lords :: A parent or a home matter creates the obstacle. ^ Prashna Tantra 2.65 =-1
+!if The Moon is with a malefic in house 1, 4, 5, 8 or 9 :: There are hurdles. ~~ Jupiter looks at the Moon ^ Happiness in Married Life (D.P. Saxena), page 74 =-2
+!if The lord of house 7 is retrograde :: The other side changes the decision or returns later. ^ Modern practice =~2
+%list question-combos | Special combinations
+!combo The question chart says yes, and the birth chart has a clear promise :: Say that the proposal has good support. ^ Modern practice =+5
+!combo The question chart says no, but the birth chart is good :: This one proposal is weak, and marriage itself is not in danger. ^ Modern practice =~4
+!combo Both lords are in one sign, and they are enemies :: Quarrels are followed by peace. ^ Prashna Tantra 2.69 =~3
+!combo Saturn is the lord of house 1 or 7 and sits in house 1, 4, 7 or 10 :: The side that Saturn owns has the upper hand in the talks. ^ Prashna Tantra 2.68 =~3
+## How to weigh this topic
+- The birth chart answers for the whole life. The question chart answers for one matter and a few months.
+- In a question chart the lords of houses 1 and 7 come first, the Moon second and the other houses last.
+- Ask one question once. A second chart for the same question has no weight.
+## The same lists in a real chart
+**Rohan's chart.** These are the lines that are present, with their points.
+%reading chart=rohan list=from-the-moon
+====
 ## Practice
 %kundli s=235 lagna=3 t=2:Ketu;3:Mars,Jupiter;5:Venus;6:Mercury;7:Sun;8:Rahu;10:Moon,Saturn hl=1g,7b || This question was asked in Delhi on 18 December 2026 at 5:30 PM: "Will we get engaged soon?" Gemini is rising.
 

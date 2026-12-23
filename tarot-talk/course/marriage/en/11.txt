@@ -116,6 +116,56 @@ No book of this tradition gives a safe way to find the partner's name. If a clie
 !tip When a client is already considering a person, do not describe the partner first. Ask about the person, and then see which parts of the chart fit. It keeps you honest.
 
 ====
+## From the condition to its meaning
+%list meeting | How the couple meets
+!if {L7@1} :: The partner may be known from an early age. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 9 =+3
+!if {L7@2,4} :: The match comes through family or home. ^ Modern practice =+3
+!if {L7@3} :: The match comes through messages, neighbours or a website. ^ Modern practice =+3
+!if {L7@5} :: The couple meets through study, art or fun. ^ Modern practice =+3
+!if {L7@6,10} :: The couple meets through work or service. ^ Modern practice =+3
+!if {L7@7} :: The couple meets directly, often through an open introduction. ^ Modern practice =+3
+!if {L7@8} :: The couple meets in a time of change or through a private contact. ^ Modern practice =~3
+!if {L7@9} :: The couple meets through a teacher, a temple or a journey. ^ Modern practice =+3
+!if {L7@11} :: A friend introduces the couple. ^ Modern practice =+3
+!if {L7@12} :: The couple meets far from home. ^ Modern practice =~3
+!if {Rahu@7 or Rahu>7 or L7+Rahu} :: The partner may come from another culture or community. ^ Graha Vichaar (H.N. Katwe), page 481 =~2
+%list distance | Distance
+!if {L7@Aries,Cancer,Libra,Capricorn & Venus@Aries,Cancer,Libra,Capricorn} :: Two votes speak for a partner from far away. ^ Prasna Marga 20.52 =+3
+!if {L7@Taurus,Leo,Scorpio,Aquarius & Venus@Taurus,Leo,Scorpio,Aquarius} :: Two votes speak for a partner from nearby. ^ Prasna Marga 20.52 =+3
+!if {L7@Gemini,Virgo,Sagittarius,Pisces & Venus@Gemini,Virgo,Sagittarius,Pisces} :: Two votes speak for a middle distance. ^ Prasna Marga 20.52 =+3
+!if {L7+malefic & L7@5,9 or Venus+malefic & Venus@5,9} :: The wedding happens in a distant place. ^ Jataka Tattva K.128 =~2
+!if {L7+L9 or L7+L12 or Venus+L12} :: The person travels far after marriage. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 226 =~2
+%list partner-family | The partner's family and standing
+!if {L1=strong & L7=strong} :: The partner comes from a respected family. ~+ {benefic>L7} ^ Prasna Marga 20.35 =+3
+!if {L1=weak & L7=weak} :: The partner's family has fewer means. ~~ {benefic>L7} ^ Prasna Marga 20.36 =-3
+!if {L7=strong} :: The partner's family is settled and respected. ^ Prasna Marga 17.36 =+2
+!if {Jupiter>L7 or L7+Jupiter or L7+Mercury} :: The partner's family is educated and polite. ^ Prasna Marga 20.36 =+1
+!if {L7@11 & L7=strong} :: The partner's family is rich. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 11 =+3
+!if {L7@9 & L7=strong} :: The partner's family values faith and learning. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 11 =+3
+!if {Saturn@7 & !benefic>7} :: The partner's family is simple and hard working. ^ Modern practice =~1
+%list partner-manner | The partner's manner, from the strongest planet that touches house 7
+!if The strongest one is the Sun :: The partner is dignified and likes order. ^ Prasna Marga 20.21 =+1
+!if The strongest one is the Moon :: The partner is caring and has a round, soft face. ^ Prasna Marga 20.21 =+1
+!if The strongest one is Mars :: The partner is quick, athletic and brave. ^ Prasna Marga 20.21 =+1
+!if The strongest one is Mercury :: The partner looks young, talks well and jokes. ^ Prasna Marga 20.21 =+1
+!if The strongest one is Jupiter :: The partner is calm, generous and well built. ^ Prasna Marga 20.21 =+1
+!if The strongest one is Venus :: The partner is attractive and dresses well. ^ Prasna Marga 20.21 =+1
+!if The strongest one is Saturn :: The partner is thin and serious and looks older. ^ Prasna Marga 20.21 =+1
+!if The strongest one is Rahu :: The partner has an unusual style. ^ Modern practice =+1
+!if The strongest one is Ketu :: The partner is simple and quiet. ^ Modern practice =+1
+%list partner-combos-links | Close links between two lords
+!if {L7+L10} :: The partner may be a colleague, or both people may work together later. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 247 =+4
+%list partner-combos | Special combinations
+!combo All four signs of distance are movable, and Rahu touches house 7 :: A partner from another state or country is quite likely. ^ Prasna Marga 20.52 =+5
+!combo All four signs of distance are fixed, and the lord of house 7 is in house 4 :: A partner from the same town is likely. ^ Prasna Marga 20.52 =+5
+!combo {L7@7 & Jupiter@7 or Jupiter>7 & Venus>7} :: The partner is from a similar background and shares values. ^ Phaladeepika 10.1 =+3
+## How to weigh this topic
+- Count votes for direction and for distance. Speak only when at least two votes agree.
+- Never turn a description into a test. A partner who does not match the picture can still be the right person.
+## The same lists in a real chart
+**Rohan's chart.** These are the lines that are present, with their points.
+%reading chart=rohan list=meeting,distance,partner-family,partner-combos-links,partner-combos
+====
 ## Practice
 %kundli s=225 chart=asha || **Asha** was born in Jodhpur. The lord of house 7 is Mars in Cancer in house 10.
 

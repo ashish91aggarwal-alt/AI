@@ -51,7 +51,54 @@ A sign also shows how the partner approaches life. There are three kinds.
 
 For Rohan the lord of house 7 is in Sagittarius. Its trine signs are Aries and Leo. Jupiter is exalted in Cancer. The verse therefore gives four signs: Sagittarius, Aries, Leo and Cancer. That is one third of all signs. Many people will fit it by chance, so never reject a good match because it is missing.
 
-===
+====
+## From the condition to its meaning
+%list rising-lords | The usual strong point and the usual weak point
+!if {rising=Aries & Venus=strong} :: The partner brings charm and balance to a fast person. ^ Modern practice =+3
+!if {rising=Aries & Venus=weak} :: The person rushes, and the partner feels unheard. ^ Modern practice =-3
+!if {rising=Taurus & Mars=strong} :: The partner is loyal and passionate and protects the family. ^ Modern practice =+3
+!if {rising=Taurus & Mars=weak} :: Money and anger come together, because Mars also owns house 12. ^ Modern practice =-3
+!if {rising=Gemini & Jupiter=strong} :: The partner has values and helps the career, because Jupiter also owns house 10. ^ Modern practice =+3
+!if {rising=Gemini & Jupiter=weak} :: Advice sounds like criticism, and work takes time from home. ^ Modern practice =-3
+!if {rising=Cancer & Saturn=strong} :: The partner is responsible, and the bond lasts. ^ Modern practice =+3
+!if {rising=Cancer & Saturn=weak} :: Distance and slow change test the couple, because Saturn also owns house 8. ^ Modern practice =-3
+!if {rising=Leo & Saturn=strong} :: The partner is hard working and fair. ^ Modern practice =+3
+!if {rising=Leo & Saturn=weak} :: Duties and arguments grow, because Saturn also owns house 6. ^ Modern practice =-3
+!if {rising=Virgo & Jupiter=strong} :: The partner makes a good home, because Jupiter also owns house 4. ^ Modern practice =+3
+!if {rising=Virgo & Jupiter=weak} :: Expectations about the home are not spoken. ^ Modern practice =-3
+!if {rising=Libra & Mars=strong} :: The partner is active and supports money, because Mars also owns house 2. ^ Modern practice =+3
+!if {rising=Libra & Mars=weak} :: Harsh words hurt the couple. ^ Modern practice =-3
+!if {rising=Scorpio & Venus=strong} :: The partner is loving, and private life is happy, because Venus also owns house 12. ^ Modern practice =+3
+!if {rising=Scorpio & Venus=weak} :: Spending and secrets disturb trust. ^ Modern practice =-3
+!if {rising=Sagittarius & Mercury=strong} :: The partner is clever and helps the career, because Mercury also owns house 10. ^ Modern practice =+3
+!if {rising=Sagittarius & Mercury=weak} :: The partner is restless, and small talk becomes a debate. ^ Modern practice =-3
+!if {rising=Capricorn & Moon=strong} :: The partner is caring and close to the family. ^ Modern practice =+3
+!if {rising=Capricorn & Moon=weak} :: Moods change, and the person misses warmth. ^ Modern practice =-3
+!if {rising=Aquarius & Sun=strong} :: The partner is honourable and confident. ^ Modern practice =+3
+!if {rising=Aquarius & Sun=weak} :: Pride and authority cause quarrels. ^ Modern practice =-3
+!if {rising=Pisces & Mercury=strong} :: The partner is intelligent and makes a good home, because Mercury also owns house 4. ^ Modern practice =+3
+!if {rising=Pisces & Mercury=weak} :: Worry and criticism disturb peace at home. ^ Modern practice =-3
+%list kind-of-7 | The kind of sign in house 7
+!if {rising=movable} :: The sign of house 7 is movable too, so the partner is active, and marriage brings movement. ^ Prasna Marga 20.52 =~1
+!if {rising=fixed} :: The sign of house 7 is fixed too, so the partner is steady and keeps opinions for a long time. ^ Prasna Marga 20.52 =~1
+!if {rising=dual} :: The sign of house 7 is dual too, so the partner adapts, and there may be more than one serious match. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 29 =~1
+!if {rising=Aquarius,Gemini,Libra} :: House 7 is a fire sign, so the partner is direct and warm. ^ Prasna Marga 20.4 =+1
+!if {rising=Scorpio,Pisces,Cancer} :: House 7 is an earth sign, so the partner is practical and careful with money. ^ Prasna Marga 20.4 =+1
+!if {rising=Sagittarius,Aries,Leo} :: House 7 is an air sign, so the partner needs talk and friends. ^ Prasna Marga 20.4 =+1
+!if {rising=Capricorn,Taurus,Virgo} :: House 7 is a water sign, so the partner needs feeling and family. ^ Prasna Marga 20.4 =+1
+%list rising-combos | Special combinations
+!combo {rising=Taurus & Venus<>Mars} :: Attraction is strong, and the couple stays closely joined. ^ Modern practice =+4
+!combo {rising=Cancer & Venus+Saturn} :: A serious person receives lasting affection. ^ Modern practice =+4
+!combo {rising=Cancer,Leo & Mars@1,2,4,7,8,12} :: Mars is a special helper for these two signs, so the heat of Mangal dosha is mild. ^ Modern practice =+3
+!combo {rising=Gemini,Virgo & Jupiter@7} :: Jupiter sits in the sign that he owns, so the partner is honourable and the marriage is steady. ^ Brihat Parashara Hora Shastra 18.1 =+5
+!combo {rising=Pisces & Venus>Saturn} :: Venus and Saturn stand opposite each other, so the couple must protect warmth and time. ~~ {Jupiter>Venus} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 65 =-3
+## How to weigh this topic
+- The sign gives the style of the partner, the lord gives the quality, and the guests give the detail.
+- If the sign and a guest disagree, speak of the guest first, because it is the stronger colour.
+## The same lists in a real chart
+**Rohan's chart.** These are the lines that are present, with their points.
+%reading chart=rohan list=rising-lords,kind-of-7,rising-combos
+====
 ## Practice
 ?? A person has Capricorn rising. Name the sign and lord of house 7. :: House 7 is Cancer, and its lord is the Moon.
 ?? Which rising sign has Mars as lord of house 7 and house 12? :: Taurus rising has this pattern. House 7 is Scorpio, and house 12 is Aries.

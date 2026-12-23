@@ -88,6 +88,53 @@ Couples often ask about children in a marriage reading. House 5 and Jupiter are 
 Never predict that a couple will have no child. Never speak about the sex of a baby. In India it is illegal to find out or tell the sex of a baby before birth.
 
 ====
+## From the condition to its meaning
+%list luck-after | Money and luck after marriage
+!if {L2+L7} :: Money comes through the partner. ^ Sarvartha Chintamani 3.67 =+3
+!if {L7@2,11} :: The partner brings gains. ^ Brihat Parashara Hora Shastra 24.83 =+3
+!if {L2<>L11} :: Luck rises after marriage. ^ Phalit Rajendra (Brajesh Pathak), page 145 =+4
+!if {L7<>L9} :: Good luck comes through the partner. ^ Bhavartha Ratnakara 8.19 =+4
+!if {L9@7} :: Happiness and luck come after marriage. ^ Brihat Parashara Hora Shastra 24.103 =+2
+!if {L7@3,6,7,10,11} :: Life improves step by step after marriage. ~~ {malefic>L7} ^ Jataka Tattva M.73 =+1
+!if {Venus@6,8,12} :: Comforts need planning, because they cost more than expected. ~~ {Jupiter>Venus} ^ Sarvartha Chintamani 6.63 =-1
+!if {L2@6,8,12} :: Savings need a written plan after marriage. ~~ {benefic>L2} ^ Sarvartha Chintamani 6.63 =-3
+!if {L12@7} :: The couple spends freely. ^ Brihat Parashara Hora Shastra 24.139 =-2
+%list partner-work | The partner's work
+!if {4=empty} :: Read the lord of house 4 for the work of the partner. ^ K.P. Reader 4 (K.S. Krishnamurti), work of the partner =~1
+!if {L4=strong} :: The partner has a career. ^ K.P. Reader 4 (K.S. Krishnamurti), work of the partner =+3
+!if {L7+L10 or L7@10 or L10@7} :: The partner helps the person's career, or they work together. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 11 =+3
+!if {L10=weak & L10@7 or L10=weak & L7+L10} :: Work stress enters the marriage. ~~ {benefic>L10} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 247 =-3
+!if The Sun is the strongest planet of house 4 :: The work is official or in management. ^ K.P. Reader 4 (K.S. Krishnamurti), work of the partner =+1
+!if Mercury is the strongest planet there :: The work is in trade, accounts or writing. ^ K.P. Reader 4 (K.S. Krishnamurti), work of the partner =+1
+!if Saturn is the strongest planet there :: The work is in service, industry or law. ^ K.P. Reader 4 (K.S. Krishnamurti), work of the partner =+1
+%list far-away | Living far away
+!if {L7@12 or L12@7} :: The couple may live far from home. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 25 =~3
+!if {L7+L9} :: The couple travels, and another country brings luck. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 201 =+3
+!if {L7+L12} :: The couple may live abroad. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 25 =~3
+!if {Venus+L9 or Venus+L12} :: The person goes abroad after marriage. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 226 =~2
+!if {Rahu@7,9,12} :: The theme of another country becomes stronger. ^ Modern practice =~2
+%list children | Children
+!if {benefic@5} :: The topic of children has support. ~~ {malefic@5} ^ Phaladeepika 12 =+2
+!if {L5=strong} :: The wish for children has a good base. ^ Phaladeepika 12 =+3
+!if {Jupiter=strong} :: The person is a caring parent. ^ Phaladeepika 12 =+1
+!if {L5=weak} :: The topic needs patience and a doctor's advice. ~~ {Jupiter>L5} ^ Phaladeepika 12 =-3
+!if {Saturn@5 or Saturn>5} :: The couple decides later. ~~ {Jupiter>5} ^ Modern practice =-1
+%list after-combos | Special combinations
+!combo {L2=strong & malefic@12} :: The couple earns well and spends well. A saving rule is enough. ^ Jataka Tattva Q.20 =~3
+!combo {L10=strong & L7=weak} :: Work takes the time that the marriage needs. ~~ {Jupiter>L7} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 247 =-3
+!combo {L7+L9 & L4=weak} :: A move away from the birthplace brings luck and also homesickness. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 201 =~4
+!combo {L7@10 & L7=strong} :: The couple can build a business, if roles are written down. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 11 =+4
+!combo {L5=strong & Jupiter=strong} :: Family life with children has good support. ^ Phaladeepika 12 =+4
+## How to weigh this topic
+- Weigh each list alone. Money, work, distance and children are four different questions.
+- One sign of a distant place shows a journey. Three signs show a home far away.
+- Never weigh signs of children to give a promise. A doctor answers that question.
+## The same lists in a real chart
+**Kabir's chart.** These are the lines that are present, with their points.
+%reading chart=kabir list=luck-after,after-combos
+**Mona's chart.** These are the lines that are present, with their points.
+%reading chart=mona list=far-away
+====
 ## Practice
 %kundli s=225 chart=sana || **Sana** has Sagittarius rising. The lord of house 7 is Mercury in house 2 with the Sun, Saturn and Rahu.
 

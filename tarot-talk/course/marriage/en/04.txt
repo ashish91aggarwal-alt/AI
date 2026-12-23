@@ -51,7 +51,46 @@ Print or copy this empty card. Use one for every chart in your notebook.
 ?? What is the mark for Venus and for Jupiter? :: Both are strong, so both lines support him.
 ?? What is the mark for house 7 from the Moon? :: The Moon is in Leo, so the house is Aquarius. The Sun sits there. The growing Moon looks at it, and so does Saturn, its owner. Saturn is not counted as a hard planet here, because it owns the house. The line supports him.
 
-===
+====
+## From the condition to its meaning
+%list card | The seven lines as conditions
+!if {benefic@7 or benefic>7} :: Line 1 has support. ~~ {malefic@7} ^ Phaladeepika 10.1 =+2
+!if {malefic@7 or malefic>7} :: Line 1 asks for care. ~~ {benefic>7} ~x {L7@7 or L7>7} ^ Phaladeepika 10.4 =-2
+!if {L7@7 or L7>7} :: Line 1 protects itself, because the lord watches its own house. ^ Phaladeepika 10.1 =+3
+!if {L7=strong} :: Line 2 has support, and this is the heaviest support of the card. ^ Brihat Parashara Hora Shastra 18.1 =+3
+!if {L7=weak} :: Line 2 asks for care, and this is the heaviest care of the card. ~~ {Jupiter>L7} ^ Brihat Parashara Hora Shastra 18.2 =-3
+!if {Venus=strong} :: Line 3 has support, so affection flows. ^ Phaladeepika 10.1 =+1
+!if {Venus=weak} :: Line 3 asks for care, so affection must be practised. ~~ {Jupiter>Venus} ^ Phaladeepika 10.4 =-1
+!if {Jupiter=strong} :: Line 4 has support, so trust is present. ^ Prasna Marga 20.28 =+1
+!if {Jupiter=weak} :: Line 4 asks for care, so good advice is missing. ^ Modern practice =-1
+!if {benefic@Moon7} :: Line 5 has support, so the heart feels at home. ~~ {malefic@Moon7} ^ Brihat Jataka 23.1 =+2
+!if {malefic@Moon7} :: Line 5 asks for care, so the heart expects pressure. ~~ {benefic@Moon7} ^ Brihat Jataka 23.1 =-2
+!if {D9:L7=strong} :: Line 6 has support, so private life is firm. ^ Modern practice =+3
+!if {L7=vargottama} :: Line 6 has support, because the lord keeps the same sign. ^ Prasna Marga 20.27 =+2
+!if {D9:L7=debilitated} :: Line 6 asks for care, so private life needs work. ^ Modern practice =-3
+!if House 2 from the Upapada has a benefic :: Line 7 has support, so the bond lasts. ^ Brihat Parashara Hora Shastra 30.7 =+2
+!if House 2 from the Upapada has only malefics :: Line 7 asks for care, so the bond must be repaired often. ~~ a benefic looks at it ^ Brihat Parashara Hora Shastra 30.8 =-2
+%list card-combos | Special combinations of two lines
+!combo {L7=strong & Venus=strong} :: Lines 2 and 3 agree, so both the bond and the affection are good. ^ Brihat Parashara Hora Shastra 18.1 =+5
+!combo {L7=weak & D9:L7=strong} :: The outside is hard, and the inside is firm. The start is slow, and the bond can grow. ^ Prasna Marga 20.27 =~4
+!combo {L7=strong & D9:L7=debilitated} :: The wedding comes easily, and private life needs attention. ^ Prasna Marga 20.39 =~4
+!combo {L7=weak & Venus=weak} :: Lines 2 and 3 both ask for care, so patience comes first. ~~ {Jupiter>L7 or Jupiter>7} ^ Brihat Parashara Hora Shastra 18.2 =-5
+!combo {malefic@7 & L7=strong} :: House 7 is under pressure, but its lord can carry it. ^ Brihat Parashara Hora Shastra 18.1 =+3
+!combo {benefic@7 & L7=weak} :: The partner is good, and the circumstances are difficult. ^ Brihat Parashara Hora Shastra 18.2 =~3
+====
+## How to weigh signs that disagree
+A real chart has signs on both sides. Use the same five steps every time.
+%steps List what is present :: Write only the conditions that you can see in the chart. || Use the combination :: When a special combination is present, its single parts are not counted again. || Correct the points :: A strong planet gives 1 more point of support, or 1 less point of pressure. A weak planet does the opposite. The lines "Stronger" and "Weaker" work in the same way. The change is never more than 1. || Add each side :: Add the support, and add the pressure. When one planet gives both, only the difference stays. || Say the answer :: When one side is double the other or more, it is the answer. The smaller side is the "but" of your sentence. Otherwise both are true, and the dasha shows when each one is felt.
+!rule Brihat Jataka 8.23 :: One planet that gives two opposite results loses both, and only the stronger part remains. Two different planets do not cancel each other. Each one gives its own result in its own dasha.
+!remember The points tell you **what** to say. The three votes tell you **how sure** you are. With fewer than 3 points in all, say that the chart shows too little about this question.
+### For the card
+- The points are for your own notes. The client hears sentences and never a number.
+## The card with points
+**Rohan's chart.** These are the lines that are present, with their points.
+%reading chart=rohan list=card,card-combos
+**Asha's chart.** These are the lines that are present, with their points.
+%reading chart=asha list=card,card-combos
+====
 ## From the card to a first summary
 Speak in three sentences. Do not read the table aloud.
 

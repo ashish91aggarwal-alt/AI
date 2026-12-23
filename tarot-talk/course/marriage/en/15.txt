@@ -80,6 +80,53 @@ A pratyantar dasha is a part of an antardasha. Your app prints it. The rule for 
 !caution Do not name a week from this level. If the birth time is wrong by a few minutes, these small dates move by days or weeks.
 
 ====
+## From the condition to its meaning
+%list dasha-link | Which period can bring marriage
+!if {dasha=L7} :: This is a main period for marriage. ~~ {L7=combust} ^ Phaladeepika 10.12 =+3
+!if {dasha=Venus} :: Marriage is possible in most charts. ~~ {Venus=combust} ^ Jataka Parijata 18.158 =+3
+!if The dasha lord sits in house 7 :: This is a main period for marriage. ^ Phaladeepika 10.13 =+3
+!if The dasha lord looks at house 7 :: Marriage is possible. ^ Phaladeepika 10.13 =+1
+!if The dasha lord sits with the lord of house 7 :: Marriage is possible. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 26 =+2
+!if {dasha=L2} :: Marriage is possible, because a new family begins. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 29 =+2
+!if {dasha=L11} :: A wish is fulfilled, so marriage is possible. ^ K.P. Reader 6 (K.S. Krishnamurti), house 7 =+2
+!if {dasha=Moon} :: Marriage is possible when the Moon has one more link with marriage. ^ Phaladeepika 19.7 =+1
+!if {dasha=Jupiter} :: Blessings and family growth are supported. ^ Jataka Parijata 18.110 =+1
+!if {dasha=L9} :: Good luck supports the marriage when earlier periods did not bring it. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 29 =+1
+!if {dasha=L10} :: Marriage can come late in this period, when work is settled. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 29 =+1
+!if {dasha=Rahu & Rahu@7 or dasha=Rahu & Rahu>7 or dasha=Rahu & Venus+Rahu} :: Marriage is possible and may come suddenly. ^ Modern practice =~3
+!if {dasha=L6} :: Service or disputes take the front place. ^ Modern practice =-2
+!if {dasha=L12} :: Distance or expenses take the front place. ^ Modern practice =-1
+%list dasha-quality | The quality of the period
+!if {dasha=L7 & L7=strong} :: The marriage of this period is happy and brings respect. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 25 =+4
+!if {dasha=L7 & L7=weak} :: The couple needs patience and clear words in this period. ~~ {Jupiter>L7} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 25 =-3
+!if {dasha=L7 & L1+L7} :: The marriage is lucky, and travel is likely. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 22 =+4
+!if {dasha=L7 & L2+L7} :: Money grows through marriage. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 22 =+4
+!if {dasha=L7 & L5+L7} :: Love becomes marriage, or the family brings joy. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 23 =+4
+!if {dasha=L7 & L7+L6} :: Disputes or debts need attention. ~~ {Jupiter>L7} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 23 =-4
+!if {dasha=L7 & L7+L9} :: Marriage brings good luck and learning. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 24 =+4
+!if {dasha=L7 & L7+L10} :: Work and marriage help each other. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 24 =+4
+!if {dasha=L7 & L7+L11} :: Friends and gains arrive through the partner. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 25 =+4
+!if {dasha=L7 & L7+L12} :: The couple may live in another country. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 25 =~3
+%list dasha-when | When in the period
+!if The planet is a benefic and sits in a good house :: The result comes early in the period. ^ Jataka Parijata 14.30 =+1
+!if The planet is good, but its house is hard :: The result comes in the middle of the period. ^ Jataka Parijata 14.30 =~1
+!if The planet is a malefic and sits in a hard house :: The result comes near the end. ^ Jataka Parijata 14.30 =-1
+!if The antardasha lord is in house 1, 4, 5, 7, 9, 10 or 11 from the mahadasha lord :: The two planets help each other. ^ Uttara Kalamrita 6.23 =+2
+!if The antardasha lord is in house 6, 8 or 12 from the mahadasha lord :: The result comes with effort or delay. ^ Uttara Kalamrita 6.23 =-2
+%list dasha-combos | Special combinations
+!combo {dasha=L7 & dasha=Venus} :: Both main planets of marriage take part in this period. ^ Phaladeepika 10.12 =+5
+!combo The mahadasha lord and the antardasha lord are both planets of marriage :: The period is strong. Choose the months with transit. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 26 =+5
+!combo The mahadasha lord has no link, but the antardasha lord owns house 7 :: The period is possible. Look for strong support in transit. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 26 =+3
+!combo The mahadasha lord is a planet of marriage, but the antardasha lord owns house 6 :: Talks begin and stop, so the next antardasha is better. ^ Modern practice =~4
+!combo Both lords are linked with houses 1, 6 and 10 only :: Work and self come first in these years. ^ K.P. Reader 6 (K.S. Krishnamurti), house 7 =-4
+!combo The dasha is good, but the promise is faint :: Good meetings come, and the result needs effort. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 26 =~3
+## How to weigh this topic
+- The mahadasha lord gives permission, and the antardasha lord decides the months.
+- A period can only bring what the birth chart promises.
+## The same lists in a real chart
+**Rohan's chart.** These are the lines that are present, with their points.
+%reading chart=rohan list=dasha-link,dasha-quality,dasha-combos
+====
 ## Practice
 %kundli s=225 chart=kabir || Kabir's list and his periods are printed below.
 %data ads_kabir
