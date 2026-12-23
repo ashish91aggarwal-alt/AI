@@ -9,11 +9,11 @@ Two charts compared, for students who have done the basic course. Theme `matchma
 | Practice sheets, 24 sets, 142 sheets, all answers | `en-practice/`, `hi-practice/` | 327, 332 |
 
 ## Conditions and weighing
-Chapters 1 to 31 hold 432 lines of the form "if this is present, it means this", in 68 lists, with the source and a weight of 1 to 5 on each line (marks: see "Condition lists" in the kit's README). Chapters 5 to 31 also have special combinations, a table "When two facts disagree" and examples weighed for the couples; chapter 4 teaches the method and chapters 32 to 35 use it on complete matches.
+Chapters 1 to 31 hold 432 lines of the form "if this is present, it means this", in 68 lists, with the source and a weight of 1 to 5 on each line (marks: see "Condition lists" in the kit's README). All of them have special combinations, and chapters 5 to 31 have examples weighed for the couples; chapter 4 teaches the method and chapters 32 to 35 use it on complete matches.
 
 - `pairs.js` works out which lines are true for each couple and writes the row numbers into the `%reading couple=…` lines: `node pairs.js en`, `node pairs.js hi`. Run it after a line is added, moved or removed. The tests are listed by list name and line order, which must be the same in both languages.
 - Every chapter from 1 to 31 ends with combined results (`!together`), common mistakes (`!mistake`) and points to remember (`!point`).
-- The quick notes have one section for every one of these chapters. `%guide ch=N` prints all of it from the course, always in the same order: conditions, special combinations, combined results, common mistakes, points to remember. This needs the course kit with `%guide` (pull request 63), and the practice book asks about them, so a meaning is written once, in the course.
+- The quick notes have one section for every one of these chapters. `%guide ch=N` prints all of it from the course, always in the same order: conditions, special combinations, combined results, common mistakes, points to remember. This needs the course kit with `%guide` (pull request 63). The practice book asks about the same lines, so a meaning is written once, in the course.
 
 ## Files
 - `people.json`, `couples.json`: the made-up people and couples of the course. `match.py` works out `match.json`; `facts.js` turns it into every printed table in both languages, so a number is never typed twice. `node dump.js table_name` prints a table.
