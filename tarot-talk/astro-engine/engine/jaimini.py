@@ -77,19 +77,15 @@ def jaimini(chart: dict, birth_utc, on_date: str) -> dict:
     ul = padas["A12"]
     # aspects between signs, and which planets aspect lagna by rashi drishti
     asp_lagna = [n for n in P if asc in rashi_aspects(sign_of[n])]
-    # chara dasha
-    forward = asc in ODD_FOOTED
+    # chara dasha: the 9th sign, not the lagna, sets the direction (BPHS 46.167; K.N. Rao)
+    forward = (asc + 8) % 12 in ODD_FOOTED
     seq = [(asc + (i if forward else -i)) % 12 for i in range(12)]
     periods, t = [], birth_utc
     for s in seq:
         lord = sign_lord_jaimini(s, sign_of, lons)
         ls = sign_of[lord]
         cnt = ((ls - s) % 12 if s in ODD_FOOTED else (s - ls) % 12)
-        yrs = cnt if cnt else 12
-        if ls == EXALT_SIGN.get(lord):
-            yrs += 1
-        elif ls == (EXALT_SIGN.get(lord, 0) + 6) % 12:
-            yrs -= 1
+        yrs = cnt if cnt else 12    # K.N. Rao: no year added or taken for exaltation (BPHS 46.158-166 does)
         end = t + timedelta(days=yrs * 365.25)
         periods.append({"sign": SIGNS[s], "years": yrs,
                         "start": t.date().isoformat(), "end": end.date().isoformat()})
@@ -100,5 +96,5 @@ def jaimini(chart: dict, birth_utc, on_date: str) -> dict:
             "arudha_padas": padas, "upapada": ul,
             "rashi_drishti_on_lagna": asp_lagna,
             "chara_dasha": periods, "chara_dasha_now": running,
-            "source": "BPHS 8, 29-32, 50; Jaimini Sutras 1.1",
-            "status": "7-karaka scheme; chara dasha per K.N. Rao (one school)"}
+            "source": "BPHS 8, 29-32, 46.155-167, 50; Jaimini Sutras 1.1",
+            "status": "7-karaka scheme; chara dasha per K.N. Rao (one school; no year for exalted or debilitated lords)"}
