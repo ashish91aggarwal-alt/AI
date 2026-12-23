@@ -1,0 +1,43 @@
+@level 1 | Haath se | Aap panchang ke numbers ki practice karte hain. | positions ko numbers mein badalna; paanch parts calculate karna; end times nikaalna; calendar padhna
+@ch 1 | Sky ke numbers | Har panchang do positions se shuru hota hai. Yeh sheets chaaron calculations ko aasaan banati hain.
+%sheets
+%sheet easy | 2 | 10 | Sign aur degrees se ek number
+%drill degsum n=12 seed=1
+%sheet easy | 2 | 10 | Ek number se wapas sign
+%drill degback n=12 seed=2
+%sheet easy | 2, 6 | 15 | Tithis ke naam
+%drill tithis n=14 seed=3
+%sheet easy | 2, 11 | 15 | Karanas ke naam
+%drill karanas n=14 seed=4
+%sheet easy | 9 | 15 | Chaudah stars
+%drill stars n=14 seed=5
+%sheet medium | 2, 10 | 15 | Yoga nikaaliye
+%drill yoganames n=12 seed=6
+%sheet medium | 2 | 25 | Do positions se chaar parts
+%drill five n=8 seed=7
+%sheet medium | 2 | 25 | Chaar parts ek baar aur
+%drill five n=8 seed=8
+%sheet medium | 3 | 20 | Yeh kab khatam hota hai?
+%drill endtime n=10 seed=9
+%sheet medium | 2, 3 | 15 | Calculation ki galti dhoondhiye
+Har student ne ek galti ki. Likhiye ki student ko kya karna chahiye.
+| Number{10/62} | Student ne kya kiya{45} | Sahi kya hai? |
+| 1 | Surya 300 par hai aur Chandra 40 par. Student ne distance 260 likha. |  |
+| 2 | Distance 100 hai. Student ne 100 ÷ 12 = 8.33 likha, isliye aathvi tithi maani. |  |
+| 3 | Student ne nakshatra ki length ke liye 13 degrees use kiya. |  |
+| 4 | Yoga ke liye student ne Chandra mein se Surya ghataya. |  |
+| 5 | Tithi ke end ke liye student ne sirf Chandra ki speed use ki. |  |
+| 6 | Birth Tuesday ko 04:30 par, sunrise se pehle hua, aur student ne Tuesday likha. |  |
+| 7 | Student ne 5 degrees 30 minutes ki position ko 5.30 padha. |  |
+| 8 | Student ne tithi number 24 ko bright half ki nauvi kaha. |  |
+@@ | Number | Sahi step |
+@@ | 1 | 40 + 360 - 300 = 100, kyunki Chandra circle ke ek part jitna Surya se aage hai. |
+@@ | 2 | Aath tithis khatam ho chuki hain, isliye nauvi tithi chal rahi hai. |
+@@ | 3 | Ek nakshatra 13 degrees 20 minutes ka hai, yaani 13.333 degrees. |
+@@ | 4 | Yoga ke liye dono positions ka total chahiye. |
+@@ | 5 | Tithi ke liye Chandra ki speed minus Surya ki speed chahiye. |
+@@ | 6 | Din sunrise par shuru hota hai, isliye birth ka weekday Monday hai. |
+@@ | 7 | 30 minutes aadha degree hai, isliye number 5.50 hai. |
+@@ | 8 | 24 - 15 = 9, aur 15 se upar ke numbers dark half ke hain. Yeh dark half ki nauvi hai. |
+====
+%answers

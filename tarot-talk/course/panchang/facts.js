@@ -17,7 +17,7 @@ const EM="January February March April May June July August September October No
 const T=n=>n===30?"Amavasya":n===15?"Purnima":TI[(n-1)%15];
 const kar=n=>n===1?"Kimstughna":n<=57?KR[(n-2)%7]:["Shakuni","Chatushpada","Naga"][n-58];
 module.exports=(lang,file="calc")=>{const hi=lang==="hi",t=(e,h)=>hi?h:e,pn=p=>hi?HIP[p]:p,D=JSON.parse(fs.readFileSync(path.join(__dirname,"data",file+".json"),"utf8"));
- const clock=s=>s.endsWith("+")?`${s.slice(0,5)} ${t("after midnight","raat 12 ke baad")}`:s,span=(a,b)=>`${clock(a)} ${t("to","se")} ${clock(b)}`;
+ const clock=s=>s.endsWith("+")?`${s.slice(0,5)} ${t("after midnight",file==="calc"?"raat 12 ke baad":"raat mein")}`:s,span=(a,b)=>`${clock(a)} ${t("to","se")} ${clock(b)}`;
  const half=n=>n<=15?t("bright half","bright half"):t("dark half","dark half");
  const Tn=n=>n===15||n===30?T(n):`${half(n)} ${(n-1)%15+1}, ${T(n)}`;
  const date=iso=>{const [y,m,d]=iso.split("-").map(Number);return `${d} ${EM[m-1]} ${y}`;},dm=iso=>{const [y,m,d]=iso.split("-").map(Number);return `${d} ${EM[m-1]}`;};
@@ -50,7 +50,7 @@ module.exports=(lang,file="calc")=>{const hi=lang==="hi",t=(e,h)=>hi?h:e,pn=p=>h
   ["Vehicle",[1,4,5,7,12,13,14,15,17,21,22,26,27],[]],[t("Care","Care"),[1,4,5,7,8,12,13,14,15,17,21,22,23,24,26,27],[]]];
  F.eventstar=()=>[row(["Nakshatra{24}",...EV.map(e=>e[0]+"{8}")]),...NK.map((n,i)=>row([(i+1)+" "+n,...EV.map(e=>e[1].includes(i+1)?"**"+t("yes","haan")+"**":e[2].includes(i+1)?"fair":"")]))];
  const dg=x=>SG[Math.floor(x/30+1e-9)%12]+" "+Math.floor(x%30+1e-9)+"°"+String(Math.round((x%30%1)*60)%60).padStart(2,"0")+"′";
- F.stardeg=()=>[row([t("Nakshatra","Nakshatra"),t("Begins at","Shuru"),t("Ends at","Khatam"),t("End in degrees","Khatam, degree mein")]),...NK.map((n,i)=>row([(i+1)+" "+n,dg(i*40/3),dg((i+1)*40/3),((i+1)*40/3).toFixed(2)]))];
+ F.stardeg=()=>[row([t("Nakshatra","Nakshatra{34}"),t("Begins at","Shuru{26}"),t("Ends at","Khatam{26}"),t("End in degrees","Degrees")]),...NK.map((n,i)=>row([(i+1)+" "+n,dg(i*40/3),dg((i+1)*40/3),((i+1)*40/3).toFixed(2)]))];
  F.nakclass=()=>[row([t("Number","Number"),"Nakshatra",t("Class","Class"),t("Face","Face")]),...NK.map((n,i)=>row([i+1,n,cls.find(c=>c[2].includes(i+1))[0],MUKH.find(c=>c[1].includes(i+1))[0]]))];
  const RK=[8,2,7,5,6,4,3],YA=[5,4,3,2,1,7,6],GU=[7,6,5,4,3,2,1];
  F.parts8=()=>[row([t("Weekday","Weekday"),"Rahu Kaal","Yamaganda","Gulika"]),...WD.map((w,i)=>row([w,RK[i],YA[i],GU[i]]))];

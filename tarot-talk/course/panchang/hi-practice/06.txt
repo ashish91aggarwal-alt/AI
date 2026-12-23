@@ -1,0 +1,26 @@
+@ch 6 | Pairs aur band times | Achha star difficult weekday se mil sakta hai. Client ke poochne se pehle aap pair ko dekhna seekhte hain.
+%sheets
+%sheet easy | 14 | 15 | Weekday aur star
+%drill pairs n=12 seed=1
+%sheet easy | 14 | 15 | Weekday aur star ek baar aur
+%drill pairs n=12 seed=2
+%sheet easy | 13 | 15 | Weekday aur tithi
+%drill tithipairs n=12 seed=3
+%sheet medium | 15 | 20 | Atthaees naam
+%drill anandadi n=9 seed=4
+%sheet medium | 16 | 15 | Panchaka aur Gandanta
+%drill closed n=12 seed=5
+%sheet medium | 13 | 20 | Tithi pairs ka matlab
+%drill condmean list=pairtithi n=10 seed=6
+%sheet medium | 14 | 20 | Star pairs ka matlab
+%drill condmean list=pairstar,pairstarcombo n=10 seed=7
+%sheet medium | 15 | 20 | Tithi aur star
+%drill condmean list=tithistar n=8 seed=8
+%sheet hard | 15 | 20 | Teen parts saath mein
+%drill condmean list=triadgood,triadbad n=8 seed=9
+%sheet medium | 16 | 20 | Band times aur kaam
+%drill condmean list=panchaka,gandanta,sankrantilist,eclipse n=10 seed=10
+%sheet medium | 16 | 15 | Surya ke paas Guru aur Shukra
+%drill condmean list=combustlist n=6 seed=11
+====
+%answers
