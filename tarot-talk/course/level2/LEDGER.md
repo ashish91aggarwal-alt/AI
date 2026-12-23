@@ -26,8 +26,9 @@
 | Condition lists (Hinglish) | Numbers, planets and signs could change in translation. | All lines were compared with English by script. No wrong value was found. | `conditions/place.py` needs the same number of lines in both languages. |
 | Quick notes, all chapters | The notes had only the top conditions. Common mistakes and points to remember were missing in the course too. | Every chapter of the course and of the notes now has five parts in one order. | The notes take all of it from the main book with `%guide`, so the two cannot differ. |
 | Chapters 5, 12, 14, 15, 16, 18, 21, 25, 27 | Conditions that need two things together stood in the normal lists. | They moved to a list "Special combinations". | Edit `conditions/more-*.txt` (mistakes, points) and `conditions/weigh-*.txt` (combined results). |
-| Quick notes, all chapters | The small note beside a condition was printed in the volumes only. | The note now follows the meaning in the quick notes, and a script compares every line. |
+| Quick notes, all chapters | The small note beside a condition was printed in the volumes only. | The quick notes now print it with the label "Note". A script compared every line. |
 | Chapter 3, planetary war | The note said that Venus always wins, right after "the northern planet wins". | It now says that this verse adds it and that other writers use only the northern position. |
+| Hinglish condition sentences | "ka lord ki dasha" was wrong grammar. | It is now "ke lord ki dasha" in Volume 2, the quick notes and the practice book. |
 
 ## Engine faults found
 - `engine/rare_more.py`, `tajika_balas`: exaltation strength is counted from the start of the sign and not from the exact degree. This is not changed yet. The course uses the exact degree.
