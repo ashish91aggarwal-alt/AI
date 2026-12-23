@@ -1,5 +1,6 @@
 """Works out every career fact the course prints, from people.json, with the astro engine. Writes facts.json (read by en/facts.js and hi/facts.js).
-Needs pyswisseph.   Usage: python facts.py [--sheet]   (--sheet also prints one compact page per person for the writer)"""
+With a folder it does the same for the people of the practice book and adds the counting rules of rules.py.
+Needs pyswisseph.   Usage: python facts.py [folder] [--sheet]   (--sheet also prints one compact page per person for the writer)"""
 import sys,os,json
 from datetime import datetime,timedelta
 HERE=os.path.dirname(os.path.abspath(__file__));ENG=os.environ.get("ASTRO_ENGINE",os.path.join(HERE,"../../astro-engine"))
@@ -7,7 +8,9 @@ sys.path[:0]=[os.path.join(ENG,d) for d in("engine","rules")]
 from chart import BirthData,vedic_chart,kp_chart,navamsa_sign,SIGNS,SIGN_LORD
 from strength import ashtakavarga
 import annual,strength as S,tajika_more as TM,vargas,jaimini as J,kp as KP,transits as T
-P=json.load(open(HERE+"/people.json"));P.pop("_today",None);CJ=json.load(open(HERE+"/charts.json"));SC=json.load(open(HERE+"/score.json"))
+DIR=next((os.path.abspath(a) for a in sys.argv[1:] if not a.startswith("-")),HERE)
+from rules import rules
+P=json.load(open(DIR+"/people.json"));P.pop("_today",None);CJ=json.load(open(DIR+"/charts.json"));SC=json.load(open(DIR+"/score.json"))
 SEVEN="Sun Moon Mars Mercury Jupiter Venus Saturn".split();RANK=dict(strong=2,middle=1,weak=0)
 def person(n,t):
     y,m,d,H,M,la,lo,pl=t;b=BirthData(y,m,d,H,M,5.5,la,lo,place=pl);v=vedic_chart(b);L={p["name"]:p["longitude"] for p in v["planets"]};asc=v["lagna"]["longitude"];s={k:int(x//30) for k,x in L.items()};a=int(asc//30)
@@ -41,9 +44,20 @@ def year(n,yr):
         u=20*(180-abs((L[p]-S.DEEP_EXALT[p]+180)%360-180))/180;pts[p]=round((x["total"]-x["uchcha"]+u)/4,2)
     ok=[p for p in cand.values() if (int(L[p]//30)-a)%12+1 not in(2,6,8,12)]   # these places do not look at the yearly rising sign
     return dict(places(v["_chart"]),start=v["return_moment_local"],muntha=v["muntha_sign"],munthaHouse=v["muntha_house"],lord=max(ok or cand.values(),key=lambda p:pts[p]),cands=cand,points=pts,engineLord=v["year_lord"])
-MOMENTS={"q1":(2027,2,15,11,0),"q2":(2027,3,13,14,20)}   # question charts, cast for Delhi
+def days(lst):   # nakshatra, tithi and Moon sign at 10:00 in Delhi
+    out=[]
+    for y,m,d in lst:
+        L={p["name"]:p["longitude"] for p in vedic_chart(BirthData(y,m,d,10,0,5.5,28.6139,77.209))["planets"]};a=(L["Moon"]-L["Sun"])%360;out.append(dict(date=f"{y}-{m:02d}-{d:02d}",nak=int(L["Moon"]/(40/3))+1,tithi=int(a//12)+1,sign=int(L["Moon"]//30)+1,edge=round(min(L["Moon"]%(40/3),40/3-L["Moon"]%(40/3),(a%12)/12*13,L["Moon"]%30,30-L["Moon"]%30),2)))
+    return out
+def sun(y,m,d,la,lo):   # sunrise and sunset, Indian time, minutes after midnight, upper edge of the Sun with refraction
+    import swisseph as sw;j=sw.julday(y,m,d,-5.5);return [round((sw.rise_trans(j,sw.SUN,f,(lo,la,0))[1][0]-j)*1440) for f in(sw.CALC_RISE,sw.CALC_SET)]
 if __name__=="__main__":
-    F={"people":{n:person(n,t) for n,t in P.items()},"transit":ingress(),"year":{f"{n}_{y}":year(n,y) for n,y in(("meera",2026),("meera",2027),("imran",2026),("suresh",2026))},"moment":{k:places(vedic_chart(BirthData(*t,5.5,28.6139,77.209))) for k,t in MOMENTS.items()}};json.dump(F,open(HERE+"/facts.json","w"),indent=0)
+    X=json.load(open(DIR+"/moments.json")) if os.path.exists(DIR+"/moments.json") else {}   # years, question charts, days and sunrise places of this book
+    F={"people":{n:person(n,t) for n,t in P.items()},"transit":ingress(),"year":{f"{n}_{y}":year(n,y) for n,y in X.get("years",[])},"moment":{k:places(vedic_chart(BirthData(*t,5.5,28.6139,77.209))) for k,t in X.get("questions",{}).items()}}
+    if DIR!=HERE:
+        for n,o in F["people"].items():o["rules"]=rules(o,SC[n],F["transit"])
+        F["days"]=days(X.get("days",[]));F["sun"]=[dict(place=x[0],date=f"{x[1]}-{x[2]:02d}-{x[3]:02d}",rise=(z:=sun(*x[1:]))[0],set=z[1]) for x in X.get("sun",[])]
+    json.dump(F,open(DIR+"/facts.json","w"),indent=0)
     if "--sheet" in sys.argv:
         for n,o in F["people"].items():
             sc={p["p"]:p for p in SC[n]["planets"]}
