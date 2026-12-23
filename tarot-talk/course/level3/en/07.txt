@@ -1,0 +1,60 @@
+@ch 7 | Chara dasha by hand | Each sign rules a number of years, and you can count them on your fingers.
+@can find the order of the signs; count the years of each sign; write the dates; read the sign that is running
+>> The Vimshottari dasha gives years to planets. Jaimini gives years to signs.
+In a [[chara dasha|a dasha in which each of the twelve signs rules for one to thirteen years]], the first period always belongs to the rising sign. Two things must be found. One is the order of the signs. The other is the length of each period.
+## A word you need first
+The twelve signs are divided into four groups of three.
+| Group | Signs | Name | Direction of counting |
+| First three | Aries, Taurus, Gemini | odd | forward |
+| Next three | Cancer, Leo, Virgo | even | backward |
+| Next three | Libra, Scorpio, Sagittarius | odd | forward |
+| Last three | Capricorn, Aquarius, Pisces | even | backward |
+A sign in an odd group is called [[odd footed|a sign from Aries to Gemini or from Libra to Sagittarius]]. A sign in an even group is called [[even footed|a sign from Cancer to Virgo or from Capricorn to Pisces]]. This is different from the odd and even numbers of the signs.
+## Step 1: find the order
+!rule Brihat Parashara Hora Shastra 46.167 :: Look at the ninth sign from the rising sign. If the ninth sign is odd footed, the signs run forward. If it is even footed, they run backward.
+!example Rohan's rising sign is Gemini. The ninth sign from Gemini is Aquarius, which is even footed. So his signs run backward: Gemini, Taurus, Aries, Pisces, Aquarius and so on.
+| Rising sign | Order |
+| Aries, Leo, Virgo, Libra, Aquarius, Pisces | The signs run forward. |
+| Taurus, Gemini, Cancer, Scorpio, Sagittarius, Capricorn | The signs run backward. |
+===
+## Step 2: count the years
+%steps Find the lord :: Find the planet that owns the sign, and the sign where it sits. || Choose the direction :: Count forward if the sign is odd footed. Count backward if it is even footed. || Count the steps :: Do not count the starting sign. Each step to the next sign is one year. || Adjust :: If the lord is in its own sign, give 12 years. If the lord is exalted, add one year. If it is debilitated, take away one year.
+!rule Brihat Parashara Hora Shastra 46.155-166 :: The years are counted from the sign to the sign of its lord. An exalted lord adds one year, and a debilitated lord takes one away. ~n Some modern teachers do not make this last adjustment. Ask which way your teacher uses, and stay with it.
+### Two signs have two lords
+In Jaimini, Scorpio belongs to Mars and Ketu. Aquarius belongs to Saturn and Rahu. Use the stronger one.
+1. If one of them sits in the sign itself and the other sits elsewhere, use the one that sits elsewhere. If both sit in the sign, give 12 years.
+2. If both sit elsewhere, use the one that has more planets with it.
+3. If that is equal, a dual sign is stronger than a fixed sign, and a fixed sign is stronger than a movable sign.
+4. If that is also equal, use the one that gives more years.
+===
+## Rohan, sign by sign
+%kundli s=270 chart=rohan || Keep the chart in front of you and check each line of the table. // **Gemini** is odd footed, so count forward. Its lord Mercury is in Sagittarius. The steps are Cancer 1, Leo 2, Virgo 3, Libra 4, Scorpio 5, Sagittarius 6. Gemini gets 6 years. // **Capricorn** is even footed, so count backward. Its lord Saturn is in Pisces. The steps are Sagittarius 1, Scorpio 2, Libra 3, Virgo 4, Leo 5, Cancer 6, Gemini 7, Taurus 8, Aries 9, Pisces 10. Capricorn gets 10 years.
+**Aquarius** needs the rule of two lords. Saturn is in Pisces with Ketu, so it has one planet with it. Rahu is in Virgo with the Moon, so it also has one. Pisces and Virgo are both dual signs. The last test is the number of years. Counting backward from Aquarius, Saturn gives 11 and Rahu gives 5. Saturn gives more, so Aquarius gets 11 years.
+**Scorpio** also needs the rule. Mars is alone in Leo. Ketu sits with Saturn in Pisces, so Ketu is stronger. Counting forward from Scorpio to Pisces gives 4 years.
+%data chara_rohan
+Each period begins on his birthday, 6 December. On 22 December 2026 Rohan is in the Capricorn period, which began on 6 December 2025.
+===
+## Step 3: divide a period into parts
+Each period has twelve equal parts, one for each sign. A period of ten years has twelve parts of ten months. A period of six years has twelve parts of six months. The number of years is always the same as the number of months in one part.
+The order of the parts is found with the same test of the ninth sign, this time from the sign of the period. The part of the sign itself comes last. This is the way K. N. Rao teaches it.
+!example Capricorn is running for Rohan. The ninth sign from Capricorn is Virgo, which is even footed. So the parts run backward, from Sagittarius to Aquarius, and the part of Capricorn comes last.
+%data chara_sub_rohan
+===
+## Step 4: read the running sign
+%steps Make it house 1 :: Treat the running sign as house 1 for that period, and count the birth chart from it. || Look at the planets inside :: Planets in the sign become active. || Look at the sign aspects :: Planets that look at the sign also become active. || Find the karaka :: A period that holds or sees the Amatya karaka is important for work. A period that holds or sees the Dara karaka is important for marriage. || Check house 10 and house 11 :: Count them from the running sign to see work and gains.
+| A period that touches | What becomes active |
+| the Atma karaka | a change in the person and in the direction of life. |
+| the Amatya karaka | work, a new role or an adviser. |
+| the Matri karaka | home, property and mother. |
+| the Putra karaka | study, children and creative work. |
+| the Dara karaka or the Upapada | marriage and partnership. |
+| the Gnati karaka | rivals, debts and hard effort. |
+!example The Capricorn period runs for Rohan from 2025 to 2035. Capricorn is empty. Mars in Leo and the Sun in Scorpio look at it. Count house 10 from Capricorn. It is Libra, and Venus is there in its own sign. Work brings comfort and good company, while Mars and the Sun ask for effort. The Sagittarius period from 2035 to 2047 holds Jupiter, his Amatya karaka, and Mercury, the lord of his rising sign. It is the stronger period for name and position.
+!caution Give a dasha as a season. Do not give one day or one month for a wedding, a job or a loss. Tests on real birth dates did not find a sign dasha that times events better than chance. Chapter 38 gives the details.
+## Practice on Meera
+%kundli s=260 chart=meera || Meera's rising sign is Leo. Work out the order and the years on paper first. // Then compare your answer with the table.
+%data chara_meera
+?? Why do Meera's signs run forward? :: The ninth sign from Leo is Aries. Aries is odd footed, so the order is forward.
+?? Why does Capricorn get 12 years for Meera? :: Its lord Saturn sits in Capricorn itself. A lord in its own sign gives 12 years.
+?? Which lord is used for her Aquarius, and why? :: Saturn owns Aquarius but it sits in Capricorn. Rahu is in Sagittarius. Neither planet has company. Sagittarius is dual and Capricorn is movable, so Rahu is stronger. Counting backward from Aquarius to Sagittarius gives 2 years.
+?? How long is one part of a period of 8 years? :: One part lasts 8 months, because twelve parts of 8 months make 96 months, and that is 8 years.
