@@ -9,6 +9,10 @@ Every fact that was changed or decided, so that the same mistake does not come b
 | Chapters 30 and later | Older numbers | One chapter was added, so all chapter names and links were renumbered. | The book has 38 chapters. |
 | Book list and Chapter 13 | Career Astrology, by Rahul Kaushik | KP Astrology: The Hidden Secrets, by Rahul Kaushik | The title page of the book has this name. |
 | Chapters 7 and 8 | Tables of planets and lords in houses | Condition lists with points and sources | One format for all courses. |
+| Chapters 1 to 34 | Tables with the title "When lines disagree" | Combined results, common mistakes and points to remember at the end of the chapter | One order in the main book and the guide. |
+| Chapters 5, 10, 16, 17, 21, 22, 23, 25, 29 and 30 | Special combinations stood among the single conditions, or were missing. | Each has its own list of special combinations. Six new lines have a source. | The guide shows special combinations for the topics that have them. |
+| Chapter 16, example of the weighing | The example named growing income. | It names decisions for others. | The lines of the example changed. |
+| Quick guide | It showed only the lines with the most points. | It prints every line of Chapters 1 to 34. | The guide and the main book must not differ. |
 
 ## Decisions
 - Points of the condition lists: 3 for the lord of the house, 2 for a planet in the house or a pair, 1 for a hint, 4 for a special combination. The points are a teaching aid from modern practice. Only the rule that the difference of one planet stays comes from a book (Brihat Jataka 8.23).

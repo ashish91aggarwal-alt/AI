@@ -151,23 +151,23 @@ H: @ch 5 | Conditions aur unke matlab | Har line mein course ki list ki ek condi
 %sheet easy | 8 | 15 | The lord of house 10 in a house ## House 10 ka lord kis house mein
 %drill condmean list=ch8-houses n=9 seed=5
 %sheet medium | 4, 5, 6 | 15 | Strength and starting points ## Strength aur starting points
-%drill condmean list=ch4,ch5,ch6 n=9 seed=6
+%drill condmean list=ch4,ch5,ch5-special,ch6 n=9 seed=6
 %sheet medium | 7, 11 | 15 | Two planets together ## Do planets saath mein
 %drill condmean list=ch7,ch11 n=9 seed=7
 %sheet medium | 8 | 15 | The lord with a companion ## Lord ke saath doosra planet
 %drill condmean list=ch8 n=9 seed=8
 %sheet medium | 9, 10 | 15 | Signs and nakshatras ## Signs aur nakshatras
-%drill condmean list=ch9,ch9-special,ch10 n=9 seed=9
+%drill condmean list=ch9,ch9-special,ch10,ch10-special n=9 seed=9
 %sheet medium | 13 | 15 | Job or own work ## Job ya apna kaam
 %drill condmean list=ch13,ch13-special n=9 seed=10
 %sheet medium | 14, 16 | 15 | Public service and the D10 ## Public service aur D10
-%drill condmean list=ch14,ch16 n=9 seed=11
+%drill condmean list=ch14,ch16,ch16-special n=9 seed=11
 %sheet medium | 18, 19 | 15 | Jaimini and the sub lord ## Jaimini aur sub lord
 %drill condmean list=ch18,ch19 n=9 seed=12
 %sheet medium | 20, 21, 22 | 15 | Study and fields ## Padhai aur fields
-%drill condmean list=ch20,ch21,ch22 n=9 seed=13
+%drill condmean list=ch20,ch21,ch21-special,ch22,ch22-special n=9 seed=13
 %sheet medium | 24, 25 | 15 | Dasha and transit ## Dasha aur transit
-%drill condmean list=ch24,ch25 n=9 seed=14
+%drill condmean list=ch24,ch25,ch25-special n=9 seed=14
 %sheet hard | 26, 27, 28 | 15 | Steps, trouble and the year ## Steps, problem aur saal
 %drill condmean list=ch26,ch27,ch28 n=9 seed=15
 %sheet hard | 2 to 28 | 15 | Special combinations only ## Sirf special combinations
@@ -297,11 +297,11 @@ H: @ch 11 | Kya condition chart mein hai? | Matlab tabhi count hota hai jab cond
 %sheet medium | 14 | 20 | Is it in the chart of Yamini? ## Kya yeh Yamini ke chart mein hai?
 %drill condfind chart=yamini list=ch14,ch14-special n=8 seed=2
 %sheet hard | 20, 21, 22 | 20 | Is it in the chart of Jatin? ## Kya yeh Jatin ke chart mein hai?
-%drill condfind chart=jatin list=ch20,ch21,ch22 n=8 seed=2
+%drill condfind chart=jatin list=ch20,ch21,ch21-special,ch22,ch22-special n=8 seed=2
 %sheet hard | 4, 5 | 20 | Is it in the chart of Gauri? ## Kya yeh Gauri ke chart mein hai?
-%drill condfind chart=gauri list=ch4,ch4-special,ch5 n=7 seed=2
+%drill condfind chart=gauri list=ch4,ch4-special,ch5,ch5-special n=7 seed=2
 %sheet hard | 23, 26, 27 | 20 | Is it in the chart of Bhaskar? ## Kya yeh Bhaskar ke chart mein hai?
-%drill condfind chart=bhaskar list=ch23,ch26,ch26-special,ch27,ch27-special n=8 seed=2
+%drill condfind chart=bhaskar list=ch23,ch23-special,ch26,ch26-special,ch27,ch27-special n=8 seed=2
 %answers
 E: @ch 12 | Weigh the lines of a chart | You find all lines of the named chapters in one chart, give them points and answer in two sentences. The five steps are in Chapter 1.
 H: @ch 12 | Chart ki lines ko toliye | Aap ek chart mein diye gaye chapters ki saari lines dhoondhenge, points denge aur do sentences mein answer denge. Paanch steps Chapter 1 mein hain.
@@ -327,11 +327,11 @@ H: @@ !example "Daksh, aapka chart saaf taur par apne kaam ki taraf jaata hai, k
 E: @@ !example "Jatin, you can build your own work with the help of a good teacher. Take a salaried job first, and learn the trade there."
 H: @@ !example "Jatin, achhe teacher ki help se aap apna kaam bana sakte hain. Pehle salary wali job lijiye, aur wahin kaam seekhiye."
 %sheet medium | 14, 16 | 25 | Weigh the chart of Chitra ## Chitra ke chart ko toliye
-%drill condweigh chart=chitra list=ch14,ch14-special,ch16 rows=6
+%drill condweigh chart=chitra list=ch14,ch14-special,ch16,ch16-special rows=6
 E: @@ !example "Chitra, you are comfortable when you give orders and take responsibility. A post in administration suits this chart."
 H: @@ !example "Chitra, order dena aur responsibility lena aapke liye aasaan hai. Administration ki post is chart ko suit karti hai."
 %sheet medium | 20, 21, 22 | 25 | Weigh the chart of Simran ## Simran ke chart ko toliye
-%drill condweigh chart=simran list=ch20,ch21,ch22 rows=7
+%drill condweigh chart=simran list=ch20,ch21,ch21-special,ch22,ch22-special rows=7
 E: @@ !example "Simran, the subject that you study can become your work. Technical work is the first choice, and speaking or trade is a smaller second line."
 H: @@ !example "Simran, jo subject aap padhte hain, wohi aapka kaam ban sakta hai. Technical kaam pehli choice hai, aur bolne ka kaam ya trade chhoti doosri line hai."
 %sheet hard | 11, 13 | 25 | Weigh the chart of Ojas ## Ojas ke chart ko toliye
@@ -339,7 +339,7 @@ H: @@ !example "Simran, jo subject aap padhte hain, wohi aapka kaam ban sakta ha
 E: @@ !example "Ojas, your skill can stand alone, but your savings cannot carry the risk yet. Keep the job and start with a few weekend customers."
 H: @@ !example "Ojas, aapki skill akele chal sakti hai, lekin aapki savings abhi risk nahi utha sakti. Job rakhiye aur weekend par thode customers se start kijiye."
 %sheet hard | 4, 5 | 25 | Weigh the chart of Vinay ## Vinay ke chart ko toliye
-%drill condweigh chart=vinay list=ch4,ch4-special,ch5 rows=7
+%drill condweigh chart=vinay list=ch4,ch4-special,ch5,ch5-special rows=7
 E: @@ !example "Vinay, your work needs more time and a fixed plan. You also have courage and a quick mind, so keep one goal for a full year."
 H: @@ !example "Vinay, aapke kaam ko zyada time aur ek fixed plan chahiye. Aapmein himmat aur tez dimaag bhi hai, isliye poore saal ek hi goal rakhiye."
 %sheet hard | 2, 4, 7, 8 | 25 | Weigh the chart of Zubin ## Zubin ke chart ko toliye
@@ -360,9 +360,9 @@ H: @ch 13 | Bina chart ke lines ko toliye | Kuch methods points, sub lords ya da
 %sheets
 %sheet easy | 6, 17 | 20 | Livelihood planet and house points ## Livelihood planet aur house points
 %drill condgiven part=A list=ch6 rows=7,9,12
-%drill condgiven part=B list=ch17 rows=1,5,6,10
+%drill condgiven part=B list=ch17,ch17-special rows=1,4,5,9
 %sheet medium | 16, 18 | 20 | The D10 and Jaimini ## D10 aur Jaimini
-%drill condgiven part=A list=ch16 rows=1,5,9
+%drill condgiven part=A list=ch16,ch16-special rows=1,4,9
 %drill condgiven part=B list=ch18 rows=1,11,16
 %sheet medium | 19 | 20 | Two sub lords ## Do sub lords
 %drill condgiven part=A list=ch19,ch19-special rows=9,17,21
@@ -371,14 +371,14 @@ H: @ch 13 | Bina chart ke lines ko toliye | Kuch methods points, sub lords ya da
 %drill condgiven part=A list=ch24 rows=4,10,16
 %drill condgiven part=B list=ch24 rows=13,16
 %sheet medium | 25 | 20 | Two months of transits ## Transits ke do mahine
-%drill condgiven part=A list=ch25 rows=3,8,10
-%drill condgiven part=B list=ch25 rows=2,5,12
+%drill condgiven part=A list=ch25,ch25-special rows=3,8,10
+%drill condgiven part=B list=ch25,ch25-special rows=2,5,12
 %sheet hard | 28 | 20 | Two yearly charts ## Do yearly charts
 %drill condgiven part=A list=ch28 rows=4,14,15
 %drill condgiven part=B list=ch28 rows=7,10,12
 %sheet hard | 29, 30 | 20 | A question and a joining day ## Ek question aur ek joining day
-%drill condgiven part=A list=ch29 rows=2,5
-%drill condgiven part=B list=ch30 rows=5,6,8
+%drill condgiven part=A list=ch29,ch29-special rows=3,4
+%drill condgiven part=B list=ch30,ch30-special rows=5,6,8
 %answers
 E: @level 3 | Build it by hand | You draw charts and tables yourself. An app does this in a second, and that is why a mistake in an app is easy to miss. | draw a D10 chart and read it; arrange the planets for the Jaimini method; compare points; choose the lord of a year
 H: @level 3 | Haath se banaiye | Aap charts aur tables khud banayenge. App yeh ek second mein karti hai, isliye app ki mistake pakadna mushkil hota hai. | D10 chart banana aur padhna; Jaimini method ke liye planets ko order mein lagana; points compare karna; saal ka lord choose karna
