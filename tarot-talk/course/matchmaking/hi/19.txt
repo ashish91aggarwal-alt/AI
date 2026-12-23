@@ -58,11 +58,6 @@ Yeh do rules aapko sahi words chunne mein help karte hain. Chandra se house 8 ke
 !combo Ek ke house 7 mein Mangal hai, aur doosre ke house 7 mein Shani hai :: Ek garam hai aur doosra thanda. Dono ko yeh pata ho, to woh ek doosre ko balance karte hain. ^ Manglik Dosh: Karan aur Nivaran, pages 2 and 9 =+4
 !combo Ek mein bina support ke dosha hai, aur dono Mangal ke signs weak doori par hain :: Gussa do baar topic banta hai, isliye shaadi se pehle ek pause word tay kijiye. ^ How to Judge a Horoscope, Volume 2, page 69 =-4
 !combo Ek mein dosha hai, aur doosre ko partner se 5 ya zyada Moon points milte hain :: Shaant insaan sach mein tez insaan ke paas shaant feel karta hai, isliye garmi kam nuksan karti hai. ^ Prasna Marga 21.52 =+3
-### Jab do facts alag baat kahein
-| Aap kya dekhte hain | Aap kya karte hain |
-| Purana rule nahi kehta hai, aur unit method haan kehta hai. | Sheet par purane rule ka result likhiye, aur couple ko bataiye ki units kya dikhate hain. |
-| Dosha rehta hai, aur total 27 ya zyada hai. | Aise mein ek modern book dosha chhod deti hai. Check 4 waisa hi rakhiye, aur book ki baat ek remark ki tarah bataiye. |
-| Dono mein dosha hai, aur family phir bhi pareshan hai. | Unhe dikhaiye ki purana rule khud is pair ko balanced maanta hai. |
 ### Do couples ka weighing
 %reading couple=mars list=mars-pair,mars-pair-special rows=12,13
 %reading couple=p4 list=mars-pair,mars-pair-special rows=4,6,13
@@ -81,6 +76,19 @@ Dono ko dosha hai aur kisi ka cancel nahi hai. Pair balanced hai, isliye aap haa
 %steps Fact bataiye :: "Aapke chart mein Mangal shaadi ke house se juda hai. Aadhe logon ka placement aisa hota hai." || Matlab bataiye :: "Aap jaldi kaam karte hain, aur aapki baat aapke sochne se zyada hard lag sakti hai." || Kaam dijiye :: "Gussa aaye to bees minute akele rahiye. Phir wapas aakar baat poori kijiye." || Limit bataiye :: "Yeh ek check hai. Isse match ka faisla nahi hota."
 !rule Manglik Dosh: Karan aur Nivaran, page 16 :: Author Manglik logon ko apne gusse par kaam karne aur partner ke saath patience rakhne ki advice deti hain.
 !caution Matke, ped ya murti ke saath symbolic shaadi kabhi mat bechiye. Mehngi puja ya coral kabhi mat bechiye. Matching ke kisi purane rule ko inki zaroorat nahi hai, aur inse insaan apne birth time ke liye guilty feel karta hai.
+!together Dono mein dosha nahi hai, ya dono mein hai. :: Pair balanced hai. Check 4 haan hai. ^ Modern practice
+!together Ek insaan mein dosha hai, aur doosre chart mein support nahi hai. :: Check 4 nahi hai. Gusse ke liye ek agreement dijiye aur baaki nau checks padhiye. ^ Modern practice
+!together Ek insaan mein dosha hai, aur doosre chart mein Shani ya Mangal support deta hai. :: Check 4 aadha hai. Ek partner tez hai, aur doosra tika reh sakta hai. ^ Modern practice
+!together Purana rule nahi kehta hai, aur unit method haan kehta hai. :: Sheet par purane rule ka result likhiye, aur couple ko bataiye ki units kya dikhate hain. ^ Modern practice
+!together Dosha rehta hai, aur total 27 ya zyada hai. :: Aise mein ek modern book dosha chhod deti hai. Check 4 waisa hi rakhiye, aur book ki baat ek remark ki tarah bataiye. ^ Modern practice
+!together Dono mein dosha hai, aur family phir bhi pareshan hai. :: Unhe dikhaiye ki purana rule khud is pair ko balanced maanta hai. ^ Modern practice
+!mistake Ek insaan Manglik hone par aap match reject kar dete hain. :: Doosre chart mein support dhoondhiye aur haan, aadha ya nahi likhiye.
+!mistake Aap cancellation dekhe bina dono charts compare kar lete hain. :: Pehle har chart poora kijiye, phir dono results compare kijiye.
+!mistake Aap units ki wajah se sheet ka answer badal dete hain. :: Sheet par basic rule rakhiye, aur units ko apne words ke liye use kijiye.
+!point Dono mein dosha ho ya dono mein na ho, to pair balanced hai.
+!point Doosre chart mein Mangal ya Shani house 1, 4, 7, 8 ya 12 mein ho, to aadha milta hai.
+!point Yeh das mein se ek check hai.
+## Practice
 %data p4_mangal
 %kundli s=280 chart=lata hl=1g,4b,7b,8r,12r || Yeh Lata ka chart hai. // Rahul ko Lagna se aur Chandra se dosha hai. Dekhiye ki Lata ka chart support deta hai ya nahi.
 ?? Kya Rahul ka dosha cancel hai? :: Nahi. Mangal Gemini mein house 7 mein hai. Yeh dosha cancel karne wala sign nahi hai, aur Guru Mangal ko nahi dekhta.

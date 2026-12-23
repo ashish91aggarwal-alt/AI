@@ -40,29 +40,37 @@ Har line mein yeh bhi likha hai ki use kya cancel karta hai. Inke reasons aap {p
 ## Condition aur matlab: Chandra se Mangal
 Wahi houses ab Chandra ke sign se padhe jaate hain. Chandra feelings dikhata hai, isliye yahan garmi dikhti kam hai aur feel zyada hoti hai.
 %list mars-moon
-!if {Mars@Moon1} :: Dosha turant cancel hai, kyunki Mangal aur Chandra saath baithe hain. Gussa jaldi aata hai aur jaldi jaata hai. ^ How to Judge a Horoscope, Volume 2, page 70 =~1
-!if {Mars@Moon2} :: Hurt feelings tez words bankar nikalti hain. ~x {Mars@Gemini,Virgo,Aries,Leo,Scorpio,Capricorn,Aquarius or Mars+Jupiter or Jupiter>Mars} ^ KP Reader 4, chapter on Mars and marriage =-1
-!if {Mars@Moon4} :: Yeh insaan ghar mein restless feel karta hai aur wahan badlav chahta hai. ~x {Mars@Aries,Leo,Scorpio,Capricorn,Aquarius or Mars+Jupiter or Jupiter>Mars} ^ KP Reader 4, chapter on Mars and marriage =-1
-!if {Mars@Moon7} :: Partner ki chhoti baaton par yeh insaan zor se react karta hai. ~x {Mars@Cancer,Aries,Leo,Scorpio,Capricorn,Aquarius or Mars+Jupiter or Jupiter>Mars} ^ KP Reader 4, chapter on Mars and marriage =-2
-!if {Mars@Moon8} :: Yeh insaan trust ki chinta karta hai, aur uski baat der se aur zor se karta hai. ~x {Mars@Sagittarius,Pisces,Aries,Leo,Scorpio,Capricorn,Aquarius or Mars+Jupiter or Jupiter>Mars} ^ KP Reader 4, chapter on Mars and marriage =-2
-!if {Mars@Moon12} :: Yeh insaan gussa chhupata hai aur phir uski neend kharab hoti hai. ~x {Mars@Taurus,Libra,Aries,Leo,Scorpio,Capricorn,Aquarius or Mars+Jupiter or Jupiter>Mars} ^ KP Reader 4, chapter on Mars and marriage =-1
-!if {Mars@Moon3,5,6,9,10,11} :: Chandra se Mangal dosha nahi hai. ^ KP Reader 4, chapter on Mars and marriage =+1
+!if {Mars@Moon1} Mangal Chandra se house 1 mein hai :: Dosha turant cancel hai, kyunki Mangal aur Chandra saath baithe hain. Gussa jaldi aata hai aur jaldi jaata hai. ^ How to Judge a Horoscope, Volume 2, page 70 =~1
+!if {Mars@Moon2} Mangal Chandra se house 2 mein hai :: Hurt feelings tez words bankar nikalti hain. ~x {Mars@Gemini,Virgo,Aries,Leo,Scorpio,Capricorn,Aquarius or Mars+Jupiter or Jupiter>Mars} ^ KP Reader 4, chapter on Mars and marriage =-1
+!if {Mars@Moon4} Mangal Chandra se house 4 mein hai :: Yeh insaan ghar mein restless feel karta hai aur wahan badlav chahta hai. ~x {Mars@Aries,Leo,Scorpio,Capricorn,Aquarius or Mars+Jupiter or Jupiter>Mars} ^ KP Reader 4, chapter on Mars and marriage =-1
+!if {Mars@Moon7} Mangal Chandra se house 7 mein hai :: Partner ki chhoti baaton par yeh insaan zor se react karta hai. ~x {Mars@Cancer,Aries,Leo,Scorpio,Capricorn,Aquarius or Mars+Jupiter or Jupiter>Mars} ^ KP Reader 4, chapter on Mars and marriage =-2
+!if {Mars@Moon8} Mangal Chandra se house 8 mein hai :: Yeh insaan trust ki chinta karta hai, aur uski baat der se aur zor se karta hai. ~x {Mars@Sagittarius,Pisces,Aries,Leo,Scorpio,Capricorn,Aquarius or Mars+Jupiter or Jupiter>Mars} ^ KP Reader 4, chapter on Mars and marriage =-2
+!if {Mars@Moon12} Mangal Chandra se house 12 mein hai :: Yeh insaan gussa chhupata hai aur phir uski neend kharab hoti hai. ~x {Mars@Taurus,Libra,Aries,Leo,Scorpio,Capricorn,Aquarius or Mars+Jupiter or Jupiter>Mars} ^ KP Reader 4, chapter on Mars and marriage =-1
+!if {Mars@Moon3,5,6,9,10,11} Mangal Chandra se house 3, 5, 6, 9, 10 ya 11 mein hai :: Chandra se Mangal dosha nahi hai. ^ KP Reader 4, chapter on Mars and marriage =+1
 ### Special combinations
 %list mars-special
 !combo {Mars@1,4,7,8,12 & Mars@Moon4,7,8,12} :: Dosha dono starting points se aata hai, isliye uska weight zyada hai. Yeh insaan is garmi ko achhe se jaanta hai aur rukna seekh sakta hai. ~x {Mars@Aries,Leo,Scorpio,Capricorn,Aquarius or Mars+Jupiter or Jupiter>Mars} ^ KP Reader 4, chapter on Mars and marriage =-4
 !combo {Mars@7 & Saturn>7} :: Ek planet jaldi karwata hai aur doosra delay. Jhagde rukte hain aur phir shuru hote hain, isliye couple ko har behes khatam karne ki date chahiye. ~~ {Jupiter>7} ^ How to Judge a Horoscope, Volume 2, page 69 =-4
 !combo {Mars@7 & Venus@7} :: Attraction strong hai aur jhagde bhi strong hain. Dono ko answer se pehle pause chahiye. ~~ {Jupiter>7} ^ How to Judge a Horoscope, Volume 2, page 65 =~4
-### Jab do facts alag baat kahein
-| Aap kya dekhte hain | Aap kya karte hain |
-| Ek book house 2 ko ginti hai aur doosri nahi. | Ise giniye, jaisa is course mein hota hai, aur sabse kam weight dijiye. |
-| Mangal ko Shukra se hi gina gaya hai. | KP Reader 4 ise sabse strong point maanti hai. Final sheet ise nahi ginti, isliye ise ek remark ki tarah bataiye. |
-| Lagna se Mangal gine jaane wale house mein hai, aur Chandra se free house mein hai. | Dosha present hai. Chandra se free house hone par aapke words naram ho jaate hain. |
 ### Karan ka weighing
 %kundli s=280 chart=karan hl=7b || Mangal Pisces mein, house 7 mein hai. // Chandra Scorpio mein hai, isliye Chandra se Mangal house 5 mein hai.
 %reading chart=karan list=mars-rising,mars-moon,mars-special
 ## Roz ki life mein iska matlab
 %vs Aap yeh keh sakte hain :: Aap jaldi react karte hain aur seedhi baat karte hain.; Jhagde ke liye ek pause word tay kar lijiye.; Apni energy sport ya active kaam mein lagaiye. || Yeh kabhi mat kahiye :: Aap apne partner ko nuksan denge.; Aapko pehle ped ya matke se shaadi karni hogi.; Aapse koi shaadi nahi karega.
 !caution Purani books is dosha ko partner ki death se jodti hain. Yeh baat kabhi mat dohraiye. Is placement wale bahut log lambi aur khush married life jeete hain.
+!together Mangal Lagna se aur Chandra se free house mein hai. :: Dosha nahi hai. Saaf boliye aur aage badhiye. ^ Modern practice
+!together Mangal dono starting points se gine jaane wale house mein hai. :: Dosha saaf hai. Is par bolne se pehle cancellations dekhiye. ^ Modern practice
+!together Mangal sirf Chandra se gine jaane wale house mein hai. :: Dosha hai, aur uska weight kam hai. Ise jaldi aane wali feelings ki tarah samjhaiye. ^ Modern practice
+!together Ek book house 2 ko ginti hai aur doosri nahi. :: Ise giniye, jaisa is course mein hota hai, aur sabse kam weight dijiye. ^ Modern practice
+!together Mangal ko Shukra se hi gina gaya hai. :: KP Reader 4 ise sabse strong point maanti hai. Final sheet ise nahi ginti, isliye ise ek remark ki tarah bataiye. ^ Modern practice
+!together Lagna se Mangal gine jaane wale house mein hai, aur Chandra se free house mein hai. :: Dosha present hai. Chandra se free house hone par aapke words naram ho jaate hain. ^ Modern practice
+!mistake Aap Shukra se bhi dosha ginte hain aur lagbhag har kisi ko Manglik bata dete hain. :: Lagna aur Chandra se decide kijiye, aur Shukra ko ek remark ki tarah likhiye.
+!mistake Mangal gine jaane wale house mein milte hi aap ruk jaate hain. :: Bolne se pehle cancellations bhi dekhiye.
+!mistake Aap dosha ko partner ki death se jod dete hain. :: Yeh kabhi mat boliye. Gusse, speed aur aaram ki baat kijiye.
+!point Gine jaane wale houses 1, 2, 4, 7, 8 aur 12 hain.
+!point Lagna se ginne par hi aadhe logon mein yeh hota hai.
+!point Yeh placement energy batata hai, insaan ki value nahi.
+## Practice
 %data mars_people
 %kundli s=280 chart=karan hl=7b || Yeh Karan ka chart hai. // Mangal dhoondhiye, phir Lagna se aur Chandra se uska house giniye.
 ?? Karan ke Lagna se Mangal kis house mein hai? :: Mangal Pisces mein hai aur Lagna Virgo hai, isliye Mangal house 7 mein hai.

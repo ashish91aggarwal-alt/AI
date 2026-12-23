@@ -40,29 +40,37 @@ Each line also names what cancels it. You learn the reasons in {p18}.
 ## Condition and meaning: Mars from the Moon
 The same houses are read again from the sign of the Moon. The Moon shows feelings, so here the heat is felt more than it is seen.
 %list mars-moon
-!if {Mars@Moon1} :: The dosha is cancelled at once, because Mars and the Moon sit together. Anger comes and goes quickly. ^ How to Judge a Horoscope, Volume 2, page 70 =~1
-!if {Mars@Moon2} :: Hurt feelings come out as sharp words. ~x {Mars@Gemini,Virgo,Aries,Leo,Scorpio,Capricorn,Aquarius or Mars+Jupiter or Jupiter>Mars} ^ KP Reader 4, chapter on Mars and marriage =-1
-!if {Mars@Moon4} :: The person feels restless at home and wants changes there. ~x {Mars@Aries,Leo,Scorpio,Capricorn,Aquarius or Mars+Jupiter or Jupiter>Mars} ^ KP Reader 4, chapter on Mars and marriage =-1
-!if {Mars@Moon7} :: The person reacts strongly to small things that the partner does. ~x {Mars@Cancer,Aries,Leo,Scorpio,Capricorn,Aquarius or Mars+Jupiter or Jupiter>Mars} ^ KP Reader 4, chapter on Mars and marriage =-2
-!if {Mars@Moon8} :: The person worries about trust and speaks of it late and with force. ~x {Mars@Sagittarius,Pisces,Aries,Leo,Scorpio,Capricorn,Aquarius or Mars+Jupiter or Jupiter>Mars} ^ KP Reader 4, chapter on Mars and marriage =-2
-!if {Mars@Moon12} :: The person hides anger and then loses sleep over it. ~x {Mars@Taurus,Libra,Aries,Leo,Scorpio,Capricorn,Aquarius or Mars+Jupiter or Jupiter>Mars} ^ KP Reader 4, chapter on Mars and marriage =-1
-!if {Mars@Moon3,5,6,9,10,11} :: There is no Mangal dosha from the Moon. ^ KP Reader 4, chapter on Mars and marriage =+1
+!if {Mars@Moon1} Mars is in house 1 from the Moon :: The dosha is cancelled at once, because Mars and the Moon sit together. Anger comes and goes quickly. ^ How to Judge a Horoscope, Volume 2, page 70 =~1
+!if {Mars@Moon2} Mars is in house 2 from the Moon :: Hurt feelings come out as sharp words. ~x {Mars@Gemini,Virgo,Aries,Leo,Scorpio,Capricorn,Aquarius or Mars+Jupiter or Jupiter>Mars} ^ KP Reader 4, chapter on Mars and marriage =-1
+!if {Mars@Moon4} Mars is in house 4 from the Moon :: The person feels restless at home and wants changes there. ~x {Mars@Aries,Leo,Scorpio,Capricorn,Aquarius or Mars+Jupiter or Jupiter>Mars} ^ KP Reader 4, chapter on Mars and marriage =-1
+!if {Mars@Moon7} Mars is in house 7 from the Moon :: The person reacts strongly to small things that the partner does. ~x {Mars@Cancer,Aries,Leo,Scorpio,Capricorn,Aquarius or Mars+Jupiter or Jupiter>Mars} ^ KP Reader 4, chapter on Mars and marriage =-2
+!if {Mars@Moon8} Mars is in house 8 from the Moon :: The person worries about trust and speaks of it late and with force. ~x {Mars@Sagittarius,Pisces,Aries,Leo,Scorpio,Capricorn,Aquarius or Mars+Jupiter or Jupiter>Mars} ^ KP Reader 4, chapter on Mars and marriage =-2
+!if {Mars@Moon12} Mars is in house 12 from the Moon :: The person hides anger and then loses sleep over it. ~x {Mars@Taurus,Libra,Aries,Leo,Scorpio,Capricorn,Aquarius or Mars+Jupiter or Jupiter>Mars} ^ KP Reader 4, chapter on Mars and marriage =-1
+!if {Mars@Moon3,5,6,9,10,11} Mars is in house 3, 5, 6, 9, 10 or 11 from the Moon :: There is no Mangal dosha from the Moon. ^ KP Reader 4, chapter on Mars and marriage =+1
 ### Special combinations
 %list mars-special
 !combo {Mars@1,4,7,8,12 & Mars@Moon4,7,8,12} :: The dosha appears from both starting points, so it counts more. The person knows this heat well and can learn to pause. ~x {Mars@Aries,Leo,Scorpio,Capricorn,Aquarius or Mars+Jupiter or Jupiter>Mars} ^ KP Reader 4, chapter on Mars and marriage =-4
 !combo {Mars@7 & Saturn>7} :: One force hurries and the other delays. Quarrels stop and start again, so the couple needs a date for the end of every dispute. ~~ {Jupiter>7} ^ How to Judge a Horoscope, Volume 2, page 69 =-4
 !combo {Mars@7 & Venus@7} :: Attraction is strong and quarrels are strong too. Both need a pause before an answer. ~~ {Jupiter>7} ^ How to Judge a Horoscope, Volume 2, page 65 =~4
-### When two facts disagree
-| What you see | What you do |
-| One book counts house 2 and another does not. | Count it, as this course does, and give it the smallest weight. |
-| Mars is counted only from Venus. | KP Reader 4 calls this the strongest point. The final sheet does not count it, so mention it as a remark. |
-| Mars is in a counted house from the rising sign and in a free house from the Moon. | The dosha is present. The free house from the Moon makes your words softer. |
 ### Weighed for Karan
 %kundli s=280 chart=karan hl=7b || Mars is in Pisces in house 7. // The Moon is in Scorpio, so Mars is in house 5 from the Moon.
 %reading chart=karan list=mars-rising,mars-moon,mars-special
 ## What it means in daily life
 %vs You can say :: You react fast and speak directly.; Agree on a pause word for arguments.; Use your energy in sport or active work. || Never say :: You will harm your partner.; You must marry a tree or a pot first.; Nobody will marry you.
 !caution Old books link this dosha with the death of a partner. Never repeat this. Many people with this placement live a long and happy married life.
+!together Mars is in a free house from the rising sign and from the Moon. :: There is no dosha. Say it clearly and go on. ^ Modern practice
+!together Mars is in a counted house from both starting points. :: The dosha is clear. Go on to the cancellations before you speak about it. ^ Modern practice
+!together Mars is in a counted house from the Moon only. :: The dosha is present, and its weight is smaller. Describe it as quick feelings. ^ Modern practice
+!together One book counts house 2 and another does not. :: Count it, as this course does, and give it the smallest weight. ^ Modern practice
+!together Mars is counted only from Venus. :: KP Reader 4 calls this the strongest point. The final sheet does not count it, so mention it as a remark. ^ Modern practice
+!together Mars is in a counted house from the rising sign and in a free house from the Moon. :: The dosha is present. The free house from the Moon makes your words softer. ^ Modern practice
+!mistake You also count the dosha from Venus and call almost everyone Manglik. :: Decide from the rising sign and the Moon, and note Venus as a remark.
+!mistake You stop when you find Mars in a counted house. :: Go on to the cancellations before you speak.
+!mistake You link the dosha with the death of a partner. :: Never say it. Speak about anger, speed and rest.
+!point The counted houses are 1, 2, 4, 7, 8 and 12.
+!point Half of all people have it from the rising sign alone.
+!point The placement describes energy, and it says nothing about a person's worth.
+## Practice
 %data mars_people
 %kundli s=280 chart=karan hl=7b || This is Karan's chart. // Find Mars, then count its house from the rising sign and from the Moon.
 ?? In which house is Mars from Karan's rising sign? :: Mars is in Pisces and he has Virgo rising, so Mars is in house 7.

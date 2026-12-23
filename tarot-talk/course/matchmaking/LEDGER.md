@@ -34,7 +34,19 @@
 | Readings of couples | Row numbers were first taken in the order of the call and not of the book | `pairs.js` now follows the order of the book |
 | Quick notes, first table | Page numbers were typed by hand and were one page off after the table grew | Written by `pages.js` |
 
+## Fourth round: the quick notes hold everything of the course (23 December 2026)
+| Where | What was found | What was done |
+|---|---|---|
+| Quick notes | They printed a part of the condition lines, grouped by subject, and had no combined results, mistakes or points to remember | One section for each of the 31 topics, printed from the course with `%guide` |
+| Chapters 1 to 31 | "When two facts disagree" was missing in eight chapters and stood in the middle of the others | 172 combined results at the end of the chapters |
+| Chapters 1 to 31 | Only chapter 27 had a list of mistakes | 94 common mistakes and 93 points to remember |
+| Chapters 1, 3, 4 and 27 | They had no special combinations | Two in each, so there are now 432 lines |
+| Chapters 1, 2, 27 and 28 | Some meanings were too short to stand alone in the quick notes, such as "Nobody is." | The first sentence now says everything |
+| Chapter 17 | The quick notes printed "Moon1" for house 1 from the Moon | The place is written out |
+| Six chapters | A line pointed to "a later page" when it was printed in the quick notes | The chapter is named |
+
 ## How it was checked
 - The checkers of the course kit give no messages for any of the six books.
 - The condition lines have the same sources, weights and couple readings in both languages. The drills are compared with the worked-out matches of all 44 practice pairs each time the book is built.
 - Second edition: every page was looked at as a picture. Third round: every page of the two courses, the Hinglish practice book and the quick notes, and the new sheets of the English practice book.
+- Fourth round: every page of both quick notes and every changed chapter end in both courses were looked at as pictures.
