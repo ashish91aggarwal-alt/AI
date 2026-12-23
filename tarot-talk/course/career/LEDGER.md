@@ -7,8 +7,13 @@ Every fact that was changed or decided, so that the same mistake does not come b
 | Chapter 28, lord of the year | Strength was read from the engine output. | `facts.py` counts the five strengths by the method printed in the chapter. | The engine (`rare_more.tajika_balas`) counts from the start of the sign, so the lord of the year can come out wrong. For Meera in 2027 the Moon became the Sun. |
 | Chapter 13, practice of Imran, step 5 | No link of house 3 gave no vote. | No link gives a vote for a job. | The rule table in Chapter 37 says so. The final answer stays the same. |
 | Chapters 30 and later | Older numbers | One chapter was added, so all chapter names and links were renumbered. | The book has 38 chapters. |
+| Book list and Chapter 13 | Career Astrology, by Rahul Kaushik | KP Astrology: The Hidden Secrets, by Rahul Kaushik | The title page of the book has this name. |
+| Chapters 7 and 8 | Tables of planets and lords in houses | Condition lists with points and sources | One format for all courses. |
 
 ## Decisions
+- Points of the condition lists: 3 for the lord of the house, 2 for a planet in the house or a pair, 1 for a hint, 4 for a special combination. The points are a teaching aid from modern practice. Only the rule that the difference of one planet stays comes from a book (Brihat Jataka 8.23).
+- In Chapter 13 a plus means own work and a minus means a salary. A minus there is a direction and not a fault.
+- A condition whose cited page did not say the same thing was given the source Modern practice.
 - Ages at which a planet matures: two modern lists differ. Both are printed as modern practice with a small weight.
 - Money gate: two or more weak lords make a weak gate. At most one weak lord and two or more strong lords make an open gate. Everything else is half open. This is a teaching rule.
 - Marks on the evidence page are a teaching aid and do not come from an old book.
