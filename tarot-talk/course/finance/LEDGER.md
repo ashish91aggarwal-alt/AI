@@ -29,3 +29,5 @@
 | The Indian and English names of the periods were mixed in the sessions. | Mahadasha and antardasha in the sessions, tied once to main period and sub-period. | Read the opening tip of Chapter 32. |
 | "Janm", "dost" and "papa" stood in the Hinglish sessions. | "Birth", "friend" and "father". | Style list of the build. |
 | A translated session could lose a line or a number. | Codes, dates and numbers of both languages were compared line by line. | Compare the line types and numbers of `en` and `hi`. |
+| Some Jupiter and Saturn sign changes were printed one day late. | The sky is read at midnight in India at the end of each day, in `more.py`, and 21 lines in each language were corrected. | Compare `_ingress` in `more.json` with `kit/transits.json`. |
+| A question chart had its Moon at the very start of a sign. | The time was moved from 16:20 to 17:15. | List every Moon and rising sign within one degree of an edge. |
