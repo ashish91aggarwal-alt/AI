@@ -1,0 +1,12 @@
+@ch 7 | The Moon | The contacts, the state and the combinations of the Moon.
+%sheets
+%sheet easy | 10 | 15 | The Moon: planets in its direction and ahead of it
+%drill condmean list=moon-group,moon-next n=9 seed=1037 high=62
+%sheet easy | 10 | 15 | The Moon: the other side, sign and state
+%drill condmean list=moon-side,moon-state n=9 seed=1038 high=62
+%sheet medium | 10 | 15 | The Moon: exchanges and special combinations
+%drill condmean list=moon-combo n=6 seed=1039 high=84
+%sheet medium | 10 | 15 | Search the Moon in the chart of Dinkar
+%drill condfind chart=dinkar list=moon-group,moon-next,moon-side,moon-state,moon-combo n=9 seed=1040
+%sheet hard | 10 | 20 | Weigh the Moon in the chart of Lopa
+%drill condweigh chart=lopa list=moon-group,moon-next,moon-side,moon-state,moon-combo rows=7

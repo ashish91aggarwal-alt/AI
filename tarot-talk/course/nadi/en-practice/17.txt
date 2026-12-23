@@ -1,0 +1,12 @@
+@ch 17 | Married life and the in-laws | Conditions, combinations, and two new charts.
+%sheets
+%sheet easy | 21 | 15 | Married life and the in-laws: the conditions
+%drill condmean list=home-peace,inlaws n=9 seed=1079 high=62
+%sheet easy | 21 | 15 | Married life and the in-laws: the conditions once more
+%drill condmean list=home-peace,inlaws n=9 seed=1080 high=62
+%sheet medium | 21 | 12 | Married life and the in-laws: the special combinations
+%drill condmean list=inlaws-combo n=5 seed=1081 high=92
+%sheet medium | 21 | 15 | Married life and the in-laws: search in the chart of Urvashi
+%drill condfind chart=urvashi list=home-peace,inlaws,inlaws-combo n=9 seed=1082
+%sheet hard | 21 | 20 | Married life and the in-laws: weigh the chart of Lopa
+%drill condweigh chart=lopa list=home-peace,inlaws,inlaws-combo rows=7

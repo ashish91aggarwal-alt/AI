@@ -1,0 +1,44 @@
+@ch 26 | Chhote parts aur house rules | Ek division, ek rule aur ek doosri opinion.
+%sheets
+%sheet easy | 30 | 8 | Guru aur Shani kaun se houses jagate hain: pehla round
+%drill bsp n=10 seed=1120
+%sheet easy | 30 | 8 | Guru aur Shani kaun se houses jagate hain: doosra round
+%drill bsp n=10 seed=1121
+%sheet easy | 30 | 15 | Houses mein Guru aur Shani ka matlab
+%drill condmean list=bsp n=9 seed=1122 high=62
+%sheet medium | 30 | 15 | Naresh ke liye quick doosri nazar
+%drill condweigh chart=naresh list=bsp,bsp-combo rows=4
+%sheet easy | 32 | 15 | Movable signs mein nadiamsha
+%drill parts n=7 seed=1123 kind=1
+%sheet easy | 32 | 15 | Fixed signs mein nadiamsha
+%drill parts n=7 seed=1124 kind=2
+%sheet easy | 32 | 15 | Dual signs mein nadiamsha
+%drill parts n=7 seed=1125 kind=3
+%sheet medium | 32 | 18 | Saare signs mein nadiamsha: pehla round
+%drill parts n=8 seed=1126
+%sheet medium | 32 | 18 | Saare signs mein nadiamsha: doosra round
+%drill parts n=8 seed=1127
+%sheet easy | 33 | 8 | Table mein name dhoondhiye
+%drill partname n=10 seed=1128
+%sheet medium | 32, 33 | 12 | Naresh ke do chhote parts
+%drill chartpart chart=naresh
+%sheet medium | 32, 33 | 12 | Sharmila ke do chhote parts
+%drill chartpart chart=sharmila
+%sheet medium | 32, 33 | 12 | Kusum ke do chhote parts
+%drill chartpart chart=kusum
+%sheet easy | 34 | 10 | Dashas ke nau names
+%drill ninecount n=10 seed=1129
+%sheet easy | 34 | 15 | Deva Keralam ke combinations
+%drill condmean list=dk n=9 seed=1130 high=62
+%sheet medium | 34 | 15 | Deva Keralam ke dasha rules
+%drill condmean list=dk-dasha n=7 seed=1131 high=70
+%sheet hard | 34 | 20 | Bhupesh ke chart mein combinations ki weighing kijiye
+%drill condweigh chart=bhupesh list=dk,dk-combo rows=6
+%sheet easy | 35 | 15 | Sapta Rishi Nadi ke house rules
+%drill condmean list=sr n=9 seed=1132 high=62
+%sheet medium | 35 | 15 | Sohail ke chart mein house rules dhoondhiye
+%drill condfind chart=sohail list=sr,sr-combo n=9 seed=1133
+%sheet hard | 35 | 20 | Sangeeta ke chart mein house rules ki weighing kijiye
+%drill condweigh chart=sangeeta list=sr,sr-combo rows=6
+%sheet medium | 32 to 36 | 15 | Chhote parts aur remedies ke baare mein mistake dhoondhiye
+%drill wrong ch=32,33,34,35,36 n=7 seed=1134

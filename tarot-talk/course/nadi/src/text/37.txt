@@ -1,0 +1,45 @@
+@ch 37 | Client: which occupation should I choose? | Mukul has two offers and does not know which life he wants.
+@can choose between two fields; use a special combination for work; join work, time and remedy
+>> From here every chapter belongs to one client. The question comes from ordinary life. Cover the answers with a sheet of paper, read the chart yourself and then compare.
+!mistake You decide between two offers with one planet. :: Weigh the field first, and then compare each offer with the result.
+!mistake You praise only the offer with the higher salary. :: Ask about learning, colleagues and the way home too.
+!point Several planets with Saturn mean several talents, and the special combination names the main one.
+!point At the beginning of a new mahadasha a client is often unsure, and this is normal.
+@client mukul | Mukul, 25, has a degree in computer science | One company wants me for programming, and another one wants me for sales. Which work is right for me?
+%step ask
+Mukul lives in Dehradun. A software company offers him a post as a programmer. A furniture brand offers him a post in online sales with a higher salary. His parents say "take the money". He likes order, numbers and good design. He asks which field fits, and he asks if he can have a business of his own later.
+!tip Write three lines: the field, the choice between two offers, and the own business. Saturn answers the first, Mercury helps with the second, and time answers the third.
+%step make
+%make chart=mukul
+### The Nadi chart
+%four chart=mukul
+%data nadi_mukul
+%step read
+%path Saturn chart=mukul
+| Where we look{30} | What we see | What it means |
+| Saturn, the work | Saturn is in Taurus, and it is retrograde. | He works with patience, and he will change the form of his work more than once. |
+| The same direction | Mercury and Venus are in Virgo. The Moon and Mars are in Capricorn. | Numbers, form, technology and people all belong to his work. |
+| The strongest partners | Mercury and Mars are both exalted. | Calculation and technical action are his best tools. |
+| The next sign | Jupiter and Rahu are in Gemini. | The road leads to a large or foreign company and to a respected task. |
+| The retrograde reading | Saturn is also read in Aries, the sign behind. | He may leave the first job early and return to the field in a better form. |
+%step dasha
+%dashas chart=mukul
+### The same dashas in the Nadi way
+%data sub_mukul
+The mahadasha of Rahu ended in October 2026, and the mahadasha of Jupiter has just begun. This explains his question. Jupiter is the next planet from his Saturn, so the new season leads the work to a clearer place.
+%step gochar
+%gochar chart=mukul
+### Over his birth planets
+%data near_mukul
+From November 2027 Jupiter in Virgo touches five planets of his south group at once. This is the best time for a real step upward. Rahu stands over his Moon and Mars until June 2028, so he should not decide in anger or in one night.
+%step weigh
+%reading chart=mukul list=work,work-combo
+!example Two special combinations are present. Mars and Mercury point to engineering and computers. Venus and Mercury point to trade in beautiful goods. The furniture brand and the software company both fit his chart. The best task joins them.
+%step answer
+!ask High | Which field fits me? :: Technology together with design and trade fits you best. Programming for an online shop, product design or data work for a brand are possible examples.
+!ask Medium | Which of the two offers should I take? :: Ask the furniture brand if you can work on the online shop and its data, and not only on phone sales. If this is possible, the brand joins all your talents. If it is only sales, take the software post, because your Mercury and Mars need technical work.
+!ask Medium | Can I have a business of my own later? :: Yes, trade is supported. Learn in a company until the end of 2028. In the mahadasha of Jupiter you can then build something small beside your job.
+%step remedy
+%pick jupiter-advice :: His Jupiter dasha has just begun, and one experienced person can compare the two contracts with him. || moon-phone :: Rahu moves over his Moon, and a quiet night protects a good decision.
+%step close
+!example "Mukul, you do not have to choose between numbers and beauty. Ask the brand for a technical task. If they say no, begin with the software company. From November 2027 a better step is well supported."

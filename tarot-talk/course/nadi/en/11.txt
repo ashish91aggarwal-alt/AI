@@ -1,0 +1,88 @@
+@ch 11 | Mars, courage, land and brothers | Mars shows energy, property, machines, brothers and the husband.
+@can read courage and anger; read land and brothers; read the husband in the chart of a woman
+>> Mars is the fire in the kitchen. It cooks the food, and it burns the hand of a careless person. The planets around it show how a person uses this energy.
+## What you read from Mars
+| Place{26} | What it tells you |
+| The sign of Mars | It shows how the person acts. |
+| The same direction | It shows where the energy goes. |
+| The next sign | It shows what the energy leads to. |
+| Mars for a woman | It shows the husband. You use this in {p20}. |
+^ Bhrigu Nandi Nadi, Introduction; Bhrigu Nandi Nadi, chart 24; S. Ravi, Secrets of Nadi Astrology, page 52
+%kundli s=250 chart=balbir || Balbir has Mars in Capricorn, where it is exalted. Jupiter is with it. // Saturn in Taurus shares the south. // Mercury stands in the next sign, Aquarius.
+%path Mars chart=balbir
+!example Mars, Jupiter and Saturn work together in the south, which is the direction of earth. Land is a large subject in the life of Balbir. You meet him in {p26}.
+===
+## Conditions and their meaning
+### In the same direction as Mars
+%list mars-group
+!if {Sun@Mars1,5,9} :: The person is brave and can lead. ^ Bhrigu Nandi Nadi, charts 451 and 478 =+2
+!if {Moon@Mars1,5,9} :: The person acts from feeling and protects the family. ^ Bhrigu Nandi Nadi, chart 310; Modern practice =~2
+!if {Mercury@Mars1,5,9} :: The person has skill with numbers, tools or accounts. ^ Bhrigu Nandi Nadi, charts 341, 343, 421 and 427 =+2
+!if {Jupiter@Mars1,5,9} :: Energy is used in a good and fair way. ^ Bhrigu Nandi Nadi, charts 13, 162, 360 and 493 =+2
+!if {Venus@Mars1,5,9} :: The person can gain a house and likes beautiful things. ^ Bhrigu Nandi Nadi, charts 252 and 406 =+2
+!if {Saturn@Mars1,5,9} :: Energy meets a brake, so quarrels or technical work come into life. ^ Bhrigu Nandi Nadi, charts 118, 286 and 478 =~2
+!if {Rahu@Mars1,5,9} :: The person is brave and stubborn, and takes risks. ^ Bhrigu Nandi Nadi, charts 8, 184 and 399 =~2
+!if {Ketu@Mars1,5,9} :: The person has a strong will and a religious or technical side. ^ Bhrigu Nandi Nadi, charts 35 and 487 =~2
+### In the next sign from Mars
+%list mars-next
+!if {Sun@Mars2} :: Courage leads to a public task or to a post with authority. ^ Bhrigu Nandi Nadi, chart 451 =+2
+!if {Moon@Mars2} :: Energy moves to another place, and plans change with the mood. ^ Modern practice =~2
+!if {Mercury@Mars2} :: Energy moves into study, trade or property papers. ^ Bhrigu Nandi Nadi, charts 252 and 343 =+2
+!if {Jupiter@Mars2} :: Good advice guides the energy. ^ Bhrigu Nandi Nadi, charts 13 and 493 =+2
+!if {Venus@Mars2} :: A house, a vehicle or a happy partnership follows effort. ^ Bhrigu Nandi Nadi, charts 204 and 406 =+2
+!if {Saturn@Mars2} :: Energy meets a wall, and patience brings the result later. ^ Bhrigu Nandi Nadi, charts 118 and 286 =-2
+!if {Rahu@Mars2} :: A delay or a risky decision comes, and a second opinion protects the person. ^ Bhrigu Nandi Nadi, charts 249, 326, 371 and 399 =-2
+!if {Ketu@Mars2} :: An old dispute ends when the person lets go. ^ Bhrigu Nandi Nadi, chart 35; Modern practice =~2
+### Opposite Mars and behind it
+%list mars-side
+!if {Saturn@Mars7} :: Rules and other people slow the person down. ^ Bhrigu Nandi Nadi, chart 286; Modern practice =-1
+!if {Venus@Mars7} :: Attraction and debate come together in relationships. ^ Bhrigu Nandi Nadi, chart 238; Modern practice =~1
+!if {Jupiter@Mars7} :: A teacher, a lawyer or an elder brings a fair solution. ^ Modern practice =+1
+!if {Mercury@Mars7} :: Sharp words come from both sides, so important things should be written. ^ Modern practice =-1
+!if {Sun@Mars7} :: The person meets strong leaders and does not give in easily. ^ Modern practice =~1
+!if {Moon@Mars7} :: Family feelings cool the anger or make it bigger. ^ Modern practice =~1
+!if {Venus@Mars12} :: The person starts with some comfort or with the help of a woman. ^ Pavan Sharma, Prachin Nadi Jyotish, page 6; Modern practice =+1
+!if {Saturn@Mars12} :: The hard part of an effort is already past. ^ Pavan Sharma, Prachin Nadi Jyotish, page 6; Modern practice =+1
+!if {Jupiter@Mars12} :: The person starts with good values from home. ^ Pavan Sharma, Prachin Nadi Jyotish, page 6; Modern practice =+1
+### The sign and the state of Mars
+%list mars-state
+!if {Mars=exalted} :: The person does not give up and finishes hard tasks. ^ Bhrigu Nandi Nadi, charts 212 and 492 =+3
+!if {Mars=own} :: The person is independent and defends the own place. ^ S. Ravi, Secrets of Nadi Astrology, page 50; Bhrigu Nandi Nadi, chart 44 =+3
+!if {Mars=debilitated} :: Energy turns inward, and anger comes out late. ~x {Mars<>Moon} ^ S. Ravi, Secrets of Nadi Astrology, page 50 =-3
+!if {Mars=retrograde} :: The person returns to an old dispute or repeats an effort. ^ S. Ravi, Secrets of Nadi Astrology, page 51 =~2
+!if {Mars=combust} :: A strong father or leader takes the decisions for some time. ^ S. Ravi, Secrets of Nadi Astrology, page 51 =-2
+!if {Mars@Taurus,Virgo} :: The person works well with land, tools and detail. ^ Pavan Sharma, Prachin Nadi Jyotish, page 33; Modern practice =+1
+!if {Mars@Leo,Sagittarius} :: The person fights for a principle. ^ Modern practice =+1
+!if {Mars@Gemini,Libra,Aquarius} :: The person fights with words and arguments. ^ Modern practice =~1
+!if {Mars@Pisces} :: The person fights for others and forgets the own needs. ^ Modern practice =~1
+### Exchanges and special combinations
+%list mars-combo
+!combo {Mars<>Venus} :: The person is attractive to others and gains through marriage or property. ^ Bhrigu Nandi Nadi, charts 204 and 238 =+4
+!combo {Mars<>Moon} :: Feeling and action work together in an art or a craft. ^ Bhrigu Nandi Nadi, chart 310 =+4
+!combo {Mars<>Mercury} :: Technical study, mathematics or accounts become a strength. ^ Bhrigu Nandi Nadi, charts 194, 202 and 352 =+4
+!combo {Mars<>Saturn} :: Obstacles turn into technical skill or land. ^ Bhrigu Nandi Nadi, charts 92 and 215 =+4
+!combo {Mars<>Sun} :: The person has courage and authority. ^ Bhrigu Nandi Nadi, chart 451 =+4
+!combo {Saturn@Mars1,5,9 & Rahu@Mars1,5,9} :: Quarrels and risks grow together, so rules, a helmet and a lawyer are important. ^ Bhrigu Nandi Nadi, charts 118 and 399 =-4
+!combo {Mercury@Mars1,5,9 & Saturn@Mars1,5,9} :: The person can become a good engineer or technician. ^ Bhrigu Nandi Nadi, charts 118, 341 and 404 =+4
+!combo {Jupiter@Mars1,5,9 & Saturn@Mars1,5,9} :: The person builds something solid, for example a house, with patience. ^ Bhrigu Nandi Nadi, charts 13 and 462 =+5
+!combo {Venus@Mars1,5,9 & Mercury@Mars1,5,9} :: A house of the own and pleasant surroundings are well supported. ^ Bhrigu Nandi Nadi, charts 252 and 406 =+5
+===
+## Weighing the Mars of Balbir
+%reading chart=balbir list=mars-group,mars-next,mars-side,mars-state,mars-combo
+!example Read the answer line. Then say it in simple words: "You have the strength and the patience to keep land. Take a fair adviser for the talks with your brothers."
+!together {Mars=exalted & Rahu@Mars1,5,9} :: The person has great courage and must still check every risk. ^ Bhrigu Nandi Nadi, charts 8 and 212
+!together {Mars=debilitated & Jupiter@Mars1,5,9} :: The person is quiet at first and stands up for the right thing with good support. ^ S. Ravi, Secrets of Nadi Astrology, page 50; Bhrigu Nandi Nadi, chart 493
+!together {Venus@Mars2 & Saturn@Mars1,5,9} :: The house comes, and it comes late. ^ Bhrigu Nandi Nadi, chart 406; Bhrigu Nandi Nadi, chart 286
+!together The support is much bigger than the pressure :: The person can act now. Name the next practical step. ^ Modern practice
+!together The pressure is much bigger than the support :: The person should slow down, walk first and answer later. ^ Modern practice
+!together Support and pressure are close to each other :: The energy is large in both directions. Sport, craft or building gives it a good use. ^ Modern practice
+!mistake "Your Mars is with Rahu, so you will have an accident." :: Never predict an accident. Say that the person takes risks, and speak about safety.
+!mistake You forget the husband when a woman asks. :: Mars also stands for the husband.
+!mistake You see Mars with Saturn and speak only about quarrels. :: Technical work and building are also meanings of this pair.
+!point Mars shows courage, land, machines, brothers and the husband.
+!point Saturn and Rahu near Mars ask for patience and safety.
+!point Venus or Mercury near Mars supports a house.
+## Practice
+?? Which special combination shows a good engineer? :: Mercury and Saturn share the direction of Mars.
+?? What does Rahu in the next sign from Mars mean, and what do you advise? :: It shows a delay or a risky decision. You advise a second opinion before the person signs or pays.
+?? A client has Mars in Cancer and says that he never gets angry. What do you see? :: Mars is debilitated in Cancer, so anger turns inward and comes out late. You suggest that he speaks earlier and calmly.

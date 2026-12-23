@@ -1,0 +1,12 @@
+@ch 18 | Parents aur bhai behen | Conditions, combinations, aur do naye charts.
+%sheets
+%sheet easy | 22 | 15 | Parents aur bhai behen: conditions
+%drill condmean list=parents,siblings n=9 seed=1083 high=62
+%sheet easy | 22 | 15 | Parents aur bhai behen: conditions ek baar phir
+%drill condmean list=parents,siblings n=9 seed=1084 high=62
+%sheet medium | 22 | 12 | Parents aur bhai behen: special combinations
+%drill condmean list=family-combo n=5 seed=1085 high=92
+%sheet medium | 22 | 15 | Parents aur bhai behen: Yatin ke chart mein dhoondhiye
+%drill condfind chart=yatin list=parents,siblings,family-combo n=9 seed=1086
+%sheet hard | 22 | 20 | Parents aur bhai behen: Dinkar ke chart ki weighing kijiye
+%drill condweigh chart=dinkar list=parents,siblings,family-combo rows=7

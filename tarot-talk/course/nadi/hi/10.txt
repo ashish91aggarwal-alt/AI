@@ -1,0 +1,89 @@
+@ch 10 | Chandra, mind, maa aur movement | Chandra dikhata hai ki insaan kaisa feel karta hai, kahan travel karta hai aur uski maa kaise rehti hain.
+@can insaan ka mind padh payenge; travel aur change padh payenge; chart mein Chandra ko weigh kar payenge
+>> Shaant mind bahut si problems ko chhota kar deta hai. Restless mind chhoti problems ko bada bana deta hai. Chandra ke aas paas ke planets dikhate hain ki is client se kaise baat karni hai.
+## Chandra se aap kya padhte hain
+| Jagah{26} | Isse kya pata chalta hai |
+| Chandra ka sign | Yeh insaan ka mood aur uski zarooratein dikhata hai. |
+| Same direction | Yeh dikhati hai ki mind mein kya bhara hai. |
+| Agla sign | Yeh jagah ya feeling ka agla change dikhata hai. |
+| Peeche ka sign | Yeh dikhata hai ki insaan ab bhi kis baare mein sochta hai. |
+^ Bhrigu Nandi Nadi, Introduction; S. Ravi, Secrets of Nadi Astrology, pages 52 aur 87
+!tip Chandra padhne se pehle birth time check kijiye. Woh ek din mein kareeb 13 degrees chalta hai, isliye time ki chhoti mistake matter nahi karti. Time pata hi na ho, to matter karta hai.
+%kundli s=250 chart=chaitali || Chaitali ka Chandra Taurus mein hai, jahan woh exalted hai. // Capricorn ka Guru south mein saath hai. // Leo tak agle signs khaali hain, aur Leo mein Rahu hai.
+%path Moon chart=chaitali
+!example Chaitali ka mind stable aur warm hai. Guru unhe ummeed se support karta hai. Agla planet der se aata hai, isliye unhe achanak changes pasand nahi hain.
+===
+## Conditions aur unka matlab
+### Chandra ki same direction mein
+%list moon-group
+!if {Sun@Moon1,5,9} :: Insaan ki will clear hai, aur woh family ke liye loyal rehta hai. ^ Modern practice =+2
+!if {Mars@Moon1,5,9} :: Mind quick aur brave hai, aur kabhi kabhi patience kam hota hai. ^ Bhrigu Nandi Nadi, chart 310; Modern practice =~2
+!if {Mercury@Moon1,5,9} :: Insaan padha likha hai aur uski intuition achhi hai. ^ Bhrigu Nandi Nadi, charts 306, 349, 456 aur 459 =+2
+!if {Jupiter@Moon1,5,9} :: Mind generous hai, aur achhi salah sahi time par milti hai. ^ Bhrigu Nandi Nadi, charts 7 aur 427 =+2
+!if {Venus@Moon1,5,9} :: Insaan ko beauty, comfort aur vehicles pasand hain. ^ Bhrigu Nandi Nadi, chart 101 =+2
+!if {Saturn@Moon1,5,9} :: Insaan life ko seriously leta hai aur chintayein chup chaap uthata hai. ^ Bhrigu Nandi Nadi, charts 131, 146 aur 465 =-2
+!if {Rahu@Moon1,5,9} :: Mind restless hai aur bahut si cheezein imagine karta hai. ^ Bhrigu Nandi Nadi, charts 28, 70, 98 aur 225 =-2
+!if {Ketu@Moon1,5,9} :: Mind andar ki taraf, yaani faith, travel ya silence ki taraf mudta hai. ^ Bhrigu Nandi Nadi, chart 16; S. Ravi, Secrets of Nadi Astrology, page 77 =~2
+### Chandra se agle sign mein
+%list moon-next
+!if {Sun@Moon2} :: Clear aim ya public kaam se mood stable hota hai. ^ Modern practice =+2
+!if {Mars@Moon2} :: Insaan feeling par jaldi act karta hai, isliye decision se pehle thoda rukna help karta hai. ^ Modern practice =~2
+!if {Mercury@Moon2} :: Baat karne, padhne ya likhne ke baad insaan behtar feel karta hai. ^ Bhrigu Nandi Nadi, charts 306 aur 456 =+2
+!if {Jupiter@Moon2} :: Achhi salah aur faith mind ko shaant karte hain. ^ Bhrigu Nandi Nadi, charts 7 aur 427 =+2
+!if {Venus@Moon2} :: Comfort, music ya pyaar karne wala insaan mind ko shaant karta hai. ^ Bhrigu Nandi Nadi, chart 101 =+2
+!if {Saturn@Moon2} :: Mind duty ya akelepan se milta hai aur mature hota hai. ^ Bhrigu Nandi Nadi, charts 131 aur 146 =-2
+!if {Rahu@Moon2} :: Achanak jagah ka change ya koi strong wish kuch time mind ko disturb karti hai. ^ Bhrigu Nandi Nadi, charts 70 aur 225; S. Ravi, Secrets of Nadi Astrology, page 77 =-2
+!if {Ketu@Moon2} :: Insaan kuch time ke liye alag rehta hai aur faith mein shaanti paata hai. ^ Bhrigu Nandi Nadi, chart 16; S. Ravi, Secrets of Nadi Astrology, page 77 =~2
+### Chandra ke saamne aur peeche
+%list moon-side
+!if {Sun@Moon7} :: Feelings strong hain, aur insaan question ki dono sides dekhta hai. ^ Bhrigu Nandi Nadi, chart 460; Modern practice =~1
+!if {Venus@Moon7} :: Doosre log warmth aur social contact laate hain. ^ Bhrigu Nandi Nadi, chart 466; Modern practice =+1
+!if {Jupiter@Moon7} :: Kind aur wise log is life mein aate hain. ^ Modern practice =+1
+!if {Saturn@Moon7} :: Doosre log door lagte hain, isliye trust dheere badhta hai. ^ Bhrigu Nandi Nadi, chart 465; Modern practice =-1
+!if {Mars@Moon7} :: Doosron ke words jaldi hurt karte hain, aur thodi walk ke baad answer dena behtar hai. ^ Modern practice =-1
+!if {Mercury@Moon7} :: Insaan ko discussion pasand hai, aur use khule mind se sunne wala chahiye. ^ Modern practice =+1
+!if {Saturn@Moon12} :: Akelepan ka time past mein hai. ^ Pavan Sharma, Prachin Nadi Jyotish, page 6; Modern practice =~1
+!if {Jupiter@Moon12} :: Bachpan mein ek wise bade insaan ne support diya. ^ Pavan Sharma, Prachin Nadi Jyotish, page 6; Modern practice =+1
+!if {Venus@Moon12} :: Bachpan ki kuch sides warm aur pleasant thi. ^ Pavan Sharma, Prachin Nadi Jyotish, page 6; Modern practice =+1
+### Chandra ka sign aur condition
+%list moon-state
+!if {Moon=exalted} :: Mind stable hai, aur maa strong support hain. ^ Bhrigu Nandi Nadi, charts 16 aur 73 =+3
+!if {Moon=own} :: Insaan caring hai, aur use asli ghar chahiye. ^ Bhrigu Nandi Nadi, chart 73 =+3
+!if {Moon=debilitated} :: Feelings gehri hain aur baar baar badalti hain. ~x {Moon<>Mars} ^ Bhrigu Nandi Nadi, chart 111 =-3
+!if {Moon@Gemini,Virgo} :: Mind bahut sochta hai aur information chahta hai. ^ Modern practice =~1
+!if {Moon@Capricorn,Aquarius} :: Insaan feelings der se dikhata hai, aur us par depend kar sakte hain. ^ Modern practice =~1
+!if {Moon@Sagittarius,Pisces} :: Ummeed aur faith mushkil dinon mein insaan ko sambhalte hain. ^ Modern practice =+1
+!if {Moon@Aries,Leo} :: Insaan strongly feel karta hai aur turant act karna chahta hai. ^ Modern practice =~1
+!if {Moon@Libra} :: Insaan ko harmony aur achhi company chahiye. ^ Modern practice =+1
+!if {moon=growing} :: Udaas din ke baad mind jaldi theek ho jaata hai. ^ Common tradition =+1
+### Exchanges aur special combinations
+%list moon-combo
+!combo {Moon<>Mercury} :: Insaan feeling aur memory se seekhta hai, aur writing mind ki help karti hai. ^ Bhrigu Nandi Nadi, charts 215 aur 361 =+4
+!combo {Moon<>Mars} :: Insaan mein kisi art ya haath ki skill ka talent hai. ^ Bhrigu Nandi Nadi, chart 310 =+4
+!combo {Moon<>Jupiter} :: Nayi jagah ya doosri country growth laati hai. ^ Bhrigu Nandi Nadi, chart 424 =+4
+!combo {Moon<>Saturn} :: Regular kaam se insaan chinta se maturity ki taraf jaata hai. ^ Bhrigu Nandi Nadi, chart 131; Modern practice =~4
+!combo {Moon<>Venus} :: Comfort, art aur achhe rishte mind ko support karte hain. ^ Bhrigu Nandi Nadi, chart 101; Modern practice =+4
+!combo {Rahu@Moon1,5,9 & Saturn@Moon1,5,9} :: Mind par bahut bojh hai, isliye rest aur trust wala listener zaroori hai. ~! Agar udaasi ya neend na aana chalta rahe, to doctor se miliye ya 14416 par call kijiye. ^ Bhrigu Nandi Nadi, charts 28, 225 aur 465 =-5
+!combo {Jupiter@Moon1,5,9 & Mercury@Moon1,5,9} :: Insaan words mein wise hai aur achhi salah deta hai. ^ Bhrigu Nandi Nadi, charts 306 aur 427 =+5
+!combo {Ketu@Moon1,5,9 & Jupiter@Moon1,5,9} :: Meditation aur pilgrimage is insaan ko bahut suit karte hain. ^ Bhrigu Nandi Nadi, charts 16 aur 94 =+5
+!combo {Rahu@Moon1,5,9 & Jupiter@Moon1,5,9} :: Mind restless hai, aur achhi salah use wapas laati hai. ^ Bhrigu Nandi Nadi, charts 7 aur 28 =~4
+===
+## Sulochana ke Chandra ki weighing
+%kundli s=250 chart=sulochana || Sulochana ka Chandra Libra mein hai. // Gemini ke Surya aur Shukra, aur Aquarius ka Ketu west mein saath hain.
+%reading chart=sulochana list=moon-group,moon-next,moon-side,moon-state,moon-combo
+!together {Moon=exalted & Rahu@Moon1,5,9} :: Base stable hai, aur sirf kuch wishes mind ko restless karti hain. ^ Bhrigu Nandi Nadi, charts 28 aur 73
+!together {Venus@Moon1,5,9 & Ketu@Moon1,5,9} :: Insaan ko company pasand hai, aur use akele time bhi chahiye. ^ Modern practice
+!together {Jupiter@Moon1,5,9 & Saturn@Moon1,5,9} :: Insaan chinta karta hai, aur ek wise word ummeed wapas laata hai. ^ Bhrigu Nandi Nadi, charts 7 aur 465
+!together Support pressure se bahut bada hai :: Client khule words sun sakta hai. Clear answer dijiye. ^ Modern practice
+!together Pressure support se bahut bada hai :: Dheere boliye, sirf ek task dijiye, aur neend aur ghar ke support ke baare mein poochhiye. ^ Modern practice
+!together Support aur pressure ek doosre ke kareeb hain :: Mood dinon ke saath badalta hai. Client se kahiye ki bure din mein koi decision na lein. ^ Modern practice
+!mistake "Aapka Chandra Rahu ke saath hai, isliye aapko mental illness hai." :: Bimari ka naam kabhi mat lijiye. Kahiye ki mind active hai, aur takleef chalti rahe to client ko doctor ke paas bhejiye.
+!mistake Client pehle se chinta mein hai, aur aap use aur dara dete hain. :: Chart ke support se shuru kijiye.
+!mistake Aap maa ko sirf Chandra se padhte hain aur unhe judge karte hain. :: Kareeb hone ki aur care ki baat kijiye, faults ki kabhi nahi.
+!point Chandra mind, maa, travel aur change dikhata hai.
+!point Guru, Shukra aur Budh Chandra ki help karte hain. Shani aur Rahu use heavy ya restless banate hain.
+!point Chandra ki condition batati hai ki client se kaise baat karni hai.
+## Practice
+?? Chandra aur Rahu ek direction mein hain, aur client ko neend achhi nahi aati. Aap kya karenge? :: Aap kahenge ki mind bahut active hai. Aap raat ko phone wali remedy suggest karenge, aur neend theek na ho to doctor ki salah denge.
+?? Chandra se agle sign mein Budh hai. Is insaan ko kisse help milti hai? :: Baat karne, padhne aur likhne se yeh insaan behtar feel karta hai.
+?? Chandra padhne se pehle birth time check karna kyun zaroori hai? :: Chandra ek sign mein sirf kareeb sava do din rehta hai, isliye birth ke din hi uska sign badal sakta hai.

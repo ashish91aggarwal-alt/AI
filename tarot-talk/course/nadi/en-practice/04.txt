@@ -1,0 +1,13 @@
+@level 2 | The planets | You repeat the meanings of every planet, and you find them in new charts. | say the meaning of a contact; find a condition in a chart; weigh one planet
+@ch 4 | Jupiter | The contacts, the state and the combinations of Jupiter.
+%sheets
+%sheet easy | 7 | 15 | Jupiter: planets in its direction and ahead of it
+%drill condmean list=jup-group,jup-next n=9 seed=1025 high=62
+%sheet easy | 7 | 15 | Jupiter: the other side, sign and state
+%drill condmean list=jup-side,jup-state n=9 seed=1026 high=62
+%sheet medium | 7 | 15 | Jupiter: exchanges and special combinations
+%drill condmean list=jup-combo n=6 seed=1027 high=84
+%sheet medium | 7 | 15 | Search Jupiter in the chart of Yatin
+%drill condfind chart=yatin list=jup-group,jup-next,jup-side,jup-state,jup-combo n=9 seed=1028
+%sheet hard | 7 | 20 | Weigh Jupiter in the chart of Urvashi
+%drill condweigh chart=urvashi list=jup-group,jup-next,jup-side,jup-state,jup-combo rows=7

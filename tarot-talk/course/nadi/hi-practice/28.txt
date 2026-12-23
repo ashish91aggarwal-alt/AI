@@ -1,0 +1,110 @@
+@ch 28 | Poore cases 1 se 6 | Har client ki teen sheets hain: chart, time aur answer.
+%sheets
+%sheet hard | 16, 28, 29 | 20 | Kshitij: question aur chart
+!example **Kshitij, 37, cloth mill mein machines repair karte hain.** "Meri company mujhe doosre town mein post offer karti hai. Kya mujhe jaana chahiye?" Kshitij Surat mein apni wife aur aath saal ki beti ke saath rehte hain. Woh ek chhoti technical team lead karte hain. Mill unhe summer 2028 se Indore mein trainer ki post offer karti hai. Unhe cheezein samjhana pasand hai, lekin shift hone se darr lagta hai.
+%drill caseread chart=kshitij planets=Saturn,Jupiter
+%sheet hard | 16, 28, 29 | 20 | Kshitij: time
+Kshitij ka question hai: "Meri company mujhe doosre town mein post offer karti hai. Kya mujhe jaana chahiye?"
+%drill casetime chart=kshitij planet=Saturn months=2027-08,2028-05
+%sheet hard | 16, 28, 29, 36 | 30 | Kshitij: weighing, answers aur remedies
+Client ke questions:
+- "Kya trainer ki post mujhe fit hoti hai?"
+- "Kya summer 2028 achha time hai?"
+- "Sign karne se pehle mujhe kya check karna chahiye?"
+%drill caseweigh chart=kshitij list=work,work-combo picks=saturn-skill,jupiter-advice rows=6
+@@ #### Answers
+@@ | Question{34} | Confidence{15} | Answer |
+@@ | Kya trainer ki post mujhe fit hoti hai? | High | Haan. Budh aur Chandra aapke Shani se agle sign mein hain, isliye aapka kaam teaching, advice aur nayi jagah ki taraf jaata hai. |
+@@ | Kya summer 2028 achha time hai? | High | Haan. Spring 2028 mein teeno clocks agree karti hain, aur August 2027 mein sirf ek. Isliye agla saal tayyari ke liye use kijiye. |
+@@ | Sign karne se pehle mujhe kya check karna chahiye? | Medium | Salary, beti ka school aur wife ki wish check kijiye. Mill ka promise likh kar maangiye. |
+@@ !example Aakhri mein aap kya kehte hain: "Kshitij, nayi post aapko suit karti hai. 2027 mein apne training papers tayyar kijiye, family ke saath Indore dekhiye, aur jab promise likh kar mil jaaye tab sign kijiye."
+%sheet hard | 21, 28, 29 | 20 | Ankita: question aur chart
+!example **Ankita, 39, nurse hain aur unke do bete hain.** "Hum paise aur unki maa ke baare mein jhagda karte hain. Hume shaanti kaise milegi?" Ankita Dehradun mein shifts mein kaam karti hain. Unke husband apni maa ki care karte hain, jo pichhle saal saath rehne aayin. Ankita kehti hain ki woh har agreement bhool jaate hain. Ghar mein woh safe feel karti hain, lekin thaki hui hain.
+%drill caseread chart=ankita planets=Mars,Venus
+%sheet hard | 21, 28, 29 | 20 | Ankita: time
+Ankita ka question hai: "Hum paise aur unki maa ke baare mein jhagda karte hain. Hume shaanti kaise milegi?"
+%drill casetime chart=ankita planet=Mars months=2027-04,2028-01
+%sheet hard | 21, 28, 29, 36 | 30 | Ankita: weighing, answers aur remedies
+Client ke questions:
+- "Kya is shaadi mein abhi bhi love hai?"
+- "Jhagde baar baar kyun aate hain?"
+- "Yeh kab easy hoga?"
+%drill caseweigh chart=ankita list=home-peace,inlaws,inlaws-combo picks=home-words,venus-talk rows=6
+@@ #### Answers
+@@ | Question{34} | Confidence{15} | Answer |
+@@ | Kya is shaadi mein abhi bhi love hai? | High | Haan. Guru aapke exalted Shukra ki direction mein hai. Respect aur values aapki shaadi ki strong side hain. |
+@@ | Jhagde baar baar kyun aate hain? | Medium | Ketu Mangal ki direction mein hai, aur Rahu Shukra ki direction mein. Ek purani hurt aur teesre insaan ki opinion aapko pareshan karti hai. Agreements likh lijiye, taaki koi bhool na jaaye. |
+@@ | Yeh kab easy hoga? | Medium | December 2027 se do clocks agree karti hain. Abhi ek chhote agreement se shuru kijiye, jo night shift ke baad ki shaamon ke baare mein ho. |
+@@ !example Aakhri mein aap kya kehte hain: "Ankita, aapka base achha hai. Husband ke saath do sentences tay kijiye, unhe paper par likhiye, aur jis shaam dono ghar par hon, us din pandrah shaant minute saath bitaiye."
+%sheet hard | 20, 28, 29 | 20 | Ramya: question aur chart
+!example **Ramya, 28, travel website ke liye kaam karti hain.** "Mere parents husband dhoondh rahe hain. Kya mujhe aisa insaan milega jo mere kaam ki respect kare?" Ramya Vadodara mein rehti hain. Do families ne poochha ki kya woh shaadi ke baad kaam chhod dengi. Unhone mana kar diya. Woh poochti hain ki unke husband kaise honge aur baat kab achhi chalegi.
+%drill caseread chart=ramya planets=Mars,Venus
+%sheet hard | 20, 28, 29 | 20 | Ramya: time
+Ramya ka question hai: "Mere parents husband dhoondh rahe hain. Kya mujhe aisa insaan milega jo mere kaam ki respect kare?"
+%drill casetime chart=ramya planet=Mars months=2027-04,2028-05
+%sheet hard | 20, 28, 29, 36 | 30 | Ramya: weighing, answers aur remedies
+Client ke questions:
+- "Kya mujhe aisa insaan milega jo mere kaam ki respect kare?"
+- "Woh kaise honge?"
+- "Baat kab achhi chalegi?"
+%drill caseweigh chart=ramya list=marriage,husband,marriage-combo picks=venus-prayer,jupiter-advice rows=6
+@@ #### Answers
+@@ | Question{34} | Confidence{15} | Answer |
+@@ | Kya mujhe aisa insaan milega jo mere kaam ki respect kare? | Medium | Aapka chart ise support karta hai. Shukra se agle planets Budh aur Guru hain, isliye koi friend, saath kaam karne wala ya wise insaan contact la sakta hai. |
+@@ | Woh kaise honge? | Medium | Shani Mangal ki direction mein hai. Woh mehnati honge, aur apni feelings der se dikhayenge. Unse shuru mein hi poochhiye ki woh aapke kaam ko kaise dekhte hain. |
+@@ | Baat kab achhi chalegi? | Medium | Spring 2027 ke paas do votes hain. May 2028 mein koi clock vote nahi karti, isliye us time ka pause normal hai, failure nahi. |
+@@ !example Aakhri mein aap kya kehte hain: "Ramya, kaam wali apni condition rakhiye. Pehli baat mein hi yeh kahiye, spring 2027 mein logon se miliye, aur koi proposal ruk jaaye to apna time lijiye."
+%sheet hard | 16, 18, 29 | 20 | Zaheer: question aur chart
+!example **Zaheer, 29, hotel mein cook hain.** "Kya mujhe apna chhota restaurant kholna chahiye?" Zaheer Dehradun mein rehte hain. Unhone saat saal mein teen hotels mein khaana banaya hai. Unke paas kuch savings hain. Unke uncle badi jagah ke liye unhe loan dena chahte hain. Woh poochte hain ki apna business fit hai ya nahi, aur kitna bada hona chahiye.
+%drill caseread chart=zaheer planets=Saturn,Mercury
+%sheet hard | 16, 18, 29 | 20 | Zaheer: time
+Zaheer ka question hai: "Kya mujhe apna chhota restaurant kholna chahiye?"
+%drill casetime chart=zaheer planet=Saturn months=2027-04,2027-12
+%sheet hard | 16, 18, 29, 36 | 30 | Zaheer: weighing, answers aur remedies
+Client ke questions:
+- "Kya apna business mujhe fit hota hai?"
+- "Kya mujhe uncle ka bada loan lena chahiye?"
+- "Mujhe kab shuru karna chahiye?"
+%drill caseweigh chart=zaheer list=work,work-combo picks=rahu-paper,mercury-book rows=6
+@@ #### Answers
+@@ | Question{34} | Confidence{15} | Answer |
+@@ | Kya apna business mujhe fit hota hai? | Medium | Haan. Shani aur Guru ka exchange hai, isliye apni knowledge ke saath independent kaam aapko suit karta hai. Khaana aur public aapke Shani ke paas ke Chandra se aate hain. |
+@@ | Kya mujhe uncle ka bada loan lena chahiye? | High | Nahi. Aapka Budh Rahu ke saath hai, aur Mangal agle sign mein hai. Jaldi ke papers wale bade plans aapka weak point hain. Delivery ke liye chhoti kitchen se shuru kijiye. |
+@@ | Mujhe kab shuru karna chahiye? | Medium | 2027 mein weekends par kitchen test kijiye. December 2027 mein do clocks agree karti hain, aur contract ke liye yeh behtar time hai. |
+@@ !example Aakhri mein aap kya kehte hain: "Zaheer, apne naam se khaana banaiye, lekin chhoti shuruaat kijiye. Weekends par apni dishes test kijiye, har payment likhiye, aur contract lawyer ko padhne dijiye."
+%sheet hard | 21, 28, 29 | 20 | Tabassum: question aur chart
+!example **Tabassum, 37, tailor hain aur ghar se kaam karti hain.** "Mere sasur sab kuch decide karte hain. Meri baat kaise suni jaayegi?" Tabassum Kolkata mein apne husband, bete aur husband ke parents ke saath rehti hain. Woh ghar par silai karti hain aur saara paisa family ko deti hain. Unki machine ke baare mein bhi sasur decide karte hain. Koi violent nahi hai. Woh apni income ka ek part rakhna chahti hain.
+%drill caseread chart=tabassum planets=Mars,Venus,Moon
+%sheet hard | 21, 28, 29 | 20 | Tabassum: time
+Tabassum ka question hai: "Mere sasur sab kuch decide karte hain. Meri baat kaise suni jaayegi?"
+%drill casetime chart=tabassum planet=Mars months=2027-03,2027-09
+%sheet hard | 21, 28, 29, 36 | 30 | Tabassum: weighing, answers aur remedies
+Client ke questions:
+- "Kya main is family mein kuch badal sakti hoon?"
+- "Main sasur se kaise baat karoon?"
+- "Achha time kab hai?"
+%drill caseweigh chart=tabassum list=home-peace,inlaws,inlaws-combo picks=home-words,mars-walk rows=6
+@@ #### Answers
+@@ | Question{34} | Confidence{15} | Answer |
+@@ | Kya main is family mein kuch badal sakti hoon? | Medium | Haan, chhote steps mein. Pressure support se bada hai, isliye bada jhagda aapki help nahi karega. Ek exact wish ka chance behtar hai. |
+@@ | Main sasur se kaise baat karoon? | Medium | Budh aapke Shukra ke saath hai, aur dono words aur haath ke kaam mein strong hain. Numbers dikhaiye: aapki income, dhaage ka kharcha aur woh part jo aap bachana chahti hain. |
+@@ | Achha time kab hai? | High | September 2027 mein teeno clocks agree karti hain. Tab tak pehle husband se baat kijiye, kyunki Shani dikhata hai ki woh apna gussa chup chaap rakhte hain. |
+@@ !example Aakhri mein aap kya kehte hain: "Tabassum, aapke kaam ki value hai. Teen mahine apni income likhiye, husband ke saath tay kijiye ki kaun sa part aap rakhengi, aur September 2027 mein dono saath unke father se baat kijiye."
+%sheet hard | 17, 28, 29 | 20 | Veda: question aur chart
+!example **Veda, 21, commerce padhti hain.** "Mujhe apne final exams se darr lagta hai. Kya main pass ho jaaungi, aur uske baad kya?" Veda Bhopal mein rehti hain. Unke final exams March 2027 mein hain. Unhe achhi neend nahi aati, aur woh raat teen baje tak padhti hain. Unke parents sabse achhe marks ki ummeed karte hain. Baad mein woh design mein kaam karna chahti hain.
+%drill caseread chart=veda planets=Mercury,Jupiter
+%sheet hard | 17, 28, 29 | 20 | Veda: time
+Veda ka question hai: "Mujhe apne final exams se darr lagta hai. Kya main pass ho jaaungi, aur uske baad kya?"
+%drill casetime chart=veda planet=Mercury months=2027-03,2028-06
+%sheet hard | 17, 28, 29, 36 | 30 | Veda: weighing, answers aur remedies
+Client ke questions:
+- "Kya main pass ho jaaungi?"
+- "Main concentrate kyun nahi kar paati?"
+- "Kya main baad mein design mein jaa sakti hoon?"
+%drill caseweigh chart=veda list=study,study-combo picks=moon-phone,mercury-teach rows=6
+@@ #### Answers
+@@ | Question{34} | Confidence{15} | Answer |
+@@ | Kya main pass ho jaaungi? | Medium | Exams ko clear support hai, aur baad mein apni knowledge se income ko bhi. Marks ka promise koi nahi kar sakta. Sabse zyada aapka plan aur aapki neend decide karte hain. |
+@@ | Main concentrate kyun nahi kar paati? | High | Rahu aapke Chandra ki direction mein hai. Raat ko mind bahut si pictures banata hai. Subah padhiye, aur raat das baje padhai band kijiye. |
+@@ | Kya main baad mein design mein jaa sakti hoon? | Medium | Haan. Shukra Budh se agle sign mein hai. Apni commerce degree design ke business side ke liye use kijiye. June 2028 se time ko achha support hai. |
+@@ !example Aakhri mein aap kya kehte hain: "Veda, aapka darr jitna batata hai, aap usse zyada jaanti hain. Das baje so jaaiye, subah padhiye, aur har hafte ek topic friend ko samjhaiye. Darr bahut badh jaaye, to 14416 par call karke kisi se baat kijiye."

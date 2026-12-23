@@ -1,0 +1,12 @@
+@ch 18 | Parents, brothers and sisters | Conditions, combinations, and two new charts.
+%sheets
+%sheet easy | 22 | 15 | Parents, brothers and sisters: the conditions
+%drill condmean list=parents,siblings n=9 seed=1083 high=62
+%sheet easy | 22 | 15 | Parents, brothers and sisters: the conditions once more
+%drill condmean list=parents,siblings n=9 seed=1084 high=62
+%sheet medium | 22 | 12 | Parents, brothers and sisters: the special combinations
+%drill condmean list=family-combo n=5 seed=1085 high=92
+%sheet medium | 22 | 15 | Parents, brothers and sisters: search in the chart of Yatin
+%drill condfind chart=yatin list=parents,siblings,family-combo n=9 seed=1086
+%sheet hard | 22 | 20 | Parents, brothers and sisters: weigh the chart of Dinkar
+%drill condweigh chart=dinkar list=parents,siblings,family-combo rows=7

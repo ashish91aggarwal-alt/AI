@@ -1,0 +1,24 @@
+@ch 24 | Birth planets ke upar gochar | Aane wale mahinon mein Guru, Shani aur Rahu ko follow kijiye.
+%sheets
+%sheet easy | 28 | 12 | Is date ko planet kahan hai? Pehla round
+%drill sky n=10 seed=1111
+%sheet easy | 28 | 12 | Is date ko planet kahan hai? Doosra round
+%drill sky n=10 seed=1112
+%sheet medium | 28 | 15 | Yatin ke kaun se birth planets touch hote hain?
+%drill gochar chart=yatin
+%sheet medium | 28 | 15 | Naresh ke kaun se birth planets touch hote hain?
+%drill gochar chart=naresh
+%sheet medium | 28 | 15 | Sharmila ke kaun se birth planets touch hote hain?
+%drill gochar chart=sharmila
+%sheet medium | 28 | 15 | Urvashi ke kaun se birth planets touch hote hain?
+%drill gochar chart=urvashi
+%sheet medium | 28 | 15 | Dinkar ke kaun se birth planets touch hote hain?
+%drill gochar chart=dinkar
+%sheet medium | 28 | 15 | Sangeeta ke kaun se birth planets touch hote hain?
+%drill gochar chart=sangeeta
+%sheet easy | 28 | 15 | Gochar mein Guru ka matlab
+%drill condmean list=go-jup n=9 seed=1113 high=62
+%sheet easy | 28 | 15 | Gochar mein Shani aur Rahu ka matlab
+%drill condmean list=go-sat,go-rahu n=9 seed=1114 high=62
+%sheet medium | 28 | 15 | Fast planets aur special combinations
+%drill condmean list=go-fast,go-combo n=9 seed=1115 high=62

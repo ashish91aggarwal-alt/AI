@@ -1,0 +1,88 @@
+@ch 11 | Mars, courage, land and brothers | Mars shows energy, property, machines, brothers and the husband.
+@can read courage and anger; read land and brothers; read the husband in the chart of a woman
+>> Mars is the fire in the kitchen. It cooks the food, and it burns the hand of a careless person. The planets around it show how a person uses this energy.
+## What you read from Mars
+| Place{26} | What it tells you |
+| The sign of Mars | It shows how the person acts. |
+| The same direction | It shows where the energy goes. |
+| The next sign | It shows what the energy leads to. |
+| Mars for a woman | It shows the husband. You use this in {p20}. |
+^ BI+B24+R52
+%kundli s=250 chart=balbir || Balbir has Mars in Capricorn, where it is exalted. Jupiter is with it. // Saturn in Taurus shares the south. // Mercury stands in the next sign, Aquarius.
+%path Mars chart=balbir
+!example Mars, Jupiter and Saturn work together in the south, which is the direction of earth. Land is a large subject in the life of Balbir. You meet him in {p26}.
+===
+## Conditions and their meaning
+### In the same direction as Mars
+%list mars-group
+!if {Su g Ma} :: The person is brave and can lead. ^ B451,478 =+2
+!if {Mo g Ma} :: The person acts from feeling and protects the family. ^ B310+MP =~2
+!if {Me g Ma} :: The person has skill with numbers, tools or accounts. ^ B341,343,421,427 =+2
+!if {Ju g Ma} :: Energy is used in a good and fair way. ^ B13,162,360,493 =+2
+!if {Ve g Ma} :: The person can gain a house and likes beautiful things. ^ B252,406 =+2
+!if {Sa g Ma} :: Energy meets a brake, so quarrels or technical work come into life. ^ B118,286,478 =~2
+!if {Ra g Ma} :: The person is brave and stubborn, and takes risks. ^ B8,184,399 =~2
+!if {Ke g Ma} :: The person has a strong will and a religious or technical side. ^ B35,487 =~2
+### In the next sign from Mars
+%list mars-next
+!if {Su n Ma} :: Courage leads to a public task or to a post with authority. ^ B451 =+2
+!if {Mo n Ma} :: Energy moves to another place, and plans change with the mood. ^ MP =~2
+!if {Me n Ma} :: Energy moves into study, trade or property papers. ^ B252,343 =+2
+!if {Ju n Ma} :: Good advice guides the energy. ^ B13,493 =+2
+!if {Ve n Ma} :: A house, a vehicle or a happy partnership follows effort. ^ B204,406 =+2
+!if {Sa n Ma} :: Energy meets a wall, and patience brings the result later. ^ B118,286 =-2
+!if {Ra n Ma} :: A delay or a risky decision comes, and a second opinion protects the person. ^ B249,326,371,399 =-2
+!if {Ke n Ma} :: An old dispute ends when the person lets go. ^ B35+MP =~2
+### Opposite Mars and behind it
+%list mars-side
+!if {Sa o Ma} :: Rules and other people slow the person down. ^ B286+MP =-1
+!if {Ve o Ma} :: Attraction and debate come together in relationships. ^ B238+MP =~1
+!if {Ju o Ma} :: A teacher, a lawyer or an elder brings a fair solution. ^ MP =+1
+!if {Me o Ma} :: Sharp words come from both sides, so important things should be written. ^ MP =-1
+!if {Su o Ma} :: The person meets strong leaders and does not give in easily. ^ MP =~1
+!if {Mo o Ma} :: Family feelings cool the anger or make it bigger. ^ MP =~1
+!if {Ve b Ma} :: The person starts with some comfort or with the help of a woman. ^ P6+MP =+1
+!if {Sa b Ma} :: The hard part of an effort is already past. ^ P6+MP =+1
+!if {Ju b Ma} :: The person starts with good values from home. ^ P6+MP =+1
+### The sign and the state of Mars
+%list mars-state
+!if {Ma=exalted} :: The person does not give up and finishes hard tasks. ^ B212,492 =+3
+!if {Ma=own} :: The person is independent and defends the own place. ^ R50+B44 =+3
+!if {Ma=debilitated} :: Energy turns inward, and anger comes out late. ~x {Ma<>Mo} ^ R50 =-3
+!if {Ma=retrograde} :: The person returns to an old dispute or repeats an effort. ^ R51 =~2
+!if {Ma=combust} :: A strong father or leader takes the decisions for some time. ^ R51 =-2
+!if {Ma@Taurus,Virgo} :: The person works well with land, tools and detail. ^ P33+MP =+1
+!if {Ma@Leo,Sagittarius} :: The person fights for a principle. ^ MP =+1
+!if {Ma@Gemini,Libra,Aquarius} :: The person fights with words and arguments. ^ MP =~1
+!if {Ma@Pisces} :: The person fights for others and forgets the own needs. ^ MP =~1
+### Exchanges and special combinations
+%list mars-combo
+!combo {Ma<>Ve} :: The person is attractive to others and gains through marriage or property. ^ B204,238 =+4
+!combo {Ma<>Mo} :: Feeling and action work together in an art or a craft. ^ B310 =+4
+!combo {Ma<>Me} :: Technical study, mathematics or accounts become a strength. ^ B194,202,352 =+4
+!combo {Ma<>Sa} :: Obstacles turn into technical skill or land. ^ B92,215 =+4
+!combo {Ma<>Su} :: The person has courage and authority. ^ B451 =+4
+!combo {Sa g Ma & Ra g Ma} :: Quarrels and risks grow together, so rules, a helmet and a lawyer are important. ^ B118,399 =-4
+!combo {Me g Ma & Sa g Ma} :: The person can become a good engineer or technician. ^ B118,341,404 =+4
+!combo {Ju g Ma & Sa g Ma} :: The person builds something solid, for example a house, with patience. ^ B13,462 =+5
+!combo {Ve g Ma & Me g Ma} :: A house of the own and pleasant surroundings are well supported. ^ B252,406 =+5
+===
+## Weighing the Mars of Balbir
+%reading chart=balbir list=mars-group,mars-next,mars-side,mars-state,mars-combo
+!example Read the answer line. Then say it in simple words: "You have the strength and the patience to keep land. Take a fair adviser for the talks with your brothers."
+!together {Ma=exalted & Ra g Ma} :: The person has great courage and must still check every risk. ^ B8,212
+!together {Ma=debilitated & Ju g Ma} :: The person is quiet at first and stands up for the right thing with good support. ^ R50+B493
+!together {Ve n Ma & Sa g Ma} :: The house comes, and it comes late. ^ B406+B286
+!together The support is much bigger than the pressure :: The person can act now. Name the next practical step. ^ MP
+!together The pressure is much bigger than the support :: The person should slow down, walk first and answer later. ^ MP
+!together Support and pressure are close to each other :: The energy is large in both directions. Sport, craft or building gives it a good use. ^ MP
+!mistake "Your Mars is with Rahu, so you will have an accident." :: Never predict an accident. Say that the person takes risks, and speak about safety.
+!mistake You forget the husband when a woman asks. :: Mars also stands for the husband.
+!mistake You see Mars with Saturn and speak only about quarrels. :: Technical work and building are also meanings of this pair.
+!point Mars shows courage, land, machines, brothers and the husband.
+!point Saturn and Rahu near Mars ask for patience and safety.
+!point Venus or Mercury near Mars supports a house.
+## Practice
+?? Which special combination shows a good engineer? :: Mercury and Saturn share the direction of Mars.
+?? What does Rahu in the next sign from Mars mean, and what do you advise? :: It shows a delay or a risky decision. You advise a second opinion before the person signs or pays.
+?? A client has Mars in Cancer and says that he never gets angry. What do you see? :: Mars is debilitated in Cancer, so anger turns inward and comes out late. You suggest that he speaks earlier and calmly.

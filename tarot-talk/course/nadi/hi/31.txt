@@ -1,0 +1,96 @@
+@ch 31 | Time ke baare mein do consultations | Nusrat poochti hain ki unki shaadi kab hogi, aur Pravin poochte hain ki job kab badlein.
+@can ek question ke liye teen clocks use kar payenge; mahine aur confidence bata payenge; bata payenge ki time kab quiet hai
+>> Dono clients ko date chahiye. Aap unhe ek period, uska reason aur ek step dete hain. Aap yeh bhi batate hain ki aap kitne sure hain.
+| Votes{16} | Confidence | Aap ise kaise kahenge |
+| Teen clocks agree karti hain. | High | "Yeh time ise clear support karta hai." |
+| Do clocks agree karti hain. | Medium | "Yeh time ise support karta hai, aur ek point khula hai." |
+| Ek clock agree karti hai. | Low | "Chhota support hai. Tayyari kijiye, aur zabardasti mat kijiye." |
+| Koi clock agree nahi karti. | Koi nahi | "Is question ke liye time quiet hai." |
+^ Modern practice
+!mistake Client ko date chahiye, isliye aap date de dete hain. :: Mahinon ka period aur uska confidence dijiye.
+!mistake Time achha dikhta hai, aur aap birth chart bhool jaate hain. :: Time sirf wahi jagata hai jise birth chart support karta hai.
+!point Dasha season dikhati hai, gochar mahine dikhata hai aur yearly round saal dikhata hai.
+!point Ek quiet clock darne ka reason nahi hai.
+@client nusrat | Nusrat, 27, hospital office mein kaam karti hain | Meri shaadi kab hogi, aur kya mere parents meri choice accept karenge?
+%step ask
+Nusrat Indore mein rehti hain. Woh saath kaam karne wale ek insaan ko ek saal se jaanti hain. Unke parents doosra match chahte hain. Woh poochti hain ki shaadi ko support kab hai aur parents se kaise baat karein.
+!tip Woh woman hain, isliye husband ke liye Mangal aur Nusrat ke liye Shukra padhiye. Parents Surya aur Chandra hain.
+%step make
+%make chart=nusrat
+### Nadi chart
+%four chart=nusrat
+%data nadi_nusrat
+%step read
+| Kahan dekhte hain{30} | Kya dikhta hai | Iska matlab |
+| Shukra, woman khud | Shukra Leo mein hai, aur Mangal, Guru aur Shani east mein saath hain. | Shaadi ko strong support hai, aur duty iska part hai. |
+| Mangal, husband | Mangal Sagittarius mein hai, aur Aries ke Guru ke saath uska exchange hai. | Husband ki values achhi hain, aur koi bada insaan match ko support kar sakta hai. |
+| Mangal se agla sign | Ketu Capricorn mein hai. | Shaadi se pehle ek pause ya faith ki koi baat settle karni padti hai. |
+| Surya aur Shukra | Surya Libra mein hai, aur Shukra Leo mein hai. Dono ka exchange hai. | Unki wish aur father ki wish ek doosre ko seedha chhooti hain. |
+%step dasha
+%dashas chart=nusrat
+### Wahi dashas Nadi tareeke se
+%data sub_nusrat
+Shukra ki antardasha 15 May 2028 ko shuru hoti hai. Yeh question ka planet hai. Isliye dasha ka vote 2027 mein weak hai aur May 2028 se strong hai.
+%step gochar
+%gochar chart=nusrat
+### Unke birth planets ke upar
+%data near_nusrat
+### Yearly round
+%data round_nusrat
+Guru Shukra aur Mangal ko June se November 2027 tak chhoota hai, aur phir February se July 2028 tak. 2028 mein Shani dono ki direction mein hai. Yearly round 27 October 2027 ko Shukra par aata hai.
+%step weigh
+%reading chart=nusrat list=marriage,husband,marriage-combo
+| Clock{22} | October 2027 se April 2028 tak | May 2028 se July 2028 tak |
+| Dasha | Yeh nahi bolti hai, kyunki Ketu chal raha hai. | Yeh haan bolti hai, kyunki Shukra chal raha hai. |
+| Gochar | Yeh kuch mahinon ke liye haan bolta hai. | Yeh haan bolta hai. |
+| Yearly round | Yeh haan bolta hai. | Yeh haan bolta hai. |
+%step answer
+!ask High | Kya mere chart mein shaadi hai? :: Haan. Mangal, Guru aur Shani teeno aapke Shukra ki direction mein hain. Yeh clear support hai, aur yeh bhi dikhata hai ki aap dono duty ko seriously lete hain.
+!ask High | Support kab hai? :: Sabse strong mahine May se July 2028 tak hain, kyunki teeno clocks agree karti hain. June se November 2027 tak helpful Guru ko aap families ki baat ke liye use kar sakti hain.
+!ask Medium | Kya mere parents meri choice accept karenge? :: Chart aapki wish aur aapke father ke beech seedha link dikhata hai. Unka answer kya hoga, yeh chart nahi bata sakta. Pehle unse baat kijiye, aur doosri baat mein ek respected bade insaan ko saath bulaiye.
+%step remedy
+%pick sun-father :: Surya aur Shukra ka exchange hai, isliye father ke saath warm contact unki wish ki help karta hai. || venus-prayer :: Shukra unke question ka planet hai, aur unhe Friday ko prayer karna pasand hai.
+%step close
+!example "Nusrat, aapke chart mein shaadi ko achha support hai. 2027 ka doosra half families ki baat ke liye use kijiye. May se July 2028 tak ka time sabse strong hai. Decision aapka hai, aur koi aapko force nahi kar sakta."
+@client pravin | Pravin, 43, warehouse manage karte hain | Mere paas doosri company ka offer hai. Kya mujhe abhi job badalni chahiye?
+%step ask
+Pravin Kolkata mein chaudah saal se ek hi company mein kaam kar rahe hain. Naye offer mein bees percent zyada salary hai, aur woh town ke doosre part mein hai. Unhe mistake ka darr hai, kyunki woh apni beti ke college ka kharcha uthate hain.
+!tip Yeh kaam aur time ka question hai. Shani padhiye, phir teen clocks. Contract aur notice period ke baare mein bhi poochhiye.
+%step make
+%make chart=pravin
+### Nadi chart
+%four chart=pravin
+%data nadi_pravin
+%step read
+%path Saturn chart=pravin
+| Kahan dekhte hain{30} | Kya dikhta hai | Iska matlab |
+| Shani, kaam | Shani Libra mein exalted hai. | Woh reliable hain aur badi responsibility utha sakte hain. |
+| Same direction | Surya, Mangal, Budh aur Rahu Gemini mein hain. | Goods, vehicles, papers aur bade systems unke kaam mein hain, aur seniors ke saath tension hai. |
+| Agla sign | Guru Scorpio mein hai. | Agla step respected jagah tak le jaata hai. |
+| Chandra | Chandra Pisces mein Guru ki direction mein hai. | Achhi salah milne par woh shaant hote hain. |
+%step dasha
+%dashas chart=pravin
+### Wahi dashas Nadi tareeke se
+%data sub_pravin
+Shani ki antardasha 1 March 2027 tak hai. Shani question ka planet hai, isliye in hafton ke liye dasha ka vote haan hai. Is date ke baad Budh chalta hai, aur Budh unke Shani ki direction mein hai.
+%step gochar
+%gochar chart=pravin
+### Unke birth planets ke upar
+%data near_pravin
+### Yearly round
+%data round_pravin
+December 2028 se pehle Guru unke Shani ko nahi chhoota. June se October 2027 tak Aries ka Shani unke Shani ke saamne hai. Isliye gochar jump ke liye nahi bolta hai, aur order maangta hai. Yearly round Gemini mein hai aur 3 July 2027 tak unke Shani ki direction mein hai, isliye woh haan bolta hai.
+%step weigh
+%reading chart=pravin list=work,work-combo
+| Clock{22} | December 2026 se May 2027 tak | June se October 2027 tak |
+| Dasha | Yeh haan bolti hai. | Yeh haan bolti hai, kyunki Budh Shani par act karta hai. |
+| Gochar | Yeh nahi bolta hai. | Yeh nahi bolta hai, aur Shani proof maangta hai. |
+| Yearly round | Yeh haan bolta hai. | Yeh 3 July 2027 ke baad nahi bolta hai. |
+%step answer
+!ask Medium | Kya mujhe offer accept karna chahiye? :: Teen mein se do clocks June 2027 se pehle change ko support karti hain. Isliye tabhi accept kijiye jab contract safe ho. Salary, notice period aur kaam ko likh kar maangiye.
+!ask High | Kya main naye kaam ke liye kaafi achha hoon? :: Haan. Aapka Shani exalted hai, aur Budh aur Mangal use support karte hain. Aap goods, log aur papers jaante hain.
+!ask Medium | Agar main wait karoon to? :: Wait karna mistake nahi hai. June se October 2027 tak nayi jagah bahut proof maangti hai. December 2028 se bade step ke liye phir achha time hai.
+%step remedy
+%pick rahu-paper :: Rahu unke Shani ki direction mein hai, isliye sign karne se pehle contract check hona chahiye. || saturn-worker :: Shani unka sabse strong planet hai, aur workers ki respect dono companies mein unka achha naam rakhti hai.
+%step close
+!example "Pravin, aap zyada responsibility ke liye ready hain. Agar contract clear hai, to June se pehle change kijiye. Agar ek point khula rahe, to apni jagah par rahiye, ek naya system seekhiye aur 2028 ke end mein phir dekhiye."

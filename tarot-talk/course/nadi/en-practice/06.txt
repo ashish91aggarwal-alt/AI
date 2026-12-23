@@ -1,0 +1,12 @@
+@ch 6 | The Sun | The contacts, the state and the combinations of the Sun.
+%sheets
+%sheet easy | 9 | 15 | The Sun: planets in its direction and ahead of it
+%drill condmean list=sun-group,sun-next n=9 seed=1033 high=62
+%sheet easy | 9 | 15 | The Sun: the other side, sign and state
+%drill condmean list=sun-side,sun-state n=9 seed=1034 high=62
+%sheet medium | 9 | 15 | The Sun: exchanges and special combinations
+%drill condmean list=sun-combo n=6 seed=1035 high=84
+%sheet medium | 9 | 15 | Search the Sun in the chart of Sangeeta
+%drill condfind chart=sangeeta list=sun-group,sun-next,sun-side,sun-state,sun-combo n=9 seed=1036
+%sheet hard | 9 | 20 | Weigh the Sun in the chart of Kusum
+%drill condweigh chart=kusum list=sun-group,sun-next,sun-side,sun-state,sun-combo rows=7

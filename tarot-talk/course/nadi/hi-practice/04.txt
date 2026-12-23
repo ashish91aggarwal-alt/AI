@@ -1,0 +1,13 @@
+@level 2 | Planets | Aap har planet ke matlab repeat karenge, aur unhe naye charts mein dhoondhenge. | contact ka matlab batana; chart mein condition dhoondhna; ek planet ki weighing karna
+@ch 4 | Guru | Guru ke contacts, haalat aur combinations.
+%sheets
+%sheet easy | 7 | 15 | Guru: uski direction ke aur aage ke planets
+%drill condmean list=jup-group,jup-next n=9 seed=1025 high=62
+%sheet easy | 7 | 15 | Guru: saamne ki side, sign aur haalat
+%drill condmean list=jup-side,jup-state n=9 seed=1026 high=62
+%sheet medium | 7 | 15 | Guru: exchanges aur special combinations
+%drill condmean list=jup-combo n=6 seed=1027 high=84
+%sheet medium | 7 | 15 | Yatin ke chart mein Guru dhoondhiye
+%drill condfind chart=yatin list=jup-group,jup-next,jup-side,jup-state,jup-combo n=9 seed=1028
+%sheet hard | 7 | 20 | Urvashi ke chart mein Guru ki weighing kijiye
+%drill condweigh chart=urvashi list=jup-group,jup-next,jup-side,jup-state,jup-combo rows=7

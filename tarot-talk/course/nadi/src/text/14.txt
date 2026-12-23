@@ -1,0 +1,78 @@
+@ch 14 | Rahu and Ketu, the wish and the release | Rahu makes a subject larger and unusual, and Ketu takes it to a finer level or to an end.
+@can explain Rahu and Ketu without fear; see where they act; use both together
+>> Many clients are afraid of Rahu and Ketu, because someone has frightened them. You can change this. They are two points in the sky, and in a Nadi reading each of them has clear and useful meanings.
+## Two directions of movement
+All other planets go forward. Rahu and Ketu always go backward. So Rahu in Gemini moves to Taurus next. They stand opposite each other all the time.
+!rule R52 :: Rahu and Ketu act on planets in the same sign, on signs 5 and 9 from them, and on the planets in the sign behind them.
+%cards 2 || {b}Rahu :: It shows foreign people and things, large plans, technology, sudden growth and confusion. It asks for clear facts. || {y}Ketu :: It shows faith, law, medicine, threads, languages, small details and separation. It asks for letting go.
+^ BI+R51-52,77-79
+%kundli s=250 chart=nusrat || Nusrat has Rahu in Cancer and Ketu in Capricorn. // Mercury in Scorpio shares the north with Rahu. The Moon in Taurus shares the south with Ketu.
+%path Rahu chart=nusrat
+!example Her Rahu acts on Mercury, so foreign languages, media or technology attract her. Her Ketu acts on the Moon, so she sometimes needs to be alone.
+===
+## Conditions and their meaning
+### Rahu in the same direction as a planet
+%list rahu-group
+!if {Ra g Su} :: The father or the career has a link with another place, and authority needs clear facts. ^ B32,44,73,353 =~2
+!if {Ra g Mo} :: The mind is full of pictures and wishes, and it needs sleep and quiet. ^ B28,70,98,225 =-2
+!if {Ra g Ma} :: The person is brave, and safety rules protect this courage. ^ B8,184,399 =~2
+!if {Ra g Me} :: Technology, media or foreign languages attract the person. ^ B78,111,395 =~2
+!if {Ra g Ju} :: The person thinks in an unusual way and often lives away from the family. ^ B21,409+R88 =~2
+!if {Ra g Ve} :: Wishes in love and money are large, and clear agreements help. ^ B400,487 =~2
+!if {Ra g Sa} :: Work can grow from a small start to a large size. ^ B124,129,143,266,379 =~2
+### Rahu in the next sign from a planet
+%list rahu-next
+!if {Ra n Su} :: The career or the father takes a sudden turn. ^ B44,353 =~2
+!if {Ra n Mo} :: A strong wish or a move disturbs the peace of mind for some time. ^ B70,225+R77 =-2
+!if {Ra n Ma} :: Courage meets a risk, so a second opinion is needed. ^ B249,326,371 =-2
+!if {Ra n Me} :: A plan for study or trade has to be changed. ^ B78,395 =-2
+!if {Ra n Ju} :: The first plan of life is interrupted, and a new road opens. ^ B60 =-2
+!if {Ra n Ve} :: A sudden attraction or an expense enters life. ^ B400 =-2
+!if {Ra n Sa} :: The job changes suddenly, and a large company can follow. ^ B288,379,473 =~2
+### Ketu in the same direction as a planet
+%list ketu-group
+!if {Ke g Su} :: The father or the person is religious, learned or withdrawn. ^ B67,76,90,194,335 =~2
+!if {Ke g Mo} :: The person needs quiet time and gains from meditation. ^ B16+R77 =~2
+!if {Ke g Ma} :: The will is strong, and fine technical work suits. ^ B35,487 =~2
+!if {Ke g Me} :: Languages, law, coding or old texts suit the mind. ^ B47,79,81,333 =+2
+!if {Ke g Ju} :: Faith and learning are a real support. ^ B94,113,376,413 =+2
+!if {Ke g Ve} :: Love meets a time of distance, and a shared faith helps. ^ B388,436 =-2
+!if {Ke g Sa} :: Work in law, medicine, faith or fine detail is suitable. ^ B48,49,50,72,146 =+2
+### Ketu in the next sign from a planet
+%list ketu-next
+!if {Ke n Su} :: Interest in titles becomes smaller, and study or service becomes important. ^ B76,194 =~2
+!if {Ke n Mo} :: The person looks for silence after a busy time. ^ R77+MP =~2
+!if {Ke n Ma} :: An old dispute comes to its end. ^ B35+MP =+2
+!if {Ke n Me} :: Study turns to a special subject, or it pauses. ^ B20,47,401 =~2
+!if {Ke n Ju} :: A teacher, a law matter or faith gives a new direction. ^ B40,130,429 =+2
+!if {Ke n Ve} :: Love or spending slows down for a while. ^ B388+R67 =-2
+!if {Ke n Sa} :: A job ends or slows down, and a more suitable one follows. ^ B164,202,221,225 =~2
+### Special combinations
+%list node-combo
+!combo {Ra g Ju & Ra g Me} :: The person is made for logic, research or technology. ^ B21,409 =+4
+!combo {Ra g Sa & Ra g Mo} :: Work abroad or far from home is likely, and the mind needs care. ^ B152+R77 =~4
+!combo {Ke g Ju & Ke g Sa} :: Work can become a service, for example in law, healing or teaching. ^ B49,50,77,457 =+5
+!combo {Ke g Me & Ke g Ju} :: The person can master a language, law or an old subject. ^ B47,81,132 =+5
+!combo {Ra g Ve & Ra g Ma} :: Strong attraction needs time before a decision. ^ B400,409 =-4
+!combo {Ke g Mo & Ke g Ju} :: Prayer and pilgrimage give this person real strength. ^ B16,94 =+5
+!combo {Ra g Mo & Ra g Me} :: Writing, film or media can use the strong imagination. ^ B28,78+MP =+4
+===
+## Weighing the Rahu and Ketu of Devansh
+%kundli s=240 chart=devansh || Rahu stands in Aquarius and Ketu in Leo. // Count which planets each of them touches.
+%reading chart=devansh list=rahu-group,rahu-next,ketu-group,ketu-next,node-combo
+!together {Ra g Me & Ke g Mo} :: The mind collects many ideas and also needs silence. Plan both in the day. ^ MP
+!together {Ra g Sa & Ke g Ve} :: Work grows, and love needs more time than work allows. ^ B143,388
+!together Rahu and Ketu act on two planets of one question :: One side of the subject grows, and the other side is simplified. ^ MP
+!together The support is much bigger than the pressure :: The unusual side of the person is a talent. ^ MP
+!together The pressure is much bigger than the support :: Give clear facts, slow decisions and one quiet hour a day. ^ MP
+!together Support and pressure are close to each other :: The subject has two faces. It attracts the person, and it also disturbs. ^ MP
+!mistake "Rahu is on your Moon, someone has done black magic." :: Never say this. Speak about a restless mind, sleep and a doctor when it is needed.
+!mistake You move Rahu and Ketu forward. :: They always move backward.
+!mistake You let Rahu act on the planet opposite to it. :: Only Ketu stands there, and the planet with Ketu is read with Ketu.
+!point Rahu makes larger, and Ketu makes finer or brings an end.
+!point Both act in their own direction and on the sign behind them.
+!point Clear facts help with Rahu, and letting go helps with Ketu.
+## Practice
+?? Rahu is in Libra. To which sign does it move next? :: It moves to Virgo, because Rahu goes backward.
+?? Ketu shares the direction of Mercury. Which subjects do you name? :: You name languages, law, coding or old texts.
+?? A client fears Rahu. What is a good first sentence? :: You can say: "Rahu shows large wishes and unusual ways. We look at the subject that it touches, and then we make a clear plan."
