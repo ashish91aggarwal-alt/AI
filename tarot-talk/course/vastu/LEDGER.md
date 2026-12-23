@@ -19,3 +19,5 @@
 | Many condition lines only said "it is avoided". | Each line now says what it means for the home. | A condition needs a meaning, not only a verdict. |
 | A practice sheet asked for D4 conditions that a chart cannot test, so its answer table was empty. | The sheet uses house 4 conditions. | Open the answer page of every new sheet. |
 | The parts of a special combination were counted again when a plan was weighed. | The parts are left out of the sum. | A combination replaces its parts. |
+| Some combined results used a sky that cannot happen, or counted one line twice. | The lines were changed and every sum was checked again. | Test a combined result like a real chart. |
+| The quick notes left out combinations, combined results, mistakes and points of many chapters. | Every topic is printed from the main book with `%guide`. | Never write the notes by hand beside the course. |
