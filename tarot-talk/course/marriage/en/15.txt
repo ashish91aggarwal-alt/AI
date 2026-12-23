@@ -108,9 +108,9 @@ A pratyantar dasha is a part of an antardasha. Your app prints it. The rule for 
 !if {dasha=L7 & L7+L11} :: Friends and gains arrive through the partner. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 25 =+4
 !if {dasha=L7 & L7+L12} :: The couple may live in another country. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 25 =~3
 %list dasha-when | When in the period
-!if The planet is a benefic and sits in a good house :: The result comes early in the period. ^ Jataka Parijata 14.30 =+1
-!if The planet is good, but its house is hard :: The result comes in the middle of the period. ^ Jataka Parijata 14.30 =~1
-!if The planet is a malefic and sits in a hard house :: The result comes near the end. ^ Jataka Parijata 14.30 =-1
+!if The dasha lord is a benefic and sits in a good house :: The result comes early in the period. ^ Jataka Parijata 14.30 =+1
+!if The dasha lord is good, but its house is hard :: The result comes in the middle of the period. ^ Jataka Parijata 14.30 =~1
+!if The dasha lord is a malefic and sits in a hard house :: The result comes near the end. ^ Jataka Parijata 14.30 =-1
 !if The antardasha lord is in house 1, 4, 5, 7, 9, 10 or 11 from the mahadasha lord :: The two planets help each other. ^ Uttara Kalamrita 6.23 =+2
 !if The antardasha lord is in house 6, 8 or 12 from the mahadasha lord :: The result comes with effort or delay. ^ Uttara Kalamrita 6.23 =-2
 %list dasha-combos | Special combinations
@@ -118,7 +118,7 @@ A pratyantar dasha is a part of an antardasha. Your app prints it. The rule for 
 !combo The mahadasha lord and the antardasha lord are both planets of marriage :: The period is strong. Choose the months with transit. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 26 =+5
 !combo The mahadasha lord has no link, but the antardasha lord owns house 7 :: The period is possible. Look for strong support in transit. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 26 =+3
 !combo The mahadasha lord is a planet of marriage, but the antardasha lord owns house 6 :: Talks begin and stop, so the next antardasha is better. ^ Modern practice =~4
-!combo Both lords are linked with houses 1, 6 and 10 only :: Work and self come first in these years. ^ K.P. Reader 6 (K.S. Krishnamurti), house 7 =-4
+!combo Both dasha lords are linked with houses 1, 6 and 10 only :: Work and self come first in these years. ^ K.P. Reader 6 (K.S. Krishnamurti), house 7 =-4
 !combo The dasha is good, but the promise is faint :: Good meetings come, and the result needs effort. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 26 =~3
 ## How to weigh this topic
 - The mahadasha lord gives permission, and the antardasha lord decides the months.
