@@ -174,10 +174,12 @@ Ashish asked for this on 23 December 2026: "There shall be set of remedies possi
 
 A remedy is free or cheap, safe, small and easy to measure (`RULES.md`, part 3). A gemstone or a price stops the build. Old remedy tables of a chapter are rewritten as `!rem` lines, so that no remedy stands outside the set.
 
+A `!remedy` box or a sentence that repeats a remedy names its number: `{r:moon-phone}` prints 23.1. The report of the build shows every `!remedy` box without such a number, because it may stand outside the set.
+
 In the quick guide, `%guide ch=23` ends with a short table of the remedies of that chapter. One page of the guide holds the complete set, with the sentence that the student never goes beyond it: `@sec The remedies of this course` and `%remedyset`.
 
 ## A complete consultation
-Ashish asked for this on 23 December 2026: several clients from real life in every course (a young person who chooses an occupation, a lady with a problem with her in-laws), each with chart making, chart reading, gochar, main and internal dasha, answers to the questions, weighing and remedies. It starts on a new page and always has these nine parts in this order. The builder prints their headings.
+Ashish asked for this on 23 December 2026: several clients from real life in every course (a young person who chooses an occupation, a lady with a problem with her in-laws), each with chart making, chart reading, gochar, main and internal dasha (mahadasha and antardasha in our books), answers to the questions, weighing and remedies. It starts on a new page and always has these nine parts in this order. The builder prints their headings.
 
 ```
 @client anita | Anita, 51, runs a home of five people | I get tired very easily. Is everything all right?
@@ -206,10 +208,10 @@ What the transits add.
 
 | Line | What it makes |
 | --- | --- |
-| `@client name \| Name, age, work \| first question` | the head of the consultation, with its number |
+| `@client name \| Name, age, work \| first question` | the head of the consultation, with its number. Every client has a name of its own |
 | `%step ask` ... `%step close` | the numbered headings: ask, make, read, dasha, gochar, weigh, answer, remedy, close. `%step read \| Your title` changes a title. A part of your own gets its own name: `%step plot \| The plan of the house` |
 | `%make chart=anita` | birth details and app settings, the chart, and a table that counts the house of every planet by hand |
-| `%dashas chart=anita` | main dashas and internal dashas with dates, house, houses they own and strength, and the houses that are active. `n=5` rows, `back=2` earlier main dashas |
+| `%dashas chart=anita` | mahadashas and antardashas with dates, house, houses they own and strength, and the houses that are active. `n=5` rows, `back=2` earlier main dashas |
 | `%gochar chart=anita` | Saturn, Jupiter, Rahu and Ketu from the rising sign and from the Moon, with the result, and the next change of Saturn and Jupiter. `date=2027-07-01` for another day, `planets=Saturn,Mars` for others |
 | `!ask High \| Question? :: Answer.` | a question with its answer and the confidence. Leave out `High \|` where a course has no votes |
 | `%pick name :: why it fits this client \|\| name :: why` | the remedies of this client. Only names of `!rem` lines work, so nobody can go beyond the set |

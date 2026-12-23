@@ -33,7 +33,7 @@ const CHV={};{let v=0;for(const f of files)for(const l of fs.readFileSync(BD+"/"
 const far=v=>W.volpage.replace("{p}","000").replace("{v}",v);
 const blocks=[],terms=[],toc=[],stream=[];let level=0,ch=null,where="",vol=0;
 const esc=s=>s;
-function fmt(s,note=true){return esc(s).replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g,(_,t,d)=>{if(note)terms.push({t,d,vol,ch:ch?ch.n:0});stream.push({def:t,where});return `<b class="term" data-term="${t}">${t}</b> (${d})`;}).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/\{([psac])(\d+)\}/g,(_,k,n)=>{const id={p:"ch",s:"sh",a:"an",c:"cl"}[k]+n;return `<a class="pr" data-ref="${id}" href="#${id}">${k==="p"&&CHV[n]!==undefined&&CHV[n]!==vol?far(CHV[n]):W.page+" 000"}</a>`;});}
+function fmt(s,note=true){return esc(s).replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g,(_,t,d)=>{if(note)terms.push({t,d,vol,ch:ch?ch.n:0});stream.push({def:t,where});return `<b class="term" data-term="${t}">${t}</b> (${d})`;}).replace(/\{r:([\w-]+)\}/g,(_,id)=>CL.number(id)).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/\{([psac])(\d+)\}/g,(_,k,n)=>{const id={p:"ch",s:"sh",a:"an",c:"cl"}[k]+n;return `<a class="pr" data-ref="${id}" href="#${id}">${k==="p"&&CHV[n]!==undefined&&CHV[n]!==vol?far(CHV[n]):W.page+" 000"}</a>`;});}
 const plain=s=>s.replace(/<style[\s\S]*?<\/style>/g," ").replace(/<[^>]+>/g," ");
 function push(html,o={}){[].concat(html).forEach((h,i)=>blocks.push({html:paint(h),level,vol,run:ch?`${ch.n?`${W.chapter} ${ch.n}: `:""}${ch.t}`:LV[level][1],...o,keep:o.keep||false}));}
 const NAMES=W.box;
@@ -182,7 +182,7 @@ const cover=K.wheel(235,{gold:TH.shine,pale:"#fbf3da"});
  await b.close();
  console.log("pages",rep.n,...rep.vols.map(([v,n])=>`| volume ${v}: ${n}`),"| chapters start",rep.starts);console.log("low fill:",rep.fill.filter(x=>x[1]<55).map(x=>x.join("=")).join(" "));
  if(!B.mainBook&&CO.lists.length){const n=CO.count(),no=toc.filter(x=>x.ch&&!n[x.ch]).map(x=>x.ch);console.log(`condition lines: ${Object.values(n).reduce((a,b)=>a+b,0)} (${Object.entries(n).map(x=>x.join(":")).join(" ")})${no.length?" | chapters without a list: "+no.join(", "):""}`);}
- if(!B.mainBook)console.log(`remedies: ${CL.rems.length} | complete consultations: ${CL.clients.length}`);
+ if(!B.mainBook)console.log(`remedies: ${CL.rems.length} | complete consultations: ${CL.clients.length}${CL.rems.length&&CL.loose.length?" | remedy boxes outside the set (write the number, {r:name}): "+CL.loose.join(", "):""}`);
  if(rep.tall.length)console.log("TOO TALL",rep.tall);if(rep.wide.length)console.log("WIDE",rep.wide);if(rep.small.length)console.log("SMALL",rep.small);if(errs.length)console.log("TERMS\n"+errs.join("\n"));if(style.length)console.log("STYLE "+style.length+"\n"+style.join("\n"));
  if(miss.length)console.log("CHAPTERS THAT THE QUICK GUIDE LEAVES OUT",miss.join(", "));
  if(unset.length)console.log("THE QUICK GUIDE NEEDS THESE LINES",unset.join(", "));
