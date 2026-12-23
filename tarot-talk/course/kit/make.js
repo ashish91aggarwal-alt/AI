@@ -22,8 +22,10 @@ const STYLE={spelling:{...ST.spelling,...SX.spelling},banned:[...ST.banned,...(S
 const LEX=[...(B.knowsBasic?[]:ST.terms),...load("lexicon.json",[])];
 const COVER=[B.title,B.subtitle,B.blurb],CH=CJ("charts.json");Object.assign(K.charts,CH);
 const NOLINT=!!B.nolint,paint=h=>h.replace(/#7A1F2B/g,TH.main).replace(/#A8801A/g,TH.gold);
-const PR=B.practice?require("./practice")({M,W,B,BD,charts:CH}):null;
-const files=fs.readdirSync(BD).filter(f=>/^\d.*\.txt$/.test(f)).sort();
+const pagesOf=d=>fs.readdirSync(d).filter(f=>/^\d.*\.txt$/.test(f)).sort(),files=pagesOf(BD);
+// condition lists (conds.js). A quick guide or practice book names its main book, "mainBook": "../en", and prints lines from the lists there
+const MB=path.resolve(BD,B.mainBook||"."),CO=require("./conds")({W,B,charts:CH,score:CJ("score.json"),main:pagesOf(MB).map(f=>[f,fs.readFileSync(MB+"/"+f,"utf8")])});
+const PR=B.practice?require("./practice")({M,W,B,BD,charts:CH,conds:CO}):null;
 // chapter -> volume, so that "page 45 of Volume 1" gets enough room before the real number is known
 const CHV={};{let v=0;for(const f of files)for(const l of fs.readFileSync(BD+"/"+f,"utf8").split("\n")){let m;if(m=l.match(/^@volume (\d)/))v=+m[1];else if(m=l.match(/^@ch (\d+)/))CHV[m[1]]=v;}}
 const far=v=>W.volpage.replace("{p}","000").replace("{v}",v);
@@ -38,9 +40,9 @@ function flush(){if(!quiz.length)return;const q=quiz,n0=qfrom;quiz=[];qfrom=1;
   push(`<h2 class="qz">${W.quiz}</h2>`,{keep:true});push(`<ol class="q" start="${n0}">${q.map(x=>`<li>${fmt(x[0])}</li>`).join("")}</ol>`,{keep:true});   // questions move with their answers, so both stay on one page
   push(`<div class="ans"><b>${W.answers}:</b> ${q.map((x,i)=>`<b>${i+n0}.</b> ${fmt(x[1])}`).join(" ")}</div>`);}
 // master facts and style gate: same names, spellings and facts on every page
-const expand=t=>t.replace(/^%data (\w+)$(?=(\n\|\|)?)/gm,(_,k,cap)=>{if(!M.DATA[k])throw Error("no data "+k);return "\n"+M.DATA[k]().join("\n")+(cap?"":"\n");});   // a chart from %data keeps the "|| caption" line that follows it
+const expand=t=>CO.expand(t).replace(/^%data (\w+)$(?=(\n\|\|)?)/gm,(_,k,cap)=>{if(!M.DATA[k])throw Error("no data "+k);return "\n"+M.DATA[k]().join("\n")+(cap?"":"\n");});   // a chart from %data keeps the "|| caption" line that follows it
 const SPELL=new Map(Object.entries(STYLE.spelling).filter(([a,b])=>a!==b.toLowerCase())),BAN=STYLE.banned.map(([re,why])=>[new RegExp(re),why]);
-function lint(txt,file){txt.split("\n").forEach((l,i)=>{const w=file+":"+(i+1);if(l.startsWith("%%"))return;const body=(SX.titles||[]).reduce((b,t)=>b.split(t).join(""),l.replace(/^%\w+/,""));   // a book may bring its own set phrases as "titles" in style.json
+function lint(txt,file){txt.split("\n").forEach((l,i)=>{const w=file+":"+(i+1);l=CO.words(l);if(l.startsWith("%%"))return;const body=(SX.titles||[]).reduce((b,t)=>b.split(t).join(""),l.replace(/^%\w+/,""));   // a book may bring its own set phrases as "titles" in style.json
   for(const x of (ST.titles||[]).reduce((b,t)=>b.split(t).join(""),body).replace(/\|[^\]|]*\]\]/g,"]]").match(/(?<![\w\/#])[A-Za-z]+(?![\w=])/g)||[]){const v=SPELL.get(x.toLowerCase());if(v)style.push(`${w} spelling ${x} -> ${v}`);}
   for(const [re,why] of BAN){const m=body.match(re)||body.match(new RegExp(re.source,"i"));if(m)style.push(`${w} "${m[0]}": ${why}`);}
   let m;if((m=l.match(/^%sign (\d+) \| (.+)$/))&&m[2].trim()!==M.SIGNWORD[m[1]-1])style.push(`${w} sign words differ from master.js: ${m[2]}`);
@@ -64,6 +66,9 @@ function parse(txt,file){txt=expand(txt);if(!NOLINT)lint(txt,file);const L=txt.s
     else if(l.startsWith("## "))push(`<h2>${fmt(l.slice(3))}</h2>`,{keep:true});
     else if(l.startsWith(">> "))push(`<p class="lead">${fmt(l.slice(3))}</p>`);
     else if(l.startsWith("^ "))push(`<p class="src">${W.source}: ${fmt(l.slice(2))}</p>`);
+    else if(m=l.match(/^%list [\w-]+(?: \| (.+))?$/)){if(m[1])push(`<h3>${fmt(m[1])}</h3>`,{keep:true});}
+    else if(m=l.match(/^!(if|combo) /)){const g=[[l,where]];while(i<L.length&&L[i].startsWith(`!${m[1]} `)){g.push([L[i].trimEnd(),file+":"+(i+1)]);i++;}
+      const pb=blocks[blocks.length-1];if(pb&&/^<p>/.test(pb.html)&&pb.html.length<260)pb.keep=true;push(CO.table(g,fmt),{table:true});}
     else if(m=l.match(/^!(\w+) (.+)$/)){let b=m[2],src="",weak="";const k=m[1];if(!NAMES[k])throw Error(where+" box "+k);const c=b.indexOf("::");if(c>0){src=b.slice(0,c).trim();b=b.slice(c+2).trim();}const w=b.search(/~[~+!n]/);let wl=W.weak["~~"];if(w>0){wl=W.weak[b.substr(w,2)];weak=b.slice(w+2).trim();b=b.slice(0,w).trim();}
       push(`<div class="box ${k}"><h4>${NAMES[k]}</h4><p>${b.split("//").map(x=>fmt(x.trim())).join("</p><p>")}</p>${weak?`<p class="wk"><b>${wl}:</b> ${fmt(weak)}</p>`:""}${src?`<cite>${fmt(src)}</cite>`:""}</div>`);}
     else if(m=l.match(/^\?\? (.+?) :: (.+)$/))quiz.push([m[1],m[2]]);
@@ -81,7 +86,7 @@ function parse(txt,file){txt=expand(txt);if(!NOLINT)lint(txt,file);const L=txt.s
       const tall=(h.join(" ").match(/\{\d+\/(\d+)\}/)||[])[1];push(`<table${tall?` style="--h:${tall}px"`:""} class="gt n${h.length}${lead?" lead":body.length&&h.length<5&&body.every(c=>/^\d{1,2}$/.test(c[0]))?" num":""}"><thead><tr>${h.map(x=>{const w=x.match(/^(.*)\{(\d+)(?:\/\d+)?\}$/);return w?`<th style="width:${w[2]}%">${w[1]}</th>`:`<th>${x}</th>`;}).join("")}</tr></thead><tbody>${rows.slice(1).map(r=>{const c=cell(r);if(c.length!==h.length)throw Error(where+" table columns "+r);return `<tr${c.slice(1).every(x=>!x)?' class="fill"':''}><th>${c[0]}</th>${c.slice(1).map(x=>`<td>${x}</td>`).join("")}</tr>`}).join("")}</tbody></table>`,{table:true});}
     else if(l.startsWith("@")||l.startsWith("!")||l.startsWith("?"))throw Error(where+" bad line "+l.slice(0,60));
     else push(`<p>${fmt(l)}</p>`);
-    if(!l.startsWith("@volume")&&!l.startsWith("@level")&&!l.startsWith("@ch")&&!l.startsWith("@sec")&&!l.startsWith("%toc"))stream.push({txt:L.slice(i0,Math.max(i,i0+1)).join(" ").trim(),where});
+    if(!l.startsWith("@volume")&&!l.startsWith("@level")&&!l.startsWith("@ch")&&!l.startsWith("@sec")&&!l.startsWith("%toc"))stream.push({txt:L.slice(i0,Math.max(i,i0+1)).map(CO.words).join(" ").trim(),where});
   }flush();}
 function glossary(){const seen={};terms.forEach(t=>{const k=t.t.toLowerCase();if(!seen[k])seen[k]=t;});const g=Object.values(seen).sort((a,b)=>a.t.localeCompare(b.t));
   for(let i=0;i<g.length;i+=2)push(`<div class="gl">${g.slice(i,i+2).map(t=>`<div><b>${t.t[0].toUpperCase()+t.t.slice(1)}</b> <span>${t.d}</span> <a data-refterm="${t.t}">${t.vol!==vol?`${W.volume} ${t.vol}, `:""}p.000</a></div>`).join("")}</div>`);}
@@ -129,7 +134,7 @@ const cover=K.wheel(235,{gold:TH.shine,pale:"#fbf3da"});
    if(k.table&&over()){ // a table that fits on one page moves there whole; a longer one is split by rows, with its heading repeated
      const pv0=[];let q=e.previousElementSibling;while(q&&q.dataset.keep){pv0.unshift(q);q=q.previousElementSibling;}
      const top=(pv0[0]||e).offsetTop/H(),need=e.offsetHeight+pv0.reduce((s,x)=>s+x.offsetHeight+16,0);
-     if(q&&top>.5&&need<H()-20){mk(k);pv0.forEach(c=>inn.appendChild(c));inn.appendChild(e);if(!over())continue;}
+     if(q&&top>(e.classList.contains("ifs")?.8:.5)&&need<H()-20){mk(k);pv0.forEach(c=>inn.appendChild(c));inn.appendChild(e);if(!over())continue;}
      const rows=[...e.querySelectorAll("tbody>tr")];const headHTML=e.querySelector("thead").outerHTML,cls=e.className;let tb=e.querySelector("tbody");rows.forEach(r=>r.remove());let moved=false;
      for(const r of rows){tb.appendChild(r);if(over()){r.remove();const first=!tb.children.length;const old=tb.closest("table");let hd=null;const hs=[...inn.querySelectorAll('h1.sec,h2,h3')].filter(x=>!x.closest('.box,.ks,.gb,.lvl'));const ht=!first&&hs.length?(e=>e.dataset.t||e.textContent.replace(/ \([^()]*\)$/,''))(hs.pop()):'';if(first){const pv=old.previousElementSibling;if(pv&&pv.dataset.keep)hd=pv;}mk(k);if(hd)inn.appendChild(hd);if(ht)add(`<h3 class="cont">${ht} (${W.cont})</h3>`);if(first)old.remove();const n=add(`<table class="${cls}">${headHTML}<tbody></tbody></table>`);tb=n.querySelector("tbody");tb.appendChild(r);}}
      continue;}
@@ -153,7 +158,7 @@ const cover=K.wheel(235,{gold:TH.shine,pale:"#fbf3da"});
    if(l.offsetTop+l.offsetHeight>n.clientHeight+3)wide.push(lab(s)+": below the page end: "+l.textContent.slice(0,40));
    n.querySelectorAll("*").forEach(e=>{if(e.closest("svg"))return;const r=e.getBoundingClientRect();if(r.width&&(r.right>b.right+2||r.left<b.left-2))wide.push(lab(s)+":"+e.tagName+"."+e.className+":"+e.textContent.slice(0,30));if(["P","LI","TD","DD"].includes(e.tagName)&&!e.classList.contains("src")&&parseFloat(getComputedStyle(e).fontSize)<16)small.add(e.tagName+"."+e.className+":"+e.textContent.slice(0,30));});});
   // complete sentences only: running text must end like a sentence, a table cell of four or more words too
-  const half=[];if(!NOLINT)pages.forEach((s,i)=>{if(s._o.cls)return;s.querySelectorAll(".in p,.in ul>li,.in ol>li,.in td,.hf span").forEach(e=>{if(e.closest(".can,.lvl,.kcap,.facts,.src")||e.classList.contains("src")||e.querySelector("p"))return;const t=e.textContent.trim(),w=t.split(/\s+/).filter(x=>/[A-Za-z]/.test(x)).length,cell=e.tagName==="TD"||e.tagName==="SPAN";const list=/,/.test(t)&&t.split(/, | and | aur /).every(x=>x.split(" ").length<=4)||/^[A-Z][\w ]+ (Chapter )?\d+[\d.-]*(,|$)/.test(t);if(!w||/_{6}/.test(t)||cell&&(/^The person's own planet/.test(t)||/^Client ka apna planet/.test(t)||w<4||list||/^[+−\d]/.test(t))||/^[\w ,'()/+-]{1,28}:$/.test(t))return;if(cell&&!t.replace(new RegExp(`\\b(${names}|and|aur)\\b|[, ()\\d]`,"g"),""))return;if(!/[.?!:…]["”')]*$/.test(t))half.push(`page ${lab(s)}: ${t.slice(0,80)}`);});});
+  const half=[];if(!NOLINT)pages.forEach((s,i)=>{if(s._o.cls)return;s.querySelectorAll(".in p,.in ul>li,.in ol>li,.in td,.hf span").forEach(e=>{if(e.closest(".can,.lvl,.kcap,.facts,.src")||e.classList.contains("src")||e.querySelector("p"))return;const t=e.textContent.trim(),w=t.split(/\s+/).filter(x=>/[A-Za-z]/.test(x)).length,cell=e.tagName==="TD"||e.tagName==="SPAN";const list=/,/.test(t)&&t.split(/, | and | aur /).every(x=>x.split(" ").length<=4)||/^[A-Z][\w ]+ (Chapter )?\d+[\d.-]*(,|$)/.test(t);if(!w||/_{6}/.test(t)||cell&&(/^The person's own planet/.test(t)||/^Client ka apna planet/.test(t)||w<4||list||/^[+−\d]/.test(t))||/^[\w ,'()/+-]{1,28}:$/.test(t))return;if(cell&&!t.replace(new RegExp(`\\b(${names}|and|aur)\\b|[, ()\\d]`,"g"),""))return;if(!/[.?!:…]["”')]*$/.test(e.querySelector("cite")?t.slice(0,-e.querySelector("cite").textContent.length).trim():t))half.push(`page ${lab(s)}: ${t.slice(0,80)}`);});});
   document.querySelectorAll("[data-far]").forEach(e=>e.removeAttribute("href"));   // the volumes are separate files, so a link between them would go nowhere
   return {half,n:pages.length,vols:Object.entries(count).filter(x=>+x[0]),tall,wide:wide.slice(0,20),small:[...small].slice(0,10),fill,starts:toc.filter(x=>x.ch).map(x=>{const t=document.getElementById("ch"+x.ch);return x.ch+":"+(t?at(t):"-")}).join(" ")};
  },{blocks,toc,LV,cover,mini:K.kundli(150,{line:TH.shine,bg:TH.deep,sw:1.6}),full:range[0]===0,COVER,W:JSON.parse(JSON.stringify(W)),NOLINT,names:[...Object.values(W.planets),...W.signs].join("|")});
@@ -165,6 +170,7 @@ const cover=K.wheel(235,{gold:TH.shine,pale:"#fbf3da"});
  else for(const [v] of rep.vols){await p.evaluate(v=>document.querySelectorAll(".page").forEach(s=>{s.style.display=s.dataset.vol===v?"":"none";}),v);await pdf(name.replace(/(-draft)?$/,`-volume-${v}$1`));}
  await b.close();
  console.log("pages",rep.n,...rep.vols.map(([v,n])=>`| volume ${v}: ${n}`),"| chapters start",rep.starts);console.log("low fill:",rep.fill.filter(x=>x[1]<55).map(x=>x.join("=")).join(" "));
+ if(!B.mainBook&&CO.lists.length){const n=CO.count(),no=toc.filter(x=>x.ch&&!n[x.ch]).map(x=>x.ch);console.log(`condition lines: ${Object.values(n).reduce((a,b)=>a+b,0)} (${Object.entries(n).map(x=>x.join(":")).join(" ")})${no.length?" | chapters without a list: "+no.join(", "):""}`);}
  if(rep.tall.length)console.log("TOO TALL",rep.tall);if(rep.wide.length)console.log("WIDE",rep.wide);if(rep.small.length)console.log("SMALL",rep.small);if(errs.length)console.log("TERMS\n"+errs.join("\n"));if(style.length)console.log("STYLE "+style.length+"\n"+style.join("\n"));
  if(rep.half.length)console.log("NOT A FULL SENTENCE "+rep.half.length+"\n"+rep.half.slice(0,60).join("\n"));
  if(rep.tall.length||rep.wide.length||rep.small.length||errs.length||style.length||rep.half.length)process.exitCode=1;
