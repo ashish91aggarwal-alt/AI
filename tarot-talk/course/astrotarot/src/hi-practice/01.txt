@@ -1,0 +1,15 @@
+@level 1 | Drills | Aap ek time par ek chhoti skill repeat karenge, jab tak haath use yaad na kar le. | har card ko uske planet ya sign se match karna; kisi bhi degree ke cards nikaalna; card ko uske neighbours ke saath padhna
+@ch 1 | Card aur planet ka match | Yeh sheets 78 cards ko planets, signs aur elements se jodti hain. Course ki baaki har cheez isi link par khadi hai.
+%sheets
+%sheet easy | 7 | 10 | Saat planet cards match kijiye
+%drill match set=planet n=7 seed=101
+%sheet easy | 8, 9 | 10 | Barah sign cards match kijiye
+%drill match set=sign n=12 seed=102
+%sheet easy | 7 to 11 | 10 | Yaad se major cards aur aces
+%drill link set=major n=14 seed=103
+%sheet medium | 12 to 14 | 15 | Number cards ko planet aur degrees se match kijiye
+%drill match set=number n=12 seed=104
+%sheet medium | 4 to 18 | 15 | Sab tarah ke cards mix: pehla round
+%drill link set=all n=15 seed=105
+%sheet medium | 4 to 18 | 15 | Sab tarah ke cards mix: doosra round
+%drill link set=all n=15 seed=106

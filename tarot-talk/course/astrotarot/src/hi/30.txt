@@ -1,0 +1,30 @@
+@ch 30 | Barah houses ka spread | Client ke barah houses par barah cards rakhe jaate hain. Astrologer ke liye yeh natural spread hai.
+@can har house par card lagana; house mein suit padhna; card ko usi house ke planets se compare karna
+## Spread lagaiye
+Card 1 ko house 1 par rakhiye aur houses ke order mein aage badhiye, ghadi ki ulti direction mein. Picture North Indian chart ki shape mein hai.
+%spread houses W2,P9,SN,C10,P8,S5,M11,M18,W3,M4,C3,C8
+%steps House :: House ka topic padhiye. || Card :: Is topic ke liye card padhiye. || Chart :: Birth chart mein usi house ka sign, lord aur planets dekhiye. || Difference :: Jahan card aur chart agree karein, wahan saaf boliye. Jahan agree na karein, wahan abhi ke mood ko lambe pattern se alag kijiye.
+!tip Saare barah houses ko barabar length mein kabhi mat padhiye. Client se teen sabse important topics poochhiye, aur baaki houses ko ek ek sentence dijiye.
+### Barah houses mein Wands
+%%gen suits W
+### Barah houses mein Cups
+%%gen suits C
+### Barah houses mein Swords
+%%gen suits S
+### Barah houses mein Pentacles
+%%gen suits P
+%list ch30-majors | Houses mein doosre cards
+!if House mein major card aata hai :: Is house mein spread ka sabse strong topic hai. ^ Modern practice =~3
+!if House mein court card aata hai :: Koi insaan life ke is part ko influence karta hai. ^ Modern practice =~2
+!if House mein ace aata hai :: Life ke is part mein kuch shuru hota hai. ^ Modern practice =+2
+!if Card ka planet birth chart mein usi house mein baitha hai :: Card aur chart ek hi message repeat karte hain. ^ Modern practice =+3
+!if Birth chart mein is house mein koi planet nahi hai, aur card major card hai :: Topic abhi active hai, chahe lambe time mein woh shaant rehta ho. ^ Modern practice =~2
+%list ch30-special | House spread ke special combinations
+!combo House 2, 6 aur 10 mein achhe cards aate hain :: Paisa, daily kaam aur position ek doosre ko support karte hain. ^ Modern practice =+4
+!combo House 1, 5 aur 9 mein achhe cards aate hain :: Insaan, seekhna aur luck ek doosre ko support karte hain. ^ Modern practice =+4
+!combo House 1 aur 7 mein mushkil cards aate hain :: Kisi bhi decision se pehle client aur partner ko shaant baat chahiye. ^ Modern practice =-4
+!combo House 6, 8 aur 12 mein mushkil cards aate hain :: Problems apni jagah par hi hain, isliye baaki houses free rehte hain. ^ Modern practice =~4
+!combo House 4 aur 10 mein mushkil cards aate hain :: Ghar aur kaam ek hi time par client par pressure dete hain. ^ Modern practice =-4
+%%gen guide 30
+?? House 4 mein Six of Swords aata hai. Woh kya dikha sakta hai? :: Woh ghar badalna dikha sakta hai, ya aisa ghar jo tension ke baad dheere dheere shaant hota hai.
+?? House 10 mein Emperor aata hai, aur chart mein house 10 ka lord weak hai. Aap kya kahenge? :: Lead karne ka chance abhi maujood hai. Use rakhne ke liye client ko support aur taiyaari chahiye.

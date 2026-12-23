@@ -1,0 +1,38 @@
+@level 5 | Cards aur birth chart | Aap pack ko asli birth chart se step by step jodenge. | kisi bhi client ke birth cards nikaalna; barah houses ko cards ki tarah padhna; planet ki strength aur uska house use karna; chal rahi dasha ka card nikaalna
+@ch 19 | Birth cards nikaaliye | Har planet ki ek degree hoti hai, aur har degree ke teen cards. Aap unhe pehle haath se nikaalenge aur baad mein table se check karenge.
+@can planet ka sign card, number card aur court card nikaalna; client ka card portrait banana; degrees ki common galtiyon se bachna
+## Ek degree ke liye teen cards
+[[Birth cards|insaan ki rising degree, Chandra aur Surya ke cards]] client ka portrait banate hain. Ek degree teen cards deti hai.
+| Card{22} | Aapko kya chahiye | Woh kya batata hai |
+| Sign card | Sign. | Yeh bada topic dikhata hai. |
+| Number card | 10 degrees ka part. | Yeh daily habit dikhata hai. |
+| Court card | 20 degrees par shuru hone wala zone. | Yeh insaan ka tareeka dikhata hai. |
+## Ek chart poora kijiye
+Asmita ka birth 22 May 1975 ko 23:55 par Lucknow mein hua. Chart Lahiri setting ka hai.
+%kundli s=320 chart=asmita || **Hamein teen degrees chahiye.** // Rising degree: Capricorn 22.6. // Chandra: Libra 5.3. // Surya: Taurus 7.5.
+%steps Lagna ka sign card :: Capricorn ka card Devil hai. Portrait mein yeh card strong ambition aur kaam se strong attachment dikhata hai. || Lagna ka number card :: Capricorn movable earth sign hai, isliye numbers Pentacles ke 2, 3 aur 4 hain. 22.6 teesre part mein hai. Card Four of Pentacles hai. || Lagna ka court card :: 22.6, 20 se zyada hai, isliye agle sign Aquarius par jaate hain. Woh fixed air sign hai. Card King of Swords hai.
+%steps Chandra ka sign card :: Libra ka card Justice hai. || Chandra ka number card :: Libra movable air sign hai, isliye numbers Swords ke 2, 3 aur 4 hain. 5.3 pehle part mein hai. Card Two of Swords hai. || Chandra ka court card :: 5.3, 20 se kam hai, isliye Libra mein hi rehte hain. Card Queen of Swords hai.
+%steps Surya ka sign card :: Taurus ka card Hierophant hai. || Surya ka number card :: Taurus fixed earth sign hai, isliye numbers Pentacles ke 5, 6 aur 7 hain. 7.5 pehle part mein hai. Card Five of Pentacles hai. || Surya ka court card :: 7.5, 20 se kam hai. Card King of Pentacles hai.
+%data core_asmita
+### Simple words mein portrait
+%row 128 P4:Rising degree: use pakad kar rakhna aur protect karna pasand hai.; S2:Chandra: woh peace rakhti hai aur mushkil baatein taalti hai.; P5:Surya: use aksar chinta hoti hai ki kaafi hai ya nahi.
+!example Aap Asmita se keh sakte hain: "Aap patience se security banati hain. Conflict mein aap chup ho jaati hain aur rukti hain. Paise ki chinta mann ki purani habit hai, aur aapka chart use sambhalne ki strength bhi dikhata hai."
+!caution Lagna ke card mein Devil aane ka matlab bura insaan nahi hai. Woh bas Capricorn ki picture hai, jo mehnati sign hai. Portrait har card ki achhi side aur hurdle use karta hai.
+## Har planet ke cards hain
+Yahi method saare nau planets ke liye chalta hai. Computer ki list aapko apna kaam check karne mein help karti hai.
+%data birth_asmita
+%list ch19-birth | Birth cards padhna
+!if Rising degree ka birth card reading mein aata hai :: Matter insaan, body ya rehne ke tareeke ko touch karta hai. ^ Modern practice =+2
+!if Chandra ka birth card reading mein aata hai :: Matter feelings, maa ya ghar ko touch karta hai. ^ Modern practice =+2
+!if Surya ka birth card reading mein aata hai :: Matter self-respect, father ya position ko touch karta hai. ^ Modern practice =+2
+!if Chal rahi dasha ke lord ka birth card aata hai :: Card abhi ke saalon ko describe karta hai. ^ Modern practice =+3
+!if Birth card reversed aata hai :: Client abhi apna natural gift use nahi kar raha. ^ Modern practice =-2
+!if Rising degree 1 se kam ya 29 se zyada hai :: Birth time ki chhoti galti sign card badal deti hai. Pehle time check kijiye. ^ Modern practice =~1
+%list ch19-special | Special combinations
+!combo Portrait ke teen cards mein se do ka suit same hai :: Insaan ka nature saaf hai, aur ek element lead karta hai. ^ Modern practice =+4
+!combo Chandra aur Lagna ke portrait cards ke suits opposite hain :: Insaan ek baat mehsoos karta hai aur doosri karta hai. Ise pyaar se boliye. ^ Modern practice =-4
+!combo Ek reading mein do birth cards aate hain :: Reading insaan ke baare mein hai, bas event ke baare mein nahi. ^ Modern practice =+4
+%%gen guide 19
+?? Charvi ka Chandra Aries ke 10.4 degrees par hai. Uska number card kaun sa hai? :: 10.4 Aries ke doosre part mein hai. Card Three of Wands hai.
+?? Charvi ka Shukra Scorpio ke 28.8 degrees par hai. Uska court card kaun sa hai? :: 28.8, 20 se zyada hai, isliye Sagittarius par jaate hain. Card Knight of Wands hai.
+?? Hum 5 degrees nahi, 5.3 kyun likhte hain? :: Border ke paas decimal decide karta hai. 9.9 pehle part mein hai aur 10.1 doosre part mein.

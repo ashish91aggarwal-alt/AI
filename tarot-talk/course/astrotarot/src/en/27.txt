@@ -1,0 +1,44 @@
+@ch 27 | Weigh the cards with the chart | Several conditions are true at the same time. Five steps turn them into one fair answer.
+@can give points to cards, pairs and hints of the chart; add support and pressure; say a mixed answer clearly
+## The points
+| What you see{44} | Points | Why |
+| The main card of the question | 3 | It answers the question directly. |
+| Any other card | 2 | It describes a side of the matter. |
+| A special pair of neighbours | 4 | Two cards make one strong sentence. |
+| The planet of the main card is strong or weak | 1 | It is a hint of the birth chart. |
+| The planet of the main card leads the dasha | 1 | It is a hint of the time. |
+## Five steps
+%steps Write :: Write every card with its meaning for this question. Mark it as support, pressure or both. || Join pairs :: When two neighbours form a special pair, write the pair and remove the two single cards. || Correct by one :: Add 1 when a neighbour has the same element. Take 1 away when a neighbour has the opposing element and no friend stands on the other side. Never change a card by more than 1. || Add :: Add the support and the pressure. A mixed line counts on both sides. || Answer :: When one side is double the other or more, it is the answer. Otherwise say both sides, the bigger one first.
+!remember If all points together are fewer than 3, the cards say too little. Do not draw more and more cards. Ask a better question.
+%list ch27-verdict | From the sum to the answer
+!if The support is double the pressure or more :: Say yes to the direction, and add the smaller side as a "but". ^ Modern practice =+3
+!if The pressure is double the support or more :: Say that the time is hard, and add the help that is present. ^ Modern practice =-3
+!if The two sides are close :: Say that both are true, and tell the client what decides the matter. ^ Modern practice =~3
+!if The cards support, and the chart hints are against :: The chance is present, but the client needs help to use it. ^ Modern practice =~2
+!if The cards press, and the chart hints support :: The phase is hard, and the client is strong enough for it. ^ Modern practice =~2
+!if All points together are fewer than 3 :: There is too little to speak about. ^ Modern practice =~1
+%list ch27-special | Special combinations in weighing
+!combo Cards, house and dasha point to the same side :: Three independent signs agree, so you can speak with confidence. ^ Modern practice =+5
+!combo Only the cards point to one side, and the house and dasha do not :: This is a mood of today. Do not make a big plan from it. ^ Modern practice =~4
+## Example one: love, without a chart
+%spread line M3,C2,S3r,W5
+The question is about love. The Empress is the main card, and the Three of Swords is reversed.
+%%gen weigh love | M3*,C2,S3r,W5
+The first two cards make a special pair, so they count 4 together. An old hurt becomes smaller, and both people still argue. You can say: "The affection is real, and it is stronger than the quarrel. Speak kindly when you disagree, because the old pain is still in the memory."
+## Example two: work, with a chart
+Kunal has Virgo rising. The mahadasha of Mercury is running. He asks about his work.
+%kundli s=290 chart=kunal hl=10b || **Kunal.** // Mercury leads the mahadasha, sits in house 6 and is weak. // The Moon leads the antardasha and sits in house 6 too. // His main card is the Magician, the card of Mercury.
+%spread line M1,P8,W10
+%%gen weigh work | M1*,P8,W10 | chart=kunal
+The special pair shows skill that grows through practice. The last card shows too much work on one pair of shoulders. The chart gives two more hints. Mercury is weak, so details get mixed up, and its dasha makes study and papers important now. You can say: "Your skill can earn well. Reduce the load, and write everything down."
+## The three votes
+In the basic course you used three votes: the birth chart, the zoom chart and the time. The points tell you what to say. The votes tell you how sure you may be.
+| Vote{28} | Ask this | Good sign |
+| Cards | Which side has more points? | One side is double the other. |
+| Birth chart | Does the house of the question agree? | Its lord is strong or well placed. |
+| Time | Does the dasha touch this house? | One dasha planet sits in it, rules it or looks at it. |
+!caution Three votes make a message clear, and they still give no guarantee. Life also contains choice, effort and other people.
+%%gen guide 27
+?? The support is 9 and the pressure is 4. What is the answer? :: 9 is more than double 4, so the support is the answer. The pressure is the "but".
+?? The support is 6 and the pressure is 5. What do you say first? :: Say the support first, and then the pressure, because both are true.
+?? Two neighbours form a special pair. Do you also count them singly? :: No. The pair counts 4, and its two cards are not counted again.
