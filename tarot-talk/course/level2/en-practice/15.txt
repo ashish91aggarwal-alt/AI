@@ -1,0 +1,36 @@
+@ch 15 | Seven dot charts for Priya | You make all seven dot charts and add them.
+%sheets
+%kundli s=290 chart=priya || **Priya** has Scorpio rising. // Work slowly, one observer at a time. Check the sum of each planet before you go on.
+%sheet medium | 19 | 25 | The dot chart of the Sun
+%drill dotgrid chart=priya planet=Sun
+%sheet medium | 19 | 25 | The dot chart of the Moon
+%drill dotgrid chart=priya planet=Moon
+%sheet medium | 19 | 25 | The dot chart of Mars
+%drill dotgrid chart=priya planet=Mars
+%sheet medium | 19 | 25 | The dot chart of Mercury
+%drill dotgrid chart=priya planet=Mercury
+%sheet medium | 19 | 25 | The dot chart of Jupiter
+%drill dotgrid chart=priya planet=Jupiter
+%sheet medium | 19 | 25 | The dot chart of Venus
+%drill dotgrid chart=priya planet=Venus
+%sheet medium | 19 | 25 | The dot chart of Saturn
+%drill dotgrid chart=priya planet=Saturn
+%sheet hard | 20 | 30 | The total of Priya
+Copy the last row of your seven charts and add each column. The columns are the signs from Aries to Pisces.
+| Planet | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+| Sun |  |  |  |  |  |  |  |  |  |  |  |  |
+| Moon |  |  |  |  |  |  |  |  |  |  |  |  |
+| Mars |  |  |  |  |  |  |  |  |  |  |  |  |
+| Mercury |  |  |  |  |  |  |  |  |  |  |  |  |
+| Jupiter |  |  |  |  |  |  |  |  |  |  |  |  |
+| Venus |  |  |  |  |  |  |  |  |  |  |  |  |
+| Saturn |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Total** |   |   |   |   |   |   |   |   |   |   |   |   |
+Now write the totals into the chart. House 1 is Scorpio.
+%grid 1 s=290 num1=8 ::
+@@ %data sav_priya
+@@ The rows of this table are the houses, and the sign stands beside the number of the house. The sum of the last column is 337.
+%sheet hard | 21 | 35 | The reductions of Priya's Sun
+%drill trikona chart=priya planet=Sun
+%sheet hard | 21 | 35 | The reductions of Priya's Moon
+%drill trikona chart=priya planet=Moon
