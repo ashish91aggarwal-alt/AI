@@ -23,6 +23,12 @@ module.exports=(M,folders=["data"],opt={})=>{const D={};for(const f of folders){
  for(const [k,c] of Object.entries(D)){if(k[0]==="_")continue;const cond=x=>cap([x.dignity&&t.dig[x.dignity],x.retro&&t.retro].filter(Boolean).join(", ")||t.plain);
   O["pl_"+k]=()=>[row([t.pl,t.at,t.h,t.w,t.c]),...[...TEN,"Chiron","Lilith","Node","Fortune"].map(n=>{const x=c.planets[n],w=(x.sign-c.angles.Asc.sign+12)%12+1;return row([P[n],at(x),x.house,w,TEN.includes(n)?cond(x):cap(t.plain)]);}),...["Asc","MC"].map(n=>row([P[n],at(c.angles[n]),"","",""]))];
   O["ten_"+k]=()=>[row([t.pl,t.at,t.h,t.c]),...TEN.map(n=>{const x=c.planets[n];return row([P[n],at(x),x.house,cond(x)]);})];
+  // for the consultations: how the chart was made, and the two clocks that take the place of main and internal dasha
+  O["mk_"+k]=()=>{const [d,h,...pl]=c.birth.split(" "),[D,Mo,Y]=d.split("/").map(Number),[H,Mi]=h.split(":").map(Number),two2=n=>String(n).padStart(2,"0"),u=new Date(Date.UTC(Y,Mo-1,D,H,Mi)-198e5),V=c.angles.Asc.sign,x=hi?{a:"Chart kaise bana",b:"Value",n:["Birth date aur Indian time","Birth place","Greenwich ka time, yaani 5 ghante 30 minute kam","App ki settings","Ascendant","Midheaven","Chart ruler"],s:"Tropical zodiac, Placidus houses"}:{a:"How the chart is made",b:"Value",n:["Birth date and Indian time","Birth place","Time in Greenwich, 5 hours 30 minutes less","Settings of the app","Ascendant","Midheaven","Chart ruler"],s:"Tropical zodiac, Placidus houses"};
+   return [row([x.a+"{52}",x.b]),...[`${D} ${t.mon[Mo-1]} ${Y}, ${H%12||12}:${two2(Mi)} ${H<12?"AM":"PM"}`,pl.join(" "),`${u.getUTCDate()} ${t.mon[u.getUTCMonth()]} ${u.getUTCFullYear()}, ${two2(u.getUTCHours())}:${two2(u.getUTCMinutes())}`,x.s,at(c.angles.Asc),at(c.angles.MC),P[RUL[V-1]]].map((v,i)=>row([x.n[i],v]))];};
+  O["dt_"+k]=()=>{const p=c.progressed,now="2027-01-01",one=(n)=>{const z=p.planets[n],s=p.events.find(e=>e.planet===n&&e.sign&&e.date>now),h=p.events.find(e=>e.planet===n&&e.house&&e.date>now),to=(e,v)=>e?`${v}, ${hi?my(e.date)+" tak":"until "+my(e.date)}`:v;return [to(s,R[z.sign-1]),to(h,cap(t.house)+" "+z.house)];};
+   const x=hi?["Period","Clock","Sign","House","Lamba period","Andar ka period","Progressed Surya","Progressed Chandra"]:["Period","Clock","Sign","House","Long period","Inner period","The progressed Sun","The progressed Moon"];
+   return [row([x[0]+"{18}",x[1]+"{26}",x[2]+"{30}",x[3]+"{26}"]),row([x[4],x[6],...one("Sun")]),row([x[5],x[7],...one("Moon")])];};
   O["cu_"+k]=()=>[row([t.h,t.cusp,t.h+" ",t.cusp+" "]),...[0,1,2,3,4,5].map(i=>row([i+1,at(c.cusps[i]),i+7,at(c.cusps[i+6])]))];
   const aspt=L=>[row([t.pair,t.asp,t.orb,t.mv]),...L.map(a=>row([P[a.a]+t.and+P[a.b],cap(t.A[a.type]),a.orb.toFixed(1)+"°",cap(a.applying?t.ap:t.se)]))];
   O["as_"+k]=()=>aspt([...c.aspects].sort((a,b)=>a.orb-b.orb));
@@ -64,7 +70,7 @@ module.exports=(M,folders=["data"],opt={})=>{const D={};for(const f of folders){
  if(opt.book){const WORKED=["01.txt/2","18.txt/2","33.txt/3","35.txt/1","35.txt/2","35.txt/3"];
   for(const f of fs.readdirSync(opt.book).filter(x=>/^\d+\.txt$/.test(x)))O["qt_"+ +f.slice(0,2)]=()=>{const out=[];let head="",last="",n=0,on=false;
    for(const l of fs.readFileSync(path.join(opt.book,f),"utf8").split("\n")){const m=l.match(/^###? (.+)$/);if(m)head=m[1];if(l[0]!=="|"){if(on)out.push("");on=false;continue;}
-    if(!on){on=true;n++;}if(WORKED.includes(f+"/"+n))continue;if(head!==last)out.push("#### "+head);last=head;out.push(l.replace(/\[\[([^|\]]+)\|[^\]]+\]\]/g,"$1"));}
+    if(!on){on=true;n++;}if(WORKED.includes(f+"/"+n)||+f.slice(0,2)>39&&n>1)continue;if(head!==last)out.push("#### "+head);last=head;out.push(l.replace(/\[\[([^|\]]+)\|[^\]]+\]\]/g,"$1"));}
    if(!out.length)throw Error("no tables in "+f);return out;};}
  O._reading=reading;return O;};
 module.exports.T=T;module.exports.TEN=TEN;module.exports.RUL=RUL;module.exports.MOD=MOD;

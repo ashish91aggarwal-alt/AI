@@ -1,80 +1,226 @@
-@ch 39 | Final test | Tees questions dikhate hain ki kaun se chapters aapko aate hain aur kaun se dobara padhne chahiye.
-@can har part ki apni knowledge check kar payenge; weak chapters dhundh payenge; decide kar payenge ki aap clients ke liye ready hain ya nahi
+@ch 39 | Ek complete example: Sanjana | Ek client ko birth time se remedies tak follow kiya jaata hai.
+@can tables se haath se chart bana payenge; lambe period, andar ke period aur transits ko saath padh payenge; chaar questions ke answers de payenge aur remedies chun payenge
 
->> Answers ko ek paper se dhak dijiye. Poore answer ke liye khud ko 2 points aur aadhe answer ke liye 1 point dijiye.
+>> Nau parts birth details se remedies tak le jaate hain. Is course ke har client ko inhi nau parts mein padha jaata hai.
 
-## Part A: Western chart
-?? Tropical zodiac kahan se shuru hota hai? :: Woh March equinox par Surya ki jagah se shuru hota hai.
-?? Planet 20° sidereal Gemini par hai, aur gap 24° hai. Tropical zodiac mein woh kahan hai? :: Woh 14° Cancer par hai.
-?? Cusp kya hai? :: Woh degree hai jahan se house shuru hota hai.
-?? House 5 12° Leo se aur house 6 15° Virgo se shuru hota hai. 10° Virgo wala planet kis house mein hai? :: Woh house 5 mein hai, kyunki woh house 6 ke cusp se pehle hai.
-?? Chaar angles ke naam bataiye. :: Woh Ascendant, Descendant, Midheaven aur IC hain.
+%clientlist
 
-===
-## Part B: planets aur points
-%quizfrom 6
-?? Mangal kis sign mein exalted hai, aur kis sign mein fall mein? :: Mangal Capricorn mein exalted hai aur Cancer mein fall mein.
-?? Kaun se teen planets ek insaan se zyada ek age group ke baare mein batate hain? :: Uranus, Neptune aur Pluto age group ke baare mein batate hain.
-?? Uranus personal kab banta hai? :: Woh angle ke paas, ya Surya, Chandra, chart ruler ya kisi aur personal planet se close aspect mein personal banta hai.
-?? Shukra Virgo mein hai. Uski condition kya hai, aur iska matlab kya hai? :: Woh fall mein hai. Love help aur detail se dikhta hai, aur insaan aasani se criticise karta hai.
-?? Astronomy mein Lilith kya hai? :: Woh Chandra ke raste ka woh point hai jo Earth se sabse door hai.
+@client sanjana | Sanjana, 28, support engineer | Kya mujhe job badalni chahiye, aur kya yeh shaadi ke liye achha time hai?
+%step ask
+Sanjana ek made-up insaan hain. Woh unmarried hain aur Delhi mein rehti hain. January 2027 ka pehla hafta hai. Unka birth 16 October 1998 ko 3:20 PM par Delhi mein hua, aur time hospital ke paper se aaya hai.
 
-===
-## Part C: jodna aur weigh karna
-%quizfrom 11
-?? Chandra 5° Gemini par hai aur Shani 8° Virgo par. Yeh kaun sa aspect hai? :: Doori 93° hai, isliye yeh 3° ke orb wala square hai.
-?? Bina hard aspect wale trine mein kya kami hai? :: Usme pressure nahi hai, isliye gift unused reh sakta hai.
-?? T-square ka focus kaun sa planet hai? :: Woh planet jo opposition ke dono ends se square banata hai.
-?? Ek planet angular hai, apne sign mein hai, aur chart ruler hai. Uske teen aspects hain, aur sabse close ka orb 4° hai. Uska weight kya hai? :: Uska weight 3 hai.
-?? Support 10 hai aur pressure 4. Answer kya hai? :: Support kam se kam double hai, isliye answer haan hai, aur pressure "lekin" ban jaata hai.
-?? Ek special combination maujood hai. Uske alag alag parts ka kya hota hai? :: Unhe dobara nahi gina jaata.
+Unke chaar questions hain. Woh nayi job ke baare mein sochti hain. Woh aur college ke ek friend shaadi ki baat karte hain, aur unki family Sanjana ko abhi nahi jaanti. Woh abroad kaam karne ka sapna bhi dekhti hain.
 
-===
-## Part D: subjects
-%quizfrom 17
-?? Shaadi ke liye aap kaun sa house aur kaun sa lord padhte hain? :: Aap house 7 aur uske cusp ka lord padhte hain, phir Shukra.
-?? Client kisi ki death ki date pooche to aap kya kahenge? :: Aap kahenge ki aap aisa answer nahi dete, aur poochenge ki client ko kaun si help chahiye.
-?? Shani house 5 mein hai. Kya aap keh sakte hain ki bachcha nahi hoga? :: Nahi. Bachche us insaan ke liye serious subject hain, aur medical questions doctor ke hain.
-?? Padhai ke question ke liye aap kaun se houses padhte hain? :: Aap learning ke liye house 3 aur higher study ke liye house 9 padhte hain.
+%step make
+### Step 1: time
+Planets ki tables England ke Greenwich ke time ke liye print hoti hain. Indian Standard Time usse 5 ghante 30 minute aage hai.
+
+| Step | Calculation | Result |
+| India ka birth time | Yeh 3:20 PM hai. | 15:20 |
+| Greenwich ka time | 15:20 mein se 5:30 ghataiye | 09:50 |
+| Din ka kitna part nikal chuka | 24 ghante mein se 9 ghante 50 minute | 0.41 |
+
+### Step 2: planets
+[[Ephemeris|aisi table jo har din ke liye planets ki jagah deti hai]] 16 October aur 17 October ki shuruaat ki jagah dikhati hai. Din ki movement ko 0.41 se multiply kijiye aur pehli jagah mein jod dijiye.
+
+| Planet | 16 October ki shuruaat | 17 October ki shuruaat | Ek din ki movement | Birth par |
+| Surya | 22° 25′ Libra | 23° 24′ Libra | 59′ | 22° 49′ Libra |
+| Chandra | 3° 49′ Virgo | 15° 58′ Virgo | 12° 09′ | 8° 48′ Virgo |
+| Budh | 6° 02′ Scorpio | 7° 34′ Scorpio | 1° 32′ | 6° 40′ Scorpio |
+| Shukra | 18° 46′ Libra | 20° 01′ Libra | 1° 15′ | 19° 17′ Libra |
+| Mangal | 5° 09′ Virgo | 5° 46′ Virgo | 36′ | 5° 24′ Virgo |
+| Guru | 19° 30′ Pisces | 19° 25′ Pisces | 5′ peeche | 19° 28′ Pisces |
+
+!example Chandra ek din mein 12° 09′ chalta hai. Iska 0.41 lagbhag 4° 59′ hai. Pehli jagah 3° 49′ Virgo thi, isliye birth par Chandra 8° 48′ Virgo par hai.
+
+Shani, Uranus, Neptune aur Pluto ek din mein sirf kuch minutes chalte hain, isliye unki jagah table se copy kar sakte hain. Guru aur Shani is din peeche chalte hain, isliye woh retrograde hain.
 
 ===
-## Part E: time
-%quizfrom 21
-?? Shani pehli baar lautta hai to insaan kitne saal ka hota hai? :: Insaan lagbhag 29 saal ka hota hai.
-?? 40 saal ki age ko birth ke baad ka kaun sa din dikhata hai? :: Use birth ke baad ka chaalis-wa din dikhata hai.
-?? Progressed Chandra ek sign mein kitne time rehta hai? :: Woh lagbhag dhaai saal rehta hai.
-?? Solar return kya hai? :: Woh us pal ka chart hai jab Surya apni birth wali jagah par lautta hai.
-?? Budh retrograde hai. Kya contract sign karna mana hai? :: Nahi. Client use do baar padhta hai aur ek copy rakhta hai.
-?? Transit ka weight sabse zyada kab hota hai? :: Jab woh aise point ko chhoota hai jise progression bhi chhoota hai, ya jab planet wahan ruk jaata hai.
+### Step 3: angles
+Angles ke liye birth place ka [[sidereal time|stars ki ghadi, jo batati hai ki zodiac ki kaun si degree sabse upar hai]] chahiye.
+
+| Part | Time |
+| 16 October 1998 ki shuruaat mein Greenwich ka sidereal time | 1h 37m 14s |
+| Greenwich mein nikla hua time | 9h 50m 00s |
+| In ghanton mein har ghante ke liye lagbhag 10 seconds ka correction | 0h 01m 37s |
+| Delhi ka longitude, 77.2° east, 15 se divide karke | 5h 08m 50s |
+| **Total: birth par Delhi ka sidereal time** | **16h 37m 41s** |
+
+Delhi ke latitude, 28.6° north, ki table of houses is time ko Ascendant aur Midheaven mein badal deti hai.
+
+| Sidereal time | Delhi mein Ascendant |
+| 16h 21m 41s | 26° 01′ Aquarius |
+| **16h 37m 41s** | **1° 17′ Pisces** |
+| 16h 53m 41s | 6° 41′ Pisces |
+
+Isi time ka Midheaven 10° 59′ Sagittarius hai. Table yeh bhi dikhati hai ki birth time kyun important hai. Solah minute pehle Ascendant doosre sign mein hota.
 
 ===
-## Part F: do charts aur client
-%quizfrom 27
-?? Do charts ke beech kaun sa contact happy union ki classical indication hai? :: Ek insaan ka Surya doosre ke Chandra par.
-?? Kya aap Placidus houses ke saath Vimshottari dasha use kar sakte hain? :: Nahi. Aap har method ko akele poora karte hain aur sirf answers compare karte hain.
-?? Client marne ki baat karta hai. Aap kya karenge? :: Aap reading rok denge, client ke saath rahenge, aur 14416 ya 112 par call karenge.
-?? Achhe answer ke teen parts kya hain? :: Woh haan, lekin aur isliye hain.
+### Step 4: houses
+Wahi table of houses angles ke beech ke cusps bhi deti hai.
+
+%data cu_sanjana
+
+Ab har planet ko us aakhri cusp ke baad rakhiye jise woh paar kar chuka hai.
+
+| Planet | Check | House |
+| Chandra, 8° 48′ Virgo | House 7 1° 17′ Virgo se shuru hota hai, aur house 8 12° 08′ Libra se. | 7 |
+| Surya, 22° 49′ Libra | House 8 12° 08′ Libra se shuru hota hai, aur house 9 14° 56′ Scorpio se. | 8 |
+| Guru, 19° 28′ Pisces | House 1 1° 17′ Pisces se shuru hota hai, aur house 2 12° 08′ Aries se. | 1 |
+
+!tip Yeh haath se zindagi mein do ya teen baar kijiye, taaki aapko pata ho ki app kya karti hai. Uske baad app ko calculate karne dijiye, aur sirf date, place, time aur tropical setting check kijiye.
 
 ===
-## Bada question
-%west chart=anita s=380 || **Anita** ki birth 21 November 1975 ko 4:30 AM par Kanpur mein hui. // Question hai, "Kya mujhe kaam par zyada responsibility leni chahiye?" // Teen votes likhiye, aur haan, lekin aur isliye ke saath answer likhiye.
+### Taiyar chart
+%west chart=sanjana s=420 mark=7,10 || **Ascendant** Pisces mein hai, aur Guru apne sign mein house 1 mein hai. // **House 7** mein Chandra aur Mangal hain. // **House 8** mein Surya, Budh aur Shukra hain.
 
-%blank 4
+%data ten_sanjana
 
 ===
-### Ek sample answer
-%data rd_work_anita
+%step read
+### Core
+| Part | Jagah | Iska matlab |
+| Surya | Libra, house 8, fall mein | Woh fairness dhundhti hain, aur unke liye khud ko pehle rakhna hard hai. |
+| Chandra | Virgo, house 7 | Jab woh partner ki practical help kar paati hain, tab unhe safe feel hota hai. |
+| Ascendant | Pisces, Guru ke saath | Log ek soft, hopeful aur generous insaan se milte hain. |
 
-%steps Vote 1, house :: Support kam se kam double hai. Yeh vote haan hai. || Vote 2, natural planet :: Shani Leo mein detriment mein hai, isliye woh weak hai. Yeh vote nahi hai. || Vote 3, time :: Shani 20 April 2028 ko Ascendant ke saamne aata hai aur 6 May 2028 ko apni birth wali jagah se square banata hai. Woh career ke subject ko chhoota hai. Yeh vote haan hai, aur care maangta hai.
+%data el_sanjana
 
-!example "Haan, aap zyada responsibility le sakti hain, kyunki aap apna career apni mehnat se banati hain. Lekin load bhaari hai, aur April aur May 2028 thakane wale honge. Isliye tabhi haan kahiye jab aapke tasks likhe hue hon aur ek purana task hata diya jaaye." Confidence medium hai.
+Earth sabse strong element hai, aur fire mein sirf Pluto hai. Woh care se kaam karti hain, aur kuch maangne se pehle bahut der wait karti hain.
 
-## Aapka score
-| Part | Points | Aapke points |
-| 30 questions | 60 | |
-| Bada question: teen votes | 15 | |
-| Bada question: answer | 15 | |
-| Kind aur safe words | 10 | |
-| Total | 100 | |
+===
+### Weights
+%data wt_sanjana
 
-%cards 3 || {g}80 se 100 :: Aap friends ke saath pehli das readings ke liye ready hain. || {y}60 se 79 :: Apne weak parts ke chapters dobara padhiye. || {b}60 se kam :: Parts 3 aur 5 dobara padhiye, aur practice charts ek baar aur kijiye.
+Mangal aur Guru 3 ke saath lead karte hain. House 7 ka Mangal partnership mein khuli baat aur jhagde dikhata hai. House 1 ka Guru trust aur growth dikhata hai. Koi planet 4 tak nahi pahunchta, isliye koi ek main theme nahi hai.
+
+### Sabse close aspects
+| Aspect | Iska matlab |
+| Mangal square Pluto, 0.9° | Unki will badi hai, aur control ke liye fight possible hai. |
+| Budh sextile Mangal, 1.3° | Woh fast sochti hain aur seedha bolti hain. |
+| Shani square Neptune, 1.4° | Duty aur sapne ek doosre ko disturb karte hain. |
+| Chandra sextile Budh, 2.1° | Feelings ko words mein kaha ja sakta hai. |
+
+^ C. E. O. Carter, The Astrological Aspects
+
+===
+### Houses ke lords
+%data rl_sanjana
+
+Unke questions ke liye chaar lords important hain. Guru house 10 ka lord hai aur house 1 mein hai. Budh house 7 ka lord hai aur house 8 mein hai. Mangal house 9 ka lord hai aur house 7 mein hai. Shukra house 8 ka lord hai aur wahin apne sign mein hai.
+
+===
+%step dasha | Lamba period aur andar ka period
+Western astrology mein dasha nahi hoti. Wahi kaam progressions karte hain. Progressed Surya lamba period hai, aur progressed Chandra andar ka period hai.
+
+| Basic course mein aap jaante hain | Western clock | January 2027 mein Sanjana |
+| Main dasha | Yeh kaam progressed Surya karta hai. Woh ek sign mein lagbhag 30 saal rehta hai. | Woh December 2035 tak Scorpio mein house 9 mein hai. |
+| Andar ki dasha | Yeh kaam progressed Chandra karta hai. Woh ek sign mein lagbhag dhai saal rehta hai. | Woh Virgo mein house 7 mein hai. |
+| Transits | Slow planets ke transits ise dikhate hain. | Shani aur Uranus houses 7 aur 8 ko chhoote hain. |
+| Varshaphal | Solar return | October 2027 se shuru hone wale saal mein Pisces rising hai. |
+
+### Lamba period
+Progressed Surya birth house 9 mein 21° Scorpio par hai. Is lambe period mein woh cheezon ki depth mein jaati hain, aur padhai, travel aur belief se unki duniya badi hoti hai. Progressed Chandra progressed Surya se lagbhag 300° aage hai, isliye 30 saal ka cycle apne aakhri part mein hai. Woh apni zindagi ke purane form par question karti hain aur naya form taiyar karti hain.
+
+### Andar ka period
+%data pe_sanjana
+
+Progressed Chandra June 2025 se house 7 mein hai aur October 2028 tak wahan rehta hai, isliye partnership unke dil ka subject hai. October 2027 mein woh Virgo se Libra mein jaata hai. Mood duty aur correction se harmony ki taraf badalta hai.
+
+%step gochar
+### Slow planets ke transits
+%data th_sanjana
+
+### Is table ko kaise padhein
+%steps Shani aur birth Surya, Shukra :: April 2027 se February 2028 tak Shani house 8 mein dono se opposition banata hai. Love, paise aur trust ka test hota hai. || Uranus aur birth Mangal, Chandra :: May 2027 se May 2028 tak Uranus house 7 se square banata hai. Feelings achanak badalti hain, aur jaldi se jhagde hote hain. || Shani lautta hai :: April 2028 mein Shani house 2 mein apni birth jagah par aata hai. Paise aur duty ke mamle mein woh poori tarah adult banti hain. || Uranus aur Midheaven :: June 2028 mein Uranus Midheaven ke saamne aata hai. Career mein turn aata hai.
+
+===
+### Guru ke transits
+%data tj_sanjana
+
+Guru dikhata hai ki help kahan se aati hai. Woh 1 August 2027 ko Descendant aur 5 September 2027 ko house 7 ke birth Chandra ke upar se nikalta hai. Shaadi ki baat karne ke liye yeh hafte sabse achhe hain. Usi saal Shani press karta hai, isliye help aur test saath aate hain.
+
+### October 2027 se saal
+| Return chart mein | Iska matlab | Points |
+| Pisces rising hai, jaise birth chart mein. | Saal personal aur important hai. | +3 |
+| Guru return Ascendant ka lord hai aur house 7 mein hai. | Woh saal ko direction de sakti hain. | +2 |
+| Guru return ke Descendant par hai. | Help aur khushi paas hain. | +3 |
+| Surya, Budh aur Shukra house 8 mein hain. | Shared paisa aur trust saal ko lead karte hain. | +4 |
+
+%step weigh
+Har question ko uske apne teen votes milte hain: house, natural planet aur time.
+
+### Question 1: Kya mujhe job badalni chahiye?
+%data rd_work_sanjana
+
+%steps Vote 1, house :: Support kaafi zyada hai. Growth ke liye yeh vote haan hai. || Vote 2, natural planet :: Shani fall mein hai, uska ek easy aur teen hard aspects hain. Yeh vote nahi hai. || Vote 3, time :: Shani 9 February 2027 ko Midheaven se trine banata hai, aur position secure hoti hai. Yeh vote haan hai. || Votes giniye :: Teen mein se do votes haan hain, isliye confidence medium hai.
+
+===
+### Question 2: Kya yeh shaadi ke liye achha time hai?
+%data rd_love_sanjana
+
+%steps Vote 1, house :: Support ke 7 points hain aur pressure ke 5. Yeh vote haan hai, aur dono sides sach hain. || Vote 2, natural planet :: Shukra apne sign mein hai aur uska koi hard aspect nahi hai. Yeh vote haan hai. || Vote 3, time :: Andar ka period house 7 mein hai, aur Guru August aur September 2027 mein wahan se nikalta hai. Usi saal Shani Shukra ka test karta hai. Yeh vote haan hai, test ke saath. || Votes giniye :: Teeno votes haan hain. House mein pressure bhi hai, isliye aap medium se high kehte hain.
+
+===
+### Question 3: Kya unki family mujhe accept karegi?
+%data rd_inlaws_sanjana
+
+%steps Vote 1, house :: Guru house 10 ka lord hai aur apne sign mein hai. Yeh vote haan hai. || Vote 2, natural planet :: Shukra aur Guru dono apne signs mein hain. Yeh vote haan hai. || Vote 3, time :: Guru 15 September 2027 ko Midheaven se square banata hai, isliye baatcheet mein sahi limit chahiye. Yeh vote open hai. || Votes giniye :: Do votes haan hain, isliye confidence medium hai.
+
+### Question 4: Kya main ek din abroad kaam kar sakti hoon?
+%data rd_travel_sanjana
+
+%steps Vote 1, house :: Mangal house 9 ka lord hai aur house 7 mein hai. Yeh vote haan hai. || Vote 2, natural planet :: Guru apne sign mein house 1 mein hai. Yeh vote haan hai. || Vote 3, time :: Lamba period house 9 mein hai. Shani 26 May 2028 aur 3 December 2028 ko Mangal se trine banata hai. May 2028 se yeh vote haan hai. || Votes giniye :: Subject ke liye teeno votes haan hain, aur time May 2028 se shuru hota hai.
+
+%step answer
+!ask Medium | Kya mujhe job badalni chahiye? :: Haan, aapka kaam aapki apni mehnat se grow kar sakta hai, aur technology aap par suit karti hai. Lekin achanak resign karna risky hai, kyunki April 2028 tak paise aur duty ka test hota hai. Isliye February 2027 mein apni company mein better role maangiye. Bahar tabhi dekhiye jab haath mein signed offer ho, aur June 2028 ko badlaav ke time ki tarah yaad rakhiye.
+!ask Medium | Kya yeh shaadi ke liye achha time hai? :: Haan, in saalon ka subject partnership hai, aur love shaadi tak badh sakta hai. Lekin February 2028 tak paise aur trust par honest baat zaroori hai, aur jhagde jaldi shuru hote hain. Isliye August aur September 2027 mein shaadi, ghar aur paise ki baat kijiye. Date tabhi decide kijiye jab aap dono in baaton par agree karein.
+!ask Medium | Kya unki family mujhe accept karegi? :: Haan, chart ek stable aur reliable family dikhata hai. Lekin aapke chart se koi unki feelings nahi padh sakta. Isliye pehle unhe apni family se baat karne dijiye, phir das ke bajaye ek clear wish lekar jaaiye.
+!ask High | Kya main ek din abroad kaam kar sakti hoon? :: Haan, door ki jagahein aapki zindagi ka part hain. Lekin koi chart visa ka promise nahi de sakta. Isliye 2027 ko certificate aur language ke liye use kijiye, aur May 2028 se official websites se apply kijiye.
+
+### Chaaron answers ko jodiye
+| Time | Pehle kya aata hai |
+| February 2027 | Better role maangiye. |
+| April se July 2027 | Shaanti se baat kijiye, aur jaldi mein kuch sign mat kijiye. |
+| August aur September 2027 | Shaadi, ghar aur paise ki baat kijiye. |
+| October 2027 se April 2028 | Savings banaiye, aur saath ke plan ko test kijiye. |
+| May 2028 se | Career aur abroad kaam ko phir se dekhiye. |
+
+%step remedy
+### Remedies ko weigh kijiye
+Teen planets unke questions ko press karte hain. Chapter 38 ki list se unhe points dijiye.
+
+| Planet | Reasons | Points |
+| Shani | Birth Surya se uska opposition hai, aur 2027 aur 2028 mein woh Surya, Shukra aur apni birth jagah ko chhoota hai. | +5 |
+| Budh | Woh house 7 ka lord hai aur house 8 mein hai. | +3 |
+| Mangal | Woh house 7 mein hai aur jhagde laata hai. | +2 |
+
+Shani ke points sabse zyada hain, isliye uski remedy main hai. Surya se akela hard aspect special combination mein pehle se shaamil hai, isliye aap use dobara count nahi karte.
+
+### Teen remedies
+%pick saturn :: Shani birth chart aur transits dono mein press karta hai. Din ka order uske test ka answer hai. || h7 :: Andar ke period ka subject partnership hai. Fixed baatcheet se Mangal har baat ko jhagda nahi bana paata. || turanus :: Uranus May 2028 tak Chandra aur Mangal ko chhoota hai. Wait karne se unki job aur unka rishta safe rehte hain.
+
+%step close
+!example "Aap bahut duty uthati hain aur khud par doubt karti hain. Aapke chart mein Shani Surya ke saamne hai, aur 2027 aur 2028 mein woh phir is jagah aata hai. Chaalees din tak sabse hard kaam pehle pachchees minute kijiye, aur ek fixed time par kaam band kijiye. Saturday ko kisi buzurg ko time dijiye. Shani order aur age dikhata hai, isliye aap uski achhi side ki practice karti hain. Chaalees din baad hum saath mein aapka calendar dekhenge."
+
+### Chaalees din baad
+| Yeh poochiye | Agar answer haan hai | Agar answer nahi hai |
+| Kya aapne zyada din habits ki? | Jisse sabse zyada help mili, woh rakhiye. | Habit ko chhota kijiye. |
+| Kya partner se ek baat better hui? | Use har hafte kijiye. | Poochiye ki kya problem aayi. |
+| Kya aapne better role maanga? | Answer aur date likhiye. | Saath mein nayi date chuniye. |
+
+!together Andar ka period question ke house mein hai, aur Guru usi house se nikalta hai. :: Subject khula hai, aur action ke liye yeh hafte sabse achhe hain. ^ Modern practice
+!together Guru subject ko help karta hai, aur usi saal Shani uska test karta hai. :: Answer condition ke saath haan hai. Condition bataiye. ^ Modern practice
+!together Ek client ke do questions same mahine mein action maangte hain. :: Steps ko time ke order mein rakhiye, aur har mahine ko ek main step dijiye. ^ Modern practice
+
+!mistake Aap Greenwich ki tables ke saath seedha Indian time use karte hain. :: Pehle 5 ghante 30 minute ghataiye.
+!mistake Aap Western dasha dhundhte hain. :: Lambe period ke liye progressed Surya aur andar ke period ke liye progressed Chandra use kijiye.
+!mistake Aap chaar questions ka ek general answer dete hain. :: Har question ko uske apne teen votes dijiye.
+
+!point Order hamesha yahi hai: chart, insaan, time, question, answer aur remedy.
+!point Lamba period background deta hai, andar ka period mood deta hai, aur transit mahina deta hai.
+!point Har remedy isi chart ke kisi planet, house ya time signal se judi hoti hai.
+
+?? Greenwich ki tables use karne se pehle pehla step kya hai? :: Aap Indian time mein se 5 ghante 30 minute ghatate hain.
+?? Andar ki dasha ka kaam kaun si Western clock karti hai? :: Progressed Chandra yeh kaam karta hai.
+?? Sanjana ko Mangal ki jagah Shani ki remedy kyun milti hai? :: Shani birth chart aur transits dono mein press karta hai, isliye uske points zyada hain.

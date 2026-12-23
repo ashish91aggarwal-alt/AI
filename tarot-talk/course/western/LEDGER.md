@@ -11,3 +11,7 @@
 | The first quick notes held only a selection, so topics, combined results, mistakes and points were missing. | Every topic is printed from the main course. | The build stops if a chapter is missing in the notes |
 | One combined result joined two conditions that cannot be true together. | It was replaced. | Reading all computed sums |
 | Tables about one made-up person came into the notes as general meanings. | They are listed as WORKED and left out. | Reading |
+| The subject chapters gave no remedies, and free advice could grow without limit. | One fixed set in Chapter 38, and every other place gives only its numbers. | The build resolves each remedy number |
+| The body map in Chapter 27 carried a column of habits that worked as remedies outside the fixed set. | The column was removed. | Search for "habit" |
+| "Gochar" was used in Hinglish sentences. | "Transits", with gochar only in the step title. | Style check of the kit |
+| Three client chapters opened with a nearly empty page. | A table on where to look for these questions. | Viewing the pages |
