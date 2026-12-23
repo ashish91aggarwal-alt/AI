@@ -41,3 +41,13 @@ Checks: `node pairs.js` (both editions have the same drawings, tables, sources a
 | Practice, Ekta | The birth time stood on the border of two signs | New birth time |
 
 The answers of the drills are worked out by `drills.js` from `lk.js`, so they follow the tables of the book. `quick.sh en` writes the page numbers for the quick notes.
+
+### Hinglish round
+
+| Place | Mistake or gap | Fix |
+| --- | --- | --- |
+| All chapters, words-hi.js, drills.js | Words from the refreshed word list were still old, such as sawaal, jawab, kismat, aadat, madad, kamzor | Replaced everywhere: question, answer, luck, habit, help, weak |
+| Ch 16, 19, 25, 31, 32, 36 | The additions of the English edition were missing | Same additions, same sources |
+| Practice, Set 5 | Moon chart was called Chandra chart | Moon chart, as in Ch 29 |
+| Practice, drills | Month and mahina were both used | Mahina everywhere |
+| Practice, Sets 5 and 8 | Two planet names touched in the head of a narrow table | Smaller head in both editions |
