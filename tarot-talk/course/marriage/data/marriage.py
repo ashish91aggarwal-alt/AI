@@ -1,11 +1,12 @@
 """Works out every marriage fact used in this course for each person in people.json: Navamsha, Upapada, Darakaraka, Mangal check,
-7th cusp sub lord, marriage periods and Jupiter windows. Writes marriage.json.  Needs charts.json and score.json.  Usage: python marriage.py"""
+7th cusp sub lord, marriage periods and Jupiter windows. Writes marriage.json.  Needs charts.json and score.json.  Usage: python marriage.py [folder with people.json]"""
 import sys,os,json
 from datetime import datetime,timedelta,date
 H=os.path.dirname(os.path.abspath(__file__));E=os.path.join(H,"../../../astro-engine");sys.path[:0]=[E+"/engine",E+"/rules"]
 from chart import BirthData,vedic_chart,kp_chart,navamsa_sign,SIGNS
 import jaimini as J,matching as MT,swisseph as swe
 from strength import ashtakavarga
+H=os.path.abspath(sys.argv[1]) if len(sys.argv)>1 else H
 P=json.load(open(H+"/people.json"));SC=json.load(open(H+"/score.json"))
 LORD="Mars Venus Mercury Moon Sun Mercury Venus Mars Jupiter Saturn Saturn Jupiter".split()
 def d9deg(l):return (l*9)%30
@@ -79,6 +80,11 @@ for k,t in P.items():
     if so["Jupiter"]==ms or (ms-so["Jupiter"])%12+1 in(5,7,9):ex.append("jupiter")
     if any(ms in HS.get(h,()) for h in mh.values()):ex.append("pair")
     simple=dict(ulm=ulm,uln=n12+1,ul0=u0,ulp=p12,s12=s12,card=card,votes=[v1,v2,v3],win=win,mars=dict(h=mh,sign=ms,has=[f for f,h in mh.items() if h in BAD],ex=ex))
+    # images of houses 1 and 7 (Arudha Lagna and A7) with the same simple count as the Upapada, and the points of Venus sign by sign
+    def image(st):
+        q=so[LORD[st]];z=(2*q-st)%12
+        return (z+9)%12 if z in(st,(st+6)%12) else z
+    simple["a7s"]=image(s7);simple["al"]=image(L);simple["vpts"]=av["bav"]["Venus"]
     simple["lon"]={n:round(x,4) for n,x in lon.items()}|{"rising":round(c["lagna"]["longitude"],4)}
     out[k]=simple|dict(lagna=L,s7=s7,l7=l7,l7house=(so[l7]-L)%12+1,l7sign=so[l7],l7nav=nav[l7],navL=nl,nav={n:[x,(x-nl)%12+1,round(d9deg(lon[n]),1)] for n,x in nav.items()},
       nav7=(nl+6)%12,nav7lord=LORD[(nl+6)%12],vargottama=[n for n in lon if so[n]==nav[n]],ul=ul,ulhouse=(ul-L)%12+1,ullord=LORD[ul],l12=l12,l12sign=so[l12],a7=SIGNS.index(u["arudha_padas"]["A7"]["sign"]),
@@ -89,10 +95,10 @@ for k,t in P.items():
 out["_go"]=GO
 # Navamsha charts, charts counted from the Moon and Upapada charts are added to charts.json, so that the book can draw them
 CH=json.load(open(H+"/charts.json"));CH={k:v for k,v in CH.items() if "_" not in k}
-def pack(base,pos):return dict(lagna=dict(sign=SIGNS[base]),planets=[dict(name=n,sign=SIGNS[x],house=(x-base)%12+1) for n,x in pos.items()])
+def pack(k,base,pos):return dict(birth=CH[k]["birth"],lagna=dict(sign=SIGNS[base]),planets=[dict(name=n,sign=SIGNS[x],house=(x-base)%12+1) for n,x in pos.items()])
 for k,v in list(out.items()):
     if k[0]=="_":continue
     pp={p["name"]:SIGNS.index(p["sign"]) for p in CH[k]["planets"]}
-    CH[k+"_d9"]=pack(v["navL"],{n:x[0] for n,x in v["nav"].items()});CH[k+"_moon"]=pack(pp["Moon"],pp);CH[k+"_ul"]=pack(v["ulm"],pp)
+    CH[k+"_d9"]=pack(k,v["navL"],{n:x[0] for n,x in v["nav"].items()});CH[k+"_moon"]=pack(k,pp["Moon"],pp);CH[k+"_ul"]=pack(k,v["ulm"],pp)
 json.dump(CH,open(H+"/charts.json","w"),indent=0)
 json.dump(out,open(H+"/marriage.json","w"),indent=0,default=str);print(len(out)-1)

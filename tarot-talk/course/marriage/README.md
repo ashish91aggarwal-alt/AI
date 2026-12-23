@@ -4,3 +4,7 @@ A complete topic course for students who finished the basic course. English is i
 - `en/facts.js`: tables printed with `%data` (marriage card, Navamsha, dasha links, windows). `hi/` uses the same file.
 - Build: `cd ../kit && NODE_PATH=$(npm root -g) node make.js ../marriage/en` (or `hi`). PDFs go to `out/`, which is not committed.
 - All readings are for 22 December 2026. Jupiter and Saturn dates are in `data/marriage.json`.
+- `practice/`: 32 other made-up people for the practice sheets, their numbers and `drills.js` (questions and answers in both languages). Rebuild with `charts.py`, `score.py` and `data/marriage.py practice`.
+- `en-practice/`, `hi-practice/`: practice sheet book. `en-quick/`, `hi-quick/`: quick notes. Build them like the course.
+- After the course is built again, run `quick-pages.py`, so that the quick notes point to the right pages.
+- `LEDGER.md`: what the second edition added, corrected or left out.

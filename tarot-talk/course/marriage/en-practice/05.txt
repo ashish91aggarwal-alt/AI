@@ -1,0 +1,121 @@
+@level 3 | Build it by hand | Make the points, the second chart and the months yourself. | Make a Navamsha from degrees; Work out all the special points of one person; Fill a timing sheet from the dasha to the sentence
+@ch 5 | Charts and points by hand | An app is quick, but your own hand teaches you what the app is doing.
+%sheets
+%sheet hard | 8 | 35 | Navamsha by hand: Madhav
+Madhav's rising degree is Aries 5.6. Find the part of each planet, then its sign, and then draw the chart. Write the house of each planet from the rising sign of the Navamsha.
+%drill degrees chart=madhav
+| Planet{16} | Part | Counting starts from | Navamsha sign | House |
+| Rising sign |  |  |  |  |
+| Sun |  |  |  |  |
+| Moon |  |  |  |  |
+| Mars |  |  |  |  |
+| Mercury |  |  |  |  |
+| Jupiter |  |  |  |  |
+| Venus |  |  |  |  |
+| Saturn |  |  |  |  |
+| Rahu |  |  |  |  |
+| Ketu |  |  |  |  |
+%emptychart
+@@ The rising degree lies in part 2. The rising sign of the Navamsha is **Taurus**.
+@@ %data nav_madhav
+@@ %kundli s=250 chart=madhav_d9 hl=7b || **Madhav's Navamsha.** // House 7 is Scorpio, and its lord is Mars. // Venus, the lord of house 7 at birth, falls in Sagittarius.
+%sheet hard | 8 | 35 | Navamsha by hand: Qasim
+Qasim's rising degree is Leo 11.5. Find the part of each planet, then its sign, and then draw the chart. Write the house of each planet from the rising sign of the Navamsha.
+%drill degrees chart=qasim
+| Planet{16} | Part | Counting starts from | Navamsha sign | House |
+| Rising sign |  |  |  |  |
+| Sun |  |  |  |  |
+| Moon |  |  |  |  |
+| Mars |  |  |  |  |
+| Mercury |  |  |  |  |
+| Jupiter |  |  |  |  |
+| Venus |  |  |  |  |
+| Saturn |  |  |  |  |
+| Rahu |  |  |  |  |
+| Ketu |  |  |  |  |
+%emptychart
+@@ The rising degree lies in part 4. The rising sign of the Navamsha is **Cancer**.
+@@ %data nav_qasim
+@@ %kundli s=250 chart=qasim_d9 hl=7b || **Qasim's Navamsha.** // House 7 is Capricorn, and its lord is Saturn. // Saturn, the lord of house 7 at birth, falls in Aquarius.
+%sheet hard | 8 | 35 | Navamsha by hand: Varun
+Varun's rising degree is Capricorn 25.3. Find the part of each planet, then its sign, and then draw the chart. Write the house of each planet from the rising sign of the Navamsha.
+%drill degrees chart=varun
+| Planet{16} | Part | Counting starts from | Navamsha sign | House |
+| Rising sign |  |  |  |  |
+| Sun |  |  |  |  |
+| Moon |  |  |  |  |
+| Mars |  |  |  |  |
+| Mercury |  |  |  |  |
+| Jupiter |  |  |  |  |
+| Venus |  |  |  |  |
+| Saturn |  |  |  |  |
+| Rahu |  |  |  |  |
+| Ketu |  |  |  |  |
+%emptychart
+@@ The rising degree lies in part 8. The rising sign of the Navamsha is **Leo**.
+@@ %data nav_varun
+@@ %kundli s=250 chart=varun_d9 hl=7b || **Varun's Navamsha.** // House 7 is Aquarius, and its lord is Saturn. // Moon, the lord of house 7 at birth, falls in Leo.
+%sheet medium | 9, 10 | 25 | All the special points: Nandini
+%drill person chart=nandini size=280
+%drill degrees chart=nandini
+| Point | My count | Result |
+| Upapada |  |  |
+| House 2 from the Upapada |  |  |
+| Arudha Lagna |  |  |
+| A7 |  |  |
+| Distance from the Arudha Lagna to the A7 |  |  |
+| Darakaraka |  |  |
+
+**What these points say together:**
+%blank 3
+@@ | Point{26} | Steps | Result{16} |
+@@ | Upapada | House 12 is Aries. Its lord Mars is in Cancer. The count is 4, and the second count reaches Libra. The second exception applies, so take the fourth sign from the start.  | **Cancer** |
+@@ | House 2 from it | Count one sign further. | Leo |
+@@ | Arudha Lagna | House 1 is Taurus. Its lord Venus is in Aquarius. The count is 10, and the second count reaches Scorpio. The second exception applies, so take the fourth sign from the start.  | **Leo** |
+@@ | A7 | House 7 is Scorpio. Its lord Mars is in Cancer. The count is 9, and the second count reaches Pisces.  | **Pisces** |
+@@ | Distance | Count from the Arudha Lagna to the A7. | 8 |
+@@ | Darakaraka | It has 5.7 degrees, which is the lowest. | Moon |
+@@ **Together:** The partner has a caring side, because the Darakaraka is the Moon. Others may talk, so private matters should stay private.
+%sheet medium | 9, 10 | 25 | All the special points: Sameer
+%drill person chart=sameer size=280
+%drill degrees chart=sameer
+| Point | My count | Result |
+| Upapada |  |  |
+| House 2 from the Upapada |  |  |
+| Arudha Lagna |  |  |
+| A7 |  |  |
+| Distance from the Arudha Lagna to the A7 |  |  |
+| Darakaraka |  |  |
+
+**What these points say together:**
+%blank 3
+@@ | Point{26} | Steps | Result{16} |
+@@ | Upapada | House 12 is Virgo. Its lord Mercury is in Scorpio. The count is 3, and the second count reaches Capricorn.  | **Capricorn** |
+@@ | House 2 from it | Count one sign further. | Aquarius |
+@@ | Arudha Lagna | House 1 is Libra. Its lord Venus is in Sagittarius. The count is 3, and the second count reaches Aquarius.  | **Aquarius** |
+@@ | A7 | House 7 is Aries. Its lord Mars is in Sagittarius. The count is 9, and the second count reaches Leo.  | **Leo** |
+@@ | Distance | Count from the Arudha Lagna to the A7. | 7 |
+@@ | Darakaraka | It has 6.9 degrees, which is the lowest. | Sun |
+@@ **Together:** The partner has dignity and wants respect, because the Darakaraka is the Sun. The couple is seen as a pair.
+%sheet hard | 15 | 25 | Count the houses of a period
+%drill person chart=pallavi size=270
+Write the house where each planet sits and the houses that it owns. Then mark the houses for marriage (2, 7, 11 and 5) and against it (1, 6 and 10).
+| Planet | Sits in | Owns | For | Against |
+| Sun |  |  |  |  |
+| Moon |  |  |  |  |
+| Mars |  |  |  |  |
+| Mercury |  |  |  |  |
+| Jupiter |  |  |  |  |
+| Venus |  |  |  |  |
+| Saturn |  |  |  |  |
+Which two planets would make the best period together?
+%blank 2
+@@ | Planet | Sits in | Owns | For | Against |
+@@ | Sun | 11 | 2 | 2 and 11 | None |
+@@ | Moon | 1 | 1 | None | 1 |
+@@ | Mars | 6 | 5 and 10 | 5 | 6 and 10 |
+@@ | Mercury | 10 | 3 and 12 | None | 10 |
+@@ | Jupiter | 8 | 6 and 9 | None | 6 |
+@@ | Venus | 11 | 4 and 11 | 11 | None |
+@@ | Saturn | 5 | 7 and 8 | 5 and 7 | None |
+%answers
