@@ -18,10 +18,11 @@ const STYLE={spelling:{...ST.spelling,...SX.spelling},banned:[...ST.banned,...(S
 const LEX=[...(B.knowsBasic?[]:ST.terms),...load("lexicon.json",[])];
 const COVER=[B.title,B.subtitle,B.blurb],CH=CJ("charts.json");Object.assign(K.charts,CH);
 const NOLINT=!!B.nolint,paint=h=>h.replace(/#7A1F2B/g,TH.main).replace(/#A8801A/g,TH.gold);
+const PR=B.practice?require("./practice")({M,W,B,BD,charts:CH}):null;
 const files=fs.readdirSync(BD).filter(f=>/^\d.*\.txt$/.test(f)).sort();
 const blocks=[],terms=[],toc=[],stream=[];let level=0,ch=null,where="";
 const esc=s=>s;
-function fmt(s,note=true){return esc(s).replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g,(_,t,d)=>{if(note)terms.push({t,d,ch:ch?ch.n:0});stream.push({def:t,where});return `<b class="term" data-term="${t}">${t}</b> (${d})`;}).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/\{p(\d+)\}/g,(_,n)=>`<a class="pr" data-ref="ch${n}" href="#ch${n}">${W.page} 000</a>`);}
+function fmt(s,note=true){return esc(s).replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g,(_,t,d)=>{if(note)terms.push({t,d,ch:ch?ch.n:0});stream.push({def:t,where});return `<b class="term" data-term="${t}">${t}</b> (${d})`;}).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/\{([psa])(\d+)\}/g,(_,k,n)=>{const id={p:"ch",s:"sh",a:"an"}[k]+n;return `<a class="pr" data-ref="${id}" href="#${id}">${W.page} 000</a>`;});}
 const plain=s=>s.replace(/<style[\s\S]*?<\/style>/g," ").replace(/<[^>]+>/g," ");
 function push(html,o={}){[].concat(html).forEach((h,i)=>blocks.push({html:paint(h),level,run:ch?`${ch.n?`${W.chapter} ${ch.n}: `:""}${ch.t}`:LV[level][1],...o,keep:o.keep||false}));}
 const NAMES=W.box;
@@ -61,6 +62,7 @@ function parse(txt,file){txt=expand(txt);if(!NOLINT)lint(txt,file);const L=txt.s
     else if(m=l.match(/^%(\w+)\s*(.*)$/)){let a=m[2];while(i<L.length&&/^\s*\|\|/.test(L[i])){a+=" "+L[i].trim();i++;}
       if(m[1]==="quizfrom"){qfrom=+a;continue;}
       if(m[1]==="glossary"){glossary();continue;}
+      if(m[1]==="answerhead"){const [n,h]=a.split(" | ");push(`<h2 class="anh" id="an${n}" data-t="${h}"><i>${n}</i>${h}<small>${fmt(W.practice.sheet+": {s"+n+"}")}</small></h2>`,{keep:true});continue;}
       if(m[1]==="toc"){push("",{toc:true});continue;}
       if(!K.C[m[1]])throw Error(where+" component "+m[1]);push(K.C[m[1]](a,fmt));}
     else if(l.startsWith("- ")||/^\d+\. /.test(l)){const ol=!l.startsWith("- "),it=[l];while(i<L.length&&(ol?/^\d+\. /:/^- /).test(L[i])){it.push(L[i]);i++;}push(`<${ol?'ol class="q"':"ul"}>${it.map(x=>`<li>${fmt(x.replace(/^(- |\d+\. )/,""))}</li>`).join("")}</${ol?"ol":"ul"}>`);}
@@ -68,7 +70,7 @@ function parse(txt,file){txt=expand(txt);if(!NOLINT)lint(txt,file);const L=txt.s
       const cell=r=>r.replace(/\[\[([^|\]]+)\|/g,"[[$1\u0001").replace(/^\||\|$/g,"").split("|").map(x=>fmt(x.replace(/\u0001/g,"|").trim()));const h=cell(rows[0]);
       const pb=blocks[blocks.length-1];if(pb&&/^<p>/.test(pb.html)&&pb.html.length<260)pb.keep=true;   // a short line that introduces a table stays with it
       const plain=x=>x.replace(/<[^>]+>/g,"").length,body=rows.slice(1).map(cell),lead=h.length<5&&body.some(c=>plain(c[0])>32)&&body.every(c=>c.slice(1).every(x=>plain(x)<13));   // long first column with short values beside it
-      push(`<table class="gt n${h.length}${lead?" lead":body.length&&h.length<5&&body.every(c=>/^\d{1,2}$/.test(c[0]))?" num":""}"><thead><tr>${h.map(x=>`<th>${x}</th>`).join("")}</tr></thead><tbody>${rows.slice(1).map(r=>{const c=cell(r);if(c.length!==h.length)throw Error(where+" table columns "+r);return `<tr${c.slice(1).every(x=>!x)?' class="fill"':''}><th>${c[0]}</th>${c.slice(1).map(x=>`<td>${x}</td>`).join("")}</tr>`}).join("")}</tbody></table>`,{table:true});}
+      push(`<table class="gt n${h.length}${lead?" lead":body.length&&h.length<5&&body.every(c=>/^\d{1,2}$/.test(c[0]))?" num":""}"><thead><tr>${h.map(x=>{const w=x.match(/^(.*)\{(\d+)\}$/);return w?`<th style="width:${w[2]}%">${w[1]}</th>`:`<th>${x}</th>`;}).join("")}</tr></thead><tbody>${rows.slice(1).map(r=>{const c=cell(r);if(c.length!==h.length)throw Error(where+" table columns "+r);return `<tr${c.slice(1).every(x=>!x)?' class="fill"':''}><th>${c[0]}</th>${c.slice(1).map(x=>`<td>${x}</td>`).join("")}</tr>`}).join("")}</tbody></table>`,{table:true});}
     else if(l.startsWith("@")||l.startsWith("!")||l.startsWith("?"))throw Error(where+" bad line "+l.slice(0,60));
     else push(`<p>${fmt(l)}</p>`);
     if(!l.startsWith("@level")&&!l.startsWith("@ch")&&!l.startsWith("@sec")&&!l.startsWith("%toc"))stream.push({txt:L.slice(i0,Math.max(i,i0+1)).join(" ").trim(),where});
@@ -76,7 +78,8 @@ function parse(txt,file){txt=expand(txt);if(!NOLINT)lint(txt,file);const L=txt.s
 function glossary(){const seen={};terms.forEach(t=>{const k=t.t.toLowerCase();if(!seen[k])seen[k]=t;});const g=Object.values(seen).sort((a,b)=>a.t.localeCompare(b.t));
   for(let i=0;i<g.length;i+=2)push(`<div class="gl">${g.slice(i,i+2).map(t=>`<div><b>${t.t[0].toUpperCase()+t.t.slice(1)}</b> <span>${t.d}</span> <a data-refterm="${t.t}">p.000</a></div>`).join("")}</div>`);}
 const known=[]; // words explained in chapters that are left out of a part build
-for(const f of files){const n=+f.slice(0,2);if(n<range[0]||n>range[1]){if(n<range[0])(fs.readFileSync(BD+"/"+f,"utf8").match(/\[\[[^|\]]+\|/g)||[]).forEach(x=>known.push(x.slice(2,-1)));continue;}parse(fs.readFileSync(BD+"/"+f,"utf8"),f);}
+for(const f of files){const n=+f.slice(0,2);let src=fs.readFileSync(BD+"/"+f,"utf8");if(PR)src=PR.expand(src,f);if(n<range[0]||n>range[1]){if(n<range[0])(fs.readFileSync(BD+"/"+f,"utf8").match(/\[\[[^|\]]+\|/g)||[]).forEach(x=>known.push(x.slice(2,-1)));continue;}parse(src,f);}
+if(PR&&range[1]>=99&&PR.left().length)throw Error("no %answers line after sheets "+PR.left().join(", "));
 // gate: no astrology word before its explanation. stream keeps reading order (definitions are logged just before their line's text)
 const defd=new Set(),errs=[];const G={};known.forEach(d=>{for(const [k,re] of LEX)if(new RegExp(`^(${re})$`,"i").test(d))defd.add(k);defd.add(d.toLowerCase());});
 if(!NOLINT)stream.forEach((s,ix)=>{if(s.def){for(const [k,re] of LEX)if(new RegExp(`^(${re})$`,"i").test(s.def))defd.add(k);defd.add(s.def.toLowerCase());return;}
@@ -85,7 +88,7 @@ if(!NOLINT)stream.forEach((s,ix)=>{if(s.def){for(const [k,re] of LEX)if(new RegE
 const fdir=__dirname+"/fonts";
 const face=(fam,pkg,w,sub="latin",st="normal")=>`@font-face{font-family:"${fam}";font-weight:${w};font-style:${st};src:url(data:font/woff2;base64,${fs.readFileSync(`${fdir}/${pkg}-${sub}-${w}-${st}.woff2`).toString("base64")})}`;
 const fonts=[face("Cinzel","cinzel",600),face("Cinzel","cinzel",700),...[400,500,600,700].map(w=>face("Poppins","poppins",w)),face("Noto Sans Symbols","noto-sans-symbols",500,"symbols")].join("\n");
-const css=`:root{--main:${TH.main};--deep:${TH.deep};--gold:${TH.gold};--shine:${TH.shine};--paper:${TH.paper}}`+fs.readFileSync(__dirname+"/book.css","utf8")+(B.css||"");
+const css=`:root{--main:${TH.main};--deep:${TH.deep};--gold:${TH.gold};--shine:${TH.shine};--paper:${TH.paper}}`+fs.readFileSync(__dirname+"/book.css","utf8")+(B.practice?"\n.gt tr:has(td:empty){height:39px}.gt tr:has(td:empty)>*{vertical-align:middle}":"")+(B.css||"");
 const cover=K.wheel(235,{gold:TH.shine,pale:"#fbf3da"});
 (async()=>{
  const b=await chromium.launch(),p=await b.newPage({viewport:{width:794,height:1123}});
@@ -118,7 +121,7 @@ const cover=K.wheel(235,{gold:TH.shine,pale:"#fbf3da"});
      const top=(pv0[0]||e).offsetTop/H(),need=e.offsetHeight+pv0.reduce((s,x)=>s+x.offsetHeight+16,0);
      if(q&&top>.5&&need<H()-20){mk(k);pv0.forEach(c=>inn.appendChild(c));inn.appendChild(e);if(!over())continue;}
      const rows=[...e.querySelectorAll("tbody>tr")];const headHTML=e.querySelector("thead").outerHTML,cls=e.className;let tb=e.querySelector("tbody");rows.forEach(r=>r.remove());let moved=false;
-     for(const r of rows){tb.appendChild(r);if(over()){r.remove();const first=!tb.children.length;const old=tb.closest("table");let hd=null;const hs=[...inn.querySelectorAll('h1.sec,h2,h3')].filter(x=>!x.closest('.box,.ks,.gb,.lvl'));const ht=!first&&hs.length?hs.pop().textContent.replace(/ \([^()]*\)$/,''):'';if(first){const pv=old.previousElementSibling;if(pv&&pv.dataset.keep)hd=pv;}mk(k);if(hd)inn.appendChild(hd);if(ht)add(`<h3 class="cont">${ht} (${W.cont})</h3>`);if(first)old.remove();const n=add(`<table class="${cls}">${headHTML}<tbody></tbody></table>`);tb=n.querySelector("tbody");tb.appendChild(r);}}
+     for(const r of rows){tb.appendChild(r);if(over()){r.remove();const first=!tb.children.length;const old=tb.closest("table");let hd=null;const hs=[...inn.querySelectorAll('h1.sec,h2,h3')].filter(x=>!x.closest('.box,.ks,.gb,.lvl'));const ht=!first&&hs.length?(e=>e.dataset.t||e.textContent.replace(/ \([^()]*\)$/,''))(hs.pop()):'';if(first){const pv=old.previousElementSibling;if(pv&&pv.dataset.keep)hd=pv;}mk(k);if(hd)inn.appendChild(hd);if(ht)add(`<h3 class="cont">${ht} (${W.cont})</h3>`);if(first)old.remove();const n=add(`<table class="${cls}">${headHTML}<tbody></tbody></table>`);tb=n.querySelector("tbody");tb.appendChild(r);}}
      continue;}
    if(k.keep)e.dataset.keep=1;
    if(over()){const carry=[];let pv=e.previousElementSibling;while(pv&&pv.dataset.keep){carry.unshift(pv);pv=pv.previousElementSibling;}
@@ -140,7 +143,7 @@ const cover=K.wheel(235,{gold:TH.shine,pale:"#fbf3da"});
   // complete sentences only: running text must end like a sentence, a table cell of four or more words too
   const half=[];if(!NOLINT)pages.forEach((s,i)=>{if(s._o.cls)return;s.querySelectorAll(".in p,.in ul>li,.in ol>li,.in td,.hf span").forEach(e=>{if(e.closest(".can,.lvl,.kcap,.facts,.src")||e.classList.contains("src")||e.querySelector("p"))return;const t=e.textContent.trim(),w=t.split(/\s+/).filter(x=>/[A-Za-z]/.test(x)).length,cell=e.tagName==="TD"||e.tagName==="SPAN";const list=/,/.test(t)&&t.split(/, | and | aur /).every(x=>x.split(" ").length<=4)||/^[A-Z][\w ]+ (Chapter )?\d+[\d.-]*(,|$)/.test(t);if(!w||/_{6}/.test(t)||cell&&(/^The person's own planet/.test(t)||/^Client ka apna planet/.test(t)||w<4||list||/^[+−\d]/.test(t))||/^[\w ,'()/+-]{1,28}:$/.test(t))return;if(!/[.?!:…]["”')]*$/.test(t))half.push(`page ${i+1}: ${t.slice(0,80)}`);});});
   return {half,n:pages.length,tall,wide:wide.slice(0,20),small:[...small].slice(0,10),fill,starts:toc.filter(x=>x.ch).map(x=>{const t=document.getElementById("ch"+x.ch);return x.ch+":"+(t?at(t):"-")}).join(" ")};
- },{blocks,toc,LV,cover,mini:K.kundli(150,{line:TH.shine,bg:TH.deep,sw:1.6}),full:range[0]===0,COVER,W,NOLINT});
+ },{blocks,toc,LV,cover,mini:K.kundli(150,{line:TH.shine,bg:TH.deep,sw:1.6}),full:range[0]===0,COVER,W:JSON.parse(JSON.stringify(W)),NOLINT});
  // a book with any mistake found by the checks is only written as a draft, never as the real PDF
  const name=out+(rep.tall.length||rep.wide.length||rep.small.length||errs.length||style.length||rep.half.length?"-draft":"");
  fs.mkdirSync(OUT,{recursive:true});fs.writeFileSync(`${OUT}/${name}.html`,await p.content());

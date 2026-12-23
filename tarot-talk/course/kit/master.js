@@ -64,4 +64,5 @@ module.exports=(lang,score={})=>{const X=lang==="hi"?HI:EN,W=require("./lang")[l
   D["report_"+n]=()=>[hd(true),...s.planets.map(p=>row([P[p.p],...cells(p,true)]))];
   D["houses_"+n]=()=>[row([h.house,h.sign,h.wherelord,h.sits,h.sees]),...s.houses.map((x,i)=>row([`${x.h} (${HOUSE[i][0]})`,R[x.sign],`${P[x.lord]}, ${X.inh(x.lordHouse).toLowerCase()}`,x.sits.map(k=>P[k]).join(", ")||X.empty,x.sees.map(k=>P[k]).join(", ")||X.nobody]))];}
  Object.assign(D,require("./reference")(lang,{P,R,SW,LAG,DIG,HOUSE,X,row,who,yk:l=>typeof STAR[l]==="string"?STAR[l]:null}));
+ Object.assign(D,require("./empty")(lang,{P,R,SW,row}));
  return {DATA:D,COL,SIGNWORD:X.sign,HOUSE,LAG,SW,R,P,own,role,star,row,score};};
