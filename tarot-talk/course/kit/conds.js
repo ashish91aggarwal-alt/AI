@@ -72,7 +72,7 @@ module.exports=({W,B,charts,score,main=[]})=>{
   const s=b.lastIndexOf(" ^ ");if(s<0)err("has no source, for example ^ Phaladeepika 15.3 or ^ Modern practice");const src=b.slice(s+3).trim();b=b.slice(0,s);
   const i=b.indexOf(" :: ");if(i<0)err("has no ::");const head=b.slice(0,i).trim(),parts=b.slice(i+4).split(/\s(?=~[+~xn!] )/),mean=parts[0].trim(),marks=parts.slice(1).map(x=>[x[1],x.slice(3).trim()]);
   const h=head.match(/^\{([^{}]+)\}\s*(.*)$/);let c=null;try{if(h)c=cond(h[1]);marks.forEach(x=>text(x[1]));text(mean);}catch(e){err(e.message);}
-  if(kind==="combo"&&c&&c.atoms.length<2)err("a combination needs two or more conditions");
+  if(kind==="combo"&&c&&c.atoms.length<2&&!/\+|<>/.test(c.atoms[0].code))err("a combination needs two or more conditions");
   return {kind,tone,pts,src,mean:text(mean),marks:marks.map(x=>[x[0],cap(text(x[1])).replace(/([^.!?…])$/,"$1."),(x[1].match(/^\{([^{}]+)\}/)||[])[1]]),c,say:cap(h?(h[2]||c.say):head).replace(/\.$/,"")+".",where};}
  const MARK={"+":[t("Stronger","Zyada asar"),"up"],"~":[t("Weaker","Kam asar"),"dn"],"x":[t("Cancelled","Cancel"),"no"],"n":["Note",""],"!":[t("Please note","Dhyan rakhiye"),""]};
  const badge=x=>`<b class="pt ${COLUMN[x.tone]}">${x.tone==="+"?"+":x.tone==="-"?"−":"±"}${x.pts}</b>`;
@@ -86,7 +86,7 @@ module.exports=({W,B,charts,score,main=[]})=>{
  // weighing: see README, "Condition lists"
  function weigh(k,o){const c=k?chart(k):null,nos=s=>(s||"").split(",").filter(Boolean).map(Number),L=pick(o),is=x=>c?!!x.c&&x.c.test(c):nos(o.rows).includes(L.indexOf(x)+1);
   if(!c&&!nos(o.rows).every(n=>L[n-1]))throw Error(`%reading needs chart=NAME, or rows=1,3 with numbers up to ${L.length}`);
-  const hit=L.filter(is),covered=hit.filter(x=>x.kind==="combo"&&x.c).map(x=>x.c.codes);
+  const hit=L.filter(is),covered=hit.filter(x=>x.kind==="combo"&&x.c).map(x=>x.c.codes.flatMap(q=>{const m=q.match(/^L(\d+)<>L(\d+)$/);return m?[q,`L${m[1]}@${m[2]}`,`L${m[2]}@${m[1]}`]:[q];})); // an exchange also takes the place of "lord in house" twice
   const rows=hit.filter(x=>x.kind==="combo"||!x.c||!covered.some(cs=>x.c.codes.length&&x.c.codes.every(q=>cs.includes(q)))).map(x=>{const by={"+":o.up,"~":o.down,x:o.off},mk=m=>c?x.marks.find(y=>y[0]===m&&y[2]&&cond(y[2]).test(c)):nos(by[m]).includes(L.indexOf(x)+1)?x.marks.find(y=>y[0]===m):null,off=mk("x"),up=mk("+"),dn=mk("~");
     const stated=x.c&&x.c.codes.some(q=>/=(?!empty)/.test(q)),dv=x.c&&(x.c.atoms[0].code.match(/^!?(D\d+):/)||[])[1],who=x.c&&x.c.who,
      // the lord of a house in a zoom chart is counted from the rising sign of that chart, and the strength of the birth chart does not apply there
@@ -108,6 +108,7 @@ module.exports=({W,B,charts,score,main=[]})=>{
  const opts=s=>{const o={},re=/(\w+)=(\S+)/g;let x;while(x=re.exec(s))o[x[1]]=x[2];return o;};
  const expand=txt=>txt.replace(/^%(reading|listtop) (.+)$/gm,(_,k,s)=>"\n"+(k==="reading"?reading:top)(opts(s)).join("\n")+"\n");
  // the line as the reader sees it, without codes, source and points: this is what the word checks read
- const words=l=>/^!(if|combo) /.test(l)?text(l.replace(/^!\w+ /,"").replace(/\s=[+\-~][1-5]$/,"").replace(/ \^ [^^]*$/,"")).replace(/ ~[+~xn!] /g," "):l.replace(/^%list [\w-]+/,"");
+ // the words that are printed: own words after a code take the place of the code
+ const words=l=>/^!(if|combo) /.test(l)?text(l.replace(/^!\w+ (?:\{[^{}]+\} (?!:: ))?/,"").replace(/\s=[+\-~][1-5]$/,"").replace(/ \^ [^^]*$/,"")).replace(/ ~[+~xn!] /g," "):l.replace(/^%list [\w-]+/,"");
  const count=()=>lists.reduce((s,l)=>{s[l.ch]=(s[l.ch]||0)+l.rows.length;return s;},{});
  return {cond,parse,table,lists,pick,weigh,reading,top,expand,words,text,count,short,verdict,badge,chart};};

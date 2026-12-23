@@ -79,7 +79,7 @@ One line is one condition. Lines that follow each other become one table. The or
 | `Saturn@Moon8` | in house 8 from the Moon (also from Sun, Venus, Jupiter, Saturn, Mars, Mercury) |
 | `Saturn>7`, `Jupiter>L7`, `Saturn>Moon`, `benefic>7` | looks at a house, a lord, a planet |
 | `Moon+Saturn`, `L5+L9` | sit together |
-| `L1<>L9` | exchange signs |
+| `L1<>L9` | exchange signs. An exchange or two lords together can be a `!combo` alone, and an exchange takes the place of the two lines "lord in house" when it is weighed |
 | `Venus=strong` | also middle, weak, exalted, own, debilitated, friend, neutral, enemy, combust, retrograde, vargottama. Strong, middle and weak come from the score card |
 | `7=empty`, `rising=Cancer`, `rising=dual`, `moon=growing` | an empty house, the rising sign or its movement, the growing or shrinking Moon |
 | `D9:Venus=exalted`, `D9:L7@6,8,12` | the same in a zoom chart that is in `charts.json` (D7, D9, D10) |
