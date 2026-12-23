@@ -111,3 +111,17 @@ How the lists were made:
 | Quick notes | Only the strongest conditions were there | Every chapter now has all its conditions, special combinations, combined results, common mistakes and points to remember, printed from the course |
 | Course, all chapters | Only Chapter 15 had common mistakes, and no chapter ended with points to remember | All 40 chapters have both |
 | Course, "When the signs disagree" | The table did not say what much support, much pressure or a close result means for the topic | These lines are in "Combined results" of every chapter with points |
+
+
+## Fifth round, 23 December 2026: remedies and complete consultations
+
+| Where | What was wrong | Fix |
+|---|---|---|
+| Course | Remedies stood in several kinds of tables and boxes, and some schools had none | Every remedy is one numbered line: 165 in the course. Chapter 41 teaches how to choose one and when to give none |
+| Quick notes | A student could not see where the set of remedies ends | One part prints the complete set, with the rule to choose only from it |
+| Course | The case studies answered single questions, without dashas, transits and remedies together | Chapter 42 has six complete consultations with nine fixed steps. The quick notes show all six in short |
+| Consultation of Thomas | The text said that no planet was weak, but the table showed Jupiter and Venus as weak | The reading, the weighing and the remedy now follow the table |
+| Consultation of Usha | The hours of the day were calculated with another ayanamsha | They use the same one as the other charts |
+| Remedies of Vastu and prayer | Lines such as "keep it there" had no meaning outside their table | Every line names the place or the deity |
+| Hinglish remedies | "Modern practice" and "Aaj ki practice" were both used as a source | It is always "Aaj ki practice" |
+| Quick notes | The column for the number was wider than the remedy | The widths are correct |

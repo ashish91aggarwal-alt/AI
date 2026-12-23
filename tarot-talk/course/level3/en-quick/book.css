@@ -1,9 +1,9 @@
 /* every topic of the course in short tables: tight rows, and the lesson page only once, under the title */
 .gt th,.gt td{font-size:16px;line-height:1.32;padding:3.5px 8px}
 .gt.nte td p{line-height:1.32}
-.gt.n3 thead th:first-child{width:40%!important}
+.gt.n3:not(.num):not(.rems) thead th:first-child:not([style]){width:40%!important}
 .gt.together cite{display:none}
-.lsn{display:none}h1+.lsn{display:block}
+.lsn{display:none}h1+.lsn,h4+.lsn{display:block}
 h3,h4{margin-top:8px;margin-bottom:4px}
 .box.pnt{line-height:1.38}
 a.tr{padding-top:2px;padding-bottom:2px;font-size:16px}
