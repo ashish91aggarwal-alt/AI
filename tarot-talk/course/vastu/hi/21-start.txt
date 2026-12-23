@@ -78,6 +78,50 @@ Builder ek hi kaam ke liye bhi din pooch sakta hai. Panchang ke wahi steps in ch
 ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 33 and 140
 Main door ke liye wahi page Ashwini, Rohini, Mrigashira, Pushya, Hasta, Swati, Shravana, Revati aur teeno Uttara nakshatras ko bhi accept karta hai.
 !remember Ghar shuru karne ke liye nauvi tithi se bachte hain, lekin yeh book door lagane ke liye use theek maanti hai. Ek din ek kaam ke liye achha ho sakta hai aur doosre ke liye nahi.
+===
+## Agar yeh ho, to iska matlab yeh hai
+Shuru karne ke minute ka chart banaiye, aur use in lists se padhiye.
+%list start-chart | Starting chart kya batata hai
+!if {rising=Taurus,Leo,Aquarius} :: Yeh fixed sign hai, aur kaam strong rehta hai. ^ Jyotishsar, page 131 =+3
+!if {rising=movable} :: Kaam mein movement aata hai, isliye yeh rising sign chhod dete hain. ^ Vishwakarma Prakash 3.18; Muhurta Chintamani 12.18 =-3
+!if {8=empty} :: Chart saaf hai. ^ Vishwakarma Prakash 3.18 =+3
+!if {benefic@3} :: Kaam tezi se chalta hai. ^ Vishwakarma Prakash 3.53 =+2
+!if {malefic@3} :: Kaam dheere chalta hai, lekin yeh jagah accept hai. ^ Vishwakarma Prakash 3.53; Muhurta Chintamani 12.18 =~1
+!if {Jupiter@4} :: Ghar ko respect milti hai. ^ Vishwakarma Prakash 3.54 =+2
+!if {Mercury@4} :: Ghar ko gain milta hai. ^ Vishwakarma Prakash 3.54 =+2
+!if {Venus@4} :: Ghar ko zameen milti hai. ^ Vishwakarma Prakash 3.54 =+2
+!if {Sun@4} :: Owner friends se dur ho jaata hai. ^ Vishwakarma Prakash 3.54 =-2
+!if {Mars@4} :: Family ki private baatein bahar aati hain. ^ Vishwakarma Prakash 3.54 =-2
+!if {Moon@4} :: Sochna clear nahi rehta. ^ Vishwakarma Prakash 3.54 =-2
+!if {Saturn@4} :: Har side par progress kam hoti hai. ^ Vishwakarma Prakash 3.54 =-2
+!if {Jupiter@9} :: Ghar mein learning aur guests hote hain. ^ Vishwakarma Prakash 3.64 =+2
+!if {Venus@9} :: Ghar mein success hoti hai. ^ Vishwakarma Prakash 3.64 =+2
+!if {Jupiter@10} :: Ghar mein bahut comfort hota hai. ^ Vishwakarma Prakash 3.66 =+2
+!if {Venus@10} :: Ghar mein achhe bed aur seats hoti hain. ^ Vishwakarma Prakash 3.66 =+2
+!if {Sun@10} :: Friends aur relatives badhte hain. ^ Vishwakarma Prakash 3.66 =+2
+!if {Saturn@10} :: Ghar ka achha naam kam hota hai. ^ Vishwakarma Prakash 3.66 =-2
+!if Koi bhi planet house 11 mein hai :: Woh jin cheezon ka planet hai, unmein gain laata hai. ^ Vishwakarma Prakash 3.68 =+1
+!if Koi bhi planet house 12 mein hai :: Woh jin cheezon ka planet hai, un par kharch laata hai. ^ Vishwakarma Prakash 3.68 =-1
+!if Surya se count 1 se 7, ya 19 se 28 hai :: Shuru karne ke liye yeh achha nahi hai. ^ Muhurta Chintamani 12.14 =-2
+!if Surya se count 8 se 18 hai :: Shuru karne ke liye yeh achha hai. ^ Muhurta Chintamani 12.14 =+2
+%list start-combos | Starting chart ke special combinations
+!combo Guru house 1 mein, Surya 6 mein, Budh 7 mein, Shukra 4 mein aur Shani 3 mein hai :: Ghar bahut lambe time tak khada rehta hai. ^ Vishwakarma Prakash 3.23; Muhurta Chintamani 12.22; Jyotishsar, page 134 =+5
+!combo Shukra house 1 mein, Budh 10 mein, Surya 11 mein aur Guru angle house mein hai :: Ghar bahut lambe time tak khada rehta hai. ^ Vishwakarma Prakash 3.23; Muhurta Chintamani 12.23 =+5
+!combo Exalted Shukra house 1 mein hai, ya exalted Guru house 4 mein hai, ya exalted Shani house 11 mein hai :: Ghar ki prosperity lambe time tak rehti hai. ^ Muhurta Chintamani 12.24 =+4
+!combo Rising sign Cancer hai aur usmein Chandra hai, aur Guru angle house mein hai :: Prosperity ghar mein lambe time tak rehti hai. ^ Vishwakarma Prakash 3.30 =+4
+!combo Owner ki chal rahi dasha ka planet weak hai, aur Surya disturbed hai :: Building shuru karne se pehle rukiye. ^ Vishwakarma Prakash 3.39 =-4
+!combo {rising=fixed & 8=empty} :: Pakki shuruaat ki pehli do conditions, dono maujood hain. ~~ {malefic@4} ^ Vishwakarma Prakash 3.18; Muhurta Chintamani 12.18 =+4
+!combo {malefic@8 & malefic@4} :: Do important houses disturbed hain, isliye doosra hour chuniye. ^ Vishwakarma Prakash 3.18 aur 3.54 =-5
+!combo Guru ya Shukra combust hai, aur building nayi hai :: Dono planets phir se dikhne lagein, tab tak rukiye. ^ Vishwakarma Prakash 3.18 aur 10.1 =-4
+%list start-strength | Starting chart mein planet kitna result deta hai
+!if Planet exalted hai :: Woh apna poora result deta hai. ^ Vishwakarma Prakash 3.69 =+4
+!if Planet apne sign mein hai :: Woh teen chauthai result deta hai. ^ Vishwakarma Prakash 3.69 =+3
+!if Planet apne moolatrikona mein hai :: Woh aadha result deta hai. ^ Vishwakarma Prakash 3.69 =+2
+!if Planet friend ke sign mein hai :: Woh ek chauthai result deta hai. ^ Vishwakarma Prakash 3.69 =+1
+!if Planet neutral sign mein hai :: Woh beech ka result deta hai. ^ Vishwakarma Prakash 3.69 =~1
+!if Planet enemy ke sign mein hai :: Achhe result ki jagah woh pareshani deta hai. ^ Vishwakarma Prakash 3.69 =-2
+!if Planet debilitated hai :: Woh kuch nahi deta. ^ Vishwakarma Prakash 3.69 =-3
+===
 ?? Surya Sagittarius mein hai. Khudai kahan se shuru hogi? :: North-east se.
 ?? Surya Leo mein hai. Khudai kahan se shuru hogi? :: South-east se.
 ?? Surya Bharani mein aur Chandra Hasta mein hai. Ginti kya hai? :: Bharani 1 hai, aur Hasta 12 hai. Ginti achhi hai.
