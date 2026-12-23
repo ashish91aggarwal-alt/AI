@@ -1,0 +1,41 @@
+@level 2 | Conditions and meanings | Learn the lists of the course by writing them in your own words. | Say the meaning of a condition without the book; Find a condition in a chart; Weigh support and pressure
+@ch 5 | Lists of the birth chart | First you write the meaning, and then you find the condition.
+%sheets
+%sheet easy | 2 to 4 | 20 | Guests and lookers of house 5
+%drill condmean list=guests,lookers n=10 seed=3
+%sheet easy | 5 | 20 | The lord of house 5 in the houses
+%drill condmean list=lord-places n=10 seed=8
+%sheet medium | 5, 6 | 20 | The strength of the lord, and Jupiter
+%drill condmean list=lord-state,jupiter,second-look n=10 seed=5
+%sheet medium | 13, 14 | 25 | Special combinations of support and delay
+%drill condmean list=support-combinations,patience-combinations n=9 seed=2
+%sheet medium | 2 to 6 | 20 | What is present in Smita's chart?
+%drill condfind chart=smita list=guests,lookers,lord-places,lord-state,jupiter n=10 seed=4
+%sheet medium | 2 to 6 | 20 | What is present in Santosh's chart?
+%drill condfind chart=santosh list=guests,lookers,lord-places,lord-state,jupiter,second-look n=10 seed=6
+%sheet hard | 2 to 6, 16 | 30 | Weigh the birth chart of Lakshmi
+%drill condweigh chart=lakshmi list=houses,houses-combinations,guests,lookers,guests-combinations,lord-places,lord-state,lord-combinations,jupiter,jupiter-combinations,second-look rows=9
+%sheet hard | 2 to 6, 16 | 30 | Weigh the birth chart of Naina
+%drill condweigh chart=naina list=houses,houses-combinations,guests,lookers,guests-combinations,lord-places,lord-state,lord-combinations,jupiter,jupiter-combinations,second-look rows=9
+%answers
+@ch 6 | Lists of D7, of the child and of time | These lists give you the words for the second half of a session.
+%sheets
+%sheet easy | 9 | 20 | The lines of D7
+%drill condmean list=d7-lords,d7-guests n=10 seed=7
+%sheet medium | 9, 16 | 25 | Weigh the D7 of Peter
+%kundli s=235 chart=peter zoom=D7 hl=5n || This is the D7 of **Peter.** // Use this chart, and leave the birth chart below aside.
+%drill condweigh chart=peter list=d7-lords,d7-guests,d7-combinations rows=6
+%sheet medium | 9, 16 | 25 | Weigh the D7 of Kamal
+%kundli s=235 chart=kamal zoom=D7 hl=5n || This is the D7 of **Kamal.** // Use this chart, and leave the birth chart below aside.
+%drill condweigh chart=kamal list=d7-lords,d7-guests,d7-combinations rows=5
+%sheet easy | 17 | 20 | The meaning of a period
+%drill condmean list=dashas,dashas-combinations n=10 seed=9
+%sheet easy | 26 | 15 | The picture in the parent's mind
+%drill condmean list=picture n=10 seed=13
+%sheet easy | 27 | 20 | The nature of a child
+%drill condmean list=child-rising,child-moon,child-moon-company n=10 seed=21
+%sheet easy | 28, 29 | 20 | Study, talent and friends
+%drill condmean list=study,talent,friends,screens n=10 seed=17
+%sheet medium | 30 | 20 | The dashas of childhood
+%drill condmean list=child-dasha,child-dasha-combinations n=9 seed=14
+%answers

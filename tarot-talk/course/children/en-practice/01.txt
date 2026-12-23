@@ -1,0 +1,61 @@
+@level 1 | Small skills | Repeat each step until your hand knows it. | Find the houses of a family quickly; Do the sums of D7; Use the tools of time; Compare two people
+@ch 1 | House 5 and the family | Every reading begins with these small steps.
+%sheets
+%sheet easy | 2 | 10 | House 5 and its lord
+Count five signs from the rising sign, and count the rising sign as number 1.
+%drill fifth n=12 seed=4
+%sheet easy | 5 | 15 | Where the lord of house 5 sits
+Name the lord of house 5. Then count from the rising sign to the sign where it sits.
+%drill lordplace n=10 seed=9
+%sheet easy | 10 | 10 | House 7 for the second child
+%drill fifth n=12 seed=15 house=7
+%sheet medium | 10, 34 | 15 | The life of each child in the parent's chart
+Take the house of the child first. Then count the subject from there.
+%drill childhouse n=12 seed=6
+%sheet easy | 4 | 15 | Planets that look at house 5
+%drill aspects n=12 seed=33
+Now circle every line in which the planet looks at **house 5**.
+@@ **Lines to circle:** Look for the number 5 in the last column. Those planets touch the house of children.
+%answers
+@ch 2 | The sums of D7 | Four short steps give you the sign of every planet.
+%sheets
+%sheet easy | 8 | 20 | Signs in D7, first round
+The seven parts end at 4° 17′, 8° 34′, 12° 51′, 17° 09′, 21° 26′, 25° 43′ and 30°. An odd sign starts from itself, and an even sign starts from the opposite sign.
+%drill d7 n=10 seed=2
+%sheet medium | 8 | 15 | Signs in D7, second round
+Try to finish this sheet faster than the first one.
+%drill d7 n=10 seed=27
+%sheet easy | 7 | 15 | The Putrakaraka
+Ignore the signs. Write the degrees in order, and take the fifth planet.
+%drill putra n=6 seed=5
+%sheet hard | 11 | 20 | The Beeja point
+Change each place into degrees from Aries, and add the three numbers. Take away 360 until the result is smaller than 360. For a man, odd signs are good.
+%drill point n=4 seed=8 who=man
+%sheet hard | 11 | 20 | The Kshetra point
+Do the same with the Moon, Mars and Jupiter. For a woman, even signs are good.
+%drill point n=4 seed=19 who=woman
+%answers
+@ch 3 | The tools of time | Dates are built from these small sums.
+%sheets
+%sheet medium | 18 | 20 | Signs from which Jupiter and Saturn touch a house
+Jupiter touches signs 1, 5, 7 and 9 from its place. Saturn touches signs 1, 3, 7 and 10. Count backwards from the house to find where the planet must stand.
+%drill touch n=8 seed=3
+%sheet easy | 17 | 15 | The length of an antardasha
+%drill antardasha n=8 seed=12
+%sheet easy | 18 | 15 | The transit counted from the Moon
+%drill transit n=10 seed=22
+%sheet medium | 35 | 20 | A day for a ceremony
+Subtract the Sun from the Moon, add 360 if needed, and divide by 12. The next whole number is the tithi. From 16 on, subtract 15, because this is the dark half.
+%drill ceremony n=8 seed=7
+%answers
+@ch 4 | Two people | A parent and a child are compared with two counts.
+%sheets
+%sheet easy | 32 | 15 | From Moon to Moon
+Count from the sign of the parent to the sign of the child, and count the first sign as 1.
+%drill moonpair n=10 seed=4
+%sheet medium | 32 | 15 | From star to star, first round
+Count from the birth star of the parent, and count this star as 1.
+%drill star n=10 seed=11
+%sheet medium | 32 | 15 | From star to star, second round
+%drill star n=10 seed=36
+%answers
