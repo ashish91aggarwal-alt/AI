@@ -32,6 +32,16 @@ module.exports=M=>{const hi=M.P.Sun!=="Sun",T=hi?HI:EN,P=M.P,R=M.R,SG="Aries Tau
  const sky=p=>X._ingress.filter(x=>x[0]===p&&x[2]!=="start"&&x[2]>="2026-10").map(([_,g,d])=>row([day(d),R[SG.indexOf(g)]]));
  D.jupiter_sky=()=>[row(T.skyHead(P.Jupiter)),...sky("Jupiter")];D.saturn_sky=()=>[row(T.skyHead(P.Saturn)),...sky("Saturn")];
  D.moneylords=()=>[row(T.riseHead),...R.map((r,i)=>row([`${i+1} ${r}`,...[2,11,5,9,6,8,12].map(h=>P[LORD[(i+h-1)%12]])]))];
+ // Hora by two methods. Planets of the Sun's hora in the second method: Jupiter, Sun, Mars. Of the Moon's hora: Moon, Venus, Saturn. Mercury works in both.
+ for(const n in X){if(n[0]==="_")continue;const m=X[n];
+  D["horaboth_"+n]=()=>[row(T.hbHead),...SEVEN.map(p=>{const h=m.hora[p],odd=m.sign[p]%2===0,mal=["Sun","Mars","Saturn"].includes(p),ok=mal===(h==="Sun"),one=!ok?2:(h==="Sun")===odd?0:1,
+   home=p==="Mercury"?h:["Jupiter","Sun","Mars"].includes(p)?"Sun":"Moon",two=home!==h?2:(h==="Sun")===odd?0:1;return row([P[p],T.horaOf(P[h]),odd?T.odd:T.even,T.hb1[one],T.hb2[two]]);})];
+  // Dates on which Jupiter and Saturn both sit in a house or look at it.
+  for(const h of [2,4,11,12])D[`double_${n}_${h}`]=()=>{const g=(m.rising+h-1)%12,LOOK={Jupiter:[1,5,7,9],Saturn:[1,3,7,10]},from="2026-12-22",end="2030-12-31";
+   const cut=[...new Set([from,...X._ingress.map(x=>x[2]).filter(d=>d!=="start"&&d>from&&d<end)])].sort(),at=(p,d)=>SG.indexOf(X._ingress.filter(x=>x[0]===p&&(x[2]==="start"||x[2]<=d)).pop()[1]),out=[];
+   cut.forEach((d,i)=>{const s=["Jupiter","Saturn"].map(p=>at(p,d));if(["Jupiter","Saturn"].every((p,k)=>LOOK[p].includes((g-s[k]+12)%12+1))){const l=out[out.length-1],to=cut[i+1]||end;if(l&&l.to===d&&l.s+""===s+"")l.to=to;else out.push({d,to,s});}});
+   return [row(T.dbHead),...out.map(x=>row([`${day(x.d)} ${T.to} ${day(x.to)}`,R[x.s[0]],R[x.s[1]]]))];};}
+ D.lords_hard=()=>[row(T.lhHead),...T.lhard.map(x=>row(x))];
  const LG={lord2:[2,T.lord2],lord11:[11,T.lord11],lord12:[12,T.lord12],lord6:[6,T.lord6]};for(const k in LG)D[k]=()=>[row([T.lordIn(LG[k][0]),T.means,T.verse]),...LG[k][1].map((x,i)=>row([`${T.house} ${i+1}`,x[0],x[1]]))];
  const AK=["Sun","Moon","Mars","Mercury","Jupiter","Venus","Saturn","Lagna"],an=p=>p==="Lagna"?T.risingSign:P[p];
  D.av_jupiter=()=>[row(T.avHead),...AK.map(p=>row([an(p),X._av.Jupiter[p].join(", ")]))];
