@@ -11,7 +11,7 @@ module.exports=({M,W,B,BD,charts})=>{
  const lang=B.lang||"en",ctx={lang,charts,score:M.score,today:B.today},D={...require("./drills")(M,ctx),...(fs.existsSync(BD+"/drills.js")?require(BD+"/drills.js")(M,ctx):{})};
  const S=W.practice,sheets=[],wait=[];let chapter=0;
  const main=B.mainCharts?JSON.parse(fs.readFileSync(require("path").resolve(BD,B.mainCharts))):{},born=new Set(Object.values(main).map(c=>c.birth));
- for(const [k,c] of Object.entries(charts))if(born.has(c.birth))throw Error("chart "+k+" is already used in the main book");
+ for(const [k,c] of Object.entries(charts))if(c.birth&&born.has(c.birth))throw Error("chart "+k+" is already used in the main book");
  function expand(txt,file){const out=[],L=txt.split("\n"),tables=[];let cur=null;
   const answer=l=>{if(!cur)throw Error(file+" answer line outside a sheet: "+l);cur.a.push(l);};
   L.forEach((l,i)=>{const at=file+":"+(i+1);let m;
