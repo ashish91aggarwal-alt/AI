@@ -1,0 +1,53 @@
+@level 6 | Har event ki date chunna | Har event ki apni list hai: stars, tithis, weekdays aur rising signs. Pehle season check hota hai, aur phir aap list par kaam karte hain. | season open ya band batana; event ki list use karna; wedding, ghar, journey, dukaan aur padhai ki date chunna; reason likhna
+@ch 25 | Season pehle aata hai | Ek din dekhne se pehle aap check karte hain ki poora period khula hai ya nahi. Isse kai ghante ka kaam bachta hai.
+@can saal ke band periods batana; wedding aur ghar ke liye months chunna; ek custom ko doosre se alag karna
+>> Ek family ek hi message mein chaalis possible din bhejti hai. Chaalis din check mat kijiye. Season check kijiye, aur shayad barah bachenge.
+## Kaun se periods band hain
+%list seasonlist | Season ka filter
+!if Surya Sagittarius ya Pisces mein hai :: Kai families is month mein weddings aur ghar mein entry nahi karti. Is custom ko Kharmas kehte hain. ^ Common tradition =-3
+!if Extra lunar month chal raha hai :: Weddings, ghar mein entry aur naye vows wait karte hain. Prayer aur gifts chalte rehte hain. ^ Jyotishsar, page 92 =-3
+!if Guru ya Shukra combust hai :: Weddings, ghar mein entry, naye wells, naye vows aur thread ceremonies wait karte hain. ^ Jyotishsar, page 92 =-4
+!if Devshayani se Dev Uthani tak ke months chal rahe hain :: North India ki kai families in chaar months mein wedding nahi rakhti. ^ Jyotishsar, page 92 =-3
+!if Ancestors ka fortnight chal raha hai :: Din ancestors ke hain, isliye celebration wait karta hai. ^ Common tradition =-3
+!if Holi se pehle ke aath din chal rahe hain :: Sutlej, Beas aur Ravi rivers ke paas ke areas mein aur Pushkar mein weddings nahi hoti. Doosre regions mein yeh rule nahi lagta. ^ Jyotish Sarva Sangrah, pages 89 aur 90 =-2
+!if Surya north ki taraf chal raha hai, Capricorn se Gemini tak :: Wedding, ghar aur thread ceremony ke liye saal ka yeh half pasand kiya jaata hai. ^ Jyotishsar, page 15 =+3
+!if Surya south ki taraf chal raha hai, Cancer se Sagittarius tak :: Wedding ke liye yeh half middling hai. ^ Kalaprakasika 14 =~1
+!if Wedding pehle bachche ke birth month, birth tithi ya birth star par hai :: Yeh date sirf family ke pehle bachche ke liye chhodte hain. ^ Kalaprakasika 14 =-2
+!combo Guru ya Shukra combust hai, aur entry purane ya repair kiye ghar mein hai :: Combust planet ka rule purane ghar par nahi lagta. ^ Muhurta Chintamani 13.2 =+3
+!combo Surya north ki taraf chal raha hai, dono planets dikhte hain, aur koi extra month nahi chal raha :: Season poora khula hai. ^ Kalaprakasika 14 =+4
+[[Kharmas|woh solar months jinme Surya Sagittarius ya Pisces mein hota hai]] har saal do baar aata hai.
+===
+## Wedding aur ghar ke liye months
+| Lunar month | Wedding | Ghar mein entry | Foundation |
+| Chaitra | Middling hai. | Isse bachte hain. | Isse bachte hain. |
+| Vaishakha | Achha hai. | Achha hai. | Achha hai. |
+| Jyeshtha | Achha hai. | Achha hai. | Isse bachte hain. |
+| Ashadha | Isse bachte hain. | List mein nahi hai. | Isse bachte hain. |
+| Shravana | Middling hai. | Purane ghar ko suit karta hai. | Achha hai. |
+| Bhadrapada | Isse bachte hain. | List mein nahi hai. | Isse bachte hain. |
+| Ashvina | Middling hai. | Ek book accept karti hai. | Books alag hain. |
+| Kartika | Achha hai. | Purane ghar ko suit karta hai. | Books alag hain. |
+| Margashirsha | Books alag hain. | Purane ghar ko suit karta hai. | Achha hai. |
+| Pausha | Books alag hain. | List mein nahi hai. | Achha hai. |
+| Magha | Books alag hain. | Achha hai. | Books alag hain. |
+| Phalguna | Achha hai. | Achha hai. | Achha hai. |
+^ Wedding: Kalaprakasika 14. Ghar mein entry: Muhurta Chintamani 13.1-2. Foundation: Muhurta Chintamani 12.16, apni commentary ke saath.
+"Books alag hain" ka matlab hai ki ek book month ki tareef karti hai aur doosri use chhod deti hai. Aise month mein family ke custom ko follow kijiye, aur apni book ka naam date sheet par likhiye.
+!caution Season filter ki wajah se medical treatment, exam ya court ki date kabhi mat badaliye. Yeh filters celebrations ke liye hain.
+===
+## Filters ke saath saal 2027
+| 2027 mein period | Kya ise band karta hai | Kis kaam ke liye |
+| 1 se 14 January | Surya Sagittarius mein hai. | Wedding aur ghar mein entry wait karte hain. |
+| 15 March se 14 April | Surya Pisces mein hai. | Wedding aur ghar mein entry wait karte hain. |
+| 7 July se 18 September | Shukra combust hai. | Wedding aur naya ghar wait karte hain. |
+| 14 July se 10 November | Yeh Devshayani se Dev Uthani tak ka time hai. | Kai families mein wedding wait karti hai. |
+| 17 August se 15 September | Guru bhi combust hai. | Dono planets chhupe hain, isliye pressure sabse zyada hai. |
+| 16 December se saal ke end tak | Surya Sagittarius mein hai. | Wedding aur ghar mein entry wait karte hain. |
+### Weighing ka example: August 2027 mein ghar mein entry
+Ek family 20 August 2027 ko naye flat mein jaana chahti hai. Dono planets combust hain, aur Surya south ki taraf chal raha hai.
+%reading list=seasonlist rows=3,8
+Naye ghar ke liye season band hai. Family open season mein entry kar sakti hai, ya practical reasons se bina ceremony ke shift ho sakti hai aur ceremony baad mein rakh sakti hai.
+?? Kharmas kin do solar months se banta hai? :: Woh months jinme Surya Sagittarius aur Pisces mein hota hai.
+?? Kya combust planet ka rule purane ghar par lagta hai? :: Nahi. Muhurta Chintamani 13.2 purane ya repair kiye ghar ko isse free karti hai.
+?? Kerala ka ek couple Holi se pehle ke aath dinon ke baare mein poochta hai. Aap kya kahenge? :: Aap kahenge ki Jyotish Sarva Sangrah is rule ko sirf kuch northern regions tak rakhti hai.
+?? Season pehle kyun check karte hain? :: Yeh ek baar mein poore months hata deta hai, isliye kam dinon ka full check karna padta hai.
