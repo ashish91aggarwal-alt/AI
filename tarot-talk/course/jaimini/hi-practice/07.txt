@@ -1,0 +1,103 @@
+@level 4 | Time | Aap twelve logon ki Chara dasha likhte hain, har Lagna ke liye ek, aur chal rahe period ko check karte hain. | kisi bhi Lagna ki direction chun payenge; saal gin payenge; dates ke saath sub-periods likh payenge; eight checks se period samajh payenge
+@ch 7 | Chara dasha | Pehle direction chuniye, phir saal giniye, aur last mein dates likhiye.
+%sheets
+%sheet easy | 19 | 15 | Saare twelve Lagnas ki direction
+%drill direction
+%sheet easy | 20 | 15 | Saal ki twelve ginti
+%drill years n=12 seed=51
+%sheet easy | 20 | 15 | Saal ki twelve aur ginti
+%drill years n=12 seed=52
+%sheet medium | 19, 20 | 25 | Aries Lagna ki Chara dasha: Alka
+%drill chara chart=alka
+%sheet medium | 19, 20 | 25 | Taurus Lagna ki Chara dasha: Bharat
+%drill chara chart=bharat
+%sheet medium | 19, 20 | 25 | Gemini Lagna ki Chara dasha: Daksha
+%drill chara chart=daksha
+%sheet medium | 19, 20 | 25 | Cancer Lagna ki Chara dasha: Firoz
+%drill chara chart=firoz
+%sheet medium | 19, 20 | 25 | Leo Lagna ki Chara dasha: Girish
+%drill chara chart=girish
+%sheet medium | 19, 20 | 25 | Virgo Lagna ki Chara dasha: Heena
+%drill chara chart=heena
+%sheet medium | 19, 20 | 25 | Libra Lagna ki Chara dasha: Jatin
+%drill chara chart=jatin
+%sheet medium | 19, 20 | 25 | Scorpio Lagna ki Chara dasha: Komal
+%drill chara chart=komal
+%sheet medium | 19, 20 | 25 | Sagittarius Lagna ki Chara dasha: Lalit
+%drill chara chart=lalit
+%sheet medium | 19, 20 | 25 | Capricorn Lagna ki Chara dasha: Madhavi
+%drill chara chart=madhavi
+%sheet medium | 19, 20 | 25 | Aquarius Lagna ki Chara dasha: Naveen
+%drill chara chart=naveen
+%sheet medium | 19, 20 | 25 | Pisces Lagna ki Chara dasha: Pallavi
+%drill chara chart=pallavi
+%sheet medium | 21 | 25 | Do logon ke sub-periods
+%drill sub chart=alka,girish
+%sheet medium | 21 | 25 | Do aur logon ke sub-periods
+%drill sub chart=firoz,heena
+%sheet hard | 21 | 25 | 22 December 2026 ko kaun se periods chal rahe hain?
+%drill running chart=alka,bharat,daksha,firoz,girish,heena,jatin,komal,lalit,madhavi,naveen,pallavi
+====
+%answers
+@ch 8 | Period ko check karna | Chart ko period sign se ghumaiye aur phir se padhiye.
+%sheets
+%sheet medium | 22 | 20 | Period sign se karakas: Madhavi
+%drill care chart=madhavi
+%sheet medium | 22 | 20 | Period sign se karakas: Pallavi
+%drill care chart=pallavi
+%sheet hard | 22 | 30 | Heena ke chal rahe period ke eight checks
+%drill checks chart=heena
+@@ 
+@@ | Check | Reason | Result |
+@@ | 1. Lord | Mangal ka score middle hai. | Mixed |
+@@ | 2. Andar | Sign khaali hai. | Mixed |
+@@ | 3. Dekhne wale | Surya aur Budh use dekhte hain. | Mixed |
+@@ | 4. Fifth aur ninth | Shukra ninth mein hai. | Achha |
+@@ | 5. Third aur sixth | Mangal aur Ketu sixth mein Guru ke saath hain. | Achha |
+@@ | 6. Eleventh | Yeh khaali hai, isliye fayde ke liye mehnat chahiye. | Mushkil |
+@@ | 7. Ninth se eleventh | Shukra aur Chandra wahan hain. | Achha |
+@@ | 8. Argala | Koi planet help nahi karta, aur koi rokta bhi nahi hai. | Mixed |
+@@ **Teen achhe signals:** Period mixed hai aur mehnat se result deta hai. Aap keh sakte hain, "In five saalon mein mehnat chahiye, aur aapke paas jeetne ki strength hai. Achhe teachers aur caring log aapke kaam ko support karte hain. Har mahine ek fixed amount save kijiye, kyunki income apne aap nahi badhti."
+%sheet hard | 22 | 30 | Alka ke chal rahe period ke eight checks
+%drill checks chart=alka
+@@ 
+@@ | Check | Reason | Result |
+@@ | 1. Lord | Mangal debilitated aur weak hai. | Mushkil |
+@@ | 2. Andar | Sign khaali hai. | Mixed |
+@@ | 3. Dekhne wale | Sirf Mangal use dekhta hai. | Mushkil |
+@@ | 4. Fifth aur ninth | Mangal ninth mein hai. | Mushkil |
+@@ | 5. Third aur sixth | Dono khaali hain. | Mixed |
+@@ | 6. Eleventh | Yeh khaali hai, isliye fayde ke liye mehnat chahiye. | Mushkil |
+@@ | 7. Ninth se eleventh | Wahan sirf Mangal aur Ketu hain. | Mushkil |
+@@ | 8. Argala | Chandra aur Shani second se help karte hain, aur twelfth khaali hai. | Achha |
+@@ **Ek achha signal:** Alka ko planning, savings aur rest zyada chahiye. Aap keh sakte hain, "In saalon mein dheere chaliye. Aapki family aur aapki savings aapko support karti hain, isliye dono ko protect kijiye. Har saal plan phir se check kijiye, kyunki har sub-period alag topic laata hai."
+%sheet medium | 23 | 20 | Time ke liye teen votes
+Teen votes padhiye. Likhiye ki aap client se kya kahenge.
+| No. | Question | Chara dasha | Vimshottari dasha | Transit | Mera answer{34} |
+| 1 | Nayi job | Haan | Haan | Haan | |
+| 2 | Shaadi | Haan | Nahi | Haan | |
+| 3 | Ghar | Nahi | Haan | Nahi | |
+| 4 | Loan | Nahi | Nahi | Nahi | |
+@@ | No. | Aap kya kahenge |
+@@ | 1 | "Agle mahine nayi job ko support karte hain. Is hafte apna profile update kijiye aur apply kijiye." |
+@@ | 2 | "Chance theek hai. Ek signal patience maangta hai, isliye pehle dono families se khulkar baat kijiye." |
+@@ | 3 | "Ghar ke liye time clear nahi hai. Savings kijiye aur six mahine baad phir dekhiye." |
+@@ | 4 | "Loan ke liye yeh time support nahi karta. Bank ya money adviser se chhote amount par baat kijiye." |
+%sheet hard | 20, 23 | 20 | Mistake dhoondhiye
+Ek student ne yeh lines likhi hain. Har line mein ek mistake hai. Use theek kijiye.
+| No. | Student ne kya likha | Sahi line{46} |
+| 1 | Cancer Lagna ka ninth sign Pisces hai, isliye order aage chalta hai. | |
+| 2 | Leo period mein Surya Libra mein hai. Main 3 ginta hoon, isliye period 2 saal ka hai. | |
+| 3 | Gemini period mein Budh Gemini mein hai. Period 0 saal ka hai. | |
+| 4 | Aries period 6 saal ka hai. Ek sub-period 1 saal ka hai. | |
+| 5 | Taurus period mein pehla sub-period Taurus ka hai. | |
+| 6 | Shani Aquarius mein hai, isliye main Aquarius se Shani tak ginta hoon. | |
+@@ | No. | Sahi line |
+@@ | 1 | Pisces peeche wale group mein hai, isliye order peeche chalta hai. |
+@@ | 2 | Leo peeche ginta hai. Us ginti mein Libra 11 hai, isliye period 10 saal ka hai. |
+@@ | 3 | Lord apne ghar mein hai, isliye period 12 saal ka hai. |
+@@ | 4 | Six saal mein 72 mahine hote hain. Inka twelfth part 6 mahine hai. |
+@@ | 5 | Period sign last mein aata hai. Taurus se ninth sign Capricorn hai, isliye order peeche chalta hai aur pehla part Aries ka hai. |
+@@ | 6 | Shani apne ghar mein hai, isliye use chhod dijiye. Aquarius se Rahu tak giniye. |
+====
+%answers
