@@ -28,4 +28,4 @@
 ## Update of 23 December 2026
 - Chapters 1 to 40 end with combined results, common mistakes and points to remember. The combined results are modern practice, and each line says so.
 - The quick notes hold every topic of the course in five parts, printed from the main book: conditions with points, special combinations, combined results, common mistakes, points to remember.
-- Pages: course 309 (English) and 321 (Hinglish), quick notes 124 and 128, practice book 217 and 220.
+- Pages: course 309 (English) and 321 (Hinglish), quick notes 125 and 128, practice book 217 and 220.
