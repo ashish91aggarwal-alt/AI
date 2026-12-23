@@ -11,9 +11,13 @@
 | Hinglish course | The speed line of the planets was wider than the page | Saturn moved into the sentence |
 | Hinglish quick notes | The page on exams and homes ran over to a second page | Four conditions for each list, in both languages |
 | Hinglish practice book | "videsh", "opposite houses" and "promised" beside "foreign", "ulte houses" and "banti hai" | One name for one thing |
+| Whole course and guide | Combined results, common mistakes and points to remember were missing as parts of each chapter | Added to Chapters 1 to 41 in one order, and the guide prints all of it from the course |
+| Combined results | Five of the first pairs, such as Jupiter and Saturn in one house in 2026, did not occur in 1321 test charts | Changed to pairs that do occur |
 
 ## How it was checked
 - The checker of the course kit gives no messages for the six books.
 - `check.py` calculates all 73 charts again without using the builder. Positions, rising signs, tests, sums, times and answers agree. It also reads 97 of the 178 different condition lines a second time.
-- Every page was looked at as a small picture, and some pages in a larger size.
+- Every page of the first edition was looked at as a small picture. After the update, the English guide was looked at again this way, and samples of the other books.
 - Not checked: the other 81 condition lines have only the builder's own calculation. Verse numbers come from the rule files and were not compared with printed books. Minutes on the sheets are estimates.
+- Every condition, combined result, mistake and point of Chapters 1 to 41 was compared with the guide in both languages, and none is missing.
+- The combined results join two lines of the lists. The meaning of a pair is modern practice and not a verse.

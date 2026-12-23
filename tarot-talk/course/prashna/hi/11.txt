@@ -67,6 +67,17 @@ Chaaron tests 0 + 0 + 1 + 1 = 2 dete hain, jo **Medium** hai. Support doosri sid
 | High | Signs baat ko support karte hain. | "Signs achhe hain. Aap apna part kijiye, aur yeh ho sakta hai." |
 | Medium | Help aur rukawat dono hain. | "Mehnat se yeh ho sakta hai. Yeh cheezein help karti hain aur yeh rokti hain." |
 | Low | Abhi signs support nahi karte. | "Is time yeh nahi dikh raha. Ek behtar agla step yeh hai." |
+
+!together Chaar tests Medium dete hain, aur support pressure se double hai. :: Answer High ho jaata hai. ^ Modern practice
+!together Chaar tests High dete hain, aur pressure support se double hai. :: Answer Medium ho jaata hai. ^ Modern practice
+!together Support 5 hai aur pressure 4 hai. :: Koi side double nahi hai, isliye pehla answer rehta hai. ^ Modern practice
+!together Support 2 hai aur pressure 0 hai. :: Total 3 se kam hai, isliye pehla answer rehta hai. ^ Modern practice
+!mistake Aap chaar tests se pehle list padhte hain. :: Pehle chaar tests kijiye.
+!mistake Aap combination aur uske alag parts dono count karte hain. :: Combination ek hi baar count kijiye.
+!point List answer ko zyada se zyada ek step badalti hai.
+!point Points modern practice ka ek kaam karne ka method hain.
+!point "Combined results" ke sums mein sirf wahi conditions count hoti hain jinke naam wahan hain.
+
 ?? Chaar tests 1, ½, 1 aur 0 dete hain. Pehla answer kya hai? :: Sum 2½ hai, isliye pehla answer Medium hai.
 ?? Pehla answer Medium hai. List mein support 8 aur pressure 3 hai. Final answer kya hai? :: Aath, teen ke double se zyada hai, isliye answer upar jaakar High hota hai.
 ?? Pehla answer High hai. List mein support 5 aur pressure 4 hai. Final answer kya hai? :: Koi side double nahi hai, isliye answer High rehta hai.

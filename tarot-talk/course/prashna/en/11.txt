@@ -67,6 +67,17 @@ The four tests give 0 + 0 + 1 + 1 = 2, which is **Medium**. The support is doubl
 | High | The signs support the matter. | "The signs are good. Do your part, and it can happen." |
 | Medium | Help and hurdles are both there. | "It can happen with effort. Here is what helps and what holds it back." |
 | Low | The signs do not support it now. | "It is not shown at this time. Here is a better next step." |
+
+!together The four tests give Medium, and the support is double the pressure. :: The answer moves to High. ^ Modern practice
+!together The four tests give High, and the pressure is double the support. :: The answer moves to Medium. ^ Modern practice
+!together Support is 5 and pressure is 4. :: Neither side is double, so the first answer stays. ^ Modern practice
+!together Support is 2 and pressure is 0. :: The total is below 3, so the first answer stays. ^ Modern practice
+!mistake You read the list before the four tests. :: Do the four tests first.
+!mistake You count a combination and its single parts. :: Count the combination once.
+!point The list moves the answer by one step at most.
+!point The points are a working method of modern practice.
+!point The sums under "Combined results" count only the conditions that are named there.
+
 ?? The four tests give 1, ½, 1 and 0. What is the first answer? :: The sum is 2½, so the first answer is Medium.
 ?? The first answer is Medium. The list gives support 8 and pressure 3. What is the final answer? :: Eight is more than double of three, so the answer moves up to High.
 ?? The first answer is High. The list gives support 5 and pressure 4. What is the final answer? :: Neither side is double, so the answer stays High.
