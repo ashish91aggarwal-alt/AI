@@ -1,0 +1,30 @@
+# Ledger, match making course
+
+## Second edition, 23 December 2026
+| Where | What was added or changed |
+|---|---|
+| Chapter 16 (new) | Star elements, birds, star families, pada distance, pairs of stars, two stars in one sign, the report with 40 points. Later chapters moved by one number. |
+| Chapter 19 | Counting all harsh planets, and which starting point of Mars is the strongest |
+| Chapter 20 | Three signs of strain, each with an agreement |
+| Chapter 21 | The lord of house 7 in the partner's chart |
+| Chapter 22 | Three layers, Venus with Mars and with Rahu, the wider list of Moon links, one calculated link |
+| Chapter 23 | Star lords, Mercury in house 12 |
+| Chapter 26 | How strong the source behind each check is |
+| Chapter 31 | Three transits for a wedding day, with one real date |
+| Chapter 36 | Final test grew from 30 to 40 questions |
+| Chapters 37 and 38 | Tables of the smaller checks, more books in the list |
+| New books | Quick notes and practice sheets |
+
+## Mistakes found and fixed
+| Where | What was wrong | Fix |
+|---|---|---|
+| Chapter 13 | The friendship list makes Jupiter and Saturn look like friends, but Kalaprakasika calls Jupiter hostile to Saturn | One sentence added after the list, and in the quick notes |
+| Practice sheet, several proposals | Two pairs with Low support were ranked by the number of votes | Ranked by the level of support |
+| Hinglish, all chapters | Words outside the shared list (sawaal, jawab, aadat, bharosa) | question, answer, habit, trust |
+| Hinglish Rajju table | "Pair" for feet could be read as "pair" | Feet and Navel |
+| Hinglish answers | Some headings had stayed in English | Taken from one list; a missing one now stops the build |
+
+## How it was checked
+- The checkers of the course kit give no messages for any of the six books.
+- The drills are compared with the worked-out matches of all 44 practice pairs each time the book is built.
+- Every page was looked at as a picture.
