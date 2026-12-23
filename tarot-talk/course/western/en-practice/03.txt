@@ -1,0 +1,30 @@
+@level 2 | Aspects and weights | You learn to see links and to give every part its size. | fill an aspect grid without an app; name the meaning of an aspect; weigh a planet and add points
+@ch 3 | Aspects | You count distances and say what each link means.
+%sheets
+%sheet easy | 15 | 20 | Find the aspect
+%drill aspect n=10 seed=41
+%sheet medium | 15 | 20 | Find the aspect, second round
+%drill aspect n=12 seed=42
+%sheet hard | 15 | 20 | Find the aspect, third round
+%drill aspect n=12 seed=43
+%sheet hard | 15 | 40 | Fill the aspect grid: Faisal
+%drill agridwork chart=faisal
+%sheet hard | 15 | 40 | Fill the aspect grid: Indu
+%drill agridwork chart=indu
+%sheet hard | 15 | 40 | Fill the aspect grid: Lokesh
+%drill agridwork chart=lokesh
+%sheet hard | 15 | 40 | Fill the aspect grid: Qadir
+%drill agridwork chart=qadir
+%sheet easy | 16 | 20 | What the aspect means: Sun
+%drill condmean list=asp-sun-moon,asp-sun n=9 seed=51
+%sheet easy | 16 | 20 | What the aspect means: Moon
+%drill condmean list=asp-moon n=9 seed=52
+%sheet medium | 17 | 20 | What the aspect means: Mercury and Venus
+%drill condmean list=asp-mercury,asp-venus n=10 seed=53
+%sheet medium | 17 | 20 | What the aspect means: Mars
+%drill condmean list=asp-mars,asp-personal-angles n=9 seed=54
+%sheet medium | 18 | 20 | What the aspect means: slow planets
+%drill condmean list=asp-jupiter-saturn,asp-slow-angles n=9 seed=55
+%sheet hard | 16 to 19 | 25 | Special combinations of aspects
+%drill condmean list=asp-lights-combinations,asp-personal-combinations,asp-slow-combinations,patterns n=9 seed=56
+
