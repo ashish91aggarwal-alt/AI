@@ -6,7 +6,7 @@ HERE=os.path.dirname(os.path.abspath(__file__));ENG=os.environ.get("ASTRO_ENGINE
 sys.path[:0]=[os.path.join(ENG,d) for d in("engine","rules")]
 from chart import BirthData,vedic_chart,kp_chart,navamsa_sign,SIGNS,SIGN_LORD
 from strength import ashtakavarga
-import annual,vargas,jaimini as J,kp as KP,transits as T
+import annual,strength as S,tajika_more as TM,vargas,jaimini as J,kp as KP,transits as T
 P=json.load(open(HERE+"/people.json"));P.pop("_today",None);CJ=json.load(open(HERE+"/charts.json"));SC=json.load(open(HERE+"/score.json"))
 SEVEN="Sun Moon Mars Mercury Jupiter Venus Saturn".split();RANK=dict(strong=2,middle=1,weak=0)
 def person(n,t):
@@ -36,7 +36,11 @@ def ingress():
     return out
 def places(v):return dict(rising=v["lagna"]["sign"],asc=round(v["lagna"]["longitude"]%30,2),sign={p["name"]:p["sign"] for p in v["planets"]},deg={p["name"]:round(p["longitude"]%30,2) for p in v["planets"]})
 def year(n,yr):
-    y,m,d,H,M,la,lo,pl=P[n];v=annual.varshaphal(BirthData(y,m,d,H,M,5.5,la,lo,place=pl),yr);return dict(places(v["_chart"]),start=v["return_moment_local"],muntha=v["muntha_sign"],munthaHouse=v["muntha_house"],lord=v["year_lord"],cands=v["year_lord_candidates"])
+    y,m,d,H,M,la,lo,pl=P[n];b=BirthData(y,m,d,H,M,5.5,la,lo,place=pl);v=annual.varshaphal(b,yr);cand=annual.year_view(b,yr)["year_lord_candidates"];pv=TM.tajika_more(b,yr)["balas"]["pancha_vargiya"];L={p["name"]:p["longitude"] for p in v["_chart"]["planets"]};a=int(v["_chart"]["lagna"]["longitude"]//30);pts={}
+    for p,x in pv.items():   # exaltation strength is counted from the exact exaltation degree (Tajika Neelakanthi 1.62); the engine counts it from the start of the sign
+        u=20*(180-abs((L[p]-S.DEEP_EXALT[p]+180)%360-180))/180;pts[p]=round((x["total"]-x["uchcha"]+u)/4,2)
+    ok=[p for p in cand.values() if (int(L[p]//30)-a)%12+1 not in(2,6,8,12)]   # these places do not look at the yearly rising sign
+    return dict(places(v["_chart"]),start=v["return_moment_local"],muntha=v["muntha_sign"],munthaHouse=v["muntha_house"],lord=max(ok or cand.values(),key=lambda p:pts[p]),cands=cand,points=pts,engineLord=v["year_lord"])
 MOMENTS={"q1":(2027,2,15,11,0),"q2":(2027,3,13,14,20)}   # question charts, cast for Delhi
 if __name__=="__main__":
     F={"people":{n:person(n,t) for n,t in P.items()},"transit":ingress(),"year":{f"{n}_{y}":year(n,y) for n,y in(("meera",2026),("meera",2027),("imran",2026),("suresh",2026))},"moment":{k:places(vedic_chart(BirthData(*t,5.5,28.6139,77.209))) for k,t in MOMENTS.items()}};json.dump(F,open(HERE+"/facts.json","w"),indent=0)

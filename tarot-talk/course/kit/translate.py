@@ -5,7 +5,7 @@ python3 translate.py check <en folder> <hi folder>         missing lines, and nu
 Words are kept in <hi folder>/words.json; a line that was translated once is used again everywhere."""
 import sys,re,json,os,glob,subprocess
 cmd,en,hi=sys.argv[1:4];W=hi+"/words.json";mem=json.load(open(W)) if os.path.exists(W) else {}
-PRE=re.compile(r"^(%(?:kundli|aspect) [^|]*?(?:\|\| ?|$)|!rule .*? :: |%(?:cards \d \|\| |steps |flow |vs |facts )|!\w+ |@can |@ch \d+ \| |@level \d+ \| |@sec |##+ |>> |\?\? |- |\d+\. |\| )")
+PRE=re.compile(r"^(%(?:kundli|aspect) [^|]*?(?:\|\| ?|$)|!rule .*? :: |%(?:cards \d \|\| |steps |flow |vs |facts )|%sheet \w+ \| [^|]* \| [^|]* \| |!\w+ |@can |@ch \d+ \| |@level \d+ \| |@volume \d \| |@sec |##+ |>> |\?\? |- |\d+\. |\| )")
 BOOK=r"Brihat Parashara Hora Shastra|Brihat Jataka|Brihat Samhita|Saravali|Phaladeepika|Uttara Kalamrita|Hora Ratnam|Jataka Parijata|Jataka Tatva|Bhavartha Ratnakara|Chamatkar Chintamani|Laghu Parashari|Deva Keralam|Prasna Marga|Kalaprakasika|Muhurta Chintamani|Matsya Purana|Jyotishsar|B\. V\. Raman, How to Judge a Horoscope|P\. V\. R\. Narasimha Rao, Lessons 2|A\. K\. Gour, Astrology of Professions|Phalit Rajendra|KP Reader|Saral Jyotish"
 def src(s): # a reference with only book names, numbers and "and"
     s2=re.sub(BOOK,"",s);s2=re.sub(r"\b(and|to|Chapter|section [A-Z]|Common tradition|softened summary|p\.)","",s2)
@@ -54,7 +54,7 @@ def auto(l):
     m=re.match(r"%planet (\w+) \| ",l)
     if m:return m[0]+PL[m[1]]+("" if m[1] in("Rahu","Ketu") else f" ({m[1]})")+" | "+PW[m[1]]
     l=l.rstrip("\n")
-    if not l.strip() or re.match(r"^(===+|%(data|blank|toc|glossary|quizfrom|emptychart|sky|horizon|zodiac|body|orbs|halves|phases|scale|naks|dasha)\b.*)$",l):return l
+    if not l.strip() or re.match(r"^(===+|%(data|drill|sheets|answers|marks|tick|blank|toc|glossary|quizfrom|emptychart|sky|horizon|zodiac|body|orbs|halves|phases|scale|naks|dasha)\b.*)$",l):return l
     if l.startswith("^ "):
         r=src(l[2:]);return "^ "+r if r else None
     if l.startswith("| "):
@@ -77,6 +77,9 @@ def chapters(a):
         n=int(os.path.basename(f)[:2])
         if a[0]<=n<=a[-1]:yield n,open(f).read().split("\n")
 def out(l):
+    if l=="@@":return l
+    if l.startswith("@@ "): # a line of an answer: only the part after the mark is translated
+        r=out(l[3:]);return None if r is None else "@@ "+r
     if "="+l in mem:return mem["="+l]
     a=auto(l)
     if a is not None:return a
@@ -86,7 +89,7 @@ if cmd=="todo":
     seen=set()
     for n,L in chapters([int(x) for x in sys.argv[4].split("-")]):
         for i,l in enumerate(L,1):
-            b=pre(l)[1]
+            b=pre(l[3:] if l.startswith("@@ ") else l)[1]
             if out(l) is None and b not in seen:seen.add(b);print(f"{n}.{i} {l}")
 if cmd=="apply":
     C=dict(chapters([0,99]));bad=0
@@ -95,7 +98,9 @@ if cmd=="apply":
         if not m:
             if x.strip():print("??",x[:80]);bad=1
             continue
-        l=C[int(m[1])][int(m[2])-1];p,b=pre(l);t=m[3];q=PRE.match(l);raw=q[0] if q else ""
+        l=C[int(m[1])][int(m[2])-1];t=m[3]
+        if l.startswith("@@ "):l=l[3:];t=t[3:] if t.startswith("@@ ") else t
+        p,b=pre(l);q=PRE.match(l);raw=q[0] if q else ""
         if t.startswith("%kundli") and "||" in b+p:mem["="+l]=t;continue   # a chart whose own words change too
         for k in (raw,p):
             if k and t.startswith(k):t=t[len(k):];break
