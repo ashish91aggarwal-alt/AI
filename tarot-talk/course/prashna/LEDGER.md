@@ -1,0 +1,19 @@
+# Mistake ledger, Prashna course
+
+| Where | What was wrong | Fix |
+|---|---|---|
+| Money list | "The lord of house 8 is in house 1" left out one case without saying so | The hidden exception is removed |
+| General list | "A benefic is in house 1, 2 or 5" did not say that the Moon is not counted | "A benefic other than the Moon" |
+| Whole course | Lines in which a book speaks | Rewritten as plain facts |
+| Chapter 44 | The author of Shatpanchasika had two spellings | Prithuyasas everywhere |
+| Practice sheets | The last answer table or the five lines stood alone on a page | Smaller rows |
+| Hinglish course | One word had several spellings (poochh-, samay and time, ginti and count) | One spelling and one word |
+| Hinglish course | The speed line of the planets was wider than the page | Saturn moved into the sentence |
+| Hinglish quick notes | The page on exams and homes ran over to a second page | Four conditions for each list, in both languages |
+| Hinglish practice book | "videsh", "opposite houses" and "promised" beside "foreign", "ulte houses" and "banti hai" | One name for one thing |
+
+## How it was checked
+- The checker of the course kit gives no messages for the six books.
+- `check.py` calculates all 73 charts again without using the builder. Positions, rising signs, tests, sums, times and answers agree. It also reads 97 of the 178 different condition lines a second time.
+- Every page was looked at as a small picture, and some pages in a larger size.
+- Not checked: the other 81 condition lines have only the builder's own calculation. Verse numbers come from the rule files and were not compared with printed books. Minutes on the sheets are estimates.
