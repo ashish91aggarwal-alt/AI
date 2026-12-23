@@ -24,6 +24,16 @@
 | Hinglish Rajju table | "Pair" for feet could be read as "pair" | Feet and Navel |
 | Hinglish answers | Some headings had stayed in English | Taken from one list; a missing one now stops the build |
 
+## Third round: conditions, meanings and weights (23 December 2026)
+| Where | What was found | What was done |
+|---|---|---|
+| Chapters 1 to 31 | Meanings stood in running text, so a student could not look up "this is present, what does it mean" | 424 lines with condition, meaning, source and weight |
+| House 2 and Mars | One book counts house 2 and another does not | Counted with the smallest weight, and the difference is named |
+| Weighing | One planet that supports and presses at the same time was counted twice | Only the difference stays (Brihat Jataka 8.23); two planets do not cancel each other |
+| Special combinations | Some have no verse of their own | The source names the book of the parts, or says "Modern practice" |
+| Readings of couples | Row numbers were first taken in the order of the call and not of the book | `pairs.js` now follows the order of the book |
+| Quick notes, first table | Page numbers were typed by hand and were one page off after the table grew | Written by `pages.js` |
+
 ## How it was checked
 - The checkers of the course kit give no messages for any of the six books.
 - The drills are compared with the worked-out matches of all 44 practice pairs each time the book is built.
