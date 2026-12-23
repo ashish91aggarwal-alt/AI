@@ -4,9 +4,9 @@ import re, sys, pathlib
 HERE = pathlib.Path(__file__).parent
 C = HERE / "conditions"
 W = {"en": dict(head="## Conditions and their meaning", c="Condition", m="Meaning", plus="### Special combinations",
-                eq="### When the signs disagree", e1="Situation", e2="What you do", case="### One case, weighed", below="Books below"),
+                s=("The support is much bigger than the pressure", "The pressure is much bigger than the support", "Support and pressure are close to each other"), mod="Modern practice", case="### One case, weighed", below="Books below"),
      "hi": dict(head="## Conditions aur unka matlab", c="Condition", m="Matlab", plus="### Special combinations",
-                eq="### Jab signs alag baat kahein", e1="Situation", e2="Aap kya karein", case="### Ek case, weigh karke", below="Books neeche")}
+                s=("Support pressure se bahut bada hai", "Pressure support se bahut bada hai", "Support aur pressure paas paas hain"), mod="Aaj ki practice", case="### Ek case, weigh karke", below="Books neeche")}
 MARKS = {l.split()[0]: l.split()[1:] for l in (C / "marks.txt").read_text().splitlines() if l.strip()}
 EXTRA, CASES = {}, {}
 for l in (C / "extras.txt").read_text().splitlines():
@@ -16,6 +16,37 @@ for l in (C / "extras.txt").read_text().splitlines():
 for l in (C / "cases.txt").read_text().splitlines():
     a, o, en, hi = [x.strip() for x in l.split("|")]
     CASES[a[:2]] = (a[3:].split(), o, {"en": en, "hi": hi})
+
+
+def closing(f):
+    """common mistakes (- wrong :: right) and points to remember (*) of every chapter"""
+    out = {}
+    for l in f.read_text().splitlines():
+        if l.startswith("## "): cur = out.setdefault(l[3:], [])
+        elif l: cur.append(("!mistake " if l[0] == "-" else "!point ") + l[2:])
+    return out
+
+
+DIR = {"en": C, "hi": C / "hi"}
+CLOSING = {k: closing(d / "closing.txt") for k, d in DIR.items()}
+WEIGH = {k: {l[:2]: [x.strip() for x in l[4:].split(" | ")] for l in (d / "weigh.txt").read_text().splitlines()} for k, d in DIR.items()}
+
+
+SOURCE = {}
+for l in (C / "together-sources.txt").read_text().splitlines():
+    (n, k, nos), src = l.split(" | ")[0].split(), l.split(" | ")[1]
+    for i in nos.split(","): SOURCE[n, k, int(i)] = src
+
+
+def together(n, kind, rows, lang):
+    """rows that say what several conditions mean together, each with its own source"""
+    def source(i):
+        s = SOURCE.get((n, kind, i), "Modern practice")
+        if lang == "hi":
+            for a, b in ((r"with the order of strength from (.+)", r"strength ka order \1 se"), (r"with the order of remedies from (.+)", r"remedies ka order \1 se"), ("the introduction of Bhrigu Nandi Nadi", "Bhrigu Nandi Nadi ka introduction"),
+                         ("Modern practice", "Aaj ki practice"), (r",? and ", " aur "), (r"(\d) to (\d)", r"\1 se \2")): s = re.sub(a, b, s)
+        return s
+    return [f"!together {a.rstrip('.')} :: {b} ^ {source(i)}" for i, (a, b) in enumerate(rows, 1)]
 
 
 def blocks(text):
@@ -36,11 +67,11 @@ def blocks(text):
 
 
 def chapter(n, text, lang):
-    w, out, letter, sizes, seen = W[lang], [W[lang]["head"]], 0, {}, set()
+    w, out, letter, sizes, seen, both = W[lang], [W[lang]["head"]], 0, {}, set(), []
     for head, kind, rows, src in blocks(text):
         out += head
         if kind == "=":
-            out += [w["eq"], f"| {w['e1']}{{36}} | {w['e2']} |"] + [f"| {a} | {b} |" for a, b in rows] + ([f"^ {src}"] if src else [])
+            both += together(n, kind, rows, lang)
             continue
         if kind == "+":
             if "+" in seen: raise SystemExit(f"{n}: two groups of combinations")
@@ -48,6 +79,9 @@ def chapter(n, text, lang):
         else:
             key, name = n + chr(97 + letter), f"c{n}-{chr(97 + letter)}"; letter += 1
         mark = MARKS[key]
+        if mark[0] == "T" and kind == "+":
+            out.pop(); both = together(n, kind, rows, lang) + both
+            continue
         if mark[0] == "T":
             out += [f"| {w['c']}{{36}} | {w['m']} |"] + [f"| {a} | {b} |" for a, b in rows] + ([f"^ {src}"] if src else [])
             continue
@@ -68,12 +102,14 @@ def chapter(n, text, lang):
             ids.append(name); nos += [base + int(x) for x in r.split(",")]; base += size
         opt = re.sub(r"=([\d,]+)", lambda m: "=" + ",".join(str(nos[int(x) - 1]) for x in m[1].split(",")), opt)
         out += [w["case"], say[lang], f"%reading list={','.join(ids)} rows={','.join(map(str, nos))} {opt}".strip()]
-    return out
+    both = [f"!together {a} :: {b} ^ {w['mod']}" for a, b in zip(w["s"], WEIGH[lang].get(n, []))] + both
+    return out + both + CLOSING[lang][n]
 
 
 def insert(old, new):
     lines = old.splitlines()
-    if new[0] in lines:
+    lines = [l for l in lines if not re.match(r"!(together|mistake|point) ", l)]
+    if new[0] in lines and new[0].startswith("## "):
         a = lines.index(new[0]); b = next(i for i in range(a, len(lines)) if lines[i].startswith("===") and lines[i + 1].startswith("## P") or lines[i + 1].startswith("??"))
         lines = lines[:a] + lines[b + 1:]
     at = next((i for i, l in enumerate(lines) if l.startswith("## Practice") or re.match(r"## .*practice", l)), None)
@@ -90,4 +126,7 @@ if __name__ == "__main__":
     for f in sorted((C if lang == "en" else C / "hi").glob("[0-9][0-9].txt")):
         ch = target / f.name
         ch.write_text(insert(ch.read_text(), chapter(f.stem, f.read_text(), lang)))
+    for n in ("01", "40"):   # these chapters have no lists
+        ch = target / f"{n}.txt"
+        ch.write_text(insert(ch.read_text(), CLOSING[lang][n]))
     if EXTRA: print("extras without a row:", list(EXTRA))

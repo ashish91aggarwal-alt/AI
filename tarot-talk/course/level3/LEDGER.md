@@ -103,3 +103,11 @@ How the lists were made:
 - Hard meanings were left out: death, illness as a verdict, the sex of a child, a thief, a court result.
 - The checker gives no messages for the six books, and a script compared the numbers of the English and Hinglish lines.
 
+
+## Fourth round, 23 December 2026: the guide has everything of the course
+
+| Where | What was wrong | Fix |
+|---|---|---|
+| Quick notes | Only the strongest conditions were there | Every chapter now has all its conditions, special combinations, combined results, common mistakes and points to remember, printed from the course |
+| Course, all chapters | Only Chapter 15 had common mistakes, and no chapter ended with points to remember | All 40 chapters have both |
+| Course, "When the signs disagree" | The table did not say what much support, much pressure or a close result means for the topic | These lines are in "Combined results" of every chapter with points |
