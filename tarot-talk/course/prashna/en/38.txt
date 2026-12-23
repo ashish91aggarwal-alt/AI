@@ -1,0 +1,72 @@
+@ch 38 | Is this news true | You check a rumour before it travels further.
+>> A message says that prices rise tomorrow, that a school is closed or that a bonus is coming. A question chart can show whether the news is reliable. One call to the right person can show it too, so do both.
+@can Judge a message with four tests.; See who has misunderstood something.; Stop a rumour politely.
+## What the houses show
+| House{10} | What it shows in this question |
+| 1 | This is the person who hears the news. |
+| 3 | This is the message. |
+| 5 | This is the meaning that people add to it. |
+| 7 | This is the person who sent it. |
+| 9 | This is a printed or official source. |
+| 12 | This is a mistake or something that was left out. |
+
+%list news | The conditions one by one
+!if The lord of house 1 and the Moon are in angle houses. :: The good news is true. ^ Prashna Tantra 3.181 (news) =+2
+!if The lord of house 1 is retrograde. :: Any news, good or bad, is not reliable. ^ Prashna Tantra 3.182 (news) =-2
+!if Malefics are with the lord of house 1 and with the Moon, or look at them. :: The good news is not confirmed. ^ Prashna Tantra 3.182 (news) =-2
+!if Rahu or Ketu is in house 3. :: A part of the message is wrong. ^ Modern practice =-1
+!if Mercury is retrograde or combust. :: A word or a number was understood wrongly. ^ Modern practice =-1
+
+### Special combinations
+!combo benefics are with the lord of house 1 or look at it, and benefics are with the Moon or look at it. :: The good news is true. ^ Prashna Tantra 3.181 (news) =+4
+!combo The lord of house 3 is not weak, and a benefic is with it or looks at it. :: The message comes from a person who knows. ^ Modern practice =+3
+
+## Good news and bad news
+The old rules speak about good news. Turn them around for bad news with care. When the lord of house 1 is retrograde, neither the good news nor the bad news is reliable.
+^ Prashna Tantra 3.172 to 3.173
+## Solved question: A message in a group
+%kundli s=275 chart=rumour hl=1g,3y || **Question:** Mohan asks: A group message says that our branch gets a bonus. Is it true? // **Asked:** 18 January 2026, 4:52 PM, Lucknow. // **Rising sign:** Gemini 25°18′, dual sign. // **Moon:** dark half, house 8. // **House of the matter:** 3. Its lord is the Sun.
+
+### Step 1: Write the planets
+| Planet | Sign and degree | House | House it owns | State |
+| Sun | Capricorn 4°08′ | 8 | 3 | normal |
+| Moon | Capricorn 0°05′ | 8 | 2 | combust |
+| Mars | Capricorn 1°57′ | 8 | 6, 11 | exalted, combust |
+| Mercury | Capricorn 2°05′ | 8 | 1, 4 | combust |
+| Jupiter | Gemini 24°47′ | 1 | 7, 10 | retrograde |
+| Venus | Capricorn 6°57′ | 8 | 5, 12 | combust |
+| Saturn | Pisces 3°11′ | 10 | 8, 9 | normal |
+| Rahu | Aquarius 17°01′ | 9 | none | normal |
+| Ketu | Leo 17°01′ | 3 | none | normal |
+
+### Step 2: Do the four tests
+| Test{22} | What the chart shows | Point{10} |
+| 1. Rising sign and house 1 | (+) Gemini rises, and it is a head-first sign. (+) Jupiter is in house 1 as a benefic. | 1 |
+| 2. Moon | (−) The Moon is in the dark half. (−) The Moon is in house 8, a difficult house. (+) The Moon gets the support of Venus and Mercury. (−) The Moon gets the pressure of the Sun and Mars. | 0 |
+| 3. House 3 and its lord | (−) House 3 gets the pressure of Mars and Ketu. (−) The Sun, the lord of house 3, is in house 8, a difficult house. | 0 |
+| 4. Meeting of the two lords | Mercury is faster than the Sun. From Mercury to the Sun the count is 1. Mercury is at 2°05′ and the Sun at 4°08′, so the gap is 2°03′, and the limit for this pair is 11°. They come together in a tense way. Mercury is weak, so only half a point counts. Mars cuts in with a tense aspect, so only half a point counts. The Moon comes towards one of them, so help arrives. | ½ |
+
+### Step 3: Read the condition list
+| The chart has this{33} | It means | Points{12} |
+| Malefics are with the lord of house 1 and with the Moon, or look at them. | The good news is not confirmed. | <b class="pt dn">−2</b> |
+| Rahu or Ketu is in house 3. | A part of the message is wrong. | <b class="pt dn">−1</b> |
+| Mercury is retrograde or combust. | A word or a number was understood wrongly. | <b class="pt dn">−1</b> |
+| benefics are with the lord of house 1 or look at it, and benefics are with the Moon or look at it. | The good news is true. | <b class="pt up">+4</b> |
+| The lord of house 3 is not weak, and a benefic is with it or looks at it. | The message comes from a person who knows. | <b class="pt up">+3</b> |
+
+**Support: 4 + 3 = 7. Pressure: 2 + 1 + 1 = 4.**
+
+### Step 4: Give the answer
+The four tests give 1 + 0 + 0 + ½ = 1½, which is **Low**. Neither side of the list is double the other, so the answer does not move. The answer is **Low**.
+
+!example What you can say :: The message is not reliable. Ask your manager or read the official notice before you tell anyone. Do not spend the bonus yet.
+
+## A message that asks for money
+!caution When a message asks for money, a code or a password, treat it as false without a chart. Nobody honest asks for a code. If money has already gone, call 1930 at once.
+## Three questions before you share
+%steps Who said it first :: Find the first person or the official page. || When was it said :: Many messages are old. || Who gains from it :: A message that causes fear or hurry often wants something from you.
+?? Which house shows a message? :: House 3 shows a message.
+?? The lord of house 1 is retrograde. What does it mean for the news? :: Any news is not reliable, whether it is good or bad.
+?? The lord of house 1 and the Moon are in angle houses. What does it mean? :: The good news is true.
+?? A message asks for a code. Do you make a chart? :: No, you treat the message as false.
+?? Mercury is combust in a news question. What does it show? :: A word or a number was understood wrongly.
