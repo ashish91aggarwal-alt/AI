@@ -1,5 +1,5 @@
 @ch 24 | Love, match making and marriage | This is the topic that clients ask about most. There are two hearts, two families and two charts. So this topic also needs the most love and care.
-@can read happiness, delay and timing in marriage; understand the 36 points of match making; compare two charts in six ways; never refuse a match because of one dosha
+@can read happiness, delay and timing in marriage; understand the 36 points of match making; compare two charts in six ways; never refuse a match because of one dosha; weigh happiness and delay with an exact condition list
 ## What the client asks
 %cards 3 || {p}"When will I get married?" :: Give a window of time. || {b}"How is this match?" :: Do the match making. || {r}"Will they come back?" :: It is the other person's decision. Talk about your client's own strength.
 !caution There are three rules. 1. Do not refuse any match because of **one dosha**. // 2. Never say, "There will be a divorce," or, "Your spouse is in danger." // 3. If there is violence or fear in a relationship, do not give a remedy. Give help. Mention the family, the police on 112 and the women's helpline on 181.
@@ -26,34 +26,77 @@
 !remember In earlier times, a marriage at the age of 25 was called late. It is not late today. B. V. Raman also writes (volume 2, p.32) that you should look at the times before you say "early" or "late".
 ====
 ## Where the lord of house 7 sits
-| House | What it shows when the lord is strong |
-| 1 | The spouse is wise, and may be known to the person before. |
-| 2 | Marriage brings family and money together. |
-| 3 | The match comes through siblings or neighbours, and it needs courage to talk. |
-| 4 | There is a happy home, with education, a vehicle and comfort. |
-| 5 | The match comes through love, and the spouse is from a good family. |
-| 6 | There can be friction about daily work, so share the work. |
-| 7 | The spouse is respected, and the relationship stands on its own feet. |
-| 8 | The match comes through relatives. Keep money matters clear. |
-| 9 | Luck opens after marriage, and there is good advice. |
-| 10 | The spouse works, and helps the person's career. |
-| 11 | The spouse is from a good family, and is like a friend. |
-| 12 | The spouse is from a distant place. Give each other time. |
-^ B. V. Raman, How to Judge a Horoscope 2, p.9-11 for houses 1, 4, 5, 7, 8, 9, 10 and 11. The others come from Brihat Parashara Hora Shastra 24 and the topics of the houses, in soft words.
-!caution B. V. Raman writes (volume 2, p.12) that you should not apply this table directly, and should weigh the whole chart first. The old books are very harsh about houses 6 and 12. Do not carry those words to a client.
+%list spouse-lord
+!if {L7@1} :: The spouse is wise, and may be known to the person before. ^ B. V. Raman, How to Judge a Horoscope 2, p.9 =+3
+!if {L7@2} :: Marriage brings family and money together. ^ Brihat Parashara Hora Shastra 24.74 =+3
+!if {L7@3} :: The match comes through siblings or neighbours, and it needs courage to talk. ^ Brihat Parashara Hora Shastra 24.75 =~3
+!if {L7@4} :: There is a happy home, with education, a vehicle and comfort. ^ B. V. Raman, How to Judge a Horoscope 2, p.9 =+3
+!if {L7@5} :: The match comes through love, and the spouse is from a good family. ^ B. V. Raman, How to Judge a Horoscope 2, p.10 =+3
+!if {L7@6} :: There can be friction about daily work, so the couple should share the work. ~~ {benefic>L7} ^ Brihat Parashara Hora Shastra 24.78 =-3
+!if {L7@7} :: The spouse is respected, and the relationship stands on its own feet. ^ B. V. Raman, How to Judge a Horoscope 2, p.10 =+3
+!if {L7@8} :: The match comes through relatives. Money matters must stay clear. ~~ {benefic>L7} ^ B. V. Raman, How to Judge a Horoscope 2, p.10 =-3
+!if {L7@9} :: Luck opens after marriage, and there is good advice. ^ B. V. Raman, How to Judge a Horoscope 2, p.11 =+3
+!if {L7@10} :: The spouse works, and helps the person's career. ^ B. V. Raman, How to Judge a Horoscope 2, p.11 =+3
+!if {L7@11} :: The spouse is from a good family, and is like a friend. ^ B. V. Raman, How to Judge a Horoscope 2, p.11 =+3
+!if {L7@12} :: The spouse is from a distant place. The couple must plan time for each other. ~~ {benefic>L7} ^ Brihat Parashara Hora Shastra 24.84 =-3
+!caution B. V. Raman writes (volume 2, p.12) that you should not apply these lines directly, and should weigh the whole chart first. The old books are very harsh about houses 6 and 12. Do not carry those words to a client.
 ====
 ## A planet in house 7 and the nature of the spouse
-| Planet | What the spouse is like | Advice for the relationship |
-| Sun | The spouse is respected and loves to travel. | Leave your ego outside the house. |
-| Moon | The spouse is friendly and emotional. | Do not take every mood to heart. |
-| Mars | The spouse is energetic and direct. | Take a break in an argument. |
-| Mercury | The spouse talks a lot and is quick in business. | Do not let a joke hurt the heart. |
-| Jupiter | The spouse is kind and gives advice. | Do not turn every talk into a lecture. |
-| Venus | The spouse loves beauty and shows love. | Watch the expenses. |
-| Saturn | The spouse is responsible and a little serious. | Make time to laugh. |
-| Rahu | The spouse thinks differently or has another background. | Explain it to the family slowly. |
-| Ketu | The spouse is quiet and spiritual. | Ask gently, and let them talk. |
-^ B. V. Raman, How to Judge a Horoscope 2, p.16-17 for the Sun, Moon, Mercury and Jupiter. The others come from the nature of the planet (Chapter 5).
+%list spouse-planet
+!if {Sun@7} :: The spouse is respected and loves to travel. Both should leave the ego outside the house. ^ B. V. Raman, How to Judge a Horoscope 2, p.16 =~2
+!if {Moon@7} :: The spouse is friendly and emotional. The person should not take every mood to heart. ^ B. V. Raman, How to Judge a Horoscope 2, p.16 =+2
+!if {Mars@7} :: The spouse is energetic and direct. The couple needs a break in an argument. ~~ {Jupiter>7} ^ Phaladeepika 8.8 =-2
+!if {Mercury@7} :: The spouse talks a lot and is quick in business. A joke must not hurt the heart. ^ B. V. Raman, How to Judge a Horoscope 2, p.17 =+2
+!if {Jupiter@7} :: The spouse is kind and gives advice. Every talk should not become a lecture. ^ B. V. Raman, How to Judge a Horoscope 2, p.17 =+2
+!if {Venus@7} :: The spouse loves beauty and shows love. The couple should watch the expenses. ^ Phaladeepika 10.6 =+2
+!if {Saturn@7} :: The spouse is responsible and a little serious. The couple should make time to laugh. ~~ {Jupiter>7} ^ Jyotish Swayam Shikshak p.182 =-2
+!if {Rahu@7} :: The spouse thinks differently or has another background. The person should explain it to the family slowly. ~~ {Jupiter>7} ^ Modern practice =-2
+!if {Ketu@7} :: The spouse is quiet and spiritual. The person should ask gently, and let them talk. ~~ {Jupiter>7} ^ Modern practice =-2
+===
+## Condition list: happiness, delay and love
+%list marriage-signals
+!if {L7=exalted or L7=own} The lord of house 7 is in its own or exalted sign :: There is full happiness from marriage. ~~ {L7=combust} ~~ {L7@6,8,12} ^ Brihat Parashara Hora Shastra 18.1 =+3
+!if {L7=debilitated} :: The relationship needs more effort in the beginning. ~~ {Jupiter>L7} ^ Phaladeepika 15.3 =-3
+!if {L7=combust} :: The partner's wishes stay hidden, so both must ask each other openly. ~~ {Jupiter>L7} ^ Phaladeepika 15.3 =-1
+!if {Jupiter>L7} :: The partner is honourable, and good advice saves the marriage. ^ Brihat Parashara Hora Shastra 18.4-5 =+1
+!if {Venus>L7} :: Love and respect stay in the relationship. ^ Brihat Parashara Hora Shastra 18.4-5 =+1
+!if {Saturn>L7} :: Marriage comes late, and it lasts after the delay. ^ B. V. Raman, How to Judge a Horoscope 2, p.26 =~1
+!if {Mars>L7} :: The partner speaks directly, so words need care. ^ Phaladeepika 15.3 =-1
+!if {Jupiter>7} :: The marriage is protected. ^ Phaladeepika 15.1 =+1
+!if {Venus>7} :: Attraction and care stay alive. ^ Phaladeepika 15.1 =+1
+!if {Saturn>7} :: Marriage comes late, but late does not mean never. ^ B. V. Raman, How to Judge a Horoscope 2, p.26 =-1
+!if {Mars>7} :: There is heat in the talk between the two. ^ Phaladeepika 15.1 =-1
+!if {Saturn>Venus or Venus+Saturn} Saturn looks at Venus or sits with it :: Love shows itself slowly and stays for long. ^ B. V. Raman, How to Judge a Horoscope 2, p.26 =~1
+!if {L6@7 or L8@7 or L12@7} The lord of house 6, 8 or 12 is in house 7 :: Marriage does not come early, and daily matters need a plan. ~~ {Jupiter>7} ^ B. V. Raman, How to Judge a Horoscope 2, p.26 =-2
+!if {L5@7} :: Love can turn into marriage, and children bring joy. ^ Brihat Parashara Hora Shastra 24.55 =+2
+!if {L1@7} :: The person gives great importance to the partner, and the partner has a good nature. ^ Mansagari 3.L1.7 =+2
+!if {L2@7} :: The spouse helps to save money. ^ Hora Ratnam 7e.7 =+2
+!if {L9@7} :: Luck and good elders support the marriage. ^ Bharatiya Jyotish, page 295 =+2
+!if {Venus=strong} :: The person can give and receive love. ^ Phaladeepika 15.17 =+1
+!if {Venus=weak} :: The person expects too much or says too little in love. ~~ {Jupiter>Venus} ^ Phaladeepika 15.17 =-1
+### Special combinations
+%list marriage-combinations
+!combo {L5+L7} :: This is a clear sign of a love marriage. ^ Phalit Rajendra p.143 =+4
+!combo {L1+L7} :: The two become a team, and marriage can come early. ^ Jataka Tattva K.125 =+4
+!combo {L1<>L7} :: Each partner lives for the other. Both must also keep their own life. ^ Phaladeepika 6.34 =+4
+!combo {L5<>L7} :: Love and marriage become one path. ^ Phaladeepika 6.34 =+4
+!combo {L7+Jupiter & L7@1,4,5,7,9,10} The lord of house 7 sits with Jupiter in an angle or a trine :: The partner is wise and caring, and the family grows happily. ^ Brihat Parashara Hora Shastra 18.4-5 =+5
+!combo {L7+Venus & !malefic>L7} The lord of house 7 sits with Venus, and no malefic looks at them :: The person has one deep relationship. ^ Bhavartha Ratnakara 6.1 =+5
+!combo {Moon@7 & Jupiter>7 or Moon@7 & Jupiter@7} The Moon is in house 7, and Jupiter sits there or looks at it :: The marriage is peaceful. ~~ {Jupiter=weak} ^ B. V. Raman, How to Judge a Horoscope 2, p.18 =+4
+!combo {Venus+Jupiter} :: The person gets a good partner, and love comes with respect. ^ Saravali 15.20 =+4
+!combo {Venus+Mars & !Jupiter>Venus} Venus and Mars sit together, and Jupiter does not look at them :: The attraction is strong and fast. The person should not decide in the first weeks. ^ Jataka Tattva R.40 =~4
+!combo {Venus+Rahu} :: The person likes someone from a different background. Truth and patience are necessary. ~~ {Jupiter>Venus} ^ Modern practice =~4
+!combo {Mars@7 & Saturn>7 or Mars@7 & Saturn@7} Mars is in house 7, and Saturn sits there or looks at it :: Heat and delay come together, so the couple needs a calm elder to guide them. ~~ {Jupiter>7} ^ Phaladeepika 15.3 =-4
+!combo {L7@6,8,12 & !benefic>L7} The lord of house 7 is in house 6, 8 or 12, and no benefic looks at it :: The relationship needs clear duties, time and honest talk about money. ^ Phaladeepika 15.3 =-4
+!combo {L7=strong & Venus=strong & Jupiter=strong} The lord of house 7, Venus and Jupiter are all strong :: The marriage has firm support from three sides. ^ Phaladeepika 15.25 =+5
+!combo {dasha=L7 & dasha=Venus} The dasha of the lord of house 7 and the dasha of Venus run together :: This is a strong window for marriage. ^ Phaladeepika 10.12-10.14 =+5
+===
+### Dev and Tara on the scales
+**This table is for Dev's chart.**
+%reading chart=dev list=spouse-lord,spouse-planet,marriage-signals,marriage-combinations
+**This table is for Tara's chart.**
+%reading chart=tara list=spouse-lord,spouse-planet,marriage-signals,marriage-combinations
+The weak point of this match is in Dev's chart, because the lord of his house 7 is in house 6. Tara's chart has much support. You will read both charts fully in the example of this chapter.
 ===
 ## When will the marriage happen? Four clocks
 %steps **Mahadasha or antardasha** :: It belongs to a planet that sits in house 7, looks at it or owns it. It can also belong to Venus or the Moon. || **Transit of Jupiter** :: Take the sign of the lord of house 7 in the birth chart. Jupiter comes to house 1, 5 or 9 from it, or looks at house 7. || **Transit of the lord of house 1** :: It comes to the sign of house 7, and this opens a small window. || **Age and situation** :: See if the client is ready, and if the family is talking about it.
@@ -101,6 +144,27 @@ If you look only at the 36 points, it is like buying a house after looking only 
 | 0 to 2 | "This match will need more effort. Talk openly about these things first." |
 !rule Prasna Marga 21.54-55 :: When two people love each other truly, this match is the biggest one, even if other matches are missing. ~! The book talks about true love. It does not talk about a relationship of fear or pressure.
 ===
+## Condition list: two charts together
+%list match-signals | Gun milan and the two Moons
+!if The total is 28 or more out of 36 :: The minds and habits fit well. ^ Jyotishsar p.100 =+3
+!if The total is 18 to 27 out of 36 :: The match is fine. ^ Jyotishsar p.100 =+2
+!if The total is less than 18 out of 36 :: The match needs a careful look at both full charts. ~~ The lords of the two Moon signs are friends. ^ Jyotishsar p.100 =-3
+!if Bhakoot gives 0 points :: The couple needs a plan for home and money. ~x Both Moon signs have the same lord, or their lords are friends. ^ Common tradition =-2
+!if Nadi gives 0 points :: The couple should have a normal health check-up before the marriage. ~x The nakshatra is the same with different padas, or the sign is the same with different nakshatras. ^ Common tradition =-2
+!if The two Moon signs are in houses 1 and 7 from each other :: The two people attract each other and complete each other. ^ Common tradition =+2
+!if The two Moon signs are the same :: The two people understand each other without words. ~~ Both are sad or angry at the same time. ^ Common tradition =+2
+!if The lords of the two rising signs are friends :: The two people work well as a team. ^ Common tradition =+1
+!if Venus of one person is in the rising sign or the Moon sign of the other :: There is warmth and attraction. ^ Modern practice =+1
+!if Saturn of one person is in the Moon sign of the other :: One partner feels judged, so kind words are necessary. ^ Modern practice =-1
+!if Only one person is manglik, and nothing cancels it :: One person has more heat than the other, so both should learn to pause. ^ Jyotishsar p.90 =-2
+!if Both are manglik, or the dosha is cancelled :: The energy of the two people is equal. ^ Jyotishsar p.90 =+2
+%list match-combinations | Special combinations for a match
+!combo The total is 18 or more, and house 7 is good in both charts :: The match is good, and small doshas do not decide it. ^ B. V. Raman, How to Judge a Horoscope 2, p.66 =+5
+!combo The total is less than 18, but house 7 is good in both charts :: The charts are more important than the number, so the match can still work. ^ B. V. Raman, How to Judge a Horoscope 2, p.66 =+4
+!combo The total is high, but house 7 is weak in both charts :: The start is sweet, and daily life needs work. The couple should talk about money, work and parents first. ^ B. V. Raman, How to Judge a Horoscope 2, p.66 =-4
+!combo The two people love each other truly, and other matches are missing :: Their love is the biggest match. ~x There is fear or pressure in the relationship. ^ Prasna Marga 21.54-55 =+5
+!combo Both people are in the dasha of a lord of house 6, 8 or 12 at the time of the wedding :: The first years are heavy, so the couple should keep a small budget and good friends. ^ Common tradition =-4
+===
 ## Example: Dev and Tara
 Both families asked, "Somebody told us about Nadi dosha and Mangal dosha. What should we do?"
 %kundli s=230 chart=dev hl=7b f=13 || **Dev** is 33, and Sagittarius is rising. // His nakshatra is Revati, pada 1. // House 7 is empty. Its lord Mercury is in house 6 and combust. // His mahadasha is Venus.
@@ -141,6 +205,9 @@ Both Moons are in Pisces, in Revati. Both people are kind and emotional. The **g
 | From June 2027 | It is Venus and Saturn, which brings responsibility. | It is the Sun and Rahu, until February 2028. |
 | February to December 2028 | Saturn goes on. | It is the Sun and Jupiter, a calm time. |
 From June to November 2027, Jupiter's transit is in Leo. From there it looks at house 7 of Tara's chart.
+### The match on the scales
+%reading list=match-signals,match-combinations rows=1,5,7,8,12,13 off=5
+Line 5, about Nadi, gives 0 points because the dosha is cancelled.
 ====
 ### The answer for the families
 | Step | Result |

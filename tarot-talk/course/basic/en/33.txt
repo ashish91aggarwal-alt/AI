@@ -1,5 +1,5 @@
 @ch 33 | Foreign lands | The dream of a foreign land is the favourite market of cheats. Tell the client about the time, and do not promise a visa.
-@can separate the signals for going abroad and for settling there; find the window of time; protect the client from a dishonest agent
+@can separate the signals for going abroad and for settling there; find the window of time; protect the client from a dishonest agent; weigh the signals of going abroad and of settling with exact condition lists
 !caution **Never** say, "You will surely get a visa." The embassy decides about a visa. Ask the client to check a job agent's registration on the government website **eMigrate**. They should never leave their passport with anybody.
 ## What the client asks
 %cards 3 || {b}"Can I go abroad?" :: Look at houses 12, 9 and 7. || {g}"When will I go?" :: Look at Rahu and the dasha of house 12. || {y}"Should I settle there or come back?" :: Compare house 4 with house 12.
@@ -12,20 +12,20 @@
 !picture House 4 is the root, and house 12 is the soil of a distant place. A plant grows well when the new soil is good and the root comes out slowly. If the root is very deep, the plant wants to go back.
 ====
 ## Where the lord of house 12 sits
-| House | How foreign lands come into life |
-| 1 | The person has a strong wish of their own. |
-| 2 | Money comes from outside to the family. |
-| 3 | There are many short trips. |
-| 4 | The mind is pulled between home and outside. |
-| 5 | It is because of study or children. |
-| 6 | It is because of a job or service. Take care of the papers. |
-| 7 | It is because of the spouse or a partner. |
-| 8 | There is a sudden chance. Check it twice. |
-| 9 | There is progress in a foreign land. |
-| 10 | The person goes far because of work. |
-| 11 | It comes through friends and a network. |
-| 12 | It is quiet work alone, such as in an ashram, a hospital or a laboratory. |
-^ B. V. Raman, How to Judge a Horoscope 2, p.420 for house 9. Brihat Parashara Hora Shastra 11.4, 11.8 and 11.11 connect houses 3, 7 and 10 with travel. The others join the topics of two houses, as in Brihat Parashara Hora Shastra 24.
+%list foreign-lord | The lord of house 12 in each house
+!if {L12@1} :: The wish to go comes from the person. They should also plan the budget and the rest. ~~ {benefic>L12} ^ Common tradition =-3
+!if {L12@2} :: Money comes from outside to the family, or family money pays for the journey. ^ Common tradition =~3
+!if {L12@3} :: There are many short trips. The person travels alone. ~~ {benefic>L12} ^ Common tradition =-3
+!if {L12@4} :: The mind is pulled between home and outside. ~~ {benefic>L12} ^ Common tradition =-3
+!if {L12@5} :: The person goes because of study or children, and the result comes late. ~~ {benefic>L12} ^ Common tradition =-3
+!if {L12@6} :: The person goes because of a job or service. The papers need care. ^ Common tradition =~3
+!if {L12@7} :: The person goes because of the spouse or a partner. ~~ {benefic>L12} ^ Common tradition =-3
+!if {L12@8} :: There is a sudden chance, and it should be checked twice. ^ Common tradition =+3
+!if {L12@9} :: The person makes progress in a foreign land. ^ B. V. Raman, How to Judge a Horoscope 2, p.420 =+3
+!if {L12@10} :: The person goes far because of work, and the journeys are tiring. ^ B. V. Raman, How to Judge a Horoscope 2, p.420 =~3
+!if {L12@11} :: The chance comes through friends and a network. The person should not pay with borrowed money. ~~ {benefic>L12} ^ Common tradition =-3
+!if {L12@12} :: The life abroad is quiet, such as in an ashram, a hospital or a laboratory. ^ Common tradition =~3
+!example A minus in this list does not mean that the person cannot go. It means that the journey costs more money, more rest or more patience.
 !remember This table is a direction, and it is not a passport. Many people go abroad without such yogas.
 ====
 ## For every rising sign: the lord of house 12
@@ -47,6 +47,45 @@ Find the client's rising sign and take that line. Then look for that planet in t
 !rule Chamatkar Chintamani 1.5 and 9.4 :: **8.** If the Sun or Ketu is in house 4, the person often lives far from home. ~+ If Ketu is in Sagittarius or Pisces, there is still happiness from loved ones.
 !rule Bhavartha Ratnakara 4.9 :: **9.** If Saturn is in house 4, the person lives outside, in an old house. ~+ If Saturn is exalted or is the lord of house 1, they have their own house later.
 !rule Brihat Parashara Hora Shastra 23.11-12 :: **10.** If only malefics affect house 12 and its lord, the person moves from country to country. If benefics affect them, the person travels in their own country. ~~ If both affect them, the person goes and comes back.
+===
+## Condition list: travel and settling abroad
+%list foreign-signals | Signals of houses 3, 4, 7, 9 and 12
+!if {L7@9} :: There is luck in a distant land. ^ B. V. Raman, How to Judge a Horoscope 2, p.11 =+3
+!if {L7@10} :: The work has travel or a foreign connection. ^ B. V. Raman, How to Judge a Horoscope 2, p.11 =+3
+!if {L9@7} :: The person does well abroad. ^ B. V. Raman, How to Judge a Horoscope 2, p.189 =+3
+!if {L9@9} :: The person gains money and a good name through foreign travel. ^ B. V. Raman, How to Judge a Horoscope 2, p.189 =+3
+!if {L10@12} :: The work is far from home, with less comfort in the beginning. ~~ {Jupiter>L10} ^ B. V. Raman, How to Judge a Horoscope 2, p.248 =-3
+!if {L11@7} :: There are gains in a foreign land. ^ B. V. Raman, How to Judge a Horoscope 2, p.371 =+3
+!if {L6@10} :: The person is happy away from home and speaks well. ^ Brihat Parashara Hora Shastra 24.70 =~3
+!if {Moon@12} :: The person lives far from home, and the mind misses the family. ^ Jataka Parijata 8.97 =~2
+!if {Moon@9} :: The person visits foreign countries. ^ B. V. Raman, How to Judge a Horoscope 2, p.193 =+2
+!if {Rahu@12 or Rahu@9} Rahu is in house 12 or in house 9 :: Foreign lands attract the person. ^ Common tradition =~1
+!if {Sun@4 or Ketu@4} The Sun or Ketu is in house 4 :: The person often lives far from home. ^ Chamatkar Chintamani 1.5 and 9.4 =-2
+!if {Saturn@4} :: The person lives outside, in an old house. ~~ {Saturn=exalted or Saturn=own} ^ Bhavartha Ratnakara 4.9 =-2
+!if {benefic@12} :: The stay abroad is comfortable. ^ Brihat Parashara Hora Shastra 23.11-12 =+2
+!if {malefic@12} :: The person moves from place to place and spends more. ~~ {Jupiter>12 or Jupiter@12} ^ Brihat Parashara Hora Shastra 23.11-12 =-2
+!if {L12=strong} :: The person can settle far from home. ^ Phaladeepika 15.1 =+1
+!if {L9=strong} :: Luck supports long journeys. ^ Phaladeepika 15.1 =+1
+!if {L4=weak} :: It is easier for the person to leave home. ^ Common tradition =~1
+!if {L4=strong} :: The person wants to come back home one day. ^ Common tradition =~1
+!if {Jupiter>9 or Jupiter>12} Jupiter looks at house 9 or at house 12 :: A good guide or a good institute helps. ^ Phaladeepika 15.1 =+1
+===
+## Special combinations for foreign lands
+%list foreign-combinations | Combinations for travel and settling
+!combo {L9+L10 or L9<>L10} The lords of houses 9 and 10 sit together or in each other's houses :: The person travels abroad for their career. ^ B. V. Raman, How to Judge a Horoscope 2, p.225 =+4
+!combo {L4+L9 or L4<>L9} The lords of houses 4 and 9 sit together or in each other's houses :: The person goes abroad for higher study or teaching. ^ B. V. Raman, How to Judge a Horoscope 2, p.225 =+4
+!combo {L6+L9 & L9+L10} The lords of houses 6, 9 and 10 sit together :: The employer sends the person abroad. ^ B. V. Raman, How to Judge a Horoscope 2, p.225 =+5
+!combo {L7@9 & L7=strong} The lord of house 7 is strong in house 9 :: The person earns well in a foreign land. ^ B. V. Raman, How to Judge a Horoscope 2, p.11 =+5
+!combo {L12@9 & L12=strong} The lord of house 12 is strong in house 9 :: The person settles abroad and does well there. ^ B. V. Raman, How to Judge a Horoscope 2, p.420 =+5
+!combo {Moon@12 & benefic>12 & rising=Taurus or Moon@12 & benefic>12 & rising=Leo or Moon@12 & benefic>12 & rising=Scorpio or Moon@12 & benefic>12 & rising=Aquarius or Mercury@12 & benefic>12 & rising=Taurus or Mercury@12 & benefic>12 & rising=Leo or Mercury@12 & benefic>12 & rising=Scorpio or Mercury@12 & benefic>12 & rising=Aquarius} The Moon or Mercury is in house 12 in a movable sign, and a benefic looks at it :: The person has a good home abroad and pleasant journeys. ^ B. V. Raman, How to Judge a Horoscope 2, p.421 =+5
+!combo {Venus+L7 & Venus@9,12} Venus and the lord of house 7 are together in house 9 or 12 :: The person goes abroad after the marriage. ^ B. V. Raman, How to Judge a Horoscope 2, p.226 =+4
+!combo {L11+L9 or L11+L12} The lord of house 11 sits with the lord of house 9 or 12 :: The journeys are mostly for gain or business. ^ B. V. Raman, How to Judge a Horoscope 2, p.226 =+4
+!combo {Mercury+L9 or Mercury+L12} Mercury sits with the lord of house 9 or 12 :: The person goes for study, research or writing. ^ B. V. Raman, How to Judge a Horoscope 2, p.226 =+4
+!combo {L10@12 & Jupiter@12 or L10@12 & Jupiter>L10} The lord of house 10 is in house 12, and Jupiter supports it :: The person settles well after a difficult start. ^ B. V. Raman, How to Judge a Horoscope 2, p.248 =+4
+!combo {malefic@12 & benefic@12} :: The person goes and comes back. ^ Brihat Parashara Hora Shastra 23.11-12 =~4
+!combo {malefic@12 & L12=weak} :: The first journey is difficult. All papers, the job offer and the money for three months should be ready. ~~ {benefic>L12 or benefic>12} ^ Brihat Parashara Hora Shastra 23.11-12 =-4
+!combo {L9=weak & L12=weak} The lords of houses 9 and 12 are both weak :: The person should check every agent and every paper, because the danger of cheating is bigger. ^ B. V. Raman, How to Judge a Horoscope 2, p.226 =-4
+!combo {dasha=Rahu & Rahu@3,7,9,12 or dasha=L12 or dasha=L9} The dasha of Rahu, of the lord of house 12 or of the lord of house 9 is running :: The matter of going abroad comes up in this time. ^ Brihat Parashara Hora Shastra 54.9-10 =+4
 ===
 ## Timing
 %steps It is the dasha of Rahu, or is connected with house 12, 9 or 7 :: The matter of going abroad comes up in this time. || Jupiter's transit is in house 9, 12 or 7, or looks at them :: There is an admission, an offer or a good guide. || Saturn's transit is in house 12 :: There is a long distance, loneliness and hard work. Go only with full preparation. || It is Dhaiya, with Saturn in house 4 from the Moon :: The person misses home a lot, so arrange support first.
@@ -71,6 +110,9 @@ Find the client's rising sign and take that line. Then look for that planet in t
 | Dasha | Rahu is in house 3, and the Sun is in house 7. | Good |
 | Transit | Jupiter is exalted in Cancer from 25 January to 26 June 2027. It looks at houses 7 and 9. | Good |
 | **Vote 3** | Time | **Yes** |
+===
+### Arjun's journey on the scales
+%reading chart=arjun list=foreign-lord,foreign-signals,foreign-combinations
 ====
 ### The answer for Arjun
 %steps Until January 2027 :: Prepare the resume, the passport and the language test. || **From 25 January to 3 June 2027** :: This is the best window for applications and interviews. Jupiter supports it, and Saturn is in house 3 from the Moon, which is good. || From 3 June to 20 October 2027 :: Saturn is in Aries. This is house 12, and it is house 4 from the Moon (Dhaiya). He can go, but he may feel lonely, so he should arrange support first.

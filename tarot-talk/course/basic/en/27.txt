@@ -1,5 +1,5 @@
 @ch 27 | Money, savings and loans | Money comes, but where does it go? In this chapter you will look at three things separately. They are the tap (money that comes), the bucket (money that stays) and the hole (money that goes).
-@can read income, savings and expenses separately; give safe advice on loans; give the right answer on gambling, lottery and shares
+@can read income, savings and expenses separately; give safe advice on loans; give the right answer on gambling, lottery and shares; weigh income, savings, expenses and loans with exact condition lists
 !caution You are not a financial advisor. Never suggest **a share, a crypto coin or a lottery number**. For a big investment, the client needs a registered advisor. If the loans are too big, the client should talk to the bank or a debt counsellor.
 ## What the client asks
 %cards 3 || {g}"When will money come?" :: Look at houses 11 and 2. || {y}"Why can I not save?" :: Look at houses 2 and 12. || {r}"When will my loan end?" :: Look at houses 6, 11 and 2.
@@ -31,17 +31,90 @@ Find the client's rising sign and take that line. Then look for that planet in t
 !rule Uttara Kalamrita 4.22, in which house 6 shows loans :: **10.** If the lord of house 6 is in house 8 or 12, there is a path for loans and opposition to **become less**. ~! This rule is spoiled if the person takes a new loan to pay the old one.
 !rule B. V. Raman, How to Judge a Horoscope 2, p.393 :: **11.** If the lord of house 5 is in house 8, or the lord of house 8 is in house 5, stay away from gambling, betting and quick shares. ~! A long and slow investment is a different matter. Ask an advisor about it.
 ===
+## Condition list: how money is saved
+The **lord of house 2** shows how the person saves. Find the house in which it sits.
+%list money-savings | The lord of house 2 in each house
+!if {L2@1} :: The person builds their savings by their own effort. They should agree with the family about money. ^ Brihat Parashara Hora Shastra 24.13 =~3
+!if {L2@2} :: Money that comes into the family stays there. ^ Brihat Parashara Hora Shastra 24.14 =+3
+!if {L2@3} :: Savings grow through courage, writing, music or art. ^ B. V. Raman, How to Judge a Horoscope 2, p.82 =+3
+!if {L2@4} :: Savings grow through land, vehicles, rent or farming. ^ B. V. Raman, How to Judge a Horoscope 2, p.82 =+3
+!if {L2@5} :: Savings grow through knowledge and good advice, and sometimes in an unexpected way. ^ B. V. Raman, How to Judge a Horoscope 2, p.83 =+3
+!if {L2@6} :: Money comes through competition and goes to loans or opponents. Only honest and clear accounts keep it safe. ^ Brihat Parashara Hora Shastra 13.1-2 =~3
+!if {L2@7} :: Savings grow through the spouse, customers or a partner, with a written agreement. ^ Brihat Parashara Hora Shastra 24.19 =~3
+!if {L2@8} :: There are both gains and losses, and old savings can go. A fixed deposit is safer than a quick plan. ~~ {benefic>L2} ^ B. V. Raman, How to Judge a Horoscope 2, p.84 =-3
+!if {L2@9} :: Luck, the father or an inheritance supports the savings. ^ B. V. Raman, How to Judge a Horoscope 2, p.84 =+3
+!if {L2@10} :: Money comes from several useful kinds of work. ^ B. V. Raman, How to Judge a Horoscope 2, p.84 =+3
+!if {L2@11} :: The income is regular, and the savings grow with it. ^ Brihat Parashara Hora Shastra 24.23 =+3
+!if {L2@12} :: Money leaves quickly, so a part must be saved on the day of the income. ~~ {benefic>L2} ^ Brihat Parashara Hora Shastra 24.24 =-3
+===
+## Condition list: how money is earned
+The **lord of house 11** shows how the income comes.
+%list money-income | The lord of house 11 in each house
+!if {L11@1} :: The person earns well through their own personality. ^ B. V. Raman, How to Judge a Horoscope 2, p.369 =+3
+!if {L11@2} :: Income comes through trade, banking or business with friends. ^ B. V. Raman, How to Judge a Horoscope 2, p.370 =+3
+!if {L11@3} :: Income comes through music, media or siblings, and many friends help. ^ B. V. Raman, How to Judge a Horoscope 2, p.370 =+3
+!if {L11@4} :: Income comes through land, rent and farm products. ^ B. V. Raman, How to Judge a Horoscope 2, p.370 =+3
+!if {L11@5} :: Income comes through knowledge and children. ~! Quick bets can take this money away. ^ B. V. Raman, How to Judge a Horoscope 2, p.370 =+3
+!if {L11@6} :: Income comes through service, hospitals, law or the mother's family, and other people take a part of it. ~~ {benefic>L11} ^ B. V. Raman, How to Judge a Horoscope 2, p.370 =-3
+!if {L11@7} :: Income comes through the spouse, partners or a foreign land. ^ B. V. Raman, How to Judge a Horoscope 2, p.371 =+3
+!if {L11@8} :: Income stops and starts, and there is a danger of theft and cheating. ~~ {benefic>L11} ^ B. V. Raman, How to Judge a Horoscope 2, p.371 =-3
+!if {L11@9} :: Luck and the father's side support the income. ^ B. V. Raman, How to Judge a Horoscope 2, p.371 =+3
+!if {L11@10} :: The person earns through a profitable business or a high position. ^ B. V. Raman, How to Judge a Horoscope 2, p.371 =+3
+!if {L11@11} :: The person gains in every work, and friends help. ^ Brihat Parashara Hora Shastra 24.131 =+3
+!if {L11@12} :: The income is spent as fast as it comes, so the person should save first and spend later. ^ B. V. Raman, How to Judge a Horoscope 2, p.371 =~3
+===
+## Condition list: signals, expenses and loans
+%list money-signals | Signals for wealth and expenses
+!if {benefic@2} :: Money comes to the family in many ways. ^ Saravali 34.18 =+2
+!if {malefic@2} :: Savings break again and again. ~x {Sun=exalted & Sun@2 or Sun=own & Sun@2 or Mars=exalted & Mars@2 or Mars=own & Mars@2 or Saturn=exalted & Saturn@2 or Saturn=own & Saturn@2} | One of these malefics is in its own or exalted sign ^ Brihat Parashara Hora Shastra 13.1-2 =-2
+!if {Jupiter>2 or Jupiter>L2} Jupiter looks at house 2 or at its lord :: Good advice protects the savings. ^ Brihat Parashara Hora Shastra 13.11 =+1
+!if {L2=strong} :: The person can save, and supports the family. ^ Brihat Parashara Hora Shastra 13.10 =+1
+!if {L2=weak} :: Saving is difficult, even when the income is good. ^ Common tradition =-1
+!if {L11=strong} :: The income becomes better with age. ^ B. V. Raman, How to Judge a Horoscope 2, p.374 =+1
+!if {L11=weak} :: Earning needs more effort, although the person can save what they earn. ^ Common tradition =-1
+!if {L11+Jupiter or L11+Venus or L11+Mercury} The lord of house 11 sits with a benefic :: The gains become larger. ^ Jataka Tatva, section P, 4 =+1
+!if {benefic@12} :: The person spends on good things. ^ Jataka Tatva, section Q, 20 =+2
+!if {malefic@12} :: Money is spent on repairs, disputes or habits. ^ Jataka Tatva, section Q, 20 =-2
+!if {L12@2} :: Expenses come out of the savings, and there can be loans. ~~ {benefic>L12} ^ B. V. Raman, How to Judge a Horoscope 2, p.418 =-3
+!if {L12=exalted or L12=own} :: Expenses are for good work. ^ Brihat Parashara Hora Shastra 23.1-4 =+1
+!if {Jupiter=strong} :: The natural ruler of wealth supports the person. ^ Phaladeepika 15.16 =+1
+!if {Jupiter=weak} :: The person gives more and saves less. ^ Brihat Parashara Hora Shastra 13.3 =-1
+%list loan-signals | Signals for loans
+!if {L6@8,12} :: Loans become less with time. ~x The person takes a new loan to pay an old one. ^ Uttara Kalamrita 4.22 =+3
+!if {L6@2} :: A part of the savings goes to loans or illness. ~~ {Jupiter>L6} ^ Kalyandatta Sharma, Jyotish Piyush, p.239 =-3
+!if {L6=strong} :: The person has the power to pay a loan back. ^ Jataka Tatva, section H, 35 =+1
+!if {malefic@6} :: The person fights against a loan and does not hide from it. ^ Phaladeepika 15.18 =+2
+!if {Jupiter>6} :: A good advisor or an honest bank helps. ^ Common tradition =+1
+!if {Saturn>6} :: The loan takes long, but regular payments finish it. ^ Common tradition =~1
+!if {Rahu@6} :: A loan with hidden conditions is possible, so every page should be read. ^ Modern practice =~2
+!if {L5@8 or L8@5} The lord of house 5 is in house 8, or the lord of house 8 is in house 5 :: Betting and quick shares bring losses, so the person should stay away from them. ^ B. V. Raman, How to Judge a Horoscope 2, p.393 =-3
+===
+## Special combinations for money
+%list money-combinations | Combinations for money
+!combo {L2<>L11} :: Income and savings feed each other, so there is good wealth. ^ Brihat Parashara Hora Shastra 13.4 =+5
+!combo {L2+L11 & L2@1,4,5,7,9,10} The lords of houses 2 and 11 are together in an angle or a trine :: There is good wealth. ^ Brihat Parashara Hora Shastra 13.4 =+5
+!combo {L2+L9 or L2+L5 or L11+L9 or L11+L5} The lord of house 2 or 11 sits with the lord of house 5 or 9 :: Luck and knowledge bring wealth, mainly in the dasha of these two planets. ~~ {L6+L2 or L8+L2 or L12+L2} ^ Bhavartha Ratnakara 2.3 =+5
+!combo {L5+L9} :: The person enjoys wealth in the dasha of these two planets. ^ Brihat Parashara Hora Shastra 39.33-34 =+4
+!combo {L2+Jupiter & L2+Mercury} The lord of house 2 sits with Jupiter and Mercury :: There is a yoga for wealth. ^ Bhavartha Ratnakara 2.6 =+5
+!combo {Jupiter=own & Jupiter@2 or Jupiter@2 & Mars@2} Jupiter is in house 2 in its own sign, or sits there with Mars :: The person becomes wealthy. ^ Brihat Parashara Hora Shastra 13.3 =+5
+!combo {L11=strong & L2=weak} :: Money is earned easily, but saving does not happen. The person needs a fixed rule for saving. ^ Devakinandan Singh, Jyotish Ratnakar, p.329 =-4
+!combo {L2=strong & L11=weak} :: Earning is hard, but the money that comes is saved well. ^ Devakinandan Singh, Jyotish Ratnakar, p.329 =~4
+!combo {L2+L12 or L11+L12} The lord of house 2 or 11 sits with the lord of house 12 :: Wealth comes and goes, so it does not become large. ~~ {L9+L12 or L5+L12} ^ Bhavartha Ratnakara 2.5 =-4
+!combo {malefic@2 & L1@12 & L10+L11} A malefic is in house 2, the lord of house 1 is in house 12, and the lords of houses 10 and 11 are joined :: Loans become a heavy load. The person should not sign for the loan of another person. ~~ {benefic>2} ^ Jataka Tatva, section Q, 26 =-4
+!combo {L2=weak & L11=weak & Mars>L2} The lords of houses 2 and 11 are both weak, and Mars looks at the lord of house 2 :: There is a danger of theft, cheating or a fine. Money should stay in a bank, with a good password. ^ Jataka Tatva, section D, 79 =-4
+!combo {L2=strong & dasha=L2 or L11=strong & dasha=L11} The dasha of the lord of house 2 or 11 is running, and this planet is strong :: This is a time to earn and to save. ^ B. V. Raman, How to Judge a Horoscope 1, p.53 =+5
+===
 ## Where money comes from
-| Planet in house 11 | The path of gains |
-| Sun | Father, government, inheritance |
-| Moon | Public, food, travel |
-| Mars | Land, factory, rent, hard work |
-| Mercury | Writing, teaching, friends, commission |
-| Jupiter | Knowledge, advice, children |
-| Venus | Art, beauty, entertainment |
-| Saturn | Industry, farming, workers, patience |
-| Rahu | Online work, foreign lands, a new path |
-^ B. V. Raman, How to Judge a Horoscope 2, p.373 for the Sun, Mars, Mercury, Jupiter, Venus and Saturn. The Moon and Rahu come from the nature of the planet.
+%list money-planets | A planet in house 11: the path of gains
+!if {Sun@11} :: Gains come through the father, the government or an inheritance. ^ B. V. Raman, How to Judge a Horoscope 2, p.373 =+2
+!if {Moon@11} :: Gains come through the public, the mother, food, milk or farms. ^ B. V. Raman, How to Judge a Horoscope 2, p.373 =+2
+!if {Mars@11} :: Gains come through land, a factory, rent and hard work. ^ B. V. Raman, How to Judge a Horoscope 2, p.373 =+2
+!if {Mercury@11} :: Gains come through writing, teaching, friends or commission. ^ B. V. Raman, How to Judge a Horoscope 2, p.373 =+2
+!if {Jupiter@11} :: Gains come through knowledge, advice and children. ^ B. V. Raman, How to Judge a Horoscope 2, p.373 =+2
+!if {Venus@11} :: Gains come through art, beauty, music and entertainment. ^ B. V. Raman, How to Judge a Horoscope 2, p.373 =+2
+!if {Saturn@11} :: Gains come through industry, farming, workers and patience. ^ B. V. Raman, How to Judge a Horoscope 2, p.373 =+2
+!if {Rahu@11} :: Gains come through online work, foreign lands or a new path. ^ Uttara Kalamrita 4.9 =+2
+!if {Ketu@11} :: Gains come without much planning, so the person should not leave the accounts to friends. ^ Common tradition =~1
 If house 11 is empty, look at its lord. The gains come through the house in which it sits.
 ## Timing
 %steps The dasha is connected with house 2 or 11 :: This is a time to start saving. || The dasha is connected with house 12 or 6 :: Do not take a new loan. || The transit of Jupiter is in 2, 5, 7, 9 or 11 from the Moon :: This is a time when stuck money can open. || The transit of Saturn is in 3, 6 or 11 from the Moon :: Hard work gives its result.
@@ -70,6 +143,11 @@ If house 11 is empty, look at its lord. The gains come through the house in whic
 | Dasha | Saturn is the lord of house 2. | Good |
 | Transit | Jupiter is in Cancer from January to June 2027. This is house 11 from the Moon, and it looks at house 2. | Good |
 | **Vote 3** | Time | **Yes** |
+===
+### Suresh's money on the scales
+%reading chart=suresh list=money-savings,money-income,money-planets,money-signals,money-combinations
+**This table is only for the loan.**
+%reading chart=suresh list=loan-signals
 ====
 ### The separate question about the loan
 House 6, the house of loans, is Taurus. Its lord Venus sits in house 12, and from there it looks at its own house 6. By rule 10, there is a path for the loan to become less. But Venus is also the lord of house 11. So **the money goes out as fast as it comes in**.

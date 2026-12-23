@@ -18,7 +18,7 @@ If one of these feels weak, open Volume 1 again and read the quick guide of that
 %toc
 @level 5 | Consultation | This is the real work. This level has the topics that clients bring to you. Every chapter has the same structure, so you can find a page quickly even while you are talking to a client. | talk about every main topic of life; ask the right questions on every topic; give safe remedies; know when to send a client to a doctor, a lawyer or a counsellor
 @ch 23 | Health | You are not a doctor, and you should not try to be one. Your work is to remind the client to take care, and to send them to a doctor in time.
-@can see the general strength of the body in a chart; tell the client in soft words where to be careful; never name an illness
+@can see the general strength of the body in a chart; tell the client in soft words where to be careful; never name an illness; weigh strength and care with an exact condition list
 !caution **There are three things that you must never do.** 1. Do not name an illness or guess the result of a test. // 2. Do not say, "Stop your medicine." // 3. Do not talk about death or the length of life, even if the client asks. // The translator of Phaladeepika 14.11 also writes that health needs great care and understanding before you speak.
 ## What the client asks
 %cards 3 || {b}"I am always tired." :: Look at house 1, the Sun and the daily routine. || {p}"I cannot sleep." :: Look at the Moon, house 4 and house 12. || {r}"Do I have a serious illness?" :: **The chart cannot answer this.** Send the client to a doctor.
@@ -66,6 +66,56 @@ The houses follow the same order. House 1 is the head, and house 12 is the feet.
 !rule Phaladeepika 15.18 and Uttara Kalamrita 4.16 :: **9.** A malefic in house 6 gives a good **power to fight** trouble. ~~ If that planet is debilitated or combust, this power is less.
 !rule Phaladeepika 15.10 :: **10.** The lord of house 1 protects the person even if it is a malefic. ~! So do not be afraid if Saturn or Mars is the lord of house 1.
 ===
+## Condition list: strength and care
+Every line speaks about strength, rest and habits. No line is about an illness, and you should never turn it into one.
+%list health
+!if {L1@1} :: The body is strong, and the person recovers quickly. ^ Brihat Parashara Hora Shastra 24.1 =+3
+!if {L1@4,5,7,9,10} :: The body gets support, and comfort comes easily. ^ Brihat Parashara Hora Shastra 12.1 =+3
+!if {L1@2,3,11} :: The energy goes into work, family and gains, so the person should also keep time for exercise. ^ Phaladeepika 15.1 =~3
+!if {L1@6} :: The person is strong in a fight but uses too much energy. A fixed routine is necessary. ~~ {benefic>L1} ^ Brihat Parashara Hora Shastra 12.1 =-3
+!if {L1@8} :: The energy goes up and down. A regular check-up brings peace. ~~ {benefic>L1} ^ Brihat Parashara Hora Shastra 12.1 =-3
+!if {L1@12} :: The person gives a lot of energy to others and rests too little. ~~ {benefic>L1} ^ Brihat Parashara Hora Shastra 12.1 =-3
+!if {L6@1} :: The person works very hard and does not notice when they are tired. ~~ {Jupiter>1} ^ Brihat Parashara Hora Shastra 24.61 =-2
+!if {L6@6} :: The power to fight trouble is good. ^ Phaladeepika 15.18 =+2
+!if {L8@1} :: The body needs regular care, and the person should not ignore small signs. ~~ {Jupiter>1} ^ Brihat Parashara Hora Shastra 24.85 =-2
+!if {L12@1} :: Sleep and expenses of energy need attention. ^ Brihat Parashara Hora Shastra 24.133 =-2
+!if {Jupiter@1} :: Many difficulties become lighter. ~x {Jupiter=debilitated or Jupiter=combust} ^ Phaladeepika 13.22 =+2
+!if {Venus@1 or Mercury@1} Venus or Mercury is in house 1 :: The body and the face look fresh. ^ Brihat Parashara Hora Shastra 12.4 =+2
+!if {Sun@1} :: The energy is high, but heat and anger tire the person. ^ Jataka Parijata 8.56 =~2
+!if {Mars@1} :: The person is active and hurries, so small injuries are possible. They should slow down. ^ Phaladeepika 8.8 =~2
+!if {Saturn@1} :: The body tires early, so sleep, warmth and stretching help. ~x {Saturn=own or Saturn=exalted} ^ Hora Sara 21.39-40 =-2
+!if {Rahu@1 or Ketu@1} Rahu or Ketu is in house 1 :: The person thinks too much about the body. Less screen and more fresh air help. ~~ {Jupiter>1} ^ Modern practice =-2
+!if {Sun@6} :: The person recovers through discipline and wins over trouble. ^ Hora Ratnam 3.18 =+2
+!if {Mars@6} :: The power to fight is strong. ~~ {Mars=debilitated} ^ Bhrigu Sutras 3.46-53 =+2
+!if {Saturn@6} :: The person becomes strong through a routine. ^ Hora Ratnam 3.90 =+2
+!if {Rahu@6} :: The person finds a new way out of trouble. ^ Mansagari 2.Ra6 =+2
+!if {Moon@6} :: Food and digestion follow the mood, so meals need a fixed time. ~~ {Jupiter>Moon} ^ Brihat Jataka 20.4 =-2
+!if {Moon@8} :: The person hides worry. Talking to someone early helps. ~~ {Jupiter>Moon} ^ Brihat Jataka 20.5 =-2
+!if {Moon@12} :: Sleep is light, and the mind needs quiet time at night. ~~ {Jupiter>Moon} ^ Phaladeepika 15.15 =-2
+!if {Moon+Saturn} :: The person carries a heavy mind, so rest and friends are necessary. ~~ {Jupiter>Moon} ^ Phaladeepika 15.15 =-2
+!if {Moon+Rahu} :: Thoughts do not stop at night. A quiet hour before bed helps. ~~ {Jupiter>Moon} ^ Phaladeepika 15.15 =-2
+!if {Jupiter>1} :: The body gets protection, and good advice comes at the right time. ^ Saravali 34.1-7 =+1
+!if {Venus>1} :: The person enjoys good food and rest. ^ Brihat Parashara Hora Shastra 12.4 =+1
+!if {Saturn>1} :: Heavy work and little rest tire the person. ^ Saravali 34.1-7 =-1
+!if {Mars>1} :: The person moves too fast, so they should warm up and drive carefully. ^ Hora Ratnam 7.8 =-1
+!if {Sun=strong} :: The energy in the morning is good. ^ Phaladeepika 15.15 =+1
+!if {Sun=weak} :: The energy falls early in the day, so sunlight and sleep help. ^ Phaladeepika 15.15 =-1
+!if {Moon=strong} :: Sleep and mood recover quickly. ^ Phaladeepika 15.15 =+1
+!if {Moon=weak} :: Sleep and mood need more care. ^ Phaladeepika 15.15 =-1
+!if {L1=vargottama} :: Health gets support from the root. ^ Brihat Parashara Hora Shastra 36.38 =+1
+!if {D9:birthL1=strong} :: The inner strength is good. ^ Saravali 5.31-33 =+1
+### Special combinations
+%list health-combinations
+!combo {L1=strong & benefic@1} :: The person has good strength and heals fast. ^ Brihat Parashara Hora Shastra 12.4 =+5
+!combo {L1=strong & Sun=strong & Moon=strong} :: Body, energy and mind work together. ^ Phaladeepika 15.6 =+5
+!combo {L1=weak & Sun=weak} :: The person should spend energy carefully and keep a routine. ~~ {Jupiter>1} ~~ {Jupiter>L1} ^ Phaladeepika 15.6 =-4
+!combo {L1@6,8,12 & Saturn>L1} The lord of house 1 is in house 6, 8 or 12, and Saturn looks at it :: Recovery takes time, so the person should not stop a treatment early. ~~ {Jupiter>L1} ^ Brihat Parashara Hora Shastra 12.1 =-4
+!combo {L1@6,8,12 & Jupiter>L1} The lord of house 1 is in house 6, 8 or 12, and Jupiter looks at it :: The person gets tired, and the right help comes. ^ Phaladeepika 15.5 =~4
+!combo {Moon@6,8,12 & Moon+Saturn or Moon@6,8,12 & Moon+Rahu} The Moon is in house 6, 8 or 12, and Saturn or Rahu sits with it :: Sleep and worry need real care. If it lasts for two weeks, the person should see a doctor or a counsellor. ~~ {Jupiter>Moon} ^ Phaladeepika 15.15 =-4
+!combo {L1+Jupiter & L1@1,4,5,7,9,10} The lord of house 1 and Jupiter sit together in an angle or a trine :: The person stays in good spirits, most of all in the middle of life. ^ Hora Sara 16.14 =+5
+!combo {malefic@6 & L1=strong} :: Trouble comes, and the person wins over it. ^ Phaladeepika 15.18 =+4
+!combo {dasha=L6 & L1=weak or dasha=L8 & L1=weak} The dasha of the lord of house 6 or 8 is running, and the lord of house 1 is weak :: This is a time for a check-up and early sleep. ^ Brihat Parashara Hora Shastra 47.2 =-4
+===
 ## When more care is needed
 | Time | What to say |
 | It is the dasha of the lord of house 6, 8 or 12. | "Have your routine check-up on time." |
@@ -89,6 +139,10 @@ The houses follow the same order. House 1 is the head, and house 12 is the feet.
 | 6. Dasha | Saturn, the star planet for Libra rising, is in house 10. It looks at Venus in house 12. | Good |
 | 6. Transit | Saturn is in Pisces. This is house 11 from the Moon and house 6 from the rising sign. | Good |
 | **Vote 3** | Time | **Yes** |
+===
+### Anita's strength on the scales
+%reading chart=anita list=health,health-combinations
+Look at the sum and at the three votes together. The sum tells you what to say, and the votes tell you how sure you are.
 ===
 ### The answer for Anita
 **There is 1 vote, so the confidence is Low.** Please notice that "Low" does **not** mean bad health here. It means that the chart cannot say anything firm. That is why Anita needs a doctor.

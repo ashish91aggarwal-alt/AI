@@ -1,5 +1,5 @@
 @ch 26 | Work: job, business and name | "What should I do?" People ask this question at the age of 18, and they ask it again at 50. In this chapter you will answer three things. They are the kind of work, the choice between a job and a business, and the time.
-@can tell the way and the field of work; see the leaning towards a job or a business; find the window for a change
+@can tell the way and the field of work; see the leaning towards a job or a business; find the window for a change; weigh the signals of house 10 with an exact condition list, and compare a job with a business
 ## What the client asks
 %cards 3 || {b}"Which work is good for me?" :: Look at house 10 and the strongest planet. || {g}"A job or my own business?" :: Look at houses 6 and 7, and at D10. || {y}"When will it change?" :: Look at the dasha and the transit.
 !caution The decision to leave a job never comes from you. First the client needs the letter of a new job, or savings for six months. The step comes after that.
@@ -26,20 +26,19 @@
 !remember Give the client two or three kinds of work, and never only one. Say, "Mercury and Jupiter show teaching, advice and writing. Choose the one that your heart likes."
 ====
 ## Where the lord of house 10 sits: the path of work
-| House | The path of work |
-| 1 | The person works through their own identity and starts things alone. |
-| 2 | It is a family business, food or work with money. |
-| 3 | It is writing, speaking, short trips or media. |
-| 4 | It is education, land or work from home. |
-| 5 | It is advice, broking, art or work with children. |
-| 6 | It is law, hospital, service or a job. |
-| 7 | It is partnership, clients or negotiation. |
-| 8 | It is research or insurance, and work has many turns. |
-| 9 | It is teaching, religion, healing or the father's work. |
-| 10 | The person is respected and succeeds by their own strength. |
-| 11 | There are gains through a big network or a big company. |
-| 12 | Work is far from home, abroad or behind the scenes. |
-^ B. V. Raman, How to Judge a Horoscope 2, p.246-249; Brihat Parashara Hora Shastra 24 for house 11
+%list work-lord | The lord of house 10 in each house
+!if {L10@1} :: The person works through their own identity and starts things alone. Work of their own suits them. ^ A. K. Gour, Astrology of Professions, p.16 =+3
+!if {L10@2} :: The work is a family business, food or work with money, and it feeds the family well. ^ B. V. Raman, How to Judge a Horoscope 2, p.246 =+3
+!if {L10@3} :: The work is writing, speaking, short trips or media. ^ B. V. Raman, How to Judge a Horoscope 2, p.246 =+3
+!if {L10@4} :: The work is education, land, farming or work from home. ^ B. V. Raman, How to Judge a Horoscope 2, p.246 =+3
+!if {L10@5} :: The work is advice, broking, art or work with children. ^ B. V. Raman, How to Judge a Horoscope 2, p.247 =+3
+!if {L10@6} :: The work is law, hospital, service or a job. There is competition, and the income is less than the effort in the beginning. ~~ {benefic>L10} ^ B. V. Raman, How to Judge a Horoscope 2, p.247 =-3
+!if {L10@7} :: The work is partnership, clients or negotiation, and the spouse can help in it. ^ B. V. Raman, How to Judge a Horoscope 2, p.247 =+3
+!if {L10@8} :: The work has many turns or breaks. Research, insurance and repair work suit the person. ~~ {benefic>L10} ^ B. V. Raman, How to Judge a Horoscope 2, p.247 =-3
+!if {L10@9} :: The work is teaching, religion, healing or the father's work, and luck supports it. ^ B. V. Raman, How to Judge a Horoscope 2, p.248 =+3
+!if {L10@10} :: The person is respected and succeeds by their own strength. ^ Brihat Parashara Hora Shastra 24.118 =+3
+!if {L10@11} :: The work brings large earnings through a big network or a big company. The person can also give work to others. ^ A. K. Gour, Astrology of Professions, p.17 =+3
+!if {L10@12} :: The work is far from home, abroad or behind the scenes, with less comfort in the beginning. ~~ {benefic>L10} ^ B. V. Raman, How to Judge a Horoscope 2, p.248 =-3
 !example Jupiter, the lord of Rohan's house 10, is in house 7. So the path is partnership, clients and negotiation. His strongest planets are Jupiter, Mars and Venus. The first two fields that suit house 7 are advice and design. **The answer is:** "Work in design or education, in which you take care of clients, is good for you."
 ====
 ## For every rising sign: the lord of house 10
@@ -55,19 +54,83 @@ Find the client's rising sign and take that line. Then look for that planet in t
 !rule Brihat Jataka 2.19 :: **4.** The Sun or Mars in house 10 has strength of direction, so it gives leadership. ~~ If it is debilitated, anger can harm the position.
 !rule Uttara Kalamrita 4.3 :: **5.** If the lords of houses 9 and 10 are joined, luck walks with work. ~~ It is not complete if the same planet also owns house 8 or 11.
 !rule B. V. Raman, How to Judge a Horoscope 2, p.253 :: **6.** If there are many planets in house 10, the strongest one shows the profession. If two are equal, there can be two kinds of work. ~! Do not do both fully at the same time. Keep one as the main work and one small.
+===
+## Condition list: the kind of work and its strength
+%list work-planet | A planet in house 10: the kind of work
+!if {Sun@10} :: The person leads, or works with the government. Success and a good name come through responsibility. ^ B. V. Raman, How to Judge a Horoscope 2, p.255 =+2
+!if {Moon@10} :: The work is with the public, food, care or travel, and it can change from time to time. ^ B. V. Raman, How to Judge a Horoscope 2, p.255 =+2
+!if {Mars@10} :: The work needs courage, machines, land or quick decisions, and it pays well. ~! Anger can harm the position. ^ B. V. Raman, How to Judge a Horoscope 2, p.256 =+2
+!if {Mercury@10} :: The work is with words, accounts, mathematics or trade, and the person has many skills. ^ B. V. Raman, How to Judge a Horoscope 2, p.256 =+2
+!if {Jupiter@10} :: The person advises, teaches or holds a high office, and works with honest rules. ^ B. V. Raman, How to Judge a Horoscope 2, p.256 =+2
+!if {Venus@10} :: The work is with beauty, art, houses or people, and the person is liked at work. ^ B. V. Raman, How to Judge a Horoscope 2, p.257 =+2
+!if {Saturn@10} :: The person rises through hard work and works for ordinary people. ~! The career can rise and fall suddenly. ^ B. V. Raman, How to Judge a Horoscope 2, p.257 =+2
+!if {Rahu@10} :: The person travels, writes or does bold and modern business. ^ B. V. Raman, How to Judge a Horoscope 2, p.257 =+2
+!if {Ketu@10} :: The person is clever and works alone, but meets obstacles when the work has no meaning. ^ B. V. Raman, How to Judge a Horoscope 2, p.257 =~1
+%list work-signals | Signals that make work stronger or weaker
+!if {L10=strong} :: The person has a good name, and the work stays firm. ^ Brihat Parashara Hora Shastra 21.2 =+1
+!if {L10=weak} :: There are obstacles in work. ~~ {benefic>L10} ^ Brihat Parashara Hora Shastra 21.3 =-1
+!if {L10=combust} :: The work of the person is not seen, so they should show their results in writing. ^ Common tradition =-1
+!if {L10+Jupiter or Jupiter>L10} The lord of house 10 sits with Jupiter, or Jupiter looks at it :: The person does good work, and seniors help them. ^ Bhavartha Ratnakara 10.1 =+1
+!if {L10+Venus or L10+Mercury} The lord of house 10 sits with Venus or Mercury :: The person becomes known through skill and a pleasant way of working. ^ Jataka Tatva, section N, 24 =+1
+!if {L10+Saturn} :: The person works under strict people or carries heavy duty. ~~ {Saturn=exalted or Saturn=own} ^ Jataka Parijata 15.61 =-1
+!if {L10+Rahu} :: Progress is slow, but the person can become known and then stay stable. ^ H. N. Katwe, Graha Vichaar, p.523 =~1
+!if {benefic>10} :: The income from work is comfortable. ^ Hora Ratnam 7zw.1 =+1
+!if {malefic>10} :: The income from work comes through hard effort. ^ Hora Ratnam 7zw.1 =-1
+!if {Sun=strong} :: The person is comfortable with authority. ^ Phaladeepika 15.15 =+1
+!if {Saturn=strong} :: The person can work for a long time without losing patience. ^ Phaladeepika 15.16 =+1
+!if {L9@10} :: Luck walks with work. ^ Bhavartha Ratnakara 9.17 =+3
+!if {L6@10} :: The person does well in a job far from home, and speaks well. ^ Brihat Parashara Hora Shastra 24.70 =~3
+!if {dasha=L10} The dasha of the lord of house 10 is running :: Work becomes the main topic of this time. ^ Common tradition =+3
 ====
 ## Reading rules: obstacles, job and business
 !rule Brihat Parashara Hora Shastra 21.3 :: **7.** If the lord of house 10 is weak, there are obstacles in work. ~+ With the aspect of a benefic or cancelled debilitation, there is only delay.
 !rule B. V. Raman, How to Judge a Horoscope 2, p.247 :: **8.** If the lord of house 10 is in house 8, the career has many turns. ~+ If it is strong, there is a big position, but for a short time. The same planet is good for research and insurance.
 !rule P. V. R. Narasimha Rao, Lessons 2, p.89 :: **9.** If houses 2, 6 and 10 are strong in D10, the leaning is towards a **job**. If houses 3, 7 and 11 are strong, it is towards **their own business**. ~~ Do not use this rule if the time of birth can be wrong by even 5 minutes.
 !rule Brihat Parashara Hora Shastra 11.7-8, from the topics of the houses :: **10.** A strong house 6 in the birth chart gives success in a job. A strong house 7 and a strong Mercury give success in business. ~! If both are equal, start with a job and keep a small business with it.
-### Job or business: a table with points
+### Job or business: a short table with points
 | Question | 1 point for a job | 1 point for a business |
 | Which house is stronger? | House 6 | House 7 |
 | Which planet is stronger? | Saturn | Mercury |
 | Which houses are strong in D10? | 2, 6, 10 | 3, 7, 11 |
 | Does the client have savings for six months? | No | Yes |
 ^ The last question is even more important than the chart
+===
+## Condition list: a job on one side, a business on the other
+Weigh the two lists separately. The list with more points shows the path that is easier for the person. If the difference is only 1 or 2 points, the person can do both, one as the main work and one small.
+%list job-signals | Signals for a job
+!if {L10@6 or L6@10} The lord of house 10 is in house 6, or the lord of house 6 is in house 10 :: Service and work are joined, so a job suits the person. ^ Common tradition =+3
+!if {L6=strong} :: The person does well in competition, such as exams and interviews. ^ Jataka Tatva, section H, 35 =+1
+!if {Sun@10} :: A position with authority or with the government suits the person. ^ B. V. Raman, How to Judge a Horoscope 2, p.255 =+2
+!if {Saturn@10 or Saturn@6} Saturn is in house 10 or in house 6 :: The person can stay in one organisation for a long time. ^ Common tradition =+2
+!if {Saturn=strong} :: Rules and fixed hours do not disturb the person. ^ Phaladeepika 15.16 =+1
+!if {malefic@6} :: The person can handle pressure from colleagues and rivals. ^ Phaladeepika 15.18 =+2
+!combo In D10, houses 2, 6 and 10 are stronger than houses 3, 7 and 11 :: A job is better for the person. ^ P. V. R. Narasimha Rao, Lessons 2, p.89 =+4
+%list business-signals | Signals for a business
+!if {L10@7 or L7@10} The lord of house 10 is in house 7, or the lord of house 7 is in house 10 :: Clients and partners are a part of the work, so a business suits the person. ^ B. V. Raman, How to Judge a Horoscope 2, p.247 =+3
+!if {L10@1 or L1@10} The lord of house 10 is in house 1, or the lord of house 1 is in house 10 :: The person rises by their own effort and wants independent work. ^ A. K. Gour, Astrology of Professions, p.16 =+3
+!if {L10@11 or L11@10} The lord of house 10 is in house 11, or the lord of house 11 is in house 10 :: The work grows through a network and brings gains. ^ B. V. Raman, How to Judge a Horoscope 2, p.371 =+3
+!if {Mercury@7 or Mercury@10 or Mercury@11} Mercury is in house 7, 10 or 11 :: The person has a talent for trade and for talking to customers. ^ B. V. Raman, How to Judge a Horoscope 2, p.256 =+2
+!if {L7=strong} :: Partnership and clients are reliable. ^ Brihat Parashara Hora Shastra 11.8 =+1
+!if {Mercury=strong} :: The person understands prices, accounts and people. ^ Phaladeepika 15.15 =+1
+!combo {L10+L1} :: The person becomes a trader. ^ Jataka Tatva, section N, 3 =+4
+!combo In D10, houses 3, 7 and 11 are stronger than houses 2, 6 and 10 :: A business of their own suits the person. ^ P. V. R. Narasimha Rao, Lessons 2, p.89 =+4
+!caution The two lists only compare the **easier path**. The savings for six months decide the **time** to leave a job.
+===
+## Special combinations for work
+%list work-combinations | Combinations for work
+!combo {L9+L10} :: Luck and work walk together, so the person rises high. ~~ {L8+L10} ^ Uttara Kalamrita 4.3 =+5
+!combo {L9<>L10} :: The person becomes famous and successful in their field. ^ Laghu Parashari 4.42 =+5
+!combo {L10+L11 & L10@1,4,7,10} The lords of houses 10 and 11 are together in an angle :: There is joy from work and a good income. ^ Brihat Parashara Hora Shastra 21.8-10 =+5
+!combo {L10=strong & L10@1,4,7,10} The lord of house 10 is strong and sits in an angle :: The person leads others at work. ^ Jataka Tatva, section N, 33 =+5
+!combo {L10@10 & L5@5} The lord of house 10 is in house 10, and the lord of house 5 is in house 5 :: The person gets power and a good name through their own ideas. ^ Bhavartha Ratnakara 9.19 =+5
+!combo {Mars@10 & Mercury@10} :: Technical work, engineering or science suits the person very well. ^ B. V. Raman, How to Judge a Horoscope 2, p.256 =+4
+!combo {Venus@10 & Saturn@10} :: The person is skilled in the trade of beauty products, fashion or design. ^ B. V. Raman, How to Judge a Horoscope 2, p.257 =+4
+!combo {Venus@10 & Mars@10} :: The person can trade with foreign countries. ^ B. V. Raman, How to Judge a Horoscope 2, p.256 =+4
+!combo {Jupiter@10 & Mars>10} :: The person can lead a school, a college or a research team. ^ B. V. Raman, How to Judge a Horoscope 2, p.257 =+5
+!combo {L10=strong & L10@8} :: The person reaches a big position, but only for a short time. They should save and learn during that time. ^ B. V. Raman, How to Judge a Horoscope 2, p.247 =~4
+!combo {L10=weak & Jupiter>L10} :: There is only delay, and a good guide opens the way. ^ Brihat Parashara Hora Shastra 21.3 =+4
+!combo {L10=weak & malefic@10 & malefic>10} The lord of house 10 is weak, and malefics sit in house 10 and look at it :: Making a name takes long. The person should keep every promise at work and write it down. ~~ {benefic>10} ^ Jataka Parijata 15.64 =-4
+!combo {L10=strong & dasha=L10} The lord of house 10 is strong, and its dasha is running :: This is the time for a promotion or a new start. ^ B. V. Raman, How to Judge a Horoscope 1, p.53 =+5
 ===
 ## Timing
 %steps **Dasha** :: It belongs to the lord of house 10, a planet in house 10, or the lord of house 6 or 11. || **Transit of Saturn** :: It is over house 10 or its lord. It brings responsibility and change. || **Transit of Jupiter** :: It is in or looks at house 10, 6, 2 or 11. It brings a chance. || **Dhaiya or Sade Sati** :: Keep a new risk small.
@@ -92,6 +155,15 @@ Find the client's rising sign and take that line. Then look for that planet in t
 | Dasha | The Sun is in house 10. Mercury, the lord of house 10, comes from July 2027. | Good |
 | Transit | Jupiter is in Cancer from January to June 2027. This is house 11, over Mercury. | Good |
 | **Vote 3** | Time | **Yes** |
+====
+### Imran's work on the scales
+%reading chart=imran list=work-lord,work-planet,work-signals,work-combinations
+Now weigh the two paths against each other.
+**This table is for a job.**
+%reading chart=imran list=job-signals
+**This table is for a business.**
+%reading chart=imran list=business-signals
+In Imran's D10, houses 7 and 11 are full. This is the last line of the business list, and it adds 4 points. So the business has 9 points, and the job has 4 points. A business is the easier path for him, but the job is not weak. This is why the answer tells him to start small and to keep the job for some time.
 ====
 ### The answer for Imran
 **There are 2 votes, so the confidence is Medium.** There is one more caution. Imran's Moon is in Leo. In December 2026, Saturn is in Pisces, the eighth house from the Moon. This is **Dhaiya**. It ends on 3 June 2027, and it comes back from 20 October 2027 to 23 February 2028.
