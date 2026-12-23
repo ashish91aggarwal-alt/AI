@@ -8,7 +8,7 @@ import swisseph as swe
 from chart import BirthData,vedic_chart,navamsa_sign,SIGNS,SIGN_LORD
 import jaimini as J,kp,kp_timing as KT,lal_kitab_rules as LK,extra_dashas as ED,vastu_layout as VL,prashna as PR
 from links import LK_PAKKA_GHAR
-P=json.load(open(H+"/../basic/people.json"));P.pop("_today",None);TODAY="2026-12-22"
+P=json.load(open(H+"/../basic/people.json"));P.pop("_today",None);P.update({k:v for k,v in globals().get("MORE_PEOPLE",{}).items() if k!="_today"});TODAY="2026-12-22"   # MORE_PEOPLE comes from practice_gen.py
 NINE="Sun Moon Mars Mercury Jupiter Venus Saturn Rahu Ketu".split()
 T={}                                      # name -> rows
 def dms(x): x=x%30;d=int(x);m=int((x-d)*60);return f"{d}°{m:02d}'"
@@ -275,5 +275,6 @@ for i,a_ in enumerate(names):
         for x,o_,nm in ASPW:
             if abs(g-x)<=o_: F["west_asp"].append([a_,b_,nm,round(g,1),round(abs(g-x),1)])
 F["west"]={"ayan":ay_,**{n:pos(x) for n,x in W.items()}}
-json.dump({"T":{k:v for k,v in T.items() if v},"F":F},open(H+"/facts.json","w"),indent=0,default=str,ensure_ascii=False)
-print(len(T),"tables")
+if __name__=="__main__":
+    json.dump({"T":{k:v for k,v in T.items() if v},"F":F},open(H+"/facts.json","w"),indent=0,default=str,ensure_ascii=False)
+    print(len(T),"tables")
