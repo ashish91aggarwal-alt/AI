@@ -1,0 +1,89 @@
+@ch 53 | Farhan achha kamate hain aur kuch bachta nahi | Income aur savings do alag houses hain.
+@can chart mein income ko savings se alag karna; loan ka question padhna; dekhna ki naye business step ka time sahi hai ya nahi; achhi wajah dekar guarantor banne se mana karna
+>> Jinki shop bhari ho aur account khaali ho, unhe aksar sharam aati hai. Chart dikhata hai ki kamana aur bachana do alag skills hain, aur doosri skill seekhi ja sakti hai.
+## Client ke aane se pehle
+| Kya dekhiye | Kyun |
+| House 11 aur uska lord | Yeh income aur gains dikhate hain. |
+| House 2 aur uska lord | Yeh savings dikhate hain. |
+| House 12 | Yeh expenses aur losses dikhata hai. |
+| House 6 aur Mangal | Yeh loans aur disputes dikhate hain. |
+| Guru | Yeh growth dikhata hai, aur bina limit ke dene ki habit bhi. |
+| D10 | Yeh topic chart hai, kyunki paisa unke business se aata hai. |
+Pehle poochhiye: Pichhle month kitna aaya, aur kitna gaya? Kitne loans hain? Kya aapne kisi aur ke liye sign kiya hai?
+!caution Lucky number, share ya lottery ka naam kabhi mat dijiye. Profit ka promise mat kijiye. Badi rakam ke liye client ko accountant ke paas bhejiye. Online payment mein fraud ho, to number 1930 hai.
+@client farhan | Farhan, 44, furniture workshop ke owner jinke paas six workers hain | Mera paisa kahan jaata hai?
+%step ask
+Farhan ki Bhopal mein ek workshop hai. Orders achhe hain. Phir bhi har doosre month woh salaries late dete hain. Unke do loans hain. Unke cousin chahte hain ki woh teesre loan ke liye guarantor banein. Ek friend unhe achhe price par doosri shop de rahe hain.
+!example "Month ki 10 tareekh ko main khud ko ameer samajhta hoon. 25 tareekh ko main diesel ke liye paisa loan leta hoon. Wife poochhti hain ki paisa kahan jaata hai, aur mere paas answer nahi hota."
+Unke questions yeh hain: Paisa kyun nahi rukta? Kya doosri shop kholun? Kya cousin ke liye sign karoon? Kab easy hoga?
+%step make
+%make chart=farhan
+### Kya birth time safe hai?
+%data time_farhan
+Scorpio Lagna 21 minutes aur chala, isliye Lagna safe hai.
+%step read | Birth chart padhna
+**House 10 aur house 11, income.** Surya, Chandra aur Budh house 10 mein hain. Surya is house ka lord hai aur apne sign mein hai. Chandra house 9 ka lord hai, aur Budh house 11 ka lord hai. Kaam, luck aur income ek hi table par baithe hain. Shani house 11 mein hai aur furniture, workers aur patience se gains laata hai.
+**House 2, savings.** Ketu wahan hai, aur lord Guru house 12 mein hai. Paisa haath mein aata hai aur phir chala jaata hai. Guru deta hai, help karta hai aur haan bolta hai.
+**House 12, expenses.** Mangal wahan Guru ke saath hai. Mangal house 1 ka lord hai, aur house 6 ka bhi. Jis door se paisa jaata hai, woh Farhan khud kholte hain. Woh jaldi pay karte hain, jaldi repair karate hain aur jaldi loan lete hain.
+%list cl-farhan | Farhan ke chart mein sach lines
+!if {L11@10} :: Insaan profit wale business ya oonchi position se kamata hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.371 =+3
+!if {L2@12} :: Paisa jaldi nikal jaata hai, isliye income ke din hi ek hissa save karna chahiye. ~~ {benefic>L2} ^ Brihat Parashara Hora Shastra 24.24 =-3
+!if {malefic@2} :: Savings baar baar tootti hain. ~x {Sun=exalted & Sun@2 or Sun=own & Sun@2 or Mars=exalted & Mars@2 or Mars=own & Mars@2 or Saturn=exalted & Saturn@2 or Saturn=own & Saturn@2} | In malefics mein se ek own ya exalted sign mein hai ^ Brihat Parashara Hora Shastra 13.1-2 =-2
+!if {L11=strong} :: Income umar ke saath behtar hoti hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.374 =+1
+!if {benefic@12} :: Insaan achhi cheezon par kharch karta hai. ^ Jataka Tatva, section Q, 20 =+2
+!if {malefic@12} :: Paisa repair, jhagde ya habits par kharch hota hai. ^ Jataka Tatva, section Q, 20 =-2
+!if {Jupiter=weak} :: Insaan zyada deta hai aur kam save karta hai. ^ Brihat Parashara Hora Shastra 13.3 =-1
+!if {Saturn@11} :: Gain industry, farming, workers aur patience se aata hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.373 =+2
+!if {Jupiter>6} :: Achha advisor ya honest bank help karta hai. ^ Common tradition =+1
+!if {Mercury@7 or Mercury@10 or Mercury@11} Budh house 7, 10 ya 11 mein hai :: Insaan mein trade ka aur customers se baat karne ka talent hota hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.256 =+2
+!combo {L11=strong & L2=weak} :: Paisa aasaani se aata hai, lekin save nahi hota. Insaan ko saving ka fixed rule chahiye. ^ Devakinandan Singh, Jyotish Ratnakar, p.329 =-4
+!combo {malefic@2 & L1@12 & L10+L11} House 2 mein malefic hai, house 1 ka lord house 12 mein hai, aur house 10 aur 11 ke lords jude hain :: Loan bhaari bojh ban jaata hai. Insaan ko kisi aur ke loan par sign nahi karna chahiye. ~~ {benefic>2} ^ Jataka Tatva, section Q, 26 =-4
+!combo {L9+L10} :: Luck aur kaam saath chalte hain, isliye insaan bahut upar jaata hai. ~~ {L8+L10} ^ Uttara Kalamrita 4.3 =+5
+%step depth | Strength aur D10 chart
+%data str_farhan
+Surya ke paas zaroorat ki 1.93 guna strength hai. Unhe kaam karna kisi ko sikhana nahi padta. Guru ke paas 1.22 hai, lekin woh house 12 mein, enemy ke sign mein hai. Usme strength hai, aur woh strength bahar jaati hai.
+**D10.** D10 mein Pisces Lagna hai. Iska lord Guru house 11 mein debilitated hai, aur Shani uske paas apne sign mein hai. Gains order aur slow growth se aate hain, ek badi jump se nahi. Mangal D10 ke house 1 mein hai, isliye woh energy ke saath lead karte hain.
+%data hs_farhan
+House 10 ke paas 13.58 rupas hain. Nine consultations ke charts mein kisi aur house ke paas itna nahi hai. House 2 ke 25 dots hain, aur house 11 ke 26. Isliye kaam bahut achha hai, aur paisa rokne ke numbers normal hain. Jo chart akele nahi karta, woh ek habit ko karna hoga.
+%step dasha
+%data bal_farhan
+%dashas chart=farhan
+%data pra_farhan
+**Mahadasha.** Mangal house 1 aur 6 ka lord hai aur house 12 mein hai. July 2029 tak loans, repairs aur disputes topic rehte hain. Isi time mein woh loans wapas bhi kar sakte hain, kyunki house 6 active hai.
+**Antardasha.** Budh, house 11 ka lord, 2 January 2027 ko khatam hota hai. Phir Ketu 31 May 2027 tak chalta hai. Ketu house 2 mein hai, isliye in five months mein savings tight hain. Uske baad Shukra aata hai. Woh house 9 mein hai aur house 7 aur 12 ka lord hai, isliye woh partners, investment aur behtar advice laata hai.
+%step gochar
+%gochar chart=farhan
+%data dots_farhan
+%data dbl_farhan
+Shani June 2027 tak unke Chandra se eighth sign mein hai. Yeh Dhaiya hai, patience ka time. Woh 20 October 2027 se February 2028 tak chaar months ke liye phir aata hai, isliye woh har naya step chhota shuru karte hain. Guru 25 January 2027 tak Leo mein, unke house 10 mein hai, aur June ke end se November 2027 ke end tak phir wahan rehta hai. Wahan uske 7 apne dots hain, aur unki table mein yeh sabse achha transit hai. Guru aur Shani 26 November 2027 se 23 February 2028 tak house 11 ko saath mein touch karte hain.
+%step weigh
+%reading chart=farhan list=cl-farhan
+| Vote | Kya kehta hai | Result |
+| Birth chart | Income ko strong support hai, aur savings par pressure hai. | dono |
+| D10 | Growth slow hai aur order maangti hai. | haan, lekin |
+| Time | May 2027 ke end tak tight hai, aur June 2027 ke baad behtar hai. | abhi nahi |
+Support aur pressure lagbhag barabar hain, isliye aap dono bolte hain. Support kamane ka hai, aur pressure bachane ka hai. Isliye woh ek hi month mein khud ko ameer bhi samajhte hain aur gareeb bhi.
+%step answer
+!ask High | Paisa kyun nahi rukta? :: Aap house 10 se kamate hain aur house 12 se khote hain. Aapka jaldi wala haan hi khula door hai. Aapko aur orders nahi chahiye. Aapko us din ke liye ek rule chahiye jis din paisa aata hai.
+!ask Medium | Kya doosri shop kholun? :: Abhi nahi. Kam se kam June 2027 tak wait kijiye. November 2027 ke end ka time behtar hai. Pehle do cheezein honi chahiye: three months ki salaries jitni savings, aur ek loan kam.
+!ask High | Kya cousin ke liye sign karoon? :: Please sign mat kijiye. Aapka chart dikhata hai ki loans bhaari bojh ban jaate hain, aur doosre ka loan aisa bojh hai jo aapke control mein nahi hai. Unki help chhoti rakam se kijiye jo aap de sakte hain aur wapas na maangein.
+!ask Medium | Kab easy hoga? :: Pehli raahat June 2027 mein milegi. Mangal ki mahadasha July 2029 mein khatam hoti hai. Is time mein dono loans khatam kijiye.
+%step remedy
+%steps Problem :: Paisa bachane se pehle hi chala jaata hai. || Chart mein cause :: Guru, house 2 ka lord, weak hai aur house 12 mein hai. || Task :: Income wale din hi woh ek fixed part bachate hain. || Kyun help karta hai :: Saving jaldi wale haan se pehle ho jaati hai. || Kaise mila :: Question house 2 ka hai. Guru achha lord hai aur weak hai, isliye hum use build karte hain aur uski cheezein nahi dete.
+%pick house-2 :: Har sau mein se das rupaye usi din doosre account mein jaate hain. Is account ka card unki wife rakhti hain. || own :: Unhone bataya hai ki woh har din prayer karte hain. Woh isi prayer mein paise ke liye patience maang sakte hain. || mars-lord :: Yeh doosra task 30 din ke baad shuru hota hai. Mangal house 6 ka lord hai, isliye Ketu ke tight months mein woh naya loan nahi lete.
+%data first_farhan_Jupiter
+**30 din ke baad** aap poochhte hain: Doosre account mein kitna hai? Kya aapne use touch kiya? Kis expense ne aapko hairaan kiya?
+Aap unse yeh bhi kehte hain ki dono loans ke papers ek accountant ko dikhayein.
+%step close
+!example "Farhan, aapke kaam mein kuch galat nahi hai. Aapka kaam ka house is month mein dekhe gaye sab charts mein sabse strong hai. Paisa isliye jaata hai kyunki aap bahut jaldi haan bolte hain. 14 January se har payment ka ek part usi din doosre account mein jaata hai. Cousin ke liye sign mat kijiye. Doosri shop June se pehle mat kholiye, aur behtar hai ki November 2027 ke end se pehle bhi nahi. Pehle chhota loan khatam kijiye."
+!together Support pressure se bahut bada hai. :: Client badh sakta hai, ek time par ek step. ^ Modern practice
+!together Pressure support se bahut bada hai. :: Naya loan nahi aur nayi shop nahi. Pehle saare loans ki list banaiye. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain. :: Batayiye ki kis house ko support hai aur kis par pressure hai. ^ Modern practice
+!together House 11 strong hai, aur house 2 weak hai. :: Client achha kamata hai, aur use pehle hi din bachane ka rule chahiye. ^ Devakinandan Singh, Jyotish Ratnakar, p.329
+!together House 6 ke lord ki dasha chal rahi hai. :: Loans topic hain, aur unhe wapas karne ka yeh sabse achha time bhi hai. ^ Uttara Kalamrita 6.22-23
+!mistake Aap aise client ko zyada income ka promise karte hain jo bacha nahi paata. :: Pehle house 2 ki baat kijiye.
+!mistake Guru weak aur achha lord hai, aur aap uski cheezein dilwa dete hain. :: Use saving, learning aur achhi advice se build kijiye.
+!mistake Aap mushkil month ko bad luck kehte hain. :: Dasha ka naam, end date aur in months ke liye ek rule batayiye.
+!point House 11 kamata hai, house 2 rakhta hai aur house 12 kharch karta hai.
+!point Doosre ke loan par sign karna bhi ek loan hai.
+!point Kaam ka strong house apne aap account nahi bharta.

@@ -1,33 +1,88 @@
-@ch 50 | Words and books | Look here when you have forgotten a word.
-@can find the meaning of every new word; know which old books stand behind the rules
->> The words of the basic course are not repeated here. This list has only the words that are new in Level 2.
-%glossary
-===
-## The books behind the rules
-| Book | What it gives |
-| Brihat Parashara Hora Shastra | It is the main base for strength, divisional charts, special points, yogas, dashas and dots. |
-| Phaladeepika | It gives yogas, work, transits, dots and the marana karaka places. |
-| Brihat Jataka | It gives an early and short form of many rules. |
-| Saravali | It describes planets in signs and conjunctions. |
-| Jataka Parijata | It gives fine points of a sign, yogas and transits. |
-| Laghu Parashari | It gives short rules for reading a dasha. |
-| Tajika Neelakanthi | It is the base for the yearly chart, its yogas and the sahams. |
-| Muhurta Chintamani and Kalaprakasika | They give rules for a good time and for match making. |
-| Prasna Marga | It gives rules for match making. |
-| Hora Ratnam | It collects transits and yogas from older books. |
-| Horasara and Jataka Tattva | They give rules for a climbing and a descending dasha lord. |
-| Bhavartha Ratnakara | It gives special rules for each rising sign. |
-| Bhrigu Nandi Nadi | It gives examples of a planet that passes over a birth planet. |
-| Gochar Vichar and Graha Vichaar | These modern Hindi books describe transits. |
-| KP for Beginners | It is a modern book and gives the pattern Punarphoo. |
-| Matsya Purana and Yajnavalkya Smriti | They give prayers and gifts for the nine planets. |
-!caution The numbers of verses can differ between editions. Compare the chapter and the topic if a number does not fit your edition.
-## What comes after Level 2
-| Subject | Where you find it |
-| Other schools, questions without a birth chart and correcting a birth time | You find these in Level 3. |
-| Health, marriage, match making, money and career | Each of them has its own topic course. |
-| Lal Kitab, Vastu and Jaimini | Each of them has its own topic course. |
-## A last word
-You can now measure, compare and time what you read. More methods do not make an answer more certain. They help you to ask better questions and to see where the chart is quiet.
-Keep a notebook. Write each reading with its date, your votes and your answer. Ask the person after six months what really happened. This habit teaches you more than any new method.
-!remember Astrology is a traditional belief system and carries no guarantee. The person in front of you is more important than the chart. Be honest, be kind, and stop when you do not know.
+@ch 50 | Neeru and her in-laws | You cannot change a person who is not in the room. You can help the one who came.
+@can find the family of the spouse in a chart; separate the marriage from the quarrel around it; choose good months for a family talk; answer a fear of black magic
+>> Many clients speak about a mother-in-law, a brother-in-law or a house with too many opinions. The chart shows the pressure, the support and the time. It never shows who is guilty.
+## Before the client comes
+| Look at | Because |
+| House 8 and its lord | House 8 is the second from house 7, so it is the family of the spouse. |
+| House 7 and its lord | They show the marriage itself. |
+| House 10 and its lord | House 10 is the fourth from house 7, so it is the mother of the spouse. |
+| House 4 | It shows the peace of the home. |
+| The Moon | It shows how much the client can carry. |
+| D9 | It is the topic chart for marriage. |
+Ask first: Are you safe at home? Does anybody hit you, lock you in, take your money or ask for dowry? What does your spouse say?
+!caution If there is violence, threat or a demand for dowry, stop the reading. Give 112 for danger now and 181 for women in need of help. No remedy replaces this help.
+@client neeru | Neeru, 33, a school clerk and the mother of a daughter | Will my mother-in-law ever accept me?
+%step ask
+Neeru has been married for eight years. She lives in Lucknow with her husband, their daughter and his mother. The quarrels are about the kitchen, her salary and the time when she comes home. Her husband goes out of the room when it becomes loud. You ask about safety first. She says that nobody has ever hit or threatened her.
+!example "I do everything, and in the evening I hear only what was missing. I cry in the bathroom so that my daughter does not see it. A neighbour says that somebody has done something to our house."
+Her questions are these: Will this become better? Should we live separately? Should I leave my job? Has somebody done black magic?
+%step make
+%make chart=neeru
+### Is the birth time safe?
+%data time_neeru
+Her mother remembers "before the morning prayer", and the card says 4:20. The rising sign ends 22 minutes later, so Cancer is safe. The navamsha is right if the time is correct within about seven minutes.
+%step read | Reading the birth chart
+**House 8, the family of the spouse.** Two planets sit there. Saturn is the lord of houses 7 and 8 and is in its own sign. The family of her husband is firm, has old rules and does not break apart. The Moon is the lord of house 1, so it is Neeru herself. She sits in the middle of this family, and Saturn sits beside her. She feels every word as a weight.
+**House 10, the mother of the husband.** It is Aries, and its lord is Mars. Mars sits in house 3 together with Jupiter. Saturn and Mars both look at house 10. So the mother-in-law is quick, strict and used to deciding. Jupiter beside Mars shows that she is also a person of principles, and that respect reaches her.
+**House 7, the marriage.** Venus and Jupiter both look at it. The marriage has love and protection. The quarrel is around the marriage and not inside it.
+%list cl-neeru | The lines that are true in the chart of Neeru
+!if {L8@8} :: The family of the spouse is strong and stands on its own feet. ^ Phaladeepika 15.1 =+3
+!if {benefic@8} :: There is support from the in-laws. ~~ {Moon=debilitated & Moon@8 or Venus=debilitated & Venus@8 or Jupiter=debilitated & Jupiter@8} | This benefic is debilitated ^ Phaladeepika 15.1 =+2
+!if {malefic@8} :: The relationship with the in-laws needs patience. ~~ {Jupiter>8} ^ Phaladeepika 15.4 =-2
+!if {L7@8} :: The match comes through relatives. Money matters must stay clear. ~~ {benefic>L7} ^ B. V. Raman, How to Judge a Horoscope 2, p.10 =-3
+!if {Jupiter>7} :: The marriage is protected. ^ Phaladeepika 15.1 =+1
+!if {Venus>7} :: Attraction and care stay alive. ^ Phaladeepika 15.1 =+1
+!if {Moon+Saturn} :: The person is serious and responsible, and sometimes sad. ^ Hora Sara 23.15 =-2
+!if {Moon=weak} :: Small words hurt the person for a long time. ^ Phaladeepika 15.15 =-1
+!combo {L7=strong & L8=strong} :: The spouse and the family of the spouse both support the person. ^ Phaladeepika 15.1 =+5
+!combo {L1=weak & Moon=weak} :: The person should not take a big decision or pay anybody while they are afraid. ~~ {benefic>1} ^ Brihat Parashara Hora Shastra 12.1 =-4
+!combo {dasha=L8 & Jupiter>8 or dasha=L8 & L8=strong} The dasha of the lord of house 8 is running, and house 8 has support :: This is a good time to repair the relationship with the in-laws. ^ B. V. Raman, How to Judge a Horoscope 1, p.53 =+5
+%step depth | Strength and the chart D9
+%data str_neeru
+Saturn has 1.54 times the strength that it needs. It is the strongest planet of the seven. The Moon has enough strength in the sum, with 1.44, but it has only 8.7 marks out of 20 in the divisional charts. So she can carry much for a day, but not for months without a break.
+**D9.** Aquarius rises in D9. The Sun is the lord of house 7 of this chart, and it sits there in its own sign. Saturn is exalted in Libra, together with Venus in its own sign, in house 9 of D9. The marriage is much stronger than the evening at home feels.
+%data hs_neeru
+House 10 has 34 dots and house 8 has 22. The mother of the husband can become a support. The large family around her stays an effort.
+%step dasha
+%data bal_neeru
+%dashas chart=neeru
+%data pra_neeru
+**Mahadasha.** Saturn rules houses 7 and 8, so marriage and in-laws are the great subject until January 2038. The first half was the harder one, because nobody had learned the new roles.
+**Antardasha.** Venus sits in house 1 and is the lord of houses 4 and 11. It runs until January 2029, and it wants peace at home.
+**Pratyantardasha.** Mars, the lord of house 10, runs until 2 January 2027. That is why the quarrels with the mother-in-law are loud just now. From 25 June to 26 November 2027 Jupiter runs. It sits beside Mars and looks at house 7. These are the best months for a new agreement.
+%step gochar
+%gochar chart=neeru
+%data dots_neeru
+%data dbl_neeru
+Saturn has reached the second sign from her Moon. This is the last part of Sade Sati. It presses on speech and money in the family, and it ends in February 2028. From 25 January to the end of June 2027 Jupiter passes through house 1 with 34 dots and looks at house 7. Jupiter and Saturn touch house 10 together from 26 June to 20 October 2027. This falls into the pratyantardasha of Jupiter, so two signs point to the same months.
+%step weigh
+%reading chart=neeru list=cl-neeru
+| Vote | What it says | Result |
+| Birth chart | There is more support than pressure, but the pressure is real. | yes, but |
+| D9 | The lord of house 7 is in its own sign, and Saturn is exalted. | yes |
+| Time | It is hard until the middle of 2027, and then it supports a talk. | yes, but |
+Say both sides. The family is firm and the client is tired. The marriage is strong, and there is a good time for a new agreement.
+%step answer
+!ask Medium | Will it become better with my mother-in-law? :: Yes, step by step. She is strict, and respect reaches her more than an argument does. The best time for a new agreement is from the end of June to the middle of October 2027. Until then, keep the subjects small.
+!ask Medium | Should we live separately? :: The chart does not order this. It shows a strong marriage and a client who needs rest. A small distance helps first, for example your own kitchen shelf, one free evening and a fixed time when nobody enters your room. Decide about a second home together with your husband after October 2027.
+!ask High | Should I leave my job? :: No. The lord of your house 10 sits with Jupiter, and your work gives you respect and your own money. If you leave it now, the pressure at home becomes bigger.
+!ask Has somebody done black magic? :: I do not confirm this, and I will not name anybody. Your dasha and Sade Sati explain why these months are heavy. If fear does not let you sleep, talk to somebody at 14416.
+%step remedy
+%steps The problem :: She carries every sentence alone and cries where nobody sees it. || The cause in the chart :: The Moon, the lord of house 1, is weak and sits in house 8. || The task :: She eats one meal a week with people who are good to her. || Why it helps :: The Moon becomes strong through company, food and warmth. || How it was found :: The Moon is her own planet, so we build it. Its state is "in house 6, 8 or 12" in {c44}.
+%pick moon-hid :: She eats with her sister or a friend once a week, and she takes her daughter with her. || saturn-prayer :: Saturn rules her mahadasha. She may pray on Saturday, if she likes. || house-8 :: This second task begins after 30 days. Her mother-in-law lives in the same house, so she asks her once a week about an old recipe or a story, for ten minutes.
+%data first_neeru_Moon
+**After 30 days** you ask: Did you have your meal each week? Were there evenings without tears? Did your husband notice a change?
+You also invite the husband to one talk. The chart gives him one clear part: he stays in the room and says one calm sentence.
+%step close
+!example "Neeru, your marriage is strong, and it is not your fault that you are tired. The family of your husband is firm, and it will not change in a week. The time until June asks you to rest and to keep the subjects small. From the end of June to October you can make a new agreement, together with your husband. Keep your job. Eat with your sister once a week. And if anybody ever threatens you, do not wait for a good month. Call 181."
+!together The support is much bigger than the pressure. :: Choose a good month, and prepare one clear request to the family. ^ Modern practice
+!together The pressure is much bigger than the support. :: Strengthen the client first. A talk with the family comes later, and another person should be present. ^ Modern practice
+!together Support and pressure are close to each other. :: Say both. Name what the marriage gives, and name the rest that the client needs. ^ Modern practice
+!together House 7 is strong, and house 8 is under pressure. :: The couple is fine, and the family around it is the subject. Speak with both spouses. ^ Phaladeepika 15.1
+!together The Moon is weak, and Saturn sits beside it. :: The client hears criticism louder than praise. Give company before you give advice. ^ Hora Sara 23.15
+!mistake You read house 8 as a danger. :: For this question it is the family of the spouse. Speak about people and customs.
+!mistake You say that the mother-in-law is a bad person. :: You have not heard her. Describe the pressure, and give a task to the client only.
+!mistake You ask about safety at the end of the talk. :: Ask it first. Violence is a matter for help and not for a chart.
+!point House 8 is the family of the spouse, and house 10 is the mother of the spouse.
+!point A strong house 7 can stand beside a difficult house 8.
+!point Never confirm black magic, and never name a person.

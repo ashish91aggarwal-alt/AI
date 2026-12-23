@@ -1,0 +1,88 @@
+@ch 56 | Balwinder aur father ka ghar | Dispute ka ek chart hota hai, ek paper hota hai aur ek brother hota hai. Aapko teeno chahiye.
+@can property ka dispute padhna; settlement ko court case ke saath compare karna; D4 chart use karna; papers ke months aur baat karne ke months dhoondna
+>> Do brothers aur ek ghar bahut purani story hai. Chart winner ka naam nahi batata. Woh energy, kharcha aur woh time dikhata hai jab baat ban sakti hai.
+## Client ke aane se pehle
+| Kya dekhiye | Kyun |
+| House 4 aur uska lord | Yeh land aur ghar dikhate hain. |
+| House 3 aur uska lord | Yeh chhote brother ya sister ko dikhate hain. |
+| House 6 aur uska lord | Yeh dispute dikhate hain. |
+| House 7 | Yeh doosri side dikhata hai, aur settlement bhi. |
+| House 12 | Yeh kharcha dikhata hai. |
+| Mangal aur Shani | Mangal land aur fight hai, aur Shani purane papers aur delay hai. |
+| D4 | Yeh property ka topic chart hai. |
+Pehle poochhiye: Papers par kiska naam hai? Kya will hai? Kya aapne lawyer se baat ki hai? Kya violence ka danger hai?
+!caution Court ke decision ka promise kabhi mat kijiye. Client ko paper chhupane ya force use karne ki advice kabhi mat dijiye. Papers lawyer check karta hai, aur 15100 par free legal help milti hai. Danger ho to 112 par call kijiye.
+@client balwinder | Balwinder, 55, Ludhiana ke transport contractor | Kya mujhe ghar mein apna share milega?
+%step ask
+Father ek ghar chhod gaye hain jiske ground floor par ek shop hai. Chhote brother wahan rehte hain aur rent lete hain. Three saal se woh kehte hain, "Baad mein." Balwinder ke bag mein lawyer ka notice hai. Unhone abhi tak ise bheja nahi hai. Unki wife ne kaha ki pehle kisi se baat kar lijiye.
+!example "Mujhe paise ki zaroorat nahi hai. Yeh mere father ka ghar hai. Woh aise behave karta hai jaise main wahan kabhi raha hi nahi. Uski car dekhta hoon to mere haath garam ho jaate hain."
+Unke questions yeh hain: Court gaya to kya main jeetunga? Kya settlement karoon? Kab step loon? Kya main apna brother kho dunga?
+%step make
+%make chart=balwinder
+### Kya birth time safe hai?
+%data time_balwinder
+Libra dono sides par safe hai.
+%step read | Birth chart padhna
+**House 4, property.** Yahan Capricorn hai. Mangal wahan exalted hai, aur Rahu uske paas hai. Mangal house 2 aur 7 ka lord hai. Is ghar ke liye unme bahut energy hai, aur Rahu fight ko asli matter se bada bana deta hai. House 4 ka lord Shani hai. Woh house 8 mein hai, jo inheritance aur purane papers ka house hai, aur woh retrograde hai. Ghar father se aata hai, aur paper purana hai aur order mein nahi hai.
+**House 3 aur house 6, brother aur dispute.** Guru dono ka lord hai. Woh house 2 mein hai, jo family aur speech ka house hai. Isliye dispute family ke andar hai, aur ek achhi baat use khatam kar sakti hai. Guru house 4 ke lord Shani ko bhi dekhta hai. Brothers ke beech ek samajhdaar insaan doosre lawyer se zyada kaam ka hai.
+**House 1.** Shukra wahan apne sign mein Budh ke saath hai. Woh fair insaan hain, aur calm hon to achhi baat kar sakte hain.
+%list cl-balwinder | Balwinder ke chart mein sach lines
+!if {L1@1,4,5,7,9,10} House 1 ka lord angle ya trine mein hai :: Insaan lambi ladai seh sakta hai. ~~ {L1=debilitated or L1=combust} ^ Brihat Parashara Hora Shastra 12.1 =+3
+!if {Mars=strong} :: Insaan mein ladai ke liye energy hoti hai. ^ Phaladeepika 15.15 =+1
+!if {Jupiter@10 or Jupiter>10} Guru house 10 mein hai ya use dekhta hai :: Justice ke raste par insaan ko fair log milte hain. ^ Common tradition =+1
+!if {L6@2} :: Case paise ya family se juda hota hai, ya insaan usmein achha bolta hai. ^ Brihat Parashara Hora Shastra 24.62 =~3
+!if {Mars@4} :: Zameen ya ghar ko lekar jhagde hote hain. ~x {Mars=own or Mars=exalted} ^ B. V. Raman, How to Judge a Horoscope 1, p.174 =-2
+!if {malefic@12} :: Chhupa hua kharch hota hai, isliye client ko lawyer se poora kharch poochna chahiye. ^ Jataka Tatva, section Q, 20 =-2
+!if {L7=strong} :: Doosri side ki taiyari achhi hoti hai. ^ Phaladeepika 15.1 =-1
+!if {Jupiter>7 or Venus>7} Guru ya Shukra house 7 ko dekhta hai :: Settlement ka rasta hai. ^ Common tradition =+1
+!if {L4@8} :: Zameen mein loss ho sakta hai, ya purane papers wala inheritance ka ghar mil sakta hai. ~~ {benefic>L4 or L4=own or L4=exalted} ^ B. V. Raman, How to Judge a Horoscope 1, p.171 =-3
+!if {Jupiter>L4} :: Achhi advice khareedne mein protect karti hai. ^ Sarvartha Chintamani 4.97-100 =+1
+!combo {Mars=own & Mars@1,4,7,10 or Mars=exalted & Mars@1,4,7,10} Mangal angle mein own ya exalted sign mein hai :: Insaan mein bahut himmat hoti hai. ~! Court mein gussa nuksan karta hai. ^ Phaladeepika 6.2 =+5
+%step depth | Strength aur D4 chart
+%data str_balwinder
+Shukra ke paas zaroorat ki 1.40 guna strength hai, aur woh seven planets mein sabse aage hai. Yeh agreement ka planet hai. Mangal ke paas 1.20 aur Shani ke paas 1.11 hai.
+**D4.** D4 mein Capricorn Lagna hai. Iska lord Shani is chart ke house 8 mein hai, isliye delay aur purane papers doosri baar dikhte hain. Mangal D4 ke house 4 ka lord hai, aur woh house 10 mein Budh ke saath hai. Matter ko khule aur sahi steps se ek clear end tak laaya ja sakta hai. Shukra house 1 mein hai.
+%data hs_balwinder
+House 4 ke paas 5.32 rupas hain, jo zyada nahi hai. House 6 ke 34 dots hain, isliye woh dispute jhel sakte hain. House 11 ke 36 dots hain, aur end mein gain ho sakta hai.
+%step dasha
+%data bal_balwinder
+%dashas chart=balwinder
+%data pra_balwinder
+**Mahadasha.** Rahu house 4 mein hai aur November 2033 tak chalta hai. Father ka ghar topic rehta hai, aur dhyan baar baar wahin atak jaata hai.
+**Antardasha.** Ketu 26 May 2027 tak chalta hai. Woh house 10 mein hai aur separation aur unclear papers laata hai. Uske baad Shukra aata hai aur May 2030 tak chalta hai. Woh house 1 ka lord hai aur house 7 ko dekhta hai. Agreement ke liye yeh bahut behtar time hai.
+**Pratyantardasha.** Guru 30 January 2027 tak chalta hai, aur yeh pehli calm baat ke liye achha hai. Shani 1 April 2027 tak chalta hai, aur yeh papers dhoondne aur theek karne ka time hai.
+%step gochar
+%gochar chart=balwinder
+%data dots_balwinder
+%data dbl_balwinder
+Shani house 6 se guzarta hai, jahan 34 dots hain, aur uske 7 apne dots hain. Yeh papers par patience wale kaam mein help karta hai. Woh Chandra se eighth sign mein bhi hai, isliye woh jaldi thakte hain aur jaldi gussa hote hain. Guru aur Shani 3 June se 26 June 2027 tak house 4 ko saath mein touch karte hain, Shukra shuru hone ke kuch din baad. 2028 ke second half mein woh ise phir touch karte hain.
+%step weigh
+%reading chart=balwinder list=cl-balwinder
+| Vote | Kya kehta hai | Result |
+| Birth chart | Unke paas energy hai aur fair log hain, aur papers purane hain. | haan, lekin |
+| D4 | Pehle delay hai, aur baad mein clear end hai. | haan, lekin |
+| Time | 26 May 2027 ke baad ka time abhi se behtar hai. | baad mein |
+Support pressure ka double hai. Lekin is support ka bada part fight ki energy hai. Aap poochhte hain ki yeh energy kahan jaani chahiye.
+%step answer
+!ask Court gaya to kya main jeetunga? :: Yeh main nahi bata sakta, aur honestly koi nahi bata sakta. Aapka chart energy aur patience dikhata hai, aur purane papers aur chhupe hue kharche bhi. Pehle lawyer ko papers dekhne chahiye aur poora kharcha batana chahiye.
+!ask Medium | Kya settlement karoon? :: Haan, pehle yeh try kijiye. Shukra aapka sabse strong planet hai, aur Guru dispute ko family se jodta hai. Aise elder se beech mein baithne ko kahiye jinki aap dono respect karte hain. Aapka lawyer mediation bhi maang sakta hai.
+!ask Medium | Kab step loon? :: Abhi aap ek calm baat kar sakte hain, January 2027 ke end se pehle. February se May tak aap papers jama karte hain. June 2027 mein aap settlement ka proposal dete hain. Woh kaam na kare, to 2028 ka second half agla strong time hai. Har legal step ki last date lawyer se abhi poochhiye, kyunki law dasha ka wait nahi karta.
+!ask Low | Kya main apna brother kho dunga? :: House 3 ka lord family ke house mein, friend ke sign mein hai. Isliye rishta theek ho sakta hai. Yeh deewaron se zyada aapke words par depend karta hai.
+%step remedy
+%steps Problem :: Gussa fast hai, aur papers slow hain. || Chart mein cause :: Shani, house 4 ka lord, house 8 mein retrograde hai, aur exalted Mangal house 4 mein hai. || Task :: Woh hafte mein ek hour purane papers par kaam karte hain. || Kyun help karta hai :: Mangal ki energy ko clear task milta hai, aur Shani ko order milta hai. || Kaise mila :: Libra ke liye Shani yogakaraka hai aur ruka hua hai, isliye hum use build karte hain. {c44} mein uski state "retrograde" hai.
+%pick saturn-ret :: Har Saturday woh ek part sort karte hain: will, tax receipts, rent aur map. || own :: Unhone bataya hai ki woh gurdwara jaate hain. Brother se milne se pehle woh wahan five minutes baith sakte hain. || mars-high :: Yeh doosra task 30 din ke baad shuru hota hai. Mangal bahut strong hai, isliye ghar par chillana nahi hai, aur father ke ghar par bhi nahi.
+%data first_balwinder_Saturn
+**30 din ke baad** aap poochhte hain: Kaun se papers mile? Kya missing hai? Kya brother se baat hui, aur woh kaise khatam hui?
+%step close
+!example "Balwinder, aapke paas lambi fight ki strength hai. Aapka chart poochhta hai ki kya aap fight chahte hain. January ke end se pehle brother se ek baar baat kijiye, notice ke bina. Phir May tak papers ko order mein rakhiye. June mein ek fair proposal dijiye, aur table par ek elder ho. Kal hi lawyer se poochhiye ki kaun si dates miss nahi honi chahiye. Main aapko ghar ka promise nahi kar sakta. Main yeh keh sakta hoon ki calm words aapko garam haathon se zyada uske paas le jaate hain."
+!together Support pressure se bahut bada hai. :: Client is matter ko poora kar sakta hai. Fair proposal se shuru kijiye. ^ Modern practice
+!together Pressure support se bahut bada hai. :: Settlement ki advice dijiye, chahe chhota ho, aur health aur savings ko bachaiye. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain. :: Papers decide karte hain. Agle step se pehle lawyer unhe dekhe. ^ Modern practice
+!together Mangal house 4 mein exalted hai, aur Shani house 8 mein hai. :: Property ke liye energy hai, aur purane papers se delay hai. Energy papers par lagaiye. ^ B. V. Raman, How to Judge a Horoscope 1, p.171
+!together Dasha kehti hai wait, aur law ki ek fixed date hai. :: Law ki date pehle aati hai. ^ Modern practice
+!mistake Aap kehte hain ki client jeetega. :: Energy, kharche aur time ki baat kijiye. Decision court ka hai.
+!mistake Aap legal dates poochhe bina client ko behtar dasha ka wait karne ko kehte hain. :: Usi din client ko dates ke liye lawyer ke paas bhejiye.
+!mistake Aap brother ko enemy bana dete hain. :: House 3 rishta bhi hai. Poochhiye ki use kya theek kar sakta hai.
+!point House 4 property hai, house 6 dispute hai aur house 7 settlement hai.
+!point House 4 ka lord Shani house 8 mein ho, to purane papers dikhte hain.
+!point Strong Mangal ko task chahiye, nahi to woh fight dhoond leta hai.

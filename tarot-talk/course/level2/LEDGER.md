@@ -29,6 +29,13 @@
 | Quick notes, all chapters | The small note beside a condition was printed in the volumes only. | The quick notes now print it with the label "Note". A script compared every line. |
 | Chapter 3, planetary war | The note said that Venus always wins, right after "the northern planet wins". | It now says that this verse adds it and that other writers use only the northern position. |
 | Hinglish condition sentences | "ka lord ki dasha" was wrong grammar. | It is now "ke lord ki dasha" in Volume 2, the quick notes and the practice book. |
+| Remedies | The course explained remedies, but a student could add any remedy of their own. | There is one fixed set of 101 numbered remedies in Chapters 43 and 44. The guide prints the whole set. | Every remedy is a `!rem` line, and a client can only get a remedy with a number. |
+| Clients | The course had full readings, but no complete consultation. | Chapters 49 to 57 have nine clients, from the birth time to the remedy. | `%client` needs all nine parts in the fixed order. |
+| Volume 3 | Volume 2 had become too long. | Remedies, readings and clients are Volume 3, Chapters 43 to 61. The final test is Chapter 59 now. | `volumes.py` holds the last chapter of each volume. |
+| Client dates | Some shared transit dates were one day late, because the sky was checked at noon. | They use the day of the sign change itself, for example 26 November 2027 and 23 February 2028. | `consult/sky.py` checks the end of each day. |
+| Client text | Jupiter was described as already in Cancer. It is in Leo until 25 January 2027. | The text of six clients was corrected. | Compare the text with the gochar table above it. |
+| Client names | One client had the same name as a client of the basic course. | She is Neeru now. | Compare names with the contents list of the basic course. |
+| Hinglish clients | Numbers could change in translation. | A script compared every line with English. | Run the comparison again after an edit. |
 
 ## Engine faults found
 - `engine/rare_more.py`, `tajika_balas`: exaltation strength is counted from the start of the sign and not from the exact degree. This is not changed yet. The course uses the exact degree.

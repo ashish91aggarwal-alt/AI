@@ -1,0 +1,86 @@
+@ch 51 | Varun shaadi ka wait karte hain | Delay time ki baat hai. Yeh na nahi hai.
+@can time se pehle shaadi ka promise judge karna; house 7 mein Shani ko bina darr ke padhna; pehla aur doosra window dhoondna
+>> Shaadi mein time lagta hai to families bahut darane wali baatein sunti hain. Yeh chapter calm rasta dikhata hai: pehle promise, phir time, aur phir karne ke liye ek cheez.
+## Client ke aane se pehle
+| Kya dekhiye | Kyun |
+| House 7, uska lord aur uske planets | Yeh partner aur shaadi ka rasta dikhate hain. |
+| Shukra | Yeh love aur shaadi ka natural ruler hai. |
+| House 2 aur 11 | Yeh nayi family aur poori hui wish dikhate hain. |
+| D9 aur upapada | Yeh dikhate hain ki shaadi kitni steady hai. |
+| Antardasha ka lord | Shaadi tab hoti hai jab yeh house 2, 7 ya 11 ko touch karta hai. |
+Pehle poochhiye: Kya aap shaadi karna chahte hain, ya sirf aapki family chahti hai? Ab tak ki meetings mein kya achha tha? Kya koi hai jiske baare mein aapne kisi ko nahi bataya?
+!caution Kabhi mat kahiye ki insaan ki shaadi nahi hogi. Shani ke against koi ritual kabhi mat bechiye. Client shaadi na karna chahe, to uski respect kijiye.
+@client varun | Varun, 32, car company mein engineer | Meri shaadi kyun nahi ho rahi?
+%step ask
+Varun Pune mein rehte hain. Three saal mein woh seven families se mile hain. Do baar doosri side ne na kaha, aur five baar woh khud pakke nahi the. Ek astrologer ne unki mother se kaha ki house 7 mein Shani shaadi tod deta hai. Usne badi rakam lekar ek ritual karne ki baat ki. Varun ki mother paisa dene ko taiyar hain.
+!example "Main shaadi ke against nahi hoon. Lekin itni meetings ke baad lagta hai ki main ek file hoon jo table se table par jaati hai. Aur ab yeh Shani ki baat."
+Unke questions yeh hain: Kya mere chart mein shaadi hai? Kab? Kya house 7 mein Shani dosh hai, aur kya ritual chahiye? Sahi insaan kaise mile?
+%step make
+%make chart=varun
+### Kya birth time safe hai?
+%data time_varun
+Leo Lagna ko shuru hue 20 minutes hue the. Clock aadha hour aage hoti, to Lagna Cancer hota. Unki mother ke paas nurse ka record hai, isliye hum is time par trust karte hain.
+%step read | Birth chart padhna
+**House 7.** Yahan Aquarius hai, aur Shani wahan apne sign mein hai. Shani house 7 ka lord hai, aur house 6 ka bhi. Isliye partner loyal aur serious hai, aur apne pairon par khada hai. Shaadi der se shuru hoti hai, aur phir tikti hai. Guru house 7 aur Shani ko dekhta hai. Yeh protection hai.
+**Shukra.** Yeh house 3 mein, apne sign Libra mein hai. Guru, Budh aur Rahu iske saath hain. Varun love kar sakte hain, aur jab safe feel karte hain to achhi baat karte hain. House 3 dikhata hai ki partner kaise milta hai: messages se, colleagues se, brothers aur sisters se, ya kisi chhote safar mein. Rahu kisi aur jagah ya alag background wale insaan ko laata hai.
+**Chandra.** Yeh house 9 mein Ketu ke saath hai. Relatives se bhare room mein woh chup ho jaate hain. Families ko woh cold lagte hain, lekin woh sirf shy hain.
+%list cl-varun | Varun ke chart mein sach lines
+!if {L7@7} :: Partner ki respect hoti hai, aur rishta apne pairon par khada hota hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.10 =+3
+!if {Saturn@7} :: Partner responsible aur thoda serious hota hai. Couple ko hansne ka time nikaalna chahiye. ~~ {Jupiter>7} ^ P. N. Oak, Jyotish Swayam Shikshak, p.182 =-2
+!if {Jupiter>L7} :: Partner respect wala hota hai, aur achhi advice shaadi ko bachati hai. ^ Brihat Parashara Hora Shastra 18.4-5 =+1
+!if {Jupiter>7} :: Shaadi ko protection milta hai. ^ Phaladeepika 15.1 =+1
+!if {L6@7 or L8@7 or L12@7} House 6, 8 ya 12 ka lord house 7 mein hai :: Shaadi jaldi nahi hoti, aur roz ki baaton ke liye plan chahiye. ~~ {Jupiter>7} ^ B. V. Raman, How to Judge a Horoscope 2, p.26 =-2
+!if {Venus=strong} :: Insaan ko love dena aur lena aata hai. ^ Phaladeepika 15.17 =+1
+!if {D9:L7@2,11} :: Shaadi se family badhti hai aur gain hota hai. ^ Modern practice =+3
+!combo {Venus+Jupiter} :: Insaan ko achha partner milta hai, aur love respect ke saath aata hai. ^ Saravali 15.20 =+4
+!combo {Venus+Rahu} :: Insaan ko alag background wala koi pasand aata hai. Sach aur patience zaroori hain. ~~ {Jupiter>Venus} ^ Modern practice =~4
+%step depth | Strength aur D9 chart
+%data str_varun
+Shani ke paas zaroorat ki 1.61 guna strength hai, aur woh sabse strong planet hai. Woh birth chart mein bhi Aquarius mein hai aur D9 mein bhi, isliye woh vargottama hai.
+**D9.** D9 mein Taurus Lagna hai. Shukra house 11 mein, Pisces mein exalted hai, aur Guru uske saath apne sign mein hai. D9 ke house 7 ka lord Mangal hai, aur woh house 2 mein hai, jo family ka house hai. Nine consultations mein shaadi ki yeh sabse achhi pictures mein se ek hai.
+%data hs_varun
+House 7 ke 31 dots hain, aur house 11 ke 36. Wish ko strong support hai.
+**Upapada.** Yeh house 7 mein, Aquarius mein, apne lord Shani ke saath hai. Shaadi strong hai.
+%step dasha
+%data bal_varun
+%dashas chart=varun
+%data pra_varun
+**Mahadasha.** Chandra house 12 ka lord hai aur house 9 mein hai. Yeh ghar se door meetings laata hai, aur doubt bhi laata hai.
+**Antardasha.** Shani 18 December 2027 tak chalta hai. Woh house 7 ka lord hai aur house 7 mein hai. Dasha shaadi ke liye isse clear sign nahi de sakti. Iske baad Budh shuru hota hai, jo house 2 aur 11 ka lord hai, aur May 2029 tak chalta hai.
+**Pratyantardasha.** Shukra, shaadi ka natural ruler, 18 March 2027 tak chalta hai.
+!remember Jis planet ko logon ne unki shaadi ka dushman kaha, wahi planet shaadi laata hai.
+%step gochar
+%gochar chart=varun
+%data dots_varun
+%data dbl_varun
+Guru 25 January 2027 tak Leo mein hai, aur June ke end se November 2027 ke end tak wahan phir aata hai. House 1 se woh seedha house 7 ko dekhta hai, aur is sign ke 35 dots hain. Yeh Shani ki antardasha mein aata hai. Iske baad Guru aur Shani 26 November 2027 se 23 February 2028 tak house 2 ko saath mein touch karte hain. Sade Sati shuru ho chuki hai, kyunki Shani unke Chandra se twelfth sign mein hai. Isliye unhe poori neend leni chahiye, aur thake hon to decision nahi lena chahiye.
+%step weigh
+%reading chart=varun list=cl-varun
+| Vote | Kya kehta hai | Result |
+| Birth chart | Support pressure ka chaar guna hai. | haan |
+| D9 | Shukra exalted hai, aur Shani vargottama hai. | haan |
+| Time | House 7 ke lord ki dasha abhi chal rahi hai. | haan |
+Teeno votes haan kehte hain. Pressure ka chhota aur clear naam hai: woh der se shuru karte hain, aur naye logon ko unka pyaar dikhta nahi hai.
+%step answer
+!ask High | Kya mere chart mein shaadi hai? :: Haan. House 7 ka lord apne hi house mein hai, aur D9 bahut achha hai. Shaadi family ke andaaze se der mein hoti hai, aur strong hoti hai.
+!ask Medium | Achha time kab hai? :: Pehla window abhi khula hai aur February 2028 tak hai. Isme July se November 2027 sabse achha part hai. Zyada time lage, to May 2029 tak ka time bhi achha hai. Yeh milne aur decide karne ka time hai. Yeh guarantee nahi hai.
+!ask High | Kya house 7 mein Shani dosh hai? Kya ritual chahiye? :: Nahi. Shani apne sign mein hai, aur Guru use dekhta hai. Yeh loyal partner aur late start deta hai. Aapko paise wala ritual nahi chahiye. Woh paisa shaadi ke liye rakhiye.
+!ask Medium | Sahi insaan kaise mile? :: Aapka chart baat-cheet dikhata hai, badi family meeting nahi. Families ke milne se pehle coffee ya walk par miliye. Colleagues aur cousins ke friends mein dekhiye, aur doosre state ke insaan ke liye bhi open rahiye.
+%step remedy
+%steps Problem :: Naye logon ko serious insaan dikhta hai, pyaar wala insaan nahi dikhta. || Chart mein cause :: Shani bahut strong hai aur house 7 mein hai. || Task :: Woh hafte ki ek relaxed shaam friends ke saath bitate hain. || Kyun help karta hai :: Isse Shani ke discipline mein pyaar judta hai, aur house 3 friends ke through logon ko laata hai. || Kaise mila :: Shani ki strength zaroorat se zyada hai, aur woh house 6 ka bhi lord hai. Isliye hum use soft karte hain. {c44} mein uski state "strength bahut zyada" hai.
+%pick saturn-high :: Har hafte ek shaam friends ki hai, aur us shaam kaam ki baat nahi hoti. || saturn-gift :: Shani strong hai aur house 6 ka lord hai. Paise wale ritual ki jagah yeh chhota gift aata hai. || house-3 :: Yeh doosra task 30 din ke baad shuru hota hai. Woh apne baare mein bolne ki practice karte hain, jaise kisi friend ke saath jo unse questions poochhe.
+%data first_varun_Saturn
+**30 din ke baad** aap poochhte hain: Aap sach mein kitni shaamein gaye? Kya koi naya insaan mila? Kya baat karna easy tha?
+%step close
+!example "Varun, aapka chart na nahi kehta. Woh kehta hai ki der se, aur strong tareeke se. Jis planet se aapko daraya gaya, wahi aapki shaadi ka lord hai, aur uska time abhi chal raha hai. Hafte mein ek baar friends ke saath bahar jaaiye. Pehle akele miliye, families baad mein. July se November 2027 sabse zyada help karta hai. Aur apni mother ko batayiye ki koi ritual kharidna nahi hai."
+!together Support pressure se bahut bada hai. :: Pehle haan boliye, aur phir window batayiye. ^ Modern practice
+!together Pressure support se bahut bada hai. :: Time aur mehnat ki baat kijiye, aur is question ke alawa ek achhi life ki bhi. Na mat kahiye. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain. :: Do windows batayiye, aur poochhiye ki client pehle window se pehle kya badal sakta hai. ^ Modern practice
+!together Shani house 7 mein hai, aur Guru use dekhta hai. :: Shaadi patience se aati hai, aur achhi advice use protect karti hai. ^ Phaladeepika 15.1
+!together Dasha achhi hai, lekin double transit house 7 ko touch nahi karta. :: House 2 aur 11 dekhiye. Woh bhi yahi topic kholte hain. ^ Modern practice
+!mistake Aap delay ko na samajh lete hain. :: Pehle house 7, uske lord, Shukra aur D9 se promise judge kijiye.
+!mistake Aap shaadi ka ek exact month bata dete hain. :: Ek window, uska sabse achha part aur ek doosra window batayiye.
+!mistake Aap yeh poochhna bhool jaate hain ki client shaadi karna chahta hai ya nahi. :: Yeh pehle minutes mein poochhiye, parents ke bina.
+!point House 7 mein apne sign ka Shani der se hone wali aur loyal shaadi deta hai.
+!point House 7 ka lord apni dasha mein shaadi laata hai.
+!point Planet ke against paise wala ritual is course ka part kabhi nahi hai.

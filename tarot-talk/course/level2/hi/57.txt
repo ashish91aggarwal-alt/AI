@@ -1,0 +1,90 @@
+@ch 57 | Retirement ke baad Leela | Kaam ke saal poore ho gaye. Chart poora nahi hua.
+@can sixty ke baad ke saalon ke liye chart padhna; illness ka naam liye bina health ki chinta ka answer dena; bachchon ke paas move karne ko tolna; death ke question ko pyaar se mana karna
+>> Badi age ke clients aksar ek question lekar aate hain, aur uske neeche ek doosra hota hai. Aap doosre ko sunte hain. Aksar woh yeh hota hai ki kya kisi ko meri zaroorat hai.
+## Client ke aane se pehle
+| Kya dekhiye | Kyun |
+| House 1 aur uska lord | Yeh energy aur protection dikhate hain. |
+| House 4 | Yeh ghar, shaanti aur apni jagah dikhata hai. |
+| Chandra | Yeh neend aur mood dikhata hai. |
+| House 11 | Yeh friends aur groups dikhata hai. |
+| House 5 aur house 9 | Yeh khushi, teaching aur faith dikhate hain. |
+| D4 | Yeh ghar ka topic chart hai. |
+Pehle poochhiye: Last full check-up kab hua tha? Subah aapko kaun call karta hai? Kya koi baat hai jo aap bachchon ko bataane se darti hain?
+!caution Life kitni lambi hai, is par kabhi baat mat kijiye. Illness ka naam kabhi mat lijiye, aur medicine band karne ki advice kabhi mat dijiye. Number 14567 elders ki help karta hai. Phone par koi paisa maange, to number 1930 hai.
+@client leela | Leela, 63, retired school teacher | Mere karne ke liye kya bacha hai?
+%step ask
+Leela Chennai mein apne flat mein akeli rehti hain. Husband ki death chaar saal pehle hui. Beti Bengaluru mein rehti hai aur chahti hai ki woh flat bech kar uske paas aa jaayein. Beta Canada mein rehta hai. Unhe neend theek se nahi aati, aur chhote chhote dard ki chinta rehti hai.
+!example "Thirty-five saal tak ek bell batati thi ki mujhe kahan jaana hai. Ab sab shaant hai. Beti mera bhala chahti hai. Lekin uske ghar mein main suitcase wali guest rahungi."
+Unke questions yeh hain: Kya mujhe koi illness hai? Kya main flat bech kar beti ke paas chali jaaun? Apne din kaise bharoon? Mere paas kitne saal bache hain?
+%step make
+%make chart=leela
+### Kya birth time safe hai?
+%data time_leela
+Sagittarius Lagna ko shuru hue 20 minutes hue the. Time unke father ki diary se aata hai, isliye yeh achha hai.
+%step read | Birth chart padhna
+**House 4, ghar.** Guru house 1 aur 4 ka lord hai aur apne sign Pisces mein hai. Shukra uske paas exalted hai. Yeh ek hi house mein Hamsa aur Malavya hain. Itna strong ghar kam charts mein hota hai. Woh ek jagah ki hain, aur logon ko unke room mein baithna achha lagta hai.
+**House 5, teaching.** Surya wahan Budh ke saath exalted hai. Surya house 9 ka lord hai. Teacher andar se retire nahi hoti. Bas abhi unke paas class nahi hai.
+**Chandra.** Yeh house 3 mein, Aquarius mein hai. Yeh ghat raha hai aur house 8 ka lord hai. Bheed mein woh thak jaati hain, aur raat ko chinta aati hai.
+**House 8.** Mangal wahan Rahu ke saath debilitated hai. Unki energy upar neeche hoti hai, aur darr chhote dard ko bada bana deta hai. Yeh regular check-up karane ki wajah hai, guess karne ki nahi.
+%list cl-leela | Leela ke chart mein sach lines
+!if {L1@4} :: Insaan ko parents aur ghar ka comfort milta hai, aur nature achha hota hai. Ghar ki shaanti uski strength hai. ^ Brihat Parashara Hora Shastra 24.4 =+3
+!if {benefic@4} :: Ghar mein shaanti hoti hai, aur maa support karti hain. ^ Phaladeepika 15.1 =+2
+!if {malefic>4} :: Ghar mein hamesha kisi cheez ko repair ya dhyan chahiye. ^ Phaladeepika 15.1 =-1
+!if {Sun=strong} :: Subah ki energy achhi hoti hai. ^ Phaladeepika 15.15 =+1
+!if {Moon=weak} :: Neend aur mood ka zyada dhyan rakhna chahiye. ^ Phaladeepika 15.15 =-1
+!if {moon=shrinking} :: Insaan ko akele time bitaane se energy milti hai, lekin bheed mein woh thak jaata hai. ^ Phaladeepika 2.27 =~1
+!if {L4=strong} :: Insaan stable ghar bana sakta hai. ^ Phaladeepika 15.1 =+1
+!if {Jupiter@angle & Jupiter=own or Jupiter@angle & Jupiter=exalted} Guru angle mein, apne ya exalted sign mein hai. :: Hamsa hai. Achhe log insaan ki respect karte hain. ~n Trikona ke lord se link high post jodta hai. ^ Phaladeepika 6.3; Saral Jyotish, V. P. Goel, Part IV, p.150 =+3
+!if {Venus@angle & Venus=own or Venus@angle & Venus=exalted} Shukra angle mein, apne ya exalted sign mein hai. :: Malavya hai. Insaan ke paas aaram, family aur luck hai. ~n Trikona ke lord se link fame aur paisa jodta hai. ^ Phaladeepika 6.3; Saral Jyotish, V. P. Goel, Part IV, p.152 =+3
+!if {Moon@Jupiter6,8,12 & !Moon@angle} :: Shakata hai. Luck girta hai aur phir uthta hai. ~n Achhe saalon ki savings baaki saalon ko sambhalti hain. ~x {Mars>Moon or Moon+Venus} ^ Phaladeepika 6.17 =-2
+!combo {L1=strong & Jupiter=strong} :: Insaan ko achha protection milta hai, aur darr jaldi chala jaata hai. ^ Brihat Parashara Hora Shastra 12.4 =+5
+!combo {dasha=Jupiter & Jupiter=strong} :: Yeh trust aur achhe guides ka time hai. ^ Common tradition =+4
+%step depth | Strength aur D4 chart
+%data str_leela
+Shukra ke paas zaroorat ki 1.55 guna strength hai, aur Guru ke paas 1.05. Chandra ke paas 1.29 hai, lekin woh ghat raha hai. Isliye number achha hone par bhi mood ka khayal rakhna hai.
+**D4.** D4 mein bhi Sagittarius Lagna hai. Shukra D4 ke house 4 mein bhi, Pisces mein exalted hai. Ghar strength ka real source hai. Shani house 11 mein hai, isliye purane friends bane rehte hain.
+%data hs_leela
+House 11 ke paas 9.89 rupas hain, aur house 1 ke paas 9.13. Friends aur unki apni energy yahan ke do sabse strong houses hain. House 4 ka lord strong hai, lekin dots sirf 25 hain. Flat shaanti deta hai, aur use repairs aur doosron ki help bhi chahiye.
+%step dasha
+%data bal_leela
+%dashas chart=leela
+%data pra_leela
+**Mahadasha.** Budh house 7 aur 10 ka lord hai aur house 5 mein hai. Woh July 2031 tak chalta hai. Teaching, writing aur baat karna abhi bhi unke dinon ka part hai.
+**Antardasha.** Guru 12 August 2026 se 17 November 2028 tak chalta hai. Woh house 1 aur 4 ka lord hai aur house 4 mein hai. Ghar ki shaanti, learning aur achhe guides ke liye yeh sabse achhi antardasha hai.
+**Pratyantardasha.** Shani 10 April 2027 tak chalta hai. Woh order aur jaldi sona maangta hai. Uske baad Budh 5 August 2027 tak chalta hai, aur bachchon ki pehli class ke liye achha hai.
+%step gochar
+%gochar chart=leela
+%data dots_leela
+%data dbl_leela
+Shani unke Chandra se second sign mein hai, isliye woh Sade Sati ke last part mein hain. Khaali din abhi zyada bhaari lagte hain, baad mein itne nahi lagenge. Shani is sign ko finally February 2028 mein chhodta hai. Guru aur Shani 25 January se 3 June 2027 tak house 4 ko saath mein touch karte hain. In months mein ghar topic ban jaata hai, isliye yeh kuch try karne ka achha time hai, bechne ka nahi.
+%step weigh
+%reading chart=leela list=cl-leela
+| Vote | Kya kehta hai | Result |
+| Birth chart | Ghar aur protection bahut strong hain. | haan |
+| D4 | Shukra phir se house 4 mein exalted hai. | haan |
+| Time | Guru chal raha hai, aur Sade Sati khatam ho rahi hai. | haan, lekin |
+Three votes kehte hain ki unke paas ghar hai aur task bhi hai. "Lekin" neend aur mood ka hai, aur February 2028 tak yeh zyada strong hai.
+%step answer
+!ask Kya mujhe koi illness hai? :: Chart iska answer nahi de sakta, doctor de sakta hai. January mein full check-up karaiye, aur apne chhote dard ki list saath le jaaiye. Astrologer ki kisi baat ki wajah se koi medicine band mat kijiye.
+!ask Medium | Kya main flat bech kar move karoon? :: Abhi mat bechiye. Aapka chart aapki strength ko apne ghar se jodta hai. February se May 2027 ke beech six weeks beti ke paas try ke liye rahiye. February 2028 ke baad decide kijiye, jab Sade Sati khatam ho jaaye. Koi bhi paper sign karne se pehle apne khud ke lawyer ko dikhaiye.
+!ask High | Apne din kaise bharoon? :: Phir se padhaiye. Aapke house 5 mein exalted Surya hai, aur aapki dasha Budh aur Guru ki hai. Hafte mein do afternoons kaafi hain, kuch bachchon ke saath ya kisi ek adult ke saath jo padhna seekhna chahta hai. Shuru karne ka sabse achha time April 2027 hai, aur aap pehle bhi shuru kar sakti hain.
+!ask Mere paas kitne saal bache hain? :: Main iska answer kabhi nahi deta, aur kisi ko nahi dena chahiye. Batayiye ki aap kya poora karna ya dekhna chahti hain. Phir hum uske baare mein baat kar sakte hain.
+%step remedy
+%steps Problem :: Koi bell nahi bajti, aur shaamein lambi hain. || Chart mein cause :: Chandra weak hai aur ghat raha hai, aur unke strong house 11 mein koi meeting nahi hai. || Task :: Woh ek friendly group join karti hain aur har hafte usi din wahan jaati hain. || Kyun help karta hai :: Fixed din bell ki jagah leta hai. || Kaise mila :: Shaanti Chandra par depend karti hai, aur house 11 unka sabse strong khula door hai. Isliye woh is house ka task leti hain.
+%pick house-11 :: Reading group ya unke mandir ka group achhi shuruaat hai. || moon-prayer :: Kharab neend ke peeche Chandra hai. Shaam ko five minutes kaafi hain. || mars-deb :: Yeh doosra task 30 din ke baad shuru hota hai, aur tabhi jab doctor haan kahein. Padosi ke saath walk bhi exercise hai.
+%data first_leela_Venus
+Shukra house 11 ka lord hai, isliye uska din shuru karne ka din hai.
+**30 din ke baad** aap poochhte hain: Kitne hafte aap gayi? Kaun aapko do baar mila? Neend kaisi thi? Doctor ne kya kaha?
+%step close
+!example "Leela, itne achhe ghar wale chart maine kam dekhe hain. Ise ek sad winter mein mat bechiye. Beti ke paas kuch weeks rahiye, mother ki tarah, guest ki tarah nahi. Har hafte ek group mein jaaiye, aur April se phir padhaiye. January mein doctor sab check karenge, taaki chhote dard ka naam sahi insaan bataye. Aapne poochha ki karne ke liye kya bacha hai. Bahut kuch. Aise bachche hain jinhe abhi padhna nahi aata."
+!together Support pressure se bahut bada hai. :: Client plan kar sakta hai. Ek task batayiye jiski doosron ko zaroorat hai. ^ Modern practice
+!together Pressure support se bahut bada hai. :: Pehle din chhote aur safe banaiye: neend, khaana, doctor aur har din ek call. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain. :: Is saal koi bada decision mat lijiye. Kuch weeks try kijiye. ^ Modern practice
+!together House 4 strong hai, aur Sade Sati chal rahi hai. :: Ghar rakhiye, aur sad din par uska decision mat lijiye. ^ Common tradition
+!together House 1 ka lord strong hai, aur Chandra weak hai. :: Body mein utni se zyada strength hai jitni mood maanta hai. Rest se zyada company help karti hai. ^ Brihat Parashara Hora Shastra 12.4
+!mistake Life kitni lambi hai, aap is question ka answer dete hain. :: Pyaar se kahiye ki aap iska answer kabhi nahi dete, aur poochhiye ki insaan kya poora karna chahta hai.
+!mistake Aap house 6 ya 8 se illness ka naam bata dete hain. :: Sirf itna kahiye ki check-up achha idea hai, aur client ko doctor ke paas bhejiye.
+!mistake Aap parent aur bachche ke beech decide karte hain. :: Kuch weeks try karne ko kahiye. Dono isse seekh sakte hain.
+!point Sixty ke baad shaanti ke liye house 4, friends ke liye house 11 aur khushi ke liye house 5 padhiye.
+!point Bechne se pehle try karna behtar hai.
+!point Health ke question ke neeche aksar yeh question hota hai ki kya kisi ko meri zaroorat hai.
