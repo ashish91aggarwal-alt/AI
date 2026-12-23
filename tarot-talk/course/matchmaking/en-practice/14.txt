@@ -1,0 +1,36 @@
+@ch 14 | One chart inside the other, and five years | These sheets need more patience than knowledge.
+%sheets
+%sheet medium | 21 | 30 | Write one chart into the other: Lokesh and Lavanya
+%drill bigpair id=c12
+%drill intochart id=c12 of=groom
+%drill intochart id=c12 of=bride
+%sheet medium | 21 | 30 | Write one chart into the other: Tushar and Trisha
+%drill bigpair id=c19
+%drill intochart id=c19 of=groom
+%drill intochart id=c19 of=bride
+%sheet medium | 25 | 20 | The next five years of Ojas and Ojaswi
+The dashas run on 1 July of each year. For Rahu and Ketu, use the result of the planet that rules their sign.
+%drill bigpair id=c15
+%drill cards id=c15
+%drill fill t=c15_years keep=0,1,3
+**Shared weak years, and the answer for check 10:**
+%blank 1
+%drill yearline id=c15
+%sheet medium | 25 | 20 | The next five years of Rizwan and Rukhsar
+The dashas run on 1 July of each year. For Rahu and Ketu, use the result of the planet that rules their sign.
+%drill bigpair id=c17
+%drill cards id=c17
+%drill fill t=c17_years keep=0,1,3
+**Shared weak years, and the answer for check 10:**
+%blank 1
+%drill yearline id=c17
+%sheet medium | 25 | 20 | The next five years of Samar and Shreya
+The dashas run on 1 July of each year. For Rahu and Ketu, use the result of the planet that rules their sign.
+%drill bigpair id=c18
+%drill cards id=c18
+%drill fill t=c18_years keep=0,1,3
+**Shared weak years, and the answer for check 10:**
+%blank 1
+%drill yearline id=c18
+%sheet hard | 24 | 30 | From the birth chart to the D9
+%drill navamsha n=16 seed=141
