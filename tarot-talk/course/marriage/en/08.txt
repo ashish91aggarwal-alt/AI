@@ -95,6 +95,59 @@ The rising sign of the Navamsha changes after about 13 minutes, because one sign
 !tip Say it honestly: "Your birth time is approximate, so I will read this second chart only in part."
 
 ====
+## From the condition to its meaning
+**D9** is the short name of the Navamsha. "In D9, the lord of house 7" means the owner of house 7 of the Navamsha itself, and "the lord of the birth house 7" means the planet that owns house 7 in the birth chart.
+%list birth-lord-navamsha | The lord of the birth house 7 in the Navamsha
+!if The lord of the birth house 7 is exalted, in its own sign or vargottama in the Navamsha :: The marriage has real inner strength. ^ Prasna Marga 20.27 =+3
+!if The lord of the birth house 7 is debilitated in the Navamsha :: The inner side needs work, even when the birth chart looks good. ~~ it sits with a benefic in the Navamsha ^ Sarvartha Chintamani 6.25 =-3
+!if The lord of the birth house 7 sits with a benefic in the Navamsha :: The true nature of the partner is gentle. ^ Prasna Marga 20.30 =+2
+!if The lord of the birth house 7 sits with a malefic in the Navamsha :: The couple faces a private test. ~~ a benefic sits there too ^ Prasna Marga 20.42 =-2
+!if The lord of the birth house 7 is in house 1, 4, 5, 7, 9 or 10 of the Navamsha :: The promise becomes visible and active. ^ Modern practice =+2
+!if The lord of the birth house 7 is in house 6, 8 or 12 of the Navamsha :: Effort, change or distance belongs to the marriage. ~~ it is in its own sign there ^ Modern practice =-2
+!if The lord of the birth house 7 is in a Navamsha sign of Jupiter, Venus, Mercury or the Moon :: The partner has good manners and family values. ^ Prasna Marga 20.27 =+1
+%list navamsha-house7 | House 7 of the Navamsha and its lord
+!if {D9:L7=exalted or D9:L7=own} :: Private life has a firm base. ^ Modern practice =+3
+!if {D9:L7=debilitated} :: Private life needs patience and honest talk. ^ Modern practice =-3
+!if {D9:L7@1,4,5,7,9,10} :: The couple finds its place together. ^ Modern practice =+2
+!if {D9:L7@6,8,12} :: The couple meets a duty, a change or a distance in private life. ^ Modern practice =-2
+!if {D9:Jupiter@7} :: The partner has good sense and faith. ^ Phaladeepika 11.3 =+2
+!if {D9:Venus@7} :: The partner is affectionate and enjoys beauty. ^ Phaladeepika 11.3 =+2
+!if {D9:Moon@7} :: The partner is soft and caring, and moods matter. ^ Modern practice =+1
+!if {D9:Mercury@7} :: The partner is learned and clever. ^ Brihat Parashara Hora Shastra 80.23 =+1
+!if {D9:Sun@7} :: The partner is proud and dutiful. ^ Modern practice =~1
+!if {D9:Mars@7} :: The partner is active and quickly angry. ^ Brihat Parashara Hora Shastra 80.22 =-1
+!if {D9:Saturn@7} :: The partner is mature or older in manner, and warmth grows slowly. ^ Brihat Parashara Hora Shastra 80.25 =~1
+!if {D9:Rahu@7} :: The partner has unusual wishes, so both must speak openly. ^ Modern practice =-1
+!if {D9:Ketu@7} :: The partner needs silence and privacy. ^ Modern practice =-1
+%list navamsha-rising | The lord of the rising sign of the Navamsha
+!if {D9:L1=exalted or D9:L1=own} :: Marriage is likely, and the person enters it with confidence. ^ Happiness in Married Life (D.P. Saxena), page 74 =+2
+!if {D9:L1@1,4,5,7,9,10} :: Marriage is likely, and the match is good. ^ Happiness in Married Life (D.P. Saxena), page 74 =+2
+!if {D9:L1=debilitated} :: The match is not well chosen, so careful checking helps. ^ Happiness in Married Life (D.P. Saxena), page 74 =-2
+!if The lord of the rising sign of the Navamsha sits with malefics :: The marriage is delayed without warning. ~~ a benefic sits there too ^ Phalit Rajendra (Brajesh Pathak), page 99 =-2
+%list navamsha-planets | Venus and other planets in the Navamsha
+!if {Venus=vargottama} :: Affection stays the same before and after marriage. ^ Prasna Marga 20.27 =+1
+!if {D9:Venus=exalted or D9:Venus=own} :: The person knows how to love and to receive love. ^ Prasna Marga 20.27 =+1
+!if {D9:Venus=debilitated} :: The person feels disappointed too soon. ^ Modern practice =-1
+!if {D9:Saturn=debilitated} :: Marriage comes late or needs repeated effort. ^ Manglik Dosh (Rekha Kalpdev), page 10 =-1
+!if Two or more planets sit in house 6 of the Navamsha :: Compromise is needed in daily life. ^ Lecture notes of P.V.R. Narasimha Rao, page 99 =-1
+!if Two or more planets sit in house 12 of the Navamsha :: One partner tends to walk away from a discussion. ^ Lecture notes of P.V.R. Narasimha Rao, page 99 =-1
+%list navamsha-combos | Special combinations
+!combo The lord of house 7 is exalted at birth and debilitated in the Navamsha :: The wedding is easy, and the years after it need attention. ^ Sarvartha Chintamani 6.25 =~4
+!combo The lord of house 7 is debilitated at birth and exalted in the Navamsha :: The search is hard, and the marriage itself is strong. ^ Prasna Marga 20.27 =+4
+!combo The rising signs of both charts are the same :: The person behaves the same in public and in private. ^ Modern practice =+3
+!combo The lord of house 7 and Venus are both vargottama :: The promise is among the strongest that a chart can show. ^ Prasna Marga 20.27 =+5
+!combo {D9:L7=strong & D9:L1=strong} :: Both people bring strength into the marriage. ^ Modern practice =+5
+!combo {D9:Jupiter@7 & D9:Venus@7} :: Good sense and affection meet in private life. ^ Phaladeepika 11.3 =+4
+## How to weigh this topic
+- The birth chart decides whether something is promised. The Navamsha decides how well it holds.
+- A sign that appears only in the Navamsha is a small hint. Leave it out if the birth time is not exact.
+## The same lists in a real chart
+**Jai's chart.** These are the lines that are present, with their points.
+%reading chart=jai list=navamsha-house7,navamsha-rising,navamsha-planets,navamsha-combos
+===
+## A remedy for the inner bond
+!rem navamsha-two | {D9:birthL7=debilitated} :: Keep one hour a week only for the two of you, without guests and without plans. ~w The Navamsha shows the private side of marriage. ~d Do it for eight weeks. ^ Modern practice
+====
 ## Make one yourself
 Asha's Mercury is in Virgo at 28 degrees 19 minutes. Her Saturn is in Aquarius at 11 degrees 55 minutes. Her Venus is in Libra at 16 degrees 29 minutes.
 
@@ -106,3 +159,18 @@ Asha's Mercury is in Virgo at 28 degrees 19 minutes. Her Saturn is in Aquarius a
 ?? House 7 of the Navamsha has the Moon in it, and its lord is debilitated. What do you say? :: The partner is caring and full of feeling. The marriage itself needs steady work. These are two answers to two questions.
 ?? A client says, "I was born around 7 in the evening." Can you read house 7 of the Navamsha? :: No. The word "around" means that the houses of this chart are not reliable. You can use the signs of the planets.
 ?? The birth chart is weak and the Navamsha is good. What do you say? :: The start may be slow or difficult, and the bond can grow with time and effort.
+====
+!together The support is at least double the pressure :: Private life is strong. Even a slow start leads to a good bond. ^ Modern practice
+!together The pressure is at least double the support :: Private life needs work. Say what the couple can practise at home. ^ Modern practice
+!together Support and pressure are close to each other :: The inner side is mixed. Describe the partner first, and then the work that the marriage needs. ^ Modern practice
+!together The birth chart is good, and the Navamsha is weak :: The wedding comes well, and the couple keeps working on the bond. ^ Modern practice
+!together The birth chart is weak, and the Navamsha is good :: The start is slow, and the bond grows with time. ^ Modern practice
+!together House 7 of the Navamsha has a good guest and a weak lord :: The partner is kind, and the marriage needs steady work. ^ Modern practice
+!together The birth lord and the Navamsha lord of house 7 are both strong :: Private life has a firm base, and small signs of strain weigh little. ^ Modern practice
+!mistake Mixing the two lords of house 7 :: Write both: the lord in the birth chart, and the lord inside the Navamsha.
+!mistake Reading Navamsha houses with a rounded birth time :: Use only the signs of the planets when the time is not exact.
+!mistake Letting the Navamsha cancel the birth chart :: The birth chart gives the promise. The Navamsha shows how well it holds.
+!point One part of the Navamsha is 3 degrees 20 minutes.
+!point Start from Aries for fire signs, Capricorn for earth, Libra for air and Cancer for water.
+!point A vargottama planet stays in the same sign, so its result is steady.
+!point The rising sign of the Navamsha changes after about 13 minutes.

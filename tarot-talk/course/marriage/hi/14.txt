@@ -101,8 +101,60 @@ Yeh zaroori lesson hai. Age table exact lagti hai, lekin woh ek hi planet use ka
 
 Jis client ne bahut wait kiya hai, usne aam taur par bahut si chubhne wali baatein suni hoti hain. Aapka kaam hai ek reason aur ek agla step dena.
 
-!remedy Shani patience aur seva maangta hai. Har Saturday kisi bade insaan ki help karna, time par pahunchna aur chhote promise poore karna free aur safe hain. Yeh wahi qualities banate hain jo lambi shaadi ko chahiye.
-
+====
+## Condition se uske matlab tak
+%list early | Jaldi shaadi ke signals
+!if {benefic@1 & benefic@2 & benefic@7} :: Shaadi jaldi aati hai. ^ Prasna Marga 20.61 =+4
+!if {L1+L7} :: Insaan jaldi ready hai aur partner se jaldi milta hai. ^ Jataka Tattva K.125 =+3
+!if {L7@1} :: Shaadi jaldi aa sakti hai, chahe Shani use slow kare. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 9 =+3
+!if {L7@Taurus,Gemini,Virgo,Libra,Sagittarius,Pisces & Venus=own or L7@Taurus,Gemini,Virgo,Libra,Sagittarius,Pisces & Venus=exalted} :: Shaadi jaldi aati hai. ^ Brihat Parashara Hora Shastra 18.22 =+3
+!if {Venus@2,7,11} :: Shaadi achhe time par aati hai. ^ K.P. Reader 4 (K.S. Krishnamurti), time of marriage =+2
+!if {Jupiter@2,7,11} :: Shaadi achhe time par aati hai, aur elders help karte hain. ^ K.P. Reader 4 (K.S. Krishnamurti), time of marriage =+2
+!if {Moon@Taurus,Cancer,Scorpio,Sagittarius,Pisces & Venus@Taurus,Cancer,Scorpio,Sagittarius,Pisces} :: Feelings jaldi ready hoti hain. ^ K.P. Reader 4 (K.S. Krishnamurti), time of marriage =+1
+!if {L2<>L11} :: Shaadi ke saath luck badhta hai, aur zyada delay nahi hoti. ^ Brihat Parashara Hora Shastra 22.9 =+4
+%list late | Late shaadi ke signals
+!if {Saturn@7} :: Shaadi insaan ki expectation se late aati hai. ~~ {Jupiter>7} ~x {rising=Cancer,Leo} ^ Jyotish Swayam Shikshak (P.N. Oak), page 182 =-2
+!if {Saturn>7} :: Search mein time lagta hai. ~~ {Jupiter>7} ~x {rising=Cancer,Leo} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 26 =-1
+!if {L7+Saturn} :: Shaadi slow hai, aur duties pehle aati hain. ~~ {Jupiter>L7} ^ K.P. Reader 4 (K.S. Krishnamurti), late marriage =-2
+!if {Saturn>L7} :: Faisla aage khisakta hai. ~~ {Jupiter>L7} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 26 =-1
+!if {Saturn>Venus or Venus+Saturn} :: Insaan apna dil late kholta hai. ~~ {Jupiter>Venus} ^ K.P. Reader 4 (K.S. Krishnamurti), late marriage =-1
+!if {Saturn@1} :: Insaan khud ko door feel karta hai aur topic ko taalta hai. ~~ {Jupiter@1 or Jupiter>1} ^ Manglik Dosh (Rekha Kalpdev), page 9 =-2
+!if {Saturn@5} :: Romance late shuru hota hai. ^ K.P. Reader 4 (K.S. Krishnamurti), late marriage =-1
+!if {Saturn@10} :: Kaam pehle rakha jaata hai. ^ Manglik Dosh (Rekha Kalpdev), page 10 =-1
+!if {Moon+Saturn} :: Plans rukte hain aur phir shuru hote hain. ~~ {Jupiter>Moon} ^ K.P. Reader 4 (K.S. Krishnamurti), late marriage =-2
+!if {L6@7 or L8@7 or L12@7} :: Jaldi shaadi nahi dikhti. ~~ {Jupiter>7} ^ Timing of Marriage, page 14 =-2
+!if {malefic@5 & malefic@7} :: Delay ek se teen saal ki hai. ~~ {Jupiter>7} ^ Modern practice =-2
+!if {Mars@8} :: Shaadi mein thodi delay hai. ^ K.P. Reader 4 (K.S. Krishnamurti), late marriage =-1
+!if {Venus=combust} :: Insaan achhe matches ko dekh nahi paata. ^ Modern practice =-1
+!if {D9:Saturn=debilitated} :: Shaadi late aati hai ya baar baar koshish chahiye. ^ Manglik Dosh (Rekha Kalpdev), page 10 =-1
+!if {L7@5} :: Kuch teachers jaldi shaadi dekhte hain aur kuch late, isliye doosra signal dhoondhein. ^ Phalit Rajendra (Brajesh Pathak), page 143 =~1
+%list ages | Ek modern book mein ages
+!if Shani shaadi ke houses ko touch karta hai :: Age 30 ke paas hai. ^ Happiness in Married Life (D.P. Saxena), page 93 =~1
+!if Mangal shaadi ke houses ko touch karta hai :: Age 27 ke paas hai. ^ Happiness in Married Life (D.P. Saxena), page 93 =~1
+!if Surya ya Guru shaadi ke houses ko touch karta hai :: Age 25 ke paas hai. ^ Happiness in Married Life (D.P. Saxena), page 93 =~1
+!if Shukra house 3 mein hai, aur house 7 ka lord house 9 mein hai :: Age 27 se upar hai. ^ Happiness in Married Life (D.P. Saxena), page 92 =~1
+!if Shukra house 3 mein hai, aur Rahu house 2 mein hai :: Age 31 se 34 hai. ^ Happiness in Married Life (D.P. Saxena), page 92 =~1
+!if House 8 ka lord house 8 mein hai, aur Shukra house 1 ke lord ke saath hai :: Age 35 ke paas hai. ^ Happiness in Married Life (D.P. Saxena), page 92 =~1
+%list delay-combos | Special combinations
+!combo {Saturn@7 & Jupiter>7} :: Shaadi late hai lekin steady hai. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 19 =~4
+!combo {Saturn>7 & Venus=strong} :: Insaan ko proposals milte hain, aur woh decide karne mein time leta hai. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 26 =~3
+!combo {Saturn>7 & Saturn>L7 & Saturn>Venus} :: Shaadi late hai, jab tak dasha ka lord bahut strong na ho. ~~ {Jupiter>7} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 26 =-5
+!combo {Venus=combust & L7=weak} :: Insaan ko achhe matches nazar nahi aate. Koi trusted friend help kar sakta hai. ~~ {Jupiter>L7} ^ Modern practice =-4
+!combo Shani house 7 ko slow karta hai, aur dasha ka lord shaadi se juda strong planet hai :: Dasha jeetti hai, aur shaadi time par aa sakti hai. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 26 =+4
+!combo Delay ke chaar ya zyada signals saath hain, lekin Navamsha strong hai :: Shaadi late hai, aur wait karna worth it hai. ^ Prasna Marga 20.27 =~4
+## Is topic ko kaise weigh karein
+- Plus ka matlab jaldi hai, aur minus ka matlab late. Grade ke liye sirf delay ke chhe main signals ginein. Yeh lists reason samjhati hain.
+- Shani house 7 ya house 1 ka lord ho, to woh order laata hai, isliye use aadha ginein.
+- Books ki ages apne zamaane ki hain. Asli period ke liye dasha use karein.
+## Yahi lists ek asli kundli mein
+**Imran ki kundli.** Jo lines present hain, woh yahan apne points ke saath hain.
+%reading chart=imran list=early,late,delay-combos
+**Leela ki kundli.** Jo lines present hain, woh yahan apne points ke saath hain.
+%reading chart=leela list=early,late,delay-combos
+===
+## Delay ki remedies
+!rem delay-meeting | {Saturn>7 or Saturn>L7} :: Har month ek suitable insaan se milein, aur teen meetings ke baad hi faisla karein. ~w Shani regular mehnat ka result deta hai, aur use jaldbaazi pasand nahi hai. ~d Yeh chhe months tak karein. ^ Modern practice
+!rem delay-service | {Saturn@7 or Saturn@1 or Saturn+Venus} :: Saturday ko ek ghanta kisi elder ya thake hue worker ki help karein. ~w Shani elders, workers aur patience dikhata hai. ~d Yeh aath Saturdays tak karein. ^ Modern practice
 ====
 ## Practice
 %kundli s=230 chart=imran || **Imran** ka rising sign Virgo hai. House 7 ka lord Guru house 5 mein Capricorn mein hai. Kya Shani uske delay ka hissa hai? Khud check karein.
@@ -114,3 +166,18 @@ Jis client ne bahut wait kiya hai, usne aam taur par bahut si chubhne wali baate
 ?? Kya sign 3 ke rule se house 7 ka lord weak hai? :: Haan. Guru Capricorn mein debilitated hai, isliye sign 3 present hai.
 ?? Uske kitne signs hain, aur aap kya kahenge? :: Teen signs hain: house 7 mein Shani, debilitated lord, aur house 7 mein house 6 ka lord. Kahein ki thode delay ke chances hain, aur samjhayein ki woh shaadi ko seriously leta hai aur jaldbaazi nahi chahta.
 ?? Age table aur dasha agree nahi karte. Aap kise follow karenge? :: Dasha ko, kyunki woh poori kundli use karti hai.
+====
+!together Support pressure se kam se kam double hai :: Shaadi jaldi ya time par ho sakti hai. Period dasha se milti hai. ^ Modern practice
+!together Pressure support se kam se kam double hai :: Shaadi mein insaan ke apne circle se zyada time lagta hai. Answer ke saath reason bhi batayein. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain :: Time ordinary hai. Delay ki baat na karein. ^ Modern practice
+!together Delay ke do signals, aur house 7 ka strong lord :: Shaadi mein thoda time lagta hai, aur choice achhi hoti hai. ^ Modern practice
+!together Early aur late shaadi ke signals saath hain :: Meetings jaldi hoti hain aur decision baad mein. Dasha batati hai ki kaun sa asar feel hoga. ^ Modern practice
+!together Shani house 7 ko dekhta hai, aur Guru bhi :: Delay ka purpose hai, aur shaadi steady hoti hai. ^ Modern practice
+!together Delay ke kaafi signals, aur judi hui dasha abhi chal rahi hai :: Yeh period use karne laayak hai. Abhi logon se milein, aur perfect kundli ka wait na karein. ^ Modern practice
+!mistake Young client ko delay announce karna :: Delay ko tabhi samjhayein jab woh ho chuka ho.
+!mistake Purani books ki ages ko waisa hi maan lena :: Woh ages doosre time ki hain. Dasha use karein.
+!mistake Delay ke liye client ya planet ko blame karna :: Reason batayein, aur ek useful step dein.
+!point Grade ke liye sirf chhe main signals count karein.
+!point Shani house 1 ya house 7 ka lord ho, to aadha count hota hai.
+!point Delay ka matlab mana hona nahi hai.
+!point Delay ke signals ke saath bhi dasha time par shaadi la sakti hai.

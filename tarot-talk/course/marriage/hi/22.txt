@@ -64,9 +64,81 @@ Koi exception nahi lagta. Phir bhi aap use darate nahi hain. Mangal house 7 ka l
 
 Ginein ki yeh kitna common hai. Mangal barah mein se ek house mein hota hai, aur unme se chhe is list mein hain. Teen jagah se ginein, to zyadatar logon mein kam se kam ek jagah se yeh mil jaata hai. Itni common cheez kisi ko shaadi ke layak na hone ka reason nahi ban sakti.
 
-!remedy Mangal movement aur seva se kaam ka banta hai. Roz exercise karein, Tuesday ko apne haathon se kisi ki help karein, aur raat ko gusse mein message na bhejein. Jo chahein, Hanuman Chalisa padh sakte hain. Yeh sab free hai.
-
+====
+## Condition se uske matlab tak
+%list mars-houses | Dosha ke har house mein Mangal
+!if {Mars@1} :: Insaan jaldi faisla leta hai aur jeetna chahta hai. ~~ {Jupiter>Mars} ~x {Mars=own or Mars=exalted} ^ Jyotishsar, page 90 =-2
+!if {Mars@2} :: Words teekhe ho jaate hain, aur paisa garam topic hai. ~~ {Jupiter>Mars} ~x {Mars=own or Mars=exalted or Mars@Gemini,Virgo} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 70 =-1
+!if {Mars@4} :: Ghar ki shaanti aur property ko shaanti se sambhalna hai. ~~ {Jupiter>Mars} ~x {Mars=own or Mars=exalted} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 70 =-2
+!if {Mars@7} :: Dono khul kar behas karte hain. ~~ {Jupiter>Mars} ~x {Mars=own or Mars=exalted or Mars@Cancer} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 70 =-3
+!if {Mars@8} :: Gussa chhupa rehta hai, aur shared paisa use trigger kar sakta hai. ~~ {Jupiter>Mars} ~x {Mars=own or Mars=exalted or Mars@Sagittarius,Pisces} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 70 =-3
+!if {Mars@12} :: Kharche, neend aur private life disturb hote hain. ~~ {Jupiter>Mars} ~x {Mars=own or Mars=exalted or Mars@Taurus,Libra} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 70 =-2
+!if {Mars@3,5,6,9,10,11} :: Lagna se Mangal, Mangal dosha ke kisi house mein nahi hai. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 70 =+3
+%list dosha-mild | Dosha ko kya mild banata hai
+!if {Mars=own or Mars=exalted} :: Mangal discipline mein rehta hai, isliye dosha mild hai. ^ Manglik Dosh (Rekha Kalpdev), page 3 =+3
+!if {rising=Cancer,Leo} :: Mangal kundli ka sabse achha helper hai, isliye dosha mild hai. ^ Modern practice =+3
+!if {Mars+Jupiter or Jupiter>Mars} :: Heat ko guidance milti hai. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 70 =+3
+!if {Mars+Moon} :: Ek modern book mein yahan dosha cancel hota hai. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 70 =+1
+!if {Mars@Leo,Aquarius} :: Ek modern book in signs mein Mangal ko nahi ginti. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 70 =+1
+!if {Jupiter@1,7 or Venus@1,7} :: Yeh planet strong ho, to dosha hat jaata hai. ~~ {Jupiter=weak} ^ Phalit Rajendra (Brajesh Pathak), page 171 =+2
+!if {L7@7} :: Lord apne house ko bachata hai, isliye dosha hat jaata hai. ^ Phalit Rajendra (Brajesh Pathak), page 171 =+3
+!if Dono partners ka Mangal in houses mein hai :: Dono charts ek doosre ko balance karte hain. ^ Brihat Parashara Hora Shastra 80.49 =+3
+!if Partner ka Shani ya Rahu house 1, 4, 7, 8 ya 12 mein hai :: Match aasaan ho jaata hai. ^ Phalit Rajendra (Brajesh Pathak), page 171 =+1
+%list dosha-count | Dosha kitni jagah se dikhta hai?
+!if Lagna, Chandra aur Shukra teeno se Mangal dosha ke house mein hai :: Heat asli theme hai, isliye gusse ke liye ek habit sikhayein. ^ K.P. Reader 4 (K.S. Krishnamurti), Mars aur marriage =-3
+!if Do jagah se Mangal dosha ke house mein hai :: Heat kuch situations mein dikhti hai. ^ K.P. Reader 4 (K.S. Krishnamurti), Mars aur marriage =-2
+!if Sirf ek jagah se Mangal dosha ke house mein hai :: Yeh chhota point hai. ^ K.P. Reader 4 (K.S. Krishnamurti), Mars aur marriage =-1
+!if Kisi bhi jagah se Mangal dosha ke house mein nahi hai :: Mangal dosha nahi hai. ^ K.P. Reader 4 (K.S. Krishnamurti), Mars aur marriage =+3
+%list dosha-combos | Special combinations
+!combo {Mars@7 & Mars=own & Jupiter>7 or Mars@7 & Mars=exalted & Jupiter>7} :: Partner strong hai aur bachane wala hai. Darne ki koi wajah nahi hai. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 70 =+5
+!combo {Mars@8 & Saturn>Mars & !Jupiter>Mars} :: Chhupa gussa heavy hai. Couple ko paise aur jhagde ke liye clear rules chahiye. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 69 =-4
+!combo {Mars@2 & Mercury=weak} :: Asli problem bolne ki tone hai. ~~ {Jupiter>Mars} ^ Modern practice =-3
+!combo {Mars@4 & Moon=weak} :: Kaam ka stress ghar aata hai. Shaam ka ek quiet ghanta help karta hai. ~~ {Jupiter>Mars} ^ Modern practice =-3
+!combo {Mars@12 & Venus=strong} :: Private life passionate hai, aur kharche ko plan chahiye. ^ Modern practice =~3
+## Is topic ko kaise weigh karein
+- Ek heavy exception dosha ko mild bolne ke liye kaafi hai. Do chhote exceptions bhi yahi karte hain.
+- Lagna, Chandra aur Shukra mein se kiska weight zyada hai, is par books alag hain. Aap jagahon ki ginti batayein.
+- Akela Mangal kabhi match decide nahi karta. Pehle house 7, uska lord aur Shukra padhein.
+!example Farah ke paas pressure ke sirf 2 points hain, aur koi line unhe hataati nahi hai. Isliye uski kundli mein dosha chhoti baat hai: woh jaldi faisla leti hai, aur jaldi tay kar leti hai ki couple gusse ko kaise sambhalega. Rohan ke paas koi pressure nahi hai.
+## Yahi lists ek asli kundli mein
+**Farah ki kundli.** Jo lines present hain, woh yahan apne points ke saath hain.
+%reading chart=farah list=mars-houses,dosha-mild,dosha-combos
+**Rohan ki kundli.** Jo lines present hain, woh yahan apne points ke saath hain.
+%reading chart=rohan list=mars-houses,dosha-mild,dosha-combos
 ===
+## Mangal ki garmi ki remedies
+!rem mars-walk | {Mars@1,2,4,7,8,12} :: Roz 30 minute tez walk ya exercise karein, jitna aapki health allow kare. ~w Mangal ko movement chahiye, aur movement se gussa kam hota hai. ~d Yeh 40 din tak karein. ~! Heart problem ya injury ho, to pehle doctor se poochhein. ^ Modern practice
+!rem mars-chalisa | Prayer karne wala client Mangal dosha se darta hai :: Tuesday ko Hanuman Chalisa padhein. ~w Hanuman woh strength dikhate hain jo doosron ki service karti hai, aur yeh Mangal ka sabse achha side hai. ~d Yeh aath Tuesdays tak karein. ^ Common tradition
+@client divya | Divya, 25, Nashik ki designer | Main Manglik hoon, isliye unhone engagement rok di. Kya mera Mangal unhe nuksan karega?
+%step ask
+Divya aur Kunal engagement karna chahte the. Kunal ki aunt ne kundli kisi ko dikhayi, aur usne shaadi se pehle matke se mehngi shaadi karwane ko kaha. Divya khud ko galat maanti hain. Woh poochhti hain ki kya unka Mangal dangerous hai, kya yeh puja zaroori hai, aur Kunal ki family ko kya kahein.
+%step make
+%make chart=divya
+%step read
+%data mars_divya
+| Kahan dekhein | Kya dikhta hai | Kya matlab hai |
+| Mangal | Yeh house 4 mein hai, apne sign Scorpio mein. | Dosha sirf rising sign se dikhta hai. |
+| Rising sign | Yeh Leo hai. Iske liye Mangal houses 4 aur 9 ka lord hai. | Mangal is kundli ka sabse achha helper hai. |
+| Guru | Yeh house 10 se Mangal ko dekhta hai. | Garmi ko sahi direction milti hai. |
+| House 7 ka lord | Shani strong hai aur apne hi house ko dekhta hai. | Partner steady hai, aur shaadi protected hai. |
+| Shukra | Yeh house 8 mein exalted hai. | Pyaar gehra hai, aur woh ise der se bolti hain. |
+%step dasha
+%dashas chart=divya
+Shukra exalted hai, aur uski antardasha 26 April 2029 tak hai. Yeh pyaar, family aur sundar cheezon ka time hai.
+%step gochar
+%gochar chart=divya
+Guru Leo mein 25 January 2027 tak hai, aur phir 26 June se 26 November 2027 tak. Wahan se woh house 7 ko dekhta hai. In months mein families ke beech baat karna achha rahega.
+%step weigh
+%reading chart=divya list=mars-houses,dosha-mild,harmony,strain
+%step answer
+!ask High | Kya mera Mangal unhe nuksan karega? :: Nahi. Aapki kundli ka planet doosre insaan ko nuksan nahi karta. Aapka Mangal strong hai, disciplined hai, aur Guru use guide karta hai. Woh aapko himmat aur ghar banane ki energy deta hai.
+!ask High | Kya mujhe matke se shaadi karni hogi? :: Nahi. Aapki kundli chaar reasons dikhati hai ki dosha halka kyun hai. Aisi puja ke liye paisa mat dijiye.
+!ask Medium | Main unki family ko kya kahoon? :: Yeh kahiye: "Mangal apne sign mein hai, Leo rising hai, aur Guru Mangal ko dekhta hai. Purani books ise halka kehti hain." Yeh baat Kunal apni family se khud kahein, kyunki faisla unka bhi hai.
+%step remedy
+%pick mars-walk :: Unka Mangal strong hai aur use movement chahiye. Unhe walk karna pasand hai. || mars-chalisa :: Woh prayer karti hain, aur Manglik word ne unhe dara diya tha. Yeh prayer us darr ko himmat mein badalti hai.
+%step close
+!example "Divya, aapmein kuch galat nahi hai. Aap Kunal ko chaar reasons wala page de sakti hain. Unki family darr se faisla kare, to isse unke darr ka pata chalta hai, aapki worth ka nahi."
+====
 ## Practice
 %kundli s=225 chart=vikram || **Vikram** ka rising sign Leo hai. Mangal house 10 mein Taurus mein hai. Chandra Scorpio mein aur Shukra Aquarius mein hai.
 
@@ -75,3 +147,18 @@ Ginein ki yeh kitna common hai. Mangal barah mein se ek house mein hota hai, aur
 ?? Kaun sa exception lagta hai? :: Uska rising sign Leo hai, isliye Mangal do achhe houses ka lord hai aur nuksan nahi karta. Chandra se ginein to Mangal house 7 mein Taurus mein hai, jo special pair bhi hai.
 ?? Ek maa kehti hain, "Ladka manglik hai, isliye humne mana kar diya." Aap kya kahenge? :: Kahein ki is ek point se match ka faisla nahi hona chahiye. Uske nature, kaam aur behaviour ke baare mein poochhein, aur exceptions check karne ki baat karein.
 ?? House 7 mein Mangal Scorpio mein hai, jaise ek practice kundli mein. Kya yeh mild hai? :: Haan. Scorpio Mangal ka own sign hai.
+====
+!together Support pressure se kam se kam double hai :: Dosha mild hai ya cancel ho gaya hai. Family ko batayein ki yahan Mangal himmat deta hai. ^ Modern practice
+!together Pressure support se kam se kam double hai :: Mangal ki garmi feel hoti hai. Jhagde ke rules dein, aur energy ke liye roz ki koi activity. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain :: Garmi hai, aur use guide kiya ja sakta hai. Woh habit batayein jo use guide kare. ^ Modern practice
+!together Mangal teeno jagah se dosha house mein hai, aur Guru use dekhta hai :: Garmi hai, aur samajh use guide karti hai. Ise mild kahein. ^ Modern practice
+!together Mangal dosha house mein hai, aur house 7 ka lord strong hai :: Couple khulkar behas karta hai, aur rishta tikta hai. ^ Modern practice
+!together Mangal dosha house mein hai, aur house 7 ka lord aur Shukra weak hain :: Garmi par dhyan chahiye. Shaadi se pehle jhagde ke rules banane ko kahein. ^ Modern practice
+!together Dono partners ka Mangal in houses mein hai :: Energy ek jaisi hai, isliye dono ek doosre ka gussa samajhte hain. ^ Modern practice
+!mistake Sirf Mangal ki wajah se match mana karna :: Pehle house 7, uska lord aur Shukra padhein.
+!mistake Sirf Lagna se check karna :: Lagna, Chandra aur Shukra, teeno se check karein.
+!mistake Exceptions se pehle ruk jaana :: Saare exceptions check karein, kyunki zyadatar kundlis mein ek milta hai.
+!point Is book mein Mangal houses 1, 2, 4, 7, 8 aur 12 mein count hota hai.
+!point Ek heavy exception dosha ko mild bana deta hai.
+!point Mangal energy aur gussa dikhata hai. Woh death nahi dikhata.
+!point Result do shaant sentences mein samjhayein, aur ek habit dein.

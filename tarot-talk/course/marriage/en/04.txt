@@ -51,7 +51,111 @@ Print or copy this empty card. Use one for every chart in your notebook.
 ?? What is the mark for Venus and for Jupiter? :: Both are strong, so both lines support him.
 ?? What is the mark for house 7 from the Moon? :: The Moon is in Leo, so the house is Aquarius. The Sun sits there. The growing Moon looks at it, and so does Saturn, its owner. Saturn is not counted as a hard planet here, because it owns the house. The line supports him.
 
+====
+## From the condition to its meaning
+!remember In these lists, **D9** is the short name of the Navamsha. "In D9, the lord of house 7" is the planet that owns house 7 when you count from the rising sign of the Navamsha.
+%list card | The seven lines as conditions
+!if {benefic@7 or benefic>7} :: Line 1 has support. ~~ {malefic@7} ^ Phaladeepika 10.1 =+2
+!if {malefic@7 or malefic>7} :: Line 1 asks for care. ~~ {benefic>7} ~x {L7@7 or L7>7} ^ Phaladeepika 10.4 =-2
+!if {L7@7 or L7>7} :: Line 1 protects itself, because the lord watches its own house. ^ Phaladeepika 10.1 =+3
+!if {L7=strong} :: Line 2 has support, and this is the heaviest support of the card. ^ Brihat Parashara Hora Shastra 18.1 =+3
+!if {L7=weak} :: Line 2 asks for care, and this is the heaviest care of the card. ~~ {Jupiter>L7} ^ Brihat Parashara Hora Shastra 18.2 =-3
+!if {Venus=strong} :: Line 3 has support, so affection flows. ^ Phaladeepika 10.1 =+1
+!if {Venus=weak} :: Line 3 asks for care, so affection must be practised. ~~ {Jupiter>Venus} ^ Phaladeepika 10.4 =-1
+!if {Jupiter=strong} :: Line 4 has support, so trust is present. ^ Prasna Marga 20.28 =+1
+!if {Jupiter=weak} :: Line 4 asks for care, so good advice is missing. ^ Modern practice =-1
+!if {benefic@Moon7} :: Line 5 has support, so the heart feels at home. ~~ {malefic@Moon7} ^ Brihat Jataka 23.1 =+2
+!if {malefic@Moon7} :: Line 5 asks for care, so the heart expects pressure. ~~ {benefic@Moon7} ^ Brihat Jataka 23.1 =-2
+!if {D9:L7=strong or D9:birthL7=strong} One of the two lords of house 7 is strong in the Navamsha :: Line 6 has support, so private life is firm. ^ Modern practice =+3
+!if {L7=vargottama} :: Line 6 has support, because the lord keeps the same sign. ^ Prasna Marga 20.27 =+2
+!if {D9:L7=debilitated & D9:birthL7=debilitated} Both lords of house 7 are debilitated in the Navamsha :: Line 6 asks for care, so private life needs work. ^ Modern practice =-3
+!if House 2 from the Upapada has a benefic :: Line 7 has support, so the bond lasts. ^ Brihat Parashara Hora Shastra 30.7 =+2
+!if House 2 from the Upapada has only malefics :: Line 7 asks for care, so the bond must be repaired often. ~~ a benefic looks at it ^ Brihat Parashara Hora Shastra 30.8 =-2
+%list card-combos | Special combinations of two lines
+!combo {L7=strong & Venus=strong} :: Lines 2 and 3 agree, so both the bond and the affection are good. ^ Brihat Parashara Hora Shastra 18.1 =+5
+!combo {L7=weak & D9:L7=strong or L7=weak & D9:birthL7=strong} The lord of house 7 is weak at birth, and one of the two lords is strong in the Navamsha :: The outside is hard, and the inside is firm. The start is slow, and the bond can grow. ^ Prasna Marga 20.27 =~4
+!combo {L7=strong & D9:L7=debilitated & D9:birthL7=debilitated} The lord of house 7 is strong at birth, and both lords are debilitated in the Navamsha :: The wedding comes easily, and private life needs attention. ^ Prasna Marga 20.39 =~4
+!combo {L7=weak & Venus=weak} :: Lines 2 and 3 both ask for care, so patience comes first. ~~ {Jupiter>L7 or Jupiter>7} ^ Brihat Parashara Hora Shastra 18.2 =-5
+!combo {malefic@7 & L7=strong} :: House 7 is under pressure, but its lord can carry it. ^ Brihat Parashara Hora Shastra 18.1 =+3
+!combo {benefic@7 & L7=weak} :: The partner is good, and the circumstances are difficult. ^ Brihat Parashara Hora Shastra 18.2 =~3
+====
+## How to weigh signs that disagree
+A real chart has signs on both sides. Use the same five steps every time.
+%steps List what is present :: Write only the conditions that you can see in the chart. || Use the combination :: When a special combination is present, its single parts are not counted again. || Correct the points :: A strong planet gives 1 more point of support, or 1 less point of pressure. A weak planet does the opposite. The lines "Stronger" and "Weaker" work in the same way. The change is never more than 1. || Add each side :: Add the support, and add the pressure. When one planet gives both, only the difference stays. || Say the answer :: When one side is double the other or more, it is the answer. The smaller side is the "but" of your sentence. Otherwise both are true, and the dasha shows when each one is felt.
+!rule Brihat Jataka 8.23 :: One planet that gives two opposite results loses both, and only the stronger part remains. Two different planets do not cancel each other. Each one gives its own result in its own dasha.
+!remember The points tell you **what** to say. The three votes tell you **how sure** you are. With fewer than 3 points in all, say that the chart shows too little about this question.
+### For the card
+- The points are for your own notes. The client hears sentences and never a number.
+## The card with points
+**Rohan's chart.** These are the lines that are present, with their points.
+%reading chart=rohan list=card,card-combos
+**Asha's chart.** These are the lines that are present, with their points.
+%reading chart=asha list=card,card-combos
 ===
+## A remedy for the whole card
+!rem card-strong | The client sees only the weak lines of the card :: Write the strongest line of the card on a piece of paper, and read it every morning. ~w A frightened person forgets the support that is present. ~d Do it for 21 days. ^ Modern practice
+@client nikhil | Nikhil, 37, an engineer in Indore | House 7 is empty in my chart. Does it mean that nobody will come?
+%step ask
+Nikhil moved often for work, and he has been single for ten years. A friend saw his chart and said, "Your house of marriage is empty." He has not slept well since that evening. He asks two more things. He wants to know where he may meet someone, and if the coming time is good.
+!tip Answer the fear first. An empty house is normal. Nine planets cannot fill twelve houses.
+%step make
+%make chart=nikhil
+%step read
+%data card_nikhil
+| Where we look | What we see | What it means |
+| House 7 | It is Pisces, and no planet sits there or looks at it. | The house works through its lord. |
+| Lord of house 7 | Jupiter sits in house 9 in Taurus. It is middle. | The door is a teacher, a course, a journey or a place of faith. |
+| Venus | Venus is strong in house 5. | He can love and show it. |
+| The Moon | It is strong in house 11, in its own sign. | Friends help him, and he should ask them. |
+%step dasha
+%dashas chart=nikhil
+Venus is the natural ruler of marriage, and Jupiter owns house 7 in this chart. Both run together until 4 January 2029. This is a helpful time for his question.
+%step gochar
+%gochar chart=nikhil
+Saturn stands in house 7 from the rising sign until 3 June 2027. Meetings go slowly, and serious people come. From 26 November 2027 to 28 February 2028, Jupiter is in Virgo, his rising sign, and looks at house 7. This is the best window.
+%step weigh
+%reading chart=nikhil list=card,card-combos
+Two lines of the card support, four are mixed and one needs care. The chart is quiet, and it does not refuse.
+%step answer
+!ask High | House 7 is empty. Does it mean that nobody will come? :: No. An empty house only tells you to read its lord. Your lord is Jupiter in house 9, which is a good place.
+!ask Medium | Where may I meet someone? :: Look at places of learning, travel and faith, and ask your friends. Your Moon in the house of friends is strong.
+!ask Medium | Is the coming time good? :: Yes, the dasha supports you until January 2029. Meet people calmly in the first half of 2027. The best months are from the end of November 2027 to the end of February 2028.
+%step remedy
+%pick search-place :: Jupiter in house 9 shows the door, so he joins one course or one travel group. || pray-jupiter :: Jupiter owns house 7 and is a helper. He prays, so he can thank his teacher on Thursday.
+%step close
+!example "Nikhil, your house is not closed. It works through learning and friends. Join one class this month, and tell two friends about your wish. Let us talk again in June, when Saturn changes its sign."
+
+@client sahil | Sahil, 31, a shop owner in Nashik | An astrologer said that my Venus has fallen and I will never be happy with a wife. Is that true?
+%step ask
+Sahil was told to buy an expensive ring. His parents have found a family, and he is afraid to say yes. He asks if his Venus will harm the marriage, and what he should do about the ring.
+%step make
+%make chart=sahil
+%step read
+%data card_sahil
+| Where we look | What we see | What it means |
+| Venus | It is debilitated in Virgo and sits in house 10. | He notices mistakes quickly and forgets to praise. |
+| Lord of house 7 | Mercury is exalted, and it sits beside Venus. | The partner is clever and helps the weak Venus. |
+| House 7 | The Moon looks at it from house 1. | He cares about the partner's feelings. |
+| Navamsha | Mars, its lord of house 7, is in its own sign. | The marriage is firm inside. |
+!caution The first astrologer read one planet and stopped. The card has seven lines. Four of them support marriage in this chart.
+%step dasha
+%dashas chart=sahil
+Jupiter owns house 1 and house 4, himself and his home. It sits in house 12, so there are costs and doubts. The internal dasha of Jupiter runs until 1 April 2028, and Saturn follows.
+%step gochar
+%gochar chart=sahil
+Saturn is in house 4, so work at home and duties to the parents fill the time until 3 June 2027. From 24 July to 26 December 2028 Jupiter is in Virgo with his lord of house 7. This is a good time for a wedding, if both people wish it.
+%step weigh
+%reading chart=sahil list=card,venus-state,venus-company,love-combos
+The same Venus brings support and pressure. The lord of house 7 decides, and it is strong.
+%step answer
+!ask High | Will my Venus harm the marriage? :: No. Your chart supports marriage clearly. Your Venus asks you to praise more and to correct less.
+!ask High | Do I need the ring? :: No. Please keep your money. A planet does not need jewellery. It needs a habit.
+!ask Medium | May I say yes to this family? :: Your chart gives no reason for fear. Meet her three times, and ask her what she wants. Then the two of you decide.
+%step remedy
+%pick venus-praise :: His Venus criticises, so he trains the opposite every day. || food-venus :: Venus is the cause of the trouble. He likes to cook on Friday, so this service suits him.
+%step close
+!example "Sahil, one weak planet is not your marriage. The lord of your marriage is strong. Say one kind sentence at home every day. When you meet her, tell her one thing that you like."
+====
 ## From the card to a first summary
 Speak in three sentences. Do not read the table aloud.
 
@@ -60,3 +164,18 @@ Speak in three sentences. Do not read the table aloud.
 !example For Kabir: "Your chart shows good support for marriage, and friends may play a part in it. There is also strong will on both sides, so arguments can become hot. Agree on one rule early: you will not decide anything while you are angry."
 
 !caution Do not begin with the weak line. A client who hears bad news first stops listening to the rest.
+====
+!together The support is at least double the pressure :: The card supports marriage. Begin with the two strongest lines. ^ Modern practice
+!together The pressure is at least double the support :: The card asks for patience. Begin with the one line that has support, and then name the care. ^ Modern practice
+!together Support and pressure are close to each other :: The card is mixed. Use the form "yes, but, so" and name both lines. ^ Modern practice
+!together Line 1 asks for care, and line 2 has support :: The house is under pressure, and the lord carries it. The marriage holds. ^ Modern practice
+!together Lines 1 to 4 have support, and line 5 asks for care :: Everything looks settled, and the heart needs more talk. ^ Modern practice
+!together Lines 2 and 6 both have support :: This is the strongest pair on the card. Small weak lines do not change it. ^ Modern practice
+!together Lines 2 and 6 both ask for care :: Speak of patience and a careful choice, and name the strongest other line as help. ^ Modern practice
+!mistake Telling the client a number of points :: The points are for your notes. The client hears sentences.
+!mistake Starting with the weak line :: Begin with the strongest line, and then say what needs care.
+!mistake Counting a combination and its single parts :: A combination replaces its parts. Count it once.
+!point Fill all seven lines before you give any answer.
+!point Lines 2 and 6 are the heaviest lines.
+!point The points tell you what to say. The votes tell you how sure you are.
+!point With fewer than 3 points in all, say that the chart shows too little.

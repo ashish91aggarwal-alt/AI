@@ -22,7 +22,6 @@
 
 Ek sign present hai, aur woh sabse strong sign hai. Dono house 11 mein milte hain, isliye friends ka role hai. **Reading:** "Pyaar friends ke circle se shuru ho sakta hai."
 
-====
 ## Rohan: ek introduction
 %kundli s=245 chart=rohan hl=5g,7b || **Rohan** ka bhi rising sign Gemini hai, isliye house 5 ka lord Shukra aur house 7 ka lord Guru hai. // Shukra house 5 mein hai. Guru house 7 mein hai. Dono ek doosre ko nahi dekhte. // Budh houses 1 aur 4 ka lord hai aur Guru ke saath hai.
 
@@ -54,6 +53,59 @@ Apni notebook mein do columns banayein. Har sign ko ek hi baar ginein.
 Rahu, house 9 aur house 12 iske normal signs hain. Rahu house 7 mein ya uske lord ke saath ho, to partner ki language, state ya faith alag ho sakti hai. Yeh bura sign nahi hai. Bas couple shaadi se pehle khaane, festivals aur bachchon par baat kar le.
 
 ====
+## Condition se uske matlab tak
+%list love-match | List A: love match ke signals
+!if {L5+L7} :: Insaan usse shaadi kar sakta hai jisse woh pehle se pyaar karta hai. ^ Phalit Rajendra (Brajesh Pathak), page 143 =+3
+!if {L5@7 or L7@5} :: Pyaar aur shaadi ek jagah milte hain. ^ Phalit Rajendra (Brajesh Pathak), page 143 =+3
+!if {L5>L7 or L5>7 or L7>5} :: Romance shaadi ki taraf dekhta hai. ^ Phalit Rajendra (Brajesh Pathak), page 143 =+2
+!if {L1@7 or L7@1 or L1+L7} :: Choice mein insaan poora hissa leta hai. ^ Saptarishis Astrology, volume 8, page 28 =+2
+!if {L7+Venus} :: Insaan aasaani se pyaar mein pad jaata hai. ^ Saptarishis Astrology, volume 8, page 29 =+2
+!if {Venus+Mars or Mars>Venus} :: Attraction fast aur strong hai. ^ Saptarishis Astrology, volume 8, page 29 =+2
+!if {Venus+Moon or Moon>Venus} :: Insaan ko feelings ke through pyaar hota hai. ^ Saptarishis Astrology, volume 8, page 28 =+2
+!if {Mercury+Rahu or Mercury+Ketu or Mercury+Moon} :: Messages aur baatein love story tak le jaati hain. ^ Saptarishis Astrology, volume 8, page 28 =+1
+!if {Rahu@5,7 or Venus+Rahu} :: Love story kisi custom se alag jaati hai. ^ Modern practice =+2
+%list introduced-match | List B: introduction se match ke signals
+!if {L7@2,4,9} :: Family ka main role hai. ^ Modern practice =+3
+!if {L9@7} :: Elders blessings dete hain aur match mein help karte hain. ^ Brihat Parashara Hora Shastra 24.103 =+2
+!if {Jupiter@7} :: Match custom ke hisaab se hota hai. ^ Prasna Marga 20.20 =+2
+!if {Jupiter>7} :: Insaan elders ki salah sunta hai. ^ Modern practice =+1
+!if {Saturn@7 or Saturn>7} :: Match soch samajh kar hota hai. ^ Modern practice =+1
+!if {!L5+L7 & !L5<>L7 & !L5>L7 & !L7>L5 & !L5@7 & !L7@5 & !L5>7 & !L7>5} Houses 5 aur 7 ke lords ka koi link nahi hai :: Romance aur shaadi alag logon se aate hain. ^ Phalit Rajendra (Brajesh Pathak), page 143 =+3
+%list love-to-marriage | Kya love shaadi banega?
+!if {L5+L11 or L7+L11} :: Friends aur wishes love ko shaadi banane mein help karte hain. ^ K.P. Reader 6 (K.S. Krishnamurti), love affairs =+2
+!if {L5+L6} :: Jhagde ya duties story ko rok dete hain. ~~ {Jupiter>L5} ^ K.P. Reader 6 (K.S. Krishnamurti), love affairs =-3
+!if {L5+L12} :: Rishta doori se khatam hota hai. ~~ {Jupiter>L5} ^ K.P. Reader 6 (K.S. Krishnamurti), love affairs =-2
+!if {Venus=retrograde} :: Shuru ka affair misunderstanding se toot sakta hai. ~x {Jupiter>Venus} ^ Saptarishis Astrology, volume 8, page 27 =-1
+!if {Saturn>Venus} :: Insaan apne pyaar ka lamba wait karta hai. ~~ {Jupiter>Venus} ^ Saptarishis Astrology, volume 8, page 28 =-1
+!if Shukra house 6 ya 12 mein do malefics ke beech mein hai :: Love story ka end regret se ho sakta hai. ~~ {Jupiter>Venus} ^ Saptarishis Astrology, volume 8, page 29 =-2
+%list love-combos-13-links | Do lords ke close links
+!if {L5<>L7} :: Love aur shaadi ka link itna kareeb hai jitna ho sakta hai. ^ Phalit Rajendra (Brajesh Pathak), page 143 =+5
+%list love-combos-13 | Special combinations
+!combo {L1+L5 & L5+L7} :: Love marriage strong tareeke se dikhti hai. ^ Phalit Rajendra (Brajesh Pathak), page 143 =+5
+!combo {L5+L7 & benefic@9} :: Love marriage family ki blessings ke saath hoti hai. ^ Modern practice =+4
+!combo {L5+L7 & malefic@9} :: Love marriage hoti hai, aur elders ko time chahiye. ^ Modern practice =+3
+!combo {L5+L7 & malefic@2} :: Pyaar strong hai, aur paise ya custom par family ki baatein problem hain. ^ Modern practice =~3
+!combo {Venus+Mars & Venus+Rahu} :: Desire bahut tez hai. Insaan kuch mahine wait kare aur facts check kare. ~~ {Jupiter>Venus} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 64 =~4
+!combo {Venus+Mars & Jupiter@1,4,7,10} :: Samajh passion ko guide karti hai. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 64 =+3
+## Is topic ko kaise weigh karein
+- List A aur List B ko alag alag jodein. Jis list ka total bada ho, woh batati hai ki darwaza kya kholta hai.
+- Teesri list poochhti hai ki kya love shaadi banega. Use akele weigh karein: plus haan hai, aur minus nahi hai.
+- Dono totals kareeb hon, to insaan partner se khud mil sakta hai aur phir family se match poora karne ko keh sakta hai.
+- Do adults apna faisla khud karte hain. Kundli ka koi signal unki consent ki jagah nahi le sakta.
+!example Rohan ke List A mein 2 points hain aur List B mein 8 points. Isliye darwaza introduction se khulta hai, aur choice mein woh poora hissa leta hai. Pooja ki kundli mein List B ki koi line nahi hai, isliye attraction darwaza kholta hai.
+## Yahi lists ek asli kundli mein
+**Pooja ki kundli, List A.** Jo lines present hain, woh yahan apne points ke saath hain.
+%reading chart=pooja list=love-match
+**Rohan ki kundli, List A.** Jo lines present hain, woh yahan apne points ke saath hain.
+%reading chart=rohan list=love-match
+**Rohan ki kundli, List B.** Jo lines present hain, woh yahan apne points ke saath hain.
+%reading chart=rohan list=introduced-match
+===
+## Love aur family ki remedies
+!rem love-elder | Family rishte ke against hai :: Kisi respected elder se kahein ki pehle aapke partner se milein, aur phir aapke parents se baat karein. ~w Guru us samajhdaar insaan ko dikhata hai jiski baat dono taraf sunte hain. ~d Is baat ko do months ka time dein. ~! Koi aapko band kare ya dhamki de, to 112 ya 181 par call karein. ^ Modern practice
+!rem love-katyayani | Prayer karne wali client husband chahti hai :: Goddess Katyayani ki prayer bolein, jo "Katyayani Mahamaye Mahayoginyadhishvari" se shuru hoti hai. ~w Bhagavata Purana mein Vraja ki ladkiyan yeh prayer usi partner ke liye karti hain jisse woh pyaar karti hain. ~d Yeh 40 din tak roz ek baar bolein. ~! Isse himmat milti hai, lekin yeh guarantee nahi hai. ^ Bhagavata Purana 10.22.4
+!rem love-argala | Prayer karne wala client wife chahta hai :: Argala Stotra padhein, jismein "Patnim manoramam dehi" line hai. ~w Yeh aise partner ke liye hai jiska mann apne mann se mile. ~d Yeh 40 din tak roz ek baar padhein. ~! Isse himmat milti hai, lekin yeh guarantee nahi hai. ^ Durga Saptashati, Argala Stotra
+====
 ## Practice
 %kundli s=230 chart=farah hl=5g,7b || **Farah** ka rising sign Taurus hai. House 5 Virgo hai aur house 7 Scorpio hai.
 
@@ -62,3 +114,18 @@ Rahu, house 9 aur house 12 iske normal signs hain. Rahu house 7 mein ya uske lor
 ?? House 5 ka lord Budh house 2 mein hai. Isse kya judta hai? :: House 2 family hai. Uski love story ko family ke saath khulkar baat chahiye.
 ?? Fair reading kya hai? :: Dono side present hain. Woh us insaan ko khud jaan sakti hai, aur family ki haan uske liye zaroori hogi.
 ?? Client poochhta hai, "Kya mere parents maan jayenge?" Aap kya answer denge? :: Kundli bade logon ke baare mein kya dikhati hai, woh batayein, aur shaant steps suggest karein. Kisi doosre insaan ke faisle ka promise na karein.
+====
+!together Support pressure se kam se kam double hai :: Teesri list mein iska matlab hai ki pyaar ke liye shaadi ka rasta achha hai. ^ Modern practice
+!together Pressure support se kam se kam double hai :: Teesri list mein iska matlab hai ki decision se pehle pyaar ko time, facts aur elders se baat chahiye. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain :: Teesri list mein iska matlab hai ki dono apni conditions jaldi bata dein. ^ Modern practice
+!together List A aur List B, dono high hain :: Insaan partner se khud milta hai, aur family match poora karti hai. ^ Modern practice
+!together List A high hai, aur house 9 ya house 2 par pressure hai :: Pyaar sachcha hai, aur elders ko time aur facts chahiye. ^ Modern practice
+!together Dono lists low hain :: Kundli koi ek rasta nahi dikhati. Friend, kaam ya family, koi bhi rasta khol sakta hai. ^ Modern practice
+!together Pyaar strong hai, aur teesri list negative hai :: Attraction hai, aur shaadi tak jaane ke liye honest baat chahiye. ^ Modern practice
+!mistake List A aur List B ko ek sum mein jodna :: Do alag sums rakhein, aur unhe compare karein.
+!mistake House 5 aur house 7 ke har link ko love marriage kehna :: Link feelings dikhata hai. Teesri list dikhati hai ki woh shaadi banega ya nahi.
+!mistake Family ya couple mein se kisi ek ki side lena :: Dono sides ko baat karne mein help karein. Consent sabse pehle hai.
+!point House 5 pyaar dikhata hai, house 7 shaadi, aur house 9 elders ka blessing.
+!point Bada sum rasta kholta hai, aur chhota sum help karta hai.
+!point Do adults ko ek doosre ko choose karne ka legal right hai.
+!point Darr ya zabardasti ho, to 112 aur 181 dein.

@@ -70,6 +70,49 @@ Yeh combinations itne common hain ki inka matlab har kisi ke liye do shaadiyan n
 !caution Yeh baat ki kisi aurat ki wajah se husband ki maut hoti hai, jhoothi hai aur bahut dukh deti hai. Client se kisi ne aisa kaha ho, to saaf kahein ki yeh sach nahi hai.
 
 ====
+## Condition se uske matlab tak
+%list new-marriage | Nayi shaadi ko support hai
+!if {L2=strong} :: Nayi family shuru ho sakti hai. ^ K.P. Reader 6 (K.S. Krishnamurti), house 2 =+3
+!if {L11=strong} :: Naye rishte ki wish poori ho sakti hai. ^ K.P. Reader 6 (K.S. Krishnamurti), house 2 =+3
+!if {Venus=strong} :: Dil naye rishte ke liye ready hai. ^ Phaladeepika 10.1 =+1
+!if {Venus=weak} :: Dil abhi ready nahi hai, isliye dheere chalein. ~~ {Jupiter>Venus} ^ Modern practice =-1
+!if {benefic@2 or benefic@11} :: Family aur friends is step ko support karte hain. ^ Phaladeepika 10.1 =+2
+!if {L2=weak} :: Nayi family ko set hone mein time chahiye. ~~ {benefic>L2} ^ K.P. Reader 6 (K.S. Krishnamurti), house 2 =-3
+!if {L11=weak} :: Friends aur relatives ka support dheere aata hai. ~~ {benefic>L11} ^ K.P. Reader 6 (K.S. Krishnamurti), house 2 =-3
+!if {L2@9,11 or L11@2,9} :: Achha luck aur elders nayi family ki help karte hain. ^ Modern practice =+3
+!if {L2+Venus or Venus>L2} :: Nayi family pyaar ke saath shuru hoti hai. ^ Modern practice =+2
+!if {L7=vargottama} :: Naya rishta andar se strong hai. ^ Prasna Marga 20.27 =+2
+!if {L7=weak} :: Rishte ko slow aur careful shuruaat chahiye. ~~ {Jupiter>L7} ^ Brihat Parashara Hora Shastra 18.2 =-3
+!if {L7@Gemini,Virgo,Sagittarius,Pisces} :: Life mein ek se zyada serious rishte ho sakte hain. ^ Modern practice =~1
+!if {L8@1,7} :: Ek purana verse ise doosri shaadi se jodta hai. ^ K.P. Reader 4 (K.S. Krishnamurti), two marriages =~1
+!if {benefic@7 & malefic@7} :: Break ke baad insaan phir se shaadi kar sakta hai. ^ Jataka Tattva S.21 =~2
+!if Upapada se doosra sign Gemini hai :: Doosra rishta possible hai. ^ Brihat Parashara Hora Shastra 30.10 =~1
+%list one-marriage | Ek hi lambi shaadi dikhti hai
+!if {L7+Venus} :: Insaan ki ek hi lambi shaadi hoti hai. ~~ {malefic>L7} ^ Bhavartha Ratnakara 6.1 =+3
+!if {Venus@7 & Saturn@7} :: Insaan ek hi partner ke saath rehta hai. ^ Bhavartha Ratnakara 6.10 =+3
+!if {L11@7} :: Insaan ek capable partner se shaadi karta hai. ^ Mansagari 3, lord of house 11 in house 7 =+2
+!if Budh house 7 mein, Guru ke Navamsha sign mein hai :: Insaan ek baar shaadi karta hai. ^ Jataka Tattva K.67 =+1
+%list new-time | Nayi shuruaat ka time
+!if {dasha=L2 or dasha=L11} :: Is period mein nayi shaadi ho sakti hai. ^ K.P. Reader 6 (K.S. Krishnamurti), house 2 =+3
+!if {dasha=L7} :: Rishta khud abhi active hai. ^ K.P. Reader 6 (K.S. Krishnamurti), house 2 =+3
+!if {dasha=L6 or dasha=L12} :: Purana matter abhi khatam nahi hua hai. ^ K.P. Reader 6 (K.S. Krishnamurti), house 7 =-2
+!if Guru house 2 ya 11 ke upar se guzarta hai ya unhe dekhta hai :: Family aur friends is step ko support karte hain. ^ Modern practice =+1
+%list new-combos | Special combinations
+!combo {L2=strong & L11=strong} :: Dono sabse important houses agree karte hain, isliye nayi shaadi ko clear support hai. ~~ {Venus=weak} ^ K.P. Reader 6 (K.S. Krishnamurti), house 2 =+5
+!combo {L2=weak & L11=weak & Venus=strong} :: Insaan pyaar chahta hai, aur family ki haan mein time lagta hai. ^ K.P. Reader 6 (K.S. Krishnamurti), house 2 =~4
+!combo Ek shaadi aur do shaadiyon ke signals saath mein hain :: Number announce na karein. Sirf abhi ke question par bolein. ^ Modern practice =~3
+## Is topic ko kaise weigh karein
+- Houses 2 aur 11 ka weight sabse zyada hai, kyunki woh nayi family aur wish dikhate hain.
+- Bahut si shaadiyon wale purane verses ke points kam hain. Woh alag customs wale zamaane ke hain.
+- Doosri shaadi ki baat tabhi karein jab pehli khatam ho chuki ho aur client poochhe.
+## Yahi lists ek asli kundli mein
+**Mona ki kundli.** Jo lines present hain, woh yahan apne points ke saath hain.
+%reading chart=mona list=new-marriage,new-time,new-combos
+===
+## Nayi shuruaat se pehle ki remedies
+!rem new-letter | Client ab bhi pehli shaadi ka bojh lekar chal raha hai :: Life ke us time ko ek letter likhein, aur use band envelope mein rakhein. ~w House 8 dikhata hai ki kya khatam hua, aur mann ko use rakhne ki jagah chahiye. ~d Chaar shaam 15 minute likhein. ~! Zyada bura lage, to ruk jaayein aur counsellor se baat karein. ^ Modern practice
+!rem new-child | Client ke saath bachcha rehta hai :: Week mein 20 minute dein, jismein bachcha naye insaan ke baare mein kuch bhi poochh sake. ~w House 5 bachche ko dikhata hai, aur uska trust dheere badhta hai. ~d Koi bhi faisla karne se pehle yeh teen months tak karein. ^ Modern practice
+====
 ## Practice
 %kundli s=225 chart=leela || **Leela** ki kundli use karein. Scorpio rising hai.
 
@@ -78,3 +121,18 @@ Yeh combinations itne common hain ki inka matlab har kisi ke liye do shaadiyan n
 ?? Budh house 11 ka lord hai aur wahin exalted hai. Nayi shuruaat ke baare mein yeh kya kehta hai? :: Wish ko friends aur baat cheet ke through achha support hai.
 ?? Weak point kya hai? :: House 2 ka lord Guru house 6 mein hai. Nayi family duty, behes ya legal papers ke saath shuru ho sakti hai, isliye inhe pehle settle karna chahiye.
 ?? Ek khush married aadmi ki kundli mein Shukra Gemini mein hai. Woh poochhta hai ki kya uski do shaadiyan hongi. Aap kya kahenge? :: Aisa bilkul na kahein. Lagbhag ek third logon ka Shukra dual sign mein hota hai, aur isse kuch prove nahi hota.
+====
+!together Support pressure se kam se kam double hai :: Nayi shuruaat ko support hai. Judi hui period dekhein. ^ Modern practice
+!together Pressure support se kam se kam double hai :: Nayi shuruaat ko time chahiye. Client ko pehle apni roz ki life phir se banane dein. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain :: Nayi shuruaat possible hai, aur ek part par dhyan chahiye. Use batayein, jaise family approval. ^ Modern practice
+!together House 2 strong hai, aur house 11 weak hai :: Nayi family possible hai, aur client ko pehle apni wish clear karni hogi. ^ Modern practice
+!together House 11 strong hai, aur house 2 weak hai :: Wish strong hai, aur family ko accept karne mein time chahiye. ^ Modern practice
+!together Houses 2 aur 11 agree karte hain, aur house 9 bhi :: Do methods same answer dete hain. Ise zyada confidence ke saath kahein. ^ Modern practice
+!together Support clear hai, aur chalti period ka link nahi hai :: Nayi shuruaat baad mein possible hai. Is time ko heal hone aur papers settle karne mein use karein. ^ Modern practice
+!mistake Shaadiyon ka number announce karna :: Sirf us question ki baat karein jo client aaj pooch raha hai.
+!mistake Pehli shaadi ke chalte doosri shaadi ki baat karna :: Uski jagah harmony ya separation padhein.
+!mistake Widowed insaan ko blame karna :: Saaf kahein ki yeh baat jhooth aur cruel hai.
+!point Is book mein doosri shaadi houses 2 aur 11 se padhi jaati hai.
+!point Kai shaadiyon waale purane verses ka aaj kam weight hai.
+!point Naya time unhi steps se judge karein: promise, dasha aur transit.
+!point Nayi shuruaat chahiye ya nahi, yeh client decide karta hai.

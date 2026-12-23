@@ -73,6 +73,78 @@ Client 21 December 2026 ko 2:30 PM par Delhi mein poochhta hai: "Ek rishta aaya 
 !tip Jab client baar baar wahi question poochhe, to asli zaroorat aksar tasalli ki hoti hai. Poochhein ki pichhli baar se kya badla hai. Kuch nahi badla, to nayi kundli na banayein.
 
 ====
+## Condition se uske matlab tak
+%list from-the-moon | Chandra se reading
+!if {benefic@Moon7} :: Shaadi ko feelings mein achha support hai. ~~ {malefic@Moon7} ^ Brihat Jataka 23.1 =+2
+!if {malefic@Moon7} :: Dil kareebi rishte mein pressure expect karta hai. ~~ {benefic@Moon7} ^ Brihat Jataka 23.1 =-2
+!if {Venus@Moon7} :: Pyaar important hai, aur partner pleasant hai. ^ Phaladeepika 10.1 =+2
+!if {Jupiter@Moon7} :: Partner se emotional security milti hai. ^ Phaladeepika 10.1 =+2
+!if {Mars@Moon7} :: Kareebi rishton mein feelings garam ho jaati hain. ~~ {Jupiter>Mars} ^ Modern practice =-2
+!if {Saturn@Moon7} :: Shaadi late ya serious hai. ~~ {Jupiter>Saturn} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 26 =-2
+!if Chandra se house 7 ka lord exalted ya apne sign mein hai :: Partner strong support hai. ^ Phaladeepika 10.1 =+3
+!if Chandra se house 7 ka lord debilitated ya combust hai :: Insaan care expect karta hai, aur woh dheere milti hai. ^ Phaladeepika 10.4 =-3
+%list question-yes | Question chart: haan ke signals
+!if Houses 1 aur 7 ke lords exact nazar ki taraf badh rahe hain :: Dono sides saath aati hain. ^ Prashna Tantra 2.67 =+3
+!if House 7 ka lord house 1 ke lord ya Chandra ki taraf badh raha hai :: Doosri side pehla step leti hai. ^ Prashna Tantra 2.62 =+3
+!if House 1 ka lord ya Chandra house 7 mein hai :: Koshish insaan ko khud karni hogi. ^ Prashna Tantra 2.63 =+3
+!if Houses 1 aur 7 ke lords signs exchange karte hain :: Proposal ko strong support hai. ^ Happiness in Married Life (D.P. Saxena), page 75 =+4
+!if Taurus, Cancer ya Libra rising hai, aur benefic wahan hai ya use dekhta hai :: Answer haan ki taraf hai. ^ Kalaprakasika 13 =+2
+!if Chandra house 3, 5, 6, 7 ya 11 mein hai, aur Guru use dekhta hai :: Proposal aage badhta hai. ^ Shatpanchasika 7.2 =+2
+!if Ek fast planet dono lords ko dekhta hai, lekin lords ek doosre ko nahi dekhte :: Koi teesra insaan match banata hai. ^ Prashna Tantra 4.58 =+2
+%list question-no | Question chart: delay ya nahi ke signals
+!if Houses 1 aur 7 ke lords ka koi link nahi hai :: Dono sides is time nahi miltin. ^ Modern practice =-2
+!if House 7 ka lord combust hai ya malefic ke saath hai :: Doosri side ko koi problem hai. ~~ benefic use dekhta hai ^ Prashna Tantra 2.65 =-3
+!if House 3 ka lord malefic hai jo dono lords ko disturb karta hai :: Bhai, behen ya koi message rukawat banata hai. ^ Prashna Tantra 2.65 =-1
+!if House 4 ka lord malefic hai jo dono lords ko disturb karta hai :: Parent ya ghar ka koi matter rukawat banata hai. ^ Prashna Tantra 2.65 =-1
+!if Chandra malefic ke saath house 1, 4, 5, 8 ya 9 mein hai :: Raste mein rukawatein hain. ~~ Guru Chandra ko dekhta hai ^ Happiness in Married Life (D.P. Saxena), page 74 =-2
+!if House 7 ka lord retrograde hai :: Doosri side faisla badalti hai ya baad mein wapas aati hai. ^ Modern practice =~2
+%list question-combos | Special combinations
+!combo Question chart haan bolta hai, aur birth kundli ka promise clear hai :: Bolein ki proposal ko achha support hai. ^ Modern practice =+5
+!combo Question chart nahi bolta hai, lekin birth kundli achhi hai :: Yeh ek proposal weak hai, aur shaadi khud khatre mein nahi hai. ^ Modern practice =~4
+!combo Houses 1 aur 7 ke lords ek sign mein hain, aur woh enemies hain :: Jhagdon ke baad shaanti aati hai. ^ Prashna Tantra 2.69 =~3
+!combo Shani house 1 ya 7 ka lord hai aur house 1, 4, 7 ya 10 mein hai :: Jis side ka lord Shani hai, baatcheet mein us side ka haath upar hai. ^ Prashna Tantra 2.68 =~3
+## Is topic ko kaise weigh karein
+- Birth kundli poori life ke liye answer deti hai. Question chart ek matter aur kuch mahino ke liye answer deta hai.
+- Question chart mein houses 1 aur 7 ke lords pehle aate hain, Chandra doosre number par, aur baaki houses aakhir mein.
+- Ek question ek hi baar poochhein. Same question ke doosre chart ka koi weight nahi hai.
+## Yahi lists ek asli kundli mein
+**Rohan ki kundli.** Jo lines present hain, woh yahan apne points ke saath hain.
+%reading chart=rohan list=from-the-moon
+===
+## Birth time na ho, tab ki remedy
+!rem time-record | Birth time nahi hai ya us par doubt hai :: Hospital, municipal office aur sabse bade relative se time poochhein, aur likhein ki kisne kya kaha. ~w Achhe time se achhi kundli banti hai. ~d Ek month tak koshish karein, aur phir Chandra se kaam karein. ^ Modern practice
+@client rakesh | Rakesh, 36, Nashik ke teacher | Maa kehti hain ki main dopahar 12 baje ke aas paas paida hua tha. Kya aap phir bhi meri shaadi padh sakte hain?
+%step ask
+Rakesh ka birth paper kho gaya hai. Unki maa ko dopahar ki prayer ki ghanti yaad hai. Time 11:45 AM ya 12:15 PM ho sakta hai. Woh poochhte hain ki kya reading possible hai, shaadi mein delay kyun hai, aur unhe kab active hona chahiye.
+%step make
+%make chart=rakesh
+!caution Rising degree Sagittarius ke andar sirf aadhi degree par hai. Kuch minute pehle Scorpio rising tha. Isliye is kundli ke houses safe nahi hain, aur aapko yeh turant batana chahiye.
+%step read
+Woh cheez use karein jo dono kundliyon mein same hai. Aadhe ghante mein planets apna sign nahi badalte. Chandra Aquarius mein hi rehta hai.
+| Kahan dekhein | Kya dikhta hai | Kya matlab hai |
+| Chandra se house 7 | Yeh Leo hai. Khud Chandra aur Mangal ise dekhte hain. | Unhe proud aur warm partner chahiye, aur woh jaldi react karte hain. |
+| Uska lord Surya | Yeh Virgo mein hai, jo Chandra se aathva sign hai. | Shaadi unki life mein ek badlaav ke baad aati hai. |
+| Shukra | Yeh Virgo mein debilitated aur combust hai, exalted Budh ke saath. | Woh feelings chhupate hain, aur achhi baat cheet unhe kholti hai. |
+| Shani | Yeh Sagittarius mein hai aur Gemini aur Virgo ko dekhta hai. | Delay dono kundliyon mein dikhta hai. |
+| Rising Scorpio ya Sagittarius | House 7 ka lord Shukra ya Budh hai. Dono Virgo mein hain. | Dono kundliyan kaam, padhai aur kaam ke friends dikhati hain. |
+%step dasha
+%dashas chart=rakesh
+Aadhe ghante mein Chandra lagbhag chauthai degree chalta hai. Dasha ki dates lagbhag chaar months badalti hain. Isliye season ki baat karein, week ki nahi. Dono kundliyon mein Guru ki antardasha 2028 ke beech tak hai.
+%step gochar
+%gochar chart=rakesh
+Yahan sirf Chandra wala column padhein. Guru unke Chandra se house 7 mein 25 January 2027 tak hai, aur phir 26 June se 26 November 2027 tak.
+%step weigh
+%reading chart=rakesh list=venus-state,venus-company
+In lines ko house ki zaroorat nahi hai, isliye yeh dono kundliyon mein sahi hain. Ab woh jodein jo dono kundliyon mein hai: delay, sharmeela dil, kaam ka rasta aur 2027 mein helpful Guru.
+%step answer
+!ask High | Kya aap phir bhi meri shaadi padh sakte hain? :: Haan, lekin kam details ke saath. Main aapke Chandra se padhunga, jo sure hai. Main koi ek din nahi bataunga, aur Navamsha use nahi karunga.
+!ask Medium | Shaadi mein delay kyun hai? :: Shani is matter ko slow karta hai, aur aap apni feelings der se dikhate hain. Kundli mein koi cheez mana nahi karti.
+!ask Medium | Mujhe kab active hona chahiye? :: 2027 ke doosre hisse mein, June ke end se November ke end tak, aapke Chandra se achha support hai.
+%step remedy
+%pick time-record :: Achhe time se achhi kundli banegi, isliye yeh pehle aata hai. || venus-praise :: Dono possible kundliyon mein Shukra weak hai, isliye yeh habit dena safe hai.
+%step close
+!example "Rakesh, aapki aadhi kundli sure hai, aur woh hissa friendly hai. Is month hospital aur municipal office mein poochhiye. Tab tak ek colleague ko bataiye ki aap kisi se milna chahte hain."
+====
 ## Practice
 %kundli s=235 lagna=3 t=2:Ketu;3:Mars,Jupiter;5:Venus;6:Mercury;7:Sun;8:Rahu;10:Moon,Saturn hl=1g,7b || Yeh question 18 December 2026 ko 5:30 PM par Delhi mein poochha gaya: "Kya hamari engagement jaldi hogi?" Gemini rising hai.
 
@@ -82,3 +154,18 @@ Client 21 December 2026 ko 2:30 PM par Delhi mein poochhta hai: "Ek rishta aaya 
 ?? House 1 ka lord kahan hai, aur kya batata hai? :: Budh house 6 mein hai. Client tension mein ya thaka hua hai, ya pehle koi behes sulajhani hai.
 ?? Aapka answer kya hai? :: Doosri side ka mann achha hai, lekin "jaldi" ko support nahi hai. Pehle chal rahi behes sulajhayein aur kuch months dein.
 ?? Client ko sirf birth date pata hai. Kya aap keh sakte hain ki love marriage hogi? :: Nahi. Iske liye rising sign wale houses chahiye.
+====
+!together Support pressure se kam se kam double hai :: Question ko, ya Chandra se ki gayi reading ko, support hai. Medium confidence ke saath batayein. ^ Modern practice
+!together Pressure support se kam se kam double hai :: Is proposal ko abhi kam support hai. Yeh shaadi ke against kuch nahi kehta. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain :: Matter abhi decide nahi hua. Batayein ki pehle kya clear hona chahiye. ^ Modern practice
+!together Chandra se house 7 achha hai, aur Shukra weak hai :: Ghar ki life ko support hai, aur pyaar jaan boojh kar dikhana hoga. ^ Modern practice
+!together Question chart mein haan aur nahi, dono ke signals hain :: Baat cheet chalti rehti hai, aur pehle ek condition settle karni hogi. ^ Modern practice
+!together Houses 1 aur 7 ke lords jude hain, aur Chandra weak hai :: Dono sides match chahti hain, aur client ka mind shaant nahi hai. ^ Modern practice
+!together Chandra se reading aur question chart agree karte hain :: Aap question ka answer medium confidence ke saath de sakte hain. ^ Modern practice
+!mistake Birth time guess karna :: Batayein ki time nahi hai, aur Chandra ya question chart use karein.
+!mistake Same question ke liye naya chart banana :: Poochhein ki kya badla hai. Kuch nahi badla, to ruk jaayein.
+!mistake Question chart se poori life padhna :: Yeh kuch months ke liye ek hi matter ka answer deta hai.
+!point Birth time ke bina houses, Navamsha ke houses aur special points nahi milte.
+!point Check karein ki us din Chandra ne sign badla tha ya nahi.
+!point Question chart mein pehle houses 1 aur 7 ke lords padhein.
+!point Client ko batayein ki confidence kam hai.

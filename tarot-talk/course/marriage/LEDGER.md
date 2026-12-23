@@ -1,6 +1,16 @@
 # Ledger of the marriage course
 Every fact that was changed or added after the first edition, and why. "Modern practice" means that no old verse was found for it, and the page says so.
 
+## Third edition, 23 December 2026
+| Chapter | Change | Support |
+|---|---|---|
+| 2 to 27, 29 | 800 conditions with exact meanings, special combinations and points; each topic ends with a rule for weighing | The source stands at the end of every line; "Modern practice" where no book was found |
+| 4 | The five steps of weighing | Brihat Jataka 8.23 for one planet with two results; the points are modern practice |
+| 13 | Love and introduction are two lists that are added separately, because one sum hid Rohan's introduction | Checked against the readings of the chapter |
+| 30, 31 | Points for the four practice charts; tables of the heaviest conditions | From the lists |
+| Practice book | Set 8 (meanings) and Set 9 (find and weigh); the later sets moved by two | From the lists |
+| Quick notes | Pages 17 to 40 | From the lists |
+
 ## Second edition, 23 December 2026
 | Chapter | Change | Support |
 |---|---|---|
@@ -29,3 +39,16 @@ Every fact that was changed or added after the first edition, and why. "Modern p
 
 ## Mistakes corrected before the first edition
 - "Mangal dosh" and "Mangal dosha" were both used. The one spelling is "Mangal dosha".
+
+## Fourth edition
+- Added combined results, common mistakes and points to remember to every chapter from 1 to 29. The quick notes now print every topic in full.
+- Corrected which lord of house 7 is meant in six Navamsha lines of Chapters 4 and 12. The old code tested only the lord of house 7 of the Navamsha, while Chapter 4 counts either lord. The points of chart 1 in Chapter 30 changed because of this.
+
+## Fifth edition
+- Added 67 numbered remedies. Foods of the planets: Garuda Purana, Chapter 101, and Yajnavalkya Smriti 1.295 to 1.308. Prayer to Katyayani: Bhagavata Purana 10.22.4. Helping a marriage: Brihat Parashara Hora Shastra 83.31. Habits are modern practice, and most prayers are common tradition.
+- The food that the old books name for Rahu is not vegetarian. The course gives khichdi instead and says so.
+- Added 16 complete consultations. All clients are made up.
+- Removed the habit list of Chapter 29 and the loose practices of the guide, because every remedy now has a number.
+- Left out: gemstones, costly rituals, long fasts, charms, and any remedy against a person.
+- Corrected before the edition: the confidence for "Can our love become marriage?" (Naina) is medium, because support and pressure are nearly equal.
+- Corrected after the first print of this edition: the dates on which Saturn and Jupiter change sign. The course counted some of them one day late, and now they are the same as the kit's transits (Indian time). The birth time of practice chart 3 moved to 1:10 AM, because its rising degree was at the very end of a sign.

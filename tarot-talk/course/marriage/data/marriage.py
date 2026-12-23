@@ -11,7 +11,7 @@ P=json.load(open(H+"/people.json"));SC=json.load(open(H+"/score.json"))
 LORD="Mars Venus Mercury Moon Sun Mercury Venus Mars Jupiter Saturn Saturn Jupiter".split()
 def d9deg(l):return (l*9)%30
 swe.set_sid_mode(swe.SIDM_LAHIRI)
-def pos(d,pl):return swe.calc_ut(swe.julday(d.year,d.month,d.day,6.5),pl,swe.FLG_SWIEPH|swe.FLG_SIDEREAL)[0][0]
+def pos(d,pl):return swe.calc_ut(swe.julday(d.year,d.month,d.day,18.49),pl,swe.FLG_SWIEPH|swe.FLG_SIDEREAL)[0][0]
 D0,D1=date(2026,12,22),date(2032,12,31)
 def runs(pl):
     out=[];d=D0;s=int(pos(d,pl)//30);st=d
@@ -19,7 +19,12 @@ def runs(pl):
         d+=timedelta(1);n=int(pos(d,pl)//30)
         if n!=s:out.append([s,str(st),str(d)]);s,st=n,d
     out.append([s,str(st),str(D1)]);return out
-GO={"Jupiter":runs(swe.JUPITER),"Saturn":runs(swe.SATURN),"Rahu":runs(swe.TRUE_NODE if False else swe.MEAN_NODE)}
+GO={"Jupiter":runs(swe.JUPITER),"Saturn":runs(swe.SATURN),"Rahu":runs(swe.MEAN_NODE)}
+# the pratyantar dashas (third level) from the day of the book to the middle of 2028
+TODAY="2026-12-22"
+def levels(c,moon,utc):
+    from chart import vimshottari as V
+    return dict(pd=[[M["lord"],a["lord"],p["lord"],p["start"],p["end"]] for M in V(moon,utc,levels=3)["mahadashas"] for a in M["sub"] for p in a["sub"] if p["end"]>TODAY and p["start"]<"2028-07-01"])
 out={}
 for k,t in P.items():
     if k[0]=="_":continue
@@ -86,6 +91,7 @@ for k,t in P.items():
         return (z+9)%12 if z in(st,(st+6)%12) else z
     simple["a7s"]=image(s7);simple["al"]=image(L);simple["vpts"]=av["bav"]["Venus"]
     simple["lon"]={n:round(x,4) for n,x in lon.items()}|{"rising":round(c["lagna"]["longitude"],4)}
+    simple["dasha"]=levels(c,lon["Moon"],datetime(y,m,d,h,mi)-timedelta(hours=5.5))
     out[k]=simple|dict(lagna=L,s7=s7,l7=l7,l7house=(so[l7]-L)%12+1,l7sign=so[l7],l7nav=nav[l7],navL=nl,nav={n:[x,(x-nl)%12+1,round(d9deg(lon[n]),1)] for n,x in nav.items()},
       nav7=(nl+6)%12,nav7lord=LORD[(nl+6)%12],vargottama=[n for n in lon if so[n]==nav[n]],ul=ul,ulhouse=(ul-L)%12+1,ullord=LORD[ul],l12=l12,l12sign=so[l12],a7=SIGNS.index(u["arudha_padas"]["A7"]["sign"]),
       dk=u["chara_karakas"][6]["planet"],dkdeg=[[x["planet"],round(lon[x["planet"]]%30,6)] for x in u["chara_karakas"]],
