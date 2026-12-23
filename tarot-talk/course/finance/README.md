@@ -3,7 +3,7 @@ Independent course for students who finished the basic course. Theme "finance", 
 
 | Folder | Book | Pages |
 | --- | --- | --- |
-| `en/`, `hi/` | Main course, English and Hinglish | 446, 475 |
+| `en/`, `hi/` | Main course, English and Hinglish | 446, 474 |
 | `en-quick/`, `hi-quick/` | Quick notes | 136, 144 |
 | `en-practice/`, `hi-practice/` | Practice sheet book: 136 sheets in 15 sets, three tests, full answers, 7 blank forms | 279, 282 |
 
