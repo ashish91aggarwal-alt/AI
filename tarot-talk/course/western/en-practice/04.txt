@@ -1,0 +1,22 @@
+@ch 4 | Rulers and weights | You find the leading planets and add points.
+%sheets
+%sheet medium | 20 | 20 | Rulers of the houses: Gauri
+%drill rulers chart=gauri
+%sheet medium | 20 | 20 | Rulers of the houses: Naveen
+%drill rulers chart=naveen
+%sheet easy | 20 | 20 | What the ruler shows
+%drill table ch=20 n=10 seed=61
+%sheet medium | 20 | 20 | What the ruler shows, second round
+%drill table ch=20 n=10 seed=62
+%sheet medium | 14, 20 | 15 | Is the ruler strong?
+%drill condmean list=ruler-condition,strength-combinations n=9 seed=63
+%sheet hard | 21 | 30 | Five weights: Yash
+%drill weights chart=yash
+%sheet hard | 21 | 30 | Five weights: Tara
+%drill weights chart=tara
+%sheet hard | 21 | 30 | Five weights: Harish
+%drill weights chart=harish
+%sheet easy | 21 | 10 | Add the points
+%drill points n=10 seed=64
+%sheet medium | 21 | 10 | Add the points, second round
+%drill points n=12 seed=65

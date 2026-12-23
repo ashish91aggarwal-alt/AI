@@ -1,0 +1,100 @@
+@ch 32 | The solar return | A chart for the moment when the Sun comes back to its birth place describes one year.
+@can find the date and place of a solar return; read its Ascendant and houses; compare it with the birth chart
+
+>> You know the yearly chart from Indian astrology by the name Varshaphal. The Western solar return is similar, and it is read in a simpler way.
+
+## What it is
+Every year the Sun returns to the exact degree of birth. This happens near the birthday, sometimes a day before or after. The chart of this moment describes the year until the next return.
+
+%steps Take the birth Sun :: Rohan's Sun is at 14° 43′ Sagittarius. || Find the moment :: The Sun reaches this place on 7 December 2027 at 7:33 AM Indian time. || Take the place :: This book uses the birth place. Some astrologers use the place where the person is at that moment. || Draw the chart :: An app does this under the name "solar return".
+
+%data sr_rohan
+
+!rule Vivian Robson, A Student's Text-Book of Astrology, Solar Revolution :: The chart is judged partly by itself and mainly in relation to the birth chart. Planets of the return that stand on the places of birth planets or make an aspect to them are important.
+
+===
+## The Ascendant of the year
+| If the return Ascendant falls in this birth house | The year is about |
+| House 1 | The year is about the person and a new beginning. |
+| House 2 | The year is about money and values. |
+| House 3 | The year is about study, contacts and siblings. |
+| House 4 | The year is about home and family. |
+| House 5 | The year is about love, children and creative work. |
+| House 6 | The year is about work and habits. |
+| House 7 | The year is about partnership. |
+| House 8 | The year is about change and shared money. |
+| House 9 | The year is about travel, study and belief. |
+| House 10 | The year is about career. |
+| House 11 | The year is about friends and plans. |
+| House 12 | The year is about rest and an ending. |
+
+## The Sun in the houses of the return
+| If the return Sun is in | The person shines and works in |
+| House 1 | The person takes the lead in their own life. |
+| House 2 | The person puts effort into income. |
+| House 3 | The person learns, writes and travels nearby. |
+| House 4 | The person is needed at home. |
+| House 5 | The person creates, loves and plays. |
+| House 6 | The person works hard and orders the day. |
+| House 7 | The person decides something in partnership. |
+| House 8 | The person deals with trust and shared money. |
+| House 9 | The person widens the horizon. |
+| House 10 | The person becomes visible at work. |
+| House 11 | The person plans with friends. |
+| House 12 | The person rests, helps or prepares in quiet. |
+
+^ Modern practice, built from the house meanings of Chapter 5
+
+===
+## Planets on the angles of the return
+| If this planet stands on an angle of the return | The year brings |
+| Sun | The year brings visibility. |
+| Moon | The year brings change at home or in feelings. |
+| Mercury | The year brings study, papers or travel. |
+| Venus | The year brings love, friendship or beauty. |
+| Mars | The year brings action, and patience is needed. |
+| Jupiter | The year brings growth and help. |
+| Saturn | The year brings duty and firm results. |
+| Uranus | The year brings change. |
+| Neptune | The year brings dreams, and facts need a check. |
+| Pluto | The year brings a deep change. |
+
+^ Modern practice
+
+## How to weigh the return
+%list return-chart
+!if The return Ascendant is in the same sign as the birth Ascendant :: The year is personal and important. ^ Modern practice =+3
+!if A return planet stands within 2° of a birth planet :: This birth planet is active all year. ^ Vivian Robson, A Student's Text-Book of Astrology, Solar Revolution =+3
+!if The ruler of the return Ascendant is in an angular house :: The person can steer the year. ^ Vivian Robson, A Student's Text-Book of Astrology, Solar Revolution =+2
+!if The ruler of the return Ascendant is in house 6 or 12 :: The year is spent in work or in rest. ^ Vivian Robson, A Student's Text-Book of Astrology, Solar Revolution =-2
+!if Venus or Jupiter stands on an angle of the return :: Help and joy are near. ^ Vivian Robson, A Student's Text-Book of Astrology, Solar Revolution =+3
+!if Saturn stands on an angle of the return :: The year asks for patience and gives a firm result. ^ Vivian Robson, A Student's Text-Book of Astrology, Solar Revolution =-3
+!combo Three or more return planets stand in one house :: The subject of this house leads the year. ^ Modern practice =+4
+!combo The return and a slow transit point to the same birth house :: The subject is almost sure to need attention. ^ Vivian Robson, A Student's Text-Book of Astrology, Solar Revolution =+5
+!combo The return Moon stands on the birth Sun, or the return Sun stands with the return Moon :: The year begins a new chapter. ^ Modern practice =+4
+
+===
+## Read Rohan's year from December 2027
+%wgrid 2 chart=rohan s=310 :: **The birth chart.** || chart=rohan ret=1 s=310 :: **The return of 7 December 2027.**
+
+%steps The Ascendant of the return :: It is at 25° Sagittarius. In the birth chart this degree lies in house 6, so the year is about work and habits. || Its ruler :: Jupiter rules it and stands in house 9 of the return, in Virgo. Study, teaching or travel serves the work. || The Sun :: It is in house 12 of the return. The person prepares in quiet. || Planets in house 1 :: Venus and Mars are in Capricorn in house 1 of the return. Charm and drive are present. || Join with the transits :: Saturn opposes the birth Moon in February 2028, so private life needs time.
+
+!example You say, "From your birthday in December 2027 the year is about your daily work and your skill. Much of it happens without applause. Learn something that helps the work, and plan time for home in February 2028."
+
+!caution The return cannot stand alone. If it speaks of a subject that the birth chart, the progressions and the transits do not mention, leave it out.
+
+!together The ruler of the return Ascendant is in an angular house (+2), and Saturn stands on an angle of the return (−3) :: **Both are true, with +2 and −3.** The person can steer the year, and patience is the price of a firm result. ^ Modern practice
+!together The return and a slow transit point to the same birth house (+5), and three or more return planets stand in one house (+4) :: **The support is +9.** Two signs point to one subject, so this subject leads the year. ^ Modern practice
+!together The ruler of the return Ascendant is in house 6 or 12 (−2), and Venus or Jupiter stands on an angle of the return (+3) :: **Both are true, with +3 and −2.** The year is quiet or busy with work, and help is near. ^ Modern practice
+
+!mistake You read the return without the birth chart. :: Place the return Ascendant in the birth houses first.
+!mistake You use the calendar birthday and not the exact moment. :: Let the app find the moment when the Sun returns.
+!mistake You promise that everything happens in the return year. :: Use only subjects that the other tools also show.
+
+!point The return works from one birthday to the following one.
+!point The house of the return Sun shows where the person shines.
+!point The birth chart always stands above the return.
+
+?? The Sun of a person is at 10° Leo. On which day is the solar return? :: It is on or near the birthday, at the moment when the Sun reaches 10° Leo with the same minutes and seconds.
+?? The return Ascendant falls in birth house 7. What is the year about? :: It is about partnership.
+?? Which chart is more important, the return or the birth chart? :: The birth chart is more important. The return is judged mainly in relation to it.

@@ -1,0 +1,40 @@
+@level 6 | Tests, answers and forms | You test yourself, and you find all answers and blank forms here. | take three timed tests; find the exact step of a mistake; copy a blank form for a new client
+@ch 12 | Three timed tests | You work without the course book and with a clock.
+Take the first test after Set 4, the second after Set 7 and the third after Set 11.
+
+%sheets
+%sheet medium | 1 to 14 | 35 | Test 1: chart and planets
+%marks Date || Points out of 30
+### A. Ten points
+%drill tozod n=5 seed=131
+### B. Ten points
+%drill wdignity n=10 seed=132
+### C. Ten points
+%drill table ch=6,7,10,12 n=10 seed=133
+%sheet hard | 15 to 28 | 45 | Test 2: aspects and weighing
+%marks Date || Points out of 30
+### A. Eight points
+%drill aspect n=8 seed=134
+### B. Seven points
+%drill condmean list=asp-sun,asp-moon,asp-venus,asp-mars n=7 seed=135
+### C. Five points
+%drill points n=5 seed=136
+### D. Ten points
+The question is, **"Is my chart good for a career?"**
+%drill wweigh chart=jatin set=work
+%sheet hard | 29 to 37 | 45 | Test 3: time and two people
+%marks Date || Points out of 30
+### A. Six points
+%drill progday n=6 seed=137
+### B. Seven points
+%drill transitasp chart=esha n=7 seed=138
+### C. Seven points
+%drill condmean list=pair-ease,pair-pressure,transit-planets n=7 seed=139
+### D. Ten points
+%drill returnyear chart=harish
+
+## Your result
+| Points in one test | What it says |
+| 26 to 30 | You can go on. |
+| 18 to 25 | Repeat the part with the most mistakes. |
+| Below 18 | Read the chapters again, and take the test after one week. |

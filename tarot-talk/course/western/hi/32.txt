@@ -1,0 +1,100 @@
+@ch 32 | Solar return | Jis pal Surya apni birth wali jagah par lautta hai, us pal ka chart ek saal ke baare mein batata hai.
+@can solar return ki date aur place nikal payenge; uska Ascendant aur houses padh payenge; use birth chart se compare kar payenge
+
+>> Indian astrology ka yearly chart aap Varshaphal ke naam se jaante hain. Western solar return usi jaisa hai, aur use zyada simple tareeke se padha jaata hai.
+
+## Yeh kya hai
+Har saal Surya birth ki exact degree par lautta hai. Yeh birthday ke paas hota hai, kabhi ek din pehle ya baad. Is pal ka chart agle return tak ke saal ke baare mein batata hai.
+
+%steps Birth Surya lijiye :: Rohan ka Surya 14° 43′ Sagittarius par hai. || Woh pal dhundhiye :: Surya is jagah par 7 December 2027 ko Indian time 7:33 AM par pahunchta hai. || Place lijiye :: Yahan birth place use hoti hai. Kuch astrologers woh jagah lete hain jahan insaan us pal hota hai. || Chart banaiye :: App yeh "solar return" ke naam se karti hai.
+
+%data sr_rohan
+
+!rule Vivian Robson, A Student's Text-Book of Astrology, Solar Revolution :: Is chart ko thoda apne aap aur zyada birth chart ke saath judge kiya jaata hai. Return ke jo planets birth planets ki jagah par hon ya unse aspect banayein, woh important hain.
+
+===
+## Saal ka Ascendant
+| Agar return Ascendant is birth house mein aaye | Saal kis baare mein hai |
+| House 1 | Yeh saal khud ke aur nayi shuruaat ke baare mein hai. |
+| House 2 | Yeh saal paise aur values ke baare mein hai. |
+| House 3 | Yeh saal padhai, contacts aur bhai behen ke baare mein hai. |
+| House 4 | Yeh saal ghar aur family ke baare mein hai. |
+| House 5 | Yeh saal love, bachchon aur creative kaam ke baare mein hai. |
+| House 6 | Yeh saal kaam aur habits ke baare mein hai. |
+| House 7 | Yeh saal partnership ke baare mein hai. |
+| House 8 | Yeh saal badlaav aur shared paise ke baare mein hai. |
+| House 9 | Yeh saal travel, padhai aur belief ke baare mein hai. |
+| House 10 | Yeh saal career ke baare mein hai. |
+| House 11 | Yeh saal friends aur plans ke baare mein hai. |
+| House 12 | Yeh saal rest aur ending ke baare mein hai. |
+
+## Return ke houses mein Surya
+| Agar return Surya yahan ho | Insaan kahan chamakta aur kaam karta hai |
+| House 1 | Insaan apni zindagi mein lead leta hai. |
+| House 2 | Insaan income par mehnat karta hai. |
+| House 3 | Insaan seekhta hai, likhta hai aur paas mein travel karta hai. |
+| House 4 | Ghar mein insaan ki zaroorat hai. |
+| House 5 | Insaan create karta hai, love karta hai aur khelta hai. |
+| House 6 | Insaan bahut mehnat karta hai aur din ko order deta hai. |
+| House 7 | Insaan partnership mein kuch decide karta hai. |
+| House 8 | Insaan trust aur shared paise ko sambhalta hai. |
+| House 9 | Insaan apni duniya badi karta hai. |
+| House 10 | Insaan kaam par sabko dikhta hai. |
+| House 11 | Insaan friends ke saath plan karta hai. |
+| House 12 | Insaan rest karta hai, help karta hai ya shaanti mein taiyari karta hai. |
+
+^ Modern practice, Chapter 5 ke house ke matlab se bana hai
+
+===
+## Return ke angles par planets
+| Agar yeh planet return ke angle par ho | Saal kya laata hai |
+| Surya | Saal insaan ko sabke saamne laata hai. |
+| Chandra | Saal ghar ya feelings mein badlaav laata hai. |
+| Budh | Saal padhai, papers ya travel laata hai. |
+| Shukra | Saal love, friendship ya beauty laata hai. |
+| Mangal | Saal action laata hai, aur patience chahiye. |
+| Guru | Saal growth aur help laata hai. |
+| Shani | Saal duty aur pakke results laata hai. |
+| Uranus | Saal badlaav laata hai. |
+| Neptune | Saal sapne laata hai, aur facts ko check chahiye. |
+| Pluto | Saal gehra badlaav laata hai. |
+
+^ Modern practice
+
+## Return ka weight kaise nikalein
+%list return-chart
+!if Return Ascendant usi sign mein hai jisme birth Ascendant hai :: Saal personal aur important hai. ^ Modern practice =+3
+!if Return ka planet birth planet se 2° ke andar hai :: Yeh birth planet poore saal active hai. ^ Vivian Robson, A Student's Text-Book of Astrology, Solar Revolution =+3
+!if Return Ascendant ka lord angular house mein hai :: Insaan saal ko khud chala sakta hai. ^ Vivian Robson, A Student's Text-Book of Astrology, Solar Revolution =+2
+!if Return Ascendant ka lord house 6 ya 12 mein hai :: Saal kaam mein ya rest mein guzarta hai. ^ Vivian Robson, A Student's Text-Book of Astrology, Solar Revolution =-2
+!if Shukra ya Guru return ke angle par hai :: Help aur khushi paas hain. ^ Vivian Robson, A Student's Text-Book of Astrology, Solar Revolution =+3
+!if Shani return ke angle par hai :: Saal patience maangta hai aur pakka result deta hai. ^ Vivian Robson, A Student's Text-Book of Astrology, Solar Revolution =-3
+!combo Return ke teen ya zyada planets ek house mein hain :: Is house ka subject saal ko lead karta hai. ^ Modern practice =+4
+!combo Return aur slow transit ek hi birth house ki taraf ishara karte hain :: Is subject ko lagbhag zaroor dhyan chahiye. ^ Vivian Robson, A Student's Text-Book of Astrology, Solar Revolution =+5
+!combo Return Chandra birth Surya par hai, ya return Surya return Chandra ke saath hai :: Saal ek naya chapter shuru karta hai. ^ Modern practice =+4
+
+===
+## December 2027 se Rohan ka saal padhiye
+%wgrid 2 chart=rohan s=310 :: **Birth chart.** || chart=rohan ret=1 s=310 :: **7 December 2027 ka return.**
+
+%steps Return ka Ascendant :: Woh 25° Sagittarius par hai. Birth chart mein yeh degree house 6 mein hai, isliye saal kaam aur habits ke baare mein hai. || Uska lord :: Uska lord Guru hai, aur woh return ke house 9 mein Virgo mein hai. Padhai, teaching ya travel kaam ki help karta hai. || Surya :: Woh return ke house 12 mein hai. Insaan shaanti mein taiyari karta hai. || House 1 mein planets :: Shukra aur Mangal return ke house 1 mein Capricorn mein hain. Charm aur drive maujood hain. || Transits se jodiye :: Shani February 2028 mein birth Chandra ke saamne aata hai, isliye private life ko time chahiye.
+
+!example Aap kahenge, "December 2027 mein aapke birthday se saal aapke roz ke kaam aur skill ke baare mein hai. Iska bahut hissa bina taarif ke hota hai. Aisa kuch seekhiye jo kaam mein help kare, aur February 2028 mein ghar ke liye time plan kijiye."
+
+!caution Return akela khada nahi ho sakta. Agar woh aise subject ki baat kare jo birth chart, progressions aur transits mein nahi hai, to use chhod dijiye.
+
+!together Return Ascendant ka lord angular house mein hai (+2), aur Shani return ke angle par hai (−3) :: **Dono sach hain, +2 aur −3 ke saath.** Insaan saal ko khud chala sakta hai, aur pakke result ke liye patience chahiye. ^ Modern practice
+!together Return aur slow transit ek hi birth house ki taraf ishara karte hain (+5), aur return ke teen ya zyada planets ek house mein hain (+4) :: **Support +9 hai.** Do indications ek hi subject dikhati hain, isliye yeh subject saal ko lead karta hai. ^ Modern practice
+!together Return Ascendant ka lord house 6 ya 12 mein hai (−2), aur Shukra ya Guru return ke angle par hai (+3) :: **Dono sach hain, +3 aur −2 ke saath.** Saal shaant hai ya kaam se bhara hai, aur help paas hai. ^ Modern practice
+
+!mistake Aap birth chart ke bina return padhte hain. :: Pehle return Ascendant ko birth houses mein rakhiye.
+!mistake Aap exact pal ki jagah calendar wala birthday use karte hain. :: App se woh pal nikaliye jab Surya lautta hai.
+!mistake Aap promise karte hain ki sab kuch return ke saal mein hoga. :: Sirf woh subjects use kijiye jo doosre tools bhi dikhate hain.
+
+!point Return ek birthday se uske baad wale birthday tak kaam karta hai.
+!point Return Surya ka house dikhata hai ki insaan kahan chamakta hai.
+!point Birth chart hamesha return se upar hai.
+
+?? Insaan ka Surya 10° Leo par hai. Solar return kis din hota hai? :: Woh birthday par ya uske paas hota hai, us pal jab Surya same minutes aur seconds ke saath 10° Leo par pahunchta hai.
+?? Return Ascendant birth house 7 mein aata hai. Saal kis baare mein hai? :: Woh partnership ke baare mein hai.
+?? Kaun sa chart zyada important hai, return ya birth chart? :: Birth chart zyada important hai. Return ko zyada usi ke saath judge kiya jaata hai.

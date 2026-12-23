@@ -1,0 +1,25 @@
+@level 1 | Chart and planets | You practise the round chart until it feels easy. | change a place between the zodiacs; find the house of any degree; say what a planet means in a sign and a house
+@ch 1 | The round chart | You practise the zodiac, the cusps and the wheel.
+%sheets
+%sheet easy | 1, 2 | 15 | Two zodiacs
+%drill tozod n=10 seed=11
+%sheet medium | 1, 2 | 15 | Two zodiacs, second round
+%drill tozod n=12 seed=12
+%sheet easy | 3 | 15 | Read a wheel: Aarti
+%drill wheelread chart=aarti
+%sheet easy | 3 | 15 | Read a wheel: Zoya
+%drill wheelread chart=zoya
+%sheet medium | 3 | 15 | Which house holds this degree?
+%drill houseplace chart=bhavesh n=10 seed=13
+%sheet medium | 3 | 15 | Which house, second round
+%drill houseplace chart=umesh n=10 seed=14
+%sheet medium | 3, 15 | 25 | Draw the planets: Charu
+%drill drawin chart=charu
+%sheet medium | 3, 15 | 25 | Draw the planets: Suresh
+%drill drawin chart=suresh
+%sheet easy | 4 | 12 | Elements and modes: Pooja
+%drill elements chart=pooja
+%sheet easy | 4 | 12 | Elements and modes: Vani
+%drill elements chart=vani
+%sheet easy | 3, 4, 5 | 20 | Houses and borders
+%drill condmean list=house-borders n=5 seed=2
