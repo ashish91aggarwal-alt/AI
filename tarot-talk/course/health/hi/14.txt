@@ -38,6 +38,39 @@ Dono alag cheez naapte hain. Score card dekhta hai ki planet kitna free aur comf
 ^ Yeh table dono methods ko jodne ka practical tarika hai.
 Harish ke Mangal aur Budh teesri row mein hain. Dono mein force hai. Isliye "haath se kaam kijiye, likhiye, chaliye, cheezein repair kijiye" unke liye "din bhar aaraam kijiye" se behtar hai.
 !tip Health card ke votes ke liye score card hi rakhiye, kyunki use haath se nikaal sakte hain. Shadbala tab use kijiye jab planet border par ho, ya client ke liye sabse achhi habit chunni ho.
+## Shadbala mein yeh dikhe to
+
+%list shadbala-result
+!if Result ko zaroorat se divide karne par 0.80 se kam aata hai :: Is planet ke kaam ko lagataar help chahiye. ^ Modern practice =-1
+!if Result ko zaroorat se divide karne par 0.80 se 0.99 aata hai :: Yeh kaam karta hai, par jaldi thakta hai. ^ Modern practice =-1
+!if Result ko zaroorat se divide karne par 1.00 se 1.29 aata hai :: Yeh apna kaam karta hai. ^ Phaladeepika 4.22 se 4.23 =+1
+!if Result ko zaroorat se divide karne par 1.30 ya zyada aata hai :: Iske paas extra force hai, aur us force ko direction chahiye. ^ Modern practice =+1
+
+%list shadbala-short
+!if Surya ki strength kam hai :: Subah ki energy aur warmth kam hai. ~~ Guru us planet ko dekhta hai ^ Phaladeepika 14.2 =-1
+!if Chandra ki strength kam hai :: Neend aur hunger badalte rehte hain. ~~ Guru us planet ko dekhta hai ^ Phaladeepika 14.3 =-1
+!if Mangal ki strength kam hai :: Muscle power aur himmat kam hoti hai. ~~ Guru us planet ko dekhta hai ^ Phaladeepika 14.4 =-1
+!if Budh ki strength kam hai :: Awaaz, skin aur nerves thakte hain. ~~ Guru us planet ko dekhta hai ^ Phaladeepika 14.5 =-1
+!if Guru ki strength kam hai :: Digestion aur ummeed slow ho jaate hain. ^ Phaladeepika 14.6 =-1
+!if Shukra ki strength kam hai :: Freshness aur life ka maza kam hota hai. ~~ Guru us planet ko dekhta hai ^ Phaladeepika 14.7 =-1
+!if Shani ki strength kam hai :: Patience aur joints weak hote hain. ~~ Guru us planet ko dekhta hai ^ Phaladeepika 14.8 =-1
+
+%list shadbala-parts
+!if Strength ka sabse kam hissa jagah ka hai :: Planet aise sign mein hai jo use suit nahi karta. Aas paas ka mahaul badaliye. ^ Uttara Kalamrita 2.3 se 2.21 =-1
+!if Strength ka sabse kam hissa direction ka hai :: Planet galat time ya galat jagah kaam karta hai. Habit ka time badaliye. ^ Uttara Kalamrita 2.3 se 2.21 =-1
+!if Strength ka sabse kam hissa time ka hai :: Planet ko birth ke time se support nahi milta. Fixed time help karta hai. ^ Uttara Kalamrita 2.3 se 2.21 =-1
+!if Strength ka sabse kam hissa chaal ka hai :: Planet slow hai. Ise zyada din dijiye. ^ Uttara Kalamrita 2.3 se 2.21 =-1
+!if Strength ka sabse kam hissa aspect ka hai :: Harsh planets ise dekhte hain. Logon ka pressure kam kijiye. ^ Uttara Kalamrita 2.3 se 2.21 =-1
+### Strength ke special combinations
+
+%list shadbala-combinations
+!combo House 1 ke lord ki strength houses 6 aur 8 ke lords se zyada hai :: Aam taur par body aage rehti hai, aur takleef peeche. ^ Phaladeepika 4.22 se 4.23 =+4
+!combo House 6 ka lord chart ka sabse strong planet hai :: Kaam aur takleef sabse achhi energy le jaate hain. Service aur discipline iska achha use hain. ^ Modern practice =~3
+!combo Surya, Chandra aur house 1 ka lord, teenon 1.00 se upar hain :: Health ke teenon pillars strong hain. ^ Phaladeepika 4.22 se 4.23 =+5
+!combo In 3 mein se 2 planets 1.00 se neeche hain :: Kaam se pehle rest plan karna hoga. ^ Phaladeepika 4.22 se 4.23 =-4
+!combo Sabse strong planet gentle hai :: Body ko soft routine pasand hai. ^ Modern practice =~2
+!combo Sabse strong planet harsh hai :: Body ko clear mehnat aur discipline pasand hai. ^ Modern practice =~2
+**Ise weigh kaise karein.** Shadbala points ko sirf 1 se badalta hai. Result 1.30 ya zyada ho to yeh Weak ko Middle, ya Middle ko Strong bana sakta hai. Result 0.80 se kam ho to yeh Strong ko Middle bana sakta hai. Yeh kabhi do steps nahi badalta.
 ## Practice
 %data shad_geeta
 ?? Geeta ka kaun sa planet sabse achhi position mein hai? :: Shukra, 1.62 ke saath.

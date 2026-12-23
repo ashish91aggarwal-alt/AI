@@ -63,6 +63,44 @@ Yeh chhoti table purani books ki bhasha samajhne ke liye hai. Client ke liye isk
 | Shukra | Khatta |
 | Shani | Dry, kasaila |
 ^ Brihat Parashara Hora Shastra 3.34
+## Yeh Lagna ho to body ka jhukaav yeh hota hai
+Purani books mein har Lagna ke liye body ka nature diya gaya hai. Ise house 1 ke lord ke saath milakar padhiye.
+
+%list rising-body
+!if {rising=Aries} :: Body garam aur tez hai, aur kam khati hai. Cuts, neel, skin aur weak knees ka dhyan rakhiye. ^ Phaladeepika 9.1 =~1
+!if {rising=Taurus} :: Body steady aur strong hai, aur phlegm zyada hai. Gale aur zyada aaraam ka dhyan rakhiye. ^ Phaladeepika 9.2 =~1
+!if {rising=Gemini} :: Body active hai, aur jaldi badalti hai. Saans, nerves aur irregular neend ka dhyan rakhiye. ^ Phaladeepika 9.3 =~1
+!if {rising=Cancer} :: Body soft hai, aur andar garmi hai. Digestion aur emotion mein khane ka dhyan rakhiye. ^ Phaladeepika 9.4 =~1
+!if {rising=Leo} :: Body garam, strong aur himmat wali hai. Garmi, daanton aur chhoote hue rest ka dhyan rakhiye. ^ Phaladeepika 9.5 =~1
+!if {rising=Virgo} :: Body halki aur sensitive hai. Bowels aur chhoti baaton ki chinta ka dhyan rakhiye. ^ Phaladeepika 9.6 =~1
+!if {rising=Libra} :: Body lambi ya patli hai, aur phlegm zyada hai. Lower back aur meals ke beech lambe gap ka dhyan rakhiye. ^ Phaladeepika 9.7 =~1
+!if {rising=Scorpio} :: Body athletic hai, aur garmi zyada hai. Garmi, private health aur shuru ki bimariyon ka dhyan rakhiye. ^ Phaladeepika 9.8 =~1
+!if {rising=Sagittarius} :: Body badi aur strong hai. Daanton, aankhon, thighs aur weight ka dhyan rakhiye. ^ Phaladeepika 9.9 =~1
+!if {rising=Capricorn} :: Body lambi ya patli hai, aur wind aur phlegm zyada hain. Legs, knees, sardi aur dryness ka dhyan rakhiye. ^ Phaladeepika 9.10 =~1
+!if {rising=Aquarius} :: Body steady hai, aur wind zyada hai. Legs, blood flow aur travel ki thakan ka dhyan rakhiye. ^ Phaladeepika 9.11 =~1
+!if {rising=Pisces} :: Body achhi bani hai, garmi zyada hai, aur use paani pasand hai. Skin, feet aur zyada drinks ka dhyan rakhiye. ^ Phaladeepika 9.12 =~1
+## Yeh dikhe to constitution is taraf jhukta hai
+
+%list constitution
+!if Lagna aur Chandra dono fire signs mein hain :: Body Pitta ki taraf jhukti hai. ^ Modern practice =~2
+!if Lagna aur Chandra earth ya air signs mein hain, aur Shani ya Budh sabse strong hai :: Body Vata ki taraf jhukti hai. ^ Modern practice =~2
+!if Lagna aur Chandra water signs mein hain, aur Chandra, Shukra ya Guru sabse strong hai :: Body Kapha ki taraf jhukti hai. ^ Modern practice =~2
+!if {Saturn@1 or Saturn>L1} Shani house 1 mein hai ya uske lord ko dekhta hai :: Vata badhta hai, aur dryness aur stiffness mehsoos hoti hai. ~~ {Venus>1} ^ Brihat Jataka 2.8 se 2.11 =~2
+!if {Mars@1 or Sun@1} Mangal ya Surya house 1 mein hai :: Pitta badhta hai, aur garmi aur gussa mehsoos hota hai. ~~ {Moon>1} ^ Brihat Jataka 2.8 se 2.11 =~2
+!if {Jupiter@1 or Jupiter>1} Guru house 1 mein hai ya use dekhta hai :: Body achhi bani hai, aur Kapha badhta hai. ^ Jataka Tattva, section C, verse 25 =+2
+!if {Moon@1} :: Vata aur Kapha badhte hain, aur body mood ke saath badalti hai. ^ Brihat Jataka 2.8 se 2.11 =~2
+!if {L1+Sun or L1+Mars or L1+Saturn} House 1 ka lord kisi dry planet ke saath hai: Surya, Mangal ya Shani :: Body patli hai. ^ Jataka Tattva, section C, verses 13 to 26 =~2
+!if {rising=Cancer,Scorpio,Pisces & benefic@1 or rising=Cancer,Scorpio,Pisces & benefic>1} Lagna water sign ka hai, aur gentle planets usmein hain ya use dekhte hain :: Body strong aur bhari hui hai. ^ Jataka Tattva, section C, verses 13 to 26 =+3
+!if House 1 ke lord ka host house 6, 8 ya 12 mein hai :: Achha khane par bhi body patli rehti hai. ^ Jataka Tattva, section C, verses 13 to 26 =-2
+### Special combinations
+
+%list constitution-combinations
+!combo {Jupiter@1 & Saturn@7} :: Wind badhta hai, stiffness hoti hai, aur dard jagah badalta hai. ^ Brihat Jataka 23.13 =-4
+!combo {Mars@12 & Saturn@12} :: Wind badhta hai, aur neend tootti hai. ~~ {Jupiter>12} ^ Jyotish mein Rog Nidan, page 28 =-4
+!combo {L1+Saturn & L1+Saturn} House 1 ka lord aur Shani saath baithe hain :: Dryness, stiff joints aur gas aasani se ho jaate hain. ~~ {Jupiter>L1} ^ Jyotish mein Rog Nidan, page 64 =-3
+!combo {Moon+Saturn & Moon@Aries} :: Body patli hai aur jaldi thakti hai. ~~ {Jupiter>Moon} ^ Jataka Tattva, section C, verse 13 =-3
+!combo {Sun+Moon & Sun@Leo,Cancer} :: Body patli hai, aur weakness zyada time rehti hai. ~~ {Jupiter>Moon} ^ Brihat Jataka 23.8 =-3
+**Ise weigh kaise karein.** Client se pooche gaye paanch questions is chapter ki saari lines se bhaari hain. Chart mein sabse strong planet pehle aata hai, D9 Lagna ka lord doosre number par, phir house 1 ke planets, aur Lagna sabse baad mein. Client ke answers aur chart alag hon to answers ko follow kijiye.
 ?? Mangal aur Surya ka common humour kaun sa hai? :: Pitta, yaani garmi wala humour.
 ?? D9 ka Lagna Sagittarius hai, sabse strong planet Guru hai aur house 1 mein Chandra hai. Kya likhenge? :: Guru se Kapha do baar aaya, kyunki woh D9 ka lord bhi hai aur sabse strong planet bhi. Chandra se Vata aur Kapha. Kapha teen baar aur Vata ek baar aaya, isliye pehla andaza Kapha hai.
 ?? Chart se Pitta aaya aur client ke answer se Vata. Kise maanenge? :: Answer ko, kyunki body aapke saamne hai.

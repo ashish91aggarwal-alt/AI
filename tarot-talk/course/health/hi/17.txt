@@ -63,6 +63,57 @@ Isliye din regular hon to Harish achhe se recover karte hain, par achanak ki zya
 ## Zoom chart kya badal sakta hai
 %vs Yeh kar sakta hai :: Baat dobara dikhe to note ko pakka karna.; Baat dobara na dikhe to note ko halka karna.; Pehla question chunne mein help karna. || Yeh nahi kar sakta :: Aisi nayi problem banana jo birth chart mein nahi hai.; Andaze wale birth time par kaam karna.; Illness ka naam ya date batana.
 !caution D30 ka Lagna kuch hi degree mein badal jata hai. Birth time 20 minute galat ho to chart alag ho sakta hai. Client ko time pakka na pata ho to sirf planets use kijiye aur houses chhod dijiye.
+## House 1 ka lord D9 mein yahan ho to
+
+%list lord-1-in-d9
+!if {D9:L1=exalted} :: Andar ki strength zyada hai. Vote haan hai. ^ Modern practice =+3
+!if {D9:L1=own} :: Body apne aap balance mein wapas aati hai. Vote haan hai. ^ Modern practice =+3
+!if D9 mein house 1 ka lord friend ke sign mein hai :: Support logon se aata hai. Vote haan hai. ^ Modern practice =+2
+!if D9 mein house 1 ka lord neutral sign mein hai :: Strength habits par tiki hai. Vote nahi hai. ^ Modern practice =~1
+!if D9 mein house 1 ka lord enemy ke sign mein hai :: Aas paas ka mahaul body ko thakata hai. Vote nahi hai. ^ Modern practice =-2
+!if {D9:L1=debilitated} :: Andar ki strength kam hai. Vote nahi hai. ^ Modern practice =-3
+!if {L1=vargottama} :: Body ko bahut strong support hai. Vote haan hai, bas debilitated sign mein nahi. ^ Brihat Parashara Hora Shastra 36.38 =+4
+
+%list d9-pointers
+!if Planet birth chart mein debilitated hai, par D9 mein exalted hai :: Shuru mein weak hota hai, aur time ke saath strong ho jata hai. ^ Modern practice =+3
+!if Planet birth chart mein exalted hai, par D9 mein debilitated hai :: Bahar se strong dikhta hai, par andar se thakta hai. ^ Modern practice =-3
+!if {D9:L1@1,5,9} :: Body ko shaant support hai. ^ Modern practice =+3
+!if {D9:L1@6,8,12} :: Support ko regular care chahiye. ^ Modern practice =-3
+!if Guru D9 ke house 1 ko dekhta hai :: Achhi advice body ko protect karti hai. ^ Modern practice =+1
+## Planet D3 ya D30 mein yahan aaye to
+
+%list d3-d30
+!if Mangal birth chart aur D3, dono mein same house mein hai :: Energy aur chot wala iska note aur bhaari ho jata hai. ^ Modern practice =~2
+!if House 1 ka lord D3 mein angle mein hai :: Physical energy achhi hai. ^ Modern practice =+1
+!if House 1 ka lord D3 ke house 6, 8 ya 12 mein hai :: Energy bachani hogi. ^ Modern practice =-1
+!if D30 mein koi planet Mangal ke hisse mein aata hai :: Strain garmi, gusse ya chot ka hai. ^ Brihat Jataka 21.8 se 21.10 =-1
+!if D30 mein koi planet Shani ke hisse mein aata hai :: Strain thakan, dryness ya akelepan ka hai. ^ Brihat Jataka 21.8 se 21.10 =-1
+!if D30 mein koi planet Guru ke hisse mein aata hai :: Strain chhota hai, kyunki samajh use protect karti hai. ^ Brihat Jataka 21.8 se 21.10 =~1
+!if D30 mein koi planet Budh ke hisse mein aata hai :: Strain nerves, bolne ya skin ka hai. ^ Brihat Jataka 21.8 se 21.10 =-1
+!if D30 mein koi planet Shukra ke hisse mein aata hai :: Strain comfort, sugar ya mazon ka hai. ^ Brihat Jataka 21.8 se 21.10 =-1
+!if D30 mein Shani apne hisse mein hai :: Health ko strict routine chahiye. ^ Hora Ratnam 2.708 se 2.712 =-1
+!if D30 mein Guru ya Shukra apne hisse mein hai :: Health aur glow achhe hain. ^ Hora Ratnam 2.708 se 2.712 =+1
+## Planet D27 mein yahan aaye to
+
+%list d27
+!if D27 mein house 1 ka lord apne, exalted ya friend ke sign mein hai :: Mehnat ke baad insaan jaldi fresh ho jata hai. ^ Brihat Parashara Hora Shastra 7.1 se 7.8 =+1
+!if D27 mein house 1 ka lord enemy ke ya debilitated sign mein hai :: Mehnat ke baad insaan ko lamba rest chahiye. ^ Brihat Parashara Hora Shastra 7.1 se 7.8 =-1
+!if D27 mein Mangal strong hai :: Exercise se muscles jaldi badhti hain. ^ Brihat Parashara Hora Shastra 7.1 se 7.8 =+1
+!if D27 mein Mangal debilitated hai :: Achanak mehnat se slow aur regular exercise behtar hai. ^ Brihat Parashara Hora Shastra 7.1 se 7.8 =-1
+!if D27 mein Chandra strong hai :: Neend body ko achhe se repair karti hai. ^ Brihat Parashara Hora Shastra 7.1 se 7.8 =+1
+!if D27 mein Chandra debilitated hai :: Neend ko shor aur chinta se bachana hoga. ^ Brihat Parashara Hora Shastra 7.1 se 7.8 =-1
+!if D27 mein Surya strong hai :: Insaan light, order aur purpose se recover karta hai. ^ Brihat Parashara Hora Shastra 7.1 se 7.8 =+1
+### Zoom charts ke special combinations
+
+%list zoom-combinations
+!combo Ek hi planet birth chart mein Weak hai, aur D9, D3 aur D27 mein bhi kharab sign mein hai :: Yahi woh planet hai jise roz ki habit chahiye. ^ Modern practice =-4
+!combo Birth chart weak hai, par D9 aur D27 strong hain :: Slow shuruaat achhi recovery ban jati hai. ^ Modern practice =+3
+!combo Birth chart strong hai, par D9 aur D27 weak hain :: Insaan strong dikhta hai, par bahut kam rest karta hai. ^ Modern practice =~3
+!combo Chandra aur Shani birth chart mein bhi saath hain aur D30 mein bhi :: Udaasi wala question sabse pehle aata hai. ~~ Guru Chandra ko dekhta hai ^ Brihat Jataka 21.8 se 21.10 =-4
+**Zoom charts ko weigh kaise karein.** Birth chart sabse bhaari hai, aur D9 doosre number par hai. D3, D30 aur D27 ka 1 1 point hai. Birth time andaaze se ho to D30 aur D27 chhod dijiye.
+### Arjun ka D9 chart, points ke saath
+%reading chart=arjun list=lord-1-in-d9,d9-pointers
+Doosra vote haan hai.
 ?? Planet Taurus mein 21 degree par hai. D30 mein kahan jayega? :: Taurus even sign hai. 20 se 25 mein Shani aur Capricorn aata hai.
 ?? Planet Gemini mein 7 degree par hai. D30 mein kahan jayega? :: Gemini odd sign hai. 5 se 10 mein Shani aur Aquarius aata hai.
 ?? Planet Scorpio mein 24 degree par hai. D3 mein kahan jayega? :: 20 se 30 degree wala 9th sign mein jata hai. Scorpio se nau ginne par Cancer aata hai.

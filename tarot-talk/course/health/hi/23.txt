@@ -27,6 +27,51 @@ Ab helper dhoondhiye. Mangal house 5 mein friend ke sign mein Strong hai. Mangal
 | Peeli aankhein ya skin | "Aaj hi doctor ko dikhaiye." |
 | Back pain ke saath legs ke beech sunn hona, ya urine par control na rehna | "Abhi hospital jaaiye." |
 !caution Diabetes wale insaan ko vrat rakhne ko kabhi mat kahiye, aur kisi khane ko treatment mat boliye. Insulin ya tablets lene wale ka blood sugar lambe gap mein khatarnak tarah se gir sakta hai.
+## Yeh dikhe to digestion dekhiye
+
+%list digestion
+!if {Sun@6 & !Sun=weak or Mars@6 & !Mars=weak} House 6 mein Surya ya Mangal hai, aur Weak nahi hai :: Digestion strong hai. ^ Saravali 30.7 =+2
+!if {Mars@5} :: Hunger strong hai, aur garmi bhi hai. ^ Chamatkar Chintamani 3.5 =~2
+!if {Jupiter@3,6 & Jupiter=weak} :: Digestion slow hai. ^ Saravali 30.52 =-3
+!if {Moon@6} :: Pet sensitive hai. ~~ {benefic>6} ^ Brihat Jataka 20.4 =-2
+!if {Mercury@11 & Mercury=weak} :: Digestive fire kam hai. ~~ {benefic>11} ^ Hora Ratnam 7 =-3
+!if {Rahu@5} :: Ajeeb khane se pet disturb hota hai. ~~ {benefic>5} ^ Chamatkar Chintamani 8.5 =-2
+!if {Ketu@5,11} :: Galat meals ke baad gas aur dard hota hai. ^ Chamatkar Chintamani 9.11 =-2
+!if {Saturn@5} :: Stress mein pet dard karta hai. ~~ {benefic>5} ^ Chamatkar Chintamani 7.5 =-2
+!if {Mercury@5 & Mercury+malefic} :: Bowels ko care chahiye. ^ Jyotish mein Rog Nidan, page 76 =-3
+!if {malefic@4 & malefic@6} :: Upper belly tight lagti hai. ~~ {Jupiter>5} ^ Jyotish mein Rog Nidan, page 76 =-3
+!if {Saturn>1 & L1+L6} :: Acidity aur slow bowels ko care chahiye. ~~ {Jupiter>1} ^ Jyotish mein Rog Nidan, page 76 =-4
+!if {Mars@1 & L6=weak} :: Khana time par digest nahi hota. ~~ {benefic>1} ^ Jataka Parijata 6.90 =-4
+!if {L1@8 & L1+malefic} :: Hunger kam lagti hai. ~~ {Jupiter>L1} ^ Jataka Tattva, section R, verse 65 =-4
+!if {L6@3} :: Bowels jaldbaazi par react karte hain. ~~ {benefic>3} ^ Jataka Tattva, section H, verse 60 =-3
+!if {Saturn@5 & Moon@5} :: Chinta se digestion slow hota hai. ^ Jyotish mein Rog Nidan, page 76 =-4
+!if {Jupiter=weak & Jupiter+malefic} :: Liver area ke normal tests chahiye. ^ Jyotish mein Rog Nidan, page 76 =-3
+## Yeh dikhe to lower back aur water system dekhiye
+
+%list lower-back
+!if {Venus@7 & Venus=weak} :: Back mein dard hota hai. ~~ {benefic>7} ^ Chamatkar Chintamani 6.7 =-3
+!if {Mars@7 & Mars+malefic} :: Urine mein jalan ya dard hota hai. ^ Jataka Tattva, section R, verse 75 =-3
+!if {Mars@8 & Mars=weak} :: Water system ko care chahiye. ~~ {benefic>8} ^ Bhrigu Sutras 3.66 to 3.71 =-3
+!if {Ketu@7} :: Water system ko care chahiye. ~~ {benefic>7} ^ Jyotish mein Rog Nidan, page 69 =-2
+!if {Saturn@5 & Sun@5 & Venus@5} :: Kidney area ke normal tests chahiye. ^ Jataka Tattva, section H, verse 106 =-4
+!if {Mars@10 & Mars+Saturn or Mars@10 & Saturn>Mars} Mangal house 10 mein hai, aur Shani se juda hai :: Kidney area ke normal tests chahiye. ^ Jataka Tattva, section H, verse 107 =-3
+!if {Sun@1 & Mars@6} :: Kidney area ke normal tests chahiye. ^ Jataka Tattva, section H, verse 108 =-4
+!if {Sun=debilitated & Sun@1,7 or Mars=debilitated & Mars@1,7 or Saturn=debilitated & Saturn@1,7} House 1 ya 7 mein debilitated harsh planet hai :: Kaafi paani pijiye, aur urine mat rokiye. ^ Jyotish mein Rog Nidan, page 83 =-2
+!if {Rahu@6} :: Kamar mein dard hota hai. ~~ {benefic>6} ^ Hora Ratnam 3.102 =-2
+!if House 7 mein ya uske dono taraf kai harsh planets hain :: Urine ko jaldi care chahiye. ~~ Koi gentle planet house 7 ko dekhta hai ^ Sarvartha Chintamani 6.112 =-3
+!if {Moon+Saturn & Moon@Virgo} :: Back aur legs mein dard hota hai. ^ Jyotish mein Rog Nidan, page 84 =-3
+### Is part ke special combinations
+
+%list belly-combinations
+!combo {Mars@5 & Mars+L6 or Mars@5 & Mars+L8} Mangal house 6 ya 8 ke lord ke saath house 5 mein hai :: Meals ke baad garmi ke baare mein poochiye. ~~ {Jupiter>5} ^ Phaladeepika 14.10 =-4
+!combo House 5, uske lord aur Guru, in sab par pressure hai :: Meals ke time, weight aur last blood sugar test ke baare mein poochiye. ~~ Guru house 5 ko dekhta hai ^ Modern practice =-5
+!combo House 6, uske lord aur Budh, in sab par pressure hai :: Bowels aur chinta ke baare mein poochiye. ~~ Guru house 6 ko dekhta hai ^ Modern practice =-5
+!combo House 7, uske lord aur Shukra, in sab par pressure hai :: Paani, urine aur baithne ke baare mein poochiye. ~~ Guru house 7 ko dekhta hai ^ Modern practice =-5
+!combo In combinations mein se ek present hai, aur strong Guru angle mein hai :: Achhi advice jaldi help karti hai, isliye ek clear habit dijiye. ^ Brihat Parashara Hora Shastra 10.2 =+4
+**Ise weigh kaise karein.** Digestion life ka sabse common area hai, isliye bahut charts mein yahan teen pointers ho jaate hain. Tabhi poochiye jab iske points saare areas mein sabse zyada hon. Digestion aur mann barabar hon to mann se shuru kijiye, kyunki pet aksar uske peeche chalta hai.
+### Nisha ka digestion, points ke saath
+%reading chart=nisha list=digestion,lower-back,belly-combinations
+Aap poochte hain, "Kya chinta mein aapka pet react karta hai?" Phir aap dinner ka fixed time dete hain.
 ## Practice
 %kundli s=280 chart=kavita hl=5g,6r,7b || **Kavita** ke house 5 mein Rahu hai aur house 6 mein Surya. House 6 ka lord Shukra house 8 mein Strong badhte Chandra ke saath hai.
 ?? Safai se pehle digestion ki taraf kaun se planets ishara karte hain? :: House 5 mein Rahu, house 6 mein Surya, aur house 6 ka Weak lord Shukra. Yeh teen hain.

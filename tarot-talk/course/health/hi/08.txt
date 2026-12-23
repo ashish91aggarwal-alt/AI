@@ -33,6 +33,42 @@ Dono ka lord angle mein hai. Fark strength ka hai. Harish ko habits se energy ba
 House 1 ka lord jis sign mein hai, us sign ke lord ko dekhiye. Woh uska host hai. Host house 6, 8 ya 12 mein ho to body ka base patla hota hai, chahe pehla lord theek lage.
 !rule Sarvartha Chintamani 2.75 :: House 1 ka lord jis sign mein ho, us sign ka lord house 6, 8 ya 12 mein ho to body patli aur weak hoti hai. ~~ House 1 ka lord Strong ho, ya koi benefic house 1 ko dekhe.
 Harish ka Shani Aries mein hai. Aries ka lord Mangal house 8 mein hai. Isliye yeh rule un par lagta hai. Geeta ka Shani Libra mein hai. Libra ka lord Shukra house 5 mein hai, isliye rule nahi lagta.
+## House 1 ka lord is condition mein ho to
+
+%list lord-1
+!if {L1@1} :: Health achhi hai, aur strength jaldi wapas aati hai. ^ Brihat Parashara Hora Shastra 24.1 =+3
+!if House 1 ka lord D9 mein apne sign mein hai, ya koi gentle planet uske saath hai ya use dekhta hai :: Body ko achha lagta hai. ^ Brihat Parashara Hora Shastra 12.1 se 12.4 =+3
+!if {L1=exalted} :: Insaan confidence se chalta hai, aur uske paas extra energy hai. ^ Brihat Parashara Hora Shastra 12.1 se 12.4 =+3
+!if {L1=debilitated} :: Insaan ko energy bachani hai aur rest plan karna hai. ~x Debilitation cancel ho gaya hai ^ Brihat Parashara Hora Shastra 12.1 =-3
+!if {L1=combust} :: Insaan ko apni thakan time par pata nahi chalti. ~~ {L1=own or L1=exalted} ^ Brihat Parashara Hora Shastra 12.1 =-3
+!if {L1=retrograde} :: Purani habits aur purani takleef wapas aati hain, isliye likhe hue notes help karte hain. ^ Modern practice =~1
+!if {L1=enemy} :: Kaam ya rehne ki jagah body ko suit nahi karti. ^ Brihat Parashara Hora Shastra 12.1 =-2
+!if {L1+L6} :: Chhoti takleef baar baar aati hai. House 6 ya house 1 mein insaan healthy bhi reh sakta hai, isliye strength check kijiye. ~~ {L1=strong} ^ Jyotish mein Rog Nidan, page 76 =-3
+!if {L1+L8} :: Recovery mein time lagta hai, isliye check-ups regular hone chahiye. ~~ {Jupiter>L1} ^ Modern practice =-3
+!if {L1+L12} :: Health neend aur rest par tiki hai. ~~ {Venus>L1} ^ Modern practice =-3
+!if {L1+Saturn} :: Joints, gas aur dryness ko roz care chahiye. ~~ {Jupiter>L1} ~x {Saturn=own or Saturn=exalted} ^ Jyotish mein Rog Nidan, page 64 =-3
+!if {L1+Rahu} :: Health achanak badalti hai, isliye doctor ke paas jaane mein der mat kijiye. ~~ {Jupiter>L1} ^ Jyotish mein Rog Nidan, page 68 =-3
+!if {L1+Ketu} :: Chhote signs ignore ho jaate hain, phir takleef achanak dikhti hai. ~~ {Jupiter>L1} ^ Jyotish mein Rog Nidan, page 72 =-3
+!if {L1+Jupiter} :: Body protected hai aur achhi tarah theek hoti hai. ~~ {Jupiter=combust} ^ Bhavartha Ratnakara 5.4 =+3
+!if {L1@Aries,Gemini,Virgo,Scorpio & Mercury>L1} :: Face, skin aur munh ko care chahiye. ~~ {Jupiter>L1} ^ Jataka Tattva, section C, verses 13 to 17 =-3
+!if Uske dono taraf gentle planets hain :: Help time par milti hai. ^ Phaladeepika 6.11 =+2
+!if Uske dono taraf harsh planets hain :: Insaan duties se ghira rehta hai aur bahut kam rest karta hai. ~~ Guru house 1 ke lord ko dekhta hai ^ Phaladeepika 6.11 =-2
+## House 1 ke special combinations
+
+%list lord-1-combinations
+!combo {L1@8 & L1+malefic} :: Hunger kam lagti hai, aur skin ko care chahiye. ~~ {Jupiter>L1} ^ Jataka Tattva, section R, verse 65 =-4
+!combo {L1+Mars & L1@6,8,12} :: Soojan aur chot par dhyan dena hoga, isliye safety habits sabse pehle aati hain. ~~ {Jupiter>L1} ^ Jataka Tattva, section H, verse 17 =-4
+!combo {L1@6,8,12 & L1+malefic & !Jupiter>L1} House 1 ka lord kisi harsh planet ke saath house 12, 6 ya 8 mein hai :: Health ko lagataar help chahiye, jaldi wala ilaaj nahi. ^ Brihat Parashara Hora Shastra 12.1 =-4
+!combo {L1@1,4,5,7,9,10 & L1@1,4,5,7,9,10} House 1 ka lord house 1, 4, 5, 7, 9 ya 10 mein hai :: Insaan zyada tar beemari se free rehta hai. ^ Jataka Parijata 11.33 =+3
+!combo {L1@1 & dasha=L1} :: Body par strain ho sakta hai, par uske baad recovery aur khushi aati hai. ^ Jataka Parijata 14.57 =~4
+!combo House 1 ka lord D9 mein bhi same sign mein hai, aur angle mein hai :: Yeh body ke liye sabse strong akela support hai. ^ Brihat Parashara Hora Shastra 36.38 =+5
+**Jab do lines alag baat karein.** House 6 mein house 1 ke lord ke baare mein books khud agree nahi karti. Brihat Parashara Hora Shastra 12.1 mein aaraam kam hai. Hora Ratnam aur Mansagari mein illness se freedom aur enemies par jeet hai. Planet ki strength se answer milta hai. House 6 mein Strong lord ladkar jeetne wala hai. House 6 mein Weak lord ladne wala hai jise help chahiye.
+### Geeta ka house 1, points ke saath
+%reading chart=geeta list=lord-1,lord-1-combinations
+Aap bolte hain, "Aapki body ka base strong hai. Normal check-ups kaafi hain."
+### Nisha ka house 1, points ke saath
+%reading chart=nisha list=lord-1,lord-1-combinations
+Jaise hi 3 se kam points dikhein, aap ruk jaate hain. Aap roz ki habits par baat karte hain, aur body ko weak nahi bolte.
 ## Practice
 %kundli s=280 chart=suresh hl=1g,10b,6r,8r,12r || **Suresh** ka birth 30 December 1980 ko 08:00 baje Ahmedabad mein hua. Unka Lagna, yaani rising sign, Sagittarius hai. // Paanch checks kijiye. Phir house 1 ke lord ka host dhoondhiye.
 %blank 4

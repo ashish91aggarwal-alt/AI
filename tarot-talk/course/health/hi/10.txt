@@ -33,6 +33,61 @@ Sirf ek sign mila, house 12 mein Shani. Isliye sirf pehla question poochhiye. Aa
 ## Solved example: Harish
 %kundli s=280 chart=harish hl=8r,12r,4b || Mangal, Budh aur Ketu house 8 mein hain. // House 12 ka lord Guru hai. Woh house 10 mein Shukra ke saath hai, aur Shani use dekh raha hai. // House 1 ka lord Shani debilitated hai.
 House 1 ka lord debilitated hai, isliye kharab rest ka ek sign hai. House 8 mein teen planets regular check-up maang rahe hain. Harish ki do habits saaf hain: fixed date par yearly check-up, aur sone ka fixed time.
+## House 8 ka lord is house mein ho to
+
+%list lord-8-in-houses
+!if {L8@1} :: Body ka aaraam kam hai, aur chhote ghaav hote rehte hain. Ek doctor aur ek first aid box rakhiye. ~~ {Jupiter>L8} ^ Brihat Parashara Hora Shastra 24.85 =-3
+!if {L8@2} :: Josh kam hai, aur energy khane par tiki hai. Time par simple meals khaiye. ~~ {Jupiter>L8} ^ Brihat Parashara Hora Shastra 24.86 =-3
+!if {L8@3} :: Mehnat kam ho jati hai, aur insaan exercise taalta hai. Das minute se shuru kijiye. ~~ {Jupiter>L8} ^ Brihat Parashara Hora Shastra 24.87 =-3
+!if {L8@4} :: Ghar ka rest disturb hota hai. Ghar mein ek shaant kona banaiye. ~~ {Jupiter>L8} ^ Brihat Parashara Hora Shastra 24.88 =-3
+!if {L8@5} :: Chinta se mann bhaari ho jata hai. Kisi friend ke saath kuch seekhiye. ~~ {Jupiter>L8} ^ Brihat Parashara Hora Shastra 24.89 =-3
+!if {L8@6} :: Takleef aati hai, par insaan us par jeet jata hai. Treatment aadha mat chhodiye. ^ Brihat Parashara Hora Shastra 24.90 =+3
+!if {L8@7} :: Partner ki routine health ko disturb karti hai. Meals aur neend saath mein plan kijiye. ~~ {Jupiter>L8} ^ Brihat Parashara Hora Shastra 24.91 =-3
+!if {L8@8} :: Insaan achhe se tikta hai. Planet Weak ho to yeh medium hai. Yearly check-up karwate rahiye. ^ Brihat Parashara Hora Shastra 24.92 =+3
+!if {L8@9} :: Beliefs ki wajah se doctor ke paas jaane mein der ho sakti hai. Pehle doctor ko dikhaiye, aur saath mein prayer kijiye. ~~ {Jupiter>L8} ^ Brihat Parashara Hora Shastra 24.93 =-3
+!if {L8@10} :: Kaam thakan ko chhupa deta hai. Gentle planet dekhe to yeh hat jata hai. Rest ko diary mein likhiye. ~~ {Jupiter>L8} ^ Brihat Parashara Hora Shastra 24.94 =-3
+!if {L8@11} :: Shuru ke saal mushkil hain, aur baad ke saal behtar. Aise friends rakhiye jo health ki care karte hain. ^ Brihat Parashara Hora Shastra 24.95 =~3
+!if {L8@12} :: Buri habits se energy aur paisa nikal jata hai. Sone ka time fix kijiye. ~~ {Jupiter>L8} ^ Brihat Parashara Hora Shastra 24.96 =-3
+## House 12 ka lord is house mein ho to
+
+%list lord-12-in-houses
+!if {L12@1} :: Base weak hai, aur phlegm badhta hai. Roz walk kijiye, aur late khana avoid kijiye. ~~ {Jupiter>L12} ^ Brihat Parashara Hora Shastra 24.133 =-3
+!if {L12@2} :: Kharch achhi cheezon par hota hai, aur mann shaant hai. Sone se pehle ek shaant ghanta rakhiye. ^ Brihat Parashara Hora Shastra 24.134 =+3
+!if {L12@3} :: Insaan akela rest karta hai aur kam share karta hai. Har hafte ek friend ko call kijiye. ~~ {Jupiter>L12} ^ Brihat Parashara Hora Shastra 24.135 =-3
+!if {L12@4} :: Ghar ke badlaav neend disturb karte hain. Bed aur time fixed rakhiye. ~~ {Jupiter>L12} ^ Brihat Parashara Hora Shastra 24.136 =-3
+!if {L12@5} :: Bachchon ki ummeed aur chinta neend le jati hai. Sone se pehle chinta likh dijiye. ~~ {Jupiter>L12} ^ Brihat Parashara Hora Shastra 24.137 =-3
+!if {L12@6} :: Gussa rest chheen leta hai. Behas shaam se pehle khatam kijiye. ~~ {Jupiter>L12} ^ Brihat Parashara Hora Shastra 24.138 =-3
+!if {L12@7} :: Married life aur neend ek doosre par asar daalte hain. Baat jaldi kijiye, bed mein nahi. ~~ {Jupiter>L12} ^ Brihat Parashara Hora Shastra 24.139 =-3
+!if {L12@8} :: Mushkil ke baad rest wapas aata hai. Slow recovery par trust rakhiye. ^ Brihat Parashara Hora Shastra 24.140 =~3
+!if {L12@9} :: Insaan badon se behas karta hai aur shaanti kho deta hai. Ek shaant subah bina behas ke bitaiye. ~~ {Jupiter>L12} ^ Brihat Parashara Hora Shastra 24.141 =-3
+!if {L12@10} :: Kaam insaan ke saath bed tak jata hai. Sone se do ghante pehle laptop band kijiye. ~~ {Jupiter>L12} ^ Brihat Parashara Hora Shastra 24.142 =-3
+!if {L12@11} :: Friends aur events raat chhoti kar dete hain. Mahine mein do late shaamein chuniye. ~~ {Jupiter>L12} ^ Brihat Parashara Hora Shastra 24.143 =-3
+!if {L12@12} :: Body ka aaraam kam hai, aur chidchidapan zyada. Screen aur kharch, dono saath mein kam kijiye. ~~ {Jupiter>L12} ^ Brihat Parashara Hora Shastra 24.144 =-3
+## Yeh dikhe to rest achha ya kam hai
+
+%list rest
+!if {L12=exalted or L12+benefic} House 12 ka lord exalted hai, ya gentle planets ke saath hai :: Bed comfortable hai, aur neend gehri hai. ^ Jataka Tattva, section F, verses 139 to 144 =+3
+!if {L12=debilitated} :: Rest theek se nahi hota ya kam hota hai. ~~ {benefic>12} ^ Jataka Tattva, section F, verses 139 to 144 =-3
+!if {L1+Saturn or L1+Rahu or L1+L6} House 1 ke lord ke saath Shani, Rahu ya house 6 ka lord hai :: Thoughts ya dard se neend tootti hai. ~~ {Jupiter>L1} ^ Jataka Tattva, section F, verse 144 =-3
+!if {Saturn@12} :: Neend der se aati hai. ~~ {Venus>12} ^ Modern practice =-2
+!if {Rahu@12} :: Thoughts, screen ya nayi jagah neend disturb karti hai. ~~ {Jupiter>12} ^ Jyotish mein Rog Nidan, page 69 =-2
+!if {Ketu@12} :: Neend halki hai. ~~ {Jupiter>12} ^ Modern practice =-2
+!if {Mars@12} :: Mann active rehta hai, aur aankhon ko rest chahiye. ~~ {Jupiter>12} ^ Saravali 30.37 =-2
+!if {Moon@12 & Moon=weak} :: Feelings neend disturb karti hain, aur aankhein thakti hain. ~~ {Jupiter>Moon} ^ Saravali 30.25 =-3
+!if {Venus@12 & !Venus=weak or Jupiter@12 & !Jupiter=weak} Shukra ya Guru house 12 mein hai, aur Weak nahi hai :: Rest protected hai. ^ Jataka Tattva, section F, verses 139 to 144 =+2
+!if {Mars@12 & Saturn@12} :: Body relax nahi hoti, isliye sone se pehle stretching help karti hai. ~~ {Jupiter>12} ^ Jyotish mein Rog Nidan, page 28 =-4
+### Houses 8 aur 12 ke special combinations
+
+%list houses-8-12-combinations
+!combo House 8 mein kai harsh planets hain, aur koi gentle planet nahi dekhta :: Private health aur organs of removal ke liye jaldi doctor chahiye. ~x Koi gentle planet house 8 ko dekhta hai ^ Sarvartha Chintamani 7.57 =-4
+!combo {malefic@8 & benefic>8} :: Takleef hat jati hai ya chhoti ho jati hai. ^ Sarvartha Chintamani 7.57 =~2
+!combo {Moon@8 & Saturn@8 & Moon=weak} :: Body stress par react karti hai, aur dard sach mein hota hai. ~~ {Jupiter>8} ^ Phaladeepika 14.11 =-4
+!combo {benefic@8 & !malefic@12} House 8 mein gentle planet hai, aur house 12 saaf hai :: Recovery slow hai, par poori hoti hai. ^ Prashna Marga 14.59 =+4
+!combo {L12@8 or L8@12} House 12 ka lord house 8 mein hai, ya house 8 ka lord house 12 mein hai :: Mushkil time ke baad rest behtar hota hai. Yeh Viparita yoga hai. ~~ Woh lord house 1 ke lord ke saath hai ^ Phaladeepika 6.57 se 6.69 =+4
+**Rest ko weigh kaise karein.** House 12 ka lord sabse bhaari hai, house 12 ke planets doosre number par hain, aur Chandra teesre par. Teen mein se do par pressure ho to neend ke baare mein poochiye. Shukra ya Guru house 12 ko protect kare to ek habit kaafi hai.
+### Arjun ka rest, points ke saath
+%reading chart=arjun list=lord-8-in-houses,lord-12-in-houses,rest,houses-8-12-combinations
+Aap achhi line se shuru karte hain, kyunki unke rest ko sach mein protection hai. Phir aap ek habit dete hain, yaani sone ka fixed time.
 ## Practice
 %kundli s=280 chart=om hl=12r,1g,4b || **Om** ka birth 8 January 1978 ko 23:25 baje Indore mein hua. Unka Lagna, yaani rising sign, Virgo hai. // Shani house 12 mein Leo mein hai. // House 12 ka lord Surya, house 4 mein Chandra, Budh aur Shukra ke saath hai.
 ?? Kya house 12 ke lord ke saath harsh company hai? :: Nahi. Surya ke saath Budh aur Shukra hain, jo gentle hain. Wahan ka Chandra amavasya ke paas hai, isliye woh ghatta Chandra hai aur harsh gina jata hai. Yeh bahut halka sign hai, ise question mark ke saath likhiye.
