@@ -1,0 +1,40 @@
+@ch 15 | Ashtakavarga: counting support | This method counts how much support each house gives. In a health reading it shows where the slow transit of Saturn is easier and where it is harder.
+@can explain a bindu; count the bindus of Saturn by hand; read the total for a house; use the count for a transit
+>> Imagine eight neighbours. Each one looks at a house and says yes or no to helping Saturn there. When six neighbours say yes, Saturn passes that house gently. When one says yes, the same Saturn feels heavy.
+[[Ashtakavarga|a method that counts support for a planet in each house from eight points of the chart]] uses the Sun, the Moon, Mars, Mercury, Jupiter, Venus, Saturn and the rising sign as these eight neighbours. Each yes is one [[bindu|one mark of support in Ashtakavarga]]. A house can have from 0 to 8 bindus for one planet.
+| Bindus | What the old book gives for a transit |
+| 0 to 3 | It gives strain, tiredness or worry. |
+| 4 | It gives mixed results. |
+| 5 to 8 | It gives ease, and more bindus give more ease. |
+^ Jataka Parijata 10.4 to 10.8
+## The rule table for Saturn
+Each neighbour gives a bindu to fixed places, counted from itself.
+%data bindurule
+^ The places are the standard ones of Brihat Parashara Hora Shastra, which every astrology app uses.
+## Count by hand: Harish
+%kundli s=280 chart=harish houses hl=3y || Let us find out how many bindus Saturn has in **house 3**. // The numbers in this chart are house numbers, so you can count easily.
+%steps Start from one neighbour :: The Sun is in house 9. || Take its first place :: The first place of the Sun is 1, which is house 9 itself. The next place is 2, which is house 10. || Continue around the chart :: Place 4 is house 12, place 7 is house 3, place 8 is house 4, place 10 is house 6 and place 11 is house 7. || Look for house 3 :: House 3 is in the list, so the Sun says yes. || Repeat with all eight neighbours :: Write one mark for every yes.
+%data binduwork_harish
+House 3 appears in the rows of the Sun, Mercury, Jupiter, Venus and the rising sign. The Moon, Mars and Saturn do not give it. So Saturn has 5 bindus in house 3.
+## The full count for Harish
+%data bindu_harish
+Saturn is moving through Pisces, his house 3, in December 2026. It has 5 bindus there, so this part of the journey is supported. When Saturn enters Aries, his house 4, it will have only 3. That will be the time to rest more and to plan fewer things.
+!rule Jataka Parijata 10.11 :: Even a planet in a bad place, a debilitated sign or an enemy's sign gives good results when it has more bindus than the middle number. ~! For Harish, this rule matters. His Saturn is debilitated at birth, but its transit through house 6 has 6 bindus.
+## The total of all seven planets
+When you add the counts of all seven planets, each house gets one total. The sum of all twelve houses is always 337, so the average house has about 28.
+| Total bindus | Result |
+| Up to 25 | Low |
+| 26 to 30 | Middle |
+| More than 30 | High |
+^ Jataka Parijata 10.53
+%kundli s=265 chart=harish houses hl=6r,12r,1g || House 6 of Harish has 40, the highest total in his chart. He can fight trouble well. // House 12 has 23, the lowest. Rest and sleep need planning. // House 1 has 28, which is Middle.
+%data sav_harish
+These three totals already give a useful sentence.
+!example "You handle a crisis better than you handle a holiday. So please put rest in the diary, because it will not come by itself."
+## Practice
+%kundli s=280 chart=kavita houses hl=6r || Find out how many bindus Saturn has in **house 6** of Kavita. // The Sun is in house 6, the Moon and Venus are in house 8, Mars is in house 1, Mercury is in house 7, Jupiter is in house 3 and Saturn is in house 12.
+%blank 3
+?? How many bindus does Saturn have in house 6 of Kavita? :: Six. From the Sun, house 6 is place 1, so yes. From the Moon it is place 11, so yes. From Mars it is place 6, so yes. From Mercury it is place 12, so yes. From Jupiter it is place 4, so no. From Venus it is place 11, so yes. From Saturn it is place 7, so no. From the rising sign it is place 6, so yes.
+?? How do you find the place of a house from a planet? :: Start from the house of the planet as 1 and count forward to the house you want.
+?? A house has a total of 24. What do you say? :: The total is Low. Matters of that house need planning and patience. You do not call it bad.
+?? Why do we use Saturn's own bindus for health and not only the total? :: Saturn is the slow planet of tiredness and patience. Its own count shows how its transit will feel.

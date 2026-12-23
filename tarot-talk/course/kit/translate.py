@@ -5,7 +5,7 @@ python3 translate.py check <en folder> <hi folder>         missing lines, and nu
 Words are kept in <hi folder>/words.json; a line that was translated once is used again everywhere."""
 import sys,re,json,os,glob,subprocess
 cmd,en,hi=sys.argv[1:4];W=hi+"/words.json";mem=json.load(open(W)) if os.path.exists(W) else {}
-PRE=re.compile(r"^(%(?:kundli|aspect) [^|]*?(?:\|\| ?|$)|!rule .*? :: |%(?:cards \d \|\| |steps |flow |vs |facts )|%sheet \w+ \| [^|]* \| [^|]* \| |!\w+ |@can |@ch \d+ \| |@level \d+ \| |@sec |##+ |>> |\?\? |- |\d+\. |\| )")
+PRE=re.compile(r"^(%(?:kundli|aspect) [^|]*?(?:\|\| ?|$)|!rule .*? :: |%(?:cards \d \|\| |steps |flow |vs |facts )|%sheet \w+ \| [^|]* \| [^|]* \| |!\w+ |@can |@ch \d+ \| |@level \d+ \| |@volume \d \| |@sec |##+ |>> |\?\? |- |\d+\. |\| )")
 BOOK=r"Brihat Parashara Hora Shastra|Brihat Jataka|Brihat Samhita|Saravali|Phaladeepika|Uttara Kalamrita|Hora Ratnam|Jataka Parijata|Jataka Tatva|Bhavartha Ratnakara|Chamatkar Chintamani|Laghu Parashari|Deva Keralam|Prasna Marga|Kalaprakasika|Muhurta Chintamani|Matsya Purana|Jyotishsar|B\. V\. Raman, How to Judge a Horoscope|P\. V\. R\. Narasimha Rao, Lessons 2|A\. K\. Gour, Astrology of Professions|Phalit Rajendra|KP Reader|Saral Jyotish"
 def src(s): # a reference with only book names, numbers and "and"
     s2=re.sub(BOOK,"",s);s2=re.sub(r"\b(and|to|Chapter|section [A-Z]|Common tradition|softened summary|p\.)","",s2)

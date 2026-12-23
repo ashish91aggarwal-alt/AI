@@ -1,0 +1,68 @@
+@level 2 | Zameen | Pehli eent rakhne se pehle aap plot check karenge: shape, level, mitti aur aas-paas ki har cheez. | plot ka shape judge karna; rassi se corner square karna; slope padhna; mitti test karna; gate ke saamne ki cheezon ki list banana
+@ch 4 | Plot ka shape | Zameen ki har reading outline ki drawing se shuru kijiye.
+@can achhe aur weak plot shapes pehchanna; rassi se corner test karna; lambai aur chaudai ka rule lagana; missing ya extra corner sambhalna
+>> Seedhe shape par ghar banana, roshni laana aur kamre baantna aasaan hota hai. Purani books ke zyada tar shape rules isi baat par aate hain.
+%plans 4 || rot=0 :: Square :: Square plot pehli choice hai. || shape=0,1.8:9,1.8:9,7.2:0,7.2 :: Rectangle :: Rectangle bhi achha hai. || shape=2,0:7,0:9,9:0,9 :: Front mein chhota :: Is shape ko cow-mouth kehte hain, aur yeh ghar ke liye theek hai. || shape=0,0:9,0:7,9:2,9 :: Front mein chauda :: Is shape ko tiger-mouth kehte hain, aur yeh dukaan ke liye theek hai.
+Aakhri do pictures mein road upar ki side par hai.
+!rule Vishwakarma Prakash 1.27 :: Square aur gol plots ghar ke liye sabse achhe shapes mein hain.
+!rule Mayamata 3.1 :: Saaf aur seedha rectangle bhi achha hai. Zameen south aur west mein oonchi honi chahiye.
+!rule Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 79 and 86 :: Front mein chauda plot rehne ke liye weak aur business ke liye bahut achha hai. Front mein chhota aur peeche chauda plot rehne ke liye bahut achha hai.
+## Lambai aur chaudai
+Lambi side aur chhoti side naapiye. Lambi side ko chhoti side se divide kijiye.
+| Jawab | Reading |
+| 1 se 1.5 | Yeh ghar ke liye comfortable hai. |
+| 1.5 se 2 | Yeh chalega, aur front mein chhota garden ya courtyard madad karta hai. |
+| 2 se zyada | Plot tube jaisa hai, isliye beech tak roshni aur hawa mushkil se pahunchti hai. |
+!rule Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 83 and 86 :: Chaudai se do guna lambai courtyard ke saath use ho sakti hai. Isse lamba plot chhod dijiye.
+!example Rohan 60 feet by 24 feet ka plot dekhte hain. 60 ko 24 se divide karne par 2.5 aata hai. Plot apni chaudai ke hisaab se bahut lamba hai. Doosra plot 45 feet by 30 feet hai, aur jawab 1.5 hai. Doosra plot behtar choice hai.
+===
+## Shapes jinme dhyan chahiye
+%plans 4 || shape=4.5,0:9,9:0,9 :: Triangle :: Corners ka achha use nahi hota. || shape=0,0:9,0:9,3:6,3:6,9:3,9:3,3:0,3 :: T shape :: Plot do hisson mein toot jaata hai. || shape=0,0:9,0:9,9:4,9:4,5:0,5 :: L shape :: Ek bada corner nahi hai. || shape=0,0:9,0:7,4.5:9,9:0,9:2,4.5 :: Pinched :: Sides andar ki taraf mudti hain.
+!rule Vishwakarma Prakash 1.28-30 :: Triangle, andar mude hue plot aur mushkil raaste wale plot ghar ke liye mat lijiye.
+Purani books weak shapes ko cart, pankha, drum, crow ya axe jaisa bhi kehti hain. Poori list yaad karna zaroori nahi hai. Bas ek sawaal poochhiye: kya shape mein seedhi sides, chaar saaf corners aur andar aane ka aasaan raasta hai?
+!rule Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 55 :: Plot tedha-medha ho, to square ya rectangle hisse par building banaiye. Baaki hissa wall se alag kar sakte hain ya bech sakte hain.
+%plan s=250 shape=0,0:9,0:7.5,9:0,9 r=0,0,7.2,9,Build_here,g o=8,2.5,Garden,y || Is plot ki ek side tirchhi hai. // Ghar rectangle par khada hai. Patli strip garden ban jaati hai. // Kuch tootta nahi, aur ghar ka shape seedha rehta hai.
+!caution Kuch books weak shapes ke saath daraane wale results jodti hain. Client ko woh mat dohraiye. Bataiye ki shape mein kya dikkat hai aur andar rectangle ka use kaise ho sakta hai.
+## Chhah aur aath sides
+!rule Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 86 :: Chhah ya aath barabar sides wale plots achhe hain.
+!rule Mayamata 3.12 :: Gol, triangle aur bahut corners wali site chhod dijiye. ~~ Gupta chhah aur aath barabar sides ko accept karte hain.
+Yahan do books alag baat kehti hain. Normal family home ke liye square ya rectangle sabse safe jawab hai, kyunki har book use accept karti hai.
+===
+## Rassi se corner test kijiye
+Plot dekhne mein square ho kar bhi tedha ho sakta hai. Is test ke liye sirf measuring tape aur chalk chahiye.
+%corner || Plot ke ek corner par khade hoiye. // Ek side par 3 feet naapkar mark kijiye. // Doosri side par 4 feet naapkar mark kijiye. // Ab dono marks ke beech ki tirchhi line naapiye. // Yeh theek 5 feet ho, to corner asli right angle hai.
+!rule Sampurna Vastushastra by Bhojraj Dwivedi, page 101 :: 3 feet aur 4 feet ke beech ki tirchhi line 5 feet honi chahiye. Aisa na ho, to corner bahar nikla hai ya andar kata hai.
+| Tirchhi line | Matlab |
+| Theek 5 feet | Corner sahi hai. |
+| 5 feet se kam | Corner zyada tang hai. |
+| 5 feet se zyada | Corner zyada khula hai. |
+!tip Bade plot par 6, 8 aur 10 feet ya 9, 12 aur 15 feet lijiye. Lambe measure mein chhoti galti zyada saaf dikhti hai.
+!example Kavita plot ka south-west corner check karti hain. Tirchhi line 5 feet 4 inches hai. Corner zyada khula hai. Kavita builder se kehti hain ki ghar ka south-west corner asli right angle rakha jaye, chahe plot khud perfect na ho.
+!rule Vishwakarma Prakash 2.14 :: Pehle plot ko dhyan se square kijiye. Phir asli directions nikaaliye.
+===
+## Missing corner aur extra corner
+[[cut corner|plot ya ghar ke poore rectangle mein jo corner nahi hai]] shape mein gap chhodta hai. [[extension|plot ya ghar ke poore rectangle se bahar nikla hissa]] bahar ek tukda jodta hai.
+%steps Main rectangle banaiye :: Bahar ki do sabse lambi deewarein lijiye. || Fark mein colour bhariye :: Jo hissa kam hai aur jo hissa bahar nikla hai, dono mein colour bhariye. || Tukda naapiye :: Uski chaudai ko us side ki chaudai se compare kijiye. || Direction ka naam likhiye :: Chapter 3 ke nau boxes use kijiye.
+%plans 3 || shape=0,0:6.3,0:6.3,2.7:9,2.7:9,9:0,9 ghost :: Cut north-east :: Books ko yeh sabse zyada na-pasand hai. || shape=0,1.2:7,1.2:7,0:9,0:9,9:0,9 o=8,.9,NE,g :: Extended north-east :: Books ise accept karti hain. || shape=0,0:9,0:9,7.6:2.4,7.6:2.4,9:0,9 o=1.2,8.3,SW,r :: Extended south-west :: Books yeh nahi chahti.
+!rule Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 55 :: Sirf north-east ka extension achha hai. Koi aur corner bahar nikla ho, to extra hissa building se bahar rakhiye.
+!rule Sampurna Vastushastra by Bhojraj Dwivedi, page 154 :: Boundary wall ka north-east corner gol mat kijiye.
+Tukde ko pehchanne ka ek practical tareeka aadhe ka hai. Bahar nikla hissa apni side ke aadhe se chauda ho, to khaali jagah cut corner hai. Woh hissa aadhe se chhota ho, to woh extension hai.
+!example Kabir ki building ki ek side 40 feet hai. South-east mein 10 feet ka kamra bahar nikla hai. 10 feet, 40 ke aadhe se kam hai, isliye yeh south-east ka extension hai.
+!tip Aadhe wala rule aaj ke kai advisers ki working habit hai. Yeh kisi purani verse se nahi hai.
+===
+## Paas wali zameen khareedna
+!rule Sampurna Vastushastra by Bhojraj Dwivedi, page 99 :: Apne plot se lagi east ya north ki zameen khareedne layak hai. North-east ka tukda zyada price par bhi theek hai.
+!rule Sampurna Vastushastra by Bhojraj Dwivedi, page 154 :: Apne ghar ke north-east mein khuli zameen ho, to use mat bechiye.
+## Practice
+%plans 3 || shape=0,2:9,2:9,7:0,7 :: Plot A || shape=0,0:9,0:9,9 :: Plot B || shape=0,0:9,0:9,9:3.2,9:3.2,5.8:0,5.8 ghost :: Plot C
+?? Ghar ke liye aap kaun sa plot chunenge? :: Plot A rectangle hai, isliye teeno mein sabse achha hai.
+?? Plot B mein kya dikkat hai? :: Yeh triangle hai, isliye iske corners ka achha use nahi hota.
+?? Plot C mein kaun sa corner nahi hai? :: South-west corner nahi hai.
+?? Plot 80 feet lamba aur 32 feet chauda hai. Kya yeh achha hai? :: Nahi. 80 ko 32 se divide karne par 2.5 aata hai, aur yeh 2 se zyada hai.
+?? Corner test mein 4 feet 9 inches aata hai. Iska matlab kya hai? :: Corner zyada tang hai, kyunki line 5 feet se kam hai.
+## Quick guide
+| Kya dekhna hai | Achha sign | Dhyan chahiye |
+| Outline | Yeh square ya rectangle hai. | Yeh triangle hai ya andar mudta hai. |
+| Lambai aur chaudai | Lambai, chaudai ke do guna tak hai. | Lambai do guna se zyada hai. |
+| Corners | Tirchhi line 5 feet hai. | Line kam ya zyada hai. |
+| Extra hissa | Yeh north-east mein hai. | Yeh kisi aur corner mein hai. |

@@ -1,0 +1,46 @@
+@level 3 | Gehre tools | Aap chhe tools seekhenge jo score card se aage jaate hain. Har tool pehle haath se aur phir app se sikhaya gaya hai. | Shadbala se planets compare kar payenge; Shani ke bindu haath se gin payenge; planetary age, D3 aur D30 padh payenge; Gulika ki jagah nikaal payenge; darawne words ko unki sahi jagah de payenge
+@ch 14 | Shadbala: chhe tarah ki strength | Score card se jaldi jawab milta hai. Shadbala se aur bareek jawab milta hai, jisme chhe tarah ki strength jodi jati hai.
+@can chhe strengths samjhana; kisi bhi app ka Shadbala page padhna; doubt wale planet ka faisla karna
+>> Ek wrestler ke baare mein sochiye. Woh kahan lad raha hai, kis side khada hai, kya time hai, kitna fast hai, birth se kitna strong hai, aur kaun use cheer kar raha hai? Purani books mein planet ke liye yahi chhe sawaal hain.
+[[Shadbala|planet ki total strength, jo chhe tarah ki strength se banti hai]] ki calculation lambi hai, aur har achhi astrology app ise kar deti hai. Aapka kaam result ko sahi padhna hai.
+| Strength | Kaun sa sawaal hai | Simple example |
+| Place | Kis sign mein baitha hai? | Exalted planet ko sabse zyada milta hai. |
+| Direction | Aasmaan ke kis hisse mein hai? | Shani house 7 ke paas sabse strong hai. |
+| Time | Din tha ya raat? | Surya din mein zyada strong hai. |
+| Motion | Kaise chal raha hai? | Retrograde planet ko zyada milta hai. |
+| Nature | Birth se kitna bright hai? | Surya sabse aage hai aur Shani sabse peeche. |
+| Nazar | Use kaun dekh raha hai? | Gentle planets jodte hain, aur harsh planets kam karte hain. |
+^ Uttara Kalamrita 2.3 se 2.21; Jataka Parijata 2.38
+Direction ke liye ek line aur. Guru aur Budh house 1 mein sabse strong hain, Chandra aur Shukra house 4 mein, Shani house 7 mein, aur Surya aur Mangal house 10 mein.
+## Kitna kaafi hai?
+Result ek unit mein aata hai jiska naam hai [[rupa|planet ki strength naapne ki unit]]. Har planet ko alag amount chahiye.
+| Planet | Kitne rupa chahiye |
+| Surya | 6.5 |
+| Chandra | 6.0 |
+| Mangal | 5.0 |
+| Budh | 7.0 |
+| Guru | 6.5 |
+| Shukra | 5.5 |
+| Shani | 5.0 |
+!rule Phaladeepika 4.22 se 4.23 :: Jis planet ke paas zaroorat se kam rupa hain woh weak hai. Chhe strengths jodne ke baad hi judge kijiye. ~! Sarvartha Chintamani ke ek edition mein Guru ke liye 6 aur Shukra ke liye 6.5 hai. Zyada apps is table ke numbers use karti hain.
+Sab ki zaroorat alag hai, isliye seedhe numbers compare mat kijiye. Strength ko zaroorat se divide kijiye. 1.00 ya zyada ka matlab hai ki planet ki zaroorat poori hai.
+## Solved example: Harish
+%data shad_harish
+Budh ke paas 8.0 rupa hain aur Mangal ke paas sirf 6.6. Phir bhi Mangal ki position behtar hai, kyunki use sirf 5 chahiye. Aakhri column mein yeh turant dikh jata hai.
+## Jab dono methods agree na karein
+%kundli s=280 chart=harish hl=8r,9g,4b || Score card par Mangal aur Budh Weak the, aur Surya Middle. // Shadbala mein Mangal 1.32 aur Budh 1.14 hai. Dono ki zaroorat poori hai. Surya 0.97 par hai, yaani thoda kam. // To sahi kaun hai?
+Dono alag cheez naapte hain. Score card dekhta hai ki planet kitna free aur comfortable hai. Shadbala dekhta hai ki uske paas kitni force hai. Kisi planet mein bahut force ho sakti hai, aur phir bhi woh uncomfortable house mein ho sakta hai.
+| Score card | Shadbala | Kaise padhein |
+| Strong | 1.00 ya zyada | Yeh aasaani se help karta hai. |
+| Strong | 1.00 se kam | Yeh achha chahta hai par jaldi thakta hai. |
+| Weak | 1.00 ya zyada | Force hai, aur use safe direction chahiye. |
+| Weak | 1.00 se kam | Ise sabse zyada support chahiye. |
+^ Yeh table dono methods ko jodne ka practical tarika hai.
+Harish ke Mangal aur Budh teesri row mein hain. Dono mein force hai. Isliye "haath se kaam kijiye, likhiye, chaliye, cheezein repair kijiye" unke liye "din bhar aaraam kijiye" se behtar hai.
+!tip Health card ke votes ke liye score card hi rakhiye, kyunki use haath se nikaal sakte hain. Shadbala tab use kijiye jab planet border par ho, ya client ke liye sabse achhi aadat chunni ho.
+## Practice
+%data shad_geeta
+?? Geeta ka kaun sa planet sabse achhi position mein hai? :: Shukra, 1.62 ke saath.
+?? Kis planet ki zaroorat poori nahi ho rahi? :: Budh ki, 0.82 ke saath.
+?? Geeta ke score card par Budh Strong hai. Dono ko kaise jodenge? :: Budh achha chahta hai par jaldi thakta hai. Woh saaf sochti hain, aur unhe late evening se pehle dimaag ka kaam band kar dena chahiye.
+?? Budh ke 5.7 rupa ko Shukra ke 8.9 rupa se seedha compare kyun nahi kar sakte? :: Budh ko 7.0 chahiye aur Shukra ko 5.5. Sirf aakhri column compare ho sakta hai.

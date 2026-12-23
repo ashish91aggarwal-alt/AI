@@ -1,0 +1,72 @@
+@ch 15 | Dasha se time | Koi period batane se pehle dekhein ki chal rahe planets shaadi se jude hain.
+@can kisi kundli ke marriage planets ki list bana sakenge; dekh sakenge ki kaun si antardasha shaadi laa sakti hai; unhe strong se weak tak rank kar sakenge
+
+>> Basic course se aap jaante hain ki dasha dikhati hai ki kaun sa planet bol raha hai. Shaadi ke liye sawaal yeh ban jaata hai: kaun se planets ko shaadi par bolne ka haq hai?
+
+[[Marriage planet|woh planet jiska kisi kundli mein shaadi se link hai, isliye uski dasha shaadi laa sakti hai]] is list ka koi bhi planet hai.
+
+| Link | Kitna zaroori |
+| Woh house 7 ka lord hai. | High |
+| Woh house 7 mein hai. | High |
+| Woh Shukra hai. | High |
+| Woh house 7 ko dekhta hai ya uske lord ke saath hai. | Medium |
+| Woh house 2 ka lord hai ya Chandra hai. | Medium |
+| House 7 ka lord jis birth sign ya Navamsha sign mein hai, woh us sign ka lord hai. | Medium |
+| Woh house 9 ya 10 ka lord hai, aur pehle ke periods mein shaadi nahi hui. | Low |
+
+!rule B.V. Raman, How to Judge a Horoscope, volume 2, pages 25 aur 26 :: House 7 ka lord jis birth sign ya Navamsha sign mein hai, uske lord ki dasha mein shaadi ho sakti hai. Shukra ya Chandra ki, house 2 ke lord ki, ya house 7 mein ya uske lord ke saath baithe planet ki dasha mein bhi ho sakti hai.
+
+!rule Phaladeepika 10.13 :: Jo planet house 7 mein ho, use dekhe ya uska lord ho, uski dasha mein shaadi ho sakti hai.
+
+===
+## Marriage planets ki list banayein
+%kundli s=220 chart=rohan hl=7b || Hum **Rohan** ki list banate hain. // Pehli table ki har line dekhein aur jo planet fit ho, use likhein.
+%data rel_rohan
+
+Surya, Rahu aur Ketu ka koi link nahi hai. Guru ke links sabse zyada hain, isliye uski dasha shaadi ke liye sabse achha base hai.
+
+====
+## Do levels padhein
+Mahadasha background deti hai. Antardasha event laati hai. Shaadi ke liye aam taur par antardasha ka lord zyada zaroori hai.
+
+%flow Mahadasha::Kya iska link hai? > Antardasha::Kya iska link hai? > Dono jude hain::Yeh strong period hai. > Ek juda hai::Yeh possible period hai. > Koi nahi juda::Kisi aur period ka wait karein.
+
+^ P.V.R. Narasimha Rao, Lessons on Vedic Astrology, volume 2, page 95, antardasha ki value ke liye
+
+Rohan ki Guru ki mahadasha 17 February 2019 se 17 February 2035 tak hai. Guru house 7 ka lord hai, isliye poore period ka link hai. Ab humein sirf antardasha chunni hai.
+
+%data ads_rohan
+
+%steps Weak wali hatayein :: Ketu, Surya aur Rahu ka koi link nahi hai. || Baaki ko rank karein :: Shukra pehla hai. Woh shaadi ka natural ruler hai aur strong hai. Chandra doosra hai. Mangal teesra hai. || Dates dekhein :: Shukra 30 December 2026 ko shuru hoti hai aur 30 August 2029 ko khatam hoti hai. || Result likhein :: Yeh strong period hai, kyunki dono levels jude hain.
+
+===
+## Thoda mushkil case
+%data ads_asha
+
+Asha ki mahadasha aur antardasha dono 11 March 2029 tak Shani ki hain. Shani house 7 ko dekhta hai. Woh Capricorn ka bhi lord hai, jo Navamsha mein house 7 ke lord Mangal ka sign hai. Isliye period juda hai, lekin Shani slow hai. Result possible hai, aur mehnat ke saath aata hai.
+
+Iske baad Shani mein Budh aati hai. Budh ka koi link nahi hai. Woh period shaadi ke liye weak hai, lekin baaki life ke liye khaali nahi hai.
+
+!remember Bina link wala period shaadi ko rokta nahi hai. Matlab bas itna hai ki kundli us time special support nahi deti. Log aise periods mein bhi shaadi karte hain.
+
+## Jab paas mein koi achha period na ho
+%steps Ek level aur andar dekhein :: Har antardasha ke nau chhote hisse hote hain, jinhe pratyantar dasha kehte hain. Kuch months tak koi juda hua planet chal sakta hai. || Transit dekhein :: Chapter 16 mein iska tareeka hai. || Honest rahein :: Kahein ki aane wale time mein aapko strong support nahi dikhta, aur batayein ki client tab tak kya kar sakta hai.
+
+====
+## Pratyantar ki dates nikaalein
+Pratyantar dasha antardasha ka ek hissa hai. App ise print karta hai. Iski length ka rule simple hai: antardasha ki length ko planet ke saalon se multiply karein aur 120 se divide karein.
+
+%steps Antardasha lein :: Rohan ki Shukra ki antardasha 32 months ki hai. || Planet lein :: Guru ke 16 saal hain. || Multiply aur divide karein :: 32 ko 16 se multiply karein to 512 aata hai. Use 120 se divide karein to lagbhag 4 months aur 8 din aate hain. || Jagah dein :: Order Shukra se shuru hota hai aur normal sequence chalta hai: Shukra, Surya, Chandra, Mangal, Rahu, Guru, Shani, Budh, Ketu.
+
+!caution Is level se koi ek week na batayein. Birth time kuch minute galat ho, to yeh chhoti dates kai din ya weeks khisak jaati hain.
+
+====
+## Practice
+%kundli s=225 chart=kabir || Kabir ke periods neeche diye gaye hain.
+%data ads_kabir
+
+?? 22 December 2026 ko Kabir ka period Mangal mein Chandra ka hai. Kya yeh juda hai? :: Haan. Mangal house 7 mein hai, aur Chandra natural ruler hai aur house 2 ka lord hai. Dono levels jude hain.
+?? Yeh period kab khatam hota hai? :: Yeh 13 July 2027 ko khatam hota hai.
+?? Agla period Rahu mein Rahu hai. Iske baare mein aap kya kahenge? :: Uski kundli mein Rahu ka shaadi se link nahi hai, isliye 25 March 2030 tak support kam hai.
+?? Baad ka kaun sa period strong hai, aur kyun? :: Rahu mein Guru 25 March 2030 ko shuru hoti hai. Guru house 7 ka lord hai aur use dekhta hai.
+?? Mahadasha ka link hai aur antardasha ka nahi hai. Aap ise kaise batayenge? :: Yeh possible period hai, lekin strong nahi hai.

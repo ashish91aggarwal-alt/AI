@@ -1,0 +1,57 @@
+@ch 5 | Slope, height aur mitti | Paani aapko slope dikhata hai, aur ek chhota pit mitti ke baare mein bahut kuch bata deta hai.
+@can pata karna ki plot ki kaun si side neeche hai; achhe slopes ke naam batana; mitti ke teen simple tests karna; khudai mein mili cheezon ko samajhna
+>> Plot par ek bucket paani daaliye aur dekhiye ki woh kahan jaata hai. Jis side paani jama ho, wahi neechi side hai.
+[[slope|zameen ka oonchi side se neechi side ki taraf halka jhukaav]] barish ke paani, drain aur seelan ke liye zaroori hai. Purani books mein paani behne ki direction ko plava kehte hain.
+%plans 2 || low=N,E,NE high=S,W,SW flow=SW>NE :: Sabse achha slope :: South-west ooncha hai aur north-east neecha hai. || low=S,W,SW high=N,E,NE flow=NE>SW :: Is slope se bachiye :: North-east ooncha hai aur south-west neecha hai.
+!rule Vishwakarma Prakash 2.15-16 :: Jo zameen east, north ya north-east ki taraf neechi ho, woh achhi hai.
+!rule Mayamata 3.20 :: Sabse achhi site south aur west mein oonchi hoti hai, aur uska paani east ya north ki taraf behta hai.
+!rule Vishwakarma Prakash 1.31 :: Solid zameen jo dekhne mein achhi lage aur north aur east mein neechi ho, sabse achhi choice hai.
+%data slopes
+===
+## Level theek karna
+Building ko chhuye bina bhi aap floor ka slope badal sakte hain.
+%steps Khula yard use kijiye :: Mitti ya tiles ki layer khule yard ki south aur west side ko ooncha kar sakti hai. || Drain ko modiye :: Barish ka paani chhoti nali se north ya east ki taraf le ja sakte hain. || Chhat ka use kijiye :: Chhat ka slope aur uske pipes paani north-east ki taraf bhej sakte hain. || Engineer se poochhiye :: Final slope aisa ho ki paani foundation se dur rahe.
+!rule Sampurna Vastushastra by Bhojraj Dwivedi, page 100 :: Padosi ke ghar ka waste water ya barish ka paani aapke plot mein nahi aana chahiye.
+!rule Sampurna Vastushastra by Bhojraj Dwivedi, page 155 :: Kamre dhone ka paani north-east se bahar jaana chahiye.
+!example Rohan ka plot halka sa south ki taraf neecha hai. Builder south side par mitti daalta hai, aur ab yard ka paani north ki taraf jaata hai. Isme kharcha kam hai, kyunki builder yeh kaam floor banane se pehle karta hai.
+## Plot ke aas-paas ki height
+%plan s=260 o=1.5,7.5,Tall_building,g;7.5,1.5,Low_open_land,b r=2.8,2.8,3.4,3.4,Home,p || Oonchi buildings aur hills south, west aur south-west side par achhi hain. // Khuli jagah aur paani north, east aur north-east side par achhe hain. // Tab subah ki roshni bina rukaavat ghar tak pahunchti hai.
+!rule Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 157 :: South-west mein hills ya oonchi buildings achhi hain. East aur north-east mein oonche rocks aur oonchi buildings achhi nahi hain.
+===
+## Mitti ka pehla test: pit wapas bhariye
+Aapko spade aur measuring stick chahiye. Purana measure ek [[hasta|lambai ka purana measure, jise yahan 18 inch maana hai]] hai.
+%steps Khodiye :: 18 inch lamba, 18 inch chauda aur 18 inch gehra pit banaiye. || Mitti sambhaliye :: Saari mitti pit ke paas ek kapde par rakhiye. || Wapas bhariye :: Wahi mitti zyada dabaye bina wapas pit mein daaliye. || Dekhiye :: Check kijiye ki mitti bachi ya nahi.
+%cards 3 || {g}Mitti bach gayi :: Zameen sabse achhi kind ki hai. || {y}Pit theek bhar gaya :: Zameen beech ki kind ki hai. || {r}Pit poora nahi bhara :: Zameen building ke liye weak hai.
+!rule Vishwakarma Prakash 1.62 and Mayamata 4.17-18 :: Mitti bach jaye, to zameen sabse achhi hai. Theek poori ho, to zameen beech ki hai. Kam pad jaye, to zameen weak hai.
+## Mitti ka doosra test: paani rokna
+%steps Pit bhariye :: Shaam ko usi pit mein paani bhariye. || Intezaar kijiye :: Raat bhar use waise hi chhodiye. Pit ko dhak dijiye, taaki koi bachcha ya jaanwar usme na gire. || Sunrise par dekhiye :: Check kijiye ki thoda paani abhi bhi hai ya nahi.
+!rule Mayamata 4.16 :: Subah thoda paani bacha ho, to zameen li ja sakti hai.
+!rule Vishwakarma Prakash 1.63 :: Pit bhariye, sau kadam dur jaiye aur wapas aaiye. Paani ka level kam ho gaya ho, to zameen building ke liye achhi nahi hai. ~~ Mayamata poori raat intezaar karti hai.
+Dono books intezaar ka alag time deti hain. Raat wala test samajhna aasaan hai, isliye practice mein wahi kijiye.
+===
+## Mitti ka teesra test: beej ugaiye
+!rule Vishwakarma Prakash 1.66-67 :: Alag-alag beej boiye. Jahan woh teen raat mein ug jaayein, woh zameen achhi hai. Paanch raat beech ki zameen dikhati hain, aur saat raat weak zameen.
+| Day | Notebook mein kya likhna hai |
+| Day 1 | Aap muthi bhar barley aur moong bote hain aur paani dete hain. |
+| Day 4 | Teen raat ho gayi hain. Aap ginte hain ki kitne beej uge. |
+| Day 6 | Paanch raat ho gayi hain. Aap phir se ginte hain. |
+| Day 8 | Saat raat ho gayi hain. Aap test poora karte hain. |
+!caution Yeh mitti ki quality ke purane signs hain. Inse yeh pata nahi chalta ki zameen kitna weight utha sakti hai. Building shuru karne se pehle engineer ki soil report zaroori hai.
+## Achhi mitti kaisi dikhti hai
+%cards 2 || {g}Achhe signs :: Mitti ka colour ek jaisa hai. Woh solid hai aur chhune mein achhi lagti hai. Paudhe usme aasani se ugte hain. || {r}Weak signs :: Mitti se badbu aati hai. Woh namkeen, phati hui ya holes wali hai. Usme malba, raakh, koyla ya purani haddiyan hain.
+!rule Mayamata 3.7-10 :: Achhi mitti mein haddiyan, keede, anthill, holes, koyla, roots, purane kuan aur raakh nahi hote. Aisi site sab ke liye theek hai.
+!remember "Aisi site sab ke liye theek hai" bahut kaam ki line hai. Kuch purani verses alag social groups ko alag mitti deti hain. Hum woh verses na padhate hain na use karte hain, kyunki achhi zameen har family ke liye achhi hai.
+===
+## Khudai mein mili cheezein
+| Zameen mein kya mila | Kya karna hai |
+| Shankh, seep ya cow ka horn | Bhojraj Dwivedi ki Sampurna Vastushastra, page 24, inhe achha sign maanti hai. |
+| Bricks aur stones | Stones par books ki raay alag hai. Inhe hataiye aur kaam jaari rakhiye. |
+| Raakh, koyla, purane kapde aur kachra | Inhe hataiye aur jagah ko saaf mitti se bhariye. |
+| Haddiyan | Kaam rokiye, insaan ki lag rahi hon to local authority ko bataiye, aur jagah saaf kijiye. |
+| Cheentiyan aur deemak | Foundation se pehle pest control worker ko bulaiye. |
+!caution Dwivedi ki book in cheezon ke saath kuch daraane wali baatein jodti hai. Family ke saamne unhe kabhi mat dohraiye. Cheez hataiye, zameen saaf kijiye aur aage badhiye.
+?? Plot ka paani west side se east side jaata hai. Kya yeh achha hai? :: Haan. Zameen east ki taraf neechi hai, aur Vishwakarma Prakash 2.15-16 ise achha kehti hai.
+?? Pit bharne ke baad do bucket mitti bachi hai. Result kya hai? :: Zameen sabse achhi kind ki hai.
+?? Sunrise par pit sookha hai. Mayamata kya kehti hai? :: Zameen test pass nahi karti, kyunki thoda paani bachna chahiye tha.
+?? Plot ke east mein das floor ki building hai. Kya isse madad milti hai? :: Nahi. Woh subah ki roshni rokti hai, aur us side khuli jagah behtar hai.
+?? Kya pit test, soil report ki jagah le sakta hai? :: Nahi. Zameen kitna weight utha sakti hai, yeh engineer check karta hai.

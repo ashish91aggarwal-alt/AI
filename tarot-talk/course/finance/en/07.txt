@@ -1,0 +1,45 @@
+@ch 7 | The Hora chart for wealth | Each sign has two halves, and the half in which a planet sits tells you how easily it handles money.
+@can make the Hora chart by hand; sort planets into easy, middling and heavy; use the result as a colour and never as a vote
+>> The D9 chart cuts a sign into nine parts. The chart in this chapter is much simpler, because it cuts a sign into two parts. The old texts use it for only one subject, and that subject is wealth.
+## Two halves in every sign
+A sign has 30 degrees, so each half has 15 degrees. One half belongs to the Sun and the other half belongs to the Moon. The [[Hora chart|the chart, also called D2, that shows whether each planet is in the Sun's half or the Moon's half of its sign]] records which half a planet is in.
+| Sign | First half, 0 to 15 degrees | Second half, 15 to 30 degrees |
+| Odd signs, which are Aries, Gemini, Leo, Libra, Sagittarius and Aquarius | This is the Sun's hora. | This is the Moon's hora. |
+| Even signs, which are Taurus, Cancer, Virgo, Scorpio, Capricorn and Pisces | This is the Moon's hora. | This is the Sun's hora. |
+^ Phaladeepika 3.4; Brihat Parashara Hora Shastra 7.1 to 7.8 gives the Hora chart to wealth
+!remember An odd sign starts with the Sun, and an even sign starts with the Moon. This one line is enough for the whole method.
+===
+## Make it by hand: Farida
+%kundli s=280 chart=farida deg || Take each planet and write its sign and degree. // Ask first whether the sign is odd or even. // Then ask whether the degree is below 15 or above 15.
+%data hora_farida
+Take Jupiter as a check. Virgo is the sixth sign, so it is even. An even sign starts with the Moon's hora. Jupiter is at 15.5 degrees, so it has just crossed into the second half. The second half of an even sign is the Sun's hora.
+!caution A planet very close to 15 degrees can change its hora if the birth time or the app setting changes a little. For a planet between 14.5 and 15.5 degrees, write a small question mark next to the result.
+===
+## What the hora says
+The old texts look at the nature of the planet and the half in which it sits.
+| Group | Malefics: Sun, Mars and Saturn | Benefics: Moon, Mercury, Jupiter and Venus |
+| Easy | They sit in the Sun's hora of an odd sign. | They sit in the Moon's hora of an even sign. |
+| Middling | They sit in the Sun's hora of an even sign. | They sit in the Moon's hora of an odd sign. |
+| Heavy | They sit in the Moon's hora of any sign. | They sit in the Sun's hora of any sign. |
+!rule Brihat Jataka 21.4 to 21.5 :: Malefics in the Sun's hora of odd signs make a person strong and wealthy, able to carry big work. Benefics in the Moon's hora of even signs make a person happy, fortunate and soft in speech. The other two mixed places give middling results, and the opposite places give the lack of these qualities. ~! The verse speaks of all planets together, so a single planet tells only a small part.
+### How to use it for money
+1. Look only at the lord of house 2 and the lord of house 11.
+2. Find whether each lord is easy, middling or heavy.
+3. Add one word to your answer. Do not change the votes.
+%cards 3 || {g}Easy :: The person handles this money without much strain. || {y}Middling :: The result depends on habit and care. || {r}Heavy :: The money comes with effort, so give the person a simple system.
+===
+## Read Farida's hora
+The lord of house 2 is Jupiter. It is a benefic in the Sun's hora, so it is **heavy**. The lord of house 11 is Mercury. It is also a benefic in the Sun's hora, so it is **heavy** too.
+Her birth chart has a beautiful exchange of houses 2 and 11. The hora adds that this wealth will ask for work. Both statements can stand together.
+!example "Farida, the promise of savings is visible in your chart. The Hora chart says that managing the money feels heavy to you. So let us make it lighter. One bank transfer on a fixed date will do the work for you."
+## Practise: Joseph
+%kundli s=280 chart=joseph deg hl=2y,11y || Virgo rises. // The lord of house 2 is **Venus**, and it sits in Capricorn at 15.4 degrees. // The lord of house 11 is the **Moon**, and it sits in Virgo at 17.4 degrees.
+?? In which hora is Venus? :: Capricorn is an even sign, so the first half is the Moon's hora and the second half is the Sun's hora. Venus at 15.4 degrees is in the Sun's hora.
+?? In which hora is the Moon? :: Virgo is even and 17.4 degrees is in the second half, so the Moon is in the Sun's hora.
+?? Which group do they fall in, and which one needs a question mark? :: Both are benefics in the Sun's hora, so both are heavy. Venus is within half a degree of the middle, so it needs a question mark.
+?? Joseph's vote for savings is Medium. Will the hora change it? :: No. The hora only adds a word about effort.
+===
+## Check the whole table
+%data hora_joseph
+## Quick guide: Chapter 7
+%steps Odd or even :: Look at the number of the sign. || First or second half :: Compare the degree with 15. || Sun or Moon :: An odd sign starts with the Sun, and an even sign starts with the Moon. || Easy, middling or heavy :: Compare the planet with the table of three groups.

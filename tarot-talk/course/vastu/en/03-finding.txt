@@ -1,0 +1,58 @@
+@ch 3 | Finding the directions | If the direction is wrong, every later answer is wrong. This chapter shows three ways to find it.
+@can find the centre of a plan; read a phone compass safely; find east with a stick and its shadow; mark nine parts on a home plan
+>> Most mistakes in home reading are mistakes of measurement. Give this step ten quiet minutes in every consultation.
+## Method 1: the compass
+A [[compass|a tool whose needle points to the north]] is present in most phones. In India its north differs from true north by only a small angle, so it is good enough for a home reading.
+!rule Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 152 :: Directions should be fixed with a magnetic compass before buying a plot and again while building.
+%steps Go to the centre :: Stand in the middle of the home, away from the fridge, lift, inverter, iron cupboard and car. || Settle the phone :: Move the phone in the shape of the number 8 a few times. Then hold it flat like a plate. || Face the main door wall :: Turn your body until you look straight out through the wall of the main door. || Read the degree :: Zero is north, 90 is east, 180 is south and 270 is west. Write the number down. || Repeat twice :: Take two more readings from places one metre away. If the three numbers differ by more than 10 degrees, metal is disturbing the compass. || Take the average :: Add the three numbers and divide by three. Around north, add 360 to small numbers such as 4 before you do this.
+!example In Rohan's home the readings are 88, 91 and 94. The total is 273, and 273 divided by 3 is 91. The main door wall faces 91 degrees, which is east.
+===
+## From a degree to a direction
+Each of the eight directions covers 45 degrees. Its range starts 22.5 degrees before its middle and ends 22.5 degrees after it.
+| Direction | Range of degrees |
+| North | 337.5 to 360, and 0 to 22.5 |
+| North-east | 22.5 to 67.5 |
+| East | 67.5 to 112.5 |
+| South-east | 112.5 to 157.5 |
+| South | 157.5 to 202.5 |
+| South-west | 202.5 to 247.5 |
+| West | 247.5 to 292.5 |
+| North-west | 292.5 to 337.5 |
+!remember The home faces the direction that you look at when you walk out of the main door. It is the way out, and it is never the way in.
+!example Kabir walks out of his flat and the compass shows 200 degrees. The number 200 lies between 157.5 and 202.5, so the flat faces south. It is very close to the south-west border, so he should take the reading again.
+===
+## Finding the centre
+%plan s=290 diag || **For a rectangle,** draw a line from each corner to the opposite corner. The lines cross at the centre. // Measure the outer walls. Balconies that stick out are left out of this drawing. // Write "Centre" at the point where the lines meet.
+%plan s=290 ghost shape=0,0:9,0:9,9:4,9:4,6:0,6 diag || **For a home with a missing corner,** first complete the rectangle with a dotted line. Draw the two lines on the full rectangle. // In this picture the south-west corner is missing. The centre still falls inside the home.
+!tip Ask the client for the builder's floor plan. It is quicker and more correct than measuring every room yourself.
+===
+## Marking nine parts
+Once you know the centre and the north, divide the length into three equal parts and the width into three equal parts. You get nine boxes. Each box is one direction, and the box in the middle is the centre.
+%plan s=400 grid=3 r=0,0,3,3,North-west,n;3,0,3,3,North,n;6,0,3,3,North-east,n;0,3,3,3,West,n;3,3,3,3,Centre,p;6,3,3,3,East,n;0,6,3,3,South-west,n;3,6,3,3,South,n;6,6,3,3,South-east,n || This home is 36 feet from west to east and 27 feet from north to south in real life. // 36 divided by 3 is 12, so each box is 12 feet wide. // 27 divided by 3 is 9, so each box is 9 feet deep. // The drawing here is made square only to keep it simple.
+A room often covers two boxes. Give it the direction where most of its floor lies. For a stove, a bed or a door, use the exact place of that one object.
+## When the home is turned
+Some plots do not stand straight with the compass. A wall may face 30 degrees or 60 degrees. In that case the nine-box method becomes rough.
+%plan s=270 rot=40 diag || The small arrow shows the real north. It does not point to the top of the page here. // Stand at the centre, and read the compass towards each room. A room at 135 degrees is in the south-east, wherever it appears on the paper.
+!rule Vyavsayik Vastu by Pramod Kumar Sinha, page 62 :: On a turned plot, keep the building in line with the plot, leave the most open space in the north-east, and keep the south-west corner a right angle.
+===
+## Method 2: the stick and its shadow
+Old builders had no phone. They used a [[gnomon|a straight stick that stands upright on level ground so that its shadow can be marked]]. It is a lovely exercise, and it helps you understand where east and west come from.
+!rule Mayamata 6.1-10 :: Level the ground with water. Set up a straight, round stick at sunrise on a clear day. Draw a circle around it with a radius of twice the length of the stick. Mark the two points where the tip of the shadow touches the circle, once in the morning and once in the afternoon.
+%gnomon 1 || **Step 1.** Take a stick that stands 30 centimetres above the ground. Draw a circle with a radius of 60 centimetres around it. The stick is exactly at the centre.
+%gnomon 2 || **Step 2.** In the morning the shadow is long and falls outside the circle. It slowly becomes shorter. Mark the point where its tip touches the circle. In the afternoon the shadow grows again. Mark the second point where its tip touches the circle.
+===
+%gnomon 3 || **Step 3.** Join the two points. The morning point is on the west side, because the Sun stands in the east in the morning. The line runs from west to east.
+%gnomon 4 || **Step 4.** Take a rope that is longer than half of this line. Draw one curve from each point. The curves cross at two places. Join the two crossings, and this line runs from north to south.
+Manasara 6.29-37 gives a small correction for each month, because the Sun moves a little to the north or south between the two marks. The correction is zero when the Sun is in Taurus or Virgo in that list. For learning, the simple method is enough.
+!rule Vishwakarma Prakash 7.53 :: The true directions must always be found first, before the doors, pillars and foundation are planned.
+===
+## Method 3: the stars and the rising Sun
+!rule Vishwakarma Prakash 7.54-56 :: The nakshatra Krittika rises in the east. On the day when day and night are equal, the point where the Sun rises is also the true east.
+Day and night are nearly equal around 21 March and 23 September. On other days the Sun rises a little to the north or south of east. For this reason, never fix the east only by saying "the Sun comes from this window".
+!caution Never look straight at the Sun. Look at the shadow.
+## Practice
+%plan s=250 grid=3 || Copy these nine boxes on paper. North is at the top. Write the name of each direction. Then mark a stove in the bottom right box, a bed in the bottom left box and a prayer shelf in the top right box.
+?? In which directions are the stove, the bed and the prayer shelf? :: The stove is in the south-east, the bed is in the south-west and the prayer shelf is in the north-east.
+?? Three readings are 356, 2 and 8. What is the average? :: Add 360 to 2 and to 8, and you get 356, 362 and 368. The total is 1086, and one third of it is 362. Take away 360, and the answer is 2 degrees, which is north.
+?? A home faces 300 degrees. Which direction is it? :: It faces north-west, because 300 lies between 292.5 and 337.5.
+?? Why should you stand away from the fridge? :: The iron and the motor in a fridge disturb the compass.
