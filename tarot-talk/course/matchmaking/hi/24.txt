@@ -14,6 +14,26 @@ D9 Lagna lagbhag har 13 minute mein badalta hai. Birth time mein pandrah minute 
 %kundli s=260 lagna=7 t=2:Chandra;4:Surya;5:Guru;6:Mangal,Rahu;9:Budh;10:Shukra;12:Shani,Ketu hl=1g || Yeh Ishita ka D9 chart hai. Lagna Libra hai, aur uska lord bhi Shukra hai.
 %data main_d9
 Taurus se Libra tak ginti 6 hai, aur Libra se Taurus tak 8 hai. Is doori se answer nahi hota. Lekin dono signs ka lord Shukra hai, isliye aap aadha likhenge.
+## Condition aur matlab: D9 ke saath D9
+%list d9-pair
+!if Dono D9 Lagna same hain :: Dono ek jaisi shaadi chahte hain. ^ Modern practice =+3
+!if Dono D9 Lagna 7 aur 7 par hain :: Shaadi ke baare mein har ek doosre ki soch ko poora karta hai. ^ Modern practice =+3
+!if Dono D9 Lagna 5 aur 9, ya 3 aur 11 par hain :: Values aur plans ek doosre ko support karte hain. ^ Modern practice =+2
+!if Dono D9 Lagna 4 aur 10 par hain :: Ghar aur kaam do alag directions mein kheenchte hain. ^ Modern practice =~2
+!if Dono D9 Lagna 2 aur 12, ya 6 aur 8 par hain :: Shaadi ke baare mein dono ki soch alag hai. ~~ Dono signs ka lord ek hi planet hai, ya lords dono taraf se friends hain. ^ Modern practice =-2
+!if D9 mein house 7 ka lord dono ke liye achhi jagah par hai :: Dono kai saal tak apna promise nibha sakte hain. ^ Modern practice =+3
+!if D9 mein house 7 ka lord dono ke liye weak jagah par hai :: Shaadi par poora trust karne se pehle dono ko time chahiye. ^ Modern practice =-3
+!if D9 mein house 7 ka lord ek hi insaan ke liye achhi jagah par hai :: Ek insaan doosre se pehle settled feel karta hai. ^ Modern practice =~2
+### Special combinations
+%list d9-special
+!combo Dono D9 Lagna achhi doori par hain, aur D9 mein house 7 ka lord dono ke liye achhi jagah par hai :: Shaadi ka support dono taraf strong hai. Yeh ek weak kuta se zyada zaroori hai. ^ Modern practice =+4
+!combo D9 ki doori weak hai, aur Graha Maitri 0, ½ ya 1 hai :: Shaadi ke baare mein dono ki soch alag hai, aur is par baat karna mushkil hai. Baat se pehle har ek paanch wishes likhe. ^ Modern practice =-4
+### Jab do facts alag baat kahein
+| Aap kya dekhte hain | Aap kya karte hain |
+| Birth time mein 15 minute ya zyada ki galti ho sakti hai. | Check 9 khaali chhodiye aur sheet ko nau checks se judge kijiye. |
+| Birth charts milte hain, aur D9 charts nahi milte. | Shuruaat aasan hai, aur baad ke saalon ke liye shared plan chahiye. Dono baatein bataiye. |
+### Karan aur Divya ka weighing
+%reading couple=mars list=d9-pair,d9-special rows=3,8
 ## Charts ko topic by topic compare kijiye
 Couple ki life ek score mein nahi samaati. Unka paisa, ghar, do families aur time shared hota hai. Ek baar mein ek house compare kijiye, aur dono charts mein us house ka lord dekhiye.
 | Topic | House | Couple ke liye question |

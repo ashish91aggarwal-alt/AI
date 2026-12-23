@@ -39,6 +39,30 @@ Yahan Aarav aur Ishita ka answer nahi hai. Yeh unka sabse weak check hai. Isse b
 !example Aap aise keh sakte hain. "Aap dono bina bole hamesha ek doosre ko nahi samjhenge. Tay kar lijiye ki aap poochenge, andaza nahi lagayenge."
 %data p3_people
 Gagan ka Lagna lord Budh hai aur Simran ka Lagna lord Shukra hai. Unke paanch soft places hain aur koi hard place nahi hai. {p22} par aapko unka Moon link mila tha.
+## Condition aur matlab: Lagna, unke lords aur elements
+%list rising-pair
+!if Dono Lagna ka lord ek hi planet hai :: Dono duniya se ek hi tarah milte hain. ^ Modern practice =+2
+!if Dono Lagna ke lords dono taraf se friends hain :: Dono ka nature milta hai, aur families aasani se milti hain. ^ Prasna Marga 20.34 =+2
+!if Ek hi lord doosre ko friend maanta hai :: Ek insaan doosre se zyada adjust karta hai. ^ Modern practice =~1
+!if Ek ya dono lords enemy maante hain, aur koi friend nahi maanta :: Dono ek hi din ko ulte tareeke se sambhalte hain. ^ Prasna Marga 20.34 =-2
+!if Dono birth stars ke lords friends hain :: Dono ko ek doosre ka saath pasand hai. ^ Modern practice =+1
+!if Dono charts mein Budh house 12 mein hai :: Dono mein se koi khulkar nahi kehta ki kya galat hai. Baat ke liye har hafte ek ghanta fix kijiye. ^ Modern practice =-1
+!if Dono Lagna ka element same hai :: Dono ek doosre ko jaldi samajhte hain, aur dono ke weak points bhi same hain. ^ Bharatiya Jyotish, page 407 =+1
+!if Ek Lagna fire hai aur doosra air :: Dono ek doosre ko josh dete hain aur aaram karna bhool jaate hain. ^ Bharatiya Jyotish, page 407 =+1
+!if Ek Lagna earth hai aur doosra water :: Dono shaant ghar banate hain. ^ Bharatiya Jyotish, page 407 =+1
+!if Ek Lagna fire hai aur doosra earth :: Ek ko speed chahiye aur doosre ko safety. Book phir bhi is pair ko accept karti hai. ^ Bharatiya Jyotish, page 407 =~1
+!if Ek Lagna water hai, aur doosra fire ya air hai :: Ek ko lagta hai ki uski baat suni nahi gayi, aur book yahan takraav dekhti hai. ^ Bharatiya Jyotish, page 407 =-1
+### Special combinations
+%list rising-special
+!combo Lagna aur Moon signs, dono mein elements ka same takraav hai :: Takraav asli hai, kyunki do baar dikhta hai. Couple ko is par ek sentence dijiye. ^ Bharatiya Jyotish, pages 407 and 408 =-2
+!combo Dono Lagna ke lords friends hain, aur dono Moon signs ke lords bhi friends hain :: Bahar ka style aur andar ka mann, dono milte hain. Families aur couple jaldi settle ho jaate hain. ^ Prasna Marga 20.34, and Jyotish Sarva Sangrah, page 59 =+4
+!combo Dono Lagna ke lords friends nahi hain, aur dono charts mein Budh house 12 mein hai :: Dono ka din alag tareeke se chalta hai, aur koi yeh batata nahi. Har hafte ki fixed baat pehla agreement hai. ^ Modern practice =-3
+### Jab do facts alag baat kahein
+| Aap kya dekhte hain | Aap kya karte hain |
+| Elements aur lords alag baat kehte hain. | Check lords se tay hota hai. Elements se aapko words milte hain. |
+| Dono Lagna ke lords enemies hain, aur dono Moon signs ke lords friends hain. | Dono ek jaisa sochte hain aur alag tareeke se kaam karte hain. Unhe bataiye ki kaam baantein, raay nahi. |
+### Aarav aur Ishita ka weighing
+%reading couple=main list=rising-pair,rising-special rows=4,12
 ?? Kya Budh aur Shukra dono taraf se friends hain? :: Haan. Dono ek doosre ko friend maante hain.
 ?? Teen chhote checks mein se kitne haan kehte hain? :: Teeno haan kehte hain.
 ?? Final sheet par aap kya likhenge? :: Aap haan likhenge.

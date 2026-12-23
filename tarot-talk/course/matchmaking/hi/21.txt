@@ -43,6 +43,36 @@ Ishita ka Shani Aarav ke house 6 mein aata hai. Uska Chandra bhi wahin aata hai,
 | 10 | Woh aapke kaam aur naam ko chhoote hain. |
 | 12 | Woh aapki neend, privacy aur kharch ko chhoote hain. |
 %kundli s=280 chart=pooja || Yeh Pooja ka chart hai. // Vikram ka Lagna Cancer hai. // Yahan Pooja ke har planet ka sign padhiye, aur Cancer se uska house giniye.
+## Condition aur matlab: aapke houses mein partner ke planets
+Yeh list do baar padhiye, har insaan ke liye ek baar. "Aap" woh insaan hai jiska Lagna use ho raha hai.
+%list overlay
+!if Partner ka Chandra aapke house 1 mein hai :: Aapko turant lagta hai ki partner aapko samajhta hai. ^ How to Judge a Horoscope, Volume 2, page 70 =+3
+!if Partner ka Chandra aapke house 5, 7, 9 ya 11 mein hai :: Partner ke moods ke saath rehna aapke liye aasan hai. ^ Modern practice =+2
+!if Partner ka Chandra aapke house 6 ya 8 mein hai :: Partner ki feelings aapko problem lag sakti hain, aur phir jhagda hota hai. Solve karne se pehle suniye. ^ Bharatiya Jyotish, page 407 =-2
+!if Partner ka Shukra aapke house 1, 5, 7, 9 ya 11 mein hai :: Partner pyaar aur khushi laata hai. ^ Modern practice =+2
+!if Partner ka Guru aapke house 1, 5, 7, 9 ya 11 mein hai :: Partner achhi advice deta hai, aur aap use maante hain. ^ Modern practice =+2
+!if Partner ka Mangal aapke house 1 mein hai :: Partner aapko push karta hai. Aap jaldi kaam karte hain aur jaldi behes bhi. ^ Modern practice =-2
+!if Partner ka Mangal aapke house 7 mein hai :: Partner barabari se aapko challenge karta hai. ^ Modern practice =-2
+!if Partner ka Mangal aapke house 8 mein hai :: Shared paisa aur private baatein jhagda ban sakti hain. ^ Modern practice =-2
+!if Partner ka Shani aapke house 1 mein hai :: Partner strict lagta hai. Aapko lagta hai ki koi aap par nazar rakh raha hai, ya aap steady feel karte hain. ^ Modern practice =-2
+!if Partner ka Shani aapke house 7 mein hai :: Partner duty ko seriously leta hai aur pyaar kam dikhata hai. ^ Modern practice =-2
+!if Partner ka Shani aapke house 8 mein hai :: Partner trust aur paise mein sambhalkar chalta hai. ^ Modern practice =-2
+!if Partner ke house 7 ka lord aapke house 1, 5, 7, 9 ya 11 mein hai :: Shaadi ke baare mein partner ki soch aapki life mein fit hoti hai. ^ Modern practice =+2
+!if Partner ke house 7 ka lord aapke house 6 ya 12 mein hai :: Partnership mein duties ya doori aati hai. ^ Astro-secrets and Krishnamurti Padhdhati, Part 1, page 50 =-2
+### Special combinations
+%list overlay-special
+!combo Partner ke Chandra aur Shukra dono aapki soft places mein hain :: Feelings aur pyaar, dono aap tak aasani se pahunchte hain. Partner ka pyaar aap bina words ke samajh jaate hain. ^ Modern practice =+4
+!combo Partner ke Mangal aur Shani dono aapki hard places mein hain :: Aapko ek saath push bhi kiya jaata hai aur roka bhi. Ek topic chuniye jisme aap akele decide karenge. ^ Modern practice =-4
+!combo Partner ka Shani hard place mein hai, aur partner ka Guru soft place mein hai :: Strict words ke saath achhi advice aati hai. Advice pehle aaye, to aap use maan paate hain. ^ Modern practice =~3
+### Jab do facts alag baat kahein
+| Aap kya dekhte hain | Aap kya karte hain |
+| Dono directions milakar soft places hard places se zyada hain. | Is chapter ke chhote check ka answer haan hai. |
+| Soft aur hard places barabar hain, ya hard places zyada hain. | Chhote check ka answer nahi hai. Us ek hard place ka naam bataiye jisme rule chahiye. |
+| Partner ke do planets ek hi house mein aate hain. | Pehle usi house ki baat kijiye. Ek akela planet bas ek remark hai. |
+### Ishita ka weighing, uske houses mein Aarav ke planets ke saath
+%reading couple=main side=b list=overlay,overlay-special rows=4,11
+### Aarav ka weighing, uske houses mein Ishita ke planets ke saath
+%reading couple=main side=g list=overlay,overlay-special rows=3,13
 ?? Pooja ka Shukra Vikram ke chart mein kis house mein aata hai? :: Cancer se Pisces tak ginti 9 hai, isliye woh house 9 mein aata hai. Yeh soft place hai.
 ?? Uske Chandra aur Guru kis house mein aate hain? :: Cancer se Scorpio house 5 hai. Dono soft place mein hain.
 ?? Uska Mangal kis house mein aata hai? :: Vikram ka Lagna Cancer hai, isliye Pooja ka Mangal house 1 mein aata hai. Yeh hard place hai.

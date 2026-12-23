@@ -405,9 +405,9 @@ function rows(v,lists,side){const at={},all=[],who=side?[side==="b"?1:0]:[0,1],a
  const gone=new Set(all.filter(a=>a.on&&a.t.instead).flatMap(a=>a.t.instead.split(",")));
  const hit=all.filter(a=>a.on&&!gone.has(a.id)&&!(gone.has(a.l)));
  const no=k=>hit.filter(a=>a.t[k]&&any((w,i)=>a.t.is(w,i)&&a.t[k](w,i))).map(a=>a.n);
- return {rows:hit.map(a=>a.n),off:no("off"),down:no("down").filter(q=>!no("off").includes(q)),up:no("up")};}
+ return {all:all.filter(a=>a.on).map(a=>a.n),rows:hit.map(a=>a.n),off:no("off"),down:no("down").filter(q=>!no("off").includes(q)),up:no("up")};}
 const line=(couple,lists,side,r)=>`%reading couple=${couple}${side?" side="+side:""} list=${lists.join(",")} rows=${r.rows.join(",")}${["up","down","off"].map(k=>r[k].length?` ${k}=${r[k].join(",")}`:"").join("")}`;
-module.exports={T,facts,rows,line};
+module.exports={facts,rows};
 if(require.main===module){const [dir,mode]=process.argv.slice(2),V=facts(__dirname);let bad=0,num=0;
  for(const f of fs.readdirSync(dir).filter(x=>/^\d+\.txt$/.test(x))){const p=path.join(dir,f),src=fs.readFileSync(p,"utf8");
   // the lists of the book must have as many lines as their tests

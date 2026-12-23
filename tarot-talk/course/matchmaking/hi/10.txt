@@ -28,6 +28,31 @@ Saare pairs mein se aadhe pairs ka Bhakoot zero hota hai. Aise har 100 pairs mei
 ## Books kahan alag baat kehti hain
 Kuchh books mein signs ke kuchh khaas pairs ki list hai jo chhathi aur aathvi doori par bhi allowed hain. Kalaprakasika, Chapter 13, mein Aries aur Virgo, Taurus aur Sagittarius, Libra aur Pisces, Aquarius aur Cancer, Leo aur Capricorn, aur Gemini aur Scorpio allowed hain. Jyotishsar, page 97, mein inhi chhe pairs se bachne ko likha hai. Wahan baaki chhe pairs allowed hain.
 Jab do achhi books ulti baat likhti hain, tab list se faisla nahi ho sakta. Dono lords wala rule kai books mein hai, isliye use hi lagaiye.
+## Condition aur matlab: Bhakoot
+%list bhakoot
+!if Dono Chandra ek sign mein aur alag stars mein hain :: Dono ek hi time par thakte hain aur ek hi time par khush hote hain, aur match achha hai. ^ Prasna Marga 21.4 and 21.16 =+3
+!if Dono Chandra ek sign aur ek hi star mein hain :: Doori achhi hai, aur dono bahut ek jaise hain. {p13} mein same star ka rule padhiye. ^ Jyotishsar, page 97 =+2
+!if Moon signs opposite hain :: Lords enemies hon tab bhi match bahut achha hai. Har ek ke paas woh hai jo doosre mein kam hai. ^ Prasna Marga 21.9 =+3
+!if Moon signs 3 aur 11 par hain :: Dono ek doosre ke plans ko himmat dete hain. ^ Jyotishsar, page 97 =+2
+!if Moon signs 4 aur 10 par hain :: Ek ghar sambhalta hai aur doosra kaam, aur dono apni jagah badal bhi sakte hain. ^ Jyotishsar, page 97 =+2
+!if Moon signs 2 aur 12 par hain :: Jab ek kharch karna chahta hai, tab doosra bachana chahta hai. ~x Dono signs ka lord ek hi planet hai, ya lords dono taraf se friends hain. ^ Agni Purana 121.2 and 121.3 =-3
+!if Moon signs 5 aur 9 par hain :: Belief, padhai ya family badhane par dono ki soch alag hai. ~x Dono signs ka lord ek hi planet hai, ya lords dono taraf se friends hain. ^ Agni Purana 121.2 and 121.3 =-3
+!if Moon signs 6 aur 8 par hain :: Roz ke kaam mein dono ek doosre ko thaka dete hain. ~~ Har sign doosre ka Vasya hai, aur stars opposed nahi hain. ~x Dono signs ka lord ek hi planet hai, ya lords dono taraf se friends hain. ^ Agni Purana 121.2, and Prasna Marga 21.7 and 21.8 =-3
+!if Bride ke Moon sign se ginne par groom ka Chandra sign number 7 se 12 tak kisi sign mein hai :: Southern method mein yeh direction achhi hai. ^ Prasna Marga 21.14 =+1
+!if Bride ke Moon sign se ginne par groom ka Chandra sign number 2, 3, 4, 5 ya 6 mein hai :: Southern method mein yeh direction achhi nahi maani jaati. ~x Dono signs ke lords friends ya same hain. ^ Prasna Marga 21.4 and 21.7 =-1
+!if Bride ka Chandra even sign mein hai, aur groom ka Chandra usse aathve sign mein hai :: Prasna Marga mein chhathi aur aathvi ki yeh doori accept ki gayi hai. Ise naram karne wale remark ki tarah use kijiye. ^ Prasna Marga 21.5 =+1
+### Special combinations
+%list bhakoot-special
+!combo Doori weak hai, lords friends nahi hain, aur stars opposed pair mein hain :: Weakness badh jaati hai, kyunki do rules ek hi baat batate hain. Roz ke kaam ka saaf bantwara chahiye. ^ Prasna Marga 21.10 =-5
+!combo Moon signs 2 aur 12 par bina cancellation ke hain, aur ek chart mein house 2 ka lord Weak hai :: Paisa do baar topic banta hai, isliye couple ko shaadi se pehle monthly plan likhna chahiye. ^ Modern practice =-4
+!combo Doori achhi hai, aur lords friends hain :: Ghar, paisa aur baat cheet, teeno ek hi direction mein chalte hain. ^ Jyotishsar, page 97, and Jyotish Sarva Sangrah, page 59 =+4
+### Jab do facts alag baat kahein
+| Aap kya dekhte hain | Aap kya karte hain |
+| Signs ke ek pair ko ek book allow karti hai aur doosri book mana karti hai. | List ko chhod dijiye aur dono lords se judge kijiye. |
+| Bhakoot 0 hai aur cancel hai. | Total mein 0 hi rakhiye. Final sheet par likhiye ki yeh zero nahi rehta. |
+| Doori 6 aur 8 hai, aur bride se groom tak ki direction achhi hai. | Doori bada fact hai. Direction se bas aapke words naram hote hain. |
+### Aarav aur Ishita ka weighing
+%reading couple=main list=bhakoot,bhakoot-special rows=6,10 off=6,10
 ## Roz ki life mein iska matlab
 %cards 3 || {y}2 aur 12 :: Ho sakta hai ki dono ka saving aur kharch ka tareeka alag ho. Unhe paise ka monthly plan banana chahiye. || {y}5 aur 9 :: Ho sakta hai ki bachche, belief ya padhai par dono ki soch alag ho. Unhe shaadi se pehle in par baat karni chahiye. || {y}6 aur 8 :: Ho sakta hai ki roz ke kaam mein dono ek doosre ko thaka dein. Unhe kaam saaf saaf baantne chahiye.
 ?? Moon signs Gemini aur Capricorn hain. Doori kitni hai? :: Gemini se Capricorn tak 8 hai, aur Capricorn se Gemini tak 6 hai. Yeh Bhakoot dosha hai.

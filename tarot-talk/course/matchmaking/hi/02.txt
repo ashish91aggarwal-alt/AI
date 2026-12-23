@@ -22,6 +22,16 @@ Aapne basic course mein seekha tha ki uncertain birth time ko kaise test karte h
 | Bas subah ya shaam pata hai | Star matching aur planets ke signs use kijiye. Houses aur D9 chhod dijiye. |
 | Bas date pata hai | Dekhiye ki us din Chandra ne nakshatra badla tha ya nahi. Na badla ho tabhi star matching use kijiye. |
 | Kuchh nahi pata | Dono ke liye name star use kijiye, aur saaf boliye ki yeh weak method hai. |
+## Har detail ka match par kya asar hai
+%list birth-details
+!if Dono birth times likhe hue record se aaye hain :: Saare das checks use ho sakte hain, aur dono charts ke houses par trust kiya ja sakta hai. ^ Modern practice =+3
+!if Ek birth time poore ghante mein bataya gaya hai :: Lagna phir bhi sahi ho sakta hai, lekin D9 ka Lagna uncertain hai. Check 9 khaali chhod dijiye. ^ Modern practice =-1
+!if Lagna apne pehle ya aakhri degree mein hai :: Kuchh minute ki galti har house badal deti hai. Match se pehle dono Lagna ko us insaan ki life se compare kijiye. ^ Modern practice =-2
+!if Birth wale din Chandra ne nakshatra badla tha, aur time pata nahi hai :: Do birth stars possible hain. Points mat giniye. ^ Modern practice =-3
+!if Ek insaan birth star batata hai aur doosra name star :: Aise points ki koi value nahi hai. Dono ke liye ek hi type ka star use kijiye. ^ Jyotish Sarva Sangrah, page 67 =-3
+!if Dono ko apna naam hi pata hai :: Name stars compare ho sakte hain, aur result ek halka hint hai. ^ Jyotish Sarva Sangrah, page 67 =+1
+!if Do apps ek hi insaan ka alag birth star dikhate hain :: Woh alag ayanamsha ya alag time use karte hain. Pehle reason dhoondhiye. ^ Modern practice =-2
+!combo Ek time pata nahi hai, aur doosre insaan ka Lagna aakhri degree mein hai :: Dono ke liye houses, D9 aur dashas chhod dijiye. Couple se topics par baat kijiye, aur High, Medium ya Low mat boliye. ^ Modern practice =-4
 ## Name star aur birth star
 [[Birth star|woh nakshatra jisme birth ke time Chandra tha]] match ka sahi base hai. [[Name star|insaan ke naam ki pehli sound se nikala hua nakshatra]] un logon ke liye second choice hai jinhe apni birth details nahi pata.
 !rule Jyotish Sarva Sangrah, page 67 :: Birth star ko birth star se match kijiye, ya name star ko name star se. Dono ko kabhi mix mat kijiye.

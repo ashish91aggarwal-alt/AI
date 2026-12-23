@@ -52,6 +52,43 @@ Isi couple ke ek system mein 36 mein se 21½ points hain aur doosre mein 10 mein
 !rule Prasna Marga 21.15 :: Zyada tar stars ke liye same birth star allowed hai. Jo stars yahan chhode gaye hain, woh Kalaprakasika wale nahi hain. Example ke liye, yahan Rohini, Ardra, Magha aur Hasta chhode gaye hain, jinhe doosri book achha maanti hai.
 Dono books chaar stars par ulti baat likhti hain. Isliye same birth star akele kabhi match ka faisla nahi kar sakta.
 !example Dev aur Tara dono ka star Revati hai. Kalaprakasika mein Revati bahut achhe stars ki list mein hai, isliye unka Dina milta hai.
+## Condition aur matlab: ten agreements
+Is list ki har line ke liye bride ke star se groom ke star tak giniye.
+%list ten
+!if Groom ka star bride ke star se number 2, 4, 6, 8 ya 9 hai :: Dina milta hai. Dono ek doosre ka bhala karte hain. ^ Kalaprakasika, Chapter 13 =+3
+!if Groom ka star bride ke star se number 3, 5 ya 7 hai :: Dina nahi milta, kyunki dono ek doosre ke plans mein chhoti problems laate hain. ~x Ginti 7 hai, aur pair chaar happy pairs mein se ek hai. ^ Kalaprakasika, Chapter 13, and Prasna Marga 21.22 =-3
+!if Groom ka star bride ke star se number 12, 14 ya 16 hai :: Ek hi pada se bachna hai, aur baaki har pada milta hai. Number 12 par pada 1, number 14 par pada 4 aur number 16 par pada 3 se bachiye. ^ Kalaprakasika, Chapter 13 =+1
+!if Groom ka star bride ke star se number 22 hai :: Dina nahi milta. Isi ginti par Mahendra milta hai, isliye result mixed hai. ^ Kalaprakasika, Chapter 13 =~2
+!if Groom ka star bride ke star se number 27 hai :: Dina weak hai. ~~ Dono Chandra ek hi sign mein hain. ^ Kalaprakasika, Chapter 13 =-2
+!if Groom ka star bride ke star se number 4, 7, 10, 13, 16, 19, 22 ya 25 hai :: Mahendra milta hai. Couple ko support aur growth milti hai. ^ Kalaprakasika, Chapter 13, and Prasna Marga 21.24 =+1
+!if Groom ka star bride ke star se number 13 ke aage hai :: Stree Deergha milta hai. Groom bride ko space aur care deta hai. ^ Kalaprakasika, Chapter 13 =+2
+!if Groom ka star bride ke star se number 8 se 13 tak hai :: Stree Deergha beech ka hai. Bride ki wishes ke liye jagah plan karni padti hai. ^ Kalaprakasika, Chapter 13 =~1
+!if Groom ka star bride ke star se number 1 se 7 tak hai :: Stree Deergha nahi milta. Bride ko lag sakta hai ki uski wishes doosre number par aati hain. ^ Kalaprakasika, Chapter 13 =-1
+!if Ek Moon sign doosre ka Vasya hai :: Dono ek doosre ki taraf attract hote hain. ^ Prasna Marga 21.18 =+2
+!if Dono Moon signs ek doosre ke Vasya hain :: Attraction dono taraf se hai. Vasya ka sabse achha result yahi hai. ^ Prasna Marga 21.18 =+2
+!if Koi bhi Moon sign doosre ka Vasya nahi hai :: Attraction saath rehkar dheere dheere badhta hai. ^ Kalaprakasika, Chapter 13 =-1
+### Special combinations
+%list ten-special
+!combo Das mein se paanch ya zyada milte hain, aur unme Dina aur Rajju hain :: Southern method match ko accept karta hai, aur uske do main points present hain. ^ Kalaprakasika, Chapter 13 =+4
+!combo Paanch ya zyada milte hain, lekin Dina aur Rajju dono nahi milte :: Number kaafi hai, lekin do main points nahi hain. Ise mixed result kahiye. ^ Kalaprakasika, Chapter 13 =~4
+!combo Paanch se kam milte hain, aur Moon signs ke lords friends ya same hain, ya signs opposite hain :: Is method mein jo agreements nahi mile, unhe chhoda ja sakta hai. ^ Kalaprakasika, Chapter 13 =~3
+!combo Paanch se kam milte hain, aur lords friends nahi hain :: Southern method match ko support nahi karta. Jo family yeh method maanti hai, use saaf bataiye aur poore charts dikhaiye. ^ Kalaprakasika, Chapter 13 =-4
+### Condition aur matlab: same star ya agla star
+%list same-star
+!if Dono ka star Rohini, Ardra, Magha, Hasta, Vishakha, Shravana, Uttara Bhadrapada ya Revati hai :: Kalaprakasika is pair ko excellent maanti hai. ^ Kalaprakasika, Chapter 13 =+2
+!if Dono ka star Ashwini, Krittika, Mrigashira, Punarvasu, Pushya, Purva Phalguni, Uttara Phalguni, Chitra, Anuradha, Purva Ashadha ya Uttara Ashadha hai :: Book is pair ko theek maanti hai. ^ Kalaprakasika, Chapter 13 =+1
+!if Dono ka star Bharani, Ashlesha, Swati, Jyeshtha, Mula, Dhanishta, Shatabhisha ya Purva Bhadrapada hai :: Book is pair ko achha nahi maanti, kyunki dono ki habits itni same hain ki ek doosre ko balance nahi karti. ^ Kalaprakasika, Chapter 13 =-2
+!if Same star do signs mein aata hai, aur groom ka pada pehle aata hai :: Order achha hai. ^ Kalaprakasika, Chapter 13 =+1
+!if Dono Chandra ek sign mein hain, aur groom ka star pehle aata hai :: Order achha hai. ^ Kalaprakasika, Chapter 13 =+1
+!if Dono Chandra ek sign mein hain, aur bride ka star pehle aata hai :: Order weak hai. Teen pairs par yeh rule nahi lagta: Bharani aur Krittika, Pushya aur Ashlesha, aur Dhanishta aur Shatabhisha. ^ Kalaprakasika, Chapter 13 =-1
+!if Groom ka star bride ke star ke theek baad wala star hai :: Bride ka star Ashwini, Krittika, Mrigashira, Magha, Hasta, Swati, Purva Ashadha ya Shatabhisha ho, to yeh accept hai. ^ Kalaprakasika, Chapter 13 =~1
+### Jab do facts alag baat kahein
+| Aap kya dekhte hain | Aap kya karte hain |
+| Paanch se kam milte hain, aur 36 points 18 se zyada hain. | Dono systems alag questions poochte hain. Family ko dono results bataiye aur decision poore charts se kijiye. |
+| Writers alag alag agreement ko sabse pehla maante hain. | Family jis book ko maanti hai, usi ka order lijiye. |
+| Kalaprakasika same star ki tareef karti hai, aur Prasna Marga use chhod deti hai. | Likhiye ki books alag baat kehti hain, aur ise couple ke liye ya couple ke against mat giniye. |
+### Aarav aur Ishita ka weighing
+%reading couple=main list=ten,ten-special,same-star rows=2,9,12,15
 ?? Groom ka star number 12 hai aur bride ka star number 18 hai. Bride se groom tak ginti kya hai? :: 12 minus 18 plus 1 ka answer minus 5 hai. 27 add kijiye to ginti 22 hai.
 ?? Ginti 22 ka Dina aur Mahendra ke liye kya matlab hai? :: 22 par Dina nahi milta, aur Mahendra milta hai.
 ?? Bride ke star se groom ke star tak ginti 10 hai. Stree Deergha kya hai? :: Yeh beech ka hai, kyunki 10 number 8 aur 13 ke beech mein aata hai.

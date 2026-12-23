@@ -28,6 +28,98 @@ Chauthe signal ke liye D9 chart ka Lagna lijiye aur wahan house 7 ka lord dhoond
 Aarav ka chart shaadi ko Ishita ke chart se zyada aasani se support karta hai. Ishita ka Shukra Weak hai, isliye use pyaar maangna mushkil lag sakta hai. Aarav ka Shukra Strong hai, isliye woh pyaar aasani se dikha sakta hai. Yeh dono facts unhe bataiye, kyunki dono ek doosre ki help kar sakte hain.
 !rule Brihat Parashara Hora Shastra 18.1 :: House 7 ka lord apne sign mein ya exalted ho, to partner se poori khushi milti hai.
 !rule Prasna Marga 20.24 :: House 7 mein uska lord ya soft planets hon ya use dekhte hon, aur house 7 ka lord aur Shukra achhi jagah par hon, to partner achhe nature ka hota hai.
+## Condition aur matlab: house 7 ka lord
+%list seven-lord
+!if {L7@1} :: Yeh insaan har plan mein partner ko saath chahta hai. Partner aksar pehle se jaan pehchaan wala hota hai. ^ How to Judge a Horoscope, Volume 2, page 9 =+3
+!if {L7@2} :: Shaadi aur family ka paisa jude hue hain, isliye jaldi tay kijiye ki paisa kaise share hoga. Ho sakta hai ki yeh insaan baatein taale. ^ Brihat Parashara Hora Shastra 24.74 =~3
+!if {L7@3} :: Dono saath ki mehnat, travel aur baat cheet se kareeb aate hain. ^ Bharatiya Jyotish, page 333 =+3
+!if {L7@4} :: Ghar aur comfort shaadi ka center hain. Ho sakta hai ki partner apne decisions khud lena chahe. ^ How to Judge a Horoscope, Volume 2, page 9 =+3
+!if {L7@5} :: Pyaar aur saath ki khushi strong hai, aur partner mature hai. ^ How to Judge a Horoscope, Volume 2, page 10 =+3
+!if {L7@6} :: Roz ke kaam aur behes rishte ka test lete hain, isliye gusse ke liye ek rule chahiye. ~~ {L7=own or L7=exalted} ^ Brihat Parashara Hora Shastra 18.2 and 24.78 =-3
+!if {L7@7} :: Partner fair hai aur uski respect hoti hai, aur shaadi sach mein support deti hai. ^ How to Judge a Horoscope, Volume 2, page 10 =+3
+!if {L7@8} :: Private baaton aur shared paise mein khulkar baat karni padti hai, aur trust dheere badhta hai. ~~ {L7=own or L7=exalted} ^ Brihat Parashara Hora Shastra 18.2 =-3
+!if {L7@9} :: Partner achhi advice aur ek jaisa belief laata hai. ^ How to Judge a Horoscope, Volume 2, page 11 =+3
+!if {L7@10} :: Partner aksar kaam karta hai aur career mein help karta hai. Shaadi ke liye time plan karna padta hai. ^ How to Judge a Horoscope, Volume 2, page 11 =+3
+!if {L7@11} :: Friendship aur fayda shaadi se aate hain. ^ How to Judge a Horoscope, Volume 2, page 11 =+3
+!if {L7@12} :: Doori, neend ya kharch rishte ka test le sakte hain. Foreign mein life bhi possible hai. ~~ {L7=own or L7=exalted} ^ Brihat Parashara Hora Shastra 18.2 =-3
+### Is lord ki strength aur iske saath baithe planets
+%list seven-lord-state
+!if {L7=own or L7=exalted} :: Partner se khushi milti hai. ^ Brihat Parashara Hora Shastra 18.1 =+3
+!if {L7=debilitated or L7=combust} :: Yeh insaan kam ummeed rakhta hai aur apni zaroorat kam batata hai. Use saaf saaf maangne ke liye himmat dijiye. ^ Brihat Parashara Hora Shastra 18.4 and 18.5 =-3
+!if {benefic+L7} :: Partner kind hai, aur problem jaldi theek ho jaati hai. ^ Prasna Marga 20.26 =+2
+!if {benefic>L7} :: Bahar se kind help shaadi tak pahunchti hai. Partner use accept karta hai. ^ Prasna Marga 20.26 =+1
+!if {malefic+L7} :: Partner par koi bojh hai ya uski baat tez hoti hai. Judge karne ki jagah bojh baant lijiye. ~~ {Jupiter>L7} ^ Brihat Parashara Hora Shastra 18.4 =-2
+!if {Jupiter>L7} :: Partner loyal hai, aur advice maani jaati hai. ^ Prasna Marga 20.28 =+1
+!if {L1+L7} :: Yeh insaan partnership mein poora feel karta hai, aur partner mature hai. ^ Jataka Parijata 14.19 =+2
+!if {L1<>L7} :: Insaan aur partnership apni jagah badal lete hain. Shaadi aasani se tay hoti hai, aur dono ek doosre ki life mein hissa lete hain. ^ Prasna Marga 17.16 =+3
+### Lord ke special combinations
+%list seven-lord-special
+!combo {L7=exalted & benefic@7 & L1=strong} :: Pyaar bhari family life ki yeh sabse achhi pictures mein se ek hai. ^ Brihat Parashara Hora Shastra 18.14 and 18.15 =+5
+!combo {Moon@7 & L7@12 & Venus=weak} :: Yeh insaan partnership ke andar akela feel karta hai. Partner ko aksar poochna aur sunna chahiye. ^ Brihat Parashara Hora Shastra 18.18 =-5
+!combo {L1>L7 & L7>L1} :: Dono lords ek doosre ko dekhte hain, aur bahut pyaar dikhta hai. ^ Hora Ratnam 7z.28 =+4
+!combo {L2@1,4,5,7,9,10 & L7@1,4,5,7,9,10 & L12@1,4,5,7,9,10 & Jupiter>L7} :: Family, partnership aur private life ek doosre ko support karte hain. ^ Phaladeepika 10.10 =+4
+!combo {L7@3,6,10,11 & Venus@3,6,10,11} :: Shaadi ke baad mehnat se life behtar hoti hai. ^ Prasna Marga 20.59 =+4
+!combo {L1=weak & L2=weak & L7=weak & Venus=weak} :: Shaadi ke baad shuruaat slow ho sakti hai. Strength partner ke chart se aani chahiye. ^ Prasna Marga 20.64 =-5
+## Condition aur matlab: house 7 mein planets
+%list seven-planets
+!if {Sun@7} :: Partner capable hai, guests ka achha dhyan rakhta hai aur control apne haath mein rakhna chahta hai. Yahan respect sabse zaroori hai. ^ Graha Vichaar, page 48 =~2
+!if {Moon@7} :: Yeh insaan kind hai aur partner ke liye jhuk jaata hai. Ghar ka mahaul moods se banta hai. ^ Jataka Parijata 8.79 =+2
+!if {Mars@7} :: Jhagde aur misunderstanding aksar aate hain. ~~ {benefic>7} ^ How to Judge a Horoscope, Volume 2, page 69 =-2
+!if {Mercury@7} :: Partner achhi baat karta hai, jaldi seekhta hai aur modest hai. ^ Hora Ratnam 3.55 =+2
+!if {Jupiter@7} :: Yeh insaan partner se juda rehta hai, aur partner achhe nature ka aur loyal hai. ^ Jataka Tattva K.100 and K.106 =+2
+!if {Venus@7} :: Partner charming, kind aur sachcha hai. ^ Hora Ratnam 3.79 =+2
+!if {Saturn@7} :: Shaadi stable hai, aur partner words mein pyaar kam dikhata hai. ^ How to Judge a Horoscope, Volume 2, page 69 =~2
+!if {Rahu@7} :: Even sign mein partner pyaar karne wala hai, aur yeh insaan kaam mein azaadi chahta hai. ^ Graha Vichaar, page 481 =~2
+!if {Ketu@7} :: Yeh insaan kabhi kabhi khud mein chala jaata hai, aur shaadi ki khushi ka dhyan rakhna padta hai. ^ Jataka Parijata 8.81 =-2
+!if {7=empty} :: House 7 ka lord padhiye. Khaali house ka matlab yeh nahi hai ki shaadi nahi hogi. ^ Prasna Marga 20.3 =~1
+!if {Jupiter>7} :: Partner loyal hai, aur shaadi ko achhi advice milti hai. ^ Prasna Marga 20.28 =+1
+!if {Mars>7} :: Gussa bahar se aa sakta hai, jaise kaam ya family se. ~~ {Jupiter>7} ^ How to Judge a Horoscope, Volume 2, page 69 =-1
+!if {Saturn>7} :: Shaadi duty aur patience ke saath aati hai, aur pyaar bolkar batana padta hai. ~~ {Jupiter>7} ^ How to Judge a Horoscope, Volume 2, page 69 =-1
+### House 7 mein special combinations
+%list seven-planets-special
+!combo {Moon@7 & Jupiter@7} :: Married life smooth aur khush hai. ^ How to Judge a Horoscope, Volume 2, page 18 =+4
+!combo {Moon@7 & Jupiter>7} :: Married life smooth aur khush hai. ^ How to Judge a Horoscope, Volume 2, page 18 =+4
+!combo {Venus@7 & Mars@7 & Mercury@7} :: Shaadi stable hai, aur dono kaam mein successful hain. ^ How to Judge a Horoscope, Volume 2, page 19 =+4
+!combo {Venus@7 & Saturn@7} :: Patience shaadi ko stable banata hai. Yeh insaan partner se juda rehta hai. ^ How to Judge a Horoscope, Volume 2, page 19, and Bhavartha Ratnakara 6.10 =+4
+!combo {Venus@7 & Sun@7 & Venus=weak} :: Attraction kam hai, aur dono ek doosre se door ho sakte hain. Har din ek chhota sa pyaar bhara kaam help karta hai. ^ How to Judge a Horoscope, Volume 2, page 19 =-4
+!combo {Saturn@7 & Jupiter>7} :: Shaadi tiki rehti hai. Purani hurt par baat karni chahiye, kyunki woh andar reh jaati hai. ^ How to Judge a Horoscope, Volume 2, page 19 =+4
+!combo {Mercury@7 & Saturn@7 & Mercury=strong} :: Partner padha likha aur refined hai. ^ How to Judge a Horoscope, Volume 2, page 20 =+4
+!combo {Mars@7 & Jupiter@7} :: Shaadi aksar der se hoti hai, aur achhi advice garmi ko thanda karti hai. Der hone se shaadi ki quality ka pata nahi chalta. ^ Manglik Dosh: Karan aur Nivaran, page 7 =~3
+!combo {Mars@7 & Saturn@7} :: Shaadi aksar der se hoti hai, aur couple ko behes khatam karne ka saaf tareeka chahiye. Der hone se shaadi ki quality ka pata nahi chalta. ^ Manglik Dosh: Karan aur Nivaran, page 7 =-4
+## Condition aur matlab: Shukra
+%list seven-venus
+!if {Venus=own or Venus=exalted} :: Yeh insaan pyaar de sakta hai aur le bhi sakta hai. ^ Prasna Marga 20.24 =+2
+!if {Venus=debilitated or Venus=combust} :: Yeh insaan pyaar feel karta hai aur kam tareekon se dikhata hai. ^ Prasna Marga 20.64 =-2
+!if {Venus+Jupiter} :: Pyaar respect ke saath aata hai. ^ Prasna Marga 20.28 =+2
+!if {Jupiter>Venus} :: Pyaar samajhdari ke saath chalta hai. ^ Prasna Marga 20.28 =+1
+!if {malefic+Venus} :: Pyaar ke saath koi condition ya darr juda hota hai. ^ Brihat Parashara Hora Shastra 18.3 =-2
+!if {Venus+Mars} :: Pyaar aur desire strong hain aur khulkar dikhte hain. ~+ {Jupiter>Venus} ^ How to Judge a Horoscope, Volume 2, page 65 =~2
+%list seven-venus-special
+!combo {Venus+Mars & Jupiter>Venus} :: Strong energy kisi kaam ki cheez mein lagti hai. ^ How to Judge a Horoscope, Volume 2, page 64 =+4
+!combo {Venus=strong & L7=strong} :: Is insaan mein partner ki wish bhi hai aur shaadi nibhane ki ability bhi. ^ Prasna Marga 20.24 =+4
+!combo {Venus=weak & L7=weak} :: Is insaan ko doosron se zyada reassurance chahiye. Patience wala partner bahut farak laata hai. ~~ {Jupiter>7} ^ Prasna Marga 20.64 =-4
+### Jab do facts alag baat kahein
+| Aap kya dekhte hain | Aap kya karte hain |
+| Lord ka house weak hai, aur uska sign strong hai. | Sign ability dikhata hai, aur house dikhata hai ki mehnat kahan karni hai. Is signal ko Middle likhiye. |
+| House 7 mein soft aur harsh planets saath mein hain. | Aadha point likhiye. Pehle kind baat boliye aur phir mushkil baat. |
+| House 7 mein harsh planet hai aur woh usi house ka lord hai. | Woh partner ki help karta hai, isliye use harsh mat giniye. Yeh rule Phaladeepika 10.6 ka hai. |
+| List ki ek line kuchh kehti hai, aur poora chart kuchh aur. | Poora chart jeetta hai. How to Judge a Horoscope ke writer ne page 12 par yahi warning di hai. |
+### Aarav ka weighing
+%reading chart=aarav list=seven-lord,seven-lord-state,seven-lord-special,seven-planets,seven-planets-special,seven-venus,seven-venus-special
+### Ishita ka weighing
+%reading chart=ishita list=seven-lord,seven-lord-state,seven-lord-special,seven-planets,seven-planets-special,seven-venus,seven-venus-special
+## Condition aur matlab: dono sides saath mein
+%list two-sides
+!if Dono sides ka answer haan hai :: Dono log shaadi nibha sakte hain. Iska weight kam star total se zyada hai. ^ How to Judge a Horoscope, Volume 2, page 66 =+4
+!if Ek side ka answer haan hai, aur doosri ka aadha :: Shuru mein ek insaan zyada support deta hai, aur doosra seekh sakta hai. ^ KP Reader 4, introduction on marriage =+3
+!if Dono sides ka answer aadha hai :: Regular mehnat se dono achhi shaadi bana sakte hain. ^ KP Reader 4, introduction on marriage =~3
+!if Ek side ka answer haan hai, aur doosri ka nahi :: Strong insaan zyada sambhalega. Is kaam ko naam dijiye aur fair tareeke se baantiye. ^ KP Reader 4, introduction on marriage =~3
+!if Ek side ka answer aadha hai, aur doosri ka nahi :: Dono ko ek hi time par help chahiye. Jaldi shaadi se dheere steps behtar hain. ^ KP Reader 4, introduction on marriage =-3
+!if Dono sides ka answer nahi hai :: Dono ko ek hi time par patience chahiye. Ek doosre ko jaanne ke liye zyada time lene ki advice dijiye. ^ KP Reader 4, introduction on marriage =-4
+!if Shukra ek chart mein Strong hai aur doosre mein Weak :: Ek doosre ko sikha sakta hai ki pyaar kaise dikhate hain. ^ Prasna Marga 20.24 =+2
+!if Dono charts mein Shukra Weak hai :: Dono intezaar karte hain ki doosra shuru kare. Tay kijiye ki kis din kaun shuru karega. ^ Prasna Marga 20.64 =-2
+!if Dono charts mein house 7 ko harsh planets hi chhoote hain :: Shaadi par pressure dono ke liye jaana pehchaana hai. Ek writer dono taraf weak house hone ko balance maanta hai. ^ How to Judge a Horoscope, Volume 2, page 27 =~2
+%reading couple=main list=two-sides rows=2,7
 ## Tension ke teen signs
 Families kabhi kabhi "divorce yogas" ki list laati hain. Koi ek planet shaadi khatam nahi kar sakta. Books mein kuchh placements hain jinme zyada patience chahiye, aur aapko unka pata hona chahiye.
 !rule How to Judge a Horoscope, Volume 2, page 69 :: House 7 mein Mangal ho aur kisi soft planet ki nazar na ho, to jhagde aur misunderstanding ho sakti hai.

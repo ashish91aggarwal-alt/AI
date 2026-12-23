@@ -20,6 +20,38 @@
 ## Ishita, haath se check ki hui
 %steps Sign :: Uska Mangal Virgo mein hai. Yeh Mangal ka apna sign nahi hai, isme Mangal exalted nahi hota, aur yeh Leo ya Aquarius bhi nahi hai. Aage badhiye. || House aur sign :: Dosha Chandra se gine hue house 7 se aata hai. Table mein house 7 ke liye Cancer aur Capricorn allowed hain. Virgo wahan nahi hai. Aage badhiye. || Guru aur Chandra :: Guru Capricorn mein hai. Uski nazar apne se paanchve, saatve aur nauve sign par jaati hai. Capricorn se nauva sign Virgo hai. Isliye Guru Mangal ko dekhta hai, aur dosha cancel hai. || Result :: Likhiye "Dosha, Guru se cancel".
 %aspect Jupiter 5,7,9 || Guru apne se paanchve, saatve aur nauve house ko dekhta hai. // Box 1 mein Capricorn rakhiye. Tab box 9 mein Virgo aata hai, jahan Ishita ka Mangal hai.
+## Condition aur matlab: dosha kis se cancel hota hai
+%list mars-cancel
+!if {Mars=own} :: Mangal apne sign mein hai, isliye dosha nahi hai. Mangal ki strength kaam aur protection mein lagti hai. ^ KP Reader 4, chapter on the mitigation of Mars =+3
+!if {Mars=exalted} :: Mangal exalted hai, isliye dosha nahi hai. Is insaan mein energy hai aur woh use control kar sakta hai. ^ KP Reader 4, chapter on the mitigation of Mars =+3
+!if {Mars@Leo,Aquarius} :: In do signs mein dosha nahi hota. ^ How to Judge a Horoscope, Volume 2, page 70 =+3
+!if {Mars+Jupiter} :: Dosha cancel hai. Achhi advice is insaan tak time par pahunchti hai. ^ How to Judge a Horoscope, Volume 2, page 70 =+3
+!if {Mars+Moon} :: Dosha cancel hai. Gussa jitni jaldi aata hai, utni jaldi chala jaata hai. ^ How to Judge a Horoscope, Volume 2, page 70 =+3
+!if {Jupiter>Mars} :: Dosha cancel hai. Gussa badhne par yeh insaan kisi bade ki baat sunta hai. ^ KP Reader 4, chapter on the mitigation of Mars =+3
+!if {Mars@4 & Mars@Aries,Scorpio} :: House 4 ka dosha is sign se cancel hota hai. ^ How to Judge a Horoscope, Volume 2, page 70 =+3
+!if {Mars@7 & Mars@Cancer,Capricorn} :: House 7 ka dosha is sign se cancel hota hai. ^ How to Judge a Horoscope, Volume 2, page 70 =+3
+!if {Mars@8 & Mars@Sagittarius,Pisces} :: House 8 ka dosha is sign se cancel hota hai. ^ How to Judge a Horoscope, Volume 2, page 70 =+3
+!if {Mars@12 & Mars@Taurus,Libra} :: House 12 ka dosha is sign se cancel hota hai. ^ How to Judge a Horoscope, Volume 2, page 70 =+3
+!if {Mars@2 & Mars@Gemini,Virgo} :: House 2 ka dosha is sign se cancel hota hai. ^ How to Judge a Horoscope, Volume 2, page 70 =+3
+## Woh reasons jo kuchh writers hi maante hain
+Inhe remarks ki tarah likhiye. Inme se kisi ek ke bharose dosha cancel mat kijiye.
+%list mars-disputed
+!if {Mars+Mercury or Mercury>Mars} :: Ek writer dosha cancel karta hai, kyunki saaf soch gusse ko thanda karti hai. ^ KP Reader 4, chapter on the mitigation of Mars =+1
+!if {Mars+Saturn or Saturn>Mars} :: Kuchh writers dosha cancel karte hain, kyunki Shani Mangal ko slow karta hai. Ho sakta hai ki yeh insaan gussa lambe time tak rakhe. ^ KP Reader 4, chapter on the mitigation of Mars =~1
+!if {Mars+Rahu or Mars+Ketu} :: Kuchh writers dosha cancel karte hain. Aisa gussa pehle se samajhna mushkil hota hai, isliye yeh reason sabse aakhir mein use kijiye. ^ KP Reader 4, chapter on the mitigation of Mars =~1
+!if {Mars@Cancer} :: Kuchh writers har house mein dosha cancel karte hain. Mangal yahan debilitated hai, isliye pehle house wala table dekhiye. ^ KP Reader 4, chapter on the mitigation of Mars =~1
+### Special combinations
+%list mars-cancel-special
+!combo {Mars=own & Jupiter>Mars} :: Do strong reasons ek hi baat kehte hain, isliye topic khatam hai. Family ko bataiye ki ab kuchh karna baaki nahi hai. ^ KP Reader 4, chapter on the mitigation of Mars =+4
+!combo {Mars@Leo,Aquarius & Jupiter>Mars} :: Do strong reasons ek hi baat kehte hain, isliye topic khatam hai. Family ko bataiye ki ab kuchh karna baaki nahi hai. ^ How to Judge a Horoscope, Volume 2, page 70 =+4
+### Jab do facts alag baat kahein
+| Aap kya dekhte hain | Aap kya karte hain |
+| Dosha Lagna se cancel hai, lekin Chandra se nahi. | Dekhiye ki reason ek house ka hai ya Mangal ka apna hai. Leo jaisa sign, ya Guru ki nazar, har starting point se kaam karti hai. |
+| Ek strong reason hai aur ek aisa reason hai jise sab nahi maante. | Strong wala reason hi bataiye. |
+| Doosra astrologer lambi list use karta hai. | Dono results dikhaiye, aur bataiye ki kaun si list kisne use ki hai. |
+### Nikhil ka weighing
+%reading chart=nikhil list=mars-rising,mars-moon,mars-cancel,mars-disputed,mars-cancel-special
+Pressure ki har line cancel hai, isliye uske points 0 hain. Weighing mein cancellation aise dikhti hai.
 ## Cancellation jinme zyada dhyan chahiye
 Kuchh lists zyada lambi hain. KP Reader 4 har movable sign mein aur friend ke sign mein bhi Mangal ko chhod deti hai. Har list ki har line lagaenge to lagbhag kisi ka dosha nahi bachega. Ek bhi nahi lagaenge to aadhe logon mein dosha rahega.
 !tip Ek list chuniye aur dono charts ke liye wahi rakhiye. Is chapter ke teen steps kaafi hain. Agar family ke apne astrologer doosri list use karte hain, to dono results shaanti se dikhaiye.

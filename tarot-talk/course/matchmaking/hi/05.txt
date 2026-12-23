@@ -25,6 +25,28 @@ Aries Four-legged group mein hai aur Pisces Water group mein hai. Dono groups al
 %facts Varna: 1 mein se 0; Vashya: 2 mein se 1; Ab tak total: 3 mein se 1
 ## Roz ki life mein in dono ka matlab
 Varna ka point kam ho to ho sakta hai ki dono log kaam mein alag cheezon ko value dete hon. Vashya ka point kam ho to ho sakta hai ki dono mein se koi aasani se na jhukta ho. Dono chhote signals hain, isliye inki baat tabhi kijiye jab koi bada check bhi wahi kahe.
+## Condition aur matlab: Varna aur Vashya
+%list varna-vashya
+!if Groom ka rank bride ke rank ke barabar ya usse upar hai :: Dono kaam aur duty ko ek jaisi value dete hain, aur point milta hai. ^ Jyotishsar, pages 94 and 95 =+1
+!if Groom ka rank bride ke rank se neeche hai :: Dono kaam, paisa aur ideals ko alag order dete hain. Is par baat kijiye ki life ke kis phase mein kiska plan pehle aayega. ~x Dono Moon signs ke lords friends hain, isliye gaya hua point maaf ho jaata hai. ^ Jyotishsar, pages 94 and 95, and Jyotish Sarva Sangrah, page 59 =-1
+!if Dono Chandra fire signs mein hain :: Dono jaldi decide karte hain. Shuruaat achhi hoti hai, aur unhe tay karna hai ki kaam poora kaun karega. ^ Jyotishsar, pages 94 and 95 =~1
+!if Dono Chandra earth signs mein hain :: Dono ko proof aur safety chahiye. Woh dheere dheere steady life banate hain aur dheere badalte hain. ^ Jyotishsar, pages 94 and 95 =~1
+!if Dono Chandra air signs mein hain :: Dono baat karke decide karte hain. Unhe ek date chahiye jis din tak baat decision ban jaaye. ^ Jyotishsar, pages 94 and 95 =~1
+!if Dono Chandra water signs mein hain :: Dono feeling se decide karte hain. Woh hurt ko jaldi samajhte hain, aur ek ko paisa bhi ginna hoga. ^ Jyotishsar, pages 94 and 95 =~1
+!if Dono Chandra ek hi Vashya group mein hain :: Ek doosre ke liye jhukna aasan hota hai, kyunki dono ek hi tarah react karte hain. ^ Jyotish Sarva Sangrah, pages 46 and 47 =+1
+!if Ek Chandra Human group mein hai aur doosra Leo mein :: Dono mein se koi aasani se nahi jhukta. Har ek ko ek aisa area chahiye jisme wahi decide kare. ^ Jyotish Sarva Sangrah, pages 46 and 47 =-1
+!if Dono Chandra kisi aur pair ke groups mein hain :: Kuchh baaton mein ek jhukta hai aur kuchh mein doosra. Zyada tar couples mein yahi hota hai. ^ Jyotish Sarva Sangrah, pages 46 and 47 =~1
+### Special combination
+%list varna-vashya-special
+!combo Varna 0 hai aur Vashya 0 hai :: Ghar mein lead kaun karega, yeh topic khula hai. Shaadi se pehle decisions ko topic ke hisaab se baant lijiye. ~~ Dono Moon signs ke lords friends hain. ^ Modern practice =-2
+!combo Varna 1 hai aur Vashya 2 hai :: Duty nibhana aur jhukna, dono aasan hain. Couple chhoti baatein lambi behes ke bina sulajha leta hai. ^ Jyotishsar, page 94, and Jyotish Sarva Sangrah, page 46 =+2
+### Jab do facts alag baat kahein
+| Aap kya dekhte hain | Aap kya karte hain |
+| Do apps mein 1 ya 2 points ka farak hai. | Pehle unke Vashya tables compare kijiye. Match khud nahi badla hai. |
+| Varna 0 hai aur Graha Maitri 5 hai. | Graha Maitri ko follow kijiye. Jyotish Sarva Sangrah, page 59, mein lords ki friendship Varna ko maaf karti hai. |
+| Vashya 2 hai, aur Gana 0 hai. | Gana bada fact hai. Boliye ki roz ki baatein aasan hain aur gusse ke liye ek rule chahiye. |
+### Aarav aur Ishita ka weighing
+%reading couple=main list=varna-vashya,varna-vashya-special rows=2,9 off=2
 ## Practice
 %data low_people
 ?? Vikram aur Pooja ko Varna kya deta hai? :: Virgo earth sign hai aur uska rank 2 hai. Scorpio water sign hai aur uska rank 4 hai. Vikram ka rank kam hai, isliye Varna 0 deta hai.

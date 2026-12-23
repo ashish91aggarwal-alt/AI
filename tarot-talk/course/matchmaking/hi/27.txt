@@ -13,6 +13,23 @@ Nikhil aur Sneha ke 36 mein se 33 points hain. Bahut log usi din shaadi tay kar 
 %data low_result
 Vikram aur Pooja ke 36 mein se 13 points hain. Dono ke marriage signals strong hain, aur unke moods ek doosre ko shaant karte hain. Stars dikhate hain ki unka pehla reaction alag hota hai. Charts dikhate hain ki dono shaadi ko nibha sakte hain.
 !example Aap unse aise keh sakte hain. "Haan, aapke charts lambi shaadi ko support karte hain. Lekin aap dono ka gussa alag hai aur aapke points kam hain. Isliye react karne se pehle ek doosre ko time dijiye."
+## Condition aur matlab: jab match ke do parts alag baat kahein
+%list disagree
+!if Stars haan kehte hain, aur Charts nahi kehta hai :: Pehle kuchh mahine aasan lagte hain, aur baad mein roz ki life mein zyada mehnat lagti hai. Charts par zyada trust kijiye. ^ How to Judge a Horoscope, Volume 2, page 66 =-3
+!if Stars nahi kehte hain, aur Charts haan kehta hai :: Pehla reaction alag hota hai, aur shaadi phir bhi steady ho sakti hai. Charts par zyada trust kijiye. ^ How to Judge a Horoscope, Volume 2, page 66 =+3
+!if Stars aur Charts haan kehte hain, aur Time nahi kehta hai :: Match achha hai, aur aane wale saal bhaari hain. Plan badaliye, partner nahi. ^ KP Reader 4, chapter on the meeting of two dashas =+3
+!if Stars aur Charts nahi kehte hain, aur Time haan kehta hai :: Shaant saal couple ko mushkil topics par kaam karne ka time dete hain. ^ KP Reader 4, chapter on the meeting of two dashas =-3
+!if Graha Maitri mein mann milte hain, aur marriage sides weak hain :: Dono achhe friends hain, aur unhe paisa, ghar aur duty mein partner banna abhi seekhna hai. ^ KP Reader 4, introduction on marriage =~3
+!if Marriage sides strong hain, aur Graha Maitri 3 se kam hai :: Dono loyal hain, aur ek doosre ke words galat samajh lete hain. Jo suna, use dohrane se yahan bahut kuchh solve hota hai. ^ KP Reader 4, introduction on marriage =~3
+!if Ek dosha rehta hai, aur das mein se saat ya zyada checks ka answer haan hai :: Dosha baat karne ka ek topic hai. Isse match ka decision nahi hota. ^ Prasna Marga 21.54 and 21.55 =+3
+## Teen couples ka weighing, special combinations ke saath
+Agle tables poore course se teen couples ke main facts lete hain. Aap dekh sakte hain ki akela point total aapko galat picture kyun deta.
+**Nikhil aur Sneha ke 36 mein se 33 points hain.**
+%reading couple=high list=total,total-special,moon-points-special,two-sides,mars-pair,pairs-special,d9-pair,dasha-special,disagree rows=9,18,30,44,48,51,55
+**Vikram aur Pooja ke 36 mein se 13 points hain.**
+%reading couple=low list=total,total-special,moon-points-special,two-sides,mars-pair,pairs-special,d9-pair,dasha-special,disagree rows=10,12,18,26,44,47,52,56
+**Karan aur Divya ke 36 mein se 21½ points hain, aur Karan Manglik hai.**
+%reading couple=mars list=total,total-special,moon-points-special,two-sides,mars-pair,mars-pair-special,pairs-special,d9-pair,dasha-special,disagree rows=3,27,28,32,45,50,54
 ## Jab barabari ho tab ke rules
 | Situation | Aap kya karenge |
 | Stars haan kehte hain aur Charts nahi kehte hain. | Charts par zyada trust kijiye. Couple ko advice dijiye ki decision se pehle ek doosre ko aur jaanein. |

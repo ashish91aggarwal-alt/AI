@@ -31,6 +31,27 @@ Ashwini Adi hai aur Uttara Bhadrapada Madhya hai. Dono groups alag hain, isliye 
 | Nadi same hai, nakshatra same hai aur pada alag hain. | "0, cancel" likhiye. |
 | Nadi same hai, Moon sign same hai aur nakshatra alag hain. | "0, cancel" likhiye. |
 | Nadi same hai aur inme se kuchh nahi lagta. | 0 likhiye, aur baaki nau checks dhyan se kijiye. |
+## Condition aur matlab: Nadi
+%list nadi
+!if Dono ki nadi alag hai :: Dono body ki habits mein ek doosre ko balance karte hain, aur poore 8 points milte hain. ^ Jyotish Sarva Sangrah, page 50 =+3
+!if Dono Adi hain :: Dono restless rehte hain, isliye unhe neend aur khaane ka fixed time chahiye. ~x Dono ka nakshatra ek aur pada alag hai, ya Moon sign ek aur nakshatra alag hai. ^ Jyotish Sarva Sangrah, pages 50 and 51 =-3
+!if Dono Madhya hain :: Dono jaldi garam ho jaate hain, isliye answer dene se pehle unhe pause chahiye. ~x Dono ka nakshatra ek aur pada alag hai, ya Moon sign ek aur nakshatra alag hai. ^ Jyotish Sarva Sangrah, pages 50 and 51 =-3
+!if Dono Antya hain :: Dono kaam taalte hain, isliye unhe weekly plan chahiye. ~x Dono ka nakshatra ek aur pada alag hai, ya Moon sign ek aur nakshatra alag hai. ^ Jyotish Sarva Sangrah, pages 50 and 51 =-3
+!if Dono ka nakshatra aur pada same hai, aur star {p13} ki achhi list mein hai :: Pada wala rule help nahi karta, phir bhi southern book is pair ki tareef karti hai. Dono facts likhiye. ^ Kalaprakasika, Chapter 13 =+2
+### Special combinations
+%list nadi-special
+!combo Nadi 0 hai aur Bhakoot 0 hai, aur unhe koi rule cancel nahi karta :: Pandrah points nahi mile, aur check 2 ka answer nahi hai. Match ko poore charts se support chahiye. ^ Jyotish Sarva Sangrah, page 49 =-5
+!combo Nadi 8 hai aur Bhakoot 7 hai :: Dono sabse bade hisse poore hain. Couple ka ghar ka rhythm ek hai, aur dono ek doosre ki habits balance karte hain. ^ Jyotishsar, page 97, and Jyotish Sarva Sangrah, page 50 =+4
+!combo Nadi bina cancellation ke 0 hai, aur Moon signs ke lords friends hain :: Roz ka rhythm bahut same hai, lekin dono is par baat kar sakte hain. Aaram saath mein plan kijiye. ^ Jyotish Sarva Sangrah, pages 50 and 59 =~4
+### Jab do facts alag baat kahein
+| Aap kya dekhte hain | Aap kya karte hain |
+| Nadi 0 hai, aur baaki har check achha hai. | Check 2 aadha ho jaata hai. Match phir bhi High ho sakta hai. |
+| Family Nadi ki wajah se hi rukna chahti hai. | Das checks dikhaiye. Teen mein se ek pair ki nadi same hoti hai. |
+| Ek list kisi star ke liye Nadi cancel karti hai, aur aapki book mein us star ka naam nahi hai. | Is chapter ke do rules hi use kijiye, yani pada aur Moon sign. |
+### Do couples ka weighing
+%reading couple=main list=nadi,nadi-special rows=1
+%reading couple=same list=nadi,nadi-special rows=4 off=4
+Doosra table Dev aur Tara ka hai, jinka star same hai aur pada alag hai.
 ## Chaar darr aur unke answer
 %vs {n}Log kya kehte hain :: Nadi dosha ho to couple ke bachche nahi ho sakte.; Nadi aur blood group ek hi cheez hai.; Nadi dosha ke liye gold wali mehngi puja chahiye.; Nadi dosha se match khatam ho jaata hai. || {n}Aap kya kahenge :: Koi chart yeh nahi bata sakta. Bachche plan karne wala couple shaadi se pehle doctor se usual health checks ke baare mein pooch sakta hai.; Dono ka koi connection nahi hai. Blood group blood test se hi pata chalta hai.; Mehngi puja ki zaroorat nahi hai. Health ki habits par shaanti se baat karna zyada kaam ka hai.; Har teen mein se ek pair mein yeh hota hai. Das checks ki sheet mein yeh ek point hai.
 !caution Nadi dosha ko kabhi kisi disease, infertility ya bachche ki death se mat jodiye. Client ko health ya pregnancy ki chinta ho, to sahi insaan doctor hai.
