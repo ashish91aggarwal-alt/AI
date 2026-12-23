@@ -14,6 +14,8 @@ text = {int(p.stem): p.read_text() for p in sorted((H / L).glob("[0-9][0-9].txt"
 
 
 def refs(s, vol):
+    s = re.sub(r"^// conditions (start|end)\n", "", s, flags=re.M)   # marks of conditions/place.py
+
     def one(m):
         n = int(m[1])
         other = 1 if n <= LAST else 2

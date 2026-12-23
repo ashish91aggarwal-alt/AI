@@ -166,6 +166,46 @@ The next nine tables give one line for a well-placed guest and one line for a gu
 ^ Brihat Parashara Hora Shastra, Chapter 60
 !remember A line from a table is the last step. First come the houses of both planets in this chart. If the table and the chart disagree, follow the chart.
 ===
+===
+## If you see this, it means this
+Each line is one condition and its meaning. The points tell how much it matters. A list of special combinations and one worked weighing follow.
+%list l2-30-a | The lord of the house and the time
+!if The dasha lord rules an angle, and the antardasha lord rules a trine and is linked with it. :: The time gives good results in both directions. ~n When both also rule hard houses, the result is weak. ^ Laghu Parashari 4.32 =+3
+!if The dasha lord is a yogakaraka, and the antardasha lord is another linked yogakaraka. :: The full result comes. ~n Linked good lords come next, and linked hard lords give little. ^ Laghu Parashari 4.note =+4
+!if The dasha lord is a yogakaraka, and the antardasha lord is good but not linked with it. :: An ordinary good time comes. ~n It has no special peak. ^ Laghu Parashari 4.34 =+1
+!if The dasha lord is hard, and the antardasha lord is good and linked with it. :: The time is mixed. ~n Without a link the relief is smaller. ^ Laghu Parashari 4.37 =~1
+!if The dasha lord is hard, and the antardasha lord is hard as well. :: The time asks for care and few new risks. ~n Reserve money and rest before it begins. ^ Laghu Parashari 4.note =-3
+!if The antardasha belongs to the dasha lord itself. :: Only a small part of the result comes. ~n The first months are a preview. ^ Laghu Parashari 4.29 =~1
+!if Rahu or Ketu is in an angle or a trine without company. :: In the antardasha of a yoga planet it gives a rise. ~n The house of Rahu or Ketu gives the topic. ^ Laghu Parashari 4.36 =+3
+!if Rahu or Ketu sits with a planet. :: It gives the result of this planet. ~n A good lord makes a good period of Rahu. ^ Laghu Parashari 4.note =~1
+!if The Saturn period runs with Venus, or the Venus period with Saturn. :: Each one gives the result of the other. ~n Read the houses of the guest and of the head together. ^ Laghu Parashari 4.40 =~1
+!if Venus and Saturn are both strong, and one runs inside the other. :: The time does not reach the promise of two strong planets. ~n When one is weak, it is a good time. For Sagittarius and Pisces rising it is good. ^ Laghu Parashari 4.note; Bhavartha Ratnakara 12.1 =-1
+%list l2-30-b | The nine lords as a guest
+!if The guest is Jupiter in the period of the Sun, Moon or Mars. :: Family joy, learning and good company come. ~n Jupiter must not be combust. ^ Phaladeepika 21.7, 21.15, 21.23 =+1
+!if The guest is the Moon in the period of the Sun or Jupiter. :: Worries end, and work and friends grow. ~n A bright Moon gives more. ^ Phaladeepika 21.4, 21.45 =+1
+!if The guest is Mercury in the period of the Moon, Rahu or Saturn. :: Income, friends and clear thinking come. ~n Contracts and study are good tasks. ^ Phaladeepika 21.17, 21.33, 21.49 =+1
+!if The guest is Venus in the period of the Moon, Jupiter or Mercury. :: Comfort, love, art and good business come. ~n Set a budget. ^ Phaladeepika 21.19, 21.43, 21.59 =+1
+!if The guest is the Sun in the period of Mars, Jupiter or Mercury. :: Respect comes from people in charge. ~n A Sun under pressure asks for modest words. ^ Phaladeepika 21.28, 21.44, 21.60 =+1
+!if The guest is Saturn in the period of Jupiter or Venus. :: A higher post comes with more duty. ~n It comes step by step. ^ Phaladeepika 21.40, 21.81 =+1
+!if The guest is Mars in the period of Jupiter or Venus. :: Land, courage and good results by action come. ~n Paper work for land needs time. ^ Phaladeepika 21.46, 21.78 =+1
+%list l2-30-c | Special combinations of two planets
+!if {Moon+Mars or Moon<>Mars} :: The period of the Moon brings luck, and the period of Mars is ordinary. ~n The money of Mars shows itself through the Moon. ^ Bhavartha Ratnakara 12.15 =~4
+!if {Jupiter+Saturn or Jupiter<>Saturn} :: The period of Saturn brings luck, and the period of Jupiter is ordinary. ~n Tell the person to wait for Saturn without fear. ^ Bhavartha Ratnakara 12.16 =~4
+!if {Jupiter+Mars or Jupiter<>Mars} :: The period of Mars brings luck, and the period of Jupiter is ordinary. ~n Land and action bring the result. ^ Bhavartha Ratnakara 12.17 =~4
+!if {Jupiter+Moon} :: The period of the Moon brings prosperity. ~n The period of Jupiter gives an ordinary result. ^ Bhavartha Ratnakara 12.18 =+4
+!if {Sun+Mercury} :: The period of Mercury is very good. ~n The period of the Sun is ordinary. ^ Bhavartha Ratnakara 12.14 =+4
+!if {Jupiter+Venus or Mercury+Venus} :: The period of Venus brings much money. ~n The period of Jupiter can cost money. ^ Bhavartha Ratnakara 12.21, 12.22 =+4
+!if {Rahu@angle or Rahu@trine} :: The period of Rahu brings rise and a name. ~n House 5 and 9 give it through study and luck. ^ Bhavartha Ratnakara 12.19 =+3
+!combo {Rahu@3 & Sun@3 & Saturn@3} :: The period of Rahu brings courage and luck. ~n All three are strong in house 3. ^ Bhavartha Ratnakara 12.25 =+5
+### When head and guest disagree
+| Both are present{29} | The answer{32} | The reason |
+| The mahadasha is good and the antardasha is hard. | The head decides, and the guest changes the months. | Say how many months the guest stays (Laghu Parashari 4.note). |
+| The two lords are friends and both have strength. | Their time is good. | Two weak enemies make a hard time (Jataka Parijata 18.16). |
+| The dasha promises an event, and the birth chart does not. | The event does not come. | A dasha can only bring what the birth chart contains (Laghu Parashari 4.note). |
+### One case: weigh step by step
+%kundli s=250 chart=meera || **This is Meera's chart.** // The table below shows every line of the lists that is true here. Find each one in the chart before you read its points.
+%reading chart=meera list=l2-30-a,l2-30-b,l2-30-c
+**What you say:** A special pair divides the good time: one of the two gives it, and the other one prepares it.
 ## Practice: Meera
 %kundli s=270 chart=meera hl=1g,5g || **Meera** has Leo rising. She runs Jupiter with Rahu until 11 October 2027. // Jupiter sits in house 1 with Venus. Rahu sits in house 5. // Use the four steps.
 **Answer.** Count from Jupiter in Leo to Rahu in Sagittarius: it is the fifth sign, which is good. Rahu sits in a sign of Jupiter, so it acts like Jupiter. Jupiter rules houses 5 and 8. The topics are children, learning, creative work and one deep change. The time supports a course, a new field or a child-related decision. Rahu asks her to check every promise in writing. In October 2027 the long period of Saturn begins. Saturn rules houses 6 and 7 and sits in house 6. The tone changes from learning to steady work.

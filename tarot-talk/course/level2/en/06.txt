@@ -70,6 +70,39 @@ It has several small parts. Your app does this sum. Learn what each part means.
 **Venus in Rohan's chart.** He was born on a Friday, so Venus gets 45 as lord of the day. He was born in the evening, so the day mark is only 24.0. The Moon was shrinking and close to the Sun, so the Moon phase gives 17.4. The last part gives 9.0. The sum is 95.3 virupas.
 %data kala_rohan
 The column "Four lords" joins the lords of the year, the month, the day and the hour. For Rohan they are Mars, Jupiter, Venus and Mars.
+// conditions start
+===
+## If you see this, it means this
+Each line is one condition and its meaning. The points tell how much it matters. A list of special combinations and one worked weighing follow.
+%list l2-06-a | What each kind of strength gives
+!if The planet has full strength of position. :: Wealth, comfort and a good name come through its topics. ~n For every planet except the Moon, position is the most important strength. ^ Saravali 5.28-30; Phaladeepika 4.21 =+3
+!if The Moon has full strength of the fortnight. :: The mind is steady and gives support to all other planets. ~n For the Moon this counts more than its sign. ^ Phaladeepika 4.21, 4.11 =+3
+!if The Moon is between day 11 of the bright half and day 5 of the dark half. :: It is very strong. ~n In the first ten days it is of middle strength. Near the new Moon it is weak. ^ Saravali 5.16-17 =+2
+!if The Moon is full and bright at birth. :: The person can rise higher than the rest of the chart suggests. ~n This is a support for every yoga of the Moon. ^ Saravali 5.16-17 =+3
+!if The Sun or Mars is in house 10. :: It has full strength of direction. Work gives courage and respect. ~n The planet must not be debilitated or combust. ^ Phaladeepika 4.2; Saravali 5.36-38 =+2
+!if The Moon or Venus is in house 4. :: It has full strength of direction. Home gives peace. ~n Look at house 4 for malefics. ^ Phaladeepika 4.2; Brihat Jataka 2.19 =+2
+!if Mercury or Jupiter is in house 1. :: It has full strength of direction. The person thinks and advises well. ~n This is visible from childhood. ^ Phaladeepika 4.2; Brihat Jataka 2.19 =+2
+!if Saturn is in house 7. :: It has full strength of direction. The person is serious about agreements. ~n Strength is not the same as ease. Marriage needs time and maturity. ^ Phaladeepika 4.2; Brihat Jataka 2.19 =+2
+!if A planet has strength of direction. :: Money, clothes and recognition come from the direction of that planet. ~n It fails when the planet is combust or debilitated. ^ Saravali 5.36-38 =+1
+!if The Sun has strength of direction. :: Money and a good name spread. ~n Gains come from the direction of the sign that holds the Sun. ^ Sarvartha Chintamani 13.52 =+1
+!if The Sun has strength of time. :: Farming, land and money bring gains, and the state gives honour. ~n With a weak Sun, plan these matters with more care. ^ Sarvartha Chintamani 13.53 =+1
+!if The planet rules the hour of birth. :: Its dasha improves happiness, money and name the most. ~n The day lord gives half of that, the month lord half again, and the year lord half again. ^ Saravali 5.42; Phaladeepika 4.1 =+2
+!if The birth is in the day, and the Sun, Jupiter or Saturn is well placed. :: This planet has strength of time. ~n At night the Moon, Mars and Venus have it. Mercury has it always. ^ Phaladeepika 4.1 =+1
+!if The birth is in the bright half of the month. :: Benefics have more strength. ~n In the dark half malefics have more strength and can work well for the person. ^ Phaladeepika 4.1 =~1
+%list l2-06-b | Special combinations
+!combo The planet is in an angle, in its own navamsha and strong by direction. :: It brings honour through its topics. ~n Three sources of strength agree here. ^ Phaladeepika 4.3; Saravali 5.31-33 =+4
+!combo The planet is exalted, but its light is hidden by the Sun. :: It becomes weak. ~n Its light counts more than its sign. ^ Phaladeepika 4.4 =-3
+!combo The planet is debilitated, but it is bright or retrograde. :: It is strong in spite of its sign. ~n Do not call it weak before you check its motion. ^ Phaladeepika 4.4 =+3
+!combo The planet has all the strengths and shines clearly. :: It can give more than the person asked for. ~n This is rare. Test it with the score of {c7}. ^ Saravali 5.44 =+5
+### When two strengths disagree
+| Both are present{29} | The answer{32} | The reason |
+| The strength of position is high, and the strength of time is low. | The talent is there, and the moment is slow. | Use the dasha of the planet. It gives the time that birth did not give (Phaladeepika 4.21). |
+| The strength of time is high, and the strength of position is low. | The person gets chances but needs skill. | Teach the skill first (Phaladeepika 4.21; Saravali 5.42). |
+### One case: weigh step by step
+In one chart you find the lines of this table. Add the support, add the pressure and compare the two sums.
+%reading list=l2-06-a,l2-06-b rows=6,14,16
+**What you say:** Your home gives you peace. One of your talents stays hidden, because the Sun covers it.
+// conditions end
 ## Quick guide
 | Part | What to look at first |
 | Position | Is the planet in its own or exalted sign, and in house 1, 4, 7 or 10? |

@@ -105,6 +105,41 @@ Tradition gives each nakshatra a tree. To plant one or to water one is a safe an
 | 9 Ashlesha | Nagkesar | 18 Jyeshtha | Semal | 27 Revati | Mahua |
 ^ Living tradition. Lists differ, and two poisonous plants have been replaced by safe trees.
 ===
+// conditions start
+===
+## If you see this, it means this
+Each line is one condition and its meaning. The points tell how much it matters. A list of special combinations and one worked weighing follow.
+%list l2-45-a | The main element and guna
+!if {Mars=strong} :: The person is quick, sharp and proud. ~n It holds when Mars is the strongest of the five planets. ^ Brihat Parashara Hora Shastra 76.6, 76.3-4 =+1
+!if {Mercury=strong} :: The person is patient and forgiving and likes comfort. ~n A fresh appearance also belongs to it. ^ Brihat Parashara Hora Shastra 76.7, 76.12 =+1
+!if {Jupiter=strong} :: The person speaks well and loves learning. ~n Talk and music give joy. ^ Brihat Parashara Hora Shastra 76.8, 76.13 =+1
+!if {Venus=strong} :: The person is soft, friendly and carries others. ~n Good food and friends give joy. ^ Brihat Parashara Hora Shastra 76.9, 76.14 =+1
+!if {Saturn=strong} :: The person gives freely, moves a lot and becomes angry quickly. ~n It is the element of air. ^ Brihat Parashara Hora Shastra 76.10 =~1
+!if The Sun, the Moon and Jupiter are the strongest. :: The person is honest and calm. ~n These people also need rest from duty. ^ Brihat Parashara Hora Shastra 77.1-4, 77.5 =+2
+!if Mercury and Venus are the strongest. :: The person is active and clever and has many wishes. ~n Courage and patience also belong to it. ^ Brihat Parashara Hora Shastra 77.1-4, 77.6 =+2
+!if Mars and Saturn are the strongest. :: The person is firm and slow to change. ~n Exercise and clean habits lift it. ^ Brihat Parashara Hora Shastra 77.1-4 =~2
+!if Two people have the same guna. :: They stay together easily, at home and at work. ~n A neighbour guna is also good. ^ Brihat Parashara Hora Shastra 77.11-12 =+2
+%list l2-45-b | Work, study and the inner path
+!if {Sun@10 or Sun@Moon10} The Sun is in house 10 from the rising sign or from the Moon. :: The father or an office opens the way to work. ~n Read the sign of the Sun for the field. ^ Brihat Jataka 10.1 =+2
+!if {Moon@10} :: The mother or the public opens the way. ~n Food, care and travel fit. ^ Brihat Jataka 10.1 =+2
+!if {Mercury@10 or Mercury@Moon10} Mercury is in house 10 from the rising sign or from the Moon. :: A friend opens the way. ~n Trade, writing and software fit. ^ Brihat Jataka 10.1 =+2
+!if {Jupiter@10 or Jupiter@Moon10} Jupiter is in house 10 from the rising sign or from the Moon. :: A brother or a teacher opens the way. ~n Teaching, law and finance fit. ^ Brihat Jataka 10.1 =+2
+!if {Venus@10 or Venus@Moon10} Venus is in house 10 from the rising sign or from the Moon. :: The partner or a woman opens the way. ~n Design, beauty and hotels fit. ^ Brihat Jataka 10.1 =+2
+!if {Saturn@10 or Saturn@Moon10} Saturn is in house 10 from the rising sign or from the Moon. :: Workers and long service open the way. ~n Industry and property fit. ^ Brihat Jataka 10.1 =+2
+%list l2-45-c | Special combinations
+!combo Four or more strong planets are in one house. :: The person has a wish for a simple or religious life. ~n The strongest planet names the kind of path. ^ Brihat Jataka 15.1 =+4
+!combo The planets of such a group are combust. :: The person respects teachers but stays in family life. ~n It is devotion, not leaving. ^ Brihat Jataka 15.2 =~4
+!combo {Saturn>Jupiter & Saturn>Moon & Saturn>1 & Jupiter@9} :: The person can found a school of thought. ~n A Raja yoga must also be present. ^ Brihat Jataka 15.4 =+5
+### When element, guna and chart disagree
+| Both are present{29} | The answer{32} | The reason |
+| The element says fire, and the Moon is in a water sign. | The person acts quickly and feels deeply. | The Moon tells you how to speak to them (Brihat Parashara Hora Shastra 76.16; Brihat Jataka 2.1). |
+| Two elements are equal. | The person has both manners. | Name the place where each one shows (Brihat Parashara Hora Shastra 76.3-4). |
+| The planet of the element is weak. | The manner is only a wish. | The dasha of this planet makes it visible (Brihat Parashara Hora Shastra 76.17, 76.18). |
+### One case: weigh step by step
+%kundli s=250 chart=suresh || **This is Suresh's chart.** // The table below shows every line of the lists that is true here. Find each one in the chart before you read its points.
+%reading chart=suresh list=l2-45-a,l2-45-b,l2-45-c
+**What you say:** You are quick and proud, and you give freely. The public, a teacher and long service all open doors for your work.
+// conditions end
 ## Practice
 Lakshmi has Aries rising. Her Shadbala numbers: Sun 1.42, Moon 1.36, Mars 1.22. The Sun is in Aries. Saturn stands in Pisces in D9.
 1. Which base do you use for the field of work?

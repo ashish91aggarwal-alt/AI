@@ -27,6 +27,33 @@ The rising sign moves one degree in about four minutes. The planets move much mo
 !tip Write the source of the birth time in your notes: hospital paper, family diary, or memory. If the time comes from memory, use only the methods in the first two rows.
 ## Checking your app
 %steps Enter Rohan's birth details :: 6 December 1996, 19:10, Lucknow, time zone 5 hours 30 minutes ahead of Greenwich. || Compare the rising sign :: It should be Gemini at about 18° 56′. A difference of a few minutes of arc is fine. || Compare the Moon :: It should be Virgo at about 28° 40′. If it differs by almost one degree or more, the ayanamsha is not Lahiri. || Compare Rahu :: It should be Virgo at about 10° 35′. If it differs by a degree or so, the app uses the true node. Change it to the mean node.
+===
+## If you see this, it means this
+Each line is one condition and its meaning. The points tell how much it matters. A list of special combinations and one worked weighing follow.
+%list l2-01-a | What a degree tells you
+!if The planet is in the first 3° 20′ of a movable sign, the middle 3° 20′ of a fixed sign or the last 3° 20′ of a dual sign. :: It has the same sign in D1 and D9. It keeps what it promises. ~n Count its result as doubled. ^ Hora Ratnam 1.64a, 1.64c =+2
+!if The rising degree itself is in such a part. :: The person is counted among the leading people of the family. ~n The lord of house 1 must also be free of trouble. ^ Hora Ratnam 1.64a =+2
+!if The planet is exactly at its deepest exaltation degree. :: It has the full strength of position. ~n The strength falls evenly as it moves away from that degree. ^ Phaladeepika 4.2; Brihat Parashara Hora Shastra 73.1-2 =+3
+!if The planet is on its way from its debilitated degree to its exalted degree. :: Its results grow and arrive in full. ~n This matters most when two planets are equal in everything else. ^ Brihat Parashara Hora Shastra 73.21 =+1
+!if The planet is on its way from its exalted degree to its debilitated degree. :: It gives good things, but less than its sign suggests. ~n Lower the promise by one step. Do not remove it. ^ Brihat Parashara Hora Shastra 73.21 =~1
+!if The planet is within one degree of the middle point of a house. :: It gives the full result of that house. ~n This is stronger than a planet at the edge, even when the second one has a better sign. ^ Phaladeepika 15.14; Hora Ratnam 3.4b =+2
+!if The planet is at the point where two houses meet. :: It gives very little to either house. ~n Check this before you use an exalted sign or a yoga. ^ Phaladeepika 15.13 =-2
+!if The planet is halfway between the middle point and the edge. :: It gives half of the result. ~n Use a simple proportion. ^ Phaladeepika 15.14; Hora Ratnam 3.4b =~1
+!if Mars, Mercury, Jupiter, Venus or Saturn is within one degree of another of these five. :: The two planets are at war. ~n Read Chapter 3 before you count either planet as strong. ^ Brihat Parashara Hora Shastra 79.9 =~1
+!if The degree of the planet is in the first or the last 6 degrees of a sign. :: The planet is a child or it is spent, so the result is small or late. ~n An exalted planet still shows its nature. Read the age as the amount only. ^ Brihat Parashara Hora Shastra 45.3, 45.4 =-1
+%list l2-01-b | Special combinations
+!combo A planet is exalted and also has the same sign in D9. :: The person can rely on this topic for life. ~n This is among the strongest single positions. ^ Hora Ratnam 1.64c =+4
+!combo A planet is exalted in D1 and debilitated in D9. :: The start is excellent, and the later part needs effort. ~n D1 describes the beginning. D9 describes how it lasts. ^ Sarvartha Chintamani 14.95-96, 15.135-136 =~3
+!combo A planet is debilitated in D1 and exalted in D9. :: The start is slow, and the later part is good. ~n Tell the client that the second half is better. ^ Sarvartha Chintamani 14.95-96, 15.90-91 =~3
+!combo The planet is exalted, but it sits exactly at the edge of a house. :: The dignity stays, and the house gives little. ~n The edge wins over the dignity for events. ^ Phaladeepika 15.13 =~3
+### When two signs disagree
+| Both are present{29} | The answer{32} | The reason |
+| The sign is good, and the degree is weak. | The topic is promised, but the amount is small. | The sign decides the kind of result. The degree decides the amount (Brihat Parashara Hora Shastra 45.4; Phaladeepika 15.14). |
+| The sign is weak, and the degree is excellent. | The person receives something real after effort. | Never call such a planet useless (Hora Ratnam 1.64c; Brihat Parashara Hora Shastra 73.21). |
+### One case: weigh step by step
+In one chart you find the lines of this table. Add the support, add the pressure and compare the two sums.
+%reading list=l2-01-a,l2-01-b rows=4,6,13
+**What you say:** This topic starts slowly and becomes good later, because the planet is near the middle of its house and grows in D9.
 ?? Meera's Sun is at 27° 58′ of Cancer. What is its longitude in decimals? :: Three signs are finished, so 3 × 30 = 90. 58 ÷ 60 = 0.97. The longitude is 117.97 degrees.
 ?? Rohan's Saturn is at 336.8 and his Moon is at 178.7. How far is it from Saturn forward to the Moon? :: 178.7 − 336.8 = −158.1. Add 360. The distance is 201.9 degrees.
 ?? An app shows Rohan's Moon at 27° 47′ of Virgo. What is wrong? :: The Moon is almost one degree away from the right place. The app is using another ayanamsha. Set it to Lahiri.
