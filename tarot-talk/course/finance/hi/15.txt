@@ -22,6 +22,37 @@ Table mein likha hai ki house 12 ka lord house 1 mein ho to insaan jaldi kharch 
 ## Kaam ka kharch achhi khabar hai
 House 12 mein benefic ho to client ko mat daraiye. Paisa kisi kaam ki cheez mein ja raha hai, isliye uska plan banane mein help kijiye.
 ===
+## House 12 aur uske lord ka matlab
+%list spending-a
+!if {L12+benefic or L12=own or L12=exalted} House 12 ka lord benefic ke saath hai, apne sign mein hai ya exalted hai :: Paisa kaam ki cheezon mein jaata hai. ^ Brihat Parashara Hora Shastra 23.1 se 23.4 =+3
+!if {rising=Leo & Moon=own or rising=Leo & Moon=exalted or rising=Leo & Moon@5,9,11} House 12 ka lord Chandra hai, aur apne sign mein, exalted ya house 5, 9 ya 11 mein hai :: Paisa sundar ghar, clothes aur aaraam mein jaata hai. ^ Brihat Parashara Hora Shastra 23.1 se 23.4 =+3
+!if {L1>12} Lagna ke lord ki nazar house 12 par hai :: Insaan khulkar kharch karta hai. ^ Brihat Parashara Hora Shastra 42.15 =-2
+!if {Jupiter@12} Guru house 12 mein hai :: Paisa toll, tax aur dues mein jaata hai. ^ Jataka Tattva Q.22 =~2
+!if House 12 mein benefic akela hai :: Insaan paisa bacha bhi sakta hai. ^ Jataka Tattva Q.24 =+2
+!if House 12 par kai malefics ki nazar hai :: Paise ka loss baar baar ho sakta hai. ^ Jataka Tattva Q.2 =-1
+## Special combinations
+%list spending-combos
+!combo {Venus@12 & Jupiter@12} Shukra aur Guru house 12 mein hain :: Paisa achhe kaamon mein jaata hai. ^ Jataka Tattva D.90 =+3
+!combo {Moon@12 & Mercury@12} Chandra aur Budh house 12 mein hain :: Paisa achhe kaamon mein jaata hai. ^ Jataka Tattva D.90 =+3
+!combo {Jupiter@11 & Venus@2 & benefic@12 & L2+benefic} Guru house 11 mein, Shukra house 2 mein, benefic house 12 mein aur house 2 ka lord benefic ke saath hai :: Paisa dharmik kaam aur daan mein jaata hai. ^ Brihat Parashara Hora Shastra 13.9 =+4
+!combo {Sun@12 & Venus@12 & Rahu@12} Surya, Shukra aur Rahu house 12 mein hain :: Paisa court aur fine mein jaata hai. ^ Jataka Tattva Q.21 =-3
+!combo {Saturn@12 & Mars@12} Shani aur Mangal house 12 mein hain :: Bhai ya behen kharch ki wajah bante hain. ^ Jataka Tattva Q.25 =-3
+!combo {Mercury@12 & Mercury+malefic or Mercury@12 & malefic>Mercury} Budh house 12 mein hai, aur us par malefics ka dabaav hai :: Paisa family ke jhagdon mein jaata hai. ^ Jataka Tattva D.72 =-3
+!combo {L12=weak & L12+L4 or L12=weak & L12>L4 or L12=weak & L4>L12 or L12=weak & L12<>L4} House 12 ka lord Weak hai, aur house 4 ke lord se juda hai :: Paisa maa ya ghar ke through jaata hai. ^ Jataka Tattva D.96 =-4
+!combo {L12=weak & L12+L5 or L12=weak & L12>L5 or L12=weak & L5>L12 or L12=weak & L12<>L5} House 12 ka lord Weak hai, aur house 5 ke lord se juda hai :: Paisa bachchon ke through jaata hai. ^ Jataka Tattva D.94 =-4
+!combo {L12=weak & L12+L6 or L12=weak & L12>L6 or L12=weak & L6>L12 or L12=weak & L12<>L6} House 12 ka lord Weak hai, aur house 6 ke lord se juda hai :: Paisa rivals aur jhagdon mein jaata hai. ^ Jataka Tattva D.91 =-4
+!combo {L12=weak & L12+L7 or L12=weak & L12>L7 or L12=weak & L7>L12 or L12=weak & L12<>L7} House 12 ka lord Weak hai, aur house 7 ke lord se juda hai :: Paisa spouse ya partner ke through jaata hai. ^ Jataka Tattva D.92 =-4
+!combo {L12=weak & L12+L10 or L12=weak & L12>L10 or L12=weak & L10>L12 or L12=weak & L12<>L10} House 12 ka lord Weak hai, aur house 10 ke lord se juda hai :: Paisa pita ya kaam ke through jaata hai. ^ Jataka Tattva D.95 =-4
+!combo {L12=weak & L12+Mars or L12=weak & L12>Mars or L12=weak & Mars>L12} House 12 ka lord Weak hai, aur Mangal se juda hai :: Paisa bhai ke through jaata hai. ^ Jataka Tattva D.93 =-4
+## In lines ko kaise tolein
+- Topic ka naam lijiye, insaan ko blame mat kijiye. House 7 ka link life ke us hisse ka kharch dikhata hai. Isse yeh nahi dikhta ki spouse laaparwah hai.
+- House 12 par benefic aur malefic, dono ka effect ho to dono tarah ka kharch hota hai.
+- Is topic ki Krishnamurti method wali lines {p27} mein hain.
+### Ek kundli par karke dekhte hain
+%kundli s=250 chart=manoj hl=12r || **Manoj.** // Aquarius Lagna hai, aur Shani house 12 ka lord hai. Woh apne exalted sign mein hai. // Budh house 12 mein Weak hai, aur us par malefic ka dabaav hai.
+%reading chart=manoj ch=15
+!example "Manoj ji, aapka zyada kharch kaam ki cheezon par hota hai. Leak family ke maamle mein hai, jahan jaldi mein paisa dene ka promise ho jaata hai. Isliye family ke liye har mahine ek fixed amount tay kijiye."
+===
 ## Practice: Vikram
 %kundli s=215 chart=vikram hl=12r,6r || Lagna Leo hai, aur house 12 Cancer hai. // Uska lord Chandra house 12 mein apne sign mein hai, Rahu ke saath. // House 1 ka lord Surya house 6 mein hai aur house 12 par nazar daalta hai.
 ?? Khulkar kharch wala kaun sa rule Vikram par lagta hai? :: Lagna ka lord house 12 par nazar daalta hai, isliye yeh rule lagta hai.

@@ -38,6 +38,34 @@ Release paper, jise relinquishment deed bhi kehte hain, woh paper hai jismein in
 Insurance bhi house 8 ka topic hai. Client family ko support karta ho to do question poochhiye: "Kya aapke paas health insurance hai?" aur "Aapki income ruk jaaye to family kaise chalegi?" Client ko licensed adviser ke paas bhejiye, aur kisi company ka naam mat lijiye.
 !caution "Aapko insurance ka paisa milega" kabhi mat kahiye. Yeh loss ki prediction jaisa lagta hai. Kahiye, "Apna insurance chalu rakhiye."
 ===
+## Family ke paise ko kya support karta hai
+%list family-a
+!if {Sun@4 & Sun=strong} Strong Surya house 4 mein hai :: Inheritance se paisa aata hai. ^ How to Judge a Horoscope, volume 1, B. V. Raman, page 174 =+2
+!if {Sun@10} Surya house 10 mein hai :: Inheritance ka paisa achhe naam ke saath aata hai. ^ Jataka Parijata 8.89 =+2
+!if {Sun>1} Surya ki nazar Lagna par hai :: Pita se paisa aata hai. ^ Jataka Parijata 11.43 =+1
+!if {L2+Sun or L2>Sun or Sun>L2 or L2+L9 or L2>L9 or L9>L2 or L2<>L9} House 2 ka lord Surya ya house 9 ke lord se juda hai :: Insaan ko inheritance mil sakti hai. ^ How to Judge a Horoscope, volume 1, B. V. Raman, page 81 =+3
+!if {L2+L9} House 2 ka lord house 9 ke lord ke saath hai :: Paisa pita ya teacher se aata hai. ^ Sarvartha Chintamani 3.68 =+3
+!if {L2+L4} House 2 ka lord house 4 ke lord ke saath hai :: Paisa maa se aata hai. ^ Jataka Tattva D.49 =+3
+!if {benefic@8} House 8 mein benefics hain :: Inheritance ya achanak koi amount aa sakta hai. ^ Jataka Tattva D.69 =+2
+!if {L2@8} House 2 ka lord house 8 mein hai :: Ek book mein achanak gain hai, aur doosri mein purana paisa kharch hota hai. ^ Jataka Tattva D.50 aur How to Judge a Horoscope, volume 1, B. V. Raman, page 84 =~3
+!if {L4@7} House 4 ka lord house 7 mein hai :: Insaan apna hissa chhod sakta hai. ~~ {Jupiter>L4} ^ Brihat Parashara Hora Shastra 24.43 =-3
+!if {L4@1} House 4 ka lord Lagna mein hai :: Inheritance ka ek hissa ja sakta hai. ~~ {Jupiter>L4} ^ How to Judge a Horoscope, volume 1, B. V. Raman, page 174 =-3
+!if {Sun@9} Surya house 9 mein hai :: Pita se aane wala paisa kam hota hai. ~~ {Jupiter>9} ^ How to Judge a Horoscope, volume 2, B. V. Raman, page 193 =-2
+!if {Ketu@12} Ketu house 12 mein hai :: Inheritance ki property nikal sakti hai, isliye uske papers sambhaaliye. ~~ {Jupiter>12} ^ How to Judge a Horoscope, volume 2, B. V. Raman, page 432 =-2
+!if {L3@9 & !L3=weak} House 3 ka lord house 9 mein achhi haalat mein hai :: Bhai family property mein hissa rakhte hain aur help karte hain. ^ How to Judge a Horoscope, volume 1, B. V. Raman =+3
+## Special combinations
+%list family-combos
+!combo {L2@9 & L9@1} House 2 ka lord house 9 mein hai, aur house 9 ka lord Lagna mein hai :: Inheritance achhi hoti hai. ^ How to Judge a Horoscope, volume 1, B. V. Raman, page 84 =+4
+!combo {L2=strong & L2+L5 & L2+Jupiter or L2=strong & L2+L5 & L2>Jupiter or L2=strong & L2+L5 & Jupiter>L2 or L2=strong & L2>L5 & L2+Jupiter or L2=strong & L2>L5 & L2>Jupiter or L2=strong & L2>L5 & Jupiter>L2 or L2=strong & L5>L2 & L2+Jupiter or L2=strong & L5>L2 & L2>Jupiter or L2=strong & L5>L2 & Jupiter>L2 or L2=strong & L2<>L5 & L2+Jupiter or L2=strong & L2<>L5 & L2>Jupiter or L2=strong & L2<>L5 & Jupiter>L2} House 2 ka lord Strong hai, aur house 5 ke lord aur Guru se juda hai :: Paisa bachche ke through aata hai. ^ Jataka Tattva D.52 =+4
+## In lines ko kaise tolein
+- In lines se kabhi andaaza mat lagaiye ki family mein kiski death kab hogi. Sirf papers, hisse aur family ke faislon par baat kijiye.
+- Gain wali aur loss wali line dono hon, to hissa milta hai aur uska ek part kharch ya doosre rishtedaaron ke paas jaata hai.
+- Is topic ki Krishnamurti method wali lines {p27} mein hain.
+### Ek kundli par karke dekhte hain
+%kundli s=250 chart=leela hl=4b,8r,9g || **Leela.** // Mangal house 2 ka lord hai, aur Budh house 9 ka lord hai. // Shukra house 8 mein hai. // Shani house 4 ka lord hai, aur house 7 mein baitha hai. // Surya house 9 mein hai.
+%reading chart=leela ch=20
+!example "Leela ji, family ke paise mein hissa mil sakta hai, aur woh ummeed se chhota ho sakta hai. Ghar mein shaanti ke liye aap uska kuch hissa chhod bhi sakti hain. Isliye kuch bhi sign karne se pehle papers padhwaiye."
+===
 ## Practice: Gurpreet
 %kundli s=290 chart=gurpreet hl=8r,9g || Lagna Capricorn hai, aur house 8 Leo hai. // Uska lord **Surya** wahin apne sign mein hai, Budh ke saath. // Budh house 9 ka lord hai. // Guru ki nazar house 8 par hai.
 ?? Inheritance ka kaun sa sign pehle dikhta hai? :: House 8 ka lord house 8 mein strong hai, isliye family ke paise ko support hai.

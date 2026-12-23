@@ -17,3 +17,9 @@
 | Large numbers had commas in the question and none in the answer. | One number format for both. | Search answers for five digits in a row. |
 | "0 to 5" and "vs" stayed in Hinglish sheets. | "0 se 5" and a > sign. | Search Hinglish pages for " to " between numbers. |
 | The word list for Hinglish changed after the first edition. | 267 words changed. | Build again when the shared word list changes. |
+| A condition asked for two things that cannot both be true. | Line removed. | Test each coded condition against its words. |
+| The same rule stood in two lists. | One line kept. | Search the lists for equal conditions. |
+| Several meanings began with "The books disagree", so the short tables said nothing. | The first sentence now gives the meanings. | Read the first sentence of each meaning alone. |
+| Sub lord lines stood before the chapter that explains the word. | Moved to Chapter 27. | Search Chapters 2 to 26 for "sub lord". |
+| A dasha line counted when that planet's period was not running. | The period is part of the condition. | Read the dasha example with its dates. |
+| The word "to" in an English book title became "se" in the Hinglish sources. | Only numbers are changed. | Search the Hinglish sources for English titles. |

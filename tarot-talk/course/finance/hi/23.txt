@@ -34,6 +34,48 @@ Dekhiye, calendar client ko ek kaam deta hai. Bina kaam ke warning se darr hi ba
 !rule How to Judge a Horoscope, volume 1, page 102, B. V. Raman :: House 2 se juda Budh ka period loan khatam karta hai aur achhi kamaai laata hai. ~~ Budh par malefics ka dabaav ho.
 Asha ka Budh Rahu ke saath aur Surya ke paas hai, isliye un par is rule ki weak side lagti hai.
 ===
+## Period kya laata hai
+%list dasha-a
+!if {dasha=L5 or dasha=L9} Period house 5 ya 9 ke lord ka hai :: Woh paisa de sakta hai. ^ Brihat Parashara Hora Shastra 41.16 =+3
+!if {dasha=Sun & Sun+L5 or dasha=Moon & Moon+L5 or dasha=Mars & Mars+L5 or dasha=Mercury & Mercury+L5 or dasha=Jupiter & Jupiter+L5 or dasha=Venus & Venus+L5 or dasha=Saturn & Saturn+L5 or dasha=Rahu & Rahu+L5 or dasha=Ketu & Ketu+L5 or dasha=Sun & Sun+L9 or dasha=Moon & Moon+L9 or dasha=Mars & Mars+L9 or dasha=Mercury & Mercury+L9 or dasha=Jupiter & Jupiter+L9 or dasha=Venus & Venus+L9 or dasha=Saturn & Saturn+L9 or dasha=Rahu & Rahu+L9 or dasha=Ketu & Ketu+L9} Period house 5 ya 9 ke lord ke saath baithe planet ka hai :: Woh paisa de sakta hai. ^ Brihat Parashara Hora Shastra 41.16 =+2
+!if {dasha=L2 or dasha=Sun & Sun@2 or dasha=Moon & Moon@2 or dasha=Mars & Mars@2 or dasha=Mercury & Mercury@2 or dasha=Jupiter & Jupiter@2 or dasha=Venus & Venus@2 or dasha=Saturn & Saturn@2 or dasha=Rahu & Rahu@2 or dasha=Ketu & Ketu@2} Period house 2 ke lord ka ya house 2 mein baithe planet ka hai :: Paise ke kaam active hote hain. ^ Jataka Parijata 11.51 =+2
+!if {dasha=Sun & Sun=own or dasha=Moon & Moon=own or dasha=Mars & Mars=own or dasha=Mercury & Mercury=own or dasha=Jupiter & Jupiter=own or dasha=Venus & Venus=own or dasha=Saturn & Saturn=own or dasha=Rahu & Rahu=own or dasha=Ketu & Ketu=own} Period apne sign mein baithe planet ka hai :: Authority, naya ghar aur achhi zameen aa sakti hai. ^ Phaladeepika 9.15 =+2
+!if {dasha=Sun & Sun@1,7 or dasha=Moon & Moon@1,7 or dasha=Mars & Mars@1,7 or dasha=Mercury & Mercury@1,7 or dasha=Jupiter & Jupiter@1,7 or dasha=Venus & Venus@1,7 or dasha=Saturn & Saturn@1,7 or dasha=Rahu & Rahu@1,7 or dasha=Ketu & Ketu@1,7} Period Lagna ya house 7 mein baithe planet ka hai :: Apni mehnat se paisa aata hai. ^ Bhavartha Ratnakara 12.6 =+2
+!if {dasha=L6} Period house 6 ke lord ka hai :: Loan, service aur competition active hote hain. ^ Modern practice =~3
+!if {dasha=L8} Period house 8 ke lord ka hai :: Achanak kharch ya chhupi baat saamne aa sakti hai. ^ Modern practice =-3
+!if {dasha=L12} Period house 12 ke lord ka hai :: Paisa jaata hai, isliye use achhe kaam mein lagaiye. ^ Modern practice =-3
+!if {dasha=Sun & Sun@3,6,10,11 or dasha=Moon & Moon@3,6,10,11 or dasha=Mars & Mars@3,6,10,11 or dasha=Mercury & Mercury@3,6,10,11 or dasha=Jupiter & Jupiter@3,6,10,11 or dasha=Venus & Venus@3,6,10,11 or dasha=Saturn & Saturn@3,6,10,11 or dasha=Rahu & Rahu@3,6,10,11 or dasha=Ketu & Ketu@3,6,10,11} Period ka lord house 3, 6, 10 ya 11 mein hai, ya Lagna mein benefic hai :: Period behtar jaata hai. ^ Brihat Jataka 8.10 =+2
+## Period ka planet Strong hai
+%list dasha-b
+!if {dasha=Sun & Sun=exalted & Sun+L2 or dasha=Sun & Sun=exalted & Sun>L2 or dasha=Sun & Sun=exalted & L2>Sun or dasha=Sun & Sun=own & Sun+L2 or dasha=Sun & Sun=own & Sun>L2 or dasha=Sun & Sun=own & L2>Sun} Surya ki dasha chal rahi hai, aur Surya exalted hai ya apne sign mein hai, aur house 2 ke lord se juda hai :: Uska period paisa laata hai. ^ Brihat Parashara Hora Shastra 47.7 se 47.11 =+3
+!if {dasha=Moon & Moon=strong & Moon@1,4,5,7,9,10,11} Chandra ki dasha chal rahi hai, aur Chandra Strong hai, aur angle house, trine house ya house 11 mein hai :: Uska period paisa aur vehicle laata hai. ^ Brihat Parashara Hora Shastra 47.16 se 47.22 =+3
+!if {dasha=Mars & Mars=strong & Mars@1,2,4,7,10,11} Mangal ki dasha chal rahi hai, aur Mangal Strong hai, aur angle house mein ya house 2 ya 11 mein hai :: Uska period zameen aur paisa laata hai. ^ Brihat Parashara Hora Shastra 47.27 se 47.32 =+3
+!if {dasha=Mercury & Mercury=strong or dasha=Mercury & Mercury@5,9,11} Budh ki dasha chal rahi hai, aur Budh Strong hai, ya house 5, 9 ya 11 mein hai :: Uska period business ka profit laata hai. ^ Brihat Parashara Hora Shastra 47.62 se 47.65 =+3
+!if {dasha=Jupiter & Jupiter=strong or dasha=Jupiter & Jupiter@5,9,10} Guru ki dasha chal rahi hai, aur Guru Strong hai, ya house 5, 9 ya 10 mein hai :: Uska period position aur vehicle laata hai. ^ Brihat Parashara Hora Shastra 47.45 se 47.48 =+3
+!if {dasha=Venus & Venus+Mercury or dasha=Venus & Venus+Jupiter} Shukra ki dasha chal rahi hai, aur Shukra Budh ya Guru ke saath hai :: Uska period bahut paisa laata hai. ^ Bhavartha Ratnakara 12.21 =+3
+!if {dasha=Saturn & Saturn=strong or dasha=Saturn & Saturn@3,11} Shani ki dasha chal rahi hai, aur Shani Strong hai, ya house 3 ya 11 mein hai :: Uska period paisa, property aur vehicle laata hai. ^ Brihat Parashara Hora Shastra 47.53 se 47.56 =+3
+## Period ka planet Weak hai
+%list dasha-c
+!if {dasha=Mars & Mars=debilitated or dasha=Mars & Mars@6,8,12} Mangal ki dasha chal rahi hai, aur Mangal debilitated hai, ya house 6, 8 ya 12 mein hai :: Uske period mein paisa aur shaanti ja sakti hai. ^ Brihat Parashara Hora Shastra 47.33 =-3
+!if {dasha=Venus & Venus@6,8,12} Shukra ki dasha chal rahi hai, aur Shukra house 6, 8 ya 12 mein hai :: Uske period mein business ka loss ho sakta hai. ^ Brihat Parashara Hora Shastra 47.83 se 47.84 =-3
+!if {dasha=Rahu & Rahu@3,6,10,11} Rahu ki dasha chal rahi hai, aur Rahu house 3, 6, 10 ya 11 mein hai :: Uski antardasha badi position aur josh la sakti hai. ^ Brihat Parashara Hora Shastra 55.1 se 55.4 =+3
+!if Chandra aur Guru saath hain :: Chandra ka period paisa badhata hai, aur Guru ka period simple rehta hai. ^ Bhavartha Ratnakara 12.18 =+2
+## Special combinations
+%list dasha-combos
+!combo {dasha=Sun & Sun@2 & Sun=debilitated & malefic>Sun or dasha=Moon & Moon@2 & Moon=debilitated & malefic>Moon or dasha=Mars & Mars@2 & Mars=debilitated & malefic>Mars or dasha=Mercury & Mercury@2 & Mercury=debilitated & malefic>Mercury or dasha=Jupiter & Jupiter@2 & Jupiter=debilitated & malefic>Jupiter or dasha=Venus & Venus@2 & Venus=debilitated & malefic>Venus or dasha=Saturn & Saturn@2 & Saturn=debilitated & malefic>Saturn or dasha=Rahu & Rahu@2 & Rahu=debilitated & malefic>Rahu or dasha=Ketu & Ketu@2 & Ketu=debilitated & malefic>Ketu or dasha=Sun & Sun@2 & Sun=combust & malefic>Sun or dasha=Moon & Moon@2 & Moon=combust & malefic>Moon or dasha=Mars & Mars@2 & Mars=combust & malefic>Mars or dasha=Mercury & Mercury@2 & Mercury=combust & malefic>Mercury or dasha=Jupiter & Jupiter@2 & Jupiter=combust & malefic>Jupiter or dasha=Venus & Venus@2 & Venus=combust & malefic>Venus or dasha=Saturn & Saturn@2 & Saturn=combust & malefic>Saturn or dasha=Rahu & Rahu@2 & Rahu=combust & malefic>Rahu or dasha=Ketu & Ketu@2 & Ketu=combust & malefic>Ketu} Period house 2 ke debilitated ya combust planet ka hai, aur us par malefic ki nazar hai :: Paisa ja sakta hai. ^ Jataka Parijata 11.53 =-4
+!combo {dasha=L11 & L11=strong} Period house 11 ke Strong lord ka hai :: Income aati hai. ^ Jataka Parijata 15.72 =+4
+!combo {dasha=L4 & L4=strong & L4@1 or dasha=L4 & L4=strong & L4>1 or dasha=L4 & L4=strong & L4+L1 or dasha=L4 & L4=strong & L4>L1 or dasha=L4 & L4=strong & L1>L4 or dasha=L4 & L4=strong & L4<>L1} House 4 ka Strong lord Lagna se juda hai, aur uska period hai :: Property aati hai. ^ Jataka Parijata 12.111 =+4
+!combo {dasha=L9 & L9=strong & L9@1 or dasha=L9 & L9=strong & L9>1 or dasha=L9 & L9=strong & L9+L1 or dasha=L9 & L9=strong & L9>L1 or dasha=L9 & L9=strong & L1>L9 or dasha=L9 & L9=strong & L9<>L1} House 9 ka Strong lord Lagna se juda hai, aur uska period hai :: Achha luck aata hai. ^ Jataka Parijata 12.111 =+4
+!combo {dasha=L11 & L11=strong & L11@1 or dasha=L11 & L11=strong & L11>1 or dasha=L11 & L11=strong & L11+L1 or dasha=L11 & L11=strong & L11>L1 or dasha=L11 & L11=strong & L1>L11 or dasha=L11 & L11=strong & L11<>L1} House 11 ka Strong lord Lagna se juda hai, aur uska period hai :: Gains aate hain. ^ Jataka Parijata 12.111 =+4
+## In lines ko kaise tolein
+- Planet jis house ka lord hai, woh topic dikhata hai. Jis house mein baitha hai, woh jagah dikhata hai. Uski strength se amount pata chalta hai.
+- Mahadasha achhi ho aur antardasha mushkil ho, to plan rakhiye aur amount kam kijiye.
+- Mahadasha mushkil ho aur antardasha achhi ho, to chhote steps poore kijiye, aur bada kaam shuru mat kijiye.
+### Ek kundli par karke dekhte hain
+%kundli s=250 chart=leela hl=6r,8r || **Leela.** // Mahadasha Rahu ki hai, aur antardasha Shukra ki hai. // Shukra apne sign mein house 8 mein hai, aur house 8 ka lord bhi hai. // Rahu house 6 mein hai.
+%reading chart=leela ch=23
+!example "Leela ji, yeh period aapki position aur mehnat ko support karta hai. Achanak kharch ya business mein loss bhi aa sakta hai. Isliye naya kaam lijiye, par investment chhota rakhiye."
+===
 ## Practice: Gurpreet
 %kundli s=280 chart=gurpreet hl=8r,11y || Lagna Capricorn hai. // Mahadasha 1 March 2028 tak **Mangal** ki hai, phir **Rahu** ki shuru hoti hai.
 %data periods_gurpreet

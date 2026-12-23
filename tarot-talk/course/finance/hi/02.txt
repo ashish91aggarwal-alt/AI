@@ -40,6 +40,28 @@ Red group ka house bura house nahi hai. House 6 naukri aur competition jeetne ki
 Teen votes mein income aur savings ke liye **Guru** lijiye, loan ke liye **Shani**, ghar aur zameen ke liye **Mangal**, vehicle ke liye **Shukra** aur business ke liye **Budh**.
 !remember Ek planet aksar do houses ka lord hota hai. Asha ke liye Guru house 11 aur house 8, dono ka lord hai. Yani ek hi planet income bhi laata hai aur achanak badlav bhi. Client ko dono baatein bataiye.
 ===
+## Paise ke house mein benefic ya malefic ka matlab
+%list houses-a
+!if {benefic@2 & !malefic@2} House 2 mein benefic hai, aur koi malefic nahi hai :: Savings badhti hain, aur family paise mein help karti hai. ^ Brihat Parashara Hora Shastra 13.1 se 13.2 =+2
+!if {malefic@2 & !benefic>2} House 2 mein malefic hai, aur us par kisi benefic ki nazar nahi hai :: Savings aati jaati rehti hain, isliye paise ka ek fixed rule chahiye. ^ Brihat Parashara Hora Shastra 13.1 se 13.2 =-2
+!if {Sun@11 & Sun=strong or Mars@11 & Mars=strong or Saturn@11 & Saturn=strong} House 11 mein Strong malefic hai :: Income badi hoti hai, aur mehnat aur competition se aati hai. ^ How to Judge a Horoscope, volume 2, page 373, B. V. Raman =+2
+!if {benefic@12} House 12 mein benefic hai :: Paisa achhe kaamon mein kharch hota hai. ^ Brihat Parashara Hora Shastra 23.1 se 23.4 =+2
+!if {malefic@12 or L12+malefic} House 12 mein ya uske lord ke saath malefic hai :: Paisa aisi cheezon mein jaata hai jinka baad mein afsos hota hai. ^ Jataka Tattva D.88 =-2
+!if {!11=empty} House 11 mein koi bhi planet hai :: Woh gain de sakta hai, aur uska nature gain ka source dikhata hai. ^ Brihat Jataka 20.3 se 20.9 =+2
+## Special combinations
+%list houses-combos
+!combo {Mercury@2 & L1=strong or Jupiter@2 & L1=strong or Venus@2 & L1=strong} House 2 mein Budh, Guru ya Shukra hai, aur Lagna ka lord Strong hai :: Insaan paise ko achhe se sambhaalta hai aur paisa jodta hai. ^ Hora Ratnam 6b.8 =+4
+!combo {benefic@2 & !L2@6,8,12 or benefic>2 & !L2@6,8,12} House 2 mein benefic hai ya uski nazar hai, aur house 2 ka lord achhi jagah hai :: Paise ke saath achha khana, achhi padhai aur khayal rakhne wali family milti hai. ^ Phaladeepika 6.46 =+4
+!combo {benefic@4 & !L4@6,8,12 or benefic>4 & !L4@6,8,12} House 4 mein benefic hai ya uski nazar hai, aur house 4 ka lord achhi jagah hai :: Paisa bade ghar, saamaan aur aaraam ke roop mein aata hai. ^ Phaladeepika 6.48 =+4
+!combo {benefic@5 & !L5@6,8,12 or benefic>5 & !L5@6,8,12} House 5 mein benefic hai ya uski nazar hai, aur house 5 ka lord achhi jagah hai :: Achhi samajh, achhi salah aur bachche paise ko support karte hain. ^ Phaladeepika 6.49 =+4
+!combo {benefic@9 & !L9@6,8,12 or benefic>9 & !L9@6,8,12} House 9 mein benefic hai ya uski nazar hai, aur house 9 ka lord achhi jagah hai :: Luck lambe time tak rehta hai, aur izzatdaar log help karte hain. ^ Phaladeepika 6.53 =+4
+!combo {benefic@11 & !L11@6,8,12 or benefic>11 & !L11@6,8,12} House 11 mein benefic hai ya uski nazar hai, aur house 11 ka lord achhi jagah hai :: Income savings mein judti hai, aur ghar mein khushi ke mauke aate rehte hain. ^ Phaladeepika 6.55 =+4
+!combo {!benefic@angle & Sun@10 or !benefic@angle & Saturn@10 or !benefic@angle & Rahu@10 or !benefic@angle & Ketu@10} Kisi angle house mein benefic nahi hai, aur house 10 mein Mangal ko chhodkar koi malefic hai :: Paisa lambe time tak tight rehta hai, isliye pehle reserve banaiye. ^ Hora Ratnam 6b.43 =-4
+## Ek kundli par karke dekhte hain
+%kundli s=250 chart=deepak hl=2y,9g,11y || **Deepak.** // Pehle house 2, 9 aur 11 dekhiye, phir chaaron angle houses dekhiye. // Neeche ki table mein is chapter ki har woh line hai jo inki kundli mein sach hai.
+%reading chart=deepak ch=2
+!example "Deepak ji, aapki income aur aapke luck ko achha support hai. Yahi kundli lambe tight period bhi dikhati hai. Isliye achhe mahinon mein reserve banaiye, kyunki uski zaroorat padegi."
+===
 ## Practice kijiye
 %kundli s=290 chart=farida hl=2y,11y || Yeh **Farida** ki kundli hai. Lagna Scorpio hai. // House 2 ka sign aur uska lord dhoondhiye. // House 11 ka sign aur uska lord dhoondhiye. // Phir dekhiye ki dono lord kahan baithe hain.
 ?? Farida ke house 2 mein kaun sa sign hai, aur lord kaun hai? :: House 2 mein Sagittarius hai, aur lord Guru hai.

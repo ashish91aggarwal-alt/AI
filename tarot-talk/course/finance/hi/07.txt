@@ -45,6 +45,34 @@ Guru ko dekhiye. Pehla method ise bhaari kehta hai, kyunki yeh benefic hai aur S
 House 2 ka lord Guru hai. Woh benefic hai aur Surya ki hora mein hai, isliye **bhaari** hai. House 11 ka lord Budh hai. Woh bhi benefic hai aur Surya ki hora mein hai, isliye woh bhi **bhaari** hai.
 Unki kundli mein house 2 aur 11 ka sundar exchange hai. Hora se yeh pata chalta hai ki is paise ke liye mehnat lagegi. Dono baatein saath mein sach ho sakti hain.
 !example "Farida ji, aapki kundli mein savings ka promise dikhta hai. Hora chart mein dikhta hai ki paisa manage karna aapko bhaari lagta hai. Isliye ise halka karte hain. Ek fixed date par bank transfer aapke liye yeh kaam kar dega."
+===
+## Har hora result ka matlab
+%list hora-a
+!if Surya, Mangal ya Shani odd sign mein Surya ki hora mein hai :: Insaan bada kaam sambhaal sakta hai aur usse kamaata hai. ^ Brihat Jataka 21.4 =+1
+!if Guru ya Shukra even sign mein Chandra ki hora mein hai :: Paisa aaraam aur achhe naam ke saath aata hai. ^ Brihat Jataka 21.4 =+1
+!if Surya, Mangal ya Shani Chandra ki hora mein hai :: Mehnat zyada hoti hai, aur paise ka result chhota hota hai. ^ Brihat Jataka 21.5 =-1
+!if Guru ya Shukra Surya ki hora mein hai :: Aaraam mehnat se kamaana padta hai. ^ Brihat Jataka 21.5 =-1
+!if Aasaan aur bhaari, dono tarah ki jagah hain :: Result mila jula hai, isliye dono taraf ke planets giniye. ^ Phaladeepika 3.12 =~1
+!if Hora ka lord usi hora mein hai ya us par nazar daalta hai :: Woh hora apna sabse achha result deti hai. ^ Hora Ratnam 2.668 =+1
+!if Lagna Chandra ki hora mein hai :: Insaan steady hota hai, aur jewellery, ghar aur savings rakhta hai. ^ Hora Ratnam 2.670 =+1
+!if Mangal Chandra ki hora mein hai :: Insaan paise wala ho sakta hai, aur use competition bhi pasand hai. ^ Hora Ratnam 4.146 =+1
+!if Mangal Surya ki hora mein hai :: Insaan himmat wala aur paise wala hota hai, aur assets jodta hai. ^ Mansagari, chapter 3 =+1
+!if Guru Chandra ki hora mein hai :: Kaam aur paisa steady rehte hain. ^ Hora Ratnam 4.281 =+1
+!if Shani Chandra ki hora mein hai :: Ek book mein naam aur paisa hai, aur general rule mein yeh bhaari jagah hai. ^ Hora Ratnam 4.414 aur Brihat Jataka 21.5 =~1
+!if Shani Surya ki hora mein hai :: Kamaai achhi hoti hai. ^ Mansagari, chapter 3 =+1
+!if Chandra Surya ki hora mein hai :: Paisa apni mehnat se aata hai. ^ Mansagari, chapter 3 =+1
+## Special combinations
+%list hora-combos
+!combo Lagna ki hora ka lord benefic ke saath angle house mein hai :: Paisa aaraam se aata hai. ^ Hora Ratnam 2.671 se 2.672 =+2
+!combo Lagna ki hora ka lord malefic ke saath angle house mein hai :: Paisa bhaari saamaan, tools aur animals ke through aata hai. ^ Hora Ratnam 2.671 se 2.672 =+2
+## In lines ko kaise tolein
+- Pehle kundli padhiye. Hora result ko sirf ek step upar ya neeche kar sakti hai.
+- Ek planet par do books mein alag baatein hon to malefic aur benefic wala general rule lijiye, aur doosri baat ko second reading rakhiye.
+### Ek kundli par karke dekhte hain
+%kundli s=250 chart=farida hl=2y,11y deg || **Farida.** // Is chapter mein unki hora ki table dekhiye. // Surya odd sign mein Surya ki hora mein hai. // Mangal Chandra ki hora mein hai. // Guru aur Shukra Surya ki hora mein hain. // Surya aur Chandra apni apni hora mein hain.
+%reading list=hora-a rows=1,3,4,5,6,8,12
+Hora chart mila jula hai. Isliye woh kundli ka answer na badhata hai aur na ghatata hai. Woh sirf ek line jodta hai: is paise ke liye mehnat lagti hai.
+===
 ## Practice: Joseph
 %kundli s=280 chart=joseph deg hl=2y,11y || Lagna Virgo hai. // House 2 ka lord **Shukra** hai, aur woh Capricorn mein 15.4 degree par hai. // House 11 ka lord **Chandra** hai, aur woh Virgo mein 17.4 degree par hai.
 ?? Shukra kis ki hora mein hai? :: Capricorn even sign hai, isliye pehla half Chandra ki hora hai aur doosra half Surya ki hora. Shukra 15.4 degree par Surya ki hora mein hai.

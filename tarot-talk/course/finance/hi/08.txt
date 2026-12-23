@@ -55,6 +55,35 @@ Kai teachers house 10 aur house 9 ko bhi compare karte hain. House 10 insaan ka 
 Asha ke house 10 mein 27 points hain aur house 9 mein 22. Isliye unhe apni regular mehnat par trust karna chahiye, aur lucky chance ka intezaar nahi karna chahiye.
 !caution App in numbers ke saath badi baatein jod sakti hai, jaise luck ka exact saal ya poori life ki gareebi. Is chapter ke verses mein aisa kuch nahi hai. Numbers se sirf houses compare kijiye.
 ===
+## Points ka paise mein matlab
+%list points-a
+!if House mein 30 se zyada points hain :: Us house ke kaam kam mehnat mein badhte hain. ^ Brihat Parashara Hora Shastra 72.6 =+2
+!if House mein 25 se 30 points hain :: Us house ka result average rehta hai. ^ Brihat Parashara Hora Shastra 72.6 =~2
+!if House mein 25 se kam points hain :: Us house ke kaam mein zyada mehnat aur zyada time lagta hai. ^ Brihat Parashara Hora Shastra 72.6 =-2
+!if Sign mein 40 se zyada points hain :: Us house ke through paisa, property aur achha naam badhta hai. ^ Brihat Parashara Hora Shastra 72.29 =+2
+!if House 11 mein house 10 se zyada points hain :: Income mehnat se zyada hoti hai. ^ Phaladeepika 24.38 =+2
+!if House 12 mein house 11 se zyada points hain :: Kharch income se zyada ho sakta hai. ^ Jataka Parijata 10.56 =-2
+!if House 6 mein bahut points hain :: Rivals aur dues bhi active rehte hain. ^ Hora Sara 17.79 se 17.80 =-2
+!if House 12 mein bahut points hain :: Kharch bhaari rehta hai. ^ Hora Sara 17.79 se 17.80 =-2
+!if Planet exalted hai, aur uske sign mein kam points hain :: Result ummeed se chhota hota hai. ^ Jataka Parijata 10.54 =-2
+!if Planet debilitated hai ya house 6, 8 ya 12 mein hai, aur uske sign mein bahut points hain :: Woh phir bhi koi bada achha result de sakta hai. ^ Jataka Parijata 10.55 =+2
+!if Shukra aise sign se guzarta hai jahan uske apne points zyada hain :: Un hafton mein paisa aur zameen aa sakti hai. ^ Brihat Parashara Hora Shastra 70.34 se 70.36 =+1
+!if Mangal aise sign se guzarta hai jahan uske apne points zyada hain :: Un hafton mein zameen aa sakti hai. ^ Brihat Parashara Hora Shastra 70.24 se 70.27 =+1
+!if Surya zyada points wale sign mein hai :: Zameen ya kheti ka kaam shuru karne ke liye achha mahina hai. ^ Hora Sara 17.96 se 17.97 =+1
+!if Surya kam points wale sign mein hai :: Us mahine mein lagaya paisa wapas aana mushkil hota hai. ^ Hora Sara 17.96 se 17.97 =-1
+## Special combinations
+%list points-combos
+!combo House 11 ke points house 10 se zyada, house 12 ke house 11 se kam aur house 1 ke house 12 se zyada hain :: Insaan paise wala hota hai aur aaraam se rehta hai. ^ Brihat Parashara Hora Shastra 72.7 se 72.8 =+3
+!combo House 4 aur house 9, dono mein 25 se 30 points hain :: 28 ki age mein ya uske baad paisa aa sakta hai. ^ Jataka Parijata 10.64 =+3
+!combo House 1, 4 aur 11, teeno mein 30 se zyada points hain :: Life mein jaldi hi authority aur paisa badhta hai. ^ Jataka Parijata 10.63 =+3
+## In lines ko kaise tolein
+- Fixed levels se pehle houses ke points aapas mein compare kijiye.
+- Planet aur points alag answer dein to kahiye ki ability hai par amount theek theek hai, ya shuruaat weak hai par support achha hai.
+### Ek kundli par karke dekhte hain
+%kundli s=250 chart=joseph hl=10b,11y,12r || **Joseph.** // Inke houses ke points yeh hain: house 1 mein 32, house 10 mein 28, house 11 mein 38 aur house 12 mein 25. // House 11 house 10 se upar hai. // House 12 house 11 se neeche hai. // House 1 house 12 se upar hai.
+%reading list=points-a,points-combos rows=1,15
+!example "Joseph ji, aapke income ke house mein kaam ke house se zyada points hain. Isliye income mehnat se zyada ho sakti hai. Kharch ka house neeche hai, aur isse paisa bachane mein help milti hai."
+===
 ## Practice: Vikram aur Joseph
 %kundli s=290 chart=vikram hl=10b,11y,12r || **Vikram** ke totals: house 10 mein 34, house 11 mein 30, house 12 mein 28 aur house 1 mein 28. // Teeno comparison kijiye.
 %kundli s=290 chart=joseph hl=10b,11y,12r || **Joseph** ke totals: house 10 mein 28, house 11 mein 38, house 12 mein 25 aur house 1 mein 32. // Wahi teen comparison kijiye.

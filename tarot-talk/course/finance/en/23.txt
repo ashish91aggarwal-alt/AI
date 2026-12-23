@@ -34,6 +34,48 @@ Notice how the calendar gives the client a task. A warning without a task only c
 !rule How to Judge a Horoscope, volume 1, page 102, by B. V. Raman :: A Mercury period linked with house 2 clears loans and brings good earnings. ~~ Malefics press Mercury.
 Asha's Mercury is with Rahu and close to the Sun, so the weaker side of this rule applies to her.
 ===
+## What a period brings
+%list dasha-a
+!if {dasha=L5 or dasha=L9} The period belongs to the lord of 5 or 9 :: It can give wealth. ^ Brihat Parashara Hora Shastra 41.16 =+3
+!if {dasha=Sun & Sun+L5 or dasha=Moon & Moon+L5 or dasha=Mars & Mars+L5 or dasha=Mercury & Mercury+L5 or dasha=Jupiter & Jupiter+L5 or dasha=Venus & Venus+L5 or dasha=Saturn & Saturn+L5 or dasha=Rahu & Rahu+L5 or dasha=Ketu & Ketu+L5 or dasha=Sun & Sun+L9 or dasha=Moon & Moon+L9 or dasha=Mars & Mars+L9 or dasha=Mercury & Mercury+L9 or dasha=Jupiter & Jupiter+L9 or dasha=Venus & Venus+L9 or dasha=Saturn & Saturn+L9 or dasha=Rahu & Rahu+L9 or dasha=Ketu & Ketu+L9} The period belongs to a planet joined with the lord of 5 or 9 :: It can give wealth. ^ Brihat Parashara Hora Shastra 41.16 =+2
+!if {dasha=L2 or dasha=Sun & Sun@2 or dasha=Moon & Moon@2 or dasha=Mars & Mars@2 or dasha=Mercury & Mercury@2 or dasha=Jupiter & Jupiter@2 or dasha=Venus & Venus@2 or dasha=Saturn & Saturn@2 or dasha=Rahu & Rahu@2 or dasha=Ketu & Ketu@2} The period belongs to the lord of 2 or to a planet in house 2 :: Money matters become active. ^ Jataka Parijata 11.51 =+2
+!if {dasha=Sun & Sun=own or dasha=Moon & Moon=own or dasha=Mars & Mars=own or dasha=Mercury & Mercury=own or dasha=Jupiter & Jupiter=own or dasha=Venus & Venus=own or dasha=Saturn & Saturn=own or dasha=Rahu & Rahu=own or dasha=Ketu & Ketu=own} The period belongs to a planet in its own sign :: Authority, a new house and good land can come. ^ Phaladeepika 9.15 =+2
+!if {dasha=Sun & Sun@1,7 or dasha=Moon & Moon@1,7 or dasha=Mars & Mars@1,7 or dasha=Mercury & Mercury@1,7 or dasha=Jupiter & Jupiter@1,7 or dasha=Venus & Venus@1,7 or dasha=Saturn & Saturn@1,7 or dasha=Rahu & Rahu@1,7 or dasha=Ketu & Ketu@1,7} The period belongs to a planet in house 1 or 7 :: Money comes by own effort. ^ Bhavartha Ratnakara 12.6 =+2
+!if {dasha=L6} The period belongs to the lord of 6 :: Loans, service and competition become active. ^ Modern practice =~3
+!if {dasha=L8} The period belongs to the lord of 8 :: A surprise cost or a hidden matter can appear. ^ Modern practice =-3
+!if {dasha=L12} The period belongs to the lord of 12 :: Money goes out, so give it a good purpose. ^ Modern practice =-3
+!if {dasha=Sun & Sun@3,6,10,11 or dasha=Moon & Moon@3,6,10,11 or dasha=Mars & Mars@3,6,10,11 or dasha=Mercury & Mercury@3,6,10,11 or dasha=Jupiter & Jupiter@3,6,10,11 or dasha=Venus & Venus@3,6,10,11 or dasha=Saturn & Saturn@3,6,10,11 or dasha=Rahu & Rahu@3,6,10,11 or dasha=Ketu & Ketu@3,6,10,11} The period lord is in house 3, 6, 10 or 11, or a benefic is in house 1 :: The period goes better. ^ Brihat Jataka 8.10 =+2
+## The planet of the period is Strong
+%list dasha-b
+!if {dasha=Sun & Sun=exalted & Sun+L2 or dasha=Sun & Sun=exalted & Sun>L2 or dasha=Sun & Sun=exalted & L2>Sun or dasha=Sun & Sun=own & Sun+L2 or dasha=Sun & Sun=own & Sun>L2 or dasha=Sun & Sun=own & L2>Sun} The period of the Sun runs, and the Sun has high dignity and is linked with the lord of 2 :: Its period brings wealth. ^ Brihat Parashara Hora Shastra 47.7 to 47.11 =+3
+!if {dasha=Moon & Moon=strong & Moon@1,4,5,7,9,10,11} The period of the Moon runs, and the Moon is Strong and is in an angle, a trine or house 11 :: Its period brings wealth and vehicles. ^ Brihat Parashara Hora Shastra 47.16 to 47.22 =+3
+!if {dasha=Mars & Mars=strong & Mars@1,2,4,7,10,11} The period of Mars runs, and Mars is Strong and is in an angle or in house 2 or 11 :: Its period brings land and wealth. ^ Brihat Parashara Hora Shastra 47.27 to 47.32 =+3
+!if {dasha=Mercury & Mercury=strong or dasha=Mercury & Mercury@5,9,11} The period of Mercury runs, and Mercury is Strong or in house 5, 9 or 11 :: Its period brings business profit. ^ Brihat Parashara Hora Shastra 47.62 to 47.65 =+3
+!if {dasha=Jupiter & Jupiter=strong or dasha=Jupiter & Jupiter@5,9,10} The period of Jupiter runs, and Jupiter is Strong or in house 5, 9 or 10 :: Its period brings position and vehicles. ^ Brihat Parashara Hora Shastra 47.45 to 47.48 =+3
+!if {dasha=Venus & Venus+Mercury or dasha=Venus & Venus+Jupiter} The period of Venus runs, and Venus is joined with Mercury or Jupiter :: Its period brings much wealth. ^ Bhavartha Ratnakara 12.21 =+3
+!if {dasha=Saturn & Saturn=strong or dasha=Saturn & Saturn@3,11} The period of Saturn runs, and Saturn is Strong or in house 3 or 11 :: Its period brings wealth, property and vehicles. ^ Brihat Parashara Hora Shastra 47.53 to 47.56 =+3
+## The planet of the period is Weak
+%list dasha-c
+!if {dasha=Mars & Mars=debilitated or dasha=Mars & Mars@6,8,12} The period of Mars runs, and Mars is debilitated or in house 6, 8 or 12 :: Its period can cost money and peace. ^ Brihat Parashara Hora Shastra 47.33 =-3
+!if {dasha=Venus & Venus@6,8,12} The period of Venus runs, and Venus is in house 6, 8 or 12 :: Its period can bring a business loss. ^ Brihat Parashara Hora Shastra 47.83 to 47.84 =-3
+!if {dasha=Rahu & Rahu@3,6,10,11} The period of Rahu runs, and Rahu is in house 3, 6, 10 or 11 :: Its sub-period can bring a high post and enthusiasm. ^ Brihat Parashara Hora Shastra 55.1 to 55.4 =+3
+!if The Moon and Jupiter are together :: The Moon period is prosperous, and the Jupiter period is ordinary. ^ Bhavartha Ratnakara 12.18 =+2
+## Special combinations
+%list dasha-combos
+!combo {dasha=Sun & Sun@2 & Sun=debilitated & malefic>Sun or dasha=Moon & Moon@2 & Moon=debilitated & malefic>Moon or dasha=Mars & Mars@2 & Mars=debilitated & malefic>Mars or dasha=Mercury & Mercury@2 & Mercury=debilitated & malefic>Mercury or dasha=Jupiter & Jupiter@2 & Jupiter=debilitated & malefic>Jupiter or dasha=Venus & Venus@2 & Venus=debilitated & malefic>Venus or dasha=Saturn & Saturn@2 & Saturn=debilitated & malefic>Saturn or dasha=Rahu & Rahu@2 & Rahu=debilitated & malefic>Rahu or dasha=Ketu & Ketu@2 & Ketu=debilitated & malefic>Ketu or dasha=Sun & Sun@2 & Sun=combust & malefic>Sun or dasha=Moon & Moon@2 & Moon=combust & malefic>Moon or dasha=Mars & Mars@2 & Mars=combust & malefic>Mars or dasha=Mercury & Mercury@2 & Mercury=combust & malefic>Mercury or dasha=Jupiter & Jupiter@2 & Jupiter=combust & malefic>Jupiter or dasha=Venus & Venus@2 & Venus=combust & malefic>Venus or dasha=Saturn & Saturn@2 & Saturn=combust & malefic>Saturn or dasha=Rahu & Rahu@2 & Rahu=combust & malefic>Rahu or dasha=Ketu & Ketu@2 & Ketu=combust & malefic>Ketu} The period belongs to a planet that is debilitated or combust in house 2, and a malefic looks at it :: Money can be lost. ^ Jataka Parijata 11.53 =-4
+!combo {dasha=L11 & L11=strong} The period belongs to the lord of 11, and it is Strong :: Income arrives. ^ Jataka Parijata 15.72 =+4
+!combo {dasha=L4 & L4=strong & L4@1 or dasha=L4 & L4=strong & L4>1 or dasha=L4 & L4=strong & L4+L1 or dasha=L4 & L4=strong & L4>L1 or dasha=L4 & L4=strong & L1>L4 or dasha=L4 & L4=strong & L4<>L1} The lord of 4 is Strong and linked with house 1 in its own period :: Property comes. ^ Jataka Parijata 12.111 =+4
+!combo {dasha=L9 & L9=strong & L9@1 or dasha=L9 & L9=strong & L9>1 or dasha=L9 & L9=strong & L9+L1 or dasha=L9 & L9=strong & L9>L1 or dasha=L9 & L9=strong & L1>L9 or dasha=L9 & L9=strong & L9<>L1} The lord of 9 is Strong and linked with house 1 in its own period :: Good luck comes. ^ Jataka Parijata 12.111 =+4
+!combo {dasha=L11 & L11=strong & L11@1 or dasha=L11 & L11=strong & L11>1 or dasha=L11 & L11=strong & L11+L1 or dasha=L11 & L11=strong & L11>L1 or dasha=L11 & L11=strong & L1>L11 or dasha=L11 & L11=strong & L11<>L1} The lord of 11 is Strong and linked with house 1 in its own period :: Gains come. ^ Jataka Parijata 12.111 =+4
+## How to weigh these lines
+- The house that the planet owns shows the subject. The house where it sits shows the place. Its strength shows how much.
+- If the main period is good and the sub-period is hard, keep the plan and reduce the amount.
+- If the main period is hard and the sub-period is good, finish small steps and do not start a big one.
+### Work it out on one chart
+%kundli s=250 chart=leela hl=6r,8r || **Leela.** // Her main period is Rahu, and her sub-period is Venus. // Venus sits in house 8 in its own sign, and it is also the lord of house 8. // Rahu sits in house 6.
+%reading chart=leela ch=23
+!example "Leela, this period supports your position and your effort. It can also bring a surprise cost or a loss in business. So take the new work, and keep the investment small."
+===
 ## Practise: Gurpreet
 %kundli s=280 chart=gurpreet hl=8r,11y || Capricorn rises. // The main period is **Mars** until 1 March 2028, and then **Rahu** begins.
 %data periods_gurpreet

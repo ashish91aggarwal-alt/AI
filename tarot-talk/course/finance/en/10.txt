@@ -46,6 +46,32 @@ Use it in this order:
 Leela's Indu lagna is Virgo, and Jupiter and Ketu sit there. Jupiter is a benefic, so its periods deserve attention. It is Weak on the score card, so the help will come slowly. Her Jupiter main period begins on 22 July 2030.
 !example "Leela, a long Jupiter period begins in July 2030. It can support family wealth, but Jupiter is not strong in your chart. So keep your papers ready before that date, and let a good adviser sit beside you."
 ===
+## What the pada shows
+%list pada-a
+!if A benefic is in the 11th sign from the pada or looks at it :: Gains come by fair and pleasant means. ^ Brihat Parashara Hora Shastra 29.8 to 29.10 =+2
+!if A malefic is in the 11th sign from the pada or looks at it :: Gains come by hard means and competition. ^ Brihat Parashara Hora Shastra 29.8 to 29.10 =~2
+!if Both kinds touch the 11th sign from the pada :: Gains come by mixed means. ^ Brihat Parashara Hora Shastra 29.8 to 29.10 =~2
+!if Jupiter looks at the 12th sign from the pada :: Money goes to tax and dues. ^ Brihat Parashara Hora Shastra 29.20 =-1
+!if The 2nd sign from the pada has a benefic :: Family wealth and stores are supported. ^ Modern practice =+2
+## What the Indu lagna shows
+%list pada-b
+!if Only one benefic is in the Indu lagna :: Wealth is large. ^ Uttara Kalamrita 4.27 =+3
+!if A malefic is in the Indu lagna :: Wealth is moderate. ^ Uttara Kalamrita 4.27 =+2
+!if An exalted malefic is in the Indu lagna :: Wealth is large, and it comes through effort. ^ Uttara Kalamrita 4.27 =+3
+!if The lord of the Indu lagna is Strong and in a good house :: Its period is a good time to build savings. ^ Modern practice =+3
+## Special combinations
+%list pada-combos
+!combo A planet looks at the 11th sign, and no planet looks at the 12th sign from the pada :: Gains come without obstruction. ^ Brihat Parashara Hora Shastra 29.12 =+3
+!combo Planets look at both the 11th and the 12th sign from the pada :: Money comes and also goes out. ^ Brihat Parashara Hora Shastra 29.12 =~3
+## How to weigh these lines
+- Read houses 2 and 11 first. The pada shows how money looks and moves, and the Indu lagna shows one more support.
+- If the pada is good and houses 2 and 11 are weak, the person can look richer than the bank account.
+- If the Indu lagna is empty, read its lord, and expect the result in the period of that lord.
+### Work it out on one chart
+%kundli s=250 chart=farida hl=3y,4b || **Farida.** // Her rising sign pada is Pisces. // Mars and Ketu sit in the 11th sign from it, and Jupiter looks at that sign. So both kinds of planets touch it. // The Moon looks at the 12th sign from the pada.
+%reading list=pada-a,pada-b,pada-combos rows=3,11
+!example "Farida, your gains come partly through advice and partly through hard work. A part of the money goes out before it settles, so keep a separate account for tax and dues."
+===
 ## Practise: Asha
 %kundli s=290 chart=asha || Taurus rises. // Find the rising sign pada, the pada of house 2 and the income pada. // Then find the Indu lagna with the table of numbers.
 ?? What is Asha's income pada? :: House 11 is Pisces and its lord Jupiter is in Scorpio. The count is 9. The 9th sign from Scorpio is Cancer. No correction is needed, so the income pada is Cancer.

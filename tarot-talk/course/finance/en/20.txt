@@ -38,6 +38,34 @@ A [[nominee|the person named in an account or a policy to receive the money firs
 Insurance also belongs to house 8. If a client supports a family, ask two questions: "Do you have health insurance?" and "What will the family live on if your income stops?" Send the client to a licensed adviser, and do not name a company.
 !caution Never say "you will get insurance money". It sounds like a prediction of loss. Say "keep your cover active".
 ===
+## What supports family money
+%list family-a
+!if {Sun@4 & Sun=strong} A Strong Sun is in house 4 :: Money comes by inheritance. ^ How to Judge a Horoscope, volume 1, by B. V. Raman, page 174 =+2
+!if {Sun@10} The Sun is in house 10 :: Inherited wealth comes with a good name. ^ Jataka Parijata 8.89 =+2
+!if {Sun>1} The Sun looks at house 1 :: Wealth comes from the father. ^ Jataka Parijata 11.43 =+1
+!if {L2+Sun or L2>Sun or Sun>L2 or L2+L9 or L2>L9 or L9>L2 or L2<>L9} The lord of 2 is linked with the Sun or the lord of 9 :: The person can inherit. ^ How to Judge a Horoscope, volume 1, by B. V. Raman, page 81 =+3
+!if {L2+L9} The lord of 2 is with the lord of 9 :: Wealth comes from the father or a teacher. ^ Sarvartha Chintamani 3.68 =+3
+!if {L2+L4} The lord of 2 is with the lord of 4 :: Wealth comes from the mother. ^ Jataka Tattva D.49 =+3
+!if {benefic@8} Benefics are in house 8 :: A legacy or an unexpected amount can come. ^ Jataka Tattva D.69 =+2
+!if {L2@8} The lord of 2 is in house 8 :: One book gives a sudden gain, and another says that old wealth is spent. ^ Jataka Tattva D.50 and How to Judge a Horoscope, volume 1, by B. V. Raman, page 84 =~3
+!if {L4@7} The lord of 4 is in house 7 :: The person may give up a share. ~~ {Jupiter>L4} ^ Brihat Parashara Hora Shastra 24.43 =-3
+!if {L4@1} The lord of 4 is in house 1 :: The person can lose a part of inherited wealth. ~~ {Jupiter>L4} ^ How to Judge a Horoscope, volume 1, by B. V. Raman, page 174 =-3
+!if {Sun@9} The Sun is in house 9 :: Money from the father is small. ~~ {Jupiter>9} ^ How to Judge a Horoscope, volume 2, by B. V. Raman, page 193 =-2
+!if {Ketu@12} Ketu is in house 12 :: Inherited property can slip away, so its papers need care. ~~ {Jupiter>12} ^ How to Judge a Horoscope, volume 2, by B. V. Raman, page 432 =-2
+!if {L3@9 & !L3=weak} The lord of 3 is well placed in house 9 :: Brothers share family property and help the person. ^ How to Judge a Horoscope, volume 1, by B. V. Raman =+3
+## Special combinations
+%list family-combos
+!combo {L2@9 & L9@1} The lord of 2 is in house 9, and the lord of 9 is in house 1 :: The inheritance is good. ^ How to Judge a Horoscope, volume 1, by B. V. Raman, page 84 =+4
+!combo {L2=strong & L2+L5 & L2+Jupiter or L2=strong & L2+L5 & L2>Jupiter or L2=strong & L2+L5 & Jupiter>L2 or L2=strong & L2>L5 & L2+Jupiter or L2=strong & L2>L5 & L2>Jupiter or L2=strong & L2>L5 & Jupiter>L2 or L2=strong & L5>L2 & L2+Jupiter or L2=strong & L5>L2 & L2>Jupiter or L2=strong & L5>L2 & Jupiter>L2 or L2=strong & L2<>L5 & L2+Jupiter or L2=strong & L2<>L5 & L2>Jupiter or L2=strong & L2<>L5 & Jupiter>L2} The lord of 2 is Strong and linked with the lord of 5 and Jupiter :: Wealth comes through a child. ^ Jataka Tattva D.52 =+4
+## How to weigh these lines
+- Never use these lines to guess when a family member will die. Speak only about papers, shares and family talks.
+- When a gain line and a loss line are both present, a share comes and a part of it goes to costs or to other relatives.
+- The lines of the Krishnamurti method for this topic are in {p27}.
+### Work it out on one chart
+%kundli s=250 chart=leela hl=4b,8r,9g || **Leela.** // Mars is the lord of house 2, and Mercury is the lord of house 9. // Venus sits in house 8. // Saturn is the lord of house 4, and it sits in house 7. // The Sun sits in house 9.
+%reading chart=leela ch=20
+!example "Leela, a share of family money is possible, and it may be smaller than you expect. You may also give up a part of it to keep peace. So get the papers read before you sign anything."
+===
 ## Practise: Gurpreet
 %kundli s=290 chart=gurpreet hl=8r,9g || Capricorn rises, and house 8 is Leo. // The **Sun**, its lord, sits there in its own sign with Mercury. // Mercury is the lord of house 9. // Jupiter looks at house 8.
 ?? Which sign of inheritance do you see first? :: The lord of 8 is strong in house 8, so family money is supported.

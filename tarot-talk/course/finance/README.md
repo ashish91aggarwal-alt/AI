@@ -3,9 +3,9 @@ Independent course for students who finished the basic course. Theme "finance", 
 
 | Folder | Book | Pages |
 | --- | --- | --- |
-| `en/`, `hi/` | Main course, English and Hinglish | 223, 233 |
-| `en-quick/`, `hi-quick/` | Quick notes | 18, 19 |
-| `en-practice/`, `hi-practice/` | Practice sheet book: 106 sheets in 14 sets, three tests, full answers, 7 blank forms | 223, 225 |
+| `en/`, `hi/` | Main course, English and Hinglish | 311, 330 |
+| `en-quick/`, `hi-quick/` | Quick notes | 33, 36 |
+| `en-practice/`, `hi-practice/` | Practice sheet book: 136 sheets in 15 sets, three tests, full answers, 7 blank forms | 279, 282 |
 
 - Both languages of a book use the same charts, the same facts and the same sheet numbers.
 - `more.py` makes the money facts (periods, transits, points, D4, house groups) for the made-up people. Results are in `en/`. The practice people are in `practice/`, and none of them appears in the main course.
@@ -17,4 +17,6 @@ Independent course for students who finished the basic course. Theme "finance", 
 - Finished PDFs: `/mnt/project-files/astro-course/finance-course/`.
 - Dates are worked out for 22 December 2026. The votes, sub-periods and transits in the text must be checked again if the tables are remade for another date.
 - Verse numbers come from the engine's rule files. They were not compared with printed books.
+- Condition lists: every chapter from 2 to 27 has lists of the form "if this is present, it means this", 585 lines in each language, with special combinations, points and one worked chart. Chapter 1 teaches the weighing. The chapter is the only place to change a line. The quick notes (`%listtop`) and Set 12 of the practice book read the lines from the main book, so build them again after a change. The two languages have the same lines in the same order. The format is in the kit README.
+- The first sentence of a meaning must be complete alone, because the short tables print only that sentence. Lines about the sub lord belong to Chapter 27, where the word is explained.
 - `LEDGER.md` lists the mistakes found and the check for each.

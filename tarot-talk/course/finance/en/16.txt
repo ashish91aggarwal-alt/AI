@@ -40,6 +40,41 @@ A loan taken in a sub-period of the lord of 6 tends to stay active for a long ti
 A [[guarantor|a person who signs for another person's loan and must pay it if that person does not]] carries the full risk without getting the money.
 !rule Krishnamurti Reader 3 :: Debt can come from signing for a friend when house 11, which shows friends, is linked with house 8 or house 12.
 If the lord of 11 sits in house 8 or 12, or if the lord of 8 or 12 sits in house 11, ask the client directly: "Has anyone asked you to sign for a loan?" Then advise a polite no.
+===
+## When loans become active
+%list loan-a
+!if {L5@1 & !benefic>L5} The lord of 5 is in house 1, and no benefic looks at it :: Loans grow through plans that were too hopeful. ^ Jataka Tattva Q.30 =-3
+!if {L6@2,11 or L6+L2 or L6>L2 or L2>L6 or L6<>L2 or L6+L11 or L6>L11 or L11>L6 or L6<>L11} The lord of 6 is in house 2 or 11, or it is linked with the lord of 2 or 11 :: Instalments take a part of income and savings. ^ Modern practice =-3
+!if {L6=strong & !L6@6,8,12} The lord of 6 is Strong and well placed :: Loans, service and competition all become active. ^ Uttara Kalamrita 4.11 =~3
+!if {Mercury+Saturn} Mercury and Saturn are together :: One book warns about debts, so written loans need careful reading. ^ Saravali 15.19 =-2
+## Who or what brings the loan: a planet joins house 6, 8 or 12 with one more house
+%list loan-b
+!if A planet joins house 6, 8 or 12, and house 4 and the Moon are also linked :: The loan comes through the mother or the home. ^ Krishnamurti Reader 3 =~2
+!if A planet joins house 6, 8 or 12, and house 5 and Jupiter are also linked :: The loan is for a child's education. ^ Krishnamurti Reader 3 =~2
+!if A planet joins house 6, 8 or 12, and house 7 is linked with the lords of 2 and 10 :: The loan comes through a business partner. ^ Krishnamurti Reader 3 =~2
+!if A planet joins house 6, 8 or 12, and house 10 and the Sun are also linked :: The loan comes from the father's dues or business. ^ Krishnamurti Reader 3 =~2
+!if A planet joins house 6, 8 or 12, and house 11 is linked with house 8 or 12 :: The loan comes from signing for a friend. ^ Krishnamurti Reader 3 =-2
+## Getting the loan
+%list loan-c
+!if The planet is linked with houses 2 and 6 :: Borrowing is supported in its period. ^ Krishnamurti Reader 6 =+2
+!if The planet is linked with houses 2, 6 and 11 :: The loan comes and serves its purpose. ^ Krishnamurti Reader 6 =+3
+!if The planet is linked with houses 8 and 12 :: The person is paying or lending in this period. ^ Krishnamurti Reader 3 =-2
+!if The planet is linked with houses 2 and 11 without house 6 :: The money comes without a duty to return it. ^ Krishnamurti Reader 6 =+3
+## Special combinations
+%list loan-combos
+!combo {malefic@2 & L1@12 & L10+L11 or malefic@2 & L1@12 & L10>L11 or malefic@2 & L1@12 & L11>L10 or malefic@2 & L1@12 & L10<>L11} A malefic is in house 2, the lord of 1 is in house 12 and the lord of 10 is linked with the lord of 11 :: Loans can become a burden. ^ Jataka Tattva Q.26 =-4
+!combo {L2@2,8 & L2=combust & L2+malefic} The lord of 2 is combust in house 2 or 8, with a malefic :: Loans can become large. ^ Jataka Tattva Q.27 =-4
+!combo {L2=debilitated & L11=debilitated} The lords of 2 and 11 are both debilitated :: Loans are used to fill the gap in income. ^ Jataka Tattva Q.28 =-4
+!combo {L1+malefic & L1+L6 or L1+malefic & L1>L6 or L1+malefic & L6>L1 or L1+malefic & L1<>L6 or L1+malefic & L1+L8 or L1+malefic & L1>L8 or L1+malefic & L8>L1 or L1+malefic & L1<>L8 or L1+malefic & L1+L12 or L1+malefic & L1>L12 or L1+malefic & L12>L1 or L1+malefic & L1<>L12} The lord of 1 is with a malefic and is linked with the lord of 6, 8 or 12 :: Loans trouble the person. ^ Jataka Tattva Q.29 =-4
+!combo {L2=debilitated & L2=combust} The lord of 2 is debilitated and combust :: The person needs help before taking any new loan. ^ Jataka Parijata 11.64 =-4
+## How to weigh these lines
+- A High result for house 6 shows active loans. The lord of 11 decides whether they can be paid.
+- If the purpose builds an asset and the lord of 11 is stronger, two good answers beat one hard line from the list.
+### Work it out on one chart
+%kundli s=250 chart=vikram hl=2y,6r,11y || **Vikram.** // The Sun is the lord of house 1, and Saturn is the lord of house 6. // Saturn sits in house 2, and Mercury, the lord of savings, sits in house 6.
+%reading chart=vikram ch=16
+!example "Vikram, your chart carries a heavy loan side now. So this is not the time for a new loan. Let us make one list of all your loans and look at the interest on each."
+===
 ## Practise: Joseph's home loan
 %kundli s=280 chart=joseph hl=6r,11y,4b || Virgo rises. // House 6 is Aquarius, and its lord **Saturn** (+3) sits in house 2. // House 11 is Cancer, and its lord the **Moon** (+2) sits in house 1. // House 4 has Jupiter in its own sign.
 ?? What does the first check say about Joseph's loan? :: The loan is for a home, so it builds an asset.

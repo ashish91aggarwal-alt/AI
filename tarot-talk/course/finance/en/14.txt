@@ -38,6 +38,35 @@ Choose the habit from the lord of house 2, because this planet runs the savings.
 | Saturn | Start a long recurring deposit, and never break it. |
 ^ These habits are practical tips that follow the nature of each planet in Phaladeepika 2.1 to 2.7.
 ===
+## What makes savings stay
+%list savings-a
+!if {L2=own or L2=exalted} The lord of 2 is in its own sign or exalted :: The person cares for the family and helps others. ^ Brihat Parashara Hora Shastra 13.10 =+3
+!if {benefic@2 or benefic>2 or L2+benefic or benefic>L2} House 2 or its lord is linked with a benefic :: The person can support a family. ^ Jataka Tattva D.126 =+2
+## Special combinations
+%list savings-combos
+### What makes savings stay
+!combo Many benefics are in house 2, and Jupiter is Strong :: The person keeps earning and saving until the end of life. ^ Jataka Parijata 11.54 =+3
+!combo {Mercury@2 & benefic>2} Mercury is in house 2, and a benefic looks at it :: Money is available when it is needed. ^ Jataka Parijata 11.57 =+3
+!combo {Mercury@2 & Venus@2} Mercury and Venus are in house 2 :: Money gains are supported. ^ Jataka Tattva D.68 =+3
+!combo {L2+Jupiter & L2@1,2,4,7,10} The lord of 2 is with Jupiter in house 2 or in an angle :: All kinds of wealth come. ^ Jataka Tattva D.119 =+4
+!combo {L2+benefic & L2@1,2,4,7,10} The lord of 2 is with a benefic in house 2 or an angle :: Family duty keeps the savings alive. ^ Jataka Tattva D.127 =+4
+!combo {Moon@2 & Venus>2} The Moon is in house 2, and Venus looks at it :: The person is generous, so savings need a separate account. ^ Jataka Parijata 11.57 =~3
+### What makes savings leave
+!combo {Mercury@2 & Moon>2} Mercury is in house 2, and the Moon looks at it :: Savings can be lost through a changing mind. ^ Jataka Tattva D.98 =-3
+!combo {Moon@2 & moon=shrinking & Mercury>2} A decreasing Moon is in house 2, and Mercury looks at it :: Old savings can be used up. ^ Jataka Tattva D.99 =-3
+!combo A planet in house 2 is debilitated or combust, and a malefic looks at it :: Its period brings a loss of money. ^ Jataka Parijata 11.53 =-3
+!combo {L2@2 & Rahu@2 & Saturn@2 & Moon@2 & Venus@2} Rahu and Saturn are in house 2 with the Moon, Venus and the lord of 2 :: Money goes to things that the person later regrets. ^ Jataka Tattva D.100 =-5
+!combo {L11=strong & L2=weak} The lord of 11 is Strong, and the lord of 2 is Weak :: Money comes in, and it does not stay. ^ Modern practice =-4
+!combo {L2=strong & L11=weak} The lord of 2 is Strong, and the lord of 11 is Weak :: The person keeps small money very well. ^ Modern practice =+4
+!combo {Jupiter@2 & L2=weak} Jupiter is in house 2, and the lord of 2 is Weak :: The person knows how to save and gives too easily. ^ Modern practice =~4
+## How to weigh these lines
+- Judge house 2, its lord and Jupiter as three votes. Two good votes mean that savings can form with a simple habit.
+- A good yoga does not help if the monthly surplus is zero. The paper comes first.
+### Work it out on one chart
+%kundli s=250 chart=vikram hl=2y,6r || **Vikram.** // Jupiter sits in house 2, so a benefic is linked with the house of savings. // Mercury, the lord of house 2, is Weak in house 6.
+%reading chart=vikram ch=14
+!example "Vikram, you know how to save, and you say yes too easily when someone asks for money. So keep your savings in an account that needs two days to open."
+===
 ## Practise: Manoj
 %kundli s=280 chart=manoj hl=2y,10b || Aquarius rises. // House 2 is Pisces, and its lord **Jupiter** sits in house 10. // Jupiter and the Moon look at house 2.
 %data vote_manoj_2

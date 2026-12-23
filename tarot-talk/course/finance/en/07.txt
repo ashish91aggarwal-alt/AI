@@ -46,6 +46,34 @@ Look at Jupiter. The first method calls it heavy, because it is a benefic in the
 The lord of house 2 is Jupiter. It is a benefic in the Sun's hora, so it is **heavy**. The lord of house 11 is Mercury. It is also a benefic in the Sun's hora, so it is **heavy** too.
 Her birth chart has a beautiful exchange of houses 2 and 11. The hora adds that this wealth will ask for work. Both statements can stand together.
 !example "Farida, the promise of savings is visible in your chart. The Hora chart says that managing the money feels heavy to you. So let us make it lighter. One bank transfer on a fixed date will do the work for you."
+===
+## What each hora result means
+%list hora-a
+!if The Sun, Mars or Saturn is in the Sun's hora of an odd sign :: The person can carry big work and earn from it. ^ Brihat Jataka 21.4 =+1
+!if Jupiter or Venus is in the Moon's hora of an even sign :: Money comes with comfort and a good name. ^ Brihat Jataka 21.4 =+1
+!if The Sun, Mars or Saturn is in the Moon's hora :: Effort is high, and the result in money is smaller. ^ Brihat Jataka 21.5 =-1
+!if Jupiter or Venus is in the Sun's hora :: Comfort has to be earned by effort. ^ Brihat Jataka 21.5 =-1
+!if Easy and heavy places are both present :: The result is mixed, so count the planets on each side. ^ Phaladeepika 3.12 =~1
+!if The lord of a hora sits in it or looks at it :: That hora gives its best result. ^ Hora Ratnam 2.668 =+1
+!if The Moon's hora rises :: The person is steady and keeps jewels, a home and savings. ^ Hora Ratnam 2.670 =+1
+!if Mars is in the Moon's hora :: The person can be wealthy and also likes a contest. ^ Hora Ratnam 4.146 =+1
+!if Mars is in the Sun's hora :: The person is brave, wealthy and collects assets. ^ Mansagari, chapter 3 =+1
+!if Jupiter is in the Moon's hora :: Work and wealth are steady. ^ Hora Ratnam 4.281 =+1
+!if Saturn is in the Moon's hora :: One book gives fame and wealth, and the general rule makes this a heavy place. ^ Hora Ratnam 4.414 and Brihat Jataka 21.5 =~1
+!if Saturn is in the Sun's hora :: The livelihood is good. ^ Mansagari, chapter 3 =+1
+!if The Moon is in the Sun's hora :: Money comes by own effort. ^ Mansagari, chapter 3 =+1
+## Special combinations
+%list hora-combos
+!combo The lord of the rising hora is in an angle with a benefic :: Wealth comes in a pleasant way. ^ Hora Ratnam 2.671 to 2.672 =+2
+!combo The lord of the rising hora is in an angle with a malefic :: Wealth comes through heavy goods, tools and animals. ^ Hora Ratnam 2.671 to 2.672 =+2
+## How to weigh these lines
+- The birth chart comes first. The hora can raise or lower the result by one step only.
+- When two books disagree about one planet, use the general rule for malefics and benefics, and keep the other line as a second reading.
+### Work it out on one chart
+%kundli s=250 chart=farida hl=2y,11y deg || **Farida.** // Use the table of her hora results from this chapter. // The Sun is in the Sun's hora of an odd sign. // Mars is in the Moon's hora. // Jupiter and Venus are in the Sun's hora. // The Sun and the Moon each sit in their own hora.
+%reading list=hora-a rows=1,3,4,5,6,8,12
+The Hora chart is mixed. So it does not raise or lower the answer of the birth chart, and it adds only one sentence: this wealth asks for work.
+===
 ## Practise: Joseph
 %kundli s=280 chart=joseph deg hl=2y,11y || Virgo rises. // The lord of house 2 is **Venus**, and it sits in Capricorn at 15.4 degrees. // The lord of house 11 is the **Moon**, and it sits in Virgo at 17.4 degrees.
 ?? In which hora is Venus? :: Capricorn is an even sign, so the first half is the Moon's hora and the second half is the Sun's hora. Venus at 15.4 degrees is in the Sun's hora.
