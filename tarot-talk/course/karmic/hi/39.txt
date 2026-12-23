@@ -1,0 +1,140 @@
+@ch 39 | Gochar aur slow planets ke returns | Aap aaj ke slow planets ko birth chart ke saath padhte hain. Phir aap woh ages seekhte hain jinmein slow planet apni birth wali jagah par wapas aata hai.
+@can Shani, Guru, Rahu aur Ketu ka transit padh payenge; returns calculate kar payenge; Shani ka return house se padh payenge; Sade Sati bina darr ke samjha payenge; return ko dasha ke saath jod payenge
+## Gochar: aaj ka aasman birth chart ke upar
+Transit ka Indian word gochar hai. Birth chart subject dikhata hai, dasha batati hai ki subject kab active hai, aur transit in months ka mausam dikhata hai. Isliye transit ki line ko ek hi point milta hai.
+%steps Aaj ke signs likhiye :: Aapko Shani, Guru, Rahu aur Ketu chahiye, kyunki woh ek sign mein lambe time tak rehte hain. || Birth Chandra se giniye :: Isse pata chalta hai ki time kaisa feel hota hai. || Lagna se giniye :: Isse pata chalta hai ki baat life ke kis part ki hai. || Touch dhoondhiye :: Dekhiye ki koi slow planet Chandra ke sign mein, Atmakaraka ke sign mein ya apni birth wali jagah par hai ya nahi. || Dasha se compare kijiye :: Jo transit dasha se agree karta hai woh clear feel hota hai. Akela transit bas ek mood hai.
+===
+## Condition list: Shani ka transit, birth Chandra se
+%list gochar-saturn
+!if Transit ka Shani birth Chandra se house 1 mein hai :: Insaan ek serious duty accept karta hai, aur use rest, warmth aur kam promises chahiye. ^ Phaladeepika 26, extended =-1
+!if Transit ka Shani birth Chandra se house 2 mein hai :: Paisa aur speech step by step order mein aate hain. ^ Phaladeepika 26, extended =-1
+!if Transit ka Shani birth Chandra se house 3 mein hai :: Himmat aur steady effort result laate hain. ^ Phaladeepika 26, extended =+1
+!if Transit ka Shani birth Chandra se house 4 mein hai :: Ghar aur dil care maangte hain, aur insaan ko shaant jagah chahiye. ^ Phaladeepika 26, extended =-1
+!if Transit ka Shani birth Chandra se house 5 mein hai :: Plans aur bachchon ko patience chahiye, aur jaldi ke decisions is time par fit nahi hote. ^ Phaladeepika 26, extended =-1
+!if Transit ka Shani birth Chandra se house 6 mein hai :: Purana kaam poora hota hai, aur rivals ki importance kam hoti hai. ^ Phaladeepika 26, extended =+1
+!if Transit ka Shani birth Chandra se house 7 mein hai :: Partnership apni asli shape dikhati hai, aur honest baat ummeed se better hai. ^ Phaladeepika 26, extended =~1
+!if Transit ka Shani birth Chandra se house 8 mein hai :: Purani baatein close hone ke liye wapas aati hain, isliye insaan kuch bada shuru nahi karta. ^ Phaladeepika 26, extended =-1
+!if Transit ka Shani birth Chandra se house 9 mein hai :: Faith ka test hota hai, aur jo proven hai use insaan rakhta hai. ^ Phaladeepika 26, extended =~1
+!if Transit ka Shani birth Chandra se house 10 mein hai :: Position ka test hota hai, aur dhyan se kiya kaam dikhta hai. ^ Phaladeepika 26, extended =~1
+!if Transit ka Shani birth Chandra se house 11 mein hai :: Pehle ki mehnat ka paisa aur result milta hai, aur achhe friends saath rehte hain. ^ Phaladeepika 26, extended =+1
+!if Transit ka Shani birth Chandra se house 12 mein hai :: Insaan ki strength aur paisa kharch hota hai, aur woh time par rukna seekhta hai. ^ Phaladeepika 26, extended =-1
+===
+## Condition list: Guru ka transit, birth Chandra se
+%list gochar-jupiter
+!if Transit ka Guru birth Chandra se house 1 mein hai :: Insaan kuch naya shuru karta hai, aur use kharch se pehle salah leni chahiye. ^ Phaladeepika 26, extended =~1
+!if Transit ka Guru birth Chandra se house 2 mein hai :: Family, speech aur savings better hoti hain. ^ Phaladeepika 26, extended =+1
+!if Transit ka Guru birth Chandra se house 3 mein hai :: Effort ki zaroorat hai, aur help ummeed se late aati hai. ^ Phaladeepika 26, extended =-1
+!if Transit ka Guru birth Chandra se house 4 mein hai :: Insaan ghar mein peace dhoondhta hai, aur wahan bade changes avoid karne chahiye. ^ Phaladeepika 26, extended =~1
+!if Transit ka Guru birth Chandra se house 5 mein hai :: Padhai, bachche aur achhe ideas khushi laate hain. ^ Phaladeepika 26, extended =+1
+!if Transit ka Guru birth Chandra se house 6 mein hai :: Chhote jhagde aur chhoti chintayein time leti hain, aur daily routine help karta hai. ^ Phaladeepika 26, extended =-1
+!if Transit ka Guru birth Chandra se house 7 mein hai :: Partners aur salah dene wale log help karte hain. ^ Phaladeepika 26, extended =+1
+!if Transit ka Guru birth Chandra se house 8 mein hai :: Insaan andar dekhta hai, padhta hai aur bade steps ke liye wait karta hai. ^ Phaladeepika 26, extended =-1
+!if Transit ka Guru birth Chandra se house 9 mein hai :: Teacher, journey ya naya belief ek door kholta hai. ^ Phaladeepika 26, extended =+1
+!if Transit ka Guru birth Chandra se house 10 mein hai :: Kaam badalta hai, aur seniors ke saath patience chahiye. ^ Phaladeepika 26, extended =~1
+!if Transit ka Guru birth Chandra se house 11 mein hai :: Wishes paas aati hain, aur friends help karte hain. ^ Phaladeepika 26, extended =+1
+!if Transit ka Guru birth Chandra se house 12 mein hai :: Achhe kaamon mein paisa lagta hai, aur insaan limit mein dena seekhta hai. ^ Phaladeepika 26, extended =-1
+===
+## Condition list: Rahu aur Ketu ka transit, Lagna se
+%list gochar-nodes
+!if Transit ka Rahu Lagna se house 1 mein hai, aur Ketu house 7 mein :: Insaan naya self chahta hai, aur partners zyada space maangte hain. ^ Modern practice =~1
+!if Transit ka Rahu Lagna se house 2 mein hai, aur Ketu house 8 mein :: Insaan zyada paisa aur security chahta hai, aur purane secrets ki power kam hoti hai. ^ Modern practice =~1
+!if Transit ka Rahu Lagna se house 3 mein hai, aur Ketu house 9 mein :: Nayi skills aur contacts bulate hain, aur ek purane belief par question uthta hai. ^ Modern practice =+1
+!if Transit ka Rahu Lagna se house 4 mein hai, aur Ketu house 10 mein :: Ghar change maangta hai, aur kaam ki position kam important lagti hai. ^ Modern practice =~1
+!if Transit ka Rahu Lagna se house 5 mein hai, aur Ketu house 11 mein :: Naye ideas aur wishes aati hain, aur purane friends thoda door hote hain. ^ Modern practice =~1
+!if Transit ka Rahu Lagna se house 6 mein hai, aur Ketu house 12 mein :: Insaan purani problem solve kar sakta hai, aur neend aur akele time ko protect karna chahiye. ^ Modern practice =+1
+!if Transit ka Rahu Lagna se house 7 mein hai, aur Ketu house 1 mein :: Naye log paas aate hain, aur insaan ko apne baare mein kam confidence feel hota hai. ^ Modern practice =~1
+!if Transit ka Rahu Lagna se house 8 mein hai, aur Ketu house 2 mein :: Gehre changes aur shared paise ke liye clear papers chahiye, aur apni savings kam important lagti hain. ^ Modern practice =~1
+!if Transit ka Rahu Lagna se house 9 mein hai, aur Ketu house 3 mein :: Naya faith ya door ki jagah bulati hai, aur chhoti baatein boring lagti hain. ^ Modern practice =~1
+!if Transit ka Rahu Lagna se house 10 mein hai, aur Ketu house 4 mein :: Sabko dikhne wala kaam bulata hai, aur ghar ko aisa promise chahiye jo poora ho. ^ Modern practice =~1
+!if Transit ka Rahu Lagna se house 11 mein hai, aur Ketu house 5 mein :: Groups aur gains bulate hain, aur hobbies aur bachchon ko fixed time chahiye. ^ Modern practice =+1
+!if Transit ka Rahu Lagna se house 12 mein hai, aur Ketu house 6 mein :: Door ki aur shaant jagahein bulati hain, aur daily kaam se thakan hoti hai. ^ Modern practice =~1
+## Khaas combinations: transit aur dasha
+%list gochar-combinations
+!combo Guru Chandra se achhe house mein hai, aur dasha lord strong hai :: Is period ke important step ke liye yeh sabse achha time hai. ^ Modern practice =+4
+!combo Shani Chandra se hard house mein hai, aur dasha lord weak hai :: Insaan neend, paise aur achhi company ko protect karta hai, aur kuch bada shuru nahi karta. ^ Modern practice =-4
+!combo Shani hard house mein hai, aur Guru achhe house mein hai :: Time serious hai, aur help paas mein hai. Insaan ko help maangni chahiye. ^ Modern practice =~4
+!combo Rahu ya Ketu Atmakaraka ke upar se guzarta hai, aur dasha Rahu ya Ketu ki hai :: Main lesson loud hai. Bade decisions shaant din aur second opinion ka wait karte hain. ^ Modern practice =-4
+===
+## Returns
+Return woh moment hai jab chalta hua planet usi degree par pahunchta hai jahan woh birth par tha. [[Saturn return|woh time jab Shani apni birth wali degree par wapas aata hai, pehli baar lagbhag 29 ki age mein]] sabse famous return hai. Yeh aise purane teacher jaisa hai jo phir se room mein aakar poochhta hai ki homework ka kya hua.
+| Planet | Ek round ka time | Return ki ages | Question |
+| Guru | Lagbhag 12 saal | 12, 24, 36, 48, 60, 72 | "Ab aap kis par trust karte hain?" |
+| Rahu aur Ketu | Lagbhag 18.6 saal | 18, 37, 56, 74 | "Kya yeh ab bhi aapki wish hai?" |
+| Rahu Ketu ke upar | Aadha round | 9, 28, 46, 65 | "Aap kya chhod sakte hain?" |
+| Shani | Lagbhag 29.5 saal | 29, 59, 88 | "Kaun si duty sach mein aapki hai?" |
+| Shani opposite | Aadha round | 14, 44, 73 | "Ise uthane mein aapki help kaun karta hai?" |
+!rule Bhrigu Nandi Nadi, Introduction, pages iii aur iv :: Planets aur houses ke upar Shani ka transit kaam aur duty ke changes dikhata hai.
+!rule Lal Kitab 1952, pages 97 aur 196 :: Planets kuch ages mein pakte hain. Guru 16 par, Surya 22 par, Chandra 24 par, Shukra 25 par, Mangal 28 par, Budh 34 par, Shani 36 par, Rahu 42 par aur Ketu 48 par pakta hai.
+!tip Retrograde motion ki wajah se slow planet aksar ek saal mein three baar exact degree se guzarta hai. Pehli baar woh poochhta hai, doosri baar test karta hai, aur teesri baar close karta hai.
+===
+## Condition list: Shani ka return house se
+%list saturn-return
+!if {Saturn@1} :: Insaan poochhta hai ki doosron ki opinion ke bina woh kaun hai. ^ Modern practice =~2
+!if {Saturn@2} :: Paisa, values aur family ki voice order mein aate hain. ^ Modern practice =~2
+!if {Saturn@3} :: Koi skill profession ban jaati hai, ya courage ki habit shuru hoti hai. ^ Modern practice =+2
+!if {Saturn@4} :: Insaan decide karta hai ki ghar kahan hai. ^ Modern practice =~2
+!if {Saturn@5} :: Talent serious kaam chahta hai. ^ Modern practice =~2
+!if {Saturn@6} :: Insaan us kaam ko na bolna seekhta hai jo doosron ka hai. ^ Modern practice =+2
+!if {Saturn@7} :: Rishta serious hota hai ya use honest form milti hai. ^ Modern practice =~2
+!if {Saturn@8} :: Insaan purana subject close karta hai aur halka ho jaata hai. ^ Modern practice =-2
+!if {Saturn@9} :: Insaan apna faith check karta hai aur teacher dhyan se chunta hai. ^ Modern practice =~2
+!if {Saturn@10} :: Duniya mein position check hoti hai aur pakki hoti hai. ^ Modern practice =+2
+!if {Saturn@11} :: Friends ka circle chhota aur better hota hai. ^ Modern practice =+2
+!if {Saturn@12} :: Insaan rest karna aur peace se akela rehna seekhta hai. ^ Modern practice =-2
+===
+## Condition list: doosre returns
+%list other-returns
+!if Guru apni jagah wapas aata hai :: Padhai, trust aur travel ka naya cycle shuru hota hai. ^ Modern practice =+2
+!if Rahu aur Ketu apni jagah wapas aate hain :: Life ki direction phir se chuni jaati hai. ^ Modern practice =~2
+!if Rahu birth wale Ketu ki jagah se guzarta hai :: Purani habit ko last baar dekhna hota hai. ^ Modern practice =-1
+!if Shani apni birth wali jagah ke opposite hai :: Insaan dekhta hai ki kaun si duty sirf darr se li thi. ^ Modern practice =-1
+!if Shani Chandra ke upar se guzarta hai :: Feelings serious hoti hain, aur insaan ko neend, warmth aur kam promises chahiye. ^ Modern practice =-2
+!if Shani Surya ke upar se guzarta hai :: Insaan bina taareef ke mehnat karta hai aur asli authority paata hai. ^ Modern practice =-1
+!if Guru Chandra ke upar se guzarta hai :: Dil khulta hai. ^ Modern practice =+2
+!if Guru Atmakaraka ke upar se guzarta hai :: Main lesson ko helper milta hai. ^ Modern practice =+2
+!if Rahu Atmakaraka ke upar se guzarta hai :: Insaan main lesson se bachne ka short cut dhoondhta hai. ^ Modern practice =-2
+!if Ketu Atmakaraka ke upar se guzarta hai :: Insaan apne baare mein ek purana idea chhod deta hai. ^ Modern practice =~2
+## Sade Sati karmic time ki tarah
+Sade Sati lagbhag saade seven saal ka time hai, jismein Shani Chandra se pehle wale sign, Chandra ke sign aur uske baad wale sign se guzarta hai. Aap ise basic course se jaante hain.
+%steps Chandra se pehle wala sign :: Insaan kam sota hai aur zyada sochta hai. Purane kharche aur purani duties clear hoti hain. || Chandra ka sign :: Insaan ko dil mein weight feel hota hai. Kam log ise samajhte hain, aur rest important hai. || Chandra ke baad wala sign :: Paisa aur speech order mein aate hain, aur insaan ko feel hota hai ki woh kitna strong ho gaya hai.
+!rule Gochar Vichar, page 44 :: Is time mein Shani achha hota hai jab woh Taurus, Gemini, Virgo, Libra, Capricorn ya Aquarius se guzarta hai. Sagittarius aur Pisces mein woh medium hai, aur Aries, Cancer, Leo aur Scorpio mein mushkil hai.
+!rule KP Reader 5, chapter on Sade Sati :: Bahut se log is time mein shaadi karte hain, promotion paate hain ya ghar kharidte hain. ~n Jo bhi insaan 30 saal jeeta hai woh isse guzarta hai, isliye yeh curse nahi ho sakta.
+===
+## Khaas combinations: return aur dasha
+%list return-combinations
+!combo Shani ka return Shani ki mahadasha mein aata hai :: Subah se shaam tak duty main subject hai. Rest days wala plan zaroori hai. ^ Modern practice =-4
+!combo Shani ka return Guru ki mahadasha mein aata hai :: Insaan duty ka matlab samajhta hai. ^ Modern practice =+4
+!combo Shani ka return Rahu ki mahadasha mein aata hai :: Wish aur duty do directions mein kheenchte hain, aur ek ko wait karna hoga. ^ Modern practice =-4
+!combo Rahu-Ketu ka return Rahu ya Ketu ki mahadasha mein aata hai :: Nayi direction ke chances hain, aur insaan ko yeh doosron se pehle feel hota hai. ^ Modern practice =~4
+!combo Shani birth par strong hai aur return karta hai :: Insaan ko aisi position ya kaam milta hai jo us par fit hota hai. ^ Modern practice =+5
+!combo Shani birth par weak hai aur return karta hai :: Insaan ko lagta hai ki woh late hai, aur ek poora kiya hua kaam is feeling ko heal karta hai. ^ Modern practice =-4
+!combo Guru aur Shani dono ek hi saal mein return karte hain, lagbhag 59 ya 60 ki age mein :: Insaan apni mehnat ka result collect karta hai aur kuch aage deta hai. ^ Modern practice =+5
+## Poora example: ek saal mein three log
+%kundli s=240 chart=rehan hl=8r || **Rehan, birth 1997.** Shani house 8 mein Pisces ke 20 degrees par hai. // Pehla return July 2026 mein aata hai, aur last baar March 2027 mein. // Woh 29 saal ke hain, aur Budh ki mahadasha chal rahi hai.
+%reading chart=rehan list=saturn-return
+| Insaan | Return | Kaise bolein |
+| Rehan | Shani 2026 aur 2027 mein return karta hai. | "Ek purana subject ab close ho sakta hai. Aapko jaldi karne ki zaroorat nahi hai." |
+| Sudha | Shani June 2027 se March 2028 tak doosri baar return karta hai. | "Aapke friends ka circle chhota aur better ho raha hai." |
+| Advait | Rahu April 2027 mein return karta hai. | "Phir se poochhiye ki quiet jagahon aur door ke countries se aap sach mein kya chahte hain." |
+Rehan ka Shani house 8 mein weak hai. Aap yeh softly bolte hain, kyunki 29 ki age mein aksar lagta hai ki baaki sab aage nikal gaye.
+!example Rehan se: "Is age mein bahut logon ko lagta hai ki woh peeche hain. Aap ek aisa chapter poora kar rahe hain jo bahut pehle shuru hua tha. Ek kaam chuniye, use poora kijiye, aur khud ko 2027 ki spring tak ka time dijiye."
+!together Shani Chandra ke upar se guzarta hai aur birth chart mein Guru Chandra ko dekhta hai :: Time serious hai, aur insaan ke paas help bhi hai. ^ Modern practice
+!together Shani return karta hai aur dasha ek strong planet ki hai :: Duty badi hai, aur insaan use utha sakta hai. Yeh responsibility accept karne ka time hai. ^ Modern practice
+!together Shani return karta hai aur dasha ek weak planet ki hai :: Insaan ko ek cheez poori karni chahiye aur kuch bada shuru nahi karna chahiye. ^ Modern practice
+!together Guru return karta hai aur Shani Chandra ke upar se guzar raha hai :: Hope aur weight saath aate hain. Study aur achhi company time ko halka karte hain. ^ Modern practice
+!together Support pressure se kam se kam double hai :: Boliye ki time decision maangta hai, aur insaan uske liye ready hai. ^ Modern practice
+!together Pressure support se kam se kam double hai :: Boliye ki time heavy hai aur uska ek end hai. Woh date dijiye jab Shani aage badhta hai. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain :: Bataiye ki ek hi time mein kya band hota hai aur kya shuru hota hai. ^ Modern practice
+!mistake Aap client ko Sade Sati se darate hain. :: Jo insaan 30 saal jeeta hai, woh isse guzarta hai. Bahut log is time mein shaadi karte hain ya ghar banate hain.
+!mistake Aap Shani ka transit Lagna se hi ginte hain. :: Feeling ke liye birth Chandra se giniye, aur life ke part ke liye Lagna se.
+!mistake Aap sirf transit dekhte hain. :: Birth chart aur dasha decide karte hain. Transit sirf time dikhata hai.
+!mistake Aap return ke liye ek din batate hain. :: Slow planet aksar ek saal mein usi degree se teen baar guzarta hai.
+!point Transit ek point deta hai, aur dasha aur birth chart zyada dete hain.
+!point Shani lagbhag 29, 59 aur 88 par return karta hai, Guru har 12 saal mein return karta hai, aur Rahu aur Ketu har 18 se 19 saal mein.
+!point Pehla pass poochhta hai, doosra pass test karta hai, aur teesra pass band karta hai.
+!point Return dikhata hai ki kaun si duty sach mein aapki hai.
+?? Shani kaun si ages mein return karta hai? :: Woh lagbhag 29, 59 aur 88 ki age mein return karta hai.
+?? Exact return aksar three baar kyun hota hai? :: Shani retrograde hota hai aur usi degree se phir guzarta hai.
+?? Client Sade Sati se darta hai. Aap sabse pehle kaun sa fact batate hain? :: Jo bhi insaan 30 saal jeeta hai woh isse guzarta hai, aur bahut se log is time mein shaadi karte hain ya ghar banate hain.
+?? Rahu Atmakaraka ke upar se guzarta hai. Danger kya hai? :: Insaan main lesson se bachne ka short cut dhoondhta hai.
+?? Aap transit kin do points se ginte hain? :: Feeling ke liye birth Chandra se, aur life ke part ke liye Lagna se.

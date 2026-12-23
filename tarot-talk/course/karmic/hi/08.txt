@@ -1,0 +1,118 @@
+@ch 8 | Lagna ek task ki tarah: Libra se Pisces | Aap barah tasks poore karte hain, aur phir seekhte hain ki house 1 ka planet task ko kaise badalta hai.
+@can baaki six rising signs ka task bata payenge; house 1 ke kisi bhi planet ko self ke lesson ki tarah padh payenge; sign, lord aur planet ko jod payenge
+>> Pehle six signs zyada tar apne aur apne kareebi logon ke baare mein seekhte hain. Last six signs doosre logon aur badi duniya ke baare mein zyada seekhte hain.
+## Libra rising
+%sign 7 | Balance aur rishte
+>> Task hai doosron ke saath fair aur apne baare mein honest hona.
+%list rising-libra
+!if {rising=Libra} :: Insaan sach chhupaye bina peace rakhna seekhta hai. ^ Modern practice =~1
+!if {rising=Libra & Venus=strong} :: Woh logon ko agreement tak laata hai. ^ Modern practice =+2
+!if {rising=Libra & Venus=weak} :: Woh sabko khush karta hai aur baad mein khaali feel karta hai. ^ Modern practice =-2
+!if {rising=Libra & Saturn=strong} :: Woh fair judge banta hai, aur log uski baat maante hain. ^ Modern practice =+2
+**Jab gift zyada ho jaata hai:** Woh har decision ko taalta hai.
+## Scorpio rising
+%sign 8 | Gehrai aur secrets
+>> Task hai hard experience ko doosron ke liye strength mein badalna.
+%list rising-scorpio
+!if {rising=Scorpio} :: Kuch khatam hone ke baad insaan phir se trust karna seekhta hai. ^ Modern practice =~1
+!if {rising=Scorpio & Mars=strong} :: Jab doosre ghabra jaate hain, tab woh shaant rehta hai. ^ Modern practice =+2
+!if {rising=Scorpio & Mars=weak} :: Woh purani chot pakad kar rakhta hai aur logon ko chupke se test karta hai. ^ Modern practice =-2
+!if {rising=Scorpio & Jupiter>1} :: Dard jaldi wisdom ban jaata hai. ^ Modern practice =+1
+**Jab gift zyada ho jaata hai:** Jise khone ka darr hai, woh use control karna chahta hai.
+===
+## Sagittarius rising
+%sign 9 | Door ka target
+>> Task hai sach seekhna aur use humility se share karna.
+%list rising-sagittarius
+!if {rising=Sagittarius} :: Insaan jo sikhata hai, use jeena bhi seekhta hai. ^ Modern practice =~1
+!if {rising=Sagittarius & Jupiter=strong} :: Woh ummeed aur direction deta hai. ^ Modern practice =+2
+!if {rising=Sagittarius & Jupiter=weak} :: Woh zyada promise karta hai, ya ek disappointment ke baad faith kho deta hai. ^ Modern practice =-2
+!if {rising=Sagittarius & Mercury@1} :: Woh achhe questions poochhta hai, aur use answer ka wait karna seekhna hai. ^ Modern practice =~2
+**Jab gift zyada ho jaata hai:** Woh sochta hai ki sirf uska tareeka sahi hai.
+## Capricorn rising
+%sign 10 | Pahaad ki chadhai
+>> Task hai success ko bahut logon ke bhale ke liye use karna.
+%list rising-capricorn
+!if {rising=Capricorn} :: Insaan hard hue bina lambe time tak kaam karna seekhta hai. ^ Modern practice =~1
+!if {rising=Capricorn & Saturn=strong} :: Woh kuch aisa banata hai jo tikta hai. ^ Modern practice =+2
+!if {rising=Capricorn & Saturn=weak} :: Use lagta hai ki woh kabhi kaafi achha nahi hai. ^ Modern practice =-2
+!if {rising=Capricorn & Moon@1} :: Woh strict dikhta hai aur andar se bahut feel karta hai. ^ Modern practice =~2
+**Jab gift zyada ho jaata hai:** Woh har insaan ko results se naapta hai.
+===
+## Aquarius rising
+%sign 11 | Crowd aur ideas
+>> Task hai clear dimaag ko garam dil ke saath jodna.
+%list rising-aquarius
+!if {rising=Aquarius} :: Insaan group ka hissa hona aur phir bhi free sochna seekhta hai. ^ Modern practice =~1
+!if {rising=Aquarius & Saturn=strong} :: Woh fair system se bahut logon ki service karta hai. ^ Modern practice =+2
+!if {rising=Aquarius & Saturn=weak} :: Woh har group mein stranger jaisa feel karta hai. ^ Modern practice =-2
+!if {rising=Aquarius & Sun>1} :: Use tareef aur leadership accept karna seekhna hai. ^ Modern practice =~1
+**Jab gift zyada ho jaata hai:** Woh poori duniya se pyaar karta hai aur saath wale kamre ke insaan ko bhool jaata hai.
+## Pisces rising
+%sign 12 | Samundar
+>> Task hai khule dil aur clear limits ke saath help karna.
+%list rising-pisces
+!if {rising=Pisces} :: Insaan doosron ki feelings mein doobe bina unhe samajhna seekhta hai. ^ Modern practice =~1
+!if {rising=Pisces & Jupiter=strong} :: Woh logon ko tasalli deta hai, aur uska faith doosron ko sambhalta hai. ^ Modern practice =+2
+!if {rising=Pisces & Jupiter=weak} :: Woh hard facts se bhaagta hai. ^ Modern practice =-2
+!if {rising=Pisces & Saturn>1} :: Woh structure seekhta hai, aur uske dreams asli kaam ban jaate hain. ^ Modern practice =+1
+**Jab gift zyada ho jaata hai:** Woh logon ko apna fayda uthane deta hai.
+===
+## House 1 ka planet task ko badalta hai
+%list planet-in-1
+!if {Sun@1} :: Insaan pehla hone ki zaroorat ke bina lead karna seekhta hai. ^ Modern practice =~2
+!if {Moon@1} :: Insaan decision se pehle mood ko steady karna seekhta hai. ^ Modern practice =~2
+!if {Mars@1} :: Insaan gusse ke bina strength use karna seekhta hai. ^ Modern practice =~2
+!if {Mercury@1} :: Insaan simple aur sachcha hona seekhta hai. ^ Modern practice =~2
+!if {Jupiter@1} :: Insaan bhashan diye bina guide karna seekhta hai. ^ Modern practice =+2
+!if {Venus@1} :: Insaan seekhta hai ki pyaar paane ke liye perform karna zaroori nahi hai. ^ Modern practice =+2
+!if {Saturn@1} :: Insaan delay ke baad bhi apni respect karna seekhta hai. ^ Modern practice =~2
+!if {Rahu@1} :: Insaan doosron ki copy band karke apna form dhoondhna seekhta hai. ^ Modern practice =~2
+!if {Ketu@1} :: Insaan hissa lena seekhta hai, chahe uska mann alag khade rehne ka ho. ^ Modern practice =~2
+!if Wahan do ya zyada planets hain :: Sabse strong planet lead karta hai, aur baaki uska colour dete hain. ^ Modern practice =~2
+===
+## Task kahan saamne aata hai: house 1 ka lord
+Yeh list purani hai. Isse pata chalta hai ki insaan life ke kis part mein rising sign ke task par kaam karta hai.
+%list lord-1
+!if {L1@1} :: Insaan clever aur brave hai, khud par depend karta hai aur aksar direction badalta hai. ^ Brihat Parashara Hora Shastra 24.1 =+3
+!if {L1@2} :: Insaan kamata hai, seekhta hai, apni values rakhta hai aur respect paata hai. ^ Brihat Parashara Hora Shastra 24.2 =+3
+!if {L1@3} :: Insaan lion jaisa brave hai aur apne effort se upar jaata hai. ^ Brihat Parashara Hora Shastra 24.3 =+3
+!if {L1@4} :: Insaan ko parents, ghar aur achhe conduct se khushi milti hai. ^ Brihat Parashara Hora Shastra 24.4 =+3
+!if {L1@5} :: Insaan ko respect milti hai aur gussa jaldi aata hai, isliye lesson shaant dil hai. ^ Brihat Parashara Hora Shastra 24.5 =~3
+!if {L1@6} :: Insaan ko opposition milta hai aur woh service se seekhta hai, agar koi benefic help na kare. ^ Brihat Parashara Hora Shastra 24.6 =-3
+!if {L1@7} :: Insaan ghoomta aur dhoondhta rehta hai, aur strong planet badi position dilata hai. ^ Brihat Parashara Hora Shastra 24.7 =~3
+!if {L1@8} :: Insaan gehraai se padhta hai aur chhupe hue subjects samajhta hai. ^ Brihat Parashara Hora Shastra 24.8 =~3
+!if {L1@9} :: Insaan lucky, pasand kiya jaane wala, devoted aur words mein achha hai. ^ Brihat Parashara Hora Shastra 24.9 =+3
+!if {L1@10} :: Insaan apne kaam se respect aur paisa kamata hai, aur father se support paata hai. ^ Brihat Parashara Hora Shastra 24.10 =+3
+!if {L1@11} :: Insaan lagataar kamata hai aur achhi qualities ke liye jaana jaata hai. ^ Brihat Parashara Hora Shastra 24.11 =+3
+!if {L1@12} :: Insaan bina result ke energy de deta hai aur chidh jaata hai, agar koi benefic help na kare. ^ Brihat Parashara Hora Shastra 24.12 =-3
+## Is chapter ke khaas combinations
+%list rising-combinations-2
+!combo {rising=Libra & Venus=weak & Saturn=strong} :: Insaan sabko khush karna chahta hai, aur uska justice ka sense use no bolna sikhata hai. ^ Modern practice =+3
+!combo {rising=Scorpio & Mars=strong & Ketu@1} :: Insaan chhupe hue subjects mein deep jaata hai, aur use yeh rasta ek friend ke saath share karna chahiye. ^ Modern practice =~4
+!combo {rising=Sagittarius & Jupiter=strong & Sun@1} :: Insaan jo sikhata hai, usi rule par khud bhi jeeta hai. ^ Modern practice =+4
+!combo {rising=Capricorn & Saturn=weak & Jupiter>1} :: Insaan ko lagta hai ki woh enough nahi hai, aur ek kind teacher use uski asli value dikhata hai. ^ Modern practice =+3
+!combo {rising=Aquarius & Saturn=strong & Moon@1} :: Clear mind ko garam dil milta hai, isliye insaan group ko care ke saath lead kar sakta hai. ^ Modern practice =+4
+!combo {rising=Pisces & Jupiter=weak & Saturn@1} :: Dreams hard facts se milte hain. Din ka fixed plan insaan ko firm ground deta hai. ^ Modern practice =~4
+!combo {L1=weak & malefic@1} :: Doosron ko hard face dikhta hai, aur uske peeche insaan unsure feel karta hai. ~~ {Jupiter>1} ^ Modern practice =-4
+!rule Brihat Parashara Hora Shastra 24.148 :: House ke lord ka result planet strong ho to poora, middle ho to aadha aur weak ho to quarter milta hai.
+## Poora example: Advait
+Advait ke chart mein Lagna Aquarius hai, isliye unka task hai clear dimaag ko garam dil ke saath jodna. House 1 ka lord Shani house 11 mein hai aur uska total +1 hai. Purani line lagataar fayda aur achha naam batati hai. Shani ki strength middle hai, isliye iska lagbhag aadha aasani se aata hai. Woh groups ka hissa hain aur phir bhi thoda bahar feel karte hain. House 1 khaali hai. House 7 ka Chandra use dekhta hai, aur isse cool sign mein feeling aati hai. Ab Chapter 1 ka unka sentence, "Main sabki help karta hoon aur koi mujhe dekhta nahi", chart mein apni jagah paata hai.
+!example "Aap kai groups ka hissa hain, aur aksar unhe side se dekhte hain. Aapka task hai ki do ya three logon ko aapko sach mein jaanne dein."
+!together {L1@9 & L1=strong} :: Task teachers, faith aur good luck ke through poora hota hai, aur poori tarah success deta hai. ^ Modern practice
+!together {L1@9 & L1=weak} :: House ka promise asli hai, aur uska sirf chhota part apne aap aata hai. Insaan ko teachers se help maangni chahiye. ^ Modern practice
+!together {L1@6 & Jupiter>L1} :: Life mein opposition aata hai, aur uske saath achhi advice bhi aati hai. Insaan service se seekhta hai. ^ Modern practice
+!together {L1@12 & L1=strong} :: Insaan bahut deta hai aur uske paas dene ke liye enough hai. Phir bhi use fixed limits chahiye. ^ Modern practice
+!together House 1 ka planet rising sign ke opposite kheenchta hai :: Dono sach hain. Sign task dikhata hai, aur planet dikhata hai ki use karte waqt insaan kaisa dikhta hai. ^ Modern practice
+!together Support pressure se kam se kam double hai :: Boliye ki task insaan ko achhe shoe ki tarah fit aata hai, aur bataiye ki woh ise kahan use kar sakta hai. ^ Modern practice
+!together Pressure support se kam se kam double hai :: Boliye ki task lamba hai, aur woh age ya dasha bataiye jab lord active hota hai. ^ Modern practice
+!mistake House 1 ka lord house 6, 8 ya 12 mein hai, aur aap bad life predict karte hain. :: Insaan service, change ya dene se seekhta hai. Bolne se pehle benefics dhoondhiye.
+!mistake Aap house 1 ke har planet ko alag insaan ki tarah padhte hain. :: Sabse strong planet lead karta hai, aur baaki colour dete hain.
+!mistake Aap purane verse ka poora result promise karte hain. :: Strong lord poora result deta hai, middle lord half, aur weak lord quarter.
+!point Sign task batata hai, lord jagah dikhata hai, aur house 1 ka planet style badalta hai.
+!point Lord ka house padhne se pehle uski strength padhiye.
+!point Khaali house 1 normal hai.
+?? Scorpio rising ka task kya hai? :: Task hai hard experience ko doosron ke liye strength mein badalna.
+?? Lagna Capricorn hai, Shani weak hai aur Chandra house 1 mein hai. Insaan ko do sentences mein bataiye. :: Woh strict dikhta hai, aur bahut feel karta hai. Use aksar lagta hai ki woh kaafi achha nahi hai, isliye honest thank you use salah se zyada help karta hai.
+?? Advait group mein thoda bahar kyun feel karte hain? :: Unka rising sign Aquarius hai, aur uske lord Shani ki strength sirf middle hai.
+?? House 1 mein do planets hain. Aap pehle kaun sa padhte hain? :: Aap pehle woh padhte hain jo score card par zyada strong hai.

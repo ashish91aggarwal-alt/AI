@@ -1,0 +1,77 @@
+@ch 36 | Parents, ancestors aur darane wale words | Clients curse aur pitri dosha jaise words lekar aate hain. Aap chart mein parents aur family line padhte hain, aur darane wale words ka answer facts se dete hain.
+@can father, mother aur ancestors padh payenge; samjha payenge ki books mein pitri dosha ka kya matlab hai; three darr wale questions ka answer de payenge
+Father ke liye aap Surya aur house 9 padhte hain. Mother ke liye Chandra aur house 4 padhte hain. Ancestors ke liye house 9, Rahu, Ketu aur Magha nakshatra padhte hain, jiski deities ancestors hain.
+!rule Phaladeepika 15.16 :: Rahu father ke father ko dikhata hai, aur Ketu mother ke father ko dikhata hai.
+!rule Jataka Parijata 9.83 :: Jo father apne newborn bachche ka chehra dekhta hai, woh ancestors ke debt se free ho jaata hai. ~n Yeh verse dikhata hai ki purana idea kitna halka hai. Life khud debt chuka deti hai.
+!rule Atharvana Jyotisha 14.10 :: Ancestors aur stars unki respect karte hain jo unki respect karte hain.
+## Condition list: father aur elders
+%list father-line
+!if {Sun=strong} :: Insaan ko father se ya father jaise insaan se andar ki strength milti hai. ^ Modern practice =+2
+!if {Sun=weak} :: Insaan ko father ki zyada help ke bina self-respect dhoondhni padi. ^ Modern practice =-2
+!if {Sun@9} :: Insaan ke faith par apne views hain aur woh father se argue karta hai, aur respect baad mein badhti hai. ^ Bhrigu Sutras 1.83-87 =~2
+!if {Sun+Saturn or Saturn>Sun} Shani Surya ke saath hai ya use dekhta hai :: Father aur bachche ka pyaar duty aur kam words se dikhta hai. ^ Modern practice =-2
+!if {Sun+Rahu} :: Father ki picture asli insaan se badi ya dark hai. ^ Modern practice =-2
+!if {Sun+Ketu} :: Father body se ya thoughts mein door hain, aur insaan akela khada hona seekhta hai. ^ Modern practice =-2
+!if {Sun+Jupiter or Jupiter>Sun} Guru Surya ke saath hai ya use dekhta hai :: Father aur bachcha ek achhi luck share karte hain. ^ Lal Kitab 1941, page 217, extended =+3
+!if {L9@1,4,5,9} :: Elders support hain. ^ Brihat Parashara Hora Shastra 24.97-101 =+3
+!if {L9@6,8,12} :: Elders ki blessing dhoondhni padti hai, aur woh aksar teacher se aati hai. ^ Brihat Parashara Hora Shastra 24.102-108 =-2
+!if {Jupiter@9} :: Family mein faith hai, aur insaan use aage le jaata hai. ^ Modern practice =+3
+!if {Rahu@9} :: Insaan family ka faith chhod deta hai, aur baad mein uska naya rasta dhoondhta hai. ^ Modern practice =~2
+!if {Ketu@9} :: Insaan ke paas purana faith hai, aur use iske liye kam words chahiye. ^ Lal Kitab 1941, page 211, extended =+1
+===
+## Condition list: mother aur ghar
+%list mother-line
+!if {Moon=strong} :: Insaan ko achhe se sambhala gaya, aur woh doosron ko sambhal sakta hai. ^ Phaladeepika 16.10, extended =+2
+!if {Moon=weak} :: Insaan ko shaant care ki kami rahi, aur woh khud ko yeh dena seekhta hai. ^ Modern practice =-2
+!if {L4@1} :: Insaan ko mother se padhai aur khushi milti hai. ^ Brihat Parashara Hora Shastra 24.37 =+3
+!if {L4@9} :: Ghar faith aur respect deta hai. ^ Brihat Parashara Hora Shastra 24.45 =+3
+!if {L4@6,8,12} :: Shuru ka ghar unsettled tha, aur baad mein insaan peaceful ghar banata hai. ^ Brihat Parashara Hora Shastra 24.42, extended =-2
+!if {L9@4} :: Insaan mother ko devoted hai, aur ghar luck laata hai. ^ Brihat Parashara Hora Shastra 24.100 =+3
+!if {Moon+Saturn or Saturn>Moon} Shani Chandra ke saath hai ya use dekhta hai :: Mother ne bahut uthaya, aur bachcha jaldi serious ho gaya. ^ Modern practice =-2
+!if {Moon+Rahu} :: Mother aur bachche ki feelings ko alag karna mushkil tha. ^ Modern practice =-2
+!if {Moon+Ketu} :: Mother paas thi, aur phir bhi chup ya thoughts mein door thi. ^ Modern practice =-2
+!if {Moon+Jupiter or Jupiter>Moon} Guru Chandra ke saath hai ya use dekhta hai :: Mother ne trust aur achhi salah di. ^ Modern practice =+3
+!if {Ketu@4} :: Jab tak insaan apna ghar nahi banata, use ghar mein mehmaan jaisa feel hota hai. ^ Modern practice =-2
+!if {Moon@Magha} :: Ancestors ki respect insaan ki nature ka part hai. ^ Brihat Jataka 16.6, extended =+2
+## Khaas combinations
+%list family-combinations
+!combo {Sun=strong & Moon=strong} :: Insaan ko dono parents se mila hai, aur uske paas aage dene ke liye kuch hai. ^ Modern practice =+4
+!combo {Sun=weak & Moon=weak} :: Insaan pehle khud apna parent banta hai, aur phir doosron ke liye achha parent. ^ Modern practice =-4
+!combo {Sun=weak & Jupiter=strong} :: Teacher ya grandfather father ki khaali jagah bharte hain. ^ Modern practice =+4
+!combo {Moon=weak & Venus=strong} :: Sister, aunt ya friend woh care deti hai jo missing thi. ^ Modern practice =+4
+!combo {malefic@9 & Jupiter>9} :: Family line mein ek break tha, aur insaan use theek karta hai. ^ Modern practice =+4
+===
+## Pitri dosha kya hai?
+Is word ka matlab hai aisa fault jo ancestors se aata hai. Modern books mein yeh tab use hota hai jab Surya ya Chandra Rahu ya Shani ke saath ho, ya house 9 par pressure ho. Sunne mein yeh rare aur bhaari lagta hai. Sach yeh hai ki aisi jagah zyada tar charts mein milti hai.
+%vs Is word ka kya matlab ho sakta hai :: Insaan family ke liye responsible feel karta hai.; Ek purana jhagda kabhi close nahi hua.; Elders ke naam kisi ko yaad nahi hain. || Yeh kabhi nahi bolna hai :: "Ek ancestor aapse gussa hain."; "Aapke bachche nahi honge ya paisa nahi hoga."; "Mehnga ritual hi ek rasta hai."
+## Three darr wale questions
+| Question | Shaant answer |
+| "Kya mujhe pitri dosha hai?" | "Aapke chart mein family line ke saath bond dikhta hai. Zyada tar charts mein yeh hota hai. Dekhte hain ki aapke liye kaun sa achha step sahi hai." |
+| "Kya meri family par curse hai?" | "Koi chart curse prove nahi kar sakta. Mujhe ek subject dikhta hai jo kai baar wapas aaya, aur aap use alag tareeke se sambhal sakte hain." |
+| "Kisi ne mehnga ritual karne ko kaha. Kya karna zaroori hai?" | "Nahi. Respect mein kuch kharch nahi hota. Ek glass paani, ek yaad kiya hua naam aur honest life kaafi hain." |
+!rule Yajnavalkya Smriti 1.100 aur 1.104 :: Ancestors ko paani offer kijiye, roz food aur paani dijiye, aur sirf apne liye kabhi khana mat banaiye.
+!rem elders | Client ko pitri dosha se darr lagta hai ya elders ki yaad aati hai :: Jin elders ko aap jaante hain unke naam boliye, paani offer kijiye, aur kisi zaroorat wale insaan ko simple khaana dijiye. ~w Isse darr thank you mein badalta hai, aur poori family ise saath mein kar sakti hai. ~d Ise ek new moon ke din kijiye, ya jis din aap chunein. ^ Common tradition
+!caution Agar client aaj ghar ki violence ke baare mein batati hai, to aap chart band karte hain. Aap women ke liye 181, bachchon ke liye 1098 ya danger ke liye 112 helpline dete hain, aur pehle safety ki baat karte hain.
+===
+## Poora example: Devika
+%kundli s=240 chart=devika hl=9g,8r || **Mother.** Chandra house 9 mein Shani ke saath hai. // **Father.** Surya house 8 mein Budh ke saath hai. // **Help.** Guru house 5 se house 9 ko dekhta hai.
+%reading chart=devika list=father-line,mother-line,family-combinations
+%steps Pressure padhiye :: Chandra strong Shani ke saath hai, isliye shuru ke saal serious the. || Help padhiye :: Guru dono ko dekhta hai, aur Shani strong hai. || Weigh kijiye :: Family ke liye duty asli hai, aur uske liye bahut support bhi hai. || Boliye :: Aap duty aur support ek hi saans mein batate hain.
+!example Devika se: "Mujhe lagta hai ki aap jaldi samajh gayi thi ki aapki mother kitna uthati hain. Isse aap reliable bani. Aap apni family ko thank you bol sakti hain aur phir bhi apni life jee sakti hain. Dono possible hain."
+!together {Sun=weak & L9=strong} :: Father ne kam diya, aur elders ya teachers ne bahut diya. ^ Modern practice
+!together {Sun=strong & Sun+Saturn} :: Father strict aur capable the. Insaan ke paas unki strength hai, aur use apni warmth khud dhoondhni hai. ^ Modern practice
+!together {Moon=strong & Moon+Saturn} :: Mother serious aur reliable thi. Insaan doosron ko sambhal sakta hai, aur kabhi use bhi sambhala jaana chahiye. ^ Modern practice
+!together {Moon=weak & Jupiter>Moon} :: Calm care kam thi, aur achhi advice ne uska ek part repair kiya. ^ Modern practice
+!together Support pressure se kam se kam double hai :: Bataiye ki insaan ko family se kya mila, aur poochhiye ki woh use kise de raha hai. ^ Modern practice
+!together Pressure support se kam se kam double hai :: Bina blame ke boliye ki kuch kam tha. Poochhiye ki woh aur kisne diya. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain :: Family ne dono diye. Insaan ek part ke liye thank you bol sakta hai aur doosra neeche rakh sakta hai. ^ Modern practice
+!mistake Aap client ko batate hain ki parents bure the. :: Chart dikhata hai ki bachche ko kaisa laga. Woh parents ko judge nahi kar sakta.
+!mistake Aap darane ke liye pitri dosha word use karte hain. :: Elders ki respect ki baat kijiye. Ismein kuch kharch nahi hota.
+!mistake Aap kehte hain ki ancestors gussa hain. :: Ise koi prove nahi kar sakta. Ek yaad kiya hua naam, paani ya kisi zaroorat wale ke liye khaana suggest kijiye.
+!point Surya father ko dikhata hai, Chandra mother ko, aur house 9 elders ko.
+!point Jo parent kam mila, woh aksar teacher, aunt ya friend ki form mein phir milta hai.
+!point Safety har family duty se pehle aati hai.
+?? Rahu aur Ketu kaun se grandparents ko dikhate hain? :: Rahu father ke father ko dikhata hai, aur Ketu mother ke father ko dikhata hai.
+?? Surya weak hai aur Guru strong hai. Aap kya bolte hain? :: Teacher ya grandfather father ki khaali jagah bharte hain.
+?? Client pitri dosha ke liye mehnga ritual poochhta hai. Aap kya salah dete hain? :: Aap aisi respect ki salah dete hain jismein kuch kharch nahi hota, jaise paani, ek yaad kiya hua naam aur kisi zarooratmand ke liye simple khana.
+?? "Aapke ancestors gussa hain" bolna galat kyun hai? :: Ise koi prove nahi kar sakta, aur yeh us insaan ko darata hai jo help ke liye aaya hai.

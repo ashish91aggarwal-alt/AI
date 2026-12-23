@@ -1,0 +1,72 @@
+@ch 27 | Jab planets ek house share karte hain | Ek house mein do planets aise rehte hain jaise ek kamre mein do log. Aap unka joint lesson padhte hain, aur bhare hue house ko weigh karna seekhte hain.
+@can Rahu aur Ketu ke bina important pairs padh payenge; three ya zyada planets ko saath weigh kar payenge; bhare hue house ka leader bata payenge
+!rule Brihat Jataka 14.5 :: Jab three ya zyada planets saath hon, to aap pairs ke results ko jodte hain.
+!rule Saravali 15.23 :: Pair ka result un achhe ya bure divisions ke hisaab se badhta ya ghatta hai jinmein planets hain.
+In do rules se aapko method milta hai. Aap bade group ko pairs mein todte hain, aur phir check karte hain ki har planet kitni achhi jagah par hai.
+## Condition list: kaam maangne wale pairs
+%list pairs-work
+!if {Sun+Saturn} :: Insaan authority ki respect karna aur fair authority banna seekhta hai. Father aksar strict teacher hote hain. ^ Saravali 15.7, extended =-2
+!if {Moon+Saturn} :: Dil serious hai aur kam expect karta hai. Insaan public ko pyaara hai aur apni zarooratein bhool jaata hai. ^ Saravali 15.12, extended =-2
+!if {Mars+Saturn} :: Insaan daudna chahta hai aur use roka jaata hai. Tools ki skill ya technical profession ise strength mein badalta hai. ^ Saravali 15.16, extended =-2
+!if {Sun+Mars} :: Ek jagah par bahut heat, courage aur jaldi hai. ^ Saravali 15.3, extended =~2
+!if {Moon+Mars} :: Insaan jaldi feel karta hai aur jaldi answer deta hai. Lesson hai feeling aur answer ke beech ek saans. ^ Saravali 15.8, extended =~2
+!if {Mercury+Saturn} :: Insaan gehraai se aur dheere sochta hai, aur use paise ke promises par dhyan dena chahiye. ^ Saravali 15.19, extended =~2
+!if {Venus+Saturn} :: Pyaar dheere badhta hai aur loyal banta hai. Art aur haath ka kaam insaan ke liye achha hai. ^ Saravali 15.22, extended =~2
+!if {Mars+Mercury} :: Zubaan sharp hai, aur woh debate, medicine ya craft ka tool ban sakti hai. ^ Saravali 15.13, extended =~2
+===
+## Condition list: gift laane wale pairs
+%list pairs-gift
+!if {Sun+Jupiter} :: Insaan ka dimaag achha hai, aur woh natural teacher hai jise friends se fayda milta hai. ^ Saravali 15.5 =+2
+!if {Sun+Mercury} :: Insaan meetha bolta hai aur log use pasand karte hain. ~n Aadhe charts mein yeh pair hota hai, isliye yeh halki line hai. ^ Saravali 15.4 =+1
+!if {Moon+Jupiter} :: Insaan pakka friend hai jo relatives aur wise logon ki respect karta hai. ^ Saravali 15.10 =+2
+!if {Moon+Mercury} :: Insaan ke paas poems aur stories ka talent hai. ^ Saravali 15.9 =+2
+!if {Moon+Venus} :: Insaan beauty se pyaar karta hai aur trade jaanta hai, aur use laziness par kaam karna hai. ^ Saravali 15.11 =+2
+!if {Mars+Jupiter} :: Insaan wise aur brave hai, aur achha bolta hai. ^ Saravali 15.14 =+2
+!if {Mars+Venus} :: Insaan ko respect milti hai, aur desire ko honest rasta chahiye. ^ Saravali 15.15, extended =~2
+!if {Mercury+Jupiter} :: Insaan padha-likha aur khush hai, aur uske paas music ka talent hai. ^ Saravali 15.17 =+2
+!if {Mercury+Venus} :: Insaan achha speaker, singer aur clever artist hai. ^ Saravali 15.18 =+2
+!if {Jupiter+Venus} :: Insaan knowledge se jeeta hai aur uski samajh achhi hai. ^ Saravali 15.20 =+2
+!if {Jupiter+Saturn} :: Insaan brave aur respected hai, aur group ko lead karta hai. ^ Saravali 15.21 =+2
+===
+## Ek house mein three ya zyada planets
+%steps Leader ka naam bataiye :: Score card par sabse bade total wala planet group ko lead karta hai. || Pairs mein todiye :: Har pair padhiye, leader ke saath shuru karke. || House ka lord dekhiye :: Agar lord strong hai, to group ke paas achha host hai. || Ek sentence boliye :: House, leader aur main conflict ka naam lijiye.
+%list crowd
+!if Ek house mein three planets hain :: Is house ka subject bahut time aur strength leta hai. ^ Brihat Jataka 14.5, extended =~2
+!if Ek house mein four ya zyada planets hain :: Life ka ek part zyada bhara hai, aur insaan ko rest ki doosri jagah chahiye. 100 mein se sirf 8 charts mein aisa hota hai. ^ Modern practice =~4
+!if House ka lord strong hai :: Bheed team ban jaati hai. ^ Modern practice =+2
+!if House ka lord weak hai :: Planets mein competition hota hai, aur insaan kai taraf khincha hua feel karta hai. ^ Modern practice =-2
+!if Is bheed mein Atmakaraka hai :: Life ka main lesson is house mein hota hai. ^ Modern practice =~3
+!if Bheed house 6, 8 ya 12 mein hai :: Kaam ka bada part doosron ko nahi dikhta. ^ Modern practice =~2
+!if Benefic group ko lead karta hai :: Is subject mein kindness jeetti hai. ^ Modern practice =+2
+!if Malefic group ko lead karta hai :: Is subject mein effort jeetta hai. ^ Modern practice =~2
+## Khaas combinations
+%list pair-combinations
+!combo {Mars+Saturn & Jupiter>Mars} :: Gusse aur patience ko teacher milta hai, aur insaan achhe aim ke liye bahut hard kaam kar sakta hai. ^ Modern practice =+4
+!combo {Moon+Saturn & Jupiter>Moon} :: Serious dil wise dil ban jaata hai. ^ Modern practice =+4
+!combo {Moon+Saturn & Moon=weak} :: Insaan sadness ko kaam ke peeche chhupata hai. Friend ya counsellor achha support hai. ~~ {Jupiter>Moon} ^ Modern practice =-4
+!combo {Sun+Saturn & Sun=weak} :: Insaan ko lagta hai ki use judge kiya ja raha hai, aur use khud ko pyaar se judge karna seekhna hai. ~~ {Jupiter>Sun} ^ Modern practice =-4
+!combo {Mars+Venus & Saturn+Venus} :: Desire, pyaar aur duty ek kamre mein hain. Insaan ko aisa rishta chahiye jismein three ko bolne ka mauka mile. ^ Modern practice =~4
+!combo {Moon+Jupiter & Moon=strong} :: Kindness respect laati hai, aur insaan ko isi ke liye yaad rakha jaata hai. ^ Saravali 15.10, extended =+4
+===
+## Poora example: Advait
+%kundli s=280 chart=advait hl=11y || Mangal, Shukra aur Shani house 11 mein Sagittarius mein hain. // Mangal strong hai. // House ka lord Guru house 5 mein hai aur three ko dekhta hai.
+%reading chart=advait list=pairs-work,pairs-gift,pair-combinations
+%steps Leader :: Is house mein Mangal ka total sabse bada hai, isliye courage lead karta hai. || Main conflict :: Mangal daudna chahta hai, aur Shani rokta hai. || Host :: Guru group ko dekhta hai aur use achha aim deta hai. || Sentence :: "Apne friends ke circle mein aap cheezein shuru karte hain, unpar doubt karte hain, aur jab aim achha ho to unhe khatam bhi karte hain."
+!example "Aapke group ko shuruaat ke liye aapki zaroorat hai, aur end ke liye bhi. Unhe pehle hi bata dijiye ki aap kitna utha sakte hain. Phir baad mein gussa karne ki zaroorat nahi padegi."
+!together {Sun+Saturn & Jupiter>Sun} :: Strict father ya boss kuch valuable bhi deta hai, aur insaan fair leader banta hai. ^ Modern practice
+!together {Mars+Saturn & Mars=weak} :: Brake engine se zyada strong hai. Insaan ko chhota plan chahiye aur ek friend jo uske saath shuru kare. ^ Modern practice
+!together {Venus+Saturn & Venus=strong} :: Pyaar loyal hai, aur age ke saath aur sundar hota hai. ^ Modern practice
+!together Ek happy pair aur ek hard pair same house mein hain :: Dono sach hain. Happy pair woh tool hai jisse insaan hard pair ko solve karta hai. ^ Modern practice
+!together Support pressure se kam se kam double hai :: Boliye ki is house ka group team ki tarah kaam karta hai, aur uske leader ka naam lijiye. ^ Modern practice
+!together Pressure support se kam se kam double hai :: Bataiye ki kaun se do planets quarrel karte hain, aur har ek ko apna time dijiye. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain :: House busy hai aur kabhi boring nahi hota. Dasha dikhati hai ki abhi kaun sa planet bol raha hai. ^ Modern practice
+!mistake Aap chaar planets ko chaar alag stories ki tarah padhte hain. :: Leader ka naam lijiye, pairs padhiye, aur ek sentence par khatam kijiye.
+!mistake Surya aur Budh saath hain, aur aap rare gift promise karte hain. :: Aadhe charts mein yeh pair hota hai. Yeh light line hai.
+!mistake Aap house ke lord ko bhool jaate hain. :: Strong lord crowd ko team bana deta hai.
+!point Score card par sabse zyada total wala planet group ko lead karta hai.
+!point Jab Guru hard pair ko dekhta hai, to combination use kijiye aur single line chhod dijiye.
+!point Bhari hui life ko rest ki doosri jagah chahiye.
+?? Ek house mein four planets kaise padhte hain? :: Aap score card se leader ka naam batate hain, pairs padhte hain, aur house ka lord dekhte hain.
+?? Surya aur Budh ka pair halki line kyun hai? :: Aadhe charts mein yeh hota hai, kyunki Budh kabhi Surya se door nahi jaata.
+?? Chandra aur Shani saath hain aur Guru Chandra ko dekhta hai. Aap kaun si line use karte hain? :: Aap combination use karte hain: serious dil wise dil ban jaata hai. Akeli line aap dobara nahi ginte.
+?? Kya Saravali mein Guru aur Shani ka pair hard hai? :: Nahi. Wahan likha hai ki insaan brave aur respected hai, aur group ko lead karta hai.

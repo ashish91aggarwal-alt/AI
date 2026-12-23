@@ -1,0 +1,90 @@
+@ch 47 | A complete example, part 1: making the chart | Tanvi gives you a date, a time and a place. You turn them into a chart, a soul planet, dashas and a gochar table.
+@can calculate the rising sign from the birth time; place nine planets by hand; find the D9 signs; calculate the mahadasha, the antardasha and the gochar houses
+>> Tanvi is 30 years old and leads a small design team in Indore. A company in Pune has offered her a larger position. Her mother lives alone in Indore. She says, "Everybody congratulates me, and I cannot sleep."
+%facts Date of birth: 3 September 1996; Time: 3:35 in the afternoon; Place: Indore; Reading on: 23 December 2026
+She has five questions. You write them down word for word before you calculate anything.
+| Number | Her question |
+| 1 | "Should I take the position in Pune?" |
+| 2 | "Why do I feel guilty each time I leave home?" |
+| 3 | "Do I owe my mother something from an earlier life?" |
+| 4 | "When will my mind be calm again?" |
+| 5 | "What can I do every day?" |
+===
+## Step 1: check the birth details
+%steps Ask for the source :: Tanvi has a hospital card. It says 3:35 in the afternoon. || Ask how exact it is :: A time that ends in 0 or 5 is usually rounded, so you allow five minutes on each side. || Write the place :: Indore lies at 22° 43′ north and 75° 51′ east. || Check summer time :: India had none in 1996, so nothing is added or removed.
+## Step 2: from the clock to the rising sign
+The rising sign depends on sidereal time, which is the time that the stars show. An app does this work in a second. You do it once by hand so that you know what the app is doing.
+| Step | Calculation | Result |
+| World time | 15:35 minus 5:30 | 10:05 |
+| Star time in Greenwich at midnight, from the ephemeris | 3 September 1996 | 22 h 49 m 38 s |
+| Add the world time | 22:49:38 plus 10:05:00 | 32 h 54 m 38 s |
+| Add 9.86 seconds for each hour of world time | 10.08 × 9.86 seconds | 1 m 39 s |
+| Take away 24 hours | 32:56:17 minus 24:00:00 | 8 h 56 m 17 s |
+| Add the longitude, 4 minutes of time for each degree | 75.86 × 4 minutes | 5 h 3 m 26 s |
+| Star time in Indore | 8:56:17 plus 5:03:26 | 13 h 59 m 43 s |
+| Rising degree in the Western zodiac, from a table of ascendants for 22° 43′ north | 13 h 59 m 43 s | 288° 34′ |
+| Take away the ayanamsha of that day | 288° 34′ minus 23° 48′ | 264° 46′ |
+| Full signs of 30 degrees | 264° 46′ is 8 signs and 24° 46′ | Sagittarius, 24° 46′ |
+!tip Check the result with the Sun. At sunrise the Sun stands on the eastern horizon, so the rising sign is the sign of the Sun. In Indore the Sun rose at about 6:10 on that day in Leo. Nine hours and 25 minutes later, about four or five signs have moved up. Counting from Leo you reach Sagittarius or Capricorn, so the result makes sense.
+===
+## Step 3: place the planets
+The ephemeris gives the Western degree of each planet for 10:05 world time. You take away the ayanamsha, divide by 30 and count the house from Sagittarius. An app may differ by one minute of arc, because it rounds.
+%data west_tanvi
+%kundli s=290 chart=tanvi hl=9g,10b,4b || **Now you draw the chart.** Sagittarius has the number 9, so 9 stands in the first box. // The Sun stands in Leo. Sagittarius, Capricorn, Aquarius, Pisces, Aries, Taurus, Gemini, Cancer, Leo: this is house 9. // Ketu always stands opposite Rahu.
+===
+## Step 4: test what a wrong time would change
+| What changes | When it changes | Decision |
+| The rising sign | It stays Sagittarius for about 20 minutes after this time and more than 30 minutes before it. | You can trust it. |
+| The rising sign of D9 | It stays Scorpio from about 6 minutes before to about 7 minutes after. | You can use it with care. |
+| The sign of the Moon | She entered Taurus about two and a half hours earlier. | You can trust it. |
+| The rising sign of D60 | It changes after about two minutes. | You leave the houses of D60 out. |
+## Step 5: strength
+You use the score card from the basic course for the seven planets.
+%data score_tanvi
+===
+## Step 6: the soul planet and the D9 signs
+Compare the degrees inside the signs. The highest one is the Atmakaraka.
+%data soul_tanvi
+The Sun leads with 17° 21′. Jupiter follows more than three degrees later, so the lesson is clear.
+| Point | Degree | Part of 3° 20′ | Count | D9 sign |
+| Sun | Leo 17° 21′ | The sixth part | Leo is a fire sign, so you begin at Aries and count six. | Virgo |
+| Rising sign | Sagittarius 24° 46′ | The eighth part | Sagittarius is a fire sign, so you begin at Aries and count eight. | Scorpio |
+| Moon | Taurus 1° 23′ | The first part | Taurus is an earth sign, so you begin at Capricorn. | Capricorn |
+%kundli s=240 chart=tanvi zoom=D9 hl=11n || **The D9 chart.** Scorpio rises in it. // The Sun stands in Virgo, so Virgo is the Karakamsha. // Jupiter stands in Leo, the sign before it.
+===
+## Step 7: the first dasha
+The Moon stands at 31° 23′ of the whole zodiac. One nakshatra is 13° 20′ long.
+| Step | Calculation | Result |
+| Full nakshatras before the Moon | 31.38 divided by 13.33 | 2 full ones, so she is in the third, Krittika |
+| Lord of Krittika | The list of the basic course gives it. | The Sun, 6 years |
+| Part of Krittika that is over | 31.38 minus 26.67 is 4.71, and 4.71 divided by 13.33 | 0.353 |
+| Part that is left | 1 minus 0.353 | 0.647 |
+| Balance of the first dasha | 0.647 × 6 years | 3 years, 10.5 months |
+| End of the first dasha | 3 September 1996 plus the balance | 21 July 2000 |
+%data maha_tanvi
+===
+## Step 8: the inner dasha
+Rahu has 18 years. The length of an antardasha is the years of the first lord times the years of the second lord, divided by 120.
+%flow 18 × 17::Rahu has 18 years, and Mercury has 17. > 306 / 120::You divide by 120. > 2.55 years::This is about 2 years, 6 months and 18 days.
+%data antar_tanvi
+Tanvi is in the mahadasha of Rahu and in the antardasha of Mercury. Both planets sit together in house 10. This is the first strong sign that the question about work belongs to this time.
+===
+## Step 9: the gochar table
+%kundli s=250 chart=tanvi hl=4b,9g || **The sky of 23 December 2026.** Saturn passes through Pisces, which is house 4. // Jupiter passes through Leo, which is house 9, where the Sun stands. // Rahu is at the end of Capricorn, and Ketu is at the end of Cancer.
+%data gochar_tanvi
+The next movements help you to name months in the answer.
+%data moves_tanvi
+Saturn stood at 11° 53′ of Pisces at birth. He reached this degree again on 6 April 2026. Tanvi is therefore in the time of her first Saturn return.
+===
+## Twelve checks before you read
+%steps Is the source of the birth time written down? :: Yes, it is a hospital card. || Is the rising sign safe? :: Yes. || Does the Sun fit the time of day? :: In the afternoon he must stand near houses 8 and 9. He stands in house 9. || Is the Moon phase right? :: She is about 254 degrees ahead of the Sun, so she is shrinking. || Are Mercury and Venus near the Sun? :: Yes, both are within 48 degrees. || Are Rahu and Ketu opposite each other? :: Yes, in houses 10 and 4. || Do nine planets stand in the chart? :: Yes. || Is the highest degree marked? :: Yes, it is the Sun. || Are the D9 signs checked? :: Yes. || Does the first dasha begin with the star of the Moon? :: Yes, with the Sun. || Do the antardashas end with the mahadasha? :: Yes, on 22 July 2035. || Are the five questions still in front of you? :: Yes. Now you may read.
+!mistake You trust the app without one check. :: Compare the Sun with the time of day. A wrong AM or PM is found in five seconds.
+!mistake You use the D60 houses with a rounded time. :: Leave them out and say so.
+!mistake You begin to read before the questions are written down. :: The questions decide which lists you need.
+!point Rising sign, planets, strength, soul planet, D9, dasha and gochar come in this order.
+!point A time that ends in 0 or 5 is usually rounded.
+!point The balance of the first dasha comes from the degree of the Moon.
+?? Why do you add 5 hours and 3 minutes for Indore? :: Indore lies about 76 degrees east of Greenwich, and each degree is worth 4 minutes of star time.
+?? How long is the antardasha of Venus in the mahadasha of Rahu? :: 18 times 20 divided by 120 is 3, so it is 3 years long.
+?? How do you see quickly that a chart for 3 in the afternoon may be right? :: The Sun stands near houses 8 and 9.
+?? Why do you leave out the houses of D60 here? :: The time is rounded, and the rising sign of D60 changes after about two minutes.

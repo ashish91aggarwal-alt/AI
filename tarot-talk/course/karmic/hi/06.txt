@@ -1,0 +1,72 @@
+@ch 6 | Barah houses lessons ki tarah | Har house insaan se ek question poochhta hai. Uske andar ke planets dikhate hain ki insaan kaise answer deta hai.
+@can har house ka question bata payenge; bhare hue, khaali aur pressure wale house ko padh payenge; planets aur houses ki list use kar payenge
+>> Chart ka house ek classroom jaisa hai. Subject door par likha hai. Kamre ke planets teachers hain, aur house ka lord class ka head hai.
+| House | Woh kya question poochhta hai | Seekhne ke baad kya gift milta hai |
+| 1 | Jab koi meri tareef nahi karta, tab main kaun hoon? | Insaan ka self steady hota hai. |
+| 2 | Main kis cheez ko value deta hoon, aur kaise bolta hoon? | Insaan ki speech honest hoti hai, aur zaroori cheezein kaafi hoti hain. |
+| 3 | Kya mujhmein try karne ki himmat hai? | Insaan ke paas courage aur ek skill hoti hai. |
+| 4 | Main kahan safe feel karta hoon? | Insaan ko ghar mein aur andar peace milti hai. |
+| 5 | Main kya banata hoon, aur aage kya deta hoon? | Insaan ke paas khushi, achhi salah aur khud par trust hota hai. |
+| 6 | Kya main khud ko chhota kiye bina service kar sakta hoon? | Insaan mein discipline hota hai, aur woh mushkilon se jeet jaata hai. |
+| 7 | Kya main doosre insaan se barabari se mil sakta hoon? | Insaan pyaar kar sakta hai aur fair agreements bana sakta hai. |
+| 8 | Kya main kisi cheez ko khatam hone de sakta hoon? | Insaan mein depth aur trust hota hai, aur woh crisis mein shaant rehta hai. |
+| 9 | Main kis baat ko maanta hoon, aur kisko thank you bolta hoon? | Insaan ke paas wisdom aur achhe guides hote hain. |
+| 10 | Main duniya ke liye kya karta hoon? | Insaan apne kaam se achha naam kamata hai. |
+| 11 | Main apni success kiske saath share karta hoon? | Insaan ke sachche friends hote hain, aur uski wishes doosron ke kaam aati hain. |
+| 12 | Main kya de sakta hoon? | Insaan ke andar peace hoti hai, aur dil free hota hai. |
+!tip Yeh questions sikhane ka ek tool hain. Yeh houses ke purane matlab se bane hain, jo aap basic course se jaante hain.
+===
+## Condition list: house ki state
+%list house-state
+!if Ek house mein three ya zyada planets hain :: Yeh life ka main classroom hai. Bahut si events isi subject par wapas aati hain. ^ Modern practice =~3
+!if House khaali hai aur uska lord strong hai :: Lesson halka hai. Cheezein zyada dhyan diye bina chalti hain. ^ Brihat Parashara Hora Shastra 24.148, extended =+2
+!if House khaali hai aur uska lord weak hai :: Insaan is subject ko tabhi notice karta hai jab kuch kam ho jaata hai. ^ Brihat Parashara Hora Shastra 24.148, extended =-2
+!if House mein sirf benefics hain :: Insaan yeh subject kind logon se seekhta hai. ^ Saravali 30.86 =+2
+!if House 3, 6 ya 11 mein sirf malefics hain :: Insaan effort se seekhta hai aur aksar success paata hai. ^ Brihat Jataka 1.15, extended =+2
+!if Kisi doosre house mein sirf malefics hain :: Insaan yeh subject pressure se seekhta hai, aur baad mein ismein strong ho jaata hai. ^ Saravali 30.86, extended =-2
+!if Benefics aur malefics ek saath hain :: Help aur pressure ek hi time par aate hain. ^ Modern practice =~2
+!if House ka lord house 6, 8 ya 12 mein hai :: Lesson service, change ya chhodne ke raste se jaata hai. ^ Modern practice =-2
+!if House ka lord apne hi house ko dekhta hai :: Insaan khud is subject par wapas aata hai aur use theek rakhta hai. ^ Brihat Jataka 1.19 =+1
+!if Shani ki nazar house par hai :: Lesson dheere aata hai aur tikta hai. ^ Modern practice =-1
+!if Guru ki nazar house par hai :: Koi teacher ya achhi belief is subject ko bachati hai. ^ Modern practice =+1
+!if Rahu house mein hai :: Insaan mein is subject ki hunger hai, aur woh ise zyada kar sakta hai. ^ Modern practice =-1
+!if Ketu house mein hai :: Insaan is subject ko achhe se jaanta hai, aur ise ignore kar sakta hai. ^ Modern practice =~1
+## Is chapter ke khaas combinations
+%list house-state-combinations
+!combo House mein teen ya zyada planets hain aur uska lord strong hai :: Life ka sabse busy subject uski sabse achhi skill bhi hai. ^ Modern practice =+4
+!combo House mein teen ya zyada planets hain aur uska lord weak hai :: Is subject mein bahut kuch hota hai, aur koi lead nahi karta. Insaan ko iske liye ek clear rule chahiye. ^ Modern practice =-4
+!combo House mein sirf malefics hain aur Guru ki us par nazar hai :: Pressure ke paas ek achha teacher hai, isliye subject strength ban jaata hai. ^ Modern practice =+4
+!combo House mein Rahu hai aur uska lord strong hai :: Strong wish ko achha rasta milta hai aur woh skill ban jaati hai. ^ Modern practice =+4
+!combo House par Shani ki nazar hai aur uska lord house 6, 8 ya 12 mein hai :: Subject late khulta hai. Insaan ko patience aur ek helper chahiye. ^ Modern practice =-4
+===
+## Kamre mein har planet ek teacher hai
+Planet ke words ko house ke question ke saath jodiye. Aapko sirf ek chhota sentence chahiye.
+| Teacher | Planet kisi bhi house mein kya sikhata hai | Jab planet weak hai |
+| Surya | Yeh self-respect aur honesty sikhata hai. | Insaan tareef ka wait karta hai. |
+| Chandra | Yeh care aur feeling sikhata hai. | Insaan doosron ke mood par depend karta hai. |
+| Mangal | Yeh courage aur clean action sikhata hai. | Insaan ladta hai ya jaldi haar maan leta hai. |
+| Budh | Yeh clear sochna aur fair exchange sikhata hai. | Insaan doubt karta hai aur main baat ke aas-paas bolta hai. |
+| Guru | Yeh trust, matlab aur gratitude sikhata hai. | Insaan bhashan deta hai, ya use trust karne ke liye koi nahi milta. |
+| Shukra | Yeh pyaar aur balance sikhata hai. | Insaan gifts ya chuppi se peace khareedta hai. |
+| Shani | Yeh patience aur responsibility sikhata hai. | Insaan guilty ya akela feel karta hai. |
+| Rahu | Yeh ek strong wish ko sambhalna sikhata hai. | Insaan ko kabhi kaafi nahi lagta. |
+| Ketu | Yeh chhodna sikhata hai. | Insaan zyada kaat deta hai aur akela reh jaata hai. |
+## Poora example: Ira
+%kundli s=280 chart=ira hl=9g || Ira ka birth 6 August 2001 ko 11:30 par Delhi mein hua. Lagna Libra hai. // Guru, Shukra aur Rahu house 9 mein Gemini mein hain. // Uska lord Budh house 10 mein hai aur weak hai.
+%steps Classroom :: House 9 mein three planets hain, isliye belief, teachers aur higher study unki life ka main subject hain. || Teachers :: Guru trust sikhata hai, Shukra beauty se pyaar sikhata hai, aur Rahu unki hunger badhata hai. || Class ka head :: Budh weak hai, isliye woh jo seekhti hain uspar doubt karti hain aur bahut logon se poochhti hain. || Question :: "Main kis baat ko maanti hoon, aur kisko thank you bolti hoon?"
+!example "Aapke bahut se teachers rahe hain, aur shayad aapne apni beliefs ek se zyada baar badli hain. Aapka lesson hai ki study ka ek rasta chunein aur uspar itna time rahein ki aap khud use sikha sakein."
+!together House ka support pressure se kam se kam double hai :: House ka gift bataiye, aur insaan ko use share karne ko kahiye. ^ Modern practice
+!together House ka pressure support se kam se kam double hai :: House ke question ko lesson ki tarah bataiye, aur uske liye ek chhota step dijiye. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain :: Insaan yeh subject waves mein seekhta hai. Achhe saal aur hard saal dashas ke saath aate hain. ^ Modern practice
+!together House ke planets helpful hain aur lord weak hai :: Shuruaat aasan hai, aur use banaye rakhna asli kaam hai. ^ Modern practice
+!together House ke planets difficult hain aur lord strong hai :: Shuruaat hard hai, aur result tikta hai. ^ Modern practice
+!mistake Aap khaali house ko problem kehte hain. :: House ke lord ko dekhiye. Strong lord subject ko order mein rakhta hai.
+!mistake Aap house 8 ya house 12 ko bad luck padhte hain. :: Har house ek subject hai. House 8 endings sikhata hai, aur house 12 dena sikhata hai.
+!mistake Aap planet padhte hain aur lord ko bhool jaate hain. :: Planet teacher hai, aur lord class ka head hai. Dono padhiye.
+!point Har house ek question poochhta hai.
+!point House 3, 6 aur 11 ke malefics aam taur par success par khatam hote hain.
+!point Lord decide karta hai ki lesson kaise khatam hoga.
+?? House 8 kya question poochhta hai? :: Woh poochhta hai, "Kya main kisi cheez ko khatam hone de sakta hoon?"
+?? House 4 khaali hai aur uska lord strong hai. Kya ghar ke baare mein koi bhaari lesson hai? :: Nahi. Lesson halka hai, aur ghar ki life zyada dhyan diye bina chalti hai.
+?? Shani house 11 mein hai. Ek sentence banaiye. :: Shani patience aur responsibility sikhata hai, aur house 11 poochhta hai ki success kiske saath share hoti hai. Isliye insaan dheere-dheere friendships banana aur reliable friend hona seekhta hai.
+?? Ira ka Budh important kyun hai? :: Woh bhare hue house 9 ka lord hai. Woh weak hai, isliye Ira jo seekhti hain uspar doubt karti hain.

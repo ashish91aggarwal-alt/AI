@@ -1,0 +1,66 @@
+@ch 38 | Reading a dasha condition by condition | You take one mahadasha and one antardasha and judge them in seven steps. At the end you have one sentence for the client.
+@can judge the lord of a dasha in seven steps; join mahadasha and antardasha; tell the past, the present and the next period
+!rule Brihat Parashara Hora Shastra 47.5-6 :: A dasha is good when its lord stands in the rising sign, in exaltation or in his own or a friendly sign. It is difficult when he stands in house 6, 8 or 12, in debilitation or in the sign of an enemy.
+%steps Name the class :: Say the lesson of the mahadasha lord. || Judge his strength :: Use the score card. || Look at his house :: It is the classroom. || Look at the houses he owns :: They are the homework. || Look at his company :: It shows who else is in the room. || See when he ripens :: The first, middle or last ten degrees show the early, middle or late part of the period. || Add the antardasha :: The antardasha lord is the teacher of this term. Count from the mahadasha lord to him.
+===
+## Condition list: the lord of the dasha
+%list dasha-lord
+!if The lord of the mahadasha is strong :: The lesson is learned with success that others can see. ^ Brihat Parashara Hora Shastra 47.5-6 =+3
+!if The lord of the mahadasha is weak :: The lesson is learned through repetition. ^ Brihat Parashara Hora Shastra 47.5-6 =-3
+!if The lord sits in an angle or a trine :: The period moves life forward. ^ Brihat Parashara Hora Shastra 47.5-6, extended =+2
+!if The lord sits in house 6, 8 or 12 :: The period works through service, change or silence. ^ Brihat Parashara Hora Shastra 47.5-6 =-2
+!if The lord is retrograde :: The period brings back unfinished subjects. ^ Modern practice =~2
+!if The lord is combust :: The person works hard, and the credit comes late. ^ Modern practice =-1
+!if The lord rules house 1, 5 or 9 :: The period supports the person's own path. ^ Brihat Parashara Hora Shastra 41.16, extended =+3
+!if The lord rules house 6, 8 or 12 :: The period clears something away. ^ Modern practice =-2
+!if The lord stands well in D9 :: The second half of the period is better than the first. ^ Modern practice =+2
+===
+## Condition list: from the mahadasha lord to the antardasha lord
+%list dasha-pair
+!if The antardasha lord sits 1st, 4th, 5th, 7th, 9th, 10th or 11th from the mahadasha lord :: The two teachers work together. ^ Modern practice =+2
+!if The antardasha lord sits 6th or 8th from the mahadasha lord :: The term contains friction, and patience helps. ^ Modern practice =-2
+!if The antardasha lord sits 12th from the mahadasha lord :: Something is spent or released. ^ Modern practice =-1
+!if Both are friends :: Wish and duty agree. ^ Modern practice =+1
+!if The antardasha lord is the Atmakaraka :: The main lesson becomes the subject of this term. ^ Modern practice =~3
+!if The antardasha belongs to Rahu :: A new wish appears, and the person should decide slowly. ^ Modern practice =-1
+!if The antardasha belongs to Ketu :: A task ends, and the person needs quiet. ^ Modern practice =-1
+!if The antardasha belongs to Jupiter :: Advice and trust return. ^ Modern practice =+2
+!if The antardasha belongs to Saturn :: Postponed work is finished. ^ Modern practice =~2
+===
+## Special combinations
+%list dasha-pair-combinations
+!combo The mahadasha lord is strong and the antardasha lord sits in a trine from him :: These are among the best months of the period. ^ Modern practice =+5
+!combo The mahadasha lord is weak and the antardasha belongs to a strong Jupiter :: Help reaches the person in the middle of a hard class. ^ Modern practice =+4
+!combo The mahadasha lord and the antardasha lord are both weak :: The person does less, rests more and takes no large risk. ^ Modern practice =-5
+!combo The periods of Rahu and Ketu follow each other inside one mahadasha :: The person wants and releases in quick turns, and writing a diary helps. ^ Modern practice =~4
+## Worked example: Advait from 2025 to 2032
+%kundli s=240 chart=advait hl=11y,12p || **Mahadasha of Mars.** It runs from September 2025 to September 2032. // Mars is strong in house 11 and rules houses 3 and 10. // Rahu sits in house 12 with the Sun.
+| Step | What you find | Meaning |
+| 1. Class | Mars teaches action and discipline. | He learns when to act. |
+| 2. Strength | Mars is strong. | The effort brings success. |
+| 3. House | Mars sits in house 11. | The classroom is friends, income and wishes. |
+| 4. Homework | Mars rules houses 3 and 10. | Courage and work are the subjects. |
+| 5. Company | Venus and Saturn sit with him. | Pleasure and duty both want a place. |
+| 6. Ripening | Mars stands at 15 degrees. | The middle years are the strongest. |
+| 7. Term | Rahu runs from February 2026 to March 2027. | He sits second from Mars and in house 12. |
+===
+## The same seven years as a line
+%flow Mars :: He begins and finds his strength. > Rahu :: He is tempted by far plans and must check costs. > Jupiter :: From March 2027 he finds advice and trust. > Saturn :: From February 2028 he builds slowly. > Mercury :: From March 2029 he clears papers and words.
+!example To Advait: "Until March 2027 I would look at every large plan twice, because the wish is louder than the numbers. After that you get good advice more easily. Your work and your friends are the strong side of all seven years."
+!caution You speak about themes and never about fixed events. You do not promise a job, a result in court, a visa or a child. You also do not name an illness or a death.
+!together The mahadasha lord is strong and the antardasha lord sits 6th or 8th from him :: The large direction is good, and this short time is uncomfortable. The person should keep going. ^ Modern practice
+!together The mahadasha lord is weak and the antardasha lord is strong :: This is a good window in a hard period. Important steps belong here. ^ Modern practice
+!together The mahadasha lord sits in house 12 and stands well in D9 :: The beginning is quiet, and the second half brings a result. ^ Modern practice
+!together The support is at least double the pressure :: Say that the time carries the person, and name one thing to begin. ^ Modern practice
+!together The pressure is at least double the support :: Say that this is a time to protect strength, and name the month when it changes. ^ Modern practice
+!together Support and pressure are close to each other :: Say what goes well and what needs patience, and give one habit for this time. ^ Modern practice
+!mistake You judge a period by the planet's name. :: Judge the strength, the house, the houses it owns and its company.
+!mistake You forget the antardasha. :: The antardasha lord is the second teacher, and his distance from the first one is important.
+!mistake You name a date for a result in court, a visa or a birth. :: Speak about themes. Nobody can promise these results.
+!point Name the class, judge the lord, and then look at the antardasha.
+!point Lords 6th or 8th from each other bring friction.
+!point A weak period is a good time for repair and learning.
+?? In what order do you judge a dasha lord? :: You look at the class, the strength, the house, the houses he owns, the company, the time of ripening and the antardasha.
+?? The antardasha lord sits eighth from the mahadasha lord. What do you say? :: The term contains friction, and patience helps.
+?? The mahadasha lord is retrograde. Which subjects return? :: Unfinished subjects return.
+?? Why does Advait feel the middle years of Mars most? :: Mars stands at 15 degrees, which belongs to the middle ten degrees of a sign.
