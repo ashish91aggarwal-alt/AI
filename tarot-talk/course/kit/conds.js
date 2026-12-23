@@ -40,11 +40,14 @@ module.exports=({W,B,charts,score,main=[]})=>{
   if(m=s.match(/^(\w+)<>(\w+)$/)){if(!isWho(m[1])||!isWho(m[2]))bad(raw,"who");return r(t(`${who(m[1])} and ${who(m[2])} ${no?"do not ":""}exchange signs`,`${who(m[1])} aur ${who(m[2])} ek doosre ke sign mein ${no?"nahi ":""}hain`),c=>{const a=pl(c,real(c,m[1])),b=pl(c,real(c,m[2]));return a.p!==b.p&&a.lord===b.p&&b.lord===a.p;},m[1]);}
   if(m=s.match(/^(\w+)>(\w+)$/)){const a=m[1],b=m[2];if(!isWho(a)||!(isWho(b)||+b>=1&&+b<=12))bad(raw,"who looks at what");const w=+b?t("house "+b,"house "+b):who(b);
    return r(t(`${who(a)} ${no?"does not look":"looks"} at ${w}`,`${who(a)} ${w} ko ${no?"nahi ":""}dekhta hai`),c=>{const h=+b||pl(c,real(c,b)).house;return some(c,a,p=>(p.p!==real(c,b)||!isWho(b))&&c.houses[h-1].sees.includes(p.p));},a);}
+  // the rising degree in a nakshatra
+  if(m=s.match(/^Lagna@([A-Z][\w ,]*)$/)){const S=m[1].split(",");if(!S.every(x=>NK.includes(x)))bad(raw,"nakshatra");return r(t(`the rising degree ${is(`in ${or(S)} nakshatra`)}`,`Lagna ka degree ${is(`${or(S)} nakshatra mein`)}`),c=>S.includes(NK[Math.floor((SG.indexOf(c.lagna.sign)*30+c.lagna.deg)/(360/27))]));}
   if(m=s.match(/^(\w+)@(\w[\w, ]*)$/)){const a=m[1],T=m[2];if(!isWho(a))bad(raw,"who is "+a);let k;
    if(T in GROUP)return r(`${who(a)} ${t(`is ${no?"not ":""}${HB[T]}`,`${HB[T]} ${no?"nahi ":""}hai`)}`,c=>some(c,a,p=>GROUP[T].includes(p.house)),a);
    if(/^[\d,]+$/.test(T)){const hs=T.split(",").map(Number);if(!hs.every(h=>h>=1&&h<=12))bad(raw,"house");return r(`${who(a)} ${is(t("in house "+or(hs),"house "+or(hs)+" mein"))}`,c=>some(c,a,p=>hs.includes(p.house)),a);}
    if(k=T.match(/^(Moon|Sun|Lagna|Venus|Jupiter|Saturn|Mars|Mercury)([\d,]+)$/)){const hs=k[2].split(",").map(Number);return r(`${who(a)} ${is(t(`in house ${or(hs)} from ${the(k[1])}`,`${P[k[1]]} se house ${or(hs)} mein`))}`,c=>some(c,a,p=>hs.includes(mod(p.house-pl(c,k[1]).house,12)+1)),a);}
    const S=T.split(",");if(S.every(x=>SG.includes(x)))return r(`${who(a)} ${is(t("in "+or(S),or(S)+" mein"))}`,c=>some(c,a,p=>S.includes(SG[p.sign])),a);
+   if(k=T.match(/^(.+) pada ([1-4,]+)$/)){const n=k[1],q=k[2].split(",").map(Number);if(!NK.includes(n))bad(raw,"nakshatra "+n);return r(`${who(a)} ${is(t(`in pada ${or(q)} of ${n}`,`${n} ke pada ${or(q)} mein`))}`,c=>some(c,a,p=>{const z=(p.sign*30+p.deg)/(10/3);return NK[Math.floor(z/4)]===n&&q.includes(Math.floor(z)%4+1);}),a);}
    if(S.every(x=>NK.includes(x)))return r(`${who(a)} ${is(t(`in ${or(S)} nakshatra`,`${or(S)} nakshatra mein`))}`,c=>some(c,a,p=>S.includes(NK[Math.floor((p.sign*30+p.deg)/(360/27))])),a);
    bad(raw,"place "+T);}
   if(/^\w+(\+\w+)+$/.test(s)){const a=s.split("+");if(!a.every(isWho))bad(raw,"who");const w=a.map(who);
