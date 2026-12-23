@@ -63,9 +63,74 @@ So Harish recovers well when his days are regular, but sudden heavy effort tires
 ## What a zoom chart may change
 %vs It may :: Make a note stronger when the same thing appears again.; Make a note lighter when it does not appear again.; Help you choose which question to ask first. || It may not :: Create a new problem that the birth chart does not show.; Be used when the birth time is a guess.; Be used to name an illness or a date.
 !caution The rising sign of D30 changes every few degrees. A birth time that is wrong by 20 minutes can give a different chart. If the client is not certain of the time, use only the planets and leave the houses out.
+## If the lord of house 1 is here in D9
+
+%list lord-1-in-d9
+!if In D9, the lord of house 1 is exalted :: Inner strength is high. The vote is yes. ^ Modern practice =+3
+!if In D9, the lord of house 1 is in its own sign :: The body returns to balance by itself. The vote is yes. ^ Modern practice =+3
+!if In D9, the lord of house 1 is in a friend's sign :: Support comes through people. The vote is yes. ^ Modern practice =+2
+!if In D9, the lord of house 1 is in a neutral sign :: Strength depends on habits. The vote is no. ^ Modern practice =~1
+!if In D9, the lord of house 1 is in an enemy's sign :: The surroundings tire the body. The vote is no. ^ Modern practice =-2
+!if In D9, the lord of house 1 is debilitated :: Inner strength is low. The vote is no. ^ Modern practice =-3
+!if {L1=vargottama} :: The body has very strong support. The vote is yes, except in a debilitated sign. ^ Brihat Parashara Hora Shastra 36.38 =+4
+
+%list d9-pointers || If D9 also shows this
+!if A planet is debilitated at birth but exalted in D9 :: It begins weak and becomes strong with time. ^ Modern practice =+3
+!if A planet is exalted at birth but debilitated in D9 :: It looks strong but tires inside. ^ Modern practice =-3
+!if In D9, the lord of house 1 is in house 1, 5 or 9 :: The body has quiet support. ^ Modern practice =+3
+!if In D9, the lord of house 1 is in house 6, 8 or 12 :: Support needs regular care. ^ Modern practice =-3
+!if Jupiter looks at house 1 of D9 :: Good advice protects the body. ^ Modern practice =+1
+## If the planet falls here in D3 or D30
+
+%list d3-d30
+!if Mars is in the same house in the birth chart and in D3 :: Its note about energy and injury becomes heavier. ^ Modern practice =~2
+!if The lord of house 1 is in an angle of D3 :: Physical energy is good. ^ Modern practice =+1
+!if The lord of house 1 is in house 6, 8 or 12 of D3 :: Energy must be saved. ^ Modern practice =-1
+!if A planet falls in the part of Mars in D30 :: The strain is heat, anger or injury. ^ Brihat Jataka 21.8 to 21.10 =-1
+!if A planet falls in the part of Saturn in D30 :: The strain is tiredness, dryness or loneliness. ^ Brihat Jataka 21.8 to 21.10 =-1
+!if A planet falls in the part of Jupiter in D30 :: The strain is small, because wisdom protects it. ^ Brihat Jataka 21.8 to 21.10 =~1
+!if A planet falls in the part of Mercury in D30 :: The strain is in nerves, speech or skin. ^ Brihat Jataka 21.8 to 21.10 =-1
+!if A planet falls in the part of Venus in D30 :: The strain is about comfort, sugar or pleasure. ^ Brihat Jataka 21.8 to 21.10 =-1
+!if Saturn is in its own part in D30 :: Health asks for a strict routine. ^ Hora Ratnam 2.708 to 2.712 =-1
+!if Jupiter or Venus is in its own part in D30 :: Health and brightness are good. ^ Hora Ratnam 2.708 to 2.712 =+1
+## If the planet falls here in D27
+
+%list d27
+!if The lord of house 1 is in its own, exalted or friend's sign in D27 :: The person is fresh again soon after effort. ^ Brihat Parashara Hora Shastra 7.1 to 7.8 =+1
+!if The lord of house 1 is in an enemy's or debilitated sign in D27 :: The person needs a longer rest after effort. ^ Brihat Parashara Hora Shastra 7.1 to 7.8 =-1
+!if Mars is strong in D27 :: Muscles grow quickly with exercise. ^ Brihat Parashara Hora Shastra 7.1 to 7.8 =+1
+!if Mars is debilitated in D27 :: Slow and regular exercise works better than sudden effort. ^ Brihat Parashara Hora Shastra 7.1 to 7.8 =-1
+!if The Moon is strong in D27 :: Sleep repairs the body well. ^ Brihat Parashara Hora Shastra 7.1 to 7.8 =+1
+!if The Moon is debilitated in D27 :: Sleep must be protected from noise and worry. ^ Brihat Parashara Hora Shastra 7.1 to 7.8 =-1
+!if The Sun is strong in D27 :: The person recovers with light, order and purpose. ^ Brihat Parashara Hora Shastra 7.1 to 7.8 =+1
+### Special combinations of zoom charts
+
+%list zoom-combinations
+!combo The same planet is Weak in the birth chart and in a poor sign in D9, D3 and D27 :: This is the planet that needs the daily habit. ^ Modern practice =-4
+!combo The birth chart is weak, and D9 and D27 are strong :: A slow beginning becomes a good recovery. ^ Modern practice =+3
+!combo The birth chart is strong, and D9 and D27 are weak :: The person looks strong and rests too little. ^ Modern practice =~3
+!combo The Moon and Saturn are together in the birth chart and in D30 :: The question about sadness comes first. ~~ Jupiter looks at the Moon ^ Brihat Jataka 21.8 to 21.10 =-4
+**How to weigh zoom charts.** The birth chart is the heaviest, and D9 comes second. D3, D30 and D27 have 1 point each. If the birth time is a guess, leave out D30 and D27.
+### The D9 chart of Harish, weighed
+The lord of house 1 is Saturn. In D9, Saturn is in Sagittarius, which is a neutral sign and house 9.
+%reading rows=4,10 list=lord-1-in-d9,d9-pointers
+The second vote is still no, because only the sign decides the vote. The points add that he has quiet support, and that habits bring it out.
 ?? A planet is in Taurus at 21 degrees. Where does it go in D30? :: Taurus is an even sign. 20 to 25 gives Saturn and Capricorn.
 ?? A planet is in Gemini at 7 degrees. Where does it go in D30? :: Gemini is an odd sign. 5 to 10 gives Saturn and Aquarius.
 ?? A planet is in Scorpio at 24 degrees. Where does it go in D3? :: 20 to 30 degrees goes to the 9th sign. Counting nine from Scorpio gives Cancer.
 ?? A planet is in Libra at 10.0 degrees. Where does it go in D27? :: 10.0 ÷ 1.11 = 9.0, and a planet exactly at the end of part 9 begins part 10. Libra is an air sign, so count 10 signs from Libra. You reach Cancer.
 ?? What may you read from D27? :: You may read how the person uses strength and recovers it. You may not read an illness from it.
 ?? D30 shows a hard place, but the birth chart shows nothing similar. What do you do? :: You leave it. A zoom chart cannot create a new problem.
+!together The support of the zoom charts is much bigger :: The base of the birth chart holds well over time. ^ Modern practice
+!together The pressure of the zoom charts is much bigger :: Give more weight to rest, and never add a new problem. ^ Modern practice
+!together D9 and the other zoom charts are close and disagree :: Follow D9, because it comes second after the birth chart. ^ Modern practice
+!together The birth chart and D9 are both strong :: You can speak about the support with more confidence. ^ Modern practice
+!together The birth chart is strong, and D9 is weak :: The person looks strong and needs planned rest. ^ Modern practice
+!together The birth chart is weak, and D9 is strong :: A slow beginning becomes a good recovery. ^ Modern practice
+!together A zoom chart shows pressure that the birth chart does not show :: Leave it out. ^ Modern practice
+!mistake You read the lord of the rising sign of D9 for Vote 2. :: Take the lord of house 1 of the birth chart, and find its sign in D9.
+!mistake You read the houses of D27 with a rounded birth time. :: Use only the planets, and leave out the houses.
+!mistake You place the Sun or the Moon among the lords of D30. :: D30 uses only the five planets from Mars to Saturn.
+!point A zoom chart makes a note heavier or lighter.
+!point D9 shows inner strength, and D27 shows recovery.
+!point D3, D30 and D27 have 1 point each.

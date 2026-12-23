@@ -38,6 +38,37 @@ Harish needs a planned dental treatment. His dentist offers three mornings in Ja
 %steps Check the nakshatra :: All three are in the list of Kalaprakasika. || Check the Tara :: The first date gives Vadha, so it goes to the last place. The other two are good. || Check the eighth sign :: The Moon is not in Scorpio on any of the dates. || Decide :: Friday or Wednesday. Harish chooses Friday, because his son is free on that day.
 Count the first Tara yourself. Bharani is 1. The count goes through Krittika, Rohini and so on, and Uttara Bhadrapada is number 25. Take away 9 two times, and 7 is left.
 !tip When two dates are equal, choose the one on which a family member can come along. This helps the patient more than any nakshatra.
+## If the day has this, it suits this
+Use the list only for dates that the doctor has already offered, or for the start of a habit.
+
+%list day
+!if The Tara is 2, 4, 6, 8 or 9 :: The day supports treatment. ^ Muhurta Chintamani 4.12 =+3
+!if The Tara is 3, 5 or 7 :: Choose another offered date, if there is one. ^ Muhurta Chintamani 4.12 =-3
+!if The Tara is 1 :: It is neutral. ^ Muhurta Chintamani 4.12 =~1
+!if The Moon is in the sign that rules the part to be treated :: The tradition avoids this day for that part. ^ Chikitsa Jyotish, page 164 =-2
+!if The Moon is in the 8th sign from the birth Moon :: The mind is less steady. Choose another offered date, if there is one. ^ Kalaprakasika 31 =-2
+!if The Moon is in the 3rd, 6th, 10th or 11th sign from the birth Moon :: The mind is steady. ^ Kalaprakasika 31 =+2
+!if Jupiter or Venus is in an angle at that hour :: The hour is supportive. ^ Common tradition =+1
+!if The hour is Rahu Kaal :: Avoid it for a new habit. A hospital time is never refused for it. ^ Common tradition =-1
+!if The day is a new Moon :: Use it for rest, prayer or a small beginning. ^ Common tradition =-1
+
+| If you want to begin this | These days suit it |
+| A walk or exercise | Tuesday or Saturday |
+| A health diary or a test | Wednesday |
+| Visiting a senior doctor for advice | Thursday |
+| A change in food | Monday or Thursday |
+| Skin care or rest | Friday |
+| Prayer for strength | Sunday |
+^ The planets of the weekdays with their natures from Chapter 6
+### Special combinations of a day
+
+%list day-combinations
+!combo The Tara is good, and the Moon is in a good sign :: The day is good. Stop searching. ^ Modern practice =+4
+!combo The Tara is good, and the Moon's sign is not :: The day is acceptable. ^ Modern practice =+3
+!combo The Tara is to be avoided, and the Moon's sign is good :: It is acceptable if the doctor prefers it. ^ Modern practice =~3
+!combo Both are to be avoided, and the doctor has another date :: Choose the other date. ^ Modern practice =-4
+!combo Both are to be avoided, and the case is urgent :: Go today. Urgent care has no bad day. ^ Modern practice =+1
+**How to weigh a day.** The doctor's reason always wins. After it comes the Tara, then the sign of the Moon, then the nakshatra, and last the weekday. So a chart can choose between two equal dates, and it can never win against the doctor.
 ## Practice: three dates for Kavita
 Kavita was born in Pushya, and her Moon is in Cancer. The physiotherapist offers three mornings for a first session.
 | Date | Nakshatra | Moon's sign |
@@ -49,3 +80,14 @@ Kavita was born in Pushya, and her Moon is in Cancer. The physiotherapist offers
 ?? Find the Tara for each date. :: From Pushya, Dhanishta is number 16, which gives 7, Vadha. Revati is number 20, which gives 2, Sampat. Mrigashira is number 25, which gives 7, Vadha.
 ?? Which date do you suggest? :: Friday, 15 January 2027. It has a good Tara, the nakshatra is in the list, and it has no Chandrashtama.
 ?? The doctor says, "Please operate tomorrow." The family wants a better day next week. What do you say? :: "Please follow the doctor. An urgent operation has no better day than the one the doctor gives."
+!together The support of a day is much bigger :: Choose it, and stop searching. ^ Modern practice
+!together The pressure of a day is much bigger, and another safe date exists :: Choose the other date. ^ Modern practice
+!together The Tara is good, and the Moon's sign is not :: The day is acceptable. ^ Modern practice
+!together The Tara is bad, and the doctor prefers this date :: Take the date, because the doctor's reason wins. ^ Modern practice
+!together Two dates are equal :: Choose the date on which a family member can come along. ^ Modern practice
+!mistake You delay an urgent treatment for a good Tara. :: Urgent care has no bad day.
+!mistake You begin the Tara count from the next nakshatra. :: Count the birth nakshatra as 1.
+!mistake You refuse a date because of the weekday. :: The weekday has the least weight.
+!point Choose a day only among dates that the doctor has offered.
+!point Taras 2, 4, 6, 8 and 9 are good, and 3, 5 and 7 are avoided.
+!point The Moon in the eighth sign from the birth Moon is left out.

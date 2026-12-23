@@ -63,8 +63,63 @@ This small table helps you to understand the language of the old books. You do n
 | Venus | Sour |
 | Saturn | Dry, astringent |
 ^ Brihat Parashara Hora Shastra 3.34
+## If this sign is rising, the body tends to this
+The old books describe the nature of the body for each rising sign. Read it together with the lord of house 1.
+
+%list rising-body
+!if {rising=Aries} :: The body is hot and quick, and it eats little. Take care of cuts, bruises, skin and weak knees. ^ Phaladeepika 9.1 =~1
+!if {rising=Taurus} :: The body is steady and strong, with phlegm. Take care of throat, and too much comfort. ^ Phaladeepika 9.2 =~1
+!if {rising=Gemini} :: The body is active, and it changes quickly. Take care of breath, nerves and uneven sleep. ^ Phaladeepika 9.3 =~1
+!if {rising=Cancer} :: The body is soft, with heat inside. Take care of digestion, and food eaten from emotion. ^ Phaladeepika 9.4 =~1
+!if {rising=Leo} :: The body is hot, strong and brave. Take care of heat, teeth and skipped rest. ^ Phaladeepika 9.5 =~1
+!if {rising=Virgo} :: The body is light and sensitive. Take care of bowels, and worry about small things. ^ Phaladeepika 9.6 =~1
+!if {rising=Libra} :: The body is tall or lean, with phlegm. Take care of lower back, and long gaps between meals. ^ Phaladeepika 9.7 =~1
+!if {rising=Scorpio} :: The body is athletic, with heat. Take care of heat, private health and early illnesses. ^ Phaladeepika 9.8 =~1
+!if {rising=Sagittarius} :: The body is large and strong. Take care of teeth, eyes, thighs and weight. ^ Phaladeepika 9.9 =~1
+!if {rising=Capricorn} :: The body is tall or thin, with wind and phlegm. Take care of legs, knees, cold and dryness. ^ Phaladeepika 9.10 =~1
+!if {rising=Aquarius} :: The body is steady, with wind. Take care of legs, blood flow and tiredness from travel. ^ Phaladeepika 9.11 =~1
+!if {rising=Pisces} :: The body is well formed, with heat, and it loves water. Take care of skin, feet and too much drink. ^ Phaladeepika 9.12 =~1
+## If you see this, the constitution leans this way
+
+%list constitution
+!if Fire signs hold the rising sign and the Moon :: The body leans to Pitta. ^ Modern practice =~2
+!if Earth or air signs hold the rising sign and the Moon, and Saturn or Mercury is strongest :: The body leans to Vata. ^ Modern practice =~2
+!if Water signs hold the rising sign and the Moon, and the Moon, Venus or Jupiter is strongest :: The body leans to Kapha. ^ Modern practice =~2
+!if {Saturn@1 or Saturn>L1} Saturn sits in house 1 or looks at its lord :: Vata increases, and dryness and stiffness are felt. ~~ {Venus>1} ^ Brihat Jataka 2.8 to 2.11 =~2
+!if {Mars@1 or Sun@1} Mars or the Sun sits in house 1 :: Pitta increases, and heat and anger are felt. ~~ {Moon>1} ^ Brihat Jataka 2.8 to 2.11 =~2
+!if {Jupiter@1 or Jupiter>1} Jupiter sits in house 1 or looks at it :: The body is well built, and Kapha increases. ^ Jataka Tattva, section C, verse 25 =+2
+!if {Moon@1} :: Vata and Kapha increase, and the body changes with mood. ^ Brihat Jataka 2.8 to 2.11 =~2
+!if {L1+Sun or L1+Mars or L1+Saturn} The lord of house 1 is with a dry planet: the Sun, Mars or Saturn :: The body is lean. ^ Jataka Tattva, section C, verses 13 to 26 =~2
+!if {rising=Cancer,Scorpio,Pisces & benefic@1 or rising=Cancer,Scorpio,Pisces & benefic>1} A water sign rises, and gentle planets join or look at it :: The body is strong and full. ^ Jataka Tattva, section C, verses 13 to 26 =+3
+!if The host of the lord of house 1 is in house 6, 8 or 12 :: The body stays thin, even with good food. ^ Jataka Tattva, section C, verses 13 to 26 =-2
+### Special combinations
+
+%list constitution-combinations
+!combo {Jupiter@1 & Saturn@7} :: Wind increases, with stiffness and pain that moves. ^ Brihat Jataka 23.13 =-4
+!combo {Mars@12 & Saturn@12} :: Wind increases, and sleep is broken. ~~ {Jupiter>12} ^ Jyotish mein Rog Nidan, page 28 =-4
+!combo {L1+Saturn & L1+Saturn} The lord of house 1 and Saturn sit together :: Dryness, stiff joints and gas come easily. ~~ {Jupiter>L1} ^ Jyotish mein Rog Nidan, page 64 =-3
+!combo {Moon+Saturn & Moon@Aries} :: The body is thin and tires quickly. ~~ {Jupiter>Moon} ^ Jataka Tattva, section C, verse 13 =-3
+!combo {Sun+Moon & Sun@Leo,Cancer} :: The body is lean, and weakness stays longer. ~~ {Jupiter>Moon} ^ Brihat Jataka 23.8 =-3
+**How to weigh it.** The five questions to the client are heavier than all lines of this chapter. In the chart the strongest planet comes first, the lord of the D9 rising sign comes second, then planets in house 1, and the rising sign comes last. If the client's answers and the chart disagree, follow the answers.
+## Remedies for this topic
+Take one line when it fits the client. If one weak planet stands behind the finding, you may take the remedy of this planet from Chapter 34 in its place.
+!rem vata-meals | The constitution leans to Vata :: Eat your three meals at the same times every day, and eat them warm. ~w Vata is moving and dry, and rhythm calms it. ~d Do it for four weeks. ^ Modern practice
+!rem pitta-shade | The constitution leans to Pitta :: Rest in a cool and shaded place for ten minutes in the middle of the day. ~w Pitta is hot, and midday is its strongest time. ~d Do it for four weeks. ~! Drink enough water in hot weather, unless a doctor has set a limit. ^ Modern practice
+!rem kapha-early | The constitution leans to Kapha :: Get up before sunrise and move your body for ten minutes. ~w Kapha is heavy and slow, and an early start makes it lighter. ~d Do it for four weeks. ~! Go to bed earlier too, so that you do not lose sleep. ^ Modern practice
 ?? Which humour do Mars and the Sun share? :: They share Pitta, the humour of heat.
 ?? The D9 rising sign is Sagittarius, the strongest planet is Jupiter and the Moon is in house 1. What do you write? :: Jupiter gives Kapha two times, because it is both the D9 lord and the strongest planet. The Moon gives Vata and Kapha. Kapha appears three times and Vata once, so your first guess is Kapha.
 ?? The chart says Pitta and the client's answers say Vata. Which do you follow? :: You follow the answers, because the body is in front of you.
 ?? Mars has +3, Mercury 0, Jupiter 0, Venus +2 and Saturn −3. Which element works well, and which one needs a habit? :: Mars is the strongest, so fire works well. Saturn is the weakest, so air needs a habit: warm food and an oil massage of the feet.
 ?? A client asks for a herb to reduce Pitta. What do you say? :: "Please ask a registered Ayurvedic doctor for medicines. I can suggest cool water, shade and a pause before you answer in anger."
+!together The lines of balance are much bigger :: The body returns to balance by itself, and simple food keeps it there. ^ Modern practice
+!together The pressure of one humour is much bigger :: Give the food and the routine that settle this humour. ^ Modern practice
+!together Two humours have close points :: Ask in which season the trouble comes, and settle that humour first. ^ Modern practice
+!together The three pointers give one humour :: This humour is your first guess, and five questions test it. ^ Modern practice
+!together The pointers give different humours :: Call it a mixed constitution, and go to the questions. ^ Modern practice
+!together The chart and the client's answers disagree :: Follow the answers. ^ Modern practice
+!mistake You force one label on every client. :: An honest "mixed" is better.
+!mistake You suggest herbs or powders to swallow. :: Send the client to a registered Ayurvedic doctor.
+!mistake You use the Sun, the Moon, Rahu or Ketu for the five elements. :: Compare only Mars, Mercury, Jupiter, Venus and Saturn.
+!point Vata moves, Pitta cooks and Kapha holds.
+!point The strongest planet comes first, and then the lord of the rising sign in D9.
+!point The five questions are heavier than the chart.

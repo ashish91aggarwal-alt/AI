@@ -19,8 +19,8 @@ Har humour ek ek baar aaya, isliye chart se saaf answer nahi mila. Yahi maan lij
 Do charts dekhe aur dono mein saaf answer nahi mila. Yeh common hai. Zabardasti ka label lagane se sachcha "mixed" behtar hai.
 ## Solved example: Geeta
 Geeta ka birth 27 April 1983 ko 01:35 baje Varanasi mein hua. Unke D9 ka Lagna Leo hai, jiska lord Surya hai: Pitta. Sabse strong planet Shukra hai, +4 ke saath: Vata aur Kapha. House 1 khaali hai. Yahan bhi pointers alag alag hain.
-!remember Ayurvedic doctor constitution ko check karke, bachpan se chali aa rahi habits poochh kar aur pulse dekh kar batate hain. Chart sirf baat shuru karne ka tarika hai.
-## Body se poochhiye
+!remember Ayurvedic doctor constitution ko check karke, bachpan se chali aa rahi habits pooch kar aur pulse dekh kar batate hain. Chart sirf baat shuru karne ka tarika hai.
+## Body se poochiye
 In questions se chart se behtar answer milta hai. Client har row mein ek line chune.
 | Question | Vata | Pitta | Kapha |
 | Hunger kaisi hai? | Roz badalti rehti hai. | Tez hai aur time par lagti hai. | Dheemi hai par ek jaisi. |
@@ -48,7 +48,7 @@ Ayurveda mein teen humours se ek step gehra bhi jaate hain. Body [[five elements
 Dono systems ek doosre se milte hain. Air aur space se Vata banta hai, fire se Pitta, aur water aur earth se Kapha.
 ### Score card se kaise dekhein
 !rule Brihat Parashara Hora Shastra 76.2 se 76.5 :: Mangal, Budh, Guru, Shukra aur Shani mein jo sabse strong ho, uska element insaan ke nature mein dikhta hai.
-%steps Paanch planets lijiye :: Surya, Chandra, Rahu aur Ketu ko alag rakhiye. || Sabse bada total dhoondhiye :: Is planet ka element achha kaam karta hai. || Sabse chhota total dhoondhiye :: Is planet ke element ko ek habit chahiye. Yeh doosra use practical addition hai. || Pehle poochhiye :: Client description se agree kare, tabhi habit dijiye.
+%steps Paanch planets lijiye :: Surya, Chandra, Rahu aur Ketu ko alag rakhiye. || Sabse bada total dhoondhiye :: Is planet ka element achha kaam karta hai. || Sabse chhota total dhoondhiye :: Is planet ke element ko ek habit chahiye. Yeh doosra use practical addition hai. || Pehle poochiye :: Client description se agree kare, tabhi habit dijiye.
 ### Solved example: Meera
 %kundli s=250 chart=meera hl=6r,12r || Meera ka birth 14 August 1992 ko 06:45 baje Jaipur mein hua. // Mangal +1, Budh −3, Guru +2, Shukra 0 aur Shani +3. // Shani sabse strong hai, isliye **air** achha kaam karta hai: woh aasani se move aur adjust karti hain. // Budh sabse weak hai, isliye **earth** ko habit chahiye.
 !example "Kya body thak jaati hai par thoughts chalte rehte hain? To roz shaam das minute garden mein baithiye, phone ke bina. Chaar hafte baad bataiye ki mann zyada settled lagta hai ya nahi."
@@ -63,8 +63,63 @@ Yeh chhoti table purani books ki bhasha samajhne ke liye hai. Client ke liye isk
 | Shukra | Khatta |
 | Shani | Dry, kasaila |
 ^ Brihat Parashara Hora Shastra 3.34
+## Yeh Lagna ho to body ka jhukaav yeh hota hai
+Purani books mein har Lagna ke liye body ka nature diya gaya hai. Ise house 1 ke lord ke saath milakar padhiye.
+
+%list rising-body
+!if {rising=Aries} :: Body garam aur tez hai, aur kam khati hai. Cuts, neel, skin aur weak knees ka dhyan rakhiye. ^ Phaladeepika 9.1 =~1
+!if {rising=Taurus} :: Body steady aur strong hai, aur phlegm zyada hai. Gale aur zyada aaraam ka dhyan rakhiye. ^ Phaladeepika 9.2 =~1
+!if {rising=Gemini} :: Body active hai, aur jaldi badalti hai. Saans, nerves aur irregular neend ka dhyan rakhiye. ^ Phaladeepika 9.3 =~1
+!if {rising=Cancer} :: Body soft hai, aur andar garmi hai. Digestion aur emotion mein khane ka dhyan rakhiye. ^ Phaladeepika 9.4 =~1
+!if {rising=Leo} :: Body garam, strong aur himmat wali hai. Garmi, daanton aur chhoote hue rest ka dhyan rakhiye. ^ Phaladeepika 9.5 =~1
+!if {rising=Virgo} :: Body halki aur sensitive hai. Bowels aur chhoti baaton ki chinta ka dhyan rakhiye. ^ Phaladeepika 9.6 =~1
+!if {rising=Libra} :: Body lambi ya patli hai, aur phlegm zyada hai. Lower back aur meals ke beech lambe gap ka dhyan rakhiye. ^ Phaladeepika 9.7 =~1
+!if {rising=Scorpio} :: Body athletic hai, aur garmi zyada hai. Garmi, private health aur shuru ki bimariyon ka dhyan rakhiye. ^ Phaladeepika 9.8 =~1
+!if {rising=Sagittarius} :: Body badi aur strong hai. Daanton, aankhon, thighs aur weight ka dhyan rakhiye. ^ Phaladeepika 9.9 =~1
+!if {rising=Capricorn} :: Body lambi ya patli hai, aur wind aur phlegm zyada hain. Legs, knees, sardi aur dryness ka dhyan rakhiye. ^ Phaladeepika 9.10 =~1
+!if {rising=Aquarius} :: Body steady hai, aur wind zyada hai. Legs, blood flow aur travel ki thakan ka dhyan rakhiye. ^ Phaladeepika 9.11 =~1
+!if {rising=Pisces} :: Body achhi bani hai, garmi zyada hai, aur use paani pasand hai. Skin, feet aur zyada drinks ka dhyan rakhiye. ^ Phaladeepika 9.12 =~1
+## Yeh dikhe to constitution is taraf jhukta hai
+
+%list constitution
+!if Lagna aur Chandra dono fire signs mein hain :: Body Pitta ki taraf jhukti hai. ^ Modern practice =~2
+!if Lagna aur Chandra earth ya air signs mein hain, aur Shani ya Budh sabse strong hai :: Body Vata ki taraf jhukti hai. ^ Modern practice =~2
+!if Lagna aur Chandra water signs mein hain, aur Chandra, Shukra ya Guru sabse strong hai :: Body Kapha ki taraf jhukti hai. ^ Modern practice =~2
+!if {Saturn@1 or Saturn>L1} Shani house 1 mein hai ya uske lord ko dekhta hai :: Vata badhta hai, aur dryness aur stiffness mehsoos hoti hai. ~~ {Venus>1} ^ Brihat Jataka 2.8 se 2.11 =~2
+!if {Mars@1 or Sun@1} Mangal ya Surya house 1 mein hai :: Pitta badhta hai, aur garmi aur gussa mehsoos hota hai. ~~ {Moon>1} ^ Brihat Jataka 2.8 se 2.11 =~2
+!if {Jupiter@1 or Jupiter>1} Guru house 1 mein hai ya use dekhta hai :: Body achhi bani hai, aur Kapha badhta hai. ^ Jataka Tattva, section C, verse 25 =+2
+!if {Moon@1} :: Vata aur Kapha badhte hain, aur body mood ke saath badalti hai. ^ Brihat Jataka 2.8 se 2.11 =~2
+!if {L1+Sun or L1+Mars or L1+Saturn} House 1 ka lord kisi dry planet ke saath hai: Surya, Mangal ya Shani :: Body patli hai. ^ Jataka Tattva, section C, verses 13 to 26 =~2
+!if {rising=Cancer,Scorpio,Pisces & benefic@1 or rising=Cancer,Scorpio,Pisces & benefic>1} Lagna water sign ka hai, aur gentle planets usmein hain ya use dekhte hain :: Body strong aur bhari hui hai. ^ Jataka Tattva, section C, verses 13 to 26 =+3
+!if House 1 ke lord ka host house 6, 8 ya 12 mein hai :: Achha khane par bhi body patli rehti hai. ^ Jataka Tattva, section C, verses 13 to 26 =-2
+### Special combinations
+
+%list constitution-combinations
+!combo {Jupiter@1 & Saturn@7} :: Wind badhta hai, stiffness hoti hai, aur dard jagah badalta hai. ^ Brihat Jataka 23.13 =-4
+!combo {Mars@12 & Saturn@12} :: Wind badhta hai, aur neend tootti hai. ~~ {Jupiter>12} ^ Jyotish mein Rog Nidan, page 28 =-4
+!combo {L1+Saturn & L1+Saturn} House 1 ka lord aur Shani saath baithe hain :: Dryness, stiff joints aur gas aasani se ho jaate hain. ~~ {Jupiter>L1} ^ Jyotish mein Rog Nidan, page 64 =-3
+!combo {Moon+Saturn & Moon@Aries} :: Body patli hai aur jaldi thakti hai. ~~ {Jupiter>Moon} ^ Jataka Tattva, section C, verse 13 =-3
+!combo {Sun+Moon & Sun@Leo,Cancer} :: Body patli hai, aur weakness zyada time rehti hai. ~~ {Jupiter>Moon} ^ Brihat Jataka 23.8 =-3
+**Ise weigh kaise karein.** Client se pooche gaye paanch questions is chapter ki saari lines se bhaari hain. Chart mein sabse strong planet pehle aata hai, D9 Lagna ka lord doosre number par, phir house 1 ke planets, aur Lagna sabse baad mein. Client ke answers aur chart alag hon to answers ko follow kijiye.
+## Is topic ki remedies
+Jo line client ke liye fit ho, woh ek line lijiye. Agar finding ke peeche ek weak planet hai, to uski jagah Chapter 34 se us planet ki remedy bhi le sakte hain.
+!rem vata-meals | Constitution Vata ki taraf hai :: Teenon meals roz same time par aur garam khaiye. ~w Vata chalta rehta hai aur dry hota hai, aur rhythm use shaant karti hai. ~d Yeh chaar weeks kijiye. ^ Modern practice
+!rem pitta-shade | Constitution Pitta ki taraf hai :: Dopahar mein das minute kisi thandi aur chhaon wali jagah par rest kijiye. ~w Pitta garam hota hai, aur dopahar uska sabse strong time hai. ~d Yeh chaar weeks kijiye. ~! Garmi mein kaafi paani peejiye, agar doctor ne limit na di ho. ^ Modern practice
+!rem kapha-early | Constitution Kapha ki taraf hai :: Sunrise se pehle uthiye aur das minute body ko hilaiye. ~w Kapha bhaari aur slow hota hai, aur jaldi shuruaat use halka karti hai. ~d Yeh chaar weeks kijiye. ~! Jaldi soiye bhi, taaki neend kam na ho. ^ Modern practice
 ?? Mangal aur Surya ka common humour kaun sa hai? :: Pitta, yaani garmi wala humour.
 ?? D9 ka Lagna Sagittarius hai, sabse strong planet Guru hai aur house 1 mein Chandra hai. Kya likhenge? :: Guru se Kapha do baar aaya, kyunki woh D9 ka lord bhi hai aur sabse strong planet bhi. Chandra se Vata aur Kapha. Kapha teen baar aur Vata ek baar aaya, isliye pehla andaza Kapha hai.
 ?? Chart se Pitta aaya aur client ke answer se Vata. Kise maanenge? :: Answer ko, kyunki body aapke saamne hai.
 ?? Mangal +3, Budh 0, Guru 0, Shukra +2 aur Shani −3 hai. Kaun sa element achha kaam karta hai, aur kise habit chahiye? :: Mangal sabse strong hai, isliye fire achha kaam karta hai. Shani sabse weak hai, isliye air ko habit chahiye: garam khana aur feet ki oil massage.
-?? Client Pitta kam karne ki herb maangta hai. Kya kahenge? :: "Medicine ke liye registered Ayurvedic doctor se poochhiye. Main thanda paani, chhaon, aur gusse mein answer dene se pehle thoda rukna bata sakti hoon."
+?? Client Pitta kam karne ki herb maangta hai. Kya kahenge? :: "Medicine ke liye registered Ayurvedic doctor se poochiye. Main thanda paani, chhaon, aur gusse mein answer dene se pehle thoda rukna bata sakti hoon."
+!together Balance wali lines kaafi zyada hain :: Body khud balance mein aati hai, aur simple khana use wahin rakhta hai. ^ Modern practice
+!together Ek humour ka pressure kaafi zyada hai :: Woh khana aur routine dijiye jo is humour ko shaant kare. ^ Modern practice
+!together Do humours ke points paas paas hain :: Poochiye ki takleef kis season mein aati hai, aur pehle us humour ko shaant kijiye. ^ Modern practice
+!together Teeno pointers ek hi humour dete hain :: Yahi pehla guess hai, aur paanch questions ise check karte hain. ^ Modern practice
+!together Pointers alag alag humour dete hain :: Ise mixed constitution boliye, aur questions par jaaiye. ^ Modern practice
+!together Chart aur client ke answers alag hain :: Answers ko maaniye. ^ Modern practice
+!mistake Har client par ek hi label lagana. :: Sach bolkar "mixed" kehna behtar hai.
+!mistake Khane ke liye herbs ya powder batana. :: Client ko registered Ayurvedic doctor ke paas bhejiye.
+!mistake Paanch elements ke liye Surya, Chandra, Rahu ya Ketu lena. :: Sirf Mangal, Budh, Guru, Shukra aur Shani ko compare kijiye.
+!point Vata chalata hai, Pitta pakata hai aur Kapha sambhalta hai.
+!point Sabse pehle strongest planet aata hai, phir D9 ke Lagna ka lord.
+!point Paanch questions chart se zyada bhaari hain.

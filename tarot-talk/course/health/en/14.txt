@@ -38,9 +38,54 @@ They measure different things. The score card asks how free and comfortable a pl
 ^ This table is a practical way to join the two methods.
 Mars and Mercury of Harish are in the third row. He has force in both, so advice such as "use your hands, write, walk and repair things" works better for him than "take rest all day".
 !tip The health card keeps the score card for its votes, because you can work it out by hand. Use Shadbala when a planet is on the border, or when you want to choose the best habit for the client.
+## If Shadbala shows this
+
+%list shadbala-result
+!if The result divided by the need is below 0.80 :: The matter of this planet needs steady help. ^ Modern practice =-1
+!if The result divided by the need is 0.80 to 0.99 :: It works, but tires early. ^ Modern practice =-1
+!if The result divided by the need is 1.00 to 1.29 :: It does its own work. ^ Phaladeepika 4.22 to 4.23 =+1
+!if The result divided by the need is 1.30 or more :: It has spare force, and the force needs direction. ^ Modern practice =+1
+
+%list shadbala-short || If this planet is short of strength
+!if The Sun is short of strength :: Morning energy and warmth are low. ~~ Jupiter looks at the planet ^ Phaladeepika 14.2 =-1
+!if The Moon is short of strength :: Sleep and appetite change. ~~ Jupiter looks at the planet ^ Phaladeepika 14.3 =-1
+!if Mars is short of strength :: Muscle power and courage drop. ~~ Jupiter looks at the planet ^ Phaladeepika 14.4 =-1
+!if Mercury is short of strength :: The voice, the skin and the nerves tire. ~~ Jupiter looks at the planet ^ Phaladeepika 14.5 =-1
+!if Jupiter is short of strength :: Digestion and hope slow down. ^ Phaladeepika 14.6 =-1
+!if Venus is short of strength :: Freshness and pleasure in life drop. ~~ Jupiter looks at the planet ^ Phaladeepika 14.7 =-1
+!if Saturn is short of strength :: Patience and joints weaken. ~~ Jupiter looks at the planet ^ Phaladeepika 14.8 =-1
+
+%list shadbala-parts || If this part of strength is the lowest
+!if The strength of place is the lowest part :: The planet is in a sign that does not suit it. Change the surroundings. ^ Uttara Kalamrita 2.3 to 2.21 =-1
+!if The strength of direction is the lowest part :: The planet works at the wrong time or place. Change the hour of the habit. ^ Uttara Kalamrita 2.3 to 2.21 =-1
+!if The strength of time is the lowest part :: The planet does not get support from the hour of birth. Regular hours help. ^ Uttara Kalamrita 2.3 to 2.21 =-1
+!if The strength of motion is the lowest part :: The planet is slow. Give it more days. ^ Uttara Kalamrita 2.3 to 2.21 =-1
+!if The strength of aspect is the lowest part :: Harsh planets look at it. Reduce pressure from people. ^ Uttara Kalamrita 2.3 to 2.21 =-1
+### Special combinations of strength
+
+%list shadbala-combinations
+!combo The lord of house 1 has more strength than the lords of houses 6 and 8 :: The body usually leads, and trouble follows. ^ Phaladeepika 4.22 to 4.23 =+4
+!combo The lord of house 6 is the strongest planet of the chart :: Work and trouble take the best energy. Service and discipline use it well. ^ Modern practice =~3
+!combo The Sun, the Moon and the lord of house 1 are all above 1.00 :: All three pillars of health are firm. ^ Phaladeepika 4.22 to 4.23 =+5
+!combo Two of these three are below 1.00 :: Rest must be planned before work. ^ Phaladeepika 4.22 to 4.23 =-4
+!combo The strongest planet is gentle :: The body prefers a soft routine. ^ Modern practice =~2
+!combo The strongest planet is harsh :: The body prefers clear effort and discipline. ^ Modern practice =~2
+**How to weigh it.** Shadbala corrects the points only by 1. It can turn Weak into Middle, or Middle into Strong, when the result is 1.30 or more. It can turn Strong into Middle when the result is below 0.80. It never changes two steps.
 ## Practice
 %data shad_geeta
 ?? Which planet of Geeta is best supplied? :: Venus, with 1.62.
 ?? Which planet falls short of its need? :: Mercury, with 0.82.
 ?? Mercury is Strong on Geeta's score card. How do you join the two? :: It means well but tires early. She thinks clearly, and she should stop mental work before late evening.
 ?? Why can you not compare 5.7 rupas of Mercury with 8.9 rupas of Venus directly? :: Mercury needs 7.0 and Venus needs 5.5. Only the last column can be compared.
+!together Most planets meet their need, and support is much bigger :: The body has enough force for its work. ^ Modern practice
+!together Most planets fall short, and pressure is much bigger :: Plan rest before work, and support the weakest planet with its habit. ^ Modern practice
+!together Support and pressure of strength are close :: Use the strong planet for work, and protect the weak planet from strain. ^ Modern practice
+!together The score card is Strong, and Shadbala is below 1.00 :: The planet means well, and it tires early. ^ Modern practice
+!together The score card is Weak, and Shadbala is 1.00 or more :: The planet has force, and it needs a safe direction. ^ Modern practice
+!together Both methods show weakness :: This planet needs the most support. ^ Modern practice
+!mistake You compare the raw rupas of two planets. :: Divide each planet's strength by its need first.
+!mistake You fill the votes with Shadbala. :: Use the score card for the votes.
+!mistake You judge after one of the six strengths. :: Add all six strengths first.
+!point A result of 1.00 or more means that the planet meets its need.
+!point Shadbala corrects the points only by 1.
+!point Use it when a planet is on the border.

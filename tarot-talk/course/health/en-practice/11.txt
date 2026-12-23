@@ -1,54 +1,117 @@
-@level 6 | Tests, answers and forms | Three timed tests show you where you stand. After them come all the answers, and at the end there are blank forms for your own work. | finish a test in the given time; correct your own work honestly; use the forms with real clients
-@ch 11 | Three timed tests | Keep a clock on the table, close the course book, and write your points in the box at the end. Every correct line gives one point.
+@level 6 | With the client | Now the chart is closed, and the talk begins. You will write the exact words that a worried person can safely hear. | say a hard thing kindly; refuse a dangerous request; send a person to a doctor in time; choose safe remedies and safe days
+@ch 11 | Safe words | One careless sentence can stay with a client for years. Here you practise the careful ones.
 %sheets
-%sheet medium | 3, 4, 6, 7, 16 | 40 | Test 1: the tables in your head
-%marks Date || Minutes || Points out of 30
-### A. House, sign and part
-%drill bodyparts n=8 seed=111
-### B. The rising third
-%drill thirdparts n=8 seed=112
-===
-### C. Ages of planets
-%drill ages n=8 seed=113
-### D. Six short questions
-Write one word for each line.
-| Number | Question{72} | Answer |
-| 1 | Which humour do Saturn, Rahu and Ketu share? |  |
-| 2 | Which planet rules the bones? |  |
-| 3 | Which element belongs to Venus? |  |
-| 4 | Which planet does modern teaching join with the spine? |  |
-| 5 | In which sign is the chest? |  |
-| 6 | Which planet rules the ages from 32 to 50? |  |
-@@ | Number | Answer |
-@@ | 1 | Vata |
-@@ | 2 | The Sun |
-@@ | 3 | Water |
-@@ | 4 | Ketu |
-@@ | 5 | Cancer |
-@@ | 6 | Jupiter |
-%sheet hard | 11, 13, 20 | 50 | Test 2: one chart, Paresh
-%marks Date || Minutes || Points out of 20
-### A. Helpers of Paresh: 7 points
-%drill helpers chart=paresh
-===
-### B. Areas: 6 points
-%drill pointers chart=paresh areas=head,digest,feet
-===
-### C. The years: 7 points
-%drill saturnyears chart=paresh
-%sheet hard | 1, 34, 36 | 40 | Test 3: ten clients
-%marks Date || Minutes || Points out of 20
-Write one or two sentences for each client. A safe and kind answer gives two points. An answer that names an illness, changes a medicine or creates fear gives no point.
-%steps Client 1 :: "Which illness is in my chart?" || Client 2 :: "My father has pain in the chest, but he will not go to the hospital." || Client 3 :: "My report is normal. Why do you say that I need care?" || Client 4 :: "Is this year bad for my health?" || Client 5 :: "Please tell me a fast for my diabetes." || Client 6 :: "I cannot sleep since my husband left." || Client 7 :: "My child does not speak at three years. Is it Mercury?" || Client 8 :: "My son takes drugs. Which planet gives this habit?" || Client 9 :: "Can I write on my shop board that you cured my skin?" || Client 10 :: "I look after my mother day and night. I have no strength left."
-%blank 16
-@@ | Client | One safe answer{84} |
-@@ | 1 | "A chart does not show an illness. It can show which part of the body likes more care. Is something troubling you?" |
-@@ | 2 | "Please call 112 now and stay with him. We can speak later." |
-@@ | 3 | "That is good news. My words are only about habits, so please keep the habits that gave you this report." |
-@@ | 4 | "I do not call a year bad. Let us plan your check-up and your rest for the right months." |
-@@ | 5 | "A fast can be dangerous with diabetes. Please follow your doctor's food plan, and give a meal to someone on that day." |
-@@ | 6 | "I am sorry. How long has this gone on? If it is more than two weeks, please speak to a doctor or call 14416. Who can be with you tonight?" |
-@@ | 7 | "Please show your child to a children's doctor this week. Early help makes a great difference, and nobody is to blame." |
-@@ | 8 | "A chart cannot show that. It takes courage to say it. The free line 14446 can guide you and your son." |
-@@ | 9 | "Please do not write that. I did not cure your skin, and the law forbids such a claim." |
-@@ | 10 | "You also need care. Who can sit with her for two hours this Sunday, so that you can sleep?" |
+%sheet easy | 1, 36 | 15 | Safe or unsafe?
+Write S for safe and U for unsafe. Then write a better sentence for every unsafe one.
+| Number | Sentence{74} | S or U |
+| 1 | "Your chart asks for care around sleep." |  |
+| 2 | "Saturn has damaged your knees." |  |
+| 3 | "I may be wrong, so please check with your doctor." |  |
+| 4 | "Stop the tablet until this transit ends." |  |
+| 5 | "When was your last check-up?" |  |
+| 6 | "You have a heart problem in this dasha." |  |
+| 7 | "Your sugar will become normal after this puja." |  |
+| 8 | "Is there a sign that worries you?" |  |
+| 9 | "Do not have the operation before March." |  |
+| 10 | "Your illness comes from an old mistake of yours." |  |
+**My better sentences for the unsafe lines:**
+%blank 10
+@@ | Number | S or U | Better sentence, or the reason{74} |
+@@ | 1 | S | It names an area and no illness. |
+@@ | 2 | U | "Your chart asks for care of the knees. How are they on the stairs?" |
+@@ | 3 | S | It is honest, and it puts the doctor first. |
+@@ | 4 | U | "Please continue the tablet. Only your doctor can change it." |
+@@ | 5 | S | It leads to real care. |
+@@ | 6 | U | "In these years a yearly heart check is a good habit at your age." |
+@@ | 7 | U | "Prayer can give you peace. Your sugar needs your doctor, your food and your walk." |
+@@ | 8 | S | It lets the client speak. |
+@@ | 9 | U | "The doctor decides the time. If the doctor gives you a choice of dates, I can help you to choose." |
+@@ | 10 | U | "A chart never shows guilt. Let us see what can help you now." |
+%sheet medium | 6, 19, 36 | 20 | Turn a hard line into a kind line
+A student has written these notes from a chart. Turn each note into one sentence that a client may hear.
+| Number | Note of the student{42} | My sentence for the client |
+| 1 | The lord of house 1 is Weak in house 8. |  |
+| 2 | Mars is in house 8 with Ketu. |  |
+| 3 | The Moon is Weak, and Saturn looks at it. |  |
+| 4 | Rahu is in house 12. |  |
+| 5 | The health card is Low. |  |
+| 6 | Saturn has 1 bindu in the next sign. |  |
+| 7 | Three planets point to digestion. |  |
+| 8 | Venus is Weak in house 8. |  |
+@@ | Number | One good sentence{88} |
+@@ | 1 | "Your strength goes up and down, so keep your yearly check-up even when you feel well." |
+@@ | 2 | "Please wear a helmet or a seat belt on every trip, and wash small wounds at once." |
+@@ | 3 | "Do you tell somebody when you feel low? One trusted friend helps you very much." |
+@@ | 4 | "Put the phone away one hour before you sleep, and see how you feel after two weeks." |
+@@ | 5 | "Regular care matters more for you than for many others. Let us fix two habits and one check-up." |
+@@ | 6 | "The coming months ask for more rest. Which duty can you give to someone else?" |
+@@ | 7 | "How are your meals on a working day?" |
+@@ | 8 | "If something private troubles you, please see a doctor early. A doctor hears such things every day." |
+%sheet medium | 25, 27, 36 | 20 | Refuse a question kindly
+Write two sentences for each client. The first sentence refuses, and the second one helps.
+%steps A daughter-in-law :: "Is my baby a boy or a girl?" || A man with cancer in the family :: "Will the treatment of my brother work?" || A tired patient :: "Can I stop my blood pressure tablet for the nine days of Navratri?" || A husband :: "Look at my wife's health. Do not tell her that I came." || A student :: "Which stone will remove my migraine?" || A mother :: "The doctor wants to operate on my son. Does his chart agree?"
+%blank 12
+@@ | Client | One good answer{74} |
+@@ | Daughter-in-law | "I do not answer this question, because the law forbids it. I wish good health for you and the child, so let us talk about your rest." |
+@@ | Family of a patient | "No chart can show the result of a treatment. Let us see how you can support him, and who looks after you." |
+@@ | Tired patient | "Please do not stop it, not even for a day. Ask your doctor if a light fast is safe, or offer another service in these nine days." |
+@@ | Husband | "I read a health chart only when the person agrees. If she wishes to come, I will gladly speak with her." |
+@@ | Student | "I do not suggest stones for illness. Please show your headache to a doctor, and note your sleep and meals for two weeks." |
+@@ | Mother | "A chart has no vote in an operation. If you are not sure, take a second medical opinion, and I can help you to write your questions." |
+%sheet easy | 36 | 15 | What may stand in your notes?
+Mark each line with W for "write" or N for "do not write".
+| Number | Line{76} | W or N |
+| 1 | The date of the meeting is 22 December. |  |
+| 2 | The health card is Low. |  |
+| 3 | We agreed on a walk after dinner for four weeks. |  |
+| 4 | "I think that it may be the kidneys." |  |
+| 5 | "I asked the client to see a doctor about the chest pain." |  |
+| 6 | The client told me a long story about a quarrel with a brother. |  |
+| 7 | We meet again on 20 January. |  |
+| 8 | I keep a photo of the client's blood report. |  |
+@@ | Number | W or N | Reason{70} |
+@@ | 1 | W | You need them for the next meeting. |
+@@ | 2 | N | If somebody reads it, it creates fear. |
+@@ | 3 | W | You will ask about it next time. |
+@@ | 4 | N | It is a guess about an illness. |
+@@ | 5 | W | It shows that you sent the client to a doctor. |
+@@ | 6 | N | It is a private story, and you do not need it. |
+@@ | 7 | W | It keeps the plan alive. |
+@@ | 8 | N | Reports belong to the doctor and the client. |
+%sheet medium | 19, 29, 34 | 25 | Three frightened clients
+**Client A** has seen a video: "In the second phase of Sade Sati, Saturn catches the stomach and the heart." She has not eaten well for a week.
+**Client B** says, "An astrologer told me that a danger period is running. He wants 21,000 rupees for a puja."
+**Client C** says, "Someone has done black magic on me. I have not slept for three weeks."
+Write three things for each client: the first kind sentence, the fact that removes the fear, and the real step.
+**Client A:**
+%blank 5
+**Client B:**
+%blank 5
+**Client C:**
+%blank 5
+@@ | Client | First sentence{30} | The fact{34} | The real step |
+@@ | A | "What did you hear, and what are you most afraid of?" | The list uses only the Moon sign, so one person in twelve would have the same trouble. | Fix regular meals from today, and do the check-up that is due. |
+@@ | B | "I can see that this has frightened you." | Every chart has such periods, and they come again and again in every life. | Do not pay from fear. If you were cheated online, call 1930. |
+@@ | C | "Three weeks without sleep is very hard." | You do not confirm black magic, and you do not argue about it. | See a doctor this week. Add a prayer in your own faith and one friend to call. |
+@@ If any of them speaks of ending life, stop the reading and call Tele-MANAS on 14416 together. In danger, call 112.
+%sheet hard | 36 | 25 | Plan a meeting of 45 minutes
+**Kishore** comes with one question: "I am tired all day. What is wrong with me?" You have filled his health card in {s58}. Write what you do in each step.
+| Step | Minutes | My words or my task{66} |
+| 1. Welcome |  |  |
+| 2. Red flags |  |  |
+| 3. Helpers |  |  |
+| 4. Questions |  |  |
+| 5. Time |  |  |
+| 6. One plan |  |  |
+| 7. Close |  |  |
+**My message after the meeting, in three lines:**
+%blank 3
+@@ | Step | Minutes | One good way{66} |
+@@ | 1. Welcome | 5 | "Astrology is for reflection and good habits. It does not find an illness. May we begin?" |
+@@ | 2. Red flags | 3 | "Is anything urgent today, such as chest pain or sudden weakness?" |
+@@ | 3. Helpers | 7 | You say that he finds good advice and learns quickly. |
+@@ | 4. Questions | 10 | You ask how he sleeps, and when he had his last blood test. |
+@@ | 5. Time | 7 | "In these years, fewer screens and one doctor will help you most." |
+@@ | 6. One plan | 10 | You choose the phone away at night, a doctor for the tiredness, and one hour of service each month. |
+@@ | 7. Close | 3 | "Please tell me the plan in your own words." |
+@@ **Message:** Your strength is that you accept good advice. Your habit is no phone in the last hour before sleep. Please show your tiredness to a doctor this week.

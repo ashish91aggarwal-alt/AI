@@ -10,7 +10,7 @@ Period ka vote **haan** hai jab planet Weak na ho aur house 6, 8 ya 12 ka lord n
 Rahu aur Ketu kisi house ke lord nahi hain. Isliye woh jis sign mein hain, uske lord ko padhiye. Rahu Aquarius mein ho to Shani ko check kijiye.
 !rule Uttara Kalamrita 2.21 se 2.22 :: Achhi strength wale planet ka period achha jata hai, aur kam strength wale ka mushkil. ~! Health ke liye "mushkil" ko aise padhiye: "energy kam bachti hai, isliye rest bachaiye".
 ## Harish ke saal
-%dasha Jupiter:16;Saturn:19;Mercury:17
+%dasha Guru:16;Shani:19;Budh:17
 %data periods_harish
 Unka Guru main period 6 July 2012 se 6 July 2028 tak hai. Phir Shani shuru hoga, jo 19 saal chalega.
 %steps Guru ka main period :: Guru Middle hai, isliye pehla check pass. Woh houses 3 aur 12 ka lord hai, isliye doosra fail. Vote nahi hai. || Rahu ka sub-period :: Rahu Aquarius mein hai, isliye Shani ko padhte hain. Shani Middle hai aur house 1 ka lord hai. Vote haan hai. || Aane wala Shani ka main period :: Shani house 1 ka lord hai, isliye unki body ka friend hai. Uski bhasha hai fixed time, patience aur joints.
@@ -29,9 +29,102 @@ Guru house 12 ka lord hai, jo rest aur kharche ka house hai. Isliye July 2028 ta
 | Ketu | Chhote zakhm ka dhyan rakhiye, aur zyada akele mat rahiye. |
 ^ Planets ka nature Chapter 6 se. Habits practical salah hain.
 !caution Kabhi mat boliye, "Is period mein aap bimaar padenge." Yeh koi nahi jaan sakta. Boliye, "In saalon mein yeh habit sabse zyada help karegi."
+====
+## Yeh period chale to body ka yeh part care maangta hai
+Har planet ki do lines hain. Pehli line Strong ya Middle planet ke liye hai, aur doosri Weak planet ke liye.
+
+%list period-planet
+!if {dasha=Sun & !Sun=weak} :: Energy aur confidence badhte hain. ~~ Yeh planet house 6, 8 ya 12 ka lord hai ^ Brihat Jataka 8.12 se 8.18 =+2
+!if {dasha=Sun & Sun=weak} :: Aankhon, daanton, pet, chest aur garmi ko care chahiye. ~~ {Jupiter>Sun} ^ Brihat Jataka 8.12 se 8.18 =-2
+!if {dasha=Moon & !Moon=weak} :: Khana, neend aur mood behtar hote hain. ~~ Yeh planet house 6, 8 ya 12 ka lord hai ^ Brihat Jataka 8.12 se 8.18 =+2
+!if {dasha=Moon & Moon=weak} :: Zyada neend, phlegm, anxiety aur digestion ko care chahiye. ~~ {Jupiter>Moon} ^ Brihat Jataka 8.12 se 8.18 =-2
+!if {dasha=Mars & !Mars=weak} :: Strength aur himmat badhti hai. ~~ Yeh planet house 6, 8 ya 12 ka lord hai ^ Brihat Jataka 8.12 se 8.18 =+2
+!if {dasha=Mars & Mars=weak} :: Garmi, khoon, bukhaar, cuts aur pyaas ko care chahiye. ~~ {Jupiter>Mars} ^ Brihat Jataka 8.12 se 8.18 =-2
+!if {dasha=Mercury & !Mercury=weak} :: Mann tez hai, aur skin clear hai. ~~ Yeh planet house 6, 8 ya 12 ka lord hai ^ Brihat Jataka 8.12 se 8.18 =+2
+!if {dasha=Mercury & Mercury=weak} :: Wind, bile aur phlegm mix hote hain, aur nerves thakte hain. ~~ {Jupiter>Mercury} ^ Brihat Jataka 8.12 se 8.18 =-2
+!if {dasha=Jupiter & !Jupiter=weak} :: Achhi advice aur weight, dono badhte hain. ~~ Yeh planet house 6, 8 ya 12 ka lord hai ^ Brihat Jataka 8.12 se 8.18 =+2
+!if {dasha=Jupiter & Jupiter=weak} :: Kaanon, phlegm, weight aur digestion ko care chahiye. ^ Brihat Jataka 8.12 se 8.18 =-2
+!if {dasha=Venus & !Venus=weak} :: Comfort, glow aur rest badhte hain. ~~ Yeh planet house 6, 8 ya 12 ka lord hai ^ Brihat Jataka 8.12 se 8.18 =+2
+!if {dasha=Venus & Venus=weak} :: Aankhon, urine, sugar aur private health ko care chahiye. ~~ {Jupiter>Venus} ^ Brihat Jataka 8.12 se 8.18 =-2
+!if {dasha=Saturn & !Saturn=weak} :: Order aur tikne ki strength badhti hai. ~~ Yeh planet house 6, 8 ya 12 ka lord hai ^ Brihat Jataka 8.12 se 8.18 =+2
+!if {dasha=Saturn & Saturn=weak} :: Wind, joints, legs aur thakan ko care chahiye. ~~ {Jupiter>Saturn} ^ Brihat Jataka 8.12 se 8.18 =-2
+!if {dasha=Rahu & !Rahu=weak} :: Naye tarike aur help aate hain. ~~ Yeh planet house 6, 8 ya 12 ka lord hai ^ Uttara Kalamrita 6.37 se 6.41 =+2
+!if {dasha=Rahu & Rahu=weak} :: Sir, aankhon, legs aur unclear takleef ko care chahiye. ~~ {Jupiter>Rahu} ^ Phaladeepika 19.9 se 19.25 =-2
+!if {dasha=Ketu & !Ketu=weak} :: Insaan ko kam cheezein chahiye, aur woh shaanti mein theek hota hai. ~~ Yeh planet house 6, 8 ya 12 ka lord hai ^ Uttara Kalamrita 6.37 se 6.41 =+2
+!if {dasha=Ketu & Ketu=weak} :: Daanton, legs, phlegm, garmi aur chhote ghaav ko care chahiye. ~~ {Jupiter>Ketu} ^ Phaladeepika 19.9 se 19.25 =-2
+## Period is house ke lord ka ho to
+
+%list period-lord
+!if {dasha=L1} :: Body ko achha lagta hai, bas planet Weak na ho. ^ Brihat Parashara Hora Shastra 48.2 se 48.8 =+3
+!if {dasha=L2} :: Khane, munh aur aankhon mein order chahiye. ^ Brihat Parashara Hora Shastra 48.2 se 48.8 =~3
+!if {dasha=L3} :: Mehnat zyada hai, isliye shoulders aur kaanon ko rest chahiye. ^ Brihat Parashara Hora Shastra 48.2 se 48.8 =~3
+!if {dasha=L4} :: Health ghar ki shaanti par tiki hai. ^ Brihat Parashara Hora Shastra 48.2 se 48.8 =~3
+!if {dasha=L5} :: Achhi khabar aur chinta, dono mann aur pet mein mehsoos hote hain. ^ Brihat Parashara Hora Shastra 48.2 se 48.8 =~3
+!if {dasha=L6} :: Takleef dikh sakti hai, aur solve bhi ho sakti hai. ^ Brihat Parashara Hora Shastra 48.2 se 48.8 =-3
+!if {dasha=L7} :: Partner ki health aur lower back par dhyan dena hoga. ^ Brihat Parashara Hora Shastra 48.2 se 48.8 =-3
+!if {dasha=L8} :: Purani baatein theek se check hone ke liye saamne aati hain. ^ Brihat Parashara Hora Shastra 48.2 se 48.8 =-3
+!if {dasha=L9} :: Protection aur achhi guidance badhti hai. ^ Brihat Parashara Hora Shastra 48.2 se 48.8 =+3
+!if {dasha=L10} :: Kaam energy leta hai. ^ Brihat Parashara Hora Shastra 48.2 se 48.8 =~3
+!if {dasha=L11} :: Gains aate hain, par late shaamein aur heavy khana health disturb karte hain. ^ Brihat Parashara Hora Shastra 48.2 se 48.8 =~3
+!if {dasha=L12} :: Rest, neend aur feet ko care chahiye. ^ Brihat Parashara Hora Shastra 48.2 se 48.8 =-3
+## Period ka planet yahan ho to
+
+%list period-place
+!if Period ka planet house 1 mein hai :: Planet ka nature seedha body mein mehsoos hota hai. ^ Sarvartha Chintamani 13.42 se 13.48 =~2
+!if Period ka planet house 2 mein hai :: Munh, aankhon aur khane par asar aata hai. ^ Sarvartha Chintamani 13.42 se 13.48 =~2
+!if Period ka planet house 3 mein hai :: Himmat help karti hai, aur arms zyada kaam karte hain. ^ Sarvartha Chintamani 13.42 se 13.48 =+2
+!if Period ka planet house 4 mein hai :: Chest aur ghar par asar aata hai. ^ Sarvartha Chintamani 13.42 se 13.48 =~2
+!if Period ka planet house 5 mein hai :: Pet aur mann par asar aata hai. ^ Sarvartha Chintamani 13.42 se 13.48 =~2
+!if Period ka planet house 6 mein hai :: Takleef saamne aati hai, aur insaan us se ladta hai. ^ Sarvartha Chintamani 13.42 se 13.48 =~2
+!if Period ka planet house 7 mein hai :: Urine, lower back aur partner par asar aata hai. ^ Sarvartha Chintamani 13.42 se 13.48 =-2
+!if Period ka planet house 8 mein hai :: Slow takleef saamne aati hai. ^ Sarvartha Chintamani 13.42 se 13.48 =-2
+!if Period ka planet house 9 mein hai :: Prayer aur travel help karte hain. ^ Sarvartha Chintamani 13.42 se 13.48 =+2
+!if Period ka planet house 10 mein hai :: Kaam aur knees par asar aata hai. ^ Sarvartha Chintamani 13.42 se 13.48 =~2
+!if Period ka planet house 11 mein hai :: Health zyada tar achhi rehti hai. ^ Sarvartha Chintamani 13.42 se 13.48 =+2
+!if Period ka planet house 12 mein hai :: Feet, aankhon aur neend par asar aata hai. ^ Sarvartha Chintamani 13.42 se 13.48 =-2
+### Sub-period ka planet main period ke planet se yahan ho to
+
+%list subperiod-place
+!if Sub-period ka planet main period ke planet se ginne par number 1, 4, 7 ya 10 par hai :: Dono planets saath mein kaam karte hain. ^ Brihat Parashara Hora Shastra, chapters 52 to 60 =+1
+!if Sub-period ka planet main period ke planet se ginne par number 5 ya 9 par hai :: Sub-period aasan hai. ^ Brihat Parashara Hora Shastra, chapters 52 to 60 =+1
+!if Sub-period ka planet main period ke planet se ginne par number 3 ya 11 par hai :: Mehnat se behtar hota hai. ^ Brihat Parashara Hora Shastra, chapters 52 to 60 =+1
+!if Sub-period ka planet main period ke planet se ginne par number 2 par hai :: Khana aur bolna zaroori hain. ^ Brihat Parashara Hora Shastra, chapters 52 to 60 =~1
+!if Sub-period ka planet main period ke planet se ginne par number 6 ya 8 par hai :: Body do demands ke beech strain mehsoos karti hai. Zyada rest kijiye. ^ Brihat Parashara Hora Shastra, chapters 52 to 60 =-1
+!if Sub-period ka planet main period ke planet se ginne par number 12 par hai :: Energy nikal jati hai. Zyada neend lijiye. ^ Brihat Parashara Hora Shastra, chapters 52 to 60 =-1
+### Periods ke special combinations
+
+%list period-combinations
+!combo Main period aur sub-period ke lords, dono house 1 ke lord ke friends hain :: Body ko support milta hai. ^ Commentary on Sapta Rishi Nadi =+3
+!combo Dono house 1 ke lord ke enemies hain, aur kharab jagah baithe hain :: Yeh achhi care ka serious time hai. Jo bhi check-up baaki hai, use kijiye. ~~ Guru house 1 ke lord ko dekhta hai ^ Commentary on Sapta Rishi Nadi =-5
+!combo House 8 ke lord ke period mein house 6 ke lord ka sub-period hai, ya iska ulta hai :: Chhote sign ko ignore mat kijiye. ^ Brihat Parashara Hora Shastra 50.90 se 50.96 =-3
+!combo Mushkil period ke andar house 1 ke lord ka sub-period hai :: In mahinon mein aaraam milta hai. ^ Modern practice =+3
+!combo Mushkil period ke andar Strong Guru ya Shukra ka sub-period hai :: In mahinon mein help aur comfort milta hai. ^ Modern practice =+3
+!combo Weak planet ke period ke andar strong planet ka sub-period hai :: Aaraam thoda hi milta hai, kyunki main period zyada bhaari hai. ^ Modern practice =~3
+!combo Period ke planet ke paas 5 ya zyada bindu hain :: Mushkil side soft ho jati hai. ^ Jataka Parijata 10.11 =+3
+!combo Period chhe mahine ke andar badalne wala hai :: Agle planet ki habit abhi shuru kijiye. ^ Modern practice =~1
+**Periods ko weigh kaise karein.** Main period sabse bhaari hai, sub-period doosre number par hai, aur teesra level chhota hint hai. Period sirf us line ko jaga sakta hai jo birth chart mein pehle se hai. Birth chart mein kisi area ki line na ho to period use bana nahi sakta.
+### Geeta ke current periods, points ke saath
+%reading chart=geeta list=period-planet,period-lord
+Aap pehle support bolte hain. Phir aap house 8 ke lord ke liye ek habit dete hain, yaani yearly check-up.
+## Is topic ki remedies
+Jo line client ke liye fit ho, woh ek line lijiye. Agar finding ke peeche ek weak planet hai, to uski jagah Chapter 34 se us planet ki remedy bhi le sakte hain.
+!rem new-period | Naya main period ya sub-period shuru ho raha hai :: Medicine ki shelf saaf kijiye, aur jinki date nikal gayi hai unhe hata dijiye. ~w Naya period order ke ek chhote kaam se achha shuru hota hai. ~d Yeh pehle Sunday ko ek baar kijiye. ~! Doctor ki di hui medicine kabhi band mat kijiye. Uski jagah naya pack lijiye. ^ Modern practice
 ## Practice
 %kundli s=280 chart=kavita hl=5g,8r,1g || **Kavita** ka Shukra main period aur Rahu sub-period chal raha hai. // Shukra house 8 mein hai. Rahu house 5 mein Aries mein hai. // Dono ke checks kijiye.
 ?? Shukra ke main period ka vote kya hai? :: Nahi. Shukra Weak hai, aur house 6 ka lord bhi hai.
 ?? Rahu ke liye kaun sa planet padhenge, aur vote kya hai? :: Rahu Aries mein hai, isliye Mangal. Mangal Strong hai, par house 12 ka lord hai, isliye vote nahi hai.
 ?? In saalon ke liye kaun si habits batayenge? :: Shukra ke liye meetha kam, aur private takleef ho to jaldi doctor. Rahu ke liye screen kam aur ek hi doctor.
-?? Client poochhta hai, "Kya Shani ke period mein main bimaar padunga?" Kya kahenge? :: "Yeh chart se koi nahi jaan sakta. Shani ke saalon mein fixed time, stretching aur regular check-up sabse zyada help karte hain."
+?? Client poochta hai, "Kya Shani ke period mein main bimaar padunga?" Kya kahenge? :: "Yeh chart se koi nahi jaan sakta. Shani ke saalon mein fixed time, stretching aur regular check-up sabse zyada help karte hain."
+!together Chal rahe periods ka support kaafi bada hai :: In saalon mein aisi habit banaiye jo tike. ^ Modern practice
+!together Chal rahe periods ka pressure kaafi bada hai :: Main period ki ek habit dijiye, aur jo check-up due hai woh karwaiye. ^ Modern practice
+!together Periods ka support aur pressure paas paas hain :: Pehle support boliye, phir mushkil planet ki ek habit dijiye. ^ Modern practice
+!together Main period mushkil hai, par sub-period achha hai :: In mahinon mein aaram aata hai, aur main period ki habit chalti rehti hai. ^ Modern practice
+!together Main period achha hai, par sub-period mushkil hai :: Thode time ke liye zyada rest chahiye. ^ Modern practice
+!together Period ka planet ek area dikhata hai, aur birth chart bhi :: Is area ka question abhi poochiye. ^ Modern practice
+!together Period ka planet aisa area dikhata hai jo birth chart mein shaant hai :: Sirf planet ki general habit dijiye. ^ Modern practice
+!mistake "Is period mein aap beemar padenge" bolna. :: Bataiye ki in saalon mein kaun si habit sabse zyada help karegi.
+!mistake Rahu ya Ketu ko akela padhna. :: Woh jis sign mein hai, uske lord ko padhiye.
+!mistake House 1 ke lord ko isliye nahi dena ki woh house 6 ya 8 ka bhi lord hai. :: Uske liye sirf weak na hona kaafi hai.
+!point Main period sabse bhaari hai, aur sub-period doosre number par hai.
+!point Period sirf wahi jagata hai jo birth chart mein pehle se hai.
+!point Har period ko ek habit bana dijiye.

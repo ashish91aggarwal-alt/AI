@@ -29,11 +29,65 @@ Surgery se pehle yeh list client ko dijiye. Yeh kisi bhi prediction se zyada kaa
 Diabetes, arthritis, asthma ya cancer wala insaan roz illness ke saath jeeta hai. Woh pehle hi bahut logon ki salah sun chuka hai. House 8 mein lambi baatein hain aur Shani mein patience. Lekin yahan kaam ke houses 3, 5, 9 aur 11 hain: himmat, khushi, faith aur friends.
 %steps House 3 padhiye :: Is insaan ko himmat kisse milti hai? || House 5 padhiye :: Khushi kisse milti hai, chahe din mein das minute hi? || House 9 padhiye :: Faith ya jeene ka matlab kisse milta hai? || House 11 padhiye :: Hospital saath kaun sa friend ja sakta hai?
 ## Solved example: Geeta apni behen ka saath deti hain
-Geeta ki behen ka lambi illness ka treatment chal raha hai. Geeta thaki hui hain aur poochhti hain, "Yeh kab khatam hoga?" Iska answer aapke paas nahi hai. Aap Geeta ke apne chart mein care dene wale insaan ki strength padh sakte hain.
+Geeta ki behen ka lambi illness ka treatment chal raha hai. Geeta thaki hui hain aur poochti hain, "Yeh kab khatam hoga?" Iska answer aapke paas nahi hai. Aap Geeta ke apne chart mein care dene wale insaan ki strength padh sakte hain.
 %kundli s=280 chart=geeta hl=3y,5g,9g,11y || **House 3:** khaali hai, aur uska apna lord Guru house 11 se use dekh raha hai. Himmat hai. // **House 5:** Shukra aur Budh hain. Music, likhna aur bachche unhe khushi dete hain. // **House 9:** khaali hai, aur uska lord Budh Strong hai. // **House 11:** Guru hai. Achhe friends paas hain.
 !example "Yeh kab khatam hoga, main nahi bata sakti. Par mujhe dikh raha hai ki aapke friends maangne par zaroor help karenge. Unme se kaun Sunday ko do ghante behen ke saath baith sakta hai, taaki aap rest kar sakein?"
-!remember Care dene wale ko bhi care chahiye. Aise har client se poochhiye, "Aapka khayal kaun rakhta hai?"
-?? Client poochhta hai, "Doctor ne surgery boli hai. Mere chart mein kya hai?" Aapka answer? :: "Yeh chart tay nahi kar sakta. Doubt ho to doosre doctor se bhi salah lijiye. Main shaanti se taiyaari karne mein help kar sakti hoon."
+!remember Care dene wale ko bhi care chahiye. Aise har client se poochiye, "Aapka khayal kaun rakhta hai?"
+## Yeh dikhe to safety ke baare mein sochiye
+
+%list safety
+!if {Mars@1} :: Jaldbaazi mein cuts lagte hain, insaan girta hai ya jalta hai. ~~ {Jupiter>1} ~x {Mars=own or Mars=exalted} ^ Brihat Jataka 20.6 =-2
+!if {Mars@8 & Mars=weak} :: Vehicles, weapons aur tools ko care chahiye. ~~ {benefic>8} ^ Hora Ratnam 3.44 =-3
+!if {Mars@9} :: Travel mein fire aur kisi ke kaatne se bachna hai. ~~ {benefic>9} ^ Jataka Tattva, section H, verse 104 =-2
+!if {L1+Mars & L1@6,8,12} :: Soojan aur ghaav ko jaldi care chahiye. ~~ {Jupiter>L1} ^ Jataka Tattva, section H, verse 17 =-4
+!if {Mars+L1+L6} :: Ghaav aur behas saath saath aate hain. ^ Bhavartha Ratnakara 5.3 =-4
+!if {L8@1} :: Chhote ghaav baar baar hote hain. ~~ {Jupiter>1} ^ Brihat Parashara Hora Shastra 24.85 =-3
+!if {Saturn+Mars} :: Bhaari cheezein uthane mein, tools mein aur purani chot mein care chahiye. ~~ {Jupiter>Mars} ^ Saravali 15.16 =-2
+!if {Mars+Saturn & Mars@6,12} :: Ghaav dheere bharte hain. ~~ {Jupiter>Mars} ^ Jataka Tattva, section H, verse 29 =-4
+!if {Rahu+Mars & Mars@1,8} :: Speed aur phone sabse bada danger hain. ~~ {Jupiter>Mars} ^ Modern practice =-4
+!if {Ketu@3} :: Arms ko care chahiye. ~~ {benefic>3} ^ Jyotish mein Rog Nidan, page 69 =-2
+!if {Ketu@6,8} :: Fire, animals aur girne se bachna hai. ~~ {Jupiter>Ketu} ^ Chamatkar Chintamani 9.8 =-2
+!if {Sun@6 & Mars@6} :: Fire aur garmi se bachna hai. ^ Hora Ratnam 7v.2 =-4
+!if {Jupiter>Mars or Jupiter>8} Guru Mangal ya house 8 ko dekhta hai :: Help time par pahunchti hai. ^ Brihat Parashara Hora Shastra 10.2 =+1
+## Yeh dikhe to recovery jaldi ya slow hai
+
+%list recovery
+!if {L1=strong} :: Recovery jaldi hoti hai. Doctor ka plan poora follow kijiye. ^ Brihat Parashara Hora Shastra 12.1 se 12.4 =+3
+!if {Mars=strong} :: Ghaav achhe se bharte hain, par insaan bahut jaldi chalne lagta hai. Jab tak doctor kaam ki permission na de, rest kijiye. ^ Phaladeepika 14.4 =+1
+!if {Saturn@1,8 or Saturn>1 or Saturn>8} Shani house 1 ya 8 se juda hai :: Recovery slow aur steady hai. Din nahi, hafte giniye. ^ Modern practice =-2
+!if {Rahu@1,8} Rahu house 1 ya 8 mein hai :: Recovery upar neeche hoti hai. Phone par mili advice se treatment mat badaliye. ~~ {Jupiter>Rahu} ^ Modern practice =-2
+!if {Ketu@1,8} Ketu house 1 ya 8 mein hai :: Recovery shaant hai, aur chhote signs chhoot jaate hain. Har sign diary mein likhiye. ~~ {Jupiter>Ketu} ^ Modern practice =-2
+!if {Moon=strong} :: Neend aur khana insaan ko theek karte hain. Neend ko bacha kar rakhiye. ^ Phaladeepika 14.3 =+1
+!if {Jupiter@1,5,8 or Jupiter>1 or Jupiter>5 or Jupiter>8} Guru house 1, 5 ya 8 se juda hai :: Achhe doctors aur achhi advice milti hai. Questions khul kar poochiye. ^ Brihat Parashara Hora Shastra 10.2 =+2
+!if {malefic@12 & !benefic@12 & !benefic>12} House 12 mein harsh planet hai, aur koi gentle planet help nahi karta :: Bed mein rest karna mushkil hai. Kisi ka saath aur shaant time, dono plan kijiye. ^ Saravali 30.37 =-2
+### Chot aur lambi illness ke special combinations
+
+%list safety-combinations
+!combo Mangal, Shani aur house 8 ka lord jude hue hain :: Teen safety habits dijiye: helmet, seat belt aur drive se pehle rest. ~~ Guru house 8 ko dekhta hai ^ Modern practice =-5
+!combo {Mars@6 & Saturn@6 & Rahu>6 & L1=weak} Shani aur Mangal house 6 mein hain, Rahu dekhta hai, aur house 1 ka lord Weak hai :: Lambi illness ka support poori family ke saath plan karna hoga. ~~ {Jupiter>6} ^ Jataka Tattva, section H, verse 55 =-5
+!combo Houses 6, 8 aur 12 ke lords aapas mein ek doosre ke houses mein hain :: Insaan aksar pehle se strong hokar nikalta hai. Yeh Viparita yoga hai. ^ Phaladeepika 6.57 se 6.69 =+4
+!combo {L1>Jupiter & Jupiter>L1} House 1 ka lord aur Guru ek doosre ko dekhte hain :: Ummeed sahi hai, aur patience ka result milta hai. ^ Brihat Parashara Hora Shastra 12.1 se 12.4 =+4
+**Ise weigh kaise karein.** Safety habits mein koi kharch nahi hai, isliye result chhota ho tab bhi dijiye. In lines se kabhi operation ko haan mat boliye, aur na hi use taaliye. Surgeon ki wajah kitne bhi points se bhaari hai.
+### Harish ki safety aur recovery, points ke saath
+%reading chart=harish list=safety,recovery,safety-combinations
+Aap teen safety habits dete hain. Aap yeh bhi bolte hain ki achhi advice un tak pahunchti hai, kyunki Guru aur house 1 ka lord ek doosre ko dekhte hain.
+## Is topic ki remedies
+Jo line client ke liye fit ho, woh ek line lijiye. Agar finding ke peeche ek weak planet hai, to uski jagah Chapter 34 se us planet ki remedy bhi le sakte hain.
+!rem first-aid | Safety list mein support se zyada pressure hai :: Mahine ke pehle Sunday ko first aid box aur helmet check kijiye. ~w Mangal injury ka ruler hai, aur use achhe tools pasand hain. ~d Yeh chhah mahine kijiye. ^ Modern practice
+!rem care-turns | Lambi illness se poori family thak rahi hai :: Ek page par likhiye ki kaun kis din help karega, taaki har helper ko rest mile. ~w House 12 hospital ka house hai, aur helpers ki neend ka bhi. ~d Treatment khatam hone tak yeh har Sunday kijiye. ^ Modern practice
+?? Client poochta hai, "Doctor ne surgery boli hai. Mere chart mein kya hai?" Aapka answer? :: "Yeh chart tay nahi kar sakta. Doubt ho to doosre doctor se bhi salah lijiye. Main shaanti se taiyaari karne mein help kar sakti hoon."
 ?? Mangal house 8 mein Weak hai. Kaun si habit batayenge? :: Har trip par helmet ya seat belt, bina exception ke.
 ?? Lambi illness wala client medicine band karna chahta hai kyunki "mera achha period shuru ho gaya hai". Kya kahenge? :: "Band mat kijiye. Achha period regular treatment lene ka achha time hai. Medicine sirf aapke doctor badal sakte hain."
 ?? Care dene wale ko strength kin houses se milti hai? :: Houses 3, 5, 9 aur 11 se: himmat, khushi, faith aur friends.
+!together Recovery ka support kaafi bada hai :: Boliye ki achhi care is insaan tak pahunchti hai, aur body achha answer deti hai. ^ Modern practice
+!together Safety par pressure kaafi bada hai :: Teen habits dijiye: helmet, seat belt aur driving se pehle rest. ^ Modern practice
+!together Support aur pressure paas paas hain :: Recovery steady hai, aur patience treatment ka hissa hai. ^ Modern practice
+!together Mangal aur Shani linked hain, aur Guru unhe dekhta hai :: Safety habits dijiye, aur points halke ho jaate hain. ^ Modern practice
+!together Safety par pressure hai, par recovery ko support hai :: Pehle safety habits dijiye, phir ummeed. ^ Modern practice
+!together Chart mushkil hai, aur surgeon operation bolte hain :: Surgeon ki wajah kitne bhi points se bhaari hai. ^ Modern practice
+!mistake Achhe period ke liye operation rukwana. :: Yeh kabhi mat kijiye. Doctor ke liye questions ka page dijiye.
+!mistake Recovery ki date promise karna. :: Sirf agle check-up ki date dijiye.
+!mistake Care karne wale insaan ko bhool jaana. :: Poochiye, "Aapka dhyan kaun rakhta hai?"
+!point Mangal cuts aur speed deta hai, aur Shani girna aur strain.
+!point Lambi illness mein strength ke liye house 3, 5, 9 aur 11 padhiye.
+!point Safety habits free hain, isliye chhote result par bhi dijiye.

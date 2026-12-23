@@ -32,9 +32,79 @@ Inhi books mein aise rules bhi hain jinme disease chali jati hai. Naye students 
 %kundli s=290 chart=kavita hl=6r,8r,1g || Kavita ka house 6 Taurus hai. Usme Surya baitha hai, aur Shani house 12 se use dekh raha hai. // Lord Shukra house 8 mein Chandra ke saath hai. Yaani pressure dheere aata hai aur ignore ho jata hai. // Taurus se face aur gala milta hai. House 8 Cancer hai, jisse chest milta hai.
 %steps Takleef wala side :: Lord house 8 mein hai aur Weak hai. House 6 ka Surya bhi Weak hai. || Strength wala side :: Shukra ke saath baitha Chandra apne sign mein Strong hai. || Dono milakar :: Baat lambe time tak nazar mein nahi aati, par care shuru hote hi body achha answer deti hai.
 !example "Kavita ji, ho sakta hai aap kaafi time tak 'kuch nahi hua' bolti rehti hon. Har saal ek date full check-up ke liye fix kijiye, aur kisi friend ko saath le jaaiye taaki cancel na ho."
+## House 6 mein yeh planet ho to
+Pehle general line padhiye. Body ka part house 6 ke sign se aata hai.
+
+%list planet-in-6
+!if {Sun@6 & !Sun=weak} :: Digestion strong hai, aur insaan illness par jeet jata hai. ^ Saravali 30.7 =+2
+!if {Sun@6 & Sun=weak} :: Pressure mein garmi aur chinta badhti hai. ~~ {Jupiter>6} ^ Saravali 30.7 =-2
+!if {Moon@6 & !Moon=weak} :: Insaan beemar logon ki achhi care karta hai. ^ Brihat Jataka 20.4 =+2
+!if {Moon@6 & Moon=weak} :: Digestion weak hai, body naazuk hai, aur thand aur paani use disturb karte hain. ~~ {Jupiter>6} ^ Brihat Jataka 20.4 =-2
+!if {Mars@6 & !Mars=weak} :: Digestion aur himmat strong hain. ^ Saravali 30.31 =+2
+!if {Mars@6 & Mars=weak} :: Cuts, phode aur garmi baar baar aate hain. ~~ {Jupiter>6} ^ Saravali 30.31 =-2
+!if {Mercury@6 & !Mercury=weak} :: Insaan problem ko samajhta hai aur solve karta hai. ^ Saravali 30.43 =+2
+!if {Mercury@6 & Mercury=weak} :: Chinta, saans aur sust din health disturb karte hain. ~~ {Jupiter>6} ^ Saravali 30.43 =-2
+!if {Jupiter@6 & !Jupiter=weak} :: Achhi advice se takleef khatam hoti hai. ^ Saravali 30.55 =+2
+!if {Jupiter@6 & Jupiter=weak} :: Digestion weak hai, aur insaan ko aksar tabiyat theek nahi lagti. ~~ {Venus>6} ^ Saravali 30.55 =-2
+!if {Venus@6 & !Venus=weak} :: Insaan ko comfort aur care milti hai. ^ Modern practice =+2
+!if {Venus@6 & Venus=weak} :: Private health aur heavy khane par dhyan dena hoga. ~~ {Jupiter>6} ^ Phaladeepika 14.11 =-2
+!if {Saturn@6 & !Saturn=weak} :: Insaan der tak tikta hai, aur hunger achhi lagti hai. ^ Modern practice =+2
+!if {Saturn@6 & Saturn=weak} :: Chalne, legs aur nerves ko care chahiye. ~~ {Jupiter>6} ^ Jataka Tattva, section H, verse 61 =-2
+!if {Rahu@6 & !Rahu=weak} :: Insaan himmat wala hai, aur takleef kam hoti jati hai. ^ Hora Ratnam 3.102 =+2
+!if {Rahu@6 & Rahu=weak} :: Kamar, daanton aur gums ko care chahiye. ~~ {Jupiter>6} ^ Hora Ratnam 3.102 =-2
+!if {Ketu@6 & !Ketu=weak} :: Body illness se free rehti hai. ^ Hora Ratnam 3.114 =+2
+!if {Ketu@6 & Ketu=weak} :: Daanton, gums aur chhote ghaav ko care chahiye. ~~ {Jupiter>6} ^ Hora Ratnam 3.114 =-2
+## House 6 ya uska lord is condition mein ho to
+
+%list house-6
+!if {L6+benefic} :: Health achhi hai, aur kai log help karte hain. ^ Bhrigu Sutras 1.59 to 1.68 =+3
+!if {L6=weak & L1=strong} :: Takleef mein zyada power nahi hai. ^ Bhrigu Sutras 1.59 to 1.68 =+4
+!if {L6@1 & L6+malefic} :: Chhote ghaav ya sores ko jaldi care chahiye. ~~ {Jupiter>1} ^ Brihat Parashara Hora Shastra 17.2 =-3
+!if {L6@1} :: Pressure body uthati hai. Kuch books mein iska matlab strength aur independence bhi hai. ~~ {Jupiter>1} ^ Brihat Parashara Hora Shastra 24.61 =~3
+!if {L6@6} :: Takleef chhoti rehti hai, ya ek hi jagah baar baar aati hai. ^ Hora Ratnam 7y.6 =~3
+!if {L6@8} :: Takleef slow hai, isliye check-up ki date chahiye. ~~ {Jupiter>L6} ^ Brihat Parashara Hora Shastra 24.68 =-3
+!if {L6@12} :: Takleef kharch ho jati hai, par uski keemat neend aur paisa dete hain. ~~ {Jupiter>L6} ^ Brihat Parashara Hora Shastra 24.72 =-3
+!if {L6@3} :: Bowels jaldbaazi par react karte hain. ~~ {Jupiter>L6} ^ Jataka Tattva, section H, verse 60 =-3
+!if {L11@6} :: Takleef ke ek se zyada reasons hain, isliye ek doctor poori picture dekhe. ~~ {Jupiter>6} ^ Brihat Parashara Hora Shastra 24.126 =-3
+!if {L6=debilitated & L6+Saturn} :: Nerves ko rest chahiye. ~~ {Jupiter>L6} ^ Jataka Tattva, section H, verse 89 =-3
+!if {L6+Rahu or L6+Ketu} House 6 ke lord ke saath Rahu ya Ketu hai :: Reason dhoondhna mushkil hai, isliye andaaze se tests behtar hain. ~~ {Jupiter>L6} ^ Jyotish mein Rog Nidan, page 72 =-3
+!if {malefic@6 & !benefic@6 & !benefic>6} House 6 mein harsh planets hain, aur koi gentle planet nahi dekhta :: Us sign ke body part ko chot se bachana hai. ~~ Woh harsh planet strong hai ^ Jataka Tattva, section H, verse 18 =-2
+## House 6 ke special combinations
+
+%list house-6-combinations
+!combo {L1<>L6 & L1<>L6} House 1 ka lord aur house 6 ka lord ek doosre ke sign mein hain :: Insaan illness se free, himmat wala aur strong hai. ^ Jataka Tattva, section R, verse 6 =+4
+!combo {L6@1 & L8@1 & Jupiter@1} :: Illness door hoti hai. ^ Brihat Parashara Hora Shastra 17.9 se 17.12 =+4
+!combo {L6@6,8,12 or L8@6,8,12 or L12@6,8,12} House 6, 8 ya 12 ka lord khud house 6, 8 ya 12 mein hai :: Takleef takleef ko cancel karti hai. Ise Viparita yoga kehte hain, aur house 6 mein yeh strong body deta hai. ~~ Woh lord house 1 ke lord ke saath hai ^ Phaladeepika 6.57 se 6.69 =+4
+!combo Shani Rahu ke saath hai, aur house 6 aur uske lord ke saath harsh planets hain :: Health ko poori life ek routine chahiye. ~~ Guru house 6 ko dekhta hai ^ Brihat Parashara Hora Shastra 17.13 se 17.19 =-4
+!combo {Saturn@6 & Mars@6 & L1=weak} :: Ignore karne par takleef lambi ho jati hai. ~~ {Jupiter>6} ^ Jataka Tattva, section H, verse 55 =-5
+!combo {Moon@6 & Saturn@6} :: Digestion aur khoon ke regular tests chahiye. ~~ {Jupiter>6} ^ Phaladeepika 14.11 =-4
+!combo {Mars+Saturn & Mars@6,12} :: Chhote ghaav dheere bharte hain, isliye unhe jaldi saaf kijiye. ~~ {Jupiter>Mars} ^ Jataka Tattva, section H, verse 29 =-4
+!combo {L6<>L12 & L6<>L12} House 6 ka lord aur house 12 ka lord ek doosre ke sign mein hain :: Kharab health habits se paisa aur neend jaate hain. ~~ {Jupiter>L12} ^ Phaladeepika 6.33 =-4
+**House 6 ko weigh kaise karein.** Yahan do sides hain, takleef aur jeet. Pressure ek taraf jodiye aur support doosri taraf. House 1 ka Strong lord jeet ki side par hai. Jeet barabar ya zyada ho to pehle strength ki baat kijiye.
+### Arjun ka house 6, points ke saath
+%reading chart=arjun list=planet-in-6,house-6,house-6-combinations
+Aap bolte hain, "Kuch galat ho to aap achhe se ladte hain. Har treatment poora kijiye."
+### Nisha ka house 6, points ke saath
+%reading chart=nisha list=planet-in-6,house-6,house-6-combinations
+Aap poochte hain, "Kya koi takleef hai jo tension mein wapas aati hai?" Aap ek habit dete hain, aur ek aisa doctor suggest karte hain jo poori picture dekhe.
+## Is topic ki remedies
+Jo line client ke liye fit ho, woh ek line lijiye. Agar finding ke peeche ek weak planet hai, to uski jagah Chapter 34 se us planet ki remedy bhi le sakte hain.
+!rem one-page | {L6=weak} :: Apni medicines, allergies, blood group aur doctor ka number ek page par likhiye, aur ek copy bag mein rakhiye. ~w House 6 illness aur order ka house hai, aur ek saaf page har doctor ki help karta hai. ~d Yeh ek baar kijiye, aur har teen mahine mein check kijiye. ~! Naam prescription se dekh kar likhiye, yaad se nahi. ^ Modern practice
 ## Practice
 %kundli s=280 chart=geeta hl=6r,5g || **Geeta** ke house 6 mein Gemini hai. Wahan Rahu baitha hai. // House 6 ka lord Budh, house 5 mein Shukra ke saath hai. Guru unhe dekh raha hai.
 ?? Kya house 6 ka lord un teen jagahon mein hai jo seedha body se judi hain? :: Nahi. Woh house 5 mein hai. Pressure bachchon ya result ki chinta se aata hai.
 ?? Rahu house 6 mein hai. Isse kaun si do baatein milti hain? :: Ladne ki achhi himmat milti hai. Yeh bhi pata chalta hai ki body ko zyada push nahi karna chahiye, kyunki house khud disturb hai.
 ?? House 6 ke lord ki help kaun sa gentle planet kar raha hai? :: Shukra Budh ke saath baitha hai aur Guru use dekh raha hai. Dono help karte hain.
-?? Client poochhta hai, "Mere house 6 ka lord house 1 mein hai. Kya main bimaar ho jaunga?" Aap kya kahenge? :: "Yeh koi chart nahi bata sakta. Is position ke liye ek regular doctor aur reports ki ek file rakhna achha hai, aur yeh habit sab ke liye achhi hai."
+?? Client poochta hai, "Mere house 6 ka lord house 1 mein hai. Kya main bimaar ho jaunga?" Aap kya kahenge? :: "Yeh koi chart nahi bata sakta. Is position ke liye ek regular doctor aur reports ki ek file rakhna achha hai, aur yeh habit sab ke liye achhi hai."
+!together Victory trouble se kaafi badi hai :: Boliye, "Kuch galat ho to aap achhe se ladte hain." ^ Modern practice
+!together Trouble victory se kaafi bada hai :: Poochiye ki kya koi takleef baar baar aati hai, aur ek regular doctor suggest kijiye. ^ Modern practice
+!together Trouble aur victory ke points barabar hain :: Pehle strength boliye, phir ek habit dijiye. ^ Modern practice
+!together House 6 mein harsh planet hai, aur woh strong hai :: Insaan achha fight karta hai, par body ko zyada push nahi karna chahiye. ^ Modern practice
+!together House 6 ka lord house 1 mein hai, aur Guru use dekhta hai :: Pressure body par hai, par achhi advice use halka karti hai. ^ Modern practice
+!together House 6 ka lord weak hai, aur house 1 ka lord strong hai :: Victory insaan ki taraf hai. ^ Modern practice
+!mistake House 6 ko sirf disease samajhna. :: Trouble aur usse ladne ki power, dono padhiye.
+!mistake Question ke time wale chart ka verse birth chart ka poora rule bana dena. :: Birth chart mein woh sirf ek support wala sign hai.
+!mistake Disease jaane wale rules bhool jaana. :: Pressure ki baat se pehle unhe check kijiye.
+!point House 6 mein taala bhi hai aur chaabi bhi.
+!point Iska lord house 1, 6 ya 8 mein ho to body ko seedha touch karta hai.
+!point House 1 ka strong lord victory ki side par hai.

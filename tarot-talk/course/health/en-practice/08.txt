@@ -1,51 +1,87 @@
-@level 4 | Twelve health cards | You will fill the complete health card for twelve new people. First the votes, then the helpers and the areas, and at last the words for the client. | give the three votes without help; join helpers, areas and habits; end every reading with one strength, one habit and one check-up
-@ch 8 | The complete health card | In the first eight cards the score card is given. In the last four you work it out yourself.
+@ch 8 | Find it, then weigh it | In the first sheets you only look if a condition is present. After that you find the lines on your own, give the points and write an answer.
 %sheets
-%sheet hard | 2, 11, 20, 29 | 40 | Health card 1: Thomas
-%drill card chart=thomas
-@@ !example "Thomas ji, you settle quickly when your mind has something good to do, so keep learning. For four weeks, rest your eyes for five minutes in every hour. Do you still go to the dentist each year? Please fix a date this month."
-@@ !tip The throat and teeth area gives one question. The private health area gives a second question only when the client is at ease.
-%sheet hard | 2, 11, 20, 29 | 40 | Health card 2: Irfan
-%drill card chart=irfan
-@@ !example "Irfan ji, you are a person who can carry a plan for years. Your habit is a fixed time for sleep, and ten minutes of stretching. Please book your yearly check-up and a visit to the dentist."
-@@ !tip No helper of the seven is present, so begin with a real strength from the score card: the lord of house 1, the Sun and the Moon are all Strong.
-%sheet hard | 2, 11, 20, 29 | 40 | Health card 3: Eklavya
-%drill card chart=eklavya
-@@ !example "Your mind works fast, and work gives you energy. Keep sweets for two days in the week. A normal health check once a year is enough, unless something troubles you."
-@@ !tip No area has three pointers, so you ask no question about one part of the body.
-%sheet hard | 2, 11, 20, 29 | 40 | Health card 4: Kishore
-%drill card chart=kishore
-@@ !example "Kishore ji, you find good advice when you look for it. For four weeks, put the phone away one hour before sleep, and follow one doctor. Do you use earphones for long hours? Please have your ears checked this year."
-@@ !tip Four areas have three pointers. Choose only one question for one meeting.
-%sheet hard | 2, 11, 20, 29 | 40 | Health card 5: Jaya
-%drill card chart=jaya
-@@ !example "Jaya ji, people feel better in your company, and that helps your own health too. Eat at fixed times, and keep sweets for Sundays. When did you last have your hearing tested?"
-@@ !tip Vote 3 is no, so you do not promise that a new habit will be easy now. You make the habit smaller.
-%sheet hard | 2, 11, 20, 29 | 40 | Health card 6: Kamla
-%drill card chart=kamla
-@@ !example "Kamla ji, you still have the strength to look after others. Please walk on flat ground every day, and warm up first. When did you last have your eyes, ears and blood pressure checked?"
-@@ !tip Saturn has 3 bindus in its present transit, so you also suggest one free afternoon each week.
-%sheet hard | 2, 11, 20, 29 | 40 | Health card 7: Hina
-%drill card chart=hina
-@@ !example "Hina ji, you speak with courage, and this year supports a new beginning. Let us start with sleep: the same waking time every day, and morning light. Are you ever short of breath on the stairs? If you are, please tell a doctor this week."
-@@ !tip The Moon is Weak and rules house 1. So sleep and water come before exercise, although the main period is that of Mars.
-%sheet hard | 2, 11, 20, 29 | 40 | Health card 8: Rakesh
-%drill card chart=rakesh
-@@ !example "Rakesh ji, you carry work patiently, and good people guide you. Two habits will help: a walk after dinner, and dinner before eight. Please book a full check-up this month, because it is due at your age."
-@@ !tip The level on your paper is Low, but no area has three pointers. The client hears only about regular care.
-%sheet hard | 2, 11, 20, 29 | 60 | Health card 9: Sonal
-%drill card chart=sonal score=1
-@@ !example "Sonal ji, your partner or a close friend can be your best helper, so ask that person to walk with you. The second habit is a fixed time for sleep. Has poor sleep gone on for more than a month? Then please speak to a doctor."
-@@ !tip The three signs of poor rest matter more here than the two areas, so the question is about sleep.
-%sheet hard | 2, 11, 20, 29 | 60 | Health card 10: Lakshmi
-%drill card chart=lakshmi score=1
-@@ !example "Lakshmi ji, faith and learning give you strength. Let us take two small habits: warm meals at fixed times, and one free hour each day. A heart and blood pressure check is due at your age. Can your sister come with you?"
-@@ !tip The total of Vote 1 is only half a point. This does not mean that she is ill. If she has chest pressure today, you close the chart and call 112.
-%sheet hard | 2, 11, 20, 29 | 60 | Health card 11: Girish
-%drill card chart=girish score=1
-@@ !example "Girish ji, you have wise people around you. Please walk after meals, and let somebody carry the heavy bags. You told me that stairs have become difficult. A doctor should hear that this week."
-@@ !tip He is 71, and difficulty on the stairs is a real sign. The words of the client are more important than the chart.
-%sheet hard | 2, 11, 20, 29 | 60 | Health card 12: Chitra
-%drill card chart=chitra score=1
-@@ !example "Chitra ji, you have four real supports, and the first of them is that you look after yourself when somebody reminds you. Let us fix two habits: exercise that is gentle, and a fixed time for dinner. Please book the yearly check-up on your birthday, so that you never forget it."
-@@ !tip All three votes are no, and still four helpers are present. This is why helpers come first in a meeting.
+%sheet medium | 6 | 15 | Is it there? Weak and strong planets: Satish
+**Score card:** Sun, Moon, Mars, Saturn and Rahu are strong. Jupiter, Venus and Ketu are weak. The others are middle. Mars, Mercury and Venus are combust.
+%drill condfind list=planet-weak-strong chart=satish n=8 seed=800
+%sheet medium | 8 | 15 | Is it there? House 1: Thomas
+**Score card:** Mercury and Venus are strong. Mars is weak. The others are middle. Mercury, Jupiter and Saturn are retrograde.
+%drill condfind list=lord-1,lord-1-combinations chart=thomas n=8 seed=801
+%sheet medium | 9 | 15 | Is it there? House 6: Hina
+**Score card:** Sun, Mercury and Saturn are strong. Moon, Jupiter, Venus and Ketu are weak. The others are middle. Saturn is retrograde.
+%drill condfind list=planet-in-6,house-6,house-6-combinations chart=hina n=8 seed=802
+%sheet medium | 10 | 15 | Is it there? Rest: Madhav
+**Score card:** Sun, Mars and Rahu are strong. Mercury, Jupiter, Saturn and Ketu are weak. The others are middle. Mars and Saturn are combust.
+%drill condfind list=lord-8-in-houses,lord-12-in-houses,rest,houses-8-12-combinations chart=madhav n=8 seed=803
+%sheet medium | 12 | 15 | Is it there? Planets in houses: Vimla
+**Score card:** Sun, Mars, Jupiter, Saturn and Ketu are strong. Mercury and Rahu are weak. The others are middle. Mercury is combust. Jupiter is retrograde.
+%drill condfind list=planets-in-2,planets-in-3,planets-in-4,planets-in-5,planets-in-7,planets-in-9,planets-in-10,planets-in-11 chart=vimla n=8 seed=804
+%sheet medium | 12 | 15 | Is it there? Planets together: Rakesh
+**Score card:** Moon, Mercury, Venus, Saturn and Ketu are strong. Sun is weak. The others are middle. Mars and Venus are combust. Saturn is retrograde.
+%drill condfind list=pairs-seven,pairs-nodes,three-planets chart=rakesh n=8 seed=805
+%sheet medium | 13 | 15 | Is it there? The mind: Girish
+**Score card:** Sun and Saturn are strong. Mercury, Jupiter, Rahu and Ketu are weak. The others are middle. Mercury is combust. Saturn is retrograde.
+%drill condfind list=mind,mind-combinations chart=girish n=8 seed=806
+%sheet medium | 21 | 15 | Is it there? The head and the senses: Bharat
+**Score card:** Venus is strong. Mercury, Saturn and Rahu are weak. The others are middle. Saturn is combust.
+%drill condfind list=head-eyes-ears,nose-throat-teeth,head-combinations chart=bharat n=8 seed=807
+====
+## How to weigh a chart
+%steps Open the list :: Use the lists of the chapter that is named under the title of the sheet. || Combination first :: When a special combination is present, do not count its single parts again. || Correct by 1 :: A Strong planet gives more support or less pressure. A Weak planet does the opposite. || Compare :: One side must be double the other. Otherwise both are true. With fewer than 3 points, say that the chart is quiet.
+!caution The answer is about care and habits. It is never the name of an illness.
+%sheet hard | 2 | 20 | Weigh: The first vote, Irfan
+**Score card:** Sun, Moon, Saturn, Rahu and Ketu are strong. Venus is weak. The others are middle. Jupiter is combust. Mercury and Saturn are retrograde.
+%drill condweigh list=first-vote,first-vote-combinations chart=irfan rows=5
+%sheet hard | 2 | 20 | Weigh: The first vote, Sonal
+**Score card:** Mercury is strong. Moon, Jupiter and Venus are weak. The others are middle. Moon is combust. Saturn is retrograde.
+%drill condweigh list=first-vote,first-vote-combinations chart=sonal rows=6
+%sheet hard | 8 | 20 | Weigh: House 1, Girish
+**Score card:** Sun and Saturn are strong. Mercury, Jupiter, Rahu and Ketu are weak. The others are middle. Mercury is combust. Saturn is retrograde.
+%drill condweigh list=lord-1,lord-1-combinations chart=girish rows=6
+%sheet hard | 8 | 20 | Weigh: House 1, Devika
+**Score card:** Venus, Saturn and Rahu are strong. The others are middle. Moon and Mercury are combust. Jupiter is retrograde.
+%drill condweigh list=lord-1,lord-1-combinations chart=devika rows=7
+%sheet hard | 9 | 20 | Weigh: House 6, Rukmini
+**Score card:** Sun and Rahu are strong. Mercury, Venus, Saturn and Ketu are weak. The others are middle. Mercury is combust. Saturn is retrograde.
+%drill condweigh list=planet-in-6,house-6,house-6-combinations chart=rukmini rows=6
+%sheet hard | 9 | 20 | Weigh: House 6, Chitra
+**Score card:** Jupiter and Saturn are strong. Sun, Moon and Mercury are weak. The others are middle. Mercury and Saturn are combust.
+%drill condweigh list=planet-in-6,house-6,house-6-combinations chart=chitra rows=7
+%sheet hard | 10 | 20 | Weigh: Rest, Farida
+**Score card:** Moon, Mars and Venus are strong. Sun, Mercury and Rahu are weak. The others are middle. Mercury is combust. Saturn is retrograde.
+%drill condweigh list=lord-8-in-houses,lord-12-in-houses,rest,houses-8-12-combinations chart=farida rows=5
+%sheet hard | 10 | 20 | Weigh: Rest, Nalini
+**Score card:** Mars and Mercury are strong. Jupiter, Venus, Saturn and Rahu are weak. The others are middle. Moon and Jupiter are combust. Saturn is retrograde.
+%drill condweigh list=lord-8-in-houses,lord-12-in-houses,rest,houses-8-12-combinations chart=nalini rows=6
+%sheet hard | 11 | 20 | Weigh: Protection, Thomas
+**Score card:** Mercury and Venus are strong. Mars is weak. The others are middle. Mercury, Jupiter and Saturn are retrograde.
+%drill condweigh list=protection,protection-combinations chart=thomas rows=6
+%sheet hard | 13 | 20 | Weigh: The mind, Rakesh
+**Score card:** Moon, Mercury, Venus, Saturn and Ketu are strong. Sun is weak. The others are middle. Mars and Venus are combust. Saturn is retrograde.
+%drill condweigh list=mind,mind-combinations chart=rakesh rows=6
+%sheet hard | 13 | 20 | Weigh: The mind, Usha
+**Score card:** Sun and Moon are strong. The others are middle. Jupiter is combust.
+%drill condweigh list=mind,mind-combinations chart=usha rows=7
+%sheet hard | 21 | 20 | Weigh: The head and the senses, Jaya
+**Score card:** Sun and Saturn are strong. Jupiter is weak. The others are middle. Saturn is retrograde.
+%drill condweigh list=head-eyes-ears,nose-throat-teeth,head-combinations chart=jaya rows=7
+%sheet hard | 21 | 20 | Weigh: The head and the senses, Eklavya
+**Score card:** Moon, Mercury, Venus and Rahu are strong. Saturn and Ketu are weak. The others are middle. Mars and Venus are combust.
+%drill condweigh list=head-eyes-ears,nose-throat-teeth,head-combinations chart=eklavya rows=6
+%sheet hard | 22 | 20 | Weigh: The chest, Vimla
+**Score card:** Sun, Mars, Jupiter, Saturn and Ketu are strong. Mercury and Rahu are weak. The others are middle. Mercury is combust. Jupiter is retrograde.
+%drill condweigh list=chest,chest-combinations chart=vimla rows=5
+%sheet hard | 23 | 20 | Weigh: Digestion, Satish
+**Score card:** Sun, Moon, Mars, Saturn and Rahu are strong. Jupiter, Venus and Ketu are weak. The others are middle. Mars, Mercury and Venus are combust.
+%drill condweigh list=digestion,lower-back,belly-combinations chart=satish rows=5
+%sheet hard | 24 | 20 | Weigh: Joints and skin, Vinod
+**Score card:** Moon, Jupiter and Saturn are strong. Mars and Rahu are weak. The others are middle. Mercury is combust. Jupiter is retrograde.
+%drill condweigh list=bones-joints,skin-nerves-blood,joints-skin-combinations chart=vinod rows=5
+%sheet hard | 24 | 20 | Weigh: Joints and skin, Lakshmi
+**Score card:** Mercury and Rahu are strong. Sun, Moon and Mars are weak. The others are middle. Venus is combust. Mars, Jupiter and Saturn are retrograde.
+%drill condweigh list=bones-joints,skin-nerves-blood,joints-skin-combinations chart=lakshmi rows=6
+%sheet hard | 27 | 20 | Weigh: Safety and recovery, Aarti
+**Score card:** Moon, Mars, Jupiter, Saturn and Ketu are strong. The others are middle. Mercury and Jupiter are combust.
+%drill condweigh list=safety,recovery,safety-combinations chart=aarti rows=7
+%sheet hard | 28 | 20 | Weigh: The running periods, Bharat
+**Score card:** Venus is strong. Mercury, Saturn and Rahu are weak. The others are middle. Saturn is combust. **Period:** the main period is Moon, and the sub-period is Rahu.
+%drill condweigh list=period-planet,period-lord,period-place,period-combinations chart=bharat rows=5

@@ -26,6 +26,61 @@ The list is the Sun, Mercury and Mars. Does a gentle planet help any of them? Th
 %data point_meera
 !example "Meera ji, how long ago were your eyes tested? If it is more than a year, please book a test this month. Do you work on a screen for long hours?"
 Notice what you did not say. You did not say "weak eyes". You only asked for a date.
+## If you see this, look at the head, the eyes and the ears
+
+%list head-eyes-ears
+!if {L2@6,8,12} :: Look at the eyes. Ask when the eyes were last tested. ^ Brihat Parashara Hora Shastra 13.12 =-3
+!if {Mars@2,12 or Rahu@2,12 or Sun@2,12} Mars, Rahu or the Sun is in house 2 or 12 :: Look at the eyes. Ask when the eyes were last tested. ~~ {Jupiter>2} ^ Jyotish mein Rog Nidan, page 30 =-2
+!if {Sun@12 & Sun+malefic} :: Look at the eyes. Ask when the eyes were last tested. ^ Jataka Tattva, section C, verse 225 =-4
+!if {Sun@1 or Sun@8 & Sun=weak} The Sun is in house 1, or is weak in house 8 :: Look at the eyes. Ask when the eyes were last tested. ~x {Sun=own or Sun=exalted} ^ Brihat Jataka 20.1 =-2
+!if {Venus@2,12 & Venus+malefic} :: Look at the eyes. Ask when the eyes were last tested. ^ Jataka Tattva, section C, verse 226 =-3
+!if {Venus@6,8} :: Look at the eyes. Ask when the eyes were last tested. ^ Jataka Tattva, section C, verse 232 =-2
+!if {L2+Venus} :: Look at the eyes. Ask when the eyes were last tested. ^ Jataka Tattva, section C, verse 239 =-2
+!if {Moon@12 & Moon=weak} :: Look at the eyes. Ask when the eyes were last tested. ~~ {benefic>12} ^ Horasara 21.16 =-3
+!if {benefic@2 or L2+benefic} Gentle planets are in house 2 or with its lord :: The eyes are good. ^ Jataka Tattva, section C, verse 222 =+2
+!if {L12+benefic} :: The eyes stay healthy. ^ Sarvartha Chintamani 8.78 =+3
+!if {Saturn+Mars+Rahu} :: Look at the head. Ask if headaches come at a fixed time. ^ Jataka Tattva, section H, verse 82 =-4
+!if {Sun+L6 & Sun@1,8} :: Look at the head. Ask if headaches come at a fixed time. ^ Jataka Tattva, section H, verse 19 =-4
+!if {malefic@3 & !benefic@3 & !benefic>3 or malefic@11 & !benefic@11 & !benefic>11} A harsh planet is in house 3 or 11 without a gentle look :: Look at the ears. Ask if the person turns up the sound more than others. ^ Jyotish mein Rog Nidan, page 98 =-2
+!if Saturn and Gulika are in house 3 :: Look at the ears. Ask if the person turns up the sound more than others. ^ Jataka Tattva, section H, verse 86 =-3
+!if {malefic@5 & malefic@9} :: Look at the ears. Ask if the person turns up the sound more than others. ^ Hora Ratnam 6h.1 to 6h.6 =-4
+!if {Mercury@Saturn4} :: Look at the ears. Ask if the person turns up the sound more than others. ^ Jyotish mein Rog Nidan, page 98 =-1
+!if Gentle planets look at houses 3, 5, 9 and 11 :: The ears stay healthy. ^ Hora Ratnam 6h.1 to 6h.6 =+2
+## If you see this, look at the nose, the throat, the voice and the teeth
+
+%list nose-throat-teeth
+!if {L3+Mercury} :: Look at the throat. Ask if the throat or the voice tires easily. ^ Jataka Parijata 6.64 =-3
+!if {Rahu+L2+L3} :: Look at the throat. Ask if the throat or the voice tires easily. ^ Jataka Parijata 11.75 =-4
+!if {Moon+malefic} :: Look at the mouth and the throat. Ask about the last visit to a dentist. ~~ {Jupiter>Moon} ^ Jataka Tattva, section H, verse 103 =-2
+!if {Sun@2 & Mars@2} :: Look at the mouth. Ask about the last visit to a dentist. ^ Jataka Tattva, section H, verse 84 =-4
+!if {Ketu@2} :: Look at the mouth and the speech. Ask about the last visit to a dentist. ~~ {benefic>2} ^ Chamatkar Chintamani 9.2 =-2
+!if {Mercury+L2 & Mercury@6 & Mercury+Rahu or Mercury+L2 & Mercury@6 & Mercury+Ketu} Mercury and the lord of house 2 are in house 6 with Rahu or Ketu :: Look at the palate. Ask if chewing or speaking hurts. ^ Jataka Tattva, section H, verse 77 =-4
+!if The lord of house 2 is Weak in the D9 sign of a harsh planet :: Look at the speech. Ask if speaking for long is tiring. ^ Jataka Tattva, section C, verse 318 =-3
+!if {Mercury=combust & Rahu@2} :: Look at the speech. Ask if speaking for long is tiring. ^ Jyotish mein Rog Nidan, page 100 =-4
+!if {Mercury+Venus} :: Speech is good. ^ Jataka Tattva, section R, verse 36 =+2
+!if {malefic@7 & !benefic@7 & !benefic>7} Harsh planets are in house 7 without a gentle look :: Look at the teeth. Ask when the person last saw a dentist. ^ Brihat Jataka 23.11 =-2
+!if {rising=Aries,Taurus,Sagittarius & malefic>1} :: Look at the teeth. Ask when the person last saw a dentist. ^ Brihat Jataka 23.15 =-1
+!if {Rahu@6 or Ketu@6} Rahu or Ketu is in house 6 :: Look at the teeth and the gums. Ask when the person last saw a dentist. ^ Jataka Tattva, section H, verse 62 =-2
+!if {Rahu@1,5} :: Look at the teeth. Ask when the person last saw a dentist. ^ Jataka Tattva, section C, verse 326 =-2
+!if {L2+L6+malefic} :: Look at the teeth. Ask when the person last saw a dentist. ^ Jataka Tattva, section C, verse 325 =-4
+!if {Jupiter@1 & Rahu@1} :: Look at the teeth. Ask when the person last saw a dentist. ^ Jataka Tattva, section H, verse 58 =-4
+!if Jupiter or Venus influences Mars :: The teeth are healthy. ^ Secrets of Nadi Astrology, page 80 =+2
+### Special combinations for this part
+
+%list head-combinations
+!combo The Sun and the Moon are in houses 2, 12, 6 or 8, and Mars and Saturn hold the other places :: Ask for the date of the last eye test, and keep it yearly. ^ Brihat Jataka 23.10 =-5
+!combo Venus, the lord of house 2 and house 12 are all disturbed :: The eyes come before all other areas. ~~ Jupiter looks at house 2 ^ Modern practice =-5
+!combo Houses 3 and 11 and Jupiter are all disturbed :: Suggest a hearing test. ~~ Jupiter is Strong ^ Phaladeepika 14.10 =-4
+!combo House 2, its lord and Mercury are all disturbed :: Ask about voice, speech and teeth. ~~ Jupiter looks at house 2 ^ Modern practice =-4
+!combo House 2, its lord and Mercury are all disturbed, and Jupiter looks at house 2 :: Only a normal check-up is needed. ^ Modern practice =+2
+**How to weigh it.** For the eyes the order is: the Sun and the Moon, the lord of house 2, the lord of house 12, and then Venus. For the ears the order is: house 3, house 11, Jupiter, and then Mercury. For the teeth the order is: house 2 with its lord, house 7, and then Saturn or Rahu. When two lines have equal points, the name that comes first in the order wins. Many people with these lines see and hear well, so a line is only a reason for a test.
+### The head and the senses of Harish, weighed
+%reading chart=harish list=head-eyes-ears,nose-throat-teeth
+One area must now be chosen. The eyes have a line of pressure and a line of support, so they are quiet. The voice has one strong line, but it is only one witness. So you only ask when he last had a normal test of the eyes and the teeth.
+## Remedies for this topic
+Take one line when it fits the client. If one weak planet stands behind the finding, you may take the remedy of this planet from Chapter 34 in its place.
+!rem far-look | Three planets point to the eyes, or the client works at a screen :: After every 20 minutes at a screen, look at something far away for 20 seconds. ~w Houses 2 and 12 rule the eyes, and a far look rests them. ~d Do it for 40 days. ~! Sudden loss of sight or strong eye pain needs a hospital the same day. ^ Modern practice
+!rem voice-rest | Three planets point to the throat, or the client speaks all day :: Rest your voice for half an hour every day. ~w House 2 rules speech, and silence is its oldest rest. ~d Do it for four weeks. ~! A hoarse voice for more than three weeks needs a doctor. ^ Modern practice
 ## Practice: the ears of Nisha
 %kundli s=280 chart=nisha hl=3y,11y,6r || Nisha has Leo rising at 6.7 degrees. // The table gives houses 3 and 11, the sign Gemini, and the ruler Jupiter. // Venus is the lord of house 3. Mercury is the lord of house 11. Both sit in house 6 with Rahu.
 %blank 3
@@ -33,3 +88,14 @@ Notice what you did not say. You did not say "weak eyes". You only asked for a d
 ?? Does any helper remove one of them? :: No. Venus and Mercury sit together, but both are Weak, so neither can help the other. Jupiter has the look of Mars and Saturn only.
 ?? What do you ask her? :: "Do you use earphones for long hours? When did you last have your ears checked?"
 ?? The client answers that one ear stopped hearing yesterday. What now? :: You stop the reading and send her to a hospital the same day, because sudden hearing loss needs treatment quickly.
+!together The pressure on one part is much bigger, and three planets agree :: Ask when this part was last tested. ^ Modern practice
+!together The support of the eyes, ears or teeth is much bigger :: Keep the normal yearly test. No question is needed. ^ Modern practice
+!together The eyes have a line of pressure and a line of support :: The eyes are quiet, so ask only for the date of the last test. ^ Modern practice
+!together Two parts have equal points :: Choose the part whose main ruler carries more pressure. ^ Modern practice
+!together House 2, its lord and Mercury are disturbed, and Jupiter looks at house 2 :: A normal check-up is enough. ^ Modern practice
+!mistake You say, "You have weak eyes." :: Ask when the eyes were last tested.
+!mistake You continue the reading after a sudden loss of hearing. :: Send the person to a hospital on the same day.
+!mistake You use one planet for one old rule. :: Every old rule here needs several planets together.
+!point For the eyes, look at the Sun and the Moon first, and then at the lords of houses 2 and 12.
+!point For the ears, look at houses 3 and 11, and then at Jupiter.
+!point For the teeth, look at house 2 with its lord first.

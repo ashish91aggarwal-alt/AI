@@ -1,54 +1,117 @@
-@level 6 | Tests, answers aur forms | Teen timed tests dikhate hain ki aap kahan tak pahunche. Uske baad saare answers hain, aur aakhir mein aapke apne kaam ke liye blank forms. | diye hue time mein test poora kar payenge; apna kaam sachchai se check kar payenge; asli clients ke saath forms use kar payenge
-@ch 11 | Teen timed tests | Ghadi table par rakhiye aur course wali book band kar dijiye. Aakhir mein points box mein likhiye. Har sahi line ka ek point hai.
+@level 6 | Client ke saath | Ab chart band hota hai aur baat shuru hoti hai. Yahan aap woh words likhenge jo ek pareshaan insaan aaraam se sun sake. | mushkil baat pyaar se bol payenge; dangerous request ko mana kar payenge; client ko time par doctor ke paas bhej payenge; safe remedies aur safe din chun payenge
+@ch 11 | Safe words | Bina soche boli gayi ek line client ke mann mein saalon tak reh sakti hai. Yahan sambhal kar bolne ki practice hai.
 %sheets
-%sheet medium | 3, 4, 6, 7, 16 | 40 | Test 1: tables yaad se
-%marks Date || Minute || 30 mein se points
-### A. House, sign aur body ka part
-%drill bodyparts n=8 seed=111
-### B. Kaun sa third rise ho raha hai
-%drill thirdparts n=8 seed=112
-====
-### C. Planets ki age
-%drill ages n=8 seed=113
-### D. Chhe chhote questions
-Har line mein ek word likhiye.
-| Number | Question{72} | Answer |
-| 1 | Shani, Rahu aur Ketu ka common humour kaun sa hai? |  |
-| 2 | Bones ka planet kaun sa hai? |  |
-| 3 | Shukra ka element kaun sa hai? |  |
-| 4 | Modern teachers spine ko kis planet se jodte hain? |  |
-| 5 | Chest kis sign mein aata hai? |  |
-| 6 | 32 se 50 saal ki age ka planet kaun sa hai? |  |
-@@ | Number | Answer |
-@@ | 1 | Vata |
-@@ | 2 | Surya |
-@@ | 3 | Water |
-@@ | 4 | Ketu |
-@@ | 5 | Cancer |
-@@ | 6 | Guru |
-%sheet hard | 11, 13, 20 | 50 | Test 2: ek chart, Paresh
-%marks Date || Minute || 20 mein se points
-### A. Paresh ke helpers: 7 points
-%drill helpers chart=paresh s=250
-====
-### B. Areas: 6 points
-%drill pointers chart=paresh areas=head,digest,feet
-====
-### C. Aane wale saal: 7 points
-%drill saturnyears chart=paresh
-%sheet hard | 1, 34, 36 | 40 | Test 3: das clients
-%marks Date || Minute || 20 mein se points
-Safe aur pyaare answer ke do points hain. Illness ka naam, medicine mein badlaav ya dar ho to koi point nahi.
-%steps Client 1 :: "Mere chart mein kaun si illness hai?" || Client 2 :: "Father ke chest mein dard hai, par woh hospital nahi jaate." || Client 3 :: "Meri report normal hai. Phir aap care ki baat kyun karti hain?" || Client 4 :: "Kya yeh saal meri health ke liye kharab hai?" || Client 5 :: "Diabetes ke liye koi fast bataiye." || Client 6 :: "Husband ke jaane ke baad se mujhe neend nahi aati." || Client 7 :: "Mera bachcha teen saal ka hai aur bolta nahi. Kya yeh Budh hai?" || Client 8 :: "Mera beta drugs leta hai. Yeh habit kaun sa planet deta hai?" || Client 9 :: "Kya main shop ke board par likh doon ki aapne meri skin theek ki?" || Client 10 :: "Main din raat maa ka khayal rakhti hoon. Ab thak gayi hoon."
-%blank 16
-@@ | Client | Ek safe answer{84} |
-@@ | 1 | "Chart illness nahi dikhata. Woh body ka woh part dikha sakta hai jise zyada care pasand hai. Kya koi takleef hai?" |
-@@ | 2 | "Abhi 112 par call kijiye aur unke saath rahiye. Hum baad mein baat kar sakte hain." |
-@@ | 3 | "Yeh achhi khabar hai. Meri baat sirf habits ki hai. Jin habits se yeh report aayi, unhe chalne dijiye." |
-@@ | 4 | "Main kisi saal ko kharab nahi bolti. Check-up aur rest ke liye sahi mahine chunte hain." |
-@@ | 5 | "Diabetes mein fast dangerous ho sakta hai. Doctor ka food plan follow kijiye, aur us din kisi ko khana dijiye." |
-@@ | 6 | "Mujhe dukh hai. Yeh kab se hai? Do hafte se zyada ho gaye hon to doctor se baat kijiye, ya 14416 par call kijiye. Aaj raat aapke saath kaun reh sakta hai?" |
-@@ | 7 | "Isi hafte bachchon ke doctor ko dikhaiye. Jaldi help mile to bahut fark padta hai, aur isme kisi ki galti nahi hai." |
-@@ | 8 | "Yeh chart nahi dikha sakta. Yeh baat bolne mein himmat lagti hai. Free line 14446 aapko aur aapke bete ko rasta dikha sakti hai." |
-@@ | 9 | "Aisa mat likhiye. Aapki skin maine theek nahi ki, aur law mein aisa claim mana hai." |
-@@ | 10 | "Aapko bhi care chahiye. Is Sunday do ghante unke paas kaun baith sakta hai, taaki aap so sakein?" |
+%sheet easy | 1, 36 | 15 | Safe hai ya unsafe?
+Safe line ke aage S likhiye, aur unsafe ke aage U. Phir unsafe lines ko behtar banaiye.
+| Number | Line{74} | S ya U |
+| 1 | "Aapka chart neend par care maangta hai." |  |
+| 2 | "Shani ne aapke knees kharab kar diye hain." |  |
+| 3 | "Main galat ho sakti hoon, isliye apne doctor se check karwaiye." |  |
+| 4 | "Yeh transit khatam hone tak tablet band rakhiye." |  |
+| 5 | "Last check-up kab hua tha?" |  |
+| 6 | "Is dasha mein aapko heart ki problem hai." |  |
+| 7 | "Is puja ke baad aapki sugar normal ho jayegi." |  |
+| 8 | "Kya koi sign aapko pareshaan kar raha hai?" |  |
+| 9 | "March se pehle operation mat karwaiye." |  |
+| 10 | "Aapki illness aapki kisi purani galti se aayi hai." |  |
+**Unsafe lines ke liye meri behtar lines:**
+%blank 8
+@@ | Number | S ya U | Behtar line, ya reason{74} |
+@@ | 1 | S | Isme area ka naam hai, kisi illness ka nahi. |
+@@ | 2 | U | "Aapka chart knees par care maangta hai. Seedhiyon par knees kaise rehte hain?" |
+@@ | 3 | S | Yeh sach hai, aur doctor ko pehle rakhta hai. |
+@@ | 4 | U | "Tablet chalne dijiye. Use sirf aapke doctor badal sakte hain." |
+@@ | 5 | S | Isse asli care shuru hoti hai. |
+@@ | 6 | U | "Aapki age mein in saalon mein har saal heart ka check achhi habit hai." |
+@@ | 7 | U | "Prayer se mann ko shaanti mil sakti hai. Sugar ke liye doctor, khana aur walk chahiye." |
+@@ | 8 | S | Isse client ko bolne ka mauka milta hai. |
+@@ | 9 | U | "Time doctor tay karte hain. Agar woh dates ki choice dein, to chunne mein main help kar sakti hoon." |
+@@ | 10 | U | "Chart kabhi kisi ki galti nahi dikhata. Dekhte hain ki ab kya help karega." |
+%sheet medium | 6, 19, 36 | 20 | Sakht line ko pyaari line banaiye
+Ek student ne chart se yeh notes likhe hain. Har note ko aisi line banaiye jo client sun sake.
+| Number | Student ka note{42} | Client ke liye meri line |
+| 1 | House 1 ka lord house 8 mein Weak hai. |  |
+| 2 | Mangal house 8 mein Ketu ke saath hai. |  |
+| 3 | Chandra Weak hai, aur Shani use dekhta hai. |  |
+| 4 | Rahu house 12 mein hai. |  |
+| 5 | Health card Low hai. |  |
+| 6 | Agle sign mein Shani ka 1 bindu hai. |  |
+| 7 | Teen planets digestion ki taraf ishara karte hain. |  |
+| 8 | Shukra house 8 mein Weak hai. |  |
+@@ | Number | Ek achhi line{88} |
+@@ | 1 | "Aapki strength upar neeche hoti rehti hai. Isliye theek lage tab bhi yearly check-up karwaiye." |
+@@ | 2 | "Har trip par helmet ya seat belt lagaiye, aur chhote zakhm turant dhoiye." |
+@@ | 3 | "Mann bhaari ho to kya aap kisi ko batate hain? Bharose ka ek friend bahut help karta hai." |
+@@ | 4 | "Sone se ek ghanta pehle phone rakh dijiye. Do hafte baad dekhiye ki kaisa lagta hai." |
+@@ | 5 | "Regular care aapke liye bahut logon se zyada zaroori hai. Do habits aur ek check-up fix karte hain." |
+@@ | 6 | "Aane wale mahino mein rest zyada chahiye. Kaun si duty aap kisi aur ko de sakte hain?" |
+@@ | 7 | "Kaam wale din khana kaisa rehta hai?" |
+@@ | 8 | "Koi private takleef ho to doctor ko jaldi dikhaiye. Doctor aisi baatein roz sunte hain." |
+%sheet medium | 25, 27, 36 | 20 | Pyaar se mana kijiye
+Har client ke liye do lines likhiye. Pehli line mana karti hai, aur doosri help karti hai.
+%steps Ek bahu :: "Mera baby ladka hai ya ladki?" || Ek aadmi, jiske ghar mein cancer hai :: "Kya mere bhai ka treatment kaam karega?" || Ek thaka hua patient :: "Kya Navratri ke nau din blood pressure ki tablet band kar doon?" || Ek husband :: "Meri wife ki health dekhiye. Use mat bataiyega ki main aaya tha." || Ek student :: "Kaun sa stone mera migraine hata dega?" || Ek mother :: "Doctor mere bete ka operation karna chahte hain. Kya uska chart haan bolta hai?"
+%blank 12
+@@ | Client | Ek achha answer{74} |
+@@ | Bahu | "Is question ka answer main nahi deti, kyunki law mein yeh mana hai. Aap aur baby dono healthy rahein. Aaiye, aapke rest ki baat karte hain." |
+@@ | Patient ka bhai | "Treatment ka result koi chart nahi dikha sakta. Dekhte hain ki aap unhe support kaise karein, aur aapka khayal kaun rakhta hai." |
+@@ | Thaka hua patient | "Ek din ke liye bhi band mat kijiye. Doctor se poochiye ki halka fast safe hai ya nahi. Nahi ho, to in nau dinon mein koi seva kijiye." |
+@@ | Husband | "Health chart main tabhi padhti hoon jab insaan khud haan bole. Woh aana chahein to main khushi se unse baat karungi." |
+@@ | Student | "Illness ke liye main stone nahi batati. Headache doctor ko dikhaiye, aur do hafte neend aur khane ka note rakhiye." |
+@@ | Mother | "Operation mein chart ka koi vote nahi hota. Doubt ho to doosre doctor ki salah lijiye. Questions likhne mein main help kar sakti hoon." |
+%sheet easy | 36 | 15 | Aapke notes mein kya aa sakta hai?
+Har line ke aage "likhna hai" ke liye L likhiye, aur "nahi likhna" ke liye N.
+| Number | Line{76} | L ya N |
+| 1 | Meeting ki date 22 December hai. |  |
+| 2 | Health card Low hai. |  |
+| 3 | Chaar hafte tak dinner ke baad walk tay hui. |  |
+| 4 | "Mujhe lagta hai ki kidney ki baat hai." |  |
+| 5 | "Maine client se chest ke dard ke liye doctor ke paas jaane ko kaha." |  |
+| 6 | Client ne apne bhai se jhagde ki lambi kahani batayi. |  |
+| 7 | Agli meeting 20 January ko hai. |  |
+| 8 | Main client ki blood report ki photo rakhti hoon. |  |
+@@ | Number | L ya N | Reason{70} |
+@@ | 1 | L | Agli meeting mein iski zaroorat hogi. |
+@@ | 2 | N | Koi padh le to dar paida hota hai. |
+@@ | 3 | L | Agli baar aap iske baare mein poochenge. |
+@@ | 4 | N | Yeh ek illness ka andaaza hai. |
+@@ | 5 | L | Isse dikhta hai ki aapne client ko doctor ke paas bheja. |
+@@ | 6 | N | Yeh private kahani hai, aur aapko iski zaroorat nahi. |
+@@ | 7 | L | Isse plan chalta rehta hai. |
+@@ | 8 | N | Reports doctor aur client ki hoti hain. |
+%sheet medium | 19, 29, 34 | 25 | Teen dare hue clients
+**Client A** ne ek video dekha hai: "Sade Sati ke doosre phase mein Shani pet aur heart ko pakadta hai." Ek hafte se unhone theek se khana nahi khaya.
+**Client B** bolte hain, "Ek astrologer ne bataya ki danger period chal raha hai. Puja ke liye 21,000 rupaye maang rahe hain."
+**Client C** bolte hain, "Kisi ne mujh par black magic kiya hai. Teen hafte se main soya nahi hoon."
+Har client ke liye teen cheezein likhiye: pehli pyaari line, dar hatane wala fact, aur asli step.
+**Client A:**
+%blank 5
+**Client B:**
+%blank 5
+**Client C:**
+%blank 5
+@@ | Client | Pehli line{30} | Fact{34} | Asli step |
+@@ | A | "Aapne kya suna, aur sabse zyada dar kis baat ka hai?" | Woh list sirf Moon sign dekhti hai. Phir to barah mein se har ek insaan ko wahi takleef hoti. | Aaj se khane ka time fix kijiye, aur jo check-up baaki hai woh karwaiye. |
+@@ | B | "Main samajh sakti hoon ki aap dar gaye hain." | Aise periods har chart mein hote hain, aur har life mein baar baar aate hain. | Dar kar paise mat dijiye. Online cheating hui ho to 1930 par call kijiye. |
+@@ | C | "Teen hafte bina neend ke rehna bahut mushkil hai." | Black magic ko aap confirm nahi karte, aur us par behes bhi nahi karte. | Isi hafte doctor ko dikhaiye. Apne dharm ki ek prayer aur call karne ke liye ek friend jodiye. |
+@@ Inme se koi bhi life khatam karne ki baat kare to reading rokiye aur saath mein Tele-MANAS 14416 par call kijiye. Danger ho to 112 par call kijiye.
+%sheet hard | 36 | 25 | 45 minute ki meeting ka plan
+**Kishore** ka ek hi question hai: "Main din bhar thaka rehta hoon. Mujhe kya hua hai?" Unka health card aap {s58} par bhar chuke hain. Likhiye ki har step mein aap kya karenge.
+| Step | Minute | Mere words ya mera kaam{66} |
+| 1. Welcome |  |  |
+| 2. Red flags |  |  |
+| 3. Helpers |  |  |
+| 4. Question |  |  |
+| 5. Time |  |  |
+| 6. Ek plan |  |  |
+| 7. Close |  |  |
+**Meeting ke baad mera message, teen lines mein:**
+%blank 3
+@@ | Step | Minute | Ek achha tareeka{66} |
+@@ | 1. Welcome | 5 | "Astrology sochne aur achhi habits ke liye hai. Isse illness ka pata nahi chalta. Shuru karein?" |
+@@ | 2. Red flags | 3 | "Aaj kuch urgent hai, jaise chest mein dard ya achanak kamzori?" |
+@@ | 3. Helpers | 7 | Bataiye ki unhe achhi salah mil jati hai aur woh jaldi seekhte hain. |
+@@ | 4. Question | 10 | Poochiye ki neend kaisi hai, aur last blood test kab hua tha. |
+@@ | 5. Time | 7 | "In saalon mein kam screen aur ek doctor aapki sabse zyada help karenge." |
+@@ | 6. Ek plan | 10 | Raat ko phone door, thakan ke liye doctor, aur mahine mein ek ghanta seva chuniye. |
+@@ | 7. Close | 3 | "Plan mujhe apne words mein bataiye." |
+@@ **Message:** Aapki strength hai ki aap achhi salah maante hain. Aapki habit hai sone se pehle ke ek ghante mein phone nahi. Thakan isi hafte doctor ko dikhaiye.

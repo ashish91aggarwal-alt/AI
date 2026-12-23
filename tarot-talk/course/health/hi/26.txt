@@ -1,6 +1,6 @@
 @ch 26 | Bachche aur budhe log | Bachcha bata nahi pata ki kahan dard hai, aur budhe log aksar chhupa lete hain. Dono mein aap family se baat karte hain, aur family pehle se pareshaan hoti hai.
 @can life ki saat ages use karna; parents ko daraye bina baat karna; budhe insaan ka khayal rakhne mein family ki help karna
->> Jab parent bachche ke baare mein poochhta hai, to aksar care ki zaroorat parent ko hoti hai. Jab beta maa ke baare mein poochhta hai, to shayad woh asal mein poochh raha hai, "Kya main kaafi kar raha hoon?"
+>> Jab parent bachche ke baare mein poochta hai, to aksar care ki zaroorat parent ko hoti hai. Jab beta maa ke baare mein poochta hai, to shayad woh asal mein pooch raha hai, "Kya main kaafi kar raha hoon?"
 ## Life ki saat ages
 Varahamihira ki book mein life ka har part ek planet ka hai. Yeh table simple aur pyaari hai, kyunki yeh sab ke liye same hai.
 | Age | Planet | Is age ki zaroorat |
@@ -26,7 +26,7 @@ Harish ko woh chahiye jo Surya maangta hai: heart aur bones ka check-up, aur kaa
 Kai books mein bachpan ke darawne rules hain. Hum un sab ko chhod dete hain. Unki jagah protection wale rules use karte hain jo unhi books mein hain.
 !rule Brihat Parashara Hora Shastra 10.2 :: Budh, Guru ya Shukra mein se ek bhi angle mein ho to bachpan ke khatre hat jate hain, jaise Surya andhera hatata hai.
 ## Parents se kya bolein
-%steps Pehle poochhiye :: "Bachche ki kis baat ki chinta hai?" Answer aksar khana, neend, school ya phone hota hai. || Ek helper bataiye :: Ek Strong planet dhoondhiye aur bachche ki khaas quality bataiye. || Ek routine dijiye :: Neend, khane aur khelne ka fixed time bachchon ke liye achha hai. || Medicine ko bachaiye :: "Saare vaccines poore hain? Card sambhal kar rakhiye."
+%steps Pehle poochiye :: "Bachche ki kis baat ki chinta hai?" Answer aksar khana, neend, school ya phone hota hai. || Ek helper bataiye :: Ek Strong planet dhoondhiye aur bachche ki khaas quality bataiye. || Ek routine dijiye :: Neend, khane aur khelne ka fixed time bachchon ke liye achha hai. || Medicine ko bachaiye :: "Saare vaccines poore hain? Card sambhal kar rakhiye."
 | Bachche mein sign | Aap kya kahenge |
 | Teen mahine se chhote baby ko bukhar | "Abhi hospital jaaiye." |
 | Tez saans, neele honth, ya bachcha uth nahi raha | "Abhi 112 par call kijiye." |
@@ -35,16 +35,65 @@ Kai books mein bachpan ke darawne rules hain. Hum un sab ko chhod dete hain. Unk
 | Achanak dar, chup rehna ya body par nishan | "Akele mein baat karte hain. Childline 1098 hai, aur free hai." |
 !caution Parents ko kabhi mat boliye ki bachche ka chart father, mother ya bhai ke liye kharab hai. Aisi baat bachche ke saath zindagi bhar rehti hai. Bachche ko vrat rakhne ko kabhi mat kahiye.
 ## Budhe log
-Budhe log aksar dard chhupa lete hain, kyunki woh kisi par bojh nahi banna chahte. Roz ki life ke chhote question poochhiye.
+Budhe log aksar dard chhupa lete hain, kyunki woh kisi par bojh nahi banna chahte. Roz ki life ke chhote question poochiye.
 %cards 2 || {g}Safe ghar :: Bathroom ke raste mein light hai? Toilet ke paas handle hai? Ek baar girne se sab badal sakta hai. || {b}Medicines :: Kya ek insaan likhi hui list rakhta hai? Kya saare doctors wahi list dekhte hain? || {y}Khana aur paani :: Kya woh akele khate hain? Protein aur paani poora hai? || {p}Company :: Roz unse kaun baat karta hai? Akelapan neend aur hunger kharab karta hai.
 | Budhe insaan mein sign | Aap kya kahenge |
 | Achanak confusion, bina bukhar ke bhi | "Aaj hi hospital jaaiye." |
 | Girne ke baad hip mein dard | "Unhe chalaiye mat. 112 par call kijiye." |
 | Apne logon ke naam bhoolna | "Memory check ke liye doctor ko dikhaiye." |
 | Family mein kisi se dar, ya paisa gayab | "Senior citizens helpline 14567 hai. Yeh free hai." |
-!example Beta poochhta hai, "Father kitna jeeyenge?" Aap kahiye, "Yeh koi chart nahi bata sakta. Par mujhe dikh raha hai ki aapko unki kitni chinta hai. Unka din kaisa jata hai? Shaam ko unke saath kaun baithta hai?"
+!example Beta poochta hai, "Father kitna jeeyenge?" Aap kahiye, "Yeh koi chart nahi bata sakta. Par mujhe dikh raha hai ki aapko unki kitni chinta hai. Unka din kaisa jata hai? Shaam ko unke saath kaun baithta hai?"
+## Bachche ke chart mein yeh dikhe to
+
+%list child
+!if {Jupiter@angle or Venus@angle or Mercury@angle} Guru, Shukra ya Budh angle mein hai :: Bachcha achhe se protected hai. Normal care rakhiye. ^ Brihat Parashara Hora Shastra 10.2 =+2
+!if Chandra poora ya badhta hua hai, aur gentle planets ke saath hai :: Bachcha achhe se khata aur sota hai. Yahi time rakhiye. ^ Brihat Parashara Hora Shastra 10.2 =+2
+!if {Moon=weak} :: Neend aur khana irregular hain. Shaam ko shaant rakhiye. ~~ {Jupiter>Moon} ^ Phaladeepika 14.3 =-1
+!if {Mercury=weak} :: Bolne, skin ya attention ke liye patience chahiye. Roz saath mein zor se padhiye. ~~ {Jupiter>Mercury} ^ Phaladeepika 14.5 =-1
+!if {Mars@1,3} :: Bachcha himmat wala hai aur aksar girta hai. Sharp aur garam cheezein lock karke rakhiye. ^ Brihat Jataka 20.6 =~2
+!if {Saturn@1,4} :: Bachcha dheere khulta hai, aur use sardi lag sakti hai. Warmth aur khel dijiye. ~~ {Jupiter>Saturn} ^ Modern practice =-2
+!if {L1@6,8,12} :: Bachche ko ek fixed doctor chahiye. Vaccine card sambhal kar rakhiye. ~~ {Jupiter>L1} ^ Brihat Parashara Hora Shastra 12.1 =-3
+!if {L10@1} :: Shuru ke saal weak hain, aur baad ke saal behtar. Khane mein patience rakhiye. ^ Brihat Parashara Hora Shastra 24.109 =~3
+!if {L2@9} :: Shuru ke saal weak hain, aur baad ke saal behtar. Khane mein patience rakhiye. ^ Brihat Parashara Hora Shastra 24.21 =~3
+!if {Sun@9} :: Bachpan weak hai, aur jawaani steady hai. Dhoop aur khel dijiye. ^ Mansagari, chapter 2 =~2
+!if {benefic@1,2,3,4} :: Shuru ki life comfortable hai. Bachche ko share karna sikhaiye. ^ Jataka Tattva, section F, verses 35 to 46 =+2
+## Badi age ke insaan ke chart mein yeh dikhe to
+
+%list older-person
+!if {Saturn=strong} :: Endurance achhi hai, aur insaan ko order pasand hai. Yahi time rakhiye. ^ Phaladeepika 14.8 =+1
+!if {Saturn=weak} :: Joints, daanton aur akelepan ko care chahiye. Aksar milne jaaiye, aur floor aur light theek karwaiye. ^ Phaladeepika 14.8 =-1
+!if {Sun=weak} :: Energy, aankhon aur heart area ke normal tests chahiye. Subah ki dhoop mein saath baithiye. ^ Phaladeepika 14.2 =-1
+!if {Moon=weak} :: Neend aur memory badalti hain. Raat ko ek light jalti rakhiye. ^ Phaladeepika 14.3 =-1
+!if {Mercury=weak} :: Words aur medicines bhool jaate hain. Hafte wala pill box use kijiye. ^ Phaladeepika 14.5 =-1
+!if {Jupiter>1 or Jupiter>Moon} Guru house 1 ya Chandra ko dekhta hai :: Faith aur family strength dete hain. Insaan se boliye ki woh bachchon ko kuch sikhaye. ^ Brihat Parashara Hora Shastra 10.2 =+1
+!if {L1+Saturn} :: Subah body stiff rehti hai. Safe movement ke liye physiotherapist se poochiye. ~~ {Jupiter>L1} ^ Jyotish mein Rog Nidan, page 64 =-3
+!if {Rahu@1,8,12} :: Naye videos aur naye ilaaj insaan ko attract karte hain. Ek doctor aur medicines ki ek list rakhiye. ~~ {Jupiter>Rahu} ^ Modern practice =-2
+### Age aur planet ke special combinations
+
+%list age-combinations
+!combo Is age ka planet Strong hai, aur uska period chal raha hai :: Health ke liye yeh achhe saal hain. ^ Brihat Jataka 8.9 =+3
+!combo Is age ka planet Weak hai, aur uska period chal raha hai :: Ages ki table wali habit abhi sabse zaroori hai. ^ Brihat Jataka 8.9 =-3
+!combo Is age ka planet house 6 ya 8 ka lord hai :: Is age ke check-ups taalne nahi chahiye. ^ Modern practice =-2
+!combo Is age ka planet chart ka helper hai :: Har baat isi planet se shuru kijiye. ^ Modern practice =+2
+**Ise weigh kaise karein.** Barah saal se chhote bachche ke liye sirf support wali lines aur habits use kijiye. Bachche ke liye pressure kabhi nahi jodte. Badi age ke insaan ke liye age khud har planet se bhaari hai. 75 saal ka normal check-up har chart ke saath chahiye.
+## Is topic ki remedies
+Jo line client ke liye fit ho, woh ek line lijiye. Agar finding ke peeche ek weak planet hai, to uski jagah Chapter 34 se us planet ki remedy bhi le sakte hain.
+!rem child-plant | Client ek bachcha hai :: Bachcha parent ke saath har subah ek plant ko paani de. ~w Chandra bachpan ke saalon ka ruler hai, aur pyaar bhari care se badhta hai. ~d Yeh chhah weeks kijiye. ~! Yeh ek game hai, punishment wali duty nahi. ^ Modern practice
+!rem ten-minutes | Client budhe hain aur aksar akele rehte hain :: Family ka koi chhota member roz das minute unke saath baithe ya baat kare. ~w Shani budhape ka ruler hai, aur akelapan uska sabse bada bojh hai. ~d Yeh 40 din tak kijiye. ~! Achanak confusion ho ya woh gir jaayein to usi din hospital jaaiye. ^ Modern practice
 ## Practice
 ?? Aath saal ki age ka planet kaun sa hai, aur is age ko kya chahiye? :: 3 se 12 saal Budh ke hain. Is age mein khelna, bolna aur seekhna chahiye.
 ?? Client 71 ka hai. Chart mein kaun sa planet dekhenge? :: Shani, kyunki 70 ke baad ki life uski hai.
 ?? Maa kehti hai, "Mujhe bataya gaya ki mera beta kharab nakshatra mein janma hai aur father use na dekhein." Kya kahenge? :: "Yeh baat mat maniye. Bachche ko dono parents chahiye. Mann ki shaanti ke liye birthday par prayer kijiye, aur vaccines poore rakhiye."
 ?? Ek budhe aadmi subah se achanak confused hain. Family remedy maang rahi hai. Kya karenge? :: Usi din hospital bhejenge. Achanak confusion infection, kam salt, stroke ya kisi medicine se ho sakta hai.
+!together Budhe insaan ke chart mein support kaafi bada hai :: Steady time aur company ki baat kijiye, aur age ke saare check-ups rakhiye. ^ Modern practice
+!together Budhe insaan ke chart mein pressure kaafi bada hai :: Ghar safe banaiye, aur medicines ki list ek insaan rakhe. ^ Modern practice
+!together Budhe insaan ke chart mein support aur pressure paas paas hain :: Pehle age ka check-up, phir unki strength ki baat kijiye. ^ Modern practice
+!together Age ka planet strong hai, aur uska period chal raha hai :: Yeh health banane ke achhe saal hain. ^ Modern practice
+!together Age ka planet weak hai, aur uska period chal raha hai :: Is age ki habit abhi sabse zaroori hai. ^ Modern practice
+!together Bachche ke chart mein pressure bhi hai aur support bhi :: Sirf support aur habits use kijiye. ^ Modern practice
+!mistake Parents ko bolna ki bachcha father ke liye bura hai. :: Aisi line kabhi mat boliye. Bachche ko dono parents chahiye.
+!mistake Barah saal se chhote bachche ka pressure jodna. :: Sirf gifts aur routine ki baat kijiye.
+!mistake Parent kitna jiyenge, iska answer dena. :: Unke din aur company ke baare mein poochiye.
+!point Har age ka apna planet aur apni need hoti hai.
+!point Budhe insaan ke liye age kisi bhi planet se bhaari hai.
+!point Budhe insaan mein achanak confusion ho to aaj hi hospital chahiye.

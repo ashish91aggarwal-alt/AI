@@ -33,6 +33,42 @@ Both have the lord in an angle. The difference is strength. Harish must build hi
 Look at the sign in which the lord of house 1 stands. The lord of that sign is its host. If the host is in house 6, 8 or 12, the body has a thin base even when the first lord looks fine.
 !rule Sarvartha Chintamani 2.75 :: If the lord of the sign holding the lord of house 1 is in house 6, 8 or 12, the body is thin and weak. ~~ The rule becomes weaker when the lord of house 1 is strong or a benefic looks at house 1.
 For Harish, Saturn is in Aries. Mars, the lord of Aries, is in house 8. So this rule applies to him. For Geeta, Saturn is in Libra. Venus, the lord of Libra, is in house 5, so the rule does not apply.
+## If the lord of house 1 meets this condition
+
+%list lord-1
+!if {L1@1} :: Health is sound, and strength returns quickly. ^ Brihat Parashara Hora Shastra 24.1 =+3
+!if The lord of house 1 is in its own D9 sign, or a gentle planet joins or looks at it :: The body feels well. ^ Brihat Parashara Hora Shastra 12.1 to 12.4 =+3
+!if {L1=exalted} :: The person moves with confidence and has reserve energy. ^ Brihat Parashara Hora Shastra 12.1 to 12.4 =+3
+!if {L1=debilitated} :: The person has to save energy and plan rest. ~x the debilitation is cancelled ^ Brihat Parashara Hora Shastra 12.1 =-3
+!if {L1=combust} :: The person does not notice tiredness in time. ~~ {L1=own or L1=exalted} ^ Brihat Parashara Hora Shastra 12.1 =-3
+!if {L1=retrograde} :: Old habits and old troubles return, so written notes help. ^ Modern practice =~1
+!if {L1=enemy} :: The place of work or living does not suit the body. ^ Brihat Parashara Hora Shastra 12.1 =-2
+!if {L1+L6} :: Small troubles repeat. In house 6 or house 1 the person can also stay healthy, so check strength. ~~ {L1=strong} ^ Jyotish mein Rog Nidan, page 76 =-3
+!if {L1+L8} :: Recovery takes time, and check-ups must be regular. ~~ {Jupiter>L1} ^ Modern practice =-3
+!if {L1+L12} :: Sleep and rest decide health. ~~ {Venus>L1} ^ Modern practice =-3
+!if {L1+Saturn} :: Joints, gas and dryness need daily care. ~~ {Jupiter>L1} ~x {Saturn=own or Saturn=exalted} ^ Jyotish mein Rog Nidan, page 64 =-3
+!if {L1+Rahu} :: Health changes suddenly, so do not delay the doctor. ~~ {Jupiter>L1} ^ Jyotish mein Rog Nidan, page 68 =-3
+!if {L1+Ketu} :: Small signs are ignored, and they come suddenly. ~~ {Jupiter>L1} ^ Jyotish mein Rog Nidan, page 72 =-3
+!if {L1+Jupiter} :: The body is protected and heals well. ~~ {Jupiter=combust} ^ Bhavartha Ratnakara 5.4 =+3
+!if {L1@Aries,Gemini,Virgo,Scorpio & Mercury>L1} :: The face, skin and mouth need care. ~~ {Jupiter>L1} ^ Jataka Tattva, section C, verses 13 to 17 =-3
+!if Gentle planets stand on both sides of it :: Help comes in time. ^ Phaladeepika 6.11 =+2
+!if Harsh planets stand on both sides of it :: The person feels surrounded by duties and rests too little. ~~ Jupiter looks at the lord of house 1 ^ Phaladeepika 6.11 =-2
+## Special combinations of house 1
+
+%list lord-1-combinations
+!combo {L1@8 & L1+malefic} :: Appetite is poor and the skin needs care. ~~ {Jupiter>L1} ^ Jataka Tattva, section R, verse 65 =-4
+!combo {L1+Mars & L1@6,8,12} :: Swelling and injury need attention, so safety habits come first. ~~ {Jupiter>L1} ^ Jataka Tattva, section H, verse 17 =-4
+!combo {L1@6,8,12 & L1+malefic & !Jupiter>L1} The lord of house 1 is in house 12, 6 or 8 with a harsh planet :: Health needs steady help and not a quick cure. ^ Brihat Parashara Hora Shastra 12.1 =-4
+!combo {L1@1,4,5,7,9,10 & L1@1,4,5,7,9,10} The lord of house 1 is in house 1, 4, 5, 7, 9 or 10 :: The person stays free of ailments for the most part. ^ Jataka Parijata 11.33 =+3
+!combo {L1@1 & dasha=L1} :: There may be bodily strain, but recovery and happiness follow. ^ Jataka Parijata 14.57 =~4
+!combo The lord of house 1 is in the same sign in D9, and it is in an angle :: This is the strongest single support for the body. ^ Brihat Parashara Hora Shastra 36.38 =+5
+**When two lines disagree.** The books themselves disagree about the lord of house 1 in house 6. Brihat Parashara Hora Shastra 12.1 gives less comfort. Hora Ratnam and Mansagari give freedom from illness and strength over enemies. The strength of the planet decides. A Strong lord in house 6 is a fighter who wins. A Weak lord in house 6 is a fighter who needs help.
+### House 1 of Geeta, weighed
+%reading chart=geeta list=lord-1,lord-1-combinations
+You say, "Your body has a strong base. The normal check-ups are enough."
+### House 1 of Nisha, weighed
+%reading chart=nisha list=lord-1,lord-1-combinations
+The moment you see fewer than 3 points, you stop. You talk about daily habits, and you do not call the body weak.
 ## Practice
 %kundli s=280 chart=suresh hl=1g,10b,6r,8r,12r || **Suresh** was born on 30 December 1980 at 08:00 in Ahmedabad. His rising sign is Sagittarius. // Do the five checks. Then find the host of the lord of house 1.
 %blank 4
@@ -40,3 +76,16 @@ For Harish, Saturn is in Aries. Mars, the lord of Aries, is in house 8. So this 
 ?? Who sits in house 1, and who looks at it? :: The Sun and Mercury sit in it. Nobody looks at it. One planet is harsh and one is gentle.
 ?? Who is the host of Jupiter, and where is it? :: Jupiter is in Virgo, so the host is Mercury. Mercury is in house 1, so the rule of the thin base does not apply.
 ?? Put this into one sentence for Suresh. :: "Your base is fair, and work is where your energy goes, so please write your rest and your meals into your working day."
+!together The support of house 1 is much bigger :: Say, "Your body has a strong base." The normal check-ups are enough. ^ Modern practice
+!together The pressure of house 1 is much bigger :: Say that the body asks for fixed hours of sleep and food, and suggest a full check-up. ^ Modern practice
+!together Support and pressure of house 1 are close :: The strength is real, and it lasts only with rest. ^ Modern practice
+!together The lord of house 1 is Strong, and it sits in house 6 :: The person is a fighter who wins. ^ Modern practice
+!together The lord of house 1 is Weak, and it sits in house 6 :: The person is a fighter who needs help and fixed hours. ^ Modern practice
+!together The lord is in an angle, but its host is in house 6, 8 or 12 :: The body looks firm, and its base is thin. Rest and food come first. ^ Modern practice
+!together The lord is with a harsh planet, and Jupiter looks at it :: The pressure is present, and protection makes it lighter. ^ Modern practice
+!mistake You give bad news when the lord is in house 6, 8 or 12. :: It happens in about one chart out of four. Give a habit and no bad news.
+!mistake You read the place of the lord and forget its strength. :: Read the place, the strength and the company together.
+!mistake You forget the host of the lord. :: Check the lord of the sign in which the lord of house 1 stands.
+!point House 1 is the body, and its lord carries the body through life.
+!point An angle or a trine gives ease.
+!point Fewer than 3 points mean that you talk about daily habits only.
