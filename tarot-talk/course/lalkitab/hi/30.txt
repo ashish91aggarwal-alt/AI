@@ -11,6 +11,18 @@ Isliye yearly chart ko kabhi akela mat padhiye. Har baar poochiye: birth par is 
 | Yeh weak hai. | Yeh weak hai. | Is area ko chhota aur simple rakhiye. Ek remedy kijiye. |
 ## Ek saal ke saat steps
 %steps Running year aur uski dates likhiye || 35 year cycle ka ruler likhiye || Yearly chart banaiye || House 1 padhiye, phir house 7, 8 aur 11 || Strong aur weak houses wale planets mark kijiye || Surya ke house se mahina nikaliye || Ek habit aur ek remedy chuniye
+%% cond
+## Agar yeh ho, to yeh matlab
+%list a-planet-at-birth-and-in-the-year | Birth mein aur saal mein planet
+!if Planet is saal house 1 mein aata hai :: Yeh pehle us house par kaam karta hai jismein birth ke waqt baitha tha. ~n Dono houses dekhiye. ^ Lal Kitab 1952, pages 147 to 170 =~2
+!if 35 saal ke cycle ka ruler strong house mein aata hai :: Do clocks ek hi baat kehti hain, aur aap saaf bol sakte hain. ~n Ek akeli clock sirf chhota signal hai. ^ Lal Kitab 1952, pages 147 to 170 =+2
+%list a-planet-at-birth-and-in-the-year-combinations | Special combinations
+!combo Planet birth mein strong hai, aur saal mein bhi strong hai :: Is saal uska promise dikhta hai. ~n Client se kahiye ki is matter ke liye yeh saal use kare. ^ Lal Kitab 1952, pages 147 to 170 =+3
+!combo Planet birth mein strong hai, aur saal mein weak hai :: Is saal uska promise aaram karta hai. ~n Jo hai use bachaiye aur kuch bada shuru mat kijiye. ^ Lal Kitab 1952, pages 147 to 170 =~3
+!combo Planet birth mein weak hai, aur saal mein strong hai :: Uske matter ko sudhaarne ke liye yeh achha saal hai. ~n Remedy ka sabse achha mauka abhi hai. ^ Lal Kitab 1952, pages 147 to 170 =+3
+!combo Planet birth mein weak hai, aur saal mein bhi weak hai :: Is saal uske matter ko care chahiye. ~n Matter ko chhota rakhiye aur ek remedy chuniye. ^ Lal Kitab 1952, pages 147 to 170 =-3
+!combo Ruler strong hai, aur saal ke house 1 ka planet weak hai :: Lamba time achha hai, aur yeh saal dheema hai. ~n Ek saal ke patience par baat kijiye. ^ Lal Kitab 1952, pages 147 to 170 =~3
+%% end cond
 ## Example: Meera ka saal 35
 Meera ka birth 14 August 1992 ko hua. Saal 35 14 August 2026 se 13 August 2027 tak hai. Running year 34 aur 35 par Budh rule karta hai.
 %pair who=meera c1=Meera_birth_par y2=35 c2=Meera_saal_35_mein

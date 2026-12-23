@@ -30,6 +30,18 @@ Dono hon, to chart pious hai. Sirf ek ho, to sirf wahi planet apna promise rakht
 ## Adult chart
 !rule Lal Kitab ke Arman (1940), section 12 :: Saare planets us saal se adult gine jaate hain jab yearly chart mein Surya pehli baar house 1 mein aata hai. Birth par Surya house 1, 5 ya 11 mein ho, to woh birth se hi adult hain.
 Woh saal kaise nikaalna hai, yeh aap Chapter 28 mein seekhenge.
+%% cond
+## Agar yeh ho, to yeh matlab
+%list the-whole-chart | Poora chart
+!if House 10 mein enemies saath baithe hain :: Chart blind hai. Bade decisions mein judgement weak hoti hai. ~n Chandra batata hai ki insaan ise kaise sambhalega. ^ Lal Kitab 1952, pages 42 to 47, 169, 229 and 230 =-2
+!if House 1, 4, 7 aur 10 khaali hain, ya unmein sirf Shani, Rahu, Ketu ya akela Budh hai :: Chart minor hai, aur 12 tak luck sure nahi hota. ~n Doosron ki help poori life kaam aati hai. ^ Lal Kitab 1952, pages 42 to 47, 169, 229 and 230 =~2
+!if {Sun@1,5,11} Surya house 1, 5 ya 11 mein hai :: Chart birth se adult hai. ~n Baaki charts mein yeh tab shuru hota hai jab Surya house 1 mein aata hai. ^ Lal Kitab 1952, pages 42 to 47, 169, 229 and 230 =+2
+!if Birth chart mein saare planets weak hain :: Insaan mein bahut logon ka saamna karne ki himmat hai, aur results bahut achhe hain. ~n Weak chart se client ko mat daraiye. ^ Lal Kitab 1952, pages 42 to 47, 169, 229 and 230 =+2
+!if Surya akela hai :: Insaan apne kaam se rich hota hai. ~n Akela Guru insaan ko kabhi nuksan nahi karta. ^ Lal Kitab 1952, pages 42 to 47, 169, 229 and 230 =+2
+%list the-whole-chart-combinations | Special combinations
+!combo {Sun@4 & Saturn@7} Surya house 4 mein hai, aur Shani house 7 mein hai :: Chart half-blind hai. ~n Achha kaam raat mein aur mushkil kaam din mein karna help karta hai. ^ Lal Kitab 1952, pages 42 to 47, 169, 229 and 230 =~4
+!combo Shani Guru ke saath ya house 11 mein hai, aur Rahu ya Ketu house 4 mein ya Chandra ke saath hai :: Chart pious hai, aur Shani, Rahu aur Ketu nuksan nahi karte. ~n Yeh nuksan na karne ka promise hai, rich hone ka nahi. ^ Lal Kitab 1952, pages 42 to 47, 169, 229 and 230 =+3
+%% end cond
 ## Practice
 %teva who=harish s=260 || Yeh Harish ka chart hai. Pehle house 10 dekhiye, phir house 4.
 ?? Harish ke chart ka type kya hai? :: House 10 mein Guru aur Shukra hain. Guru Shukra ko enemy maanta hai, isliye chart blind hai.

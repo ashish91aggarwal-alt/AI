@@ -51,3 +51,12 @@ The answers of the drills are worked out by `drills.js` from `lk.js`, so they fo
 | Practice, Set 5 | Moon chart was called Chandra chart | Moon chart, as in Ch 29 |
 | Practice, drills | Month and mahina were both used | Mahina everywhere |
 | Practice, Sets 5 and 8 | Two planet names touched in the head of a narrow table | Smaller head in both editions |
+
+### Hinglish condition lists
+
+| Place | Mistake or gap | Fix |
+| --- | --- | --- |
+| Ch 4 to 40, Hinglish | The condition lists, special combinations and weighing were only in English | The same 611 conditions in the same order, with the same sources and points |
+| Ch 9 and 10, Hinglish | Soya planet and doubtful result were explained here, although Ch 4 now uses them first | Explained in Ch 4, repeated as plain sentences here |
+| Ch 25, Hinglish | Two old tables repeated the new list | Replaced by the list |
+| Ch 11, 17, 18, 24, 32, both editions, and Ch 22 Hinglish | A list title stood alone at the end of a page | The title moves to the page of its list |

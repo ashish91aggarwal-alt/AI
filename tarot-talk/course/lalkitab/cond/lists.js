@@ -2,6 +2,7 @@
 //   open("en") -> {lists, holds(row,T), weigh(T,house)}. T is a Lal Kitab chart from lk.js, {Sun:6, Moon:4, ...}.
 // A line of en-*.txt is: mark | condition | meaning | what changes it.   mark: g good, r hard, y mixed.   "# 15 | Title | Source" starts a list.
 // The last field may begin with ~+ ~~ ~x ~! ~n. Without a sign the kind is found from its words.
+// The kind of the last field is always taken from the English line.
 // hi-*.txt has the same lines in the same order. A condition that has a code may stay empty there, because its sentence is made here.
 const fs=require("fs"),path=require("path"),L=require("../lk");
 const PL="Sun|Moon|Mars|Mercury|Jupiter|Venus|Saturn|Rahu|Ketu",ALL=PL.split("|"),HP={Sun:"Surya",Moon:"Chandra",Mars:"Mangal",Mercury:"Budh",Jupiter:"Guru",Venus:"Shukra",Saturn:"Shani",Rahu:"Rahu",Ketu:"Ketu"};
@@ -44,9 +45,9 @@ const read=lang=>{const out=[];for(const file of ["grammar","planets","pairs","t
  if(en.length!==tx.length)throw Error(`${lang}-${file}.txt has ${tx.length} lines, the English file has ${en.length}`);
  tx.forEach((l,i)=>{const e=en[i],at=`${lang}-${file}.txt:${i+1}`,h=l.match(/^# (\d+) \| (.+?) \| (.+)$/);if(l.trim()&&e[0]!==l[0])throw Error(at+" does not begin like the English line");
   if(h){const [,ch,q,src]=e.match(/^# (\d+) \| (.+?) \| (.+)$/);cur={ch:+ch,id:q.toLowerCase().replace(/[^a-z]+/g,"-").replace(/^-|-$/g,""),title:h[2],src,rows:[]};out.push(cur);return;}
-  if(!/^[gry] \| /.test(l))return;const [k,c,mean,nt=""]=l.split(" | ").map(x=>x.trim()),ec=e.split(" | ")[1].trim(),z=condition(ec);
+  if(!/^[gry] \| /.test(l))return;const [k,c,mean,nt=""]=l.split(" | ").map(x=>x.trim()),sign=(note(e.split(" | ")[3]||"").trim().match(/^~[+~x!n]/)||["~n"])[0],ec=e.split(" | ")[1].trim(),z=condition(ec);
   const words=c?c.replace(/\.$/,""):z&&lang==="hi"?z.hi[0].toUpperCase()+z.hi.slice(1):"";if(!words||!mean)throw Error(at+" is not complete");
-  const parts=z?z.code.split(" or ")[0].split(" & ").length:0;cur.rows.push({ch:cur.ch,list:cur.id,tone:{g:"+",r:"-",y:"~"}[k],words,mean,note:note(nt).trim(),code:z&&z.code,look:!!z&&/>/.test(z.code),combo:z?parts>1:/, and /.test(ec),pts:points(z,/, and /.test(ec)),ps:z?planets(z.code):[]});});}
+  const parts=z?z.code.split(" or ")[0].split(" & ").length:0;cur.rows.push({ch:cur.ch,list:cur.id,tone:{g:"+",r:"-",y:"~"}[k],words,mean,note:nt&&sign+" "+nt.replace(/^~[+~x!n] /,""),code:z&&z.code,look:!!z&&/>/.test(z.code),combo:z?parts>1:/, and /.test(ec),pts:points(z,/, and /.test(ec)),ps:z?planets(z.code):[]});});}
  // the nine planet chapters go through the houses in order
  const key=r=>{const m=(r.code||"").match(/^[A-Z]\w+@(\d+)/);return m?+m[1]:99;};for(const l of out)if(l.ch>14&&l.ch<24)l.rows=l.rows.map((r,i)=>[r,i]).sort((a,b)=>key(a[0])-key(b[0])||a[1]-b[1]).map(x=>x[0]);
  return out;};

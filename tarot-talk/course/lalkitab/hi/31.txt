@@ -13,6 +13,16 @@ Har debt mein ek planet pareshan hota hai. Debt tab hai jab use disturb karne wa
 !rule Lal Kitab 1952, page 125 :: Debt sirf birth chart se dekha jaata hai, yearly chart se kabhi nahi. Uska weight tabhi hai jab house 9 ya house 12 bhi disturbed ho.
 %steps Kya debt hai? :: Upar ki table use kijiye. || Kya house 9 ya 12 disturbed hai? :: Wahan owner ka enemy, debilitated planet, ya weak house wale Rahu aur Ketu dekhiye. Dono houses shant ya khaali hon, to debt halka rehta hai. || Kya problem family mein dohrati hai? :: Poochiye ki kya do ya zyada blood relatives ko wahi difficulty hai. 1952 ki book ke rule mein kai relatives ke charts mein wahi planet disturbed hota hai.
 Teeno answer haan hon, tabhi debt ki baat kijiye.
+%% cond
+## Agar yeh ho, to yeh matlab
+%list family-debts | Family debts
+!if Kai relatives ke chart mein wahi planet disturbed hai :: Debt family ka hai, ek insaan ka nahi. ~n Family ka kaam sab milkar karte hain. ^ Lal Kitab 1952, pages 117 to 126 =-2
+!if Debt wala planet 35 saal ke doosre round mein hai :: Guru nuksan ki kami poori karta hai. ~n Kisi khaas kaam ki zaroorat nahi. ^ Lal Kitab 1952, pages 117 to 126 =+2
+%list family-debts-combinations | Special combinations
+!combo Table mein debt hai, aur house 9 aur 12 shant hain :: Debt halka hai. ~n Yeh baat mat chhediye. ^ Lal Kitab 1952, pages 117 to 126 =~3
+!combo Table mein debt hai, aur house 9 ya 12 bhi disturbed hai :: Debt mein weight hai. ~n Poochhiye ki kya relatives ko bhi yahi mushkil hai. ^ Lal Kitab 1952, pages 117 to 126 =-3
+!combo Rahu house 12 mein aur Ketu house 6 mein hai, aur koi achha planet house 3 se 8 ko support nahi karta :: Debt sirf duniya ke matters ko chhoota hai. ~n Mann ki shanti par asar nahi hota. ^ Lal Kitab 1952, pages 117 to 126 =~3
+%% end cond
 ## Example: Rohan
 %teva who=rohan s=260 hl=5g || Shukra house 5 mein hai. // House 5 do debts mein aata hai, isliye Shukra dono ko chhoota hai. // House 9 aur 12 khaali hain.
 %data debts_rohan

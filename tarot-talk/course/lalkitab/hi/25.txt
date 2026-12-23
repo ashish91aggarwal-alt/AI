@@ -4,36 +4,49 @@
 ## Padhne ka order
 %steps Owner dhoondhiye :: Kya is house ka owner group mein hai? Haan, to wahi leader hai. || Sabse strong planet dhoondhiye :: Fixed ya exalted house wala planet dekhiye. || Jo pehle se jude hain unhe jodiye :: Do planets jo milkar teesra banate hain, ek awaaz ki tarah kaam karte hain. || Jhagda dhoondhiye :: Jo planet kisi ko enemy maanta hai, use mark kijiye. || Ek sentence boliye :: House ki baat, leader aur jhagde ka naam lijiye.
 !rule Lal Kitab, third part (1941), page 366 :: Jis house mein paanch ya zyada planets milte hain, woh panchayat hai, yani gaon ki meeting. Wahan Shukra aur Guru, Shani, Rahu aur Ketu ke saath hon, to insaan simple aur bahut lucky hota hai.
-## 1941 ki book ke groups
-| Teen planets | Book mein kya likha hai |
-| Guru, Surya, Chandra | Insaan ka luck achha hota hai. |
-| Guru, Surya, Budh | Yeh high position ka combination hai. |
-| Guru, Chandra, Shani | Dosti bahut logon ko uthati hai. House 9 exception hai. |
-| Guru, Mangal, Chandra | Teeno excellent result dete hain, jaise teen bade trees ek hokar badhte hain. |
-| Guru, Shani, Shukra | Har haal mein result achha hai. Bahut zyada mauj aur baaton se nuksan hota hai. |
-| Surya, Guru, Shani | Insaan ko har jagah respect milti hai. |
-| Surya, Guru, Shukra | Luck shaadi ke din se jaagta hai. |
-| Surya, Budh, Shani | Surya ke achhe houses mein business aur dimaag ka kaam badhta hai. Shani ke achhe houses mein property badhti hai. |
-| Surya, Mangal, Budh | Dil strong hota hai. Use achhe kaam mein lagana insaan ko khud chunna hai. |
-| Surya, Mangal, Shani | Paisa achha hota hai. |
-| Shukra, Budh, Shani | Insaan duniya ke comforts enjoy karta hai. |
-| Shukra, Mangal, Shani | Mangal double achha ho jaata hai. |
-| Chandra, Mangal, Budh | Paisa aur health achhe hain, sabse zyada house 1, 4 aur 5 mein. |
-| Chandra, Mangal, Shani | Paise se zyada dikhawa hota hai, aur relatives usme se bahut use karte hain. |
-| Chandra, Shukra, Budh | Bachchon, kaam aur business se khushi der se aati hai. |
-| Chandra, Shukra, Surya | Paisa lehron mein aata hai. |
-| Guru, Shukra, Budh | Shaadi mein rukawat aati hai, jisme patience chahiye. |
-^ Lal Kitab, third part (1941), from page 354 to page 362
-| Rahu ya Ketu wale groups | Book mein kya likha hai |
-| Rahu, Surya, Chandra | Kuch time ke liye paisa aur mann ki shanti dono weak hote hain. |
-| Rahu, Chandra, Guru | Chandra aur Guru kharab nahi hote, par shaadi ka comfort halka hota hai. |
-| Rahu, Shukra, Budh | Shaadi ko special care chahiye. |
-| Ketu, Surya, Chandra | Paisa hota hai, par shanti nahi. |
-| Ketu, Shukra, Budh | Shaadi aur family life ko special care chahiye. |
-| Ketu, Mangal, Shani | Mangal hard ho jaata hai. |
-| Ketu, Surya, Budh | Bhanje aur bhatije help lete hain aur lautaate nahi. |
-^ Lal Kitab, third part (1941), from page 337 and from page 351
-!caution Purani book mein kuch groups ke liye hard words hain. Unhe care aur time ki language mein badaliye, jaise is table mein hai. "Shaadi ko special care chahiye" kaam ki baat hai. "Aapki shaadi tootegi" cruel hai, aur koi chart iska proof nahi hai.
+%% lists here
+%% cond
+## Agar yeh ho, to yeh matlab
+%list three-planets | Teen planets
+!if Teen ya zyada planets ek friend ko dekhte hain :: Friend kharab nahi hota aur result apne house ko de deta hai. ~n Friend soya ho, to pehle use jagaiye. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =+2
+!if Teen ya zyada planets ek enemy ko dekhte hain :: Enemy khud kharab hota hai, par apne house ke matters ko bachata hai. ~n House aur planet ko alag alag padhiye. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =~2
+!if {Jupiter+Sun+Moon} Guru, Surya aur Chandra saath mein hain :: Insaan lucky hai. ~n Teeno steady hone chahiye. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =+4
+!if {Jupiter+Sun+Mercury} Guru, Surya aur Budh saath mein hain :: Yeh high position ka combination hai. ~n Teeno steady hone chahiye. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =+4
+!if {Jupiter+Moon+Saturn} Guru, Chandra aur Shani saath mein hain :: Dosti bahut logon ko upar uthati hai. ~n House 9 mein yeh rule nahi chalta. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =+4
+!if {Jupiter+Venus+Mercury} Guru, Shukra aur Budh saath mein hain :: Shaadi mein der aur chhoti pareshaniyan aati hain. ~n House 7 dhyan se padhiye. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =-4
+!if {Jupiter+Saturn+Venus} Guru, Shani aur Shukra saath mein hain :: Har haalat mein result bahut achha hai, sabse zyada house 9 mein. ~n Bina soche bolne se nuksan hota hai. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =+4
+!if {Sun+Jupiter+Saturn} Surya, Guru aur Shani saath mein hain :: Insaan ko har jagah izzat milti hai, sabse zyada house 6 mein. ~n Guru baaki dono ko shant rakhta hai. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =+4
+!if {Sun+Jupiter+Venus} Surya, Guru aur Shukra saath mein hain :: Shaadi ke din luck jaagta hai. ~n Partner achha nature aur luck laata hai. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =+4
+!if {Sun+Mercury+Saturn} Surya, Budh aur Shani saath mein hain :: Surya ke achhe houses mein business aur mind ka kaam fayda deta hai. Shani ke achhe houses mein property badhti hai. ~n House decide karta hai. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =~4
+!if {Sun+Saturn+Venus} Surya, Shani aur Shukra saath mein hain :: Ghar weak hai, aur partner ko care chahiye. ~n Red floor mat banwaiye. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =-4
+!if {Moon+Venus+Sun} Chandra, Shukra aur Surya saath mein hain :: Paisa ocean ki tarah aata hai aur aakhri daane tak chala jaata hai. ~n Achhe phase mein savings kijiye. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =-4
+!if {Moon+Venus+Mercury} Chandra, Shukra aur Budh saath mein hain :: Life ke pehle half mein kaam aur business dheeme rehte hain. ~n Budh ka kaam help karta hai. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =~4
+!if {Venus+Mercury+Saturn} Shukra, Budh aur Shani saath mein hain :: Insaan ko duniya ke teeno sukh milte hain. ~n Khaane ka ek hissa gaay ko dene se yeh bana rehta hai. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =+4
+!if {Mars+Mercury+Sun} Mangal, Budh aur Surya saath mein hain :: Dil strong hai aur sharaarat ka jawaab de sakta hai. ~n Yeh strength galat jagah bhi use ho sakti hai. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =+4
+!if {Mars+Mercury+Moon} Mangal, Budh aur Chandra saath mein hain :: Paisa aur health achhe hain, sabse zyada house 1, 4 aur 5 mein. ~x Shani, ya house 10 aur 11, ise ulta kar dete hain. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =+4
+!if {Mars+Moon+Jupiter} Mangal, Chandra aur Guru saath mein hain :: Teeno bahut achhe result dete hain, jaise teen pavitra ped jo ek saath badhte hain. ~n Is book mein kuch bhi ise ulta nahi karta. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =+4
+!if {Mars+Moon+Saturn} Mangal, Chandra aur Shani saath mein hain :: Paisa dikhaave ka hai aur relatives ke kaam aata hai. ~n House 3, 4 aur 8 mein sabse zyada nuksan hota hai. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =-4
+!if {Mars+Venus+Saturn} Mangal, Shukra aur Shani saath mein hain :: Achha Mangal double kaam karta hai. ~n Yeh result ghar aur property ko support karta hai. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =+4
+!if {Mars+Saturn+Sun} Mangal, Shani aur Surya saath mein hain :: Paisa achha hai, par log insaan ki baat par doubt karte hain. ~n Saaf boliye aur proof rakhiye. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =~4
+!if {Rahu+Sun+Moon} Rahu, Surya aur Chandra saath mein hain :: Paisa baar baar problem khadi karta hai. ~n Budh ka kaam help karta hai. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =-4
+!if {Rahu+Mercury+Jupiter} Rahu, Budh aur Guru saath mein hain :: Insaan apne upar kam kharch karta hai aur gareeb nahi hai. ~n House 12 mein paise ki sirf chowkidaari hoti hai. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =~4
+!if {Ketu+Sun+Moon} Ketu, Surya aur Chandra saath mein hain :: Paisa hai, par shanti nahi. ~n Budh ka kaam help karta hai. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =-4
+!if {Ketu+Mars+Saturn} Ketu, Mangal aur Shani saath mein hain :: Himmat kam hai, aur Mangal theek kaam nahi karta. ~n Chandra ka kaam Mangal ki help karta hai. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =-4
+!if {Rahu+Moon+Jupiter} Rahu, Chandra aur Guru saath mein hain :: Chandra aur Guru ka achha result bana rehta hai, aur shaadi ka sukh halka hota hai. ~n Partner ko time dena help karta hai. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =~4
+!if {Rahu+Venus+Mercury} Rahu, Shukra aur Budh saath mein hain :: Shaadi ko khaas care chahiye. ~n Baat chhupane se behtar hai ki saaf boliye. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =-4
+!if {Ketu+Venus+Mercury} Ketu, Shukra aur Budh saath mein hain :: Shaadi aur family life ko khaas care chahiye. ~n Family ke safar saath mein plan kijiye. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =-4
+!if {Ketu+Sun+Mercury} Ketu, Surya aur Budh saath mein hain :: Nephews aur nieces help lete hain aur lautate nahi. ~n Utna hi dijiye jitna aap chhod sakte hain. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =-4
+%list three-planets-combinations | Teen planets: special combinations
+!combo Teen ya zyada planets ek house mein hain, aur jis house ko woh dekhte hain woh khaali hai :: Unka result apne hi house mein rehta hai. ~n Kisi aur house ko fayda ya nuksan nahi hota. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =~3
+%list four-and-more-planets | Chaar aur zyada planets
+!if {Moon+Saturn+Venus+Mars} Chandra, Shani, Shukra aur Mangal saath mein hain :: Government se judaav aur aaram milta hai, sabse zyada house 2 mein. ~n Gussa jaldi aata hai. ^ Lal Kitab, third part (1941), pages 364 to 367 =+4
+!if {Moon+Jupiter+Mercury+Saturn} Chandra, Guru, Budh aur Shani saath mein hain :: Achhi company achha naam laati hai, aur buri company bure kaam. ~n Friends is chart ko decide karte hain. ^ Lal Kitab, third part (1941), pages 364 to 367 =~4
+!if {Mars+Saturn+Sun+Mercury} Mangal, Shani, Surya aur Budh saath mein hain :: Chart phati patang jaisa hai, aur chaaron weak hain. ~n Ek time par ek planet ko sudhaariye. ^ Lal Kitab, third part (1941), pages 364 to 367 =-4
+!if {Mars+Moon+Venus+Mercury} Mangal, Chandra, Shukra aur Budh saath mein hain :: Shuru mein chaaron weak hain. ~n Beti ki shaadi se achhe result shuru hote hain. ^ Lal Kitab, third part (1941), pages 364 to 367 =~4
+!if {Moon+Venus+Mercury+Sun} Chandra, Shukra, Budh aur Surya saath mein hain :: Insaan achha hai, achha karta hai aur dono parents ki izzat karta hai. ~n Yahan koi ek planet lead nahi karta. ^ Lal Kitab, third part (1941), pages 364 to 367 =+4
+!if Shukra aur Guru ke saath Shani, Rahu aur Ketu baithe hain :: Insaan simple rehta hai, uska luck bahut achha hai aur ghar mein khushi hai. ~n Yeh gaon ki meeting jaisa chart hai, jise panchayat kehte hain. ^ Lal Kitab, third part (1941), pages 364 to 367 =+2
+%% end cond
+!caution Purani book mein kuch groups ke liye hard words hain. Unhe care aur time ki language mein badaliye. "Shaadi ko special care chahiye" kaam ki baat hai. "Aapki shaadi tootegi" cruel hai, aur koi chart iska proof nahi hai.
 ## Example: Om ka house 4
 %teva who=om s=270 hl=4b,10b || Om ke house 4 mein Surya, Chandra, Budh aur Shukra hain. // Doosri side par sirf house 10 ka Guru hai.
 %steps Owner :: Chandra house 4 ka owner hai, aur yeh uska fixed house bhi hai. Chandra leader hai. || Judi hui awaazein :: Surya aur Shukra Guru banate hain. Budh aur Shukra Surya banate hain. Surya aur Budh good Mars banate hain. || Jhagda :: Surya aur Shukra ek doosre ko enemy maante hain. Shukra aur Budh dono Chandra ko enemy maante hain. || Ek sentence :: Ghar, maa aur property Om ki life ko bharte hain, maa ki awaaz sabse strong hai, aur ghar mein bahut zyada opinions faislon mein delay laate hain.
@@ -48,6 +61,55 @@ Mangal leader hai aur uske paas made Surya khada hai, isliye Riya confident aur 
 ?? Jhagda kahan hai? :: Ketu Chandra aur Mangal ko enemy maanta hai. Mangal Chandra ko friend maanta hai, isliye un dono mein agreement hai.
 ?? Ek sentence boliye. :: Arjun ka luck travel aur advice se aata hai, aur use sunne ke liye gussa aur mood shant rakhna hai.
 ?? 1941 ki book mein panchayat kya hai? :: Yeh woh house hai jisme paanch ya zyada planets milte hain.
+@sec Chart ki lines ka weight
+>> Ab aapke paas houses mein baithe planets aur saath baithe planets ki teen sau se zyada lines hain. Ek chart par inmein se bees ya tees lines sahi baithti hain. Is page par aap ek question ke liye sahi lines chunna aur unhe jodna seekhte hain.
+## Chhe steps
+%steps Question ka house chuniye :: Kaam ka house 10 hai, shaadi ka house 7 hai aur savings ka house 2 hai. Poori table Chapter 33 mein hai. Is house ke planets, iska owner aur ise dekhne wale planets likhiye. || Unki lines lijiye :: Chapter 15 se 25 kholiye aur in planets ki har sahi line likhiye. Do planets wali line tab gini jaati hai jab dono mein se ek is house mein baitha ho ya iska owner ho. Kisi planet ki ek general line aur ek exact line ho, to exact line lijiye. || Combination ko aage rakhiye :: Jab ek line do ya zyada planets ko jodti hai, to unhi planets ki akeli lines chhod dijiye. Nazar wali line kisi line ki jagah nahi leti. || 1 point theek kijiye :: Yeh sirf ek planet wali line ke liye hai. Soye planet ka 1 point kam hota hai. Usi house mein enemy ho, to plus se 1 kam hota hai aur minus mein 1 judta hai. Wahan sirf friend ho, to iska ulta hota hai. Koi line 1 se neeche nahi jaati. || Dono sides jodiye :: Support jodiye aur pressure jodiye. Ek planet dono de, to sirf difference bachta hai. Plus aur minus wali line dono sides mein gini jaati hai. || Answer :: Ek side doosri se kam se kam double ho, to wahi aapka answer hai. Aisa na ho, to dono baatein sach hain, aur aap badi side pehle bolte hain. Total teen points se kam ho, to chart is par bahut kam batata hai.
+^ Chhe steps aur points modern practice hain. Inke peeche ke rules yahan hain: Lal Kitab 1952, pages 37, 47, 98 and 231, and Lal Kitab ke Arman (1940), sections 14, 15 and 18
+!remember Points sahi words chunne mein aapki help karte hain. Yeh luck ko nahi naapte, aur client ko koi number nahi bataya jaata.
+### Rohan kaam ke baare mein poochhta hai, isliye house 10 padhiye
+%teva who=rohan s=250 hl=10b,4b || Pehle lines likhiye, uske baad unhe theek kijiye.
+%% weigh rohan 10
+Shani aur Ketu house 10 mein baithe hain. Iska owner Shani hai. Chandra aur Rahu ise dekhte hain.
+| Chart mein yeh hai{33} | Iska matlab | Points{19} |
+| Chandra house 4 mein hai. | Is chart mein Rahu aur Ketu nuksan nahi karte. **Uske saath baitha Rahu enemy hai.** | +2 (3 − 1) |
+| Rahu house 4 mein hai. | Rahu yahan nuksan na karne ka promise deta hai. | +2 |
+| Rahu Shani ko dekhta hai. | Loha copper ban jaata hai, yani Shani Surya jaisa kaam karta hai. | ±1 |
+| Shani aur Ketu saath mein hain, aur koi aur unke saath nahi hai. | Insaan steady aur lucky hai. | +3 |
+
+**Support: 2 + 2 + 1 + 3 = 8. Pressure: 1.** Support kam se kam double hai, isliye answer achha hai.
+%% end weigh
+!example Aap Rohan se kehte hain: "Aapka kaam steady hai, aur luck iske saath rehta hai. Jo cheezein disturb kar sakti thi woh shant hain, isliye aap kai saal ka plan bana sakte hain."
+### Kabir shaadi ke baare mein poochhta hai, isliye house 7 padhiye
+%teva who=kabir s=250 hl=7b || House 7 bhara hua hai, aur koi ise nahi dekhta.
+%% weigh kabir 7
+Mangal aur Shani house 7 mein baithe hain. Iska owner Shukra hai. Koi planet ise nahi dekhta.
+| Chart mein yeh hai{33} | Iska matlab | Points{19} |
+| Shukra house 11 mein hai. | Paisa aur betiyan saath mein badhte hain, aur mann lattoo ki tarah ghoomta hai. | ±2 |
+| Mangal aur Shani saath mein hain. | Shani ka result double ho jaata hai, aur Rahu decide karta hai ki yeh achha hai ya nahi. | ±3 |
+
+**Support: 2 + 3 = 5. Pressure: 2 + 3 = 5.** Dono sides barabar hain, isliye dono sach hain, apne apne planet ke saalon mein.
+%% end weigh
+Sabse badi line kehti hai ki Rahu decide karta hai, isliye ab Kabir ka Rahu dekhiye. Woh house 10 mein hai, jahan woh Shani ke peeche chalta hai, aur Kabir ka Shani house 7 mein exalted hai. Achhi side aage hai. Saalon ke baare mein bhi dekhiye, kyunki har planet apne time mein bolta hai. Yeh Chapter 26 se 28 mein sikhaya gaya hai.
+### Geeta kaam ke baare mein poochhti hai, isliye house 10 padhiye
+%teva who=geeta s=250 hl=10b,4b || Yahan ek achhi line aur do mushkil lines saath hain.
+%% weigh geeta 10
+Chandra aur Shani house 10 mein baithe hain. Iska owner Shani hai. Surya aur Mangal ise dekhte hain.
+| Chart mein yeh hai{33} | Iska matlab | Points{19} |
+| Surya house 4 mein hai, aur Shani house 10 mein hai. | Insaan do ghar ya do kitchen chalata hai. | ±4 |
+| Surya ya Guru Chandra ko dekhta hai. | Chandra apne aap achha result deta hai. | +1 |
+| Mangal house 4 mein hai. | Gussa ghar ke andar rehta hai, aur kharcha zyada hota hai. **Uske saath baitha Surya friend hai.** | −2 (3 − 1) |
+| Chandra aur Shani house 10 mein hain. | Paani aur paise ke kuein sookh jaate hain. | −4 |
+
+**Support: 4 + 1 = 5. Pressure: 4 + 2 + 4 = 10.** Pressure kam se kam double hai, isliye answer warning ka hai, aur support usme chhoti achhi baat hai.
+%% end weigh
+!example Aap Geeta se yeh nahi kehte ki paisa sookh jaata hai. Aap kehte hain, "Kaam aur ghar dono aapka time maangte hain. Mahina shuru hone se pehle kharch decide kijiye, aur ek din aaram ke liye rakhiye." Mushkil line ab advice ban gayi hai.
+!caution Minus points se kisi ko kabhi mat daraiye. Yeh dikhate hain ki insaan ko kahan care, plan ya simple kaam ki zaroorat hai.
+## Practice
+%teva who=dev s=250 hl=10b || Dev kaam ke baare mein poochhta hai. Answers padhne se pehle house 10 ka weight nikaaliye.
+?? Aap kaun se planets likhte hain? :: Guru house 10 mein hai, Shani iska owner hai, aur house 4 se Chandra aur Shukra ise dekhte hain.
+?? Weight ka result kya hai? :: Support 3 + 2 + 1 = 6 hai, aur pressure bhi 3 + 2 + 1 = 6 hai. Dono sides sach hain. Dev ka ghar shant hai aur kaam mein help karta hai. Use apni padhai poori karni hai aur cash sambhalkar rakhna hai.
+?? Nazar wali line kisi line ki jagah kyun nahi leti? :: Nazar 1 point ka chhota signal hai. Planet ki jagah usse zyada important hai.
 @sec Popular lines aur purani books
 >> Client phone par ek line padhta hai aur darr jaata hai. Us line ko maanne se pehle aap use purani books mein dhoondhte hain. Kabhi woh wahan hoti hai, kabhi uska aadha hissa hota hai, aur kabhi book mein bilkul ulti baat likhi hoti hai.
 Aaj bahut si chhoti lines Lal Kitab ke rules ke naam se chalti hain. In tables ki har line do jagah dhoondhi gayi: 1941 ki Lal Kitab ke third part mein, aur Goswami and Vashisth ki Lal Kitab mein. Tables mein teen columns hain: popular line, books mein kya mila, aur ek sentence jo aap bol sakte hain.
