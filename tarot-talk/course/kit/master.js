@@ -60,7 +60,7 @@ module.exports=(lang,score={})=>{const X=lang==="hi"?HI:EN,W=require("./lang")[l
  const sg=v=>v>0?`+${v}`:v<0?`−${-v}`:"0";
  for(const [n,s] of Object.entries(score)){const cells=(p,place)=>p.why?[...(place?[`${p.house}, ${R[p.sign]}`]:[]),`${sg(p.r)} ${X.why[p.why]}`,place?sg(p.hv):`${sg(p.hv)} (${X.inh(p.house).toLowerCase()})`,sg(p.burnt),[p.plus.length?"+1 "+p.plus.map(q=>P[q]).join(", "):"",p.minus.length?"−1 "+p.minus.map(q=>P[q]).join(", "):""].filter(Boolean).join("; ")||"0",sg(p.total),X.res[p.res]]:[`${p.house}, ${R[p.sign]}`,`${h.lord}: ${P[p.lord]}`,"","","","",X.as(P[p.lord])];
   const hd=place=>row([h.planet,...(place?[`${h.house}, ${h.sign.toLowerCase()}`]:[]),h.sign,h.house,h.near,h.with,h.total,h.res]);
-  D["score_"+n]=()=>[hd(false),...s.planets.filter(p=>p.why).map(p=>row([P[p.p],...cells(p,false)]))];
+  D["score_"+n]=()=>[row([h.planet+"{12}",h.sign+"{21}",h.house+"{17}",h.near+"{10}",h.with+"{20}",h.total+"{8}",h.res+"{12}"]),...s.planets.filter(p=>p.why).map(p=>row([P[p.p],...cells(p,false)]))];
   D["report_"+n]=()=>[hd(true),...s.planets.map(p=>row([P[p.p],...cells(p,true)]))];
   D["houses_"+n]=()=>[row([h.house,h.sign,h.wherelord,h.sits,h.sees]),...s.houses.map((x,i)=>row([`${x.h} (${HOUSE[i][0]})`,R[x.sign],`${P[x.lord]}, ${X.inh(x.lordHouse).toLowerCase()}`,x.sits.map(k=>P[k]).join(", ")||X.empty,x.sees.map(k=>P[k]).join(", ")||X.nobody]))];}
  Object.assign(D,require("./reference")(lang,{P,R,SW,LAG,DIG,HOUSE,X,row,who,yk:l=>typeof STAR[l]==="string"?STAR[l]:null}));
