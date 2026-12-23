@@ -42,6 +42,33 @@ const make=(M,J)=>{const X=M.P.Sun==="Sun"?EN:HI,h=X.h,R=M.R,P=M.P,D={},end=x=>{
   c.forEach((r,i)=>{D[`sub_${n}_${i+1}`]=()=>[hd([h.sub,h.house,h.start,h.end]),...r.sub.map(z=>row([R[z[0]],hs(z[0],j.rising),date(z[1]),date(z[2])]))];});
   D["stronger_"+n]=()=>[hd([h.period,h.house,h.years,h.start,h.end]),...j.narayana.rows.map(z=>row([R[z[0]],hs(z[0],j.rising),z[1],date(z[2]),date(z[3])]))];
  }
+
  return D;};
-module.exports=M=>make(M,read(__dirname));
+// The tables of the complete consultations: making the chart, Vimshottari dasha, the clocks of today and the transits.
+//   nine_NAME  moon_NAME  now_NAME  transit_NAME     (%make, %dashas and %gochar of the kit print the basic tables)
+const T_EN={p:["Point","Degrees and sign","Part of nine","Navamsha sign","Karaka"],rise:"Rising sign",
+ moon:["Step","Result"],m:["Place of the Moon","Nakshatra and its lord","Gone in this nakshatra","Years of the lord","Years left at birth"],of:(a,b)=>`${a} of 13°20'`,ym:(y,m)=>`${y} ${y===1?"year":"years"} and ${m} ${m===1?"month":"months"}`,
+ 
+ now:["Clock","Running now","Until","House from the rising sign"],n:["Vimshottari main period","Vimshottari sub-period","Chara dasha period","Chara dasha sub-period"],
+ tr:["Planet and sign","From","To","House from the rising sign","House from the Moon","Karakas it meets or looks at"],since:"Now",at:"meets",nobody:"None"};
+const T_HI={p:["Point","Degree aur sign","Nau mein se part","Navamsha sign","Karaka"],rise:"Lagna",
+ moon:["Step","Result"],m:["Chandra ki jagah","Nakshatra aur uska lord","Is nakshatra mein kitna chala","Lord ke saal","Birth par bache hue saal"],of:(a,b)=>`13°20' mein se ${a}`,ym:(y,m)=>`${y} saal aur ${m} mahine`,
+ 
+ now:["Clock","Abhi kya chal raha hai","Kab tak","Lagna se house"],n:["Vimshottari main period","Vimshottari sub-period","Chara dasha period","Chara dasha sub-period"],
+ tr:["Planet aur sign","Kab se","Kab tak","Lagna se house","Chandra se house","Kin karakas ke saath hai ya kinhe dekhta hai"],since:"Abhi","nobody":"Koi nahi"};
+const NAK="Ashwini,Bharani,Krittika,Rohini,Mrigashira,Ardra,Punarvasu,Pushya,Ashlesha,Magha,Purva Phalguni,Uttara Phalguni,Hasta,Chitra,Swati,Vishakha,Anuradha,Jyeshtha,Mula,Purva Ashadha,Uttara Ashadha,Shravana,Dhanishta,Shatabhisha,Purva Bhadrapada,Uttara Bhadrapada,Revati".split(","),VORD="Ketu Venus Sun Moon Mars Rahu Jupiter Saturn Mercury".split(" "),VY={Ketu:7,Venus:20,Sun:6,Moon:10,Mars:7,Rahu:18,Jupiter:16,Saturn:19,Mercury:17};
+const CONSULT=(M,dir)=>{const hi=M.P.Sun!=="Sun",X=hi?HI:EN,T=hi?T_HI:T_EN,R=M.R,P=M.P,D={},rd=f=>JSON.parse(require("fs").readFileSync(dir+"/"+f)),J=read(dir),C=rd("charts.json"),TR=Object.fromEntries(Object.entries(JSON.parse(require("fs").readFileSync(__dirname+"/../../kit/transits.json"))).map(([p,a])=>[p,a.map(([x,...z])=>[["Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio","Sagittarius","Capricorn","Aquarius","Pisces"].indexOf(x),...z])])),today=rd("people.json")._today;
+ const date=s=>{const [y,m,d]=s.split("-");return `${+d} ${X.mon[m-1]} ${y}`;},sec=s=>{const [d,m,x]=s.match(/\d+/g).map(Number);return d*3600+m*60+x;},dm=x=>`${Math.floor(x/3600)}°${String(Math.floor(x%3600/60)).padStart(2,"0")}'`,row=a=>M.row(a);
+ for(const [n,j] of Object.entries(J)){const c=C[n],h=s=>(s-j.rising+12)%12+1,K=Object.fromEntries(j.karaka.map(([k,p])=>[p,k])),part=x=>Math.floor(x/12000)+1;
+  D["nine_"+n]=()=>[row(T.p),row([T.rise,`${c.lagna.degree_in_sign} ${R[j.rising]}`,part(sec(c.lagna.degree_in_sign)),R[j.navRising],T.nobody]),...NINE.map(p=>row([P[p],`${j.dms[p]} ${R[j.so[p]]}`,part(sec(j.dms[p])),R[j.nav[p]],K[p]||T.nobody]))];
+  const lon=j.so.Moon*108000+sec(j.dms.Moon),i=Math.floor(lon/48000),gone=lon-i*48000,l=VORD[i%9],left=Math.round(VY[l]*12*(1-gone/48000));
+  D["moon_"+n]=()=>[row(T.moon),...[[T.m[0],`${j.dms.Moon} ${R[j.so.Moon]}`],[T.m[1],`${NAK[i]}, ${P[l]}`],[T.m[2],T.of(dm(gone))],[T.m[3],VY[l]],[T.m[4],T.ym(Math.floor(left/12),left%12)]].map(row)];
+  const q=j.chara.find(x=>x.start<=today&&today<x.end),z=q&&q.sub.find(x=>x[1]<=today&&today<x[2]);
+  if(q)D["now_"+n]=()=>[row(T.now),row([T.n[0],P[c.md[0]],date(c.md[2]),X.house(h(j.so[c.md[0]]))]),row([T.n[1],P[c.ad[0][0]],date(c.ad[0][2]),X.house(h(j.so[c.ad[0][0]]))]),row([T.n[2],R[q.sign],date(q.end),X.house(q.house)]),row([T.n[3],R[z[0]],date(z[2]),X.house(h(z[0]))])];
+  const hit=s=>j.karaka.filter(([k,p])=>j.so[p]===s||looks(s).includes(j.so[p])).map(([k,p])=>j.so[p]===s?`**${k}**`:k).join(", ")||T.nobody;
+  D["transit_"+n]=()=>[row(T.tr),...["Jupiter","Saturn","Rahu"].flatMap(p=>TR[p].filter(a=>a[2]>today&&a[1]<"2028-03-01").map(a=>row([`${P[p]}, ${R[a[0]]}`,a[1]<=today?T.since:date(a[1]),date(a[2]),h(a[0]),(a[0]-j.so.Moon+12)%12+1,hit(a[0])])))];
+ }
+ return D;};
+const CONDS=(M,dir)=>{const D={},J=read(dir),rd=f=>JSON.parse(require("fs").readFileSync(dir+"/"+f)),C=require("./conditions")(M.P.Sun==="Sun"?"en":"hi",{J,charts:rd("charts.json"),score:rd("score.json")});for(const k in J)for(const s in C.SETS)D[`weigh_${k}_${s}`]=()=>C.table(C.set(k,s));return D;};   // the worked weighings
+module.exports=M=>({...make(M,read(__dirname)),...CONDS(M,__dirname),...CONSULT(M,__dirname)});
 module.exports.from=dir=>M=>make(M,read(dir));   // the practice book has its own people in another folder

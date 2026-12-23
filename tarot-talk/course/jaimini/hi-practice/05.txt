@@ -82,5 +82,30 @@ Likhiye ki sach kya hai, logon ko kya dikhta hai, aur ek useful step kya hai.
 @@ | 2 | Insaan capable hai, lekin logon ko abhi yeh nahi dikhta. | Woh poora kiya hua kaam dikha sakta hai aur credit maang sakta hai. |
 @@ | 3 | Insaan successful dikhta hai, lekin andar se unsure hai. | Woh shaanti se ek skill bana sakta hai aur savings rakh sakta hai. |
 @@ | 4 | Insaan ko pehle skill banani hai, aur naam baad mein aata hai. | Woh ek chhoti aur regular mehnat se shuru kar sakta hai. |
+%% new sheets
+%sheet easy | 14, 15 | 15 | Logon ko kya dikhta hai?
+%drill condmean list=al-planet,al-house n=10 seed=21
+%sheet easy | 15 | 15 | Paisa kahan se aata hai aur kahan jaata hai?
+%drill condmean list=al-income,al-combo n=8 seed=22
+%sheet medium | 16 | 15 | Arudha ki distance ka kya matlab hai?
+%drill condmean list=arudha-distance,arudha-pairs n=10 seed=23
+%sheet medium | 17 | 15 | Yeh bond ke baare mein kya kehta hai?
+%drill condmean list=ul-planet,ul-around,ul-couple,ul-combo n=10 seed=24
+%sheet medium | 15 | 25 | Naveen ki image dhoondhiye
+%drill find chart=naveen set=image n=8 seed=25
+%sheet medium | 16 | 25 | Komal ke Arudhas ki distance dhoondhiye
+%drill find chart=komal set=names n=8 seed=26
+%sheet medium | 17 | 25 | Bond ki conditions dhoondhiye: Yamini
+%drill find chart=yamini set=bond n=8 seed=27
+%sheet hard | 2, 15 | 30 | Kunal ki image ka weight
+%drill weigh chart=kunal set=image
+@@ !example Logon ko Kunal mein charm, humour aur authority dikhti hai, aur paise ko support hai. Woh birthplace se door settle ho sakta hai.
+%sheet hard | 2, 15 | 30 | Urmila ke dikhne wale paise ka weight
+%drill weigh chart=urmila set=moneyimage
+@@ !example Urmila fair tareeke se kamati hai, aur uska fayda achha badh sakta hai. Tax aur jhagde bada hissa le jaate hain, isliye use papers clean rakhne chahiye.
+%sheet hard | 2, 17 | 30 | Alka ke bond ka weight
+%drill weigh chart=alka set=bond
+@@ !example Is bond ko paise, bolne ke tareeke aur behes par kaam chahiye. Ek benefic use protect karta hai, isliye clear rules aur patience wali baat-cheet bond ko sambhal sakti hai.
+%% end of new sheets
 ====
 %answers

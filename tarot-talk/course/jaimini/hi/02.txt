@@ -37,6 +37,76 @@ Basic course mein degrees paas hon to nazar sabse strong hoti hai. Yahan degrees
 Agli table padhne se pehle apne answers likh lijiye.
 %data seen_meera
 !example **Answers.** Leo fixed hai, isliye Libra, Capricorn aur Aries use dekhte hain. In signs mein sirf Shani baitha hai, isliye Meera ke Lagna ko sirf Shani dekhta hai. House 10 Taurus hai. Cancer, Libra aur Capricorn use dekhte hain. Surya aur Budh Cancer mein hain aur Shani Capricorn mein hai, isliye yeh teen planets house 10 ko dekhte hain.
+%% conditions
+===
+## Condition se matlab tak
+Ek time par ek sign dekhiye. Uske liye jo lines sahi hain, unhe dhoondhiye aur phir unka weight dekhiye.
+%list aspects-planet | Sign ko dekhne wala har planet
+!if Surya sign ko dekhta hai :: Us topic par authority, seniors aur father ka asar hota hai. ^ Modern practice =~1
+!if Chandra sign ko dekhta hai :: Us topic par feelings, mother aur public ka asar hota hai. ^ Modern practice =+1
+!if Mangal sign ko dekhta hai :: Topic mein energy, jaldi aur behas aati hai. ~~ Guru bhi us sign ko dekhta hai. ^ Modern practice =~1
+!if Budh sign ko dekhta hai :: Topic mein baat-cheet, papers, trade aur clear soch aati hai. ^ Modern practice =+1
+!if Guru sign ko dekhta hai :: Achhi salah topic ko protect karti hai aur use badhati hai. ^ Modern practice =+1
+!if Shukra sign ko dekhta hai :: Topic mein comfort, pyaar aur achhi pasand aati hai. ^ Modern practice =+1
+!if Shani sign ko dekhta hai :: Topic slow, serious aur lamba chalne wala ban jaata hai. ~~ Shani hi us sign ka lord hai. ^ Modern practice =-1
+!if Rahu sign ko dekhta hai :: Topic mein kuch alag, foreign ya achanak aata hai. ~~ Guru bhi us sign ko dekhta hai. ^ Modern practice =-1
+!if Ketu sign ko dekhta hai :: Insaan result ki kam chinta karta hai, ya is topic par akele kaam karta hai. ^ Modern practice =-1
+%list aspects-group | Sign ko kaun sa group dekhta hai
+!if Sign ka lord use dekhta hai :: Sign strong hota hai, aur uska topic apne dum par chalta hai. ^ Hora Ratnam 1.82-84 =+3
+!if Guru ya Budh sign ko dekhta hai :: Sign strong hota hai. ^ Hora Ratnam 1.82-84 =+1
+!if Sirf benefics sign ko dekhte hain :: Topic ko aasaani se help milti hai. ^ Modern practice =+1
+!if Sirf malefics sign ko dekhte hain :: Topic mehnat aur patience maangta hai. ^ Modern practice =-1
+!if Benefics aur malefics dono sign ko dekhte hain :: Result mixed hota hai, aur strong planets decide karte hain. ^ Modern practice =~1
+!if Sign ko koi planet nahi dekhta, aur usmein koi planet nahi hai :: Sign akela weak hai, isliye uska lord padhiye. ^ Hora Ratnam 1.82-84 =-2
+%list aspects-rising | Lagna ko dekhne wale house lords
+!if House 2 ka lord Lagna ko dekhta hai :: Insaan ka impression achha padta hai. ^ Jaimini Upadesa Sutras 4.2.36-43 =+1
+!if House 4 ka lord Lagna ko dekhta hai :: Insaan khush rehta hai. ^ Jaimini Upadesa Sutras 4.2.36-43 =+1
+!if House 5 ka lord Lagna ko dekhta hai :: Insaan ka influence hota hai aur use respect milti hai. ^ Jaimini Upadesa Sutras 4.2.36-43 =+1
+!if House 12 ka lord Lagna ko dekhta hai :: Insaan ko kamane ka achha rasta milta hai. ^ Jaimini Upadesa Sutras 4.2.36-43 =+1
+!if Saare planets Lagna ko dekhte hain :: Insaan ka influence bahut badhta hai. ^ Jaimini Upadesa Sutras 4.2.36-43 =+2
+!if Houses 2, 4, 5 aur 12 ke lords house 2 ya house 4 ko dekhte hain :: Yahi results paise ya ghar ke through aate hain. ^ Jaimini Upadesa Sutras 4.2.36-43 =+1
+%list aspects-combo | Special combinations
+!combo Lord aur Guru dono ek hi sign ko dekhte hain :: Topic strong hota hai aur use achhi guidance milti hai. ^ Hora Ratnam 1.82-84 =+4
+!combo Lord sign ko dekhta hai, aur malefics bhi use dekhte hain :: Topic tikta hai, lekin uska test hota hai. ^ Modern practice =~3
+!combo Sign mein sirf malefics hain, aur benefics use dekhte hain :: Mushkil chhoti ho jaati hai, kyunki achhe log time par help karte hain. ^ Modern practice =+3
+!combo Sign mein sirf benefics hain, aur malefics use dekhte hain :: Achha result deri ya jhagde ke baad aata hai. ^ Modern practice =-3
+===
+## Kisi bhi list ka weight dekhne ke five steps
+Is course ki har weighing table yahi five steps use karti hai. Points sirf lines ko compare karna sikhate hain. Yeh points kisi purani book mein nahi hain.
+%steps Jo mila, use likhiye. :: Sirf woh conditions likhiye jo aapko chart mein dikhti hain. || Special combination use kijiye. :: Special combination mile, to uske alag parts dobara mat giniye. || Points correct kijiye. :: Strong planet support ka 1 point badhata hai ya pressure ka 1 point kam karta hai. Weak planet iska ulta karta hai. "Zyada asar" aur "Kam asar" lines bhi isi tarah kaam karti hain. Change kabhi 1 se zyada nahi hota. || Dono sides ko jodiye. :: Pehle support jodiye, aur phir pressure jodiye. Ek hi planet dono de, to sirf difference rakhiye. Do alag planets ek doosre ko cancel nahi karte. || Answer boliye. :: Ek side doosri se double ya zyada ho, to wahi answer hai, aur chhoti side "lekin" ke baad aati hai. Warna dono sach hain. Badi side pehle boliye, aur dasha se dekhiye ki kaun si kab dikhegi.
+| Points | Yeh kise milte hain |
+| 3 | Question ke main factor ko 3 points milte hain, jaise karaka ya house ka lord. |
+| 2 | Us jagah baithe planet ko 2 points milte hain, aur do planets saath hon to unhe bhi. |
+| 1 | Us jagah ko sirf dekhne wale planet ko 1 point milta hai, aur chhote signal ko bhi. |
+| 4 ya 5 | Special combination ko 4 ya 5 points milte hain, kyunki usmein kai factors hote hain. |
+!tip Saare points milakar 3 se kam hon, to kahiye ki chart is topic par bahut kam dikhata hai.
+===
+## Sign nazar ka weight kaise dekhein
+- Sign ke andar baithe planet ka weight use sirf dekhne wale planet se zyada hai.
+- Sign ke lord ka weight baaki dekhne wale planets se zyada hai.
+- Phir benefics aur malefics giniye. Bada group direction decide karta hai.
+- Numbers barabar hon, to score card ke strong planets decide karte hain.
+### Rohan ka Lagna
+Sign Gemini hai. Teen malefics ise dekhte hain, lekin iska lord aur Guru bhi ise dekhte hain.
+%data weigh_rohan_rising
+!example Rohan par bahut logon ka asar hai. Achhi advice pressure se zyada strong hai, isliye use apne advisers dhyan se chunne chahiye.
+### Meera ka Lagna
+Sign Leo hai, aur Guru aur Shukra uske andar hain. Sirf Shani ise dekhta hai.
+%data weigh_meera_rising
+!example Meera ke sign mein achhi qualities hain, aur zimmedari unhe dheema karti hai. Sign ke andar ke benefics Chapter 6 aur uske baad padhe jaate hain, isliye yeh table answer ka sirf pehla hissa hai.
+!together Support pressure se kam se kam double hai :: Topic achha chalta hai. Sabse zyada help karne wale planet ka naam lijiye, aur salah mein uske topics use kijiye. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain :: Topic ek test ke baad achha hota hai. Pehle help bataiye, phir test. ^ Modern practice
+!together Pressure support se kam se kam double hai :: Topic slow hai aur mehnat maangta hai. Ek aisa benefic dhoondhiye jo help kar sake. ^ Modern practice
+!together Lord sign ko dekhta hai, aur Shani bhi use dekhta hai :: Topic firm rehta hai, aur result deri se aata hai. ^ Modern practice
+!together Shukra aur Mangal ek hi sign ko dekhte hain :: Insaan ko topic se attraction hota hai aur woh jaldi karta hai, isliye rukna help karta hai. ^ Modern practice
+!mistake Aap basic course ki nazar aur sign nazar ko ek saath use karte hain :: Poora answer sirf sign nazar se banaiye.
+!mistake Aap movable sign ki nazar uske paas wale sign par bhi lagate hain :: Agla fixed sign chhod dijiye.
+!mistake Aap sign ke andar baithe planets bhool jaate hain :: Pehle andar ke planets giniye, phir dekhne wale planets.
+!mistake Aap lord aur Guru ko alag bhi ginte hain aur combination mein bhi :: Sirf combination use kijiye.
+!point Har sign teen signs ko dekhta hai, aur woh teeno use wapas dekhte hain.
+!point Sign ka lord malefic ho, tab bhi woh apne sign ki help karta hai.
+!point Jis sign mein koi planet na ho aur jise koi planet na dekhe, uska result uske lord par depend karta hai.
+%% end of conditions
 ===
 ## Chapter 2 ki quick guide
 | Sign ka type | Woh kise dekhta hai | Woh kise chhodta hai |

@@ -1,79 +1,155 @@
-@ch 37 | Ready reference | In pages par woh saari tables hain jo reading ke time chahiye.
-@can koi bhi rule kuch seconds mein dhoondh payenge; doosre chapters khole bina chart taiyaar kar payenge
->> Is chapter par ek paper strip laga dijiye. Aap ise sabse zyada kholenge.
-## Ek doosre ko dekhne wale signs
-%data looks
-## Saat karakas
-%data karaka_names
-===
-## Navamsha sign
-| Part | Kitni degrees chala | Aries, Leo, Sagittarius | Taurus, Virgo, Capricorn | Gemini, Libra, Aquarius | Cancer, Scorpio, Pisces |
-| 1 | 0°00' se 3°20' | Aries | Capricorn | Libra | Cancer |
-| 2 | 3°20' se 6°40' | Taurus | Aquarius | Scorpio | Leo |
-| 3 | 6°40' se 10°00' | Gemini | Pisces | Sagittarius | Virgo |
-| 4 | 10°00' se 13°20' | Cancer | Aries | Capricorn | Libra |
-| 5 | 13°20' se 16°40' | Leo | Taurus | Aquarius | Scorpio |
-| 6 | 16°40' se 20°00' | Virgo | Gemini | Pisces | Sagittarius |
-| 7 | 20°00' se 23°20' | Libra | Cancer | Aries | Capricorn |
-| 8 | 23°20' se 26°40' | Scorpio | Leo | Taurus | Aquarius |
-| 9 | 26°40' se 30°00' | Sagittarius | Virgo | Gemini | Pisces |
-===
-## Karakamsha ke aas paas planets
-| Planet | Karakamsha mein | Fifth mein: padhai | Seventh mein: life partner | Twelfth mein: God ka form |
-| Surya | Authority | Philosophy, music | Strict | Shiva |
-| Chandra | Care | Poetry, singing | Pyaara behaviour | Gauri |
-| Mangal | Machines | Logic, law | Energetic | Kartikeya |
-| Budh | Trade | Texts, rules | Skilled | Vishnu |
-| Guru | Teaching | Kai subjects | Attractive | Shiva aur Parvati |
-| Shukra | Art | Poetry, speaking | Comfort pasand | Lakshmi |
-| Shani | Experience | Shaant scholar | Serious | Vishnu |
-| Rahu | Technology | Machines | Alag background | Durga |
-| Ketu | Exact kaam | Mathematics | Private | Ganesha |
-===
-## Arudha four lines mein
-%steps House se uske lord tak giniye, aur house ko 1 giniye. || Lord se utna hi dobara giniye. || Wahi house aaye, to usse tenth sign lijiye. || House se seventh aaye, to house se fourth sign lijiye.
-| Arudha Lagna se jagah | Matlab |
-| 2 aur 7 | Dikhne wala paisa aur support. |
-| 3 aur 6 | Fighting spirit. |
-| 8 | Achanak change. |
-| 11 | Income. |
-| 12 | Kharcha. |
-## Chara dasha four lines mein
-%steps Lagna se shuru kijiye. || Usse ninth sign dekhiye. Woh Aries, Taurus, Gemini, Libra, Scorpio ya Sagittarius ho, to order aage chalta hai. Baaki six ke liye peeche chalta hai. || Har period sign se uske lord tak unhi do lists ke hisaab se giniye, aur 1 ghataiye. Lord apne ghar mein ho, to 12 saal milte hain. || Har period ko twelve barabar parts mein baantiye. Pehla part agle sign ka hai, aur period sign last mein aata hai.
-===
-## Har Lagna ke liye periods ka order
-| Lagna | Order | Pehle four periods |
-| 1 Aries | Aage | Aries, Taurus, Gemini, Cancer. |
-| 2 Taurus | Peeche | Taurus, Aries, Pisces, Aquarius. |
-| 3 Gemini | Peeche | Gemini, Taurus, Aries, Pisces. |
-| 4 Cancer | Peeche | Cancer, Gemini, Taurus, Aries. |
-| 5 Leo | Aage | Leo, Virgo, Libra, Scorpio. |
-| 6 Virgo | Aage | Virgo, Libra, Scorpio, Sagittarius. |
-| 7 Libra | Aage | Libra, Scorpio, Sagittarius, Capricorn. |
-| 8 Scorpio | Peeche | Scorpio, Libra, Virgo, Leo. |
-| 9 Sagittarius | Peeche | Sagittarius, Scorpio, Libra, Virgo. |
-| 10 Capricorn | Peeche | Capricorn, Sagittarius, Scorpio, Libra. |
-| 11 Aquarius | Aage | Aquarius, Pisces, Aries, Taurus. |
-| 12 Pisces | Aage | Pisces, Aries, Taurus, Gemini. |
-===
-## Question se jagah dhoondhiye
-| Client kis baare mein poochta hai | House | Karaka | Arudha | Karakamsha se |
-| Khud ke baare mein | 1 | Atmakaraka | Arudha Lagna | 1 |
-| Paisa | 2, 11 | Natural ruler Guru | 2, 11 | 2, 11 |
-| Bhai-behen | 3, 11 | Bhratrikaraka | 3 | 3, 11 |
-| Mother aur ghar | 4 | Matrikaraka | 4 | 4 |
-| Bachche aur padhai | 5 | Putrakaraka | 5 | 5 |
-| Rivals aur loan | 6 | Gnatikaraka | 6 | 6 |
-| Shaadi | 7 | Darakaraka | 7, Upapada | 7 |
-| Teachers aur faith | 9 | Bhratrikaraka | 9 | 9, 12 |
-| Kaam | 10 | Amatyakaraka | 10 | 1, 10 |
-## Agle client ke liye khaali chart
-%emptychart
-| Point | Sign |
-| Atmakaraka |  |
-| Amatyakaraka |  |
-| Darakaraka |  |
-| Karakamsha |  |
-| Arudha Lagna |  |
-| Upapada |  |
-| Chal raha period aur sub-period |  |
+@ch 37 | Teen clients: in-laws, shaadi aur mann ki shaanti | Ek married woman ghar ki baaton se thak gayi hai, ek couple parents ki haan ka wait kar raha hai, aur ek retired teacher poochti hain ki unki jagah kahan hai.
+@can house 10, house 3 aur Upapada se in-laws ko padh payenge; reading se pehle safety ke baare mein pooch payenge; dare hue ya akele client ko answer de payenge
+>> Logon ke questions mein kaam ke questions se zyada care chahiye. Doosra insaan room mein nahi hai, isliye aap batate hain ki client kya feel karta hai, aur kisi ko judge nahi karte.
+@client pooja | Pooja, 31, bank mein kaam karti hai | Meri mother-in-law har baat par kuch kehti hain. Kya yeh kabhi better hoga?
+%step ask
+Pooja ki shaadi ko chaar saal hue hain, aur woh apne husband aur unke parents ke saath rehti hai. Khaana, uske clothes aur office ka time, mother-in-law ko sab galat lagta hai. Husband kuch nahi kehte. Kaam ke baad woh das minute car mein baithi rehti hai, kyunki andar jaane ka mann nahi karta.
+!caution Sabse pehle poochiye, "Kya koi aapko maarta hai, darata hai ya aapka paisa le leta hai?" Woh nahi kehti hai, isliye aap chart padh sakte hain. Answer haan ho, to reading band kijiye aur uske saath 181 par call kijiye.
+Uske chaar questions hain. Woh jaanna chahti hai ki itna bura kyun lagta hai, kya yeh better ho sakta hai, kya husband uske saath hain, aur kya unhe alag rehna chahiye.
+%step make
+%make chart=pooja
+### Chart ka Jaimini part
+%data nine_pooja
+%steps Karakas :: Guru sabse aage hai, isliye woh Atmakaraka hai. Saat planets mein Mangal sabse kam chala hai, isliye woh Darakaraka hai. || Upapada :: House 12 Gemini hai, aur uska lord Budh Scorpio mein hai. Ginti 6 hai, aur Scorpio se six signs ginne par Aries aata hai. || House 7 ka Arudha :: Capricorn ka lord Shani Aquarius mein hai. Ginti 2 hai, aur Aquarius se do signs ginne par Pisces aata hai.
+%two chart=pooja_ul :: Yeh Upapada, yaani Aries se bana chart hai. Ketu usmein hai, aur Guru use dekhta hai. | chart=pooja_al :: Yeh Arudha Lagna, yaani Taurus se bana chart hai. Woh khaali hai, isliye logon ko uska dard nahi dikhta.
+!tip In-laws ko teen jagah se padhte hain. House 10 partner ki mother ko dikhata hai, house 3 partner ke father ko, aur Upapada se second sign us family ko dikhata hai jismein shaadi hui hai.
+%step read
+%steps Basic picture :: Chandra house 1 ka lord hai, aur house 6 mein Mangal aur Shukra ke saath weak hai. Woh sabka kaam karti hai, aur har baat dil par le leti hai. || Dil ki baat :: Guru Atmakaraka hokar house 5 mein hai. Use fairness aur respect chahiye. || Ghar :: Rahu house 4 mein hai, isliye ghar mein bechaini hai. Ketu house 10 mein hai, isliye mother-in-law ke words mein pyaar kam dikhta hai.
+### In-laws ke teen votes
+| Vote | Aapko kya mila | Result |
+| House | House 10 mein Ketu hai. Guru, Surya, Budh aur Shani use sign se dekhte hain. | Pehle hard, phir better |
+| Karaka | Gnatikaraka Shukra house 6 mein Chandra ke saath weak hai. | Weak |
+| Image | Guru Upapada ko dekhta hai. Usse second sign khaali hai, aur sirf Rahu use dekhta hai. | Mixed |
+### Husband ke teen votes
+| Vote | Aapko kya mila | Result |
+| House | House 7 ka lord Shani apne sign mein strong hai, aur house 8 mein hai. | Steady aur chup |
+| Karaka | Darakaraka Mangal house 6 mein strong hai. | Achha, jab koi kahe |
+| Image | House 7 ka Arudha, Arudha Lagna se eleventh mein hai. | Achha |
+%step dasha
+%dashas chart=pooja
+### Saath mein Chara dasha
+%data now_pooja
+%steps Mahadasha :: Chandra March 2025 mein shuru hua. Woh house 1 ka lord hai aur house 6 mein hai, isliye roz ki khit-pit uski life ka topic ban gayi. || Antardasha :: Rahu house 4 mein hai, aur February 2028 tak ghar mein bechaini rakhta hai. Uske baad Guru aata hai, aur woh house 10 ko dekhta hai. || Chara dasha :: Aquarius November 2026 mein shuru hua, aur usmein house 4 ka Arudha hai. In chaar saalon ka topic ghar hai. 24 March se 24 July 2027 tak Aries ka sub-period hai, jo house 10 bhi hai aur Upapada bhi.
+%step gochar
+%gochar chart=pooja
+### Transits kin karakas ko touch karte hain?
+%data transit_pooja
+%steps Guru :: 25 January se 26 June 2027 tak woh Lagna se guzarta hai aur Scorpio ke planets ko dekhta hai. In mahinon mein shaanti se bolna aasaan hota hai. || Shani :: June 2027 tak woh Chandra se fourth mein hai, isliye ghar bhaari lagta hai. Phir woh house 10 se guzarta hai, aur mother-in-law ki taraf duty badhti hai. || Saath mein :: Ghar ke rules June 2027 se pehle clear ho jaane chahiye.
+%step weigh
+Pehli table in-laws ki hai, doosri couple ke bond ki, aur teesri uski energy ki.
+%data weigh_pooja_inlaws
+%data weigh_pooja_bond
+%data weigh_pooja_energy
+!example Problem shaadi mein nahi hai. Roz ke saath rehne ko rules chahiye, aur uski himmat khatam ho rahi hai. Isliye mushkil baat se pehle aaram aata hai.
+%step answer
+!ask High | Mujhe itna bura kyun lagta hai? :: Aap sabka dhyan rakhti hain, aur har baat mann mein do baar sunti hain. Aap shaant dikhti hain, isliye ghar mein kisi ko pata nahi ki aapko dard hota hai.
+!ask Medium | Kya mother-in-law ke saath rishta better ho sakta hai? :: Haan, dheere dheere. Aapke chart mein pehle saal sabse mushkil hain. Clear rules 2027 ki spring mein help kar sakte hain, aur 2028 se zyada respect mil sakti hai.
+!ask High | Kya mere husband mere saath hain? :: Haan, lekin woh tab tak wait karte hain jab tak koi unse kahe nahi. Unhe ek clear sentence dijiye, jaise, "Jab mummy mere office ke time par bolein, to aap answer dijiye."
+!ask Medium | Kya hume alag rehna chahiye? :: Agle chaar saal ka topic ghar hai, isliye yeh question natural hai. Pehle teen mahine naye rules try kijiye. Phir bhi bahut thakan ho, to dono milkar paas mein ek flat dekhiye.
+!caution Client se kabhi mat kahiye ki shaadi chhod do, aur yeh bhi mat kahiye ki sab sehti raho. Decision uska aur uske husband ka hai.
+%step remedy
+%pick moon :: Chandra house 1 ka lord hai, weak hai, aur uski mahadasha chal rahi hai. || limit :: House 10 par pressure hai. Uska sentence yeh ho sakta hai, "Saturday aur Sunday ko khaana main banaungi, aur office ke din hum kaam baant lenge." || helper :: Uski energy par support se zyada pressure hai, isliye woh ek counsellor ka naam aur 181 number apne paas rakhti hai.
+!tip Uske baad remedy {r:couple-talk} aati hai, yaani couple ki hafte wali talk. Use forty days baad dijiye, jab Pooja mein zyada himmat ho.
+%step close
+!example "Pooja, aapko kisi se jeetna nahi hai. Pehle neend poori kijiye, phir apna ek sentence boliye, aur husband se kahiye ki us time aapke saath khade rahein. February mein aaiye aur bataiye ki kya hua."
+@client vikram | Vikram, 32, mechanical engineer | Hum teen saal se saath hain. Kya hamare parents kabhi is shaadi ke liye haan kahenge?
+%step ask
+Vikram doosri community ki ek colleague se pyaar karta hai. Uske parents mana karte hain, aur ladki ke parents ko jaldi answer chahiye. TV par ek astrologer ne uski mother se kaha hai ki Vikram Manglik hai aur shaadi toot jaayegi.
+!example **Aap poochte hain,** "Aapke parents kis baat ko mana karte hain?" // **Woh kehta hai,** "Woh usse kabhi mile hi nahi. Unhe darr hai ki relatives kya kahenge." // Problem relatives ka darr hai, aur chart ko yeh akele solve nahi karna hai.
+Woh poochta hai ki kya yeh shaadi possible hai, kab ho sakti hai, parents se kaise baat kare, aur kya woh Manglik hai.
+%step make
+%make chart=vikram
+### Chart ka Jaimini part
+%data nine_vikram
+%steps Karakas :: Shukra 23 degree aur 31 minute chal chuka hai, isliye woh Atmakaraka hai. Mangal sabse kam chala hai, isliye woh Darakaraka hai. || Arudha Lagna :: Libra ka lord Shukra Libra mein hi hai. Ginti 1 hai, isliye aap Libra mein hi rehte hain. Arudha apne hi house mein nahi reh sakta, isliye usse tenth sign lijiye, jo Cancer hai. || House 7 ka Arudha :: Aries ka lord Mangal Cancer mein hai. Ginti 4 hai, aur Cancer se four signs ginne par Libra aata hai. Yeh Aries se seventh hai, isliye Aries se fourth sign lijiye, jo Cancer hai.
+%two chart=vikram_al :: Yeh Arudha Lagna, yaani Cancer se bana chart hai. House 7 ka Arudha bhi isi sign mein hai. | chart=vikram_kl :: Yeh Karakamsha, yaani Taurus se bana chart hai. Shukra wahan apne sign mein hai.
+%step read
+%steps Basic picture :: Lagna Libra hai, aur house 1 mein paanch planets hain. Woh sabko khush rakhna chahta hai, isliye bolne mein bahut der karta hai. || Dil ki baat :: Shukra Atmakaraka hai aur bahut strong hai. Pyaar uski life ka main topic hai. || Partner :: Rahu Karakamsha se seventh ko dekhta hai, isliye partner doosre background se hota hai. Yeh pehle se hi sach hai.
+### Shaadi ke teen votes
+| Vote | Aapko kya mila | Result |
+| House | Ketu house 7 mein hai. Uska lord Mangal house 10 mein weak hai. House 1 ka Guru house 7 ko dekhta hai. | Slow aur protected |
+| Karaka | Mangal Darakaraka bhi hai aur weak hai. Shukra bahut strong hai. | Mixed |
+| Image | House 7 ka Arudha aur Arudha Lagna ek hi sign mein hain. | Achha, sabko pata hai |
+### Kya woh Manglik hai?
+Mangal Lagna se house 10 mein hai, aur Chandra se bhi house 10 mein hai. Usual rule mein houses 1, 2, 4, 7, 8 aur 12 gine jaate hain. Isliye woh Manglik nahi hai. Koi Manglik ho, tab bhi yeh ek point shaadi ka decision kabhi nahi karta.
+%step dasha
+%dashas chart=vikram
+### Saath mein Chara dasha
+%data now_vikram
+%steps Saal kaise gine :: Period ka sign Capricorn hai, aur uska lord Shani Aquarius mein hai. Capricorn ke liye peeche ki taraf ginte hain, isliye Capricorn se Aquarius tak lamba rasta lete hain. Ismein 11 steps lagte hain, isliye period 11 saal ka hai. || Mahadasha :: Shani house 5 mein strong hai, jo pyaar ka house hai, aur woh December 2032 tak chalta hai. || Antardasha :: Mangal house 7 ka lord aur Darakaraka hai. Woh 9 August 2027 tak chalta hai. || Chara dasha :: Cancer ka sub-period 7 April 2027 tak hai. Cancer mein Mangal, Arudha Lagna aur house 7 ka Arudha hain.
+%step gochar
+%gochar chart=vikram
+### Transits kin karakas ko touch karte hain?
+%data transit_vikram
+%steps Guru :: 25 January se 26 June 2027 tak woh Cancer mein Darakaraka ke saath hai. Families ke milne ka yeh sabse achha time hai. || Shani :: June se October 2027 tak woh house 7 se guzarta hai. Ab promise duty banta hai, aur papers aur dates fix hoti hain. || Rahu :: June 2028 tak woh house 4 se guzarta hai, isliye parents ghabraye rehte hain. Use apni baat shaanti se dohrani hai.
+%step weigh
+%data weigh_vikram_marriage
+%data weigh_vikram_bond
+%data weigh_vikram_clocks
+!example Clocks kehti hain ki topic abhi active hai. Marriage ki list mein pressure zyada hai, kyunki Darakaraka weak hai. Isliye darwaza khula hai, aur patience aur roz ki respect se couple use paar karta hai.
+%step answer
+!ask Medium | Kya yeh shaadi possible hai? :: Haan, possible hai, aur aap dono ki wish strong hai. Chart aapke parents ka decision nahi le sakta, aur unki haan ka promise nahi kar sakta.
+!ask Medium | Yeh kab ho sakti hai? :: February se June 2027 tak teen signals ek hi baat kehte hain. Is time mein families ko milaiye. Shaadi ki date uske baad fix ho sakti hai.
+!ask Medium | Main parents se kaise baat karoon? :: Unse kahiye ki bas ek baar usse mil lein, aur usi din haan mat maangiye. Ek aise bade insaan ko saath le jaaiye jinki aapke father respect karte hain.
+!ask High | Kya main Manglik hoon, aur kya shaadi toot jaayegi? :: Nahi, aap Manglik nahi hain. Ek planet se koi nahi bata sakta ki shaadi tootegi. Mother se kahiye ki aapke chart mein is darr ka koi base nahi hai.
+!caution Do adults apni marzi se shaadi kar sakte hain. Family couple ko daraye, to unhe 112 par police ya 15100 par free legal help chahiye, ek aur chart nahi.
+%step remedy
+%pick mars :: Mangal Darakaraka aur house 7 ka lord hai, weak hai, aur uski antardasha chal rahi hai. || couple-talk :: Ketu Upapada ko dekhta hai, aur couple parents wali ek hi behes se thak gaya hai. || elder :: Koi uncle ya senior father tak baat pahuncha sakta hai.
+%step close
+!example "Vikram, perfect din ka wait mat kijiye. February mein parents se kahiye ki uske saath ek cup chai pi lein. Dheere boliye, kind rahiye, aur woh gussa karein to wahi sentence phir se boliye. Hum April mein phir baat karenge."
+@client leela | Leela, 58, retired teacher | Mera beta chahta hai ki main uske sheher mein rahoon. Yahan khaali lagta hai, aur jaane se darr lagta hai.
+%step ask
+Leela ne tees saal school mein padhaya, aur pichhli spring mein retire hui. Unke husband ki death chaar saal pehle hui thi. Unka beta doosre state mein apni wife aur chhoti beti ke saath rehta hai. TV ke ek programme ne unse kaha hai ki Shani unhe life ke end tak dukh dega.
+!example **Aap poochte hain,** "Pichhle mahine aapko kis din achha laga?" // **Woh kehti hain,** "Jis din teen purane students milne aaye. Humne shaam tak gaane gaaye." // Yeh din yaad rakhiye, kyunki yeh answer ka part hai.
+!caution Yeh bhi poochiye, "Kya kabhi aisa lagta hai ki aap jeena nahi chahti?" Poochne se yeh thought mann mein nahi aata. Woh nahi kehti hain. Answer haan ho, to unke saath 14416 par call kijiye aur unke paas rahiye.
+Woh jaane ke baare mein, khaalipan ke baare mein, Shani ke baare mein, aur 58 ki age mein kuch naya shuru karne ke baare mein poochti hain.
+%step make
+%make chart=leela
+### Chart ka Jaimini part
+%data nine_leela
+%steps Karakas :: Chandra 29 degree aur 42 minute chal chuka hai, isliye woh Atmakaraka hai. Budh Putrakaraka hai, yaani bachchon ka karaka. || Karakamsha :: Chandra Sagittarius ke part 9 mein hai, aur yeh part phir Sagittarius hi hai. Dono charts mein planet ka sign same hai, isliye unka nature pakka rehta hai. || House 5 ka Arudha :: Yahan Aquarius ka lord Rahu hai, kyunki woh Shani se zyada degree chala hai. Rahu Pisces mein hai. Ginti 2 hai, aur Pisces se do signs ginne par Aries aata hai. || Time check kijiye :: Is birth time ke aadhe ghante baad Chandra Sagittarius chhod deta hai. Leela ke paas hospital card hai jismein 10:05 AM likha hai, isliye chart sahi hai. Aisa paper na ho, to Chandra ke agle sign ka chart bhi banaiye.
+%two chart=leela_kl :: Yeh Karakamsha, yaani Sagittarius se bana chart hai. Chandra aur Rahu usmein hain. | chart=leela_al :: Yeh Arudha Lagna, yaani Leo se bana chart hai. Surya aur Guru usmein hain.
+%step read
+%steps Basic picture :: Lagna Libra hai, aur uska lord Shukra house 12 mein weak hai. Unhe shaanti chahiye, aur bahut zyada shaanti unhe udaas karti hai. || Dil ki baat :: Chandra Atmakaraka hai. Woh doosron ki care karke jeeti hain. || Image :: Surya aur Guru Arudha Lagna mein hain. Logon ko ek respected teacher dikhti hain, isliye koi nahi poochta ki woh akeli hain ya nahi. || Friends :: Surya house 11 mein Guru ke saath strong hai. Groups aur purane students unhe himmat dete hain.
+### Bete ke saath rehne ke teen votes
+| Vote | Aapko kya mila | Result |
+| House | House 5 ke lords Rahu aur Shani houses 6 aur 7 mein hain. | Mixed |
+| Karaka | Putrakaraka Budh house 12 mein exalted hai, jo ghar se door ki jagah hai. | Achha, aur door |
+| Image | House 5 ka Arudha, Arudha Lagna se ninth mein hai. | Achha |
+### Unhe kaun si prayer suit karti hai?
+Karakamsha se twelfth sign Scorpio hai, aur woh khaali hai. Uske lords Mangal aur Ketu hain. Shani bhi use dekhta hai. Do jagah alag baat kehti hain, isliye aap ek God form ka naam nahi lete. Woh pehle se gaati hain, aur yahi unki practice hai.
+%step dasha
+%dashas chart=leela
+### Saath mein Chara dasha
+%data now_leela
+%steps Mahadasha :: Shani house 7 mein hai aur houses 4 aur 5 ka lord hai. 2043 tak ghar, bachche aur doosron ke saath rehna topics hain. || Antardasha :: Budh 24 April 2027 se shuru hota hai. Woh Putrakaraka hai aur house 12 mein hai, isliye in saalon mein doosri jagah bete ke saath rehna fit hai. || Chara dasha :: Aries 3 September 2027 tak chalta hai. Usmein houses 4 aur 5 ke Arudhas hain, isliye abhi ghar aur bachcha topic hain. Uske baad Taurus aata hai, aur time shaant hota hai.
+%step gochar
+%gochar chart=leela
+### Transits kin karakas ko touch karte hain?
+%data transit_leela
+%steps Shani :: Woh Chandra se fourth mein hai. Kai log is time ko Dhaiya kehte hain, aur ismein patience chahiye. Yeh 3 June 2027 ko khatam hota hai, 20 October 2027 se 23 February 2028 tak wapas aata hai, aur phir poora ho jaata hai. || Guru :: 25 January 2027 tak, aur phir 26 June 2027 se, woh house 11 mein hai. Group ke liye yeh sabse achha time hai. || Saath mein :: Pehli visit June 2027 ke baad fit hai.
+%step weigh
+%data weigh_leela_family
+%data weigh_leela_energy
+!example Family ke saath unka bond achha hai. Unki apni energy kam hai. Isliye bete ke paas unka apna room aur apna kaam hona chahiye, aur unhe sirf help karne ke liye nahi jaana chahiye.
+%step answer
+!ask Medium | Kya mujhe bete ke sheher jaana chahiye? :: Pehle do ya teen mahine ki visit par jaaiye, aur June 2027 ke baad ka time sabse achha hai. Tab tak apna ghar rakhiye. Visit ke baad bete aur bahu ke saath milkar decision lijiye.
+!ask High | Mujhe khaali kyun lagta hai? :: Aapne sainkdon bachchon ki care ki, aur woh ek din mein ruk gayi. Aap bekaar nahi hui hain. Abhi aapki care ko koi jagah nahi mil rahi hai.
+!ask High | Kya Shani mujhe life ke end tak dukh dega? :: Nahi. Shani ke lambe period ka matlab duty aur order hai, dukh nahi. Bhaari transit 2027 aur 2028 ki shuruaat mein khatam ho jaata hai.
+!ask High | Kya main 58 ki age mein kuch naya shuru kar sakti hoon? :: Haan. Aapka chart groups mein strong hai. Purane students ke saath ek chhota singing group shuru kijiye, aur hafte mein ek baar miliye.
+!caution Aap chart se death ka time kabhi nahi padhte, aur kabhi nahi bolte ki koi kitna jeeyega. Udaasi do hafte se zyada rahe, to unhe doctor ke paas bhejiye. Buzurg log help ke liye 14567 par call kar sakte hain.
+%step remedy
+%pick venus :: Shukra house 1 ka lord hai aur weak hai. Ek sundar corner aur unka instrument unhe gaane ke liye bulate hain. || service :: Chandra unka Atmakaraka hai, isliye doosron ki care se unhe achha lagta hai. Hafte ka ek free lesson unki care ko jagah deta hai.
+%step close
+!example "Leela, aap aaj bhi teacher hain. Is hafte teen students ko call kijiye, aur gaane ki ek shaam fix kijiye. Bete se kahiye ki aap July mein aayengi, aur apna ghar rakhengi. Phir hum saath mein dobara dekhenge."
+!mistake Aap mother-in-law ko bura insaan kehte hain :: Bataiye ki client kya feel karta hai, aur rules ki baat kijiye.
+!mistake Safety ke baare mein pooche bina aap chart padhte hain :: Pehle violence aur jeene ki wish ke baare mein poochiye.
+!mistake Aap TV ka darane wala sentence dohrate hain :: Client ko real dates dikhaiye, aur simple words mein samjhaiye.
+!mistake Aap promise karte hain ki parents maan jaayenge :: Ek time window dijiye aur ek practical step dijiye.
+!point House 10 partner ki mother ko dikhata hai, aur house 3 partner ke father ko.
+!point Chup rehne wala partner bhi steady ho sakta hai, isliye Darakaraka dekhiye.
+!point Active time darwaza kholta hai, aur chalna logon ko khud hota hai.
+!point Strong image ke peeche akela insaan ho sakta hai.
+?? Kaun sa house partner ki mother ko dikhata hai, aur kyun? :: House 10 dikhata hai, kyunki woh house 7 se fourth house hai.
+?? Vikram ki clocks haan kehti hain, aur marriage ki list mein pressure hai. Aap usse kya kahenge? :: Hum kahenge ki time decision ke liye achha hai, aur couple ko patience aur roz ki respect chahiye.
+?? Pehli visit mein Leela apna ghar kyun rakhti hain? :: Visit se pata chalta hai ki roz ki life kaisi lagti hai, aur uske baad bhi woh khulkar choose kar sakti hain.

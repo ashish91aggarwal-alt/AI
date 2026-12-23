@@ -61,6 +61,64 @@ Yahi ginti planet ke liye bhi chalti hai. Isse dikhta hai ki log us planet ke to
 %data arudha_kavita
 Aries se houses 2, 7, 10 aur 11 ke Arudhas ka distance likhiye. Phir har ek ko padhiye.
 !example **House 2 ka Arudha Virgo mein hai.** Distance 6 hai, isliye bahar dikhne wali savings aur public image match nahi karti. Use savings dhyan se plan karni chahiye. **House 7 ka Arudha Pisces mein hai.** Distance 12 hai, isliye woh shaadi ya partners ko public se door rakhti hai. **House 10 ka Arudha Sagittarius mein hai.** Distance 9 hai, isliye kaam se uska naam badhta hai. **House 11 ka Arudha Capricorn mein hai.** Distance 10 hai, isliye income mehnat se aati hai.
+%% conditions
+===
+## Condition se matlab tak
+Pehle dekhiye ki har Arudha, Arudha Lagna se kitni door hai. Phir woh pairs dhoondhiye jo ek hi sign mein hain.
+%list arudha-distance | Har Arudha, Arudha Lagna se kitni door hai
+!if House 2 ka Arudha, Arudha Lagna se angle house ya trine house mein hai :: Dikhne wala paisa insaan ke naam ko support karta hai. ^ Brihat Parashara Hora Shastra 29.35-37 =+3
+!if House 2 ka Arudha, Arudha Lagna se sixth, eighth ya twelfth mein hai :: Savings aur naam alag direction mein jaate hain, isliye budget help karta hai. ^ Brihat Parashara Hora Shastra 29.35-37 =-3
+!if House 3 ka Arudha, Arudha Lagna se angle house ya trine house mein hai :: Books, posts ya himmat se insaan famous hota hai. ^ Brihat Parashara Hora Shastra 29.35-37 =+3
+!if House 3 ka Arudha, Arudha Lagna se sixth, eighth ya twelfth mein hai :: Log insaan ki baat ko galat samajh sakte hain. ^ Brihat Parashara Hora Shastra 29.35-37 =-3
+!if House 4 ka Arudha, Arudha Lagna se angle house ya trine house mein hai :: Ghar aur property naam ko support karte hain. ^ Brihat Parashara Hora Shastra 29.35-37 =+3
+!if House 4 ka Arudha, Arudha Lagna se sixth, eighth ya twelfth mein hai :: Property ke papers clear rakhne chahiye, ya ghar private rehta hai. ^ Brihat Parashara Hora Shastra 29.35-37 =~3
+!if House 5 ka Arudha, Arudha Lagna se angle house ya trine house mein hai :: Log insaan ke talent aur students ki tareef karte hain. ^ Brihat Parashara Hora Shastra 29.35-37 =+3
+!if House 5 ka Arudha, Arudha Lagna se sixth, eighth ya twelfth mein hai :: Talent chhupa rehta hai, isliye insaan ko apna kaam dikhana chahiye. ^ Brihat Parashara Hora Shastra 29.35-37 =-3
+!if House 6 ka Arudha, Arudha Lagna se angle house ya trine house mein hai :: Log insaan ko service ya competition ke liye jaante hain. ^ Brihat Parashara Hora Shastra 29.35-37 =~3
+!if House 6 ka Arudha, Arudha Lagna se sixth, eighth ya twelfth mein hai :: Rivals aur loans public naam se door rehte hain. ^ Brihat Parashara Hora Shastra 29.35-37 =+3
+!if House 7 ka Arudha, Arudha Lagna se angle house ya trine house mein hai :: Couple mein dosti rehti hai, aur partners naam ko help karte hain. ^ Brihat Parashara Hora Shastra 29.35-37 =+3
+!if House 7 ka Arudha, Arudha Lagna se sixth, eighth ya twelfth mein hai :: Couple ki opinion aksar alag hoti hai, isliye khulkar baat karni chahiye. ^ Brihat Parashara Hora Shastra 29.35-37 =-3
+!if House 9 ka Arudha, Arudha Lagna se angle house ya trine house mein hai :: Teachers aur luck naam ko support karte hain. ^ Brihat Parashara Hora Shastra 29.35-37 =+3
+!if House 9 ka Arudha, Arudha Lagna se sixth, eighth ya twelfth mein hai :: Insaan ko faith private tareeke se milta hai. ^ Brihat Parashara Hora Shastra 29.35-37 =~3
+!if House 10 ka Arudha, Arudha Lagna se angle house ya trine house mein hai :: Kaam naam ko badhata hai. ^ Brihat Parashara Hora Shastra 29.35-37 =+3
+!if House 10 ka Arudha, Arudha Lagna se sixth, eighth ya twelfth mein hai :: Title asli kaam nahi dikhata, isliye insaan ko credit maangna chahiye. ^ Brihat Parashara Hora Shastra 29.35-37 =-3
+!if House 11 ka Arudha, Arudha Lagna se angle house ya trine house mein hai :: Income aur friends naam ko support karte hain. ^ Brihat Parashara Hora Shastra 29.35-37 =+3
+!if House 11 ka Arudha, Arudha Lagna se sixth, eighth ya twelfth mein hai :: Income rukawat ke saath ya door ki jagah se aati hai. ^ Brihat Parashara Hora Shastra 29.35-37 =-3
+%list arudha-ease | Baat kitni aasaani se banti hai
+!if Arudha, Arudha Lagna se trine house mein hai :: Baat aasaani se banti hai aur badhti hai. ^ P. V. R. Narasimha Rao, Lessons on Vedic Astrology, Volume 2, page 87 =+2
+!if Arudha, Arudha Lagna se angle house mein hai :: Baat mehnat se banti hai. ^ P. V. R. Narasimha Rao, Lessons on Vedic Astrology, Volume 2, page 87 =+1
+!if Arudha, Arudha Lagna se third ya eleventh mein hai :: Baat time ke saath badhti hai. ^ P. V. R. Narasimha Rao, Lessons on Vedic Astrology, Volume 2, page 87 =+1
+!if Arudha, Arudha Lagna se sixth mein hai :: Baat kai rukawaton ke baad banti hai. ^ P. V. R. Narasimha Rao, Lessons on Vedic Astrology, Volume 2, page 87 =-2
+%list arudha-pairs | Special combinations
+!combo Houses 1 aur 7 ke Arudhas ek doosre se trine house mein hain :: Insaan ki sabse achhi banti hai. ^ P. V. R. Narasimha Rao, Lessons on Vedic Astrology, Volume 2, page 131 =+5
+!combo House 7 ka Arudha, Arudha Lagna se twelfth mein hai :: Insaan partnership ke kai offers mana kar deta hai. ^ P. V. R. Narasimha Rao, Lessons on Vedic Astrology, Volume 2, page 131 =-4
+!combo House 9 ka Arudha Lagna mein hai :: Insaan lucky hota hai. ^ Brihat Parashara Hora Shastra 40.11 =+4
+!combo House 9 ka Arudha house 7 mein hai :: Luck shaadi ke baad badhta hai. ^ P. V. R. Narasimha Rao, Lessons on Vedic Astrology, Volume 2, page 51 =+3
+!combo House 3 ka Arudha Lagna mein ya Arudha Lagna mein hai :: Insaan communication ki taraf badhta hai. ^ P. V. R. Narasimha Rao, Lessons on Vedic Astrology, Volume 2, page 51 =+3
+!combo Houses 10 aur 11 ke Arudhas saath hain :: Title ke saath paisa turant aata hai. ^ Modern practice =+4
+!combo Houses 4 aur 12 ke Arudhas saath hain :: Insaan birthplace se door ghar le sakta hai. ^ Modern practice =~3
+!combo Houses 2 aur 7 ke Arudhas saath hain :: Partner ya trade se dikhne wala paisa aata hai. ^ Modern practice =+4
+## Image aur house mein se kiska weight zyada hai
+- House strong ho aur uska Arudha mushkil jagah par ho, to baat sach hai, lekin logon ko dikhti nahi hai.
+- House weak ho aur uska Arudha achhi jagah par ho, to logon ko success pehle dikhti hai aur sach mein baad mein aati hai. Isliye savings pehle kijiye.
+- Arudha mein baithe planets mushkil jagah ko behtar kar sakte hain. Wahan strong benefic ho, to jhagda dheere dheere growth ban jaata hai.
+- Ek sign mein baithe do Arudhas ka weight un do Arudhas se zyada hai jo sirf ek doosre ko dekhte hain.
+### Kavita ke saare Arudhas
+"Ab aapki baari" wali Arudha table use kijiye.
+%data weigh_kavita_names
+!example Ghar, talent, kaam aur income uske naam ko support karte hain. Savings aur partnership ko plan chahiye, isliye pehle support boliye aur phir yeh do topics.
+!together Support pressure se kam se kam double hai :: Baat aur insaan ka naam ek doosre ko support karte hain. Topic aasaani se aata hai. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain :: Kuch topics aasaani se aate hain, aur kuch ko plan chahiye. Dono ka ek ek naam bataiye. ^ Modern practice
+!together Pressure support se kam se kam double hai :: Baat aur image match nahi karti. Insaan ko chup-chaap kaam karna chahiye aur result baad mein dikhana chahiye. ^ Modern practice
+!together House 10 ka Arudha achhi jagah hai, aur house 11 ka Arudha buri jagah hai :: Title paise se pehle aata hai, isliye salary likhkar maangiye. ^ Modern practice
+!together House weak hai, aur uska Arudha achhi jagah hai :: Success sach hone se pehle logon ko dikhti hai, isliye pehle base banaiye. ^ Modern practice
+!mistake Aap birth house se uske Arudha tak ginte hain :: Arudha Lagna se topic ke Arudha tak giniye.
+!mistake Aap kehte hain ki 6, 8 ya 12 ki doori ka matlab failure hai :: Kahiye ki topic ko zyada time aur shaant plan chahiye.
+!mistake Aap Arudha mein baithe planets bhool jaate hain :: Wahan strong benefic ho, to buri doori bhi behtar ho jaati hai.
+!point Jagah 1, 5 aur 9 aasaan hain, jagah 4, 7 aur 10 mehnat maangti hain, aur jagah 6, 8 aur 12 patience maangti hain.
+!point Do Arudhas ek sign mein hon, to unke topics jud jaate hain.
+!point Strong house sach ho sakta hai, chahe koi use notice na kare.
+%% end of conditions
 ===
 ## Chapter 16 ki quick guide
 | Arudha Lagna se distance | Reading |

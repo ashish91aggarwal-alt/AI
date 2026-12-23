@@ -99,5 +99,18 @@ A student wrote these lines. Each one has a mistake. Correct it.
 @@ | 4 | Six years are 72 months. One twelfth of this is 6 months. |
 @@ | 5 | The period sign comes last. The ninth sign from Taurus is Capricorn, so the order goes backward and the first part belongs to Aries. |
 @@ | 6 | Saturn is at home and steps aside. Count from Aquarius to Rahu. |
+%% new sheets
+%sheet easy | 19, 20 | 15 | What is the topic of this period?
+%drill condmean list=period-house,period-length n=10 seed=25
+%sheet easy | 21 | 15 | What does this sub-period bring?
+%drill condmean list=sub-place,sub-combo n=10 seed=26
+%sheet medium | 22 | 20 | What does this say about the period?
+%drill condmean list=ps-planet,ps-count,ps-sign,ps-combo n=10 seed=27
+%sheet medium | 22 | 25 | Find the conditions of the running period: Vinod
+%drill find chart=vinod set=period n=8 seed=28
+%sheet hard | 2, 22 | 30 | Weigh the running period of Alka
+%drill weigh chart=alka set=period
+@@ !example Both sides are equal. The period can lift Alka, but the lord is weak, so she needs steady effort and clear papers for home and land.
+%% end of new sheets
 ====
 %answers
