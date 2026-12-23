@@ -13,5 +13,6 @@
 | 40 | Helplines. | 14446 and 1800 11 2356 were added. | They are for alcohol, drugs and tobacco. |
 | All | Meanings stood in the text and in some tables. | Every topic has a list of conditions, their meanings, special combinations and points. Chapter 2 shows how to weigh them. | Asked for on 23 December 2026. The sources stand beside each line. |
 | 41 | The first list of books. | The books behind the new lists were added. | Every source in a list has to be in the book list. |
+| 17 | New D9 lines used the code `{D9:L1...}`. | They are plain words, and the weighed example is Harish with row numbers. | In the kit, `D9:L1` is the lord of the rising sign of D9. The second vote needs the lord of house 1 of the birth chart, placed in D9. |
 
 Left out on purpose: names of illnesses per planet, length of life or of an illness, time of death, sex of a child, gemstones.

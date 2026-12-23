@@ -66,19 +66,19 @@ So Harish recovers well when his days are regular, but sudden heavy effort tires
 ## If the lord of house 1 is here in D9
 
 %list lord-1-in-d9
-!if {D9:L1=exalted} :: Inner strength is high. The vote is yes. ^ Modern practice =+3
-!if {D9:L1=own} :: The body returns to balance by itself. The vote is yes. ^ Modern practice =+3
+!if In D9, the lord of house 1 is exalted :: Inner strength is high. The vote is yes. ^ Modern practice =+3
+!if In D9, the lord of house 1 is in its own sign :: The body returns to balance by itself. The vote is yes. ^ Modern practice =+3
 !if In D9, the lord of house 1 is in a friend's sign :: Support comes through people. The vote is yes. ^ Modern practice =+2
 !if In D9, the lord of house 1 is in a neutral sign :: Strength depends on habits. The vote is no. ^ Modern practice =~1
 !if In D9, the lord of house 1 is in an enemy's sign :: The surroundings tire the body. The vote is no. ^ Modern practice =-2
-!if {D9:L1=debilitated} :: Inner strength is low. The vote is no. ^ Modern practice =-3
+!if In D9, the lord of house 1 is debilitated :: Inner strength is low. The vote is no. ^ Modern practice =-3
 !if {L1=vargottama} :: The body has very strong support. The vote is yes, except in a debilitated sign. ^ Brihat Parashara Hora Shastra 36.38 =+4
 
 %list d9-pointers
 !if A planet is debilitated at birth but exalted in D9 :: It begins weak and becomes strong with time. ^ Modern practice =+3
 !if A planet is exalted at birth but debilitated in D9 :: It looks strong but tires inside. ^ Modern practice =-3
-!if {D9:L1@1,5,9} :: The body has quiet support. ^ Modern practice =+3
-!if {D9:L1@6,8,12} :: Support needs regular care. ^ Modern practice =-3
+!if In D9, the lord of house 1 is in house 1, 5 or 9 :: The body has quiet support. ^ Modern practice =+3
+!if In D9, the lord of house 1 is in house 6, 8 or 12 :: Support needs regular care. ^ Modern practice =-3
 !if Jupiter looks at house 1 of D9 :: Good advice protects the body. ^ Modern practice =+1
 ## If the planet falls here in D3 or D30
 
@@ -111,9 +111,10 @@ So Harish recovers well when his days are regular, but sudden heavy effort tires
 !combo The birth chart is strong, and D9 and D27 are weak :: The person looks strong and rests too little. ^ Modern practice =~3
 !combo The Moon and Saturn are together in the birth chart and in D30 :: The question about sadness comes first. ~~ Jupiter looks at the Moon ^ Brihat Jataka 21.8 to 21.10 =-4
 **How to weigh zoom charts.** The birth chart is the heaviest, and D9 comes second. D3, D30 and D27 have 1 point each. If the birth time is a guess, leave out D30 and D27.
-### The D9 chart of Arjun, weighed
-%reading chart=arjun list=lord-1-in-d9,d9-pointers
-The second vote is yes.
+### The D9 chart of Harish, weighed
+The lord of house 1 is Saturn. In D9, Saturn is in Sagittarius, which is a neutral sign and house 9.
+%reading rows=4,10 list=lord-1-in-d9,d9-pointers
+The second vote is still no, because only the sign decides the vote. The points add that he has quiet support, and that habits bring it out.
 ?? A planet is in Taurus at 21 degrees. Where does it go in D30? :: Taurus is an even sign. 20 to 25 gives Saturn and Capricorn.
 ?? A planet is in Gemini at 7 degrees. Where does it go in D30? :: Gemini is an odd sign. 5 to 10 gives Saturn and Aquarius.
 ?? A planet is in Scorpio at 24 degrees. Where does it go in D3? :: 20 to 30 degrees goes to the 9th sign. Counting nine from Scorpio gives Cancer.
