@@ -133,16 +133,53 @@ Om's Moon is in Sagittarius. When Saturn is in Pisces, it is in the **fourth** h
 ====
 ## Three short cases
 %cards 1 || {b}Case 1: "Our family land does not sell." :: **What we saw:** The lord of house 4 is in house 12, and Saturn looks at it. // **What we said:** "Something is stuck in the papers. First correct all the names and the map. Next year Jupiter will look at house 4, and there is more hope of a buyer then." || {y}Case 2: "When should I buy my first scooter?" (Riya) :: **What we saw:** Jupiter is in its own sign in house 4, and Venus is in house 1. // **What we said:** "The signal for a vehicle is good. Decide the budget first and the colour later. Take the insurance in the first week." || {r}Case 3: "A Vastu expert said that I should break down a part of the house." :: **What we said:** "Take a second opinion before you break anything. Most things improve with light, air and cleaning. Vastu is a separate subject, so I will not decide about it."
-## Safe remedies and their reasons
-| What is weak | What to do | The reason |
-| House 4 | Keep the north-east corner of the house clean, and open the windows in the morning. | House 4 is comfort. This comes from tradition. |
-| Mars | Work with the soil of a tree or a pot on Tuesday. | Mars rules land. |
-| Saturn | Repair old things, and pay a worker on time. | Saturn rules labour and building work. |
-| Venus | Clean the vehicle or the house on Friday. | Venus rules vehicles and beauty. |
-^ The topics come from Phaladeepika 15.15-16, and the method comes from tradition
-====
 ## What to say and what never to say
 %cards 2 || {g}Say this :: "These months look better for a house." "Show the papers to a lawyer first." "It is also fine to start small." || {r}Never say this :: "Buy this plot." "Take a loan and buy it, because your planets are good." "Something bad will happen in this house." "I know a builder."
+===
+## Safe remedies and their reasons
+Give a remedy only from this table. The number shows the chapter and the place in the table, so you can find it again in the quick guide.
+!rem house4-air | {L4=weak or malefic@4} The lord of house 4 is weak, or a malefic is in house 4 :: Keep the north-east corner of the house clean, and open the windows in the morning. ~w House 4 is the house of comfort. ~d Do it for 40 days. ^ Common tradition
+!rem mars-soil | {Mars=weak or Mars>4} Mars is weak, or it looks at house 4 :: Work with the soil of a tree or a pot on Tuesday. ~w Mars is the natural ruler of land, and the soil makes haste less. ~d Do it on six Tuesdays. ^ Phaladeepika 15.15
+!rem saturn-repair | {Saturn=weak or Saturn>4} Saturn is weak, or it looks at house 4 :: Repair old things at home, and pay a worker on time. ~w Saturn is the natural ruler of labour and building work. ~d Do one repair every week for 6 weeks. ^ Phaladeepika 15.16
+!rem venus-clean | {Venus=weak} :: Clean the vehicle or the house on Friday. ~w Venus is the natural ruler of vehicles and beauty. ~d Do it on six Fridays. ^ Phaladeepika 15.16
+====
+@client naveen | Naveen, 35, tests software | Should we buy our first flat now, or should we wait?
+%step ask
+Naveen and his wife pay rent. They found a flat, and the seller wants an answer in one week. The payment for the loan would take half of his salary. A relative says that the flat faces south and brings bad luck.
+!tip Ask three questions about facts first. "Who checked the papers? How much money will be left after the payment every month? For how many months do you have savings?"
+%step make
+%make chart=naveen
+%step read
+Read house 4, its lord, Mars for land, Venus for comfort, and house 11 for the gain.
+| Where we look | What we see | What it means |
+| House 4 | The Sun, the Moon and Mercury sit here. Mars looks at it. | The wish for a home is very strong. There is also haste. |
+| Lord of house 4 | Jupiter is exalted in house 11. | A home of his own is well supported. |
+| House 11 | Its lord, the Moon, sits in house 4. | The two lords exchange their houses, so property and gains help each other. |
+| Natural rulers | Venus is strong, and Mars has middle strength. | Comfort comes, and the papers of the land need care. |
+| **Vote 1** | The house and its lord are good. | **Yes** |
+| **Vote 2** | In D9, Jupiter is in its own sign in house 7. | **Yes** |
+%step dasha
+%dashas chart=naveen
+The Moon and Mercury both sit in house 4. The antardasha of Mercury begins on 26 April 2027. Mercury is also the lord of house 1, and it reads contracts well.
+%step gochar
+%gochar chart=naveen
+It is Dhaiya until 3 June 2027, and a big loan should wait in this time. From 26 June to 26 November 2027, Jupiter is in house 12, and it looks at house 4. Dhaiya comes back from 20 October 2027 to 23 February 2028. So the best time is from the end of June to the middle of October 2027.
+| **Vote 3** | What we see | Result |
+| Time | The dasha is connected. From the end of June 2027, Jupiter looks at house 4 and Dhaiya has a break. | **Yes** |
+%step weigh
+%reading chart=naveen list=home-planets,home-lord,home-signals,home-combinations
+**There are 3 votes, so the confidence is High.** The chart clearly supports a home. It also gives one warning with 4 points. The lord of house 10 sits in house 4 with a malefic, so a rule of the government can touch the property. This means that the papers come before the price.
+%step answer
+!ask High | Should we buy now or wait? :: Your chart supports a home of your own, but it does not support haste. Wait until the end of June 2027. Use the next six months to save and to check the papers.
+!ask The seller wants an answer in one week. What should we say? :: Say, "We will answer after our lawyer has read the papers." If the flat is gone then, it was not a good offer for you. Your time is only beginning.
+!ask Medium | Is this loan too big? :: Please ask your bank and a paid advisor. If the payment takes half of your salary, there is no room for an illness or a lost job. Keep savings for six months before you sign.
+!ask Does a flat that faces south bring bad luck? :: I do not judge a home by one direction. Look at the light, the air, the water and the papers. Many happy families live in homes that face south.
+%step remedy
+Mars looks at house 4 and brings haste. So Mars gets the remedy. No planet of the home is weak, and small tasks are enough.
+%pick mars-soil :: Mars looks at his house 4, and work with the soil teaches it to wait. || house4-air :: The Sun sits in his house 4, and fresh air and light suit the home that he has now.
+%step close
+!example "Naveen, you will not miss your home if you wait for six months. Your chart supports it, and the better time begins at the end of June 2027. Until then, collect savings for six months of expenses. Ask a property lawyer to read every paper, and look for the project on the RERA website of your state. On Tuesday, put your hands into the soil of one plant. It grows slowly too."
+====
 ## Your turn
 %kundli s=235 chart=rohan hl=4b,7b f=13 || **Rohan** has Gemini rising. // House 4 is Virgo, and its lord is Mercury. // Mercury is in house 7.
 In Rohan's chart, the Moon and Rahu are in house 4. Mercury, the lord of house 4, is in house 7 with Jupiter, which is in its own sign.

@@ -166,7 +166,7 @@ Ashish asked for this on 23 December 2026: "There shall be set of remedies possi
 | Part | What to write |
 | --- | --- |
 | `moon-phone` | the name of the remedy for the builder. It is used once, and the reader never sees it |
-| `{code}` or words | when it is needed |
+| `{code}`, words, or `{code} words` | when it is needed. With both, the code is checked and the words are printed |
 | after `::` | what to do, as one or two complete sentences |
 | `~w` | why it fits. Every remedy needs it |
 | `~d`, `~!` | how long, and what to be careful about |
@@ -176,7 +176,7 @@ A remedy is free or cheap, safe, small and easy to measure (`RULES.md`, part 3).
 
 A `!remedy` box or a sentence that repeats a remedy names its number: `{r:moon-phone}` prints 23.1. The report of the build shows every `!remedy` box without such a number, because it may stand outside the set.
 
-In the quick guide, `%guide ch=23` ends with a short table of the remedies of that chapter. One page of the guide holds the complete set, with the sentence that the student never goes beyond it: `@sec The remedies of this course` and `%remedyset`.
+In the quick guide, `%guide ch=23` ends with a short table of the remedies of that chapter. `skip=remedies` leaves the table out, for example directly before the complete set. One page of the guide holds the complete set, with the sentence that the student never goes beyond it: `@sec The remedies of this course` and `%remedyset`.
 
 ## A complete consultation
 Ashish asked for this on 23 December 2026: several clients from real life in every course (a young person who chooses an occupation, a lady with a problem with her in-laws), each with chart making, chart reading, gochar, main and internal dasha (mahadasha and antardasha in our books), answers to the questions, weighing and remedies. It starts on a new page and always has these nine parts in this order. The builder prints their headings.

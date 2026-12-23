@@ -171,17 +171,57 @@ In Imran's D10, houses 7 and 11 are full. This is the last line of the business 
 Look at this answer. It is a "yes" with a **condition**. Even if all three votes are "yes" in a chart, always add a condition when the question is about leaving a job.
 ## Three short cases
 %cards 1 || {b}Case 1: "I fight with my boss every day." (Meera) :: **What we saw:** Mars is in house 10, so work is strong. The Sun is in house 12. // **What we said:** "Your work speaks for you. Do not send an email in anger. Send it the next morning. Think of a change after October 2027." || {g}Case 2: "Will I get a government job?" :: **What we saw:** We looked at the Sun, house 6, house 10 and the dasha. // **What we said:** "The signal for winning the competition is Medium. Make a plan for two years, and keep a second path open." || {y}Case 3: "I am 50 and I have lost my job." :: **What we said:** "First write down the expenses of your home for six months. The strongest planet in your chart is Jupiter, so your experience is your wealth. Start to teach or to give advice."
-====
-## Safe remedies and their reasons
-| What is weak | What to do | The reason |
-| Sun | Reach your work 15 minutes early, and take advice from your father or an elder. | The Sun rules position and the father. |
-| Saturn | Keep a list of your work, pay bills on time and respect your helpers. | Saturn rules discipline and workers. |
-| Mercury | Learn one new skill every week, and improve your resume. | Mercury rules learning and writing. |
-| Jupiter | Find a mentor, and teach somebody for free. | Jupiter rules advice. |
-| Mars | Exercise, and keep an angry email as a draft. | Mars rules energy. |
-^ The topics come from Phaladeepika 2.1-2.7 and 15.15-16
 ## What to say and what never to say
 %cards 2 || {g}Say this :: "The chance is good if you prepare." "Start small, and grow later." || {r}Never say this :: "You will surely get a promotion in March." "There is no job in your fate." "Wear this and you will get work." "Your partner is a thief."
+===
+## Safe remedies and their reasons
+Give a remedy only from this table. The number shows the chapter and the place in the table, so you can find it again in the quick guide.
+!rem sun-early | {Sun=weak} :: Reach your work 15 minutes early, and take advice from your father or an elder. ~w The Sun is the natural ruler of position and of the father. ~d Do it on every working day for 40 days. ^ Phaladeepika 2.1
+!rem saturn-worklist | {Saturn=weak} :: Keep a written list of your work, and respect your helpers. ~w Saturn is the natural ruler of discipline and of workers. ~d Do it for 40 days. ^ Phaladeepika 2.7
+!rem mercury-skill | {Mercury=weak} :: Learn one new skill every week, and improve your resume. ~w Mercury is the natural ruler of learning and writing. ~d Do it for 6 weeks. ^ Phaladeepika 2.4
+!rem jupiter-mentor | {Jupiter=weak} :: Find one person who already does the work that you want, ask them three questions, and teach somebody else for free. ~w Jupiter is the natural ruler of advice, and advice grows when you share it. ~d Meet one such person every month for 3 months. ^ Phaladeepika 2.5
+!rem mars-draft | {Mars=weak} :: Exercise, and keep an angry email as a draft until the next morning. ~w Mars is the natural ruler of energy, and one night cools the words down. ~d Do it for 40 days. ^ Phaladeepika 15.15
+@client aditya | Aditya, 21, in the last year of college | Which occupation should I choose? My father wants a government job, and I like machines.
+%step ask
+Aditya studies mechanical engineering, and he repairs motorcycles for his friends. His father wants him to prepare for a government exam. His cousin earns well with graphic design, so he thinks about that too. He has to decide in the next six months.
+!tip Ask two questions first. "For which work do people come to you without being asked? What did you enjoy as a child?" Write the answers down before you open the chart.
+%step make
+%make chart=aditya
+%step read
+Read house 10, its lord, the planets that look at it, the natural rulers and the D10 chart.
+| Where we look | What we see | What it means |
+| House 10 | The sign is Aries. Mars sits here. Venus and Saturn look at it. | The work needs courage, tools and quick decisions. |
+| Lord of house 10 | Mars is in its own sign and strong. | He succeeds by his own strength. |
+| Natural rulers | The Sun has middle strength in house 3, and Saturn is weak in house 1. | Position comes later, and routine needs practice. |
+| **Vote 1** | The house and its lord are good. | **Yes** |
+| **Vote 2** | In D10, Mars is exalted in house 10. | **Yes** |
+### The three paths on one table
+Write the paths of the client in a table, and look for the proof of each path in the chart.
+| Path | What the chart shows | How well it fits |
+| Machines, engineering, building | Mars is strong in house 10 in the birth chart and in D10. | It fits best. |
+| A technical post with the government | Jupiter is the lord of house 6, the house of exams, and it is weak. The Sun, the planet of government, has middle strength. | It is possible with a plan and a fixed routine. |
+| Graphic design | Venus is strong in house 4, and it looks at house 10. | It fits as a second skill. |
+%step dasha
+%dashas chart=aditya
+Jupiter is the lord of house 6, which shows service and exams. It is also the lord of house 9, which shows higher study. So the next years are good for training, exams and a first job.
+%step gochar
+%gochar chart=aditya
+From 26 June to 26 November 2027, Jupiter is in house 2, and it looks at houses 6 and 10. From 3 June to 20 October 2027, Saturn passes through house 10 itself. It brings a first real responsibility.
+| **Vote 3** | What we see | Result |
+| Time | The dasha is connected with house 6, and both slow planets touch house 10 in the second half of 2027. | **Yes** |
+%step weigh
+%reading chart=aditya list=work-lord,work-planet,work-signals,work-combinations
+**There are 3 votes, so the confidence is High.** The strongest lines all name Mars. So the kind of work is clear, and only the form of the work is still open.
+%step answer
+!ask High | Which occupation should I choose? :: Choose technical work with machines. Mechanical engineering, vehicles, building and technical service all belong to this group. This is the clearest signal in your chart.
+!ask Medium | Should I prepare for a government exam for my father? :: Prepare for a **technical** post, because it joins your strength and his wish. Give it one honest year with a fixed plan. The planet of exams is weak, so keep a second path open.
+!ask Medium | What about graphic design? :: Venus is strong, so you have a good eye. Keep design as a second skill. It will help you to draw and to present your technical work.
+!ask Can I open my own workshop after college? :: First work with a good company for two or three years and save money for six months of expenses. Then we will look at the chart again.
+%step remedy
+Jupiter is weak, and it rules his present dasha. So Jupiter gets the remedy. It asks for a guide.
+%pick jupiter-mentor :: He knows three paths only from outside. Three people who already do this work will show him the truth. || jupiter-habit :: Jupiter rules his exams, and it becomes stronger with steady reading.
+%step close
+!example "Aditya, your chart gives a clear signal for technical work. Finish your degree. Meet one mechanical engineer, one technical officer of the government and one owner of a workshop, and ask each of them three questions. Send your applications from June 2027. Take your father with you to one of these meetings. He wants your safety, and you want your machines, and a technical post can give both."
 ====
 ## Your turn
 %kundli s=235 chart=meera hl=10b f=13 || **Meera's** house 10 is Taurus, and Mars sits there. // Its lord Venus is in house 1 with Jupiter. // Saturn is in house 6, in its own sign. // In D10, Mars, Mercury and Ketu are in house 10.

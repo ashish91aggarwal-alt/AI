@@ -142,17 +142,54 @@ Look at what this answer does.
 ====
 ## Three short cases
 %cards 1 || {b}Case 1: "When will my cheque bounce case end?" :: **What we saw:** We looked at Saturn and the dasha of house 6. // **What we said:** "There is a lot of paper work until next year. I cannot tell a date. Please take the list of hearings from your lawyer." || {r}Case 2: "Give me a remedy to bring the judge to my side." :: **What we said:** "There is no such remedy, and such an attempt will harm your case. Your preparation is your remedy." || {g}Case 3: "It is a divorce case. Who will the child live with?" :: **What we said:** "The court decides this by looking at the good of the child. I am here for your courage. Please do not talk about the fight in front of the child. This is the biggest gift for the child."
-## Safe remedies and their reasons
-| What is weak | What to do | The reason |
-| Saturn | Arrange the case file by date, for 30 minutes on Saturday. | Saturn rules discipline and papers. |
-| Mercury | Keep everything in writing, and write your questions for the lawyer on Wednesday. | Mercury rules papers and talk. |
-| Mars | Walk fast for 20 minutes before a hearing. | The anger leaves the body. |
-| Jupiter | Support the education or legal help of a poor person. | Jupiter rules justice. |
-| The mind | Read the Hanuman Chalisa or your own prayer on the morning of the hearing. | It gives courage, by tradition. |
-^ The topics come from Phaladeepika 2.1-2.7, and the method comes from tradition
-====
 ## What to say and what never to say
 %cards 2 || {g}Say this :: "This is a good time for preparation." "Keep the door to a settlement open." "Listen to your lawyer first." || {r}Never say this :: "You will win 100 percent." "Do this ritual, and the judge will agree." "We will harm your opponent." "Change your lawyer."
+===
+## Safe remedies and their reasons
+Give a remedy only from this table. The number shows the chapter and the place in the table, so you can find it again in the quick guide.
+!rem saturn-file | {Saturn=weak} :: Arrange the papers of the case by date for 30 minutes on Saturday. ~w Saturn is the natural ruler of discipline and papers. ~d Do it on every Saturday until the hearing. ^ Phaladeepika 2.7
+!rem mercury-questions | Mercury is weak, or it is the lord of house 6 :: Keep everything in writing, and write your questions for the lawyer on Wednesday. ~w Mercury is the natural ruler of papers and talk. ~d Do it on every Wednesday until the hearing. ^ Phaladeepika 2.4
+!rem mars-hearing | {Mars=weak or Mars=combust} Mars is weak or combust :: Walk fast for 20 minutes before a hearing. ~w The anger leaves the body, and the head stays clear. ~d Do it on the day of every hearing. ~! With a heart illness, ask your doctor first. ^ Phaladeepika 2.3
+!rem jupiter-legalhelp | {Jupiter=weak} :: Support the education or the legal help of a poor person. ~w Jupiter is the natural ruler of justice. ~d Do it once a month for 3 months. ^ Phaladeepika 2.5
+!rem court-prayer | The mind is restless before a hearing :: Read the Hanuman Chalisa or your own prayer on the morning of the hearing. ~w It gives courage by tradition. ~d Do it on the day of every hearing. ^ Common tradition
+====
+@client thomas | Thomas, 45, manages a hotel | I paid for a flat, and the builder never gave it to me. Will I win my case?
+%step ask
+Thomas paid most of the price of a flat seven years ago, and the building is still not ready. Forty families have filed cases. The builder now offers a part of the money. Thomas is angry, and he wants a yes or a no.
+!caution Say this in the first minute. "The court decides the case. I can tell you about your strength, the time and the preparation."
+%step make
+%make chart=thomas
+%step read
+Read house 6 for the case, house 1 for the person, house 7 for the other side, and Mars and Saturn.
+| Where we look | What we see | What it means |
+| House 1 | Its lord, Saturn, is strong in house 9. Venus sits in house 1. | He can bear a long fight, and people respect him. |
+| House 6 | Its lord, Mercury, is in house 2 with Mars. | The case is about money, and his written words count. |
+| House 7 | Rahu sits here. Venus looks at it. | The other side is stubborn and unclear, and there is still a path for a settlement. |
+| Mars and Saturn | Mars is combust, and Saturn is strong. | His patience is better than his anger. |
+| **Vote 1** | The person and the natural ruler Saturn are strong. | **Yes** |
+| **Vote 2** | In D9, Mercury is in Capricorn and Saturn is in Taurus. They are not exalted there and not in their own signs. | **No** |
+%step dasha
+%dashas chart=thomas
+Mars is the lord of house 11, and Venus is the lord of house 10. So the time until 13 February 2027 is good for collecting papers. After that comes Rahu, and Rahu sits in house 7, the house of the other side. Offers can become unclear, so every paper needs a second reading.
+%step gochar
+%gochar chart=thomas
+It is Sade Sati, so patience and sleep are a part of the case. From 25 January to 26 June 2027, Jupiter supports him.
+| **Vote 3** | What we see | Result |
+| Time | The dasha is connected with houses 10 and 11. Jupiter helps for five months, but Sade Sati is running. | **Half, not counted** |
+%step weigh
+%reading chart=thomas list=court-own,court-case,court-cost,court-combinations
+**There is 1 vote, so the confidence is Low.** Look at the difference between the points and the votes. The points show that Thomas is strong. The votes show that the chart is not sure about the result. Tell him both.
+%step answer
+!ask Low | Will I win my case? :: The court decides this, and nobody can promise it. Your chart shows a person who can bear a long case and whose papers are his strength.
+!ask Should I accept the money that the builder offers? :: Ask your lawyer one question first. "What is the smallest amount that I should accept?" The chart shows a path for a settlement, and the lawyer decides if this offer is fair.
+!ask Low | When will the case end? :: I cannot give a date. The months from January to June 2027 are good for preparation and for talks. From February, read every new paper twice and sign nothing on the same day.
+!ask I get so angry that I cannot sleep. What can I do? :: Your Mars is close to the Sun, so the anger burns you first. Do not call the builder at night. Walk, write your question down, and give it to the lawyer in the morning.
+%step remedy
+Mercury is the lord of house 6 and carries the case, so Mercury gets the remedy. The second task is only for the days of a hearing.
+%pick mercury-questions :: Mercury is the lord of his house of the case, and it sits in the house of speech and money. || mars-hearing :: His Mars is combust, and a fast walk takes the heat out before he speaks.
+%step close
+!example "Thomas, I will not tell you that you will win, because only the court knows that. I can tell you that you have patience and good papers. Every Wednesday, write your questions for the lawyer. Ask for the smallest fair amount. From February, sign nothing on the same day. Free legal advice is available on 15100. On the morning of a hearing, walk fast for 20 minutes, and then go in calmly."
+====
 ## Your turn
 %kundli s=235 chart=rohan hl=1p,6p,7n f=13 || **Rohan** has Gemini rising. // His own side is houses 1 and 6 (purple). // The other side is house 7 (light brown).
 Rohan has a dispute about money with his business partner. The Sun is in house 6. Mars, the lord of house 6, looks at it from house 3. Mercury, the lord of house 1, is in house 7 with Jupiter. Jupiter is the lord of house 7, in its own sign.

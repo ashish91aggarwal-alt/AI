@@ -119,16 +119,52 @@ Find the client's rising sign and take that line. Then look for that planet in t
 !example "Arjun, the signal for work abroad is **Medium**, and the part of the birth chart is very strong. Mars, the lord of the house of foreign lands, is exalted in the house of luck. Please apply from the end of January to the beginning of June. If you leave after June, keep the number of a friend or a relative there, and money for three months, because you will miss home a lot in the beginning. I cannot tell you about the visa. Before you pay any agent, check the registration and take a receipt."
 ## Three short cases
 %cards 1 || {r}Case 1: "An agent wants 3 lakh rupees in cash." :: **What we saw:** We kept the chart for later. // **What we said:** "Do not pay without a receipt and a registration. First look for the name on eMigrate." || {b}Case 2: "My daughter is alone in Canada. Should she come back?" :: **What we saw:** The Moon is in house 4, and it is Dhaiya. // **What we said:** "This year is heavy, but it will not stay forever. First ask about her sleep and her friends. Let her decide. Make one video call every day, without complaints." || {g}Case 3: "My visa was refused twice." :: **What we saw:** It is the antardasha of Rahu, and Mercury is combust. // **What we said:** "The chart shows a mistake in the papers. Read the letter of refusal, because it gives the reason. Let a good advisor correct the file. Jupiter's transit is better from next month, so try again then."
-====
-## Safe remedies and their reasons
-| What is weak | What to do | The reason |
-| Rahu | Make a list of the papers, and tick each one. | Rahu is confusion, and a list makes things clear. |
-| House 12 | Give food or water to a traveller or a worker once a week. | House 12 is giving and distance. |
-| Moon | Learn one recipe from your mother before you go. | The Moon is the memory of home. |
-| Jupiter | Take the blessing of an elder before the journey. | Jupiter is protection, by tradition. |
-^ The topics come from Phaladeepika 15.15-16
 ## What to say and what never to say
 %cards 2 || {g}Say this :: "This is a good time to try." "First keep money for three months." "It is not a defeat to come back." || {r}Never say this :: "You will surely get the visa." "I know an agent." "Your life will be ruined here." "Leave your job and go."
+===
+## Safe remedies and their reasons
+Give a remedy only from this table. The number shows the chapter and the place in the table, so you can find it again in the quick guide.
+!rem rahu-papers | {Rahu@9 or Rahu@12 or Rahu@7} Rahu is in house 7, 9 or 12 :: Make a list of the papers, and tick each one. ~w Rahu is confusion, and a list makes things clear. ~d Do it once a week until every paper is ready. ^ Common tradition
+!rem house12-give | {L12=weak} :: Give food or water to a traveller or a worker once a week. ~w House 12 is the house of giving and distance. ~d Do it for 6 weeks. ^ Common tradition
+!rem moon-recipe | {Moon=weak or L4=weak} The Moon or the lord of house 4 is weak :: Learn one recipe from your mother or your family before you go. ~w The Moon is the memory of home. ~d Learn one recipe every week for 6 weeks. ^ Phaladeepika 15.15
+!rem jupiter-elder | {Jupiter=weak} :: Take the blessing of an elder before the journey, and ask for one piece of advice. ~w Jupiter is protection by tradition. ~d Do it on six Thursdays. ^ Phaladeepika 15.16
+@client jasmeet | Jasmeet, 27, nurse | A hospital abroad has offered me a job. Will I be able to go, and will I settle there?
+%step ask
+Jasmeet has worked in a hospital for four years. An agent sent an offer, and he asks for a large payment in cash so that the visa comes fast. Jasmeet's mother lives alone. The questions are about the visa, the time and the life there.
+!caution First look at the offer and then at the chart. A real employer gives a written contract. In India, an agent who sends people abroad to work needs a licence of the government. Jasmeet can check the agent on the eMigrate website.
+%step make
+%make chart=jasmeet
+%step read
+Read house 12 for foreign places, house 9 for long journeys, house 10 for work, house 4 for home, and Rahu.
+| Where we look | What we see | What it means |
+| House 9 | The Moon and Rahu sit here. Jupiter looks at it. | The wish for a foreign land is strong, and good advice protects the journey. |
+| Lord of house 12 | Mars is in house 10. | Work is the reason for the journey. |
+| House 10 | Its lord, Mercury, sits in house 1 with the Sun, the lord of house 9. | The career itself leads abroad. |
+| House 4 | Its lord, Jupiter, is weak in house 3. | It is easy to leave home, and difficult to feel at home quickly. |
+| Natural ruler | Rahu sits in house 9. | Foreign places attract, and papers can confuse. |
+| **Vote 1** | House 9 and the natural ruler support the journey. | **Yes** |
+| **Vote 2** | In D9, Mars is in Virgo. It is not exalted there and not in its own sign. | **No** |
+%step dasha
+%dashas chart=jasmeet
+The Moon sits in house 9, and Mars is the lord of house 12. After Mars comes Rahu, which also sits in house 9. So the topic of a foreign country stays active until 4 December 2028.
+%step gochar
+%gochar chart=jasmeet
+It is Dhaiya until 3 June 2027, so every paper needs time. From 26 June to 26 November 2027, Jupiter passes through house 9 itself. This is the best time for the journey.
+| **Vote 3** | What we see | Result |
+| Time | The dasha is connected with houses 9 and 12, and Jupiter passes through house 9 from the end of June 2027. | **Yes** |
+%step weigh
+%reading chart=jasmeet list=foreign-lord,foreign-signals,foreign-combinations
+**There are 2 votes, so the confidence is Medium.** The support is much bigger than the pressure. The pressure is small, but it is about home and feelings, so do not leave it out of the answer.
+%step answer
+!ask Medium | Will I be able to go? :: The chart gives a good signal for work abroad. The time from the end of June to November 2027 supports the journey. The visa office decides about the visa, so I cannot promise it.
+!ask Medium | Will I settle there? :: Your work can settle well. Your heart will need more time, because the planet of home is weak. Find two people from your own language before you go, and plan the first visit home.
+!ask The agent wants a large payment in cash for a fast visa. Should I pay? :: No. Nobody can sell a fast visa. Check his licence on the eMigrate website, and ask the hospital directly by email. If money was already taken online, call 1930.
+!ask Should I resign now? :: No. Resign only when you have the visa and the signed contract in your hand.
+%step remedy
+Jupiter is the lord of house 1 and of house 4, and it is weak. So Jupiter comes first. The task of Rahu runs next to the papers, because Rahu sits in house 9.
+%pick jupiter-elder :: Jupiter is weak in this chart, and the advice of a senior nurse who works abroad is worth more than ten videos. || rahu-papers :: Rahu sits in house 9, and its antardasha begins in June 2027, so a clear list keeps the journey safe.
+%step close
+!example "Jasmeet, the chart supports work abroad, and the best time is from the end of June 2027. Do not pay the agent in cash. Check his licence, and write to the hospital yourself. Make a list of the papers, and tick each one. Do not resign before the visa is in your hand. Sit with your mother this month, and plan who will be near her and when you will visit. Then both of you will be calm."
 ====
 ## Your turn
 %kundli s=235 chart=om hl=4b,12r f=13 || **Om** is the person from Chapter 31. Virgo is rising. // The root is house 4. // The distant soil is house 12.
