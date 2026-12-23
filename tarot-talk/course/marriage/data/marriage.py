@@ -11,7 +11,7 @@ P=json.load(open(H+"/people.json"));SC=json.load(open(H+"/score.json"))
 LORD="Mars Venus Mercury Moon Sun Mercury Venus Mars Jupiter Saturn Saturn Jupiter".split()
 def d9deg(l):return (l*9)%30
 swe.set_sid_mode(swe.SIDM_LAHIRI)
-def pos(d,pl):return swe.calc_ut(swe.julday(d.year,d.month,d.day,6.5),pl,swe.FLG_SWIEPH|swe.FLG_SIDEREAL)[0][0]
+def pos(d,pl):return swe.calc_ut(swe.julday(d.year,d.month,d.day,18.49),pl,swe.FLG_SWIEPH|swe.FLG_SIDEREAL)[0][0]
 D0,D1=date(2026,12,22),date(2032,12,31)
 def runs(pl):
     out=[];d=D0;s=int(pos(d,pl)//30);st=d

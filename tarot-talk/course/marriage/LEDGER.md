@@ -51,3 +51,4 @@ Every fact that was changed or added after the first edition, and why. "Modern p
 - Removed the habit list of Chapter 29 and the loose practices of the guide, because every remedy now has a number.
 - Left out: gemstones, costly rituals, long fasts, charms, and any remedy against a person.
 - Corrected before the edition: the confidence for "Can our love become marriage?" (Naina) is medium, because support and pressure are nearly equal.
+- Corrected after the first print of this edition: the dates on which Saturn and Jupiter change sign. The course counted some of them one day late, and now they are the same as the kit's transits (Indian time). The birth time of practice chart 3 moved to 1:10 AM, because its rising degree was at the very end of a sign.
