@@ -1,51 +1,66 @@
-@ch 42 | Ready reference | Session mein yeh pages khule rakhiye. Inme poore course ke numbers aur lists ek saath hain.
-@can ek minute se kam mein star, tithi ya hour dhoondhna
->> In pages ko print kijiye aur apni notebook mein rakhiye.
-## Formulas
-| Part | Formula | Step |
-| Tithi | Chandra minus Surya, 12 se divide | Poore number mein 1 jodiye. |
-| Karana | Chandra minus Surya, 6 se divide | Poore number mein 1 jodiye. |
-| Nakshatra | Chandra, 13.333 se divide | Poore number mein 1 jodiye. |
-| Yoga | Surya plus Chandra, 13.333 se divide | Poore number mein 1 jodiye. |
-| Star ka quarter | Bacha hua part, 3.333 se divide | Poore number mein 1 jodiye. |
-| Tara | Din ka star minus birth star plus 1 | Zaroorat ho to 27 jodiye, aur phir 9 ya 18 ghataiye. |
-| Chandra ki jagah | Din ka sign minus Moon sign plus 1 | Zaroorat ho to 12 jodiye. |
-| Rahu Kaal | Din ki length, 8 se divide | Weekday wala part lijiye. |
-| Ek muhurta | Din ki length, 15 se divide | Abhijit aathvan part hai. |
-| Planetary hour | Din ki length, 12 se divide | Pehla hour weekday ke lord ka hai. |
-| Choghadiya | Din ki length, 8 se divide | Pehla part weekday par depend karta hai. |
-Difference zero se neeche ho, to 360 degrees jodiye. Sum 360 se upar ho, to 360 ghataiye.
-====
-@sec Stars ke degrees
-%data stardeg
-====
-@sec Kis event ke liye kaun sa star
-%data eventstar
-"Haan" ka matlab hai ki star event ki main list mein hai. "Fair" ka matlab hai ki ek book ise accept karti hai, ya insaan ko achha support chahiye. Khaali box ka matlab hai ki event doosre star ka wait karta hai. Kabir ki journey ke liye "Travel" column dekhiye, aur treatment ke liye "Care" column dekhiye.
-^ Kalaprakasika 8, 14, 21, 26, 27, 29 aur 31, Muhurta Chintamani 11.9 aur 13.1, Jyotishsar, page 31
-====
-@sec Har event ki tithi, weekday aur rising sign
-| Event{16} | Achhi tithis | Achhe weekdays | Achhe rising signs |
-| Wedding | 2, 3, 5, 7, 10, 11, 13 | Monday, Wednesday, Thursday, Friday | Gemini, Virgo, Libra |
-| Naya ghar | 2, 3, 5, 7, 10, 11, 13 | Monday, Wednesday, Thursday, Friday | Taurus, Leo, Scorpio, Aquarius |
-| Pehla stone | 2, 3, 5, 6, 7, 10, 11, 13 | Monday, Wednesday, Thursday, Friday, Saturday | Taurus, Leo, Scorpio, Aquarius |
-| Travel | 2, 3, 5, 7, 10, 11, 13 | Direction decide karti hai. | Taurus, Leo, Libra |
-| Dukaan | 2, 3, 5, 7, 10, 11, 13, 15 | Friday, Wednesday, Thursday, Monday | Taurus, Gemini, Leo, Libra, Scorpio |
-| Padhai | 2, 3, 5, 6, 10, 11 | Wednesday, Thursday, Friday | Gemini, Virgo, Sagittarius, Pisces |
-| Gold | 4, 9, 14, 15 nahi | Monday, Wednesday, Thursday, Friday | Taurus, Leo, Scorpio, Aquarius |
-| Vehicle | 1, 6, 11, 15 nahi | Monday, Wednesday, Thursday, Friday | Hour ka chart decide karta hai. |
-| Naming | 1, 2, 3, 5, 7, 11, 12, 13 | Monday, Wednesday, Thursday, Friday | Taurus, Leo, Scorpio, Aquarius |
-| Pehla haircut | 2, 3, 5, 7, 10, 11, 13 | Monday, Wednesday, Thursday, Friday | Taurus, Gemini, Cancer, Virgo, Libra, Capricorn, Pisces |
-^ Har event ke chapter mein bataayi gayi books
-====
-@sec Kya search ko khatam karta hai aur kya kami ko dhakta hai
-%listtop list=stoplist,coverlist n=16
-====
-@sec Din ke hours
-%data parts8
-Din sunrise se sunset tak aath barabar parts mein baanta jaata hai, aur number part ka naam hai. Course ki parts wali table bhi yahi ginti leti hai.
-%data chogday
-%data chognight
+@level 9 | Remedies aur poore consultations | Aap course ko asli jaise logon ke saath khatam karte hain. Aap remedies ka fixed set jaante hain, date ke peeche ka birth chart padhte hain, aur chhe consultations pehle question se aakhri word tak karte hain. | fixed set se remedy chunna; birth chart ko date se jodna; dasha aur transit padhna; client ko poora answer dena
+@ch 42 | Is course ki remedies | Din ka weak part pehle behtar hour maangta hai. Remedy uske baad aati hai, aur hamesha chhoti hoti hai.
+@can batana ki remedy ki zaroorat kab hai; fixed set se chunna; samjhana ki remedy kaise help karti hai; nuksan karne wali remedy ko mana karna
+>> Client kehta hai, "Date weak hai. Ise theek karne ke liye mujhe kitna paisa dena hoga?" Answer chhota hai. Kisi ko paisa nahi dena hai, aur zyada dates ko repair ki zaroorat nahi hoti.
+## Remedy kaise kaam karti hai
+[[Remedy|chhota aur useful kaam jo weak time mein insaan ko support karta hai]] calendar ko nahi badalti. Yeh insaan ko shaant mind, ek achha kaam ya kaam ka behtar order deti hai.
+%steps Weak part ka naam lijiye :: Ek sentence mein batiye ki din ya chart ka kaun sa part weak hai. || Hour badalne ki koshish kijiye :: Behtar hour hamesha pehli remedy hai. || Set mein dekhiye :: Book ke har chapter mein uske weak parts ki numbered remedies hain. || Ek chuniye :: Ek din ke liye ek remedy kaafi hai. Lambe time ke liye zyada se zyada teen chuniye. || Reason batiye :: Client sunta hai ki problem kya hai, kyun hai aur kaam kaise help karta hai. || End dijiye :: Har remedy ke din fix hain, aur woh wahin khatam hoti hai.
+!remember **Sirf is book ki numbered remedies use kijiye.** Agar set ki koi remedy fit nahi hoti, to koi mat dijiye. Jo student apni remedy banata hai, woh client ko dara sakta hai ya nuksan kar sakta hai.
 ===
-%data horaday
-%data taras
+## Kya is client ko remedy chahiye?
+%list remedyneed | Kya client ko remedy chahiye?
+!if Date abhi bhi behtar hour par ja sakti hai :: Hour badaliye, aur koi remedy mat dijiye. ^ Modern practice =-3
+!if Date kisi office, school, doctor ya court ne fix ki hai :: Date wahi rehti hai, aur ek chhoti remedy insaan ko support karti hai. ^ Muhurta Chintamani 4.18 =+3
+!if Din ka ek part weak hai, aur star aur Chandra achhe hain :: Din khud ko sambhaal leta hai, isliye remedy apni choice hai, duty nahi. ^ Atharvana Jyotisha 7.21-23 =~1
+!if Fixed din ki tithi, karana ya tara weak hai :: Purani book har ek ke liye ek sasta gift batati hai. ^ Muhurta Chintamani 4.18 aur 4.13 =+3
+!if Fixed din par Chandra insaan ke liye weak hai :: Aaram aur white gift mind ko support karte hain. ^ Jyotish Sarva Sangrah, pages 42 aur 43 =+3
+!if Mahadasha ya antardasha ka planet birth chart mein weak hai :: Is planet ki ek remedy kuch weeks ke liye dete hain. ^ Brihat Parashara Hora Shastra 46 aur 47 =+3
+!if Shani birth Chandra se sign 12, 1 ya 2 mein chal raha hai :: Sade Sati duty aur aaram maangti hai, isliye Shani ki remedy fit hoti hai. ^ Common tradition =+2
+!if Date nikal chuki hai :: Kuch repair nahi karna hai, isliye koi remedy nahi dete. ^ Modern practice =-5
+!if Client ko darr lagta hai, kyunki kisi ne unhe daraya hai :: Pehle din samjhaiye, kyunki darr ko vidhi se zyada answer chahiye. ^ Modern practice =~2
+!if Question doctor, lawyer ya bank ka hai :: Client pehle wahan jaata hai, aur remedy kabhi is visit ki jagah nahi leti. ^ Modern practice =-4
+!combo Din fix hai, ek part weak hai, aur client poochta hai ki kya karein :: Isi part ki ek remedy poora answer hai. ^ Muhurta Chintamani 4.13 aur 4.18 =+5
+!combo Din ke teen parts weak hain, aur ek aur date khaali hai :: Date badal dete hain, aur use bachane ke liye remedy use nahi karte. ^ Modern practice =-5
+!combo Dasha ka planet weak hai, aur Shani bhi Chandra se sign 12, 1 ya 2 mein chal raha hai :: Planet ki ek remedy aur Saturday ko seva ka ek kaam kaafi hain. ^ Common tradition =+5
+===
+## Nau planets
+Din ka ek lord hota hai, aur life ke time ka bhi. Jab planet birth chart mein weak ho aur uski dasha chal rahi ho, tab yeh table use kijiye. Weekday ke lord ke chhote naam bhi isi table mein hain.
+!rem sun | Surya ki dasha chal rahi hai, aur Surya birth chart mein weak hai :: Sunrise ke baad "Om Suryaya Namah" 11 baar boliye, aur Sunday ko gehun ya gud dijiye. ~w Surya respect aur strength ka ruler hai. Weak Surya se insaan apni jagah par doubt karta hai, aur din ki jaldi shuruaat order aur light deti hai. ~d 40 din kijiye, aur gift teen Sundays ko dijiye. ^ Jyotish Sarva Sangrah, pages 42 aur 43
+!rem moon | Chandra ki dasha chal rahi hai, aur Chandra birth chart mein weak hai :: Sone se pehle "Om Chandraya Namah" 11 baar boliye, aur Monday ko chawal ya dahi dijiye. ~w Chandra mind aur mother ka ruler hai. Weak Chandra shaam ko chinta laata hai, aur din ka shaant end behtar neend deta hai. ~d 40 din kijiye, aur gift teen Mondays ko dijiye. ~! Agar udaasi do weeks tak rahe, to insaan doctor se milta hai. ^ Jyotish Sarva Sangrah, pages 42 aur 43
+!rem mars | Mangal ki dasha chal rahi hai, aur Mangal birth chart mein weak hai :: "Om Mangalaya Namah" 11 baar boliye, har din 20 minutes tez walk kijiye, aur Tuesday ko red masoor dijiye. ~w Mangal energy aur gusse ka ruler hai. Walk mein energy lagti hai, isliye jhagde mein kam energy jaati hai. ~d 40 din kijiye, aur gift teen Tuesdays ko dijiye. ~! Jise health problem hai, woh exercise ke baare mein doctor se poochta hai. ^ Jyotish Sarva Sangrah, pages 42 aur 43
+!rem mercury | Budh ki dasha chal rahi hai, aur Budh birth chart mein weak hai :: "Om Budhaya Namah" 11 baar boliye, sign karne se pehle har paper do baar padhiye, aur Wednesday ko hari moong dijiye. ~w Budh papers, accounts aur bolne ka ruler hai. Doosri baar padhne se galti paisa lagne se pehle mil jaati hai. ~d 40 din kijiye, aur gift teen Wednesdays ko dijiye. ^ Jyotish Sarva Sangrah, pages 42 aur 43
+!rem jupiter | Guru ki dasha chal rahi hai, aur Guru birth chart mein weak hai :: "Om Gurave Namah" 11 baar boliye, bade decision se pehle ek samajhdaar insaan se poochiye, aur Thursday ko chana dal ya haldi dijiye. ~w Guru achhi samajh aur teachers ka ruler hai. Weak Guru bahut jaldi trust karta hai, aur doosri salah insaan ko protect karti hai. ~d 40 din kijiye, aur gift teen Thursdays ko dijiye. ^ Jyotish Sarva Sangrah, pages 42 aur 43
+!rem venus | Shukra ki dasha chal rahi hai, aur Shukra birth chart mein weak hai :: "Om Shukraya Namah" 11 baar boliye, har din apne partner ya family se ek achhi baat kahiye, aur Friday ko chawal ya saaf white kapda dijiye. ~w Shukra pyaar aur comfort ka ruler hai. Achhe words roz ki chhoti ladai ko theek karte hain jo weak Shukra laata hai. ~d 40 din kijiye, aur gift teen Fridays ko dijiye. ^ Jyotish Sarva Sangrah, pages 42 aur 43
+!rem saturn | Shani ki dasha chal rahi hai, aur Shani birth chart mein weak hai :: "Om Shanaishcharaya Namah" 11 baar boliye, har week ek purani duty poori kijiye, aur Saturday ko urad ya til dijiye. ~w Shani duty aur delay ka ruler hai. Poori hui duty woh bojh hata deti hai jo is time ko bhaari banata hai. ~d Chhe weeks kijiye. ^ Jyotish Sarva Sangrah, pages 42 aur 43
+!rem rahu | Rahu ki dasha chal rahi hai :: "Om Rahave Namah" 11 baar boliye, naye promise ya khareedne se pehle ek poori raat wait kijiye, aur Saturday ko dark blanket ya urad dijiye. ~w Rahu strong wishes aur achanak confusion laata hai. Ek raat wait karne se pata chalta hai ki wish asli hai ya nahi. ~d 40 din kijiye, aur gift ek baar dijiye. ^ Brihat Parashara Hora Shastra 55.7 for the mantra aur the gift, common tradition for the kind of gift
+!rem ketu | Ketu ki dasha chal rahi hai :: "Om Ketave Namah" 11 baar boliye, har din das minutes chup baithiye, aur Tuesday ko til ya blanket dijiye. ~w Ketu mind ko logon aur plans se door karta hai. Har din ki thodi chuppi is wish ko apna time deti hai, aur baaki din family ke liye khaali rehta hai. ~d 40 din kijiye, aur gift ek baar dijiye. ^ Common tradition
+!rem saturn-service | Shani birth Chandra se sign 12, 1, 2, 4 ya 8 mein chal raha hai :: Saturday ko ek bade ya mehnat karne wale insaan ki help kijiye, aur fixed hour par so jaaiye. ~w Shani in saalon mein zyada duty aur kam aaram laata hai. Apni wish se ki gayi seva duty ko halka karti hai, aur neend ka fixed hour strength wapas deta hai. ~d Jab tak yeh time chale, Saturdays ko kijiye, aur zaroorat ho to beech mein ruk jaaiye. ^ Jyotish Sarva Sangrah, page 43
+===
+## Aap kya kabhi nahi dete
+%vs Aap kya dete hain :: Behtar hour.; Chhota gift jo koi use kar sake.; Chhote naam ko gyarah baar bolna.; Habit jiska aakhri din fix hai.; Doctor, lawyer ya bank ka rasta. || Aap kya kabhi nahi dete :: Stone ya gold.; Mehngi vidhi ya aapko payment.; Animal, ya kuch bhi jo animal ko nuksan kare.; Fasts ke caution box wale insaan ko fast.; Kisi doosre insaan ke khilaaf remedy.
+### Weigh karne ka example: student ka fixed din
+School ek hi admission date deta hai. Student ka tara paanchva hai, Pratyari, aur Chandra sign 4 mein hai. Din ka star padhai ke liye achha hai.
+%reading list=remedyneed rows=2,4,5
+Remedy ke liye support poora hai. Student namak ka ek packet deta hai, jo remedy {r:tara-5} hai, aur ek hour jaldi sota hai, jo remedy {r:moon-rest} hai. Teesri remedy ki zaroorat nahi hai.
+### Doosra example: wedding jo ho chuki hai
+Wedding ke ek saal baad couple sunta hai ki din weak tha. Unhe darr lagta hai.
+%reading list=remedyneed rows=8,9
+Koi remedy nahi dete. Aap samjhate hain ki koi date shaadi ko decide nahi karti, aur unhe unke din ke achhe points batate hain.
+!together Fixed din ka ek part weak hai, aur baaki achha hai :: Is part ki ek remedy chunte hain, aur client sunta hai ki din achha hai. ^ Muhurta Chintamani 4.18
+!together Dasha ka planet weak hai, aur event ka din strong hai :: Event isi din shuru hota hai, aur planet ki remedy kuch weeks chalti hai. ^ Modern practice
+!together Client remedy chahta hai, aur date badal sakti hai :: Date badal dete hain, aur client woh time family ke liye bachata hai. ^ Modern practice
+!together Support pressure ka kam se kam double hai :: Ek remedy dete hain, uske reason aur aakhri din ke saath. ^ Modern practice
+!together Pressure support ka kam se kam double hai :: Koi remedy nahi dete, aur aap yeh pyaar se batate hain. ^ Modern practice
+!together Support aur pressure ek doosre ke paas hain :: Client chun sakta hai. Set ki sabse chhoti remedy apni choice ke roop mein dete hain. ^ Modern practice
+!mistake Ek din ke liye paanch remedies dete hain. :: Ek weak part ki ek remedy hoti hai, aur lambe time ke liye teen limit hai.
+!mistake Remedy bina reason ke batate hain. :: Client problem, uska reason aur kaam ka fayda sunta hai.
+!mistake Client zyada chahta hai, isliye aap apni remedy jod dete hain. :: Sirf numbered remedies use hoti hain. Agar koi fit nahi hoti, to koi nahi dete.
+!mistake Remedy doctor, lawyer ya bank ki jagah le leti hai. :: Visit pehle hoti hai, aur remedy sirf mind ko support karti hai.
+!point Behtar hour pehli remedy hai.
+!point Ek weak part ko ek chhoti remedy chahiye.
+!point Har remedy ka ek reason aur ek aakhri din hota hai.
+!point Is book ka set poora hai, isliye usmein kuch nahi jodte.
+?? Client weak Tuesday aur achhe Thursday mein se chun sakta hai. Aap kaun si remedy dete hain? :: Aap koi remedy nahi dete. Aap Thursday chunte hain.
+?? Fixed exam ke din ka tara teesra hai. Student kya deta hai? :: Student gud ka ek piece deta hai.
+?? Client Sade Sati ke liye stone maangta hai. Aap kya kehte hain? :: Aap kehte hain ki aap stones nahi dete. Saturday ko chhoti seva aur neend ka fixed hour is time ko support karte hain.
+?? Agar set ki koi remedy fit nahi hoti, to aap kya karte hain? :: Aap koi remedy nahi dete, aur yeh pyaar se batate hain.

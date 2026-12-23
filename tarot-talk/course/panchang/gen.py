@@ -138,7 +138,9 @@ if __name__ == "__main__":
     out["days"] = {k: day(*v) for k, v in cfg.get("days", {}).items()}
     out["moments"] = {k: moment(*v) for k, v in cfg.get("moments", {}).items()}
     if "people" in cfg:
-        P = json.load(open(os.path.join(HERE, cfg["people"]))); out["births"] = {k: birth(v) for k, v in P.items() if k != "_today"}
+        P = {}
+        for f in ([cfg["people"]] if isinstance(cfg["people"], str) else cfg["people"]): P.update(json.load(open(os.path.join(HERE, f))))
+        out["births"] = {k: birth(v) for k, v in P.items() if k != "_today"}
     if "year" in cfg:
         y = cfg["year"]; out.update(year(y))
         def scan(fn, a, b, step=1.0):

@@ -11,3 +11,6 @@
 | The Hinglish sheet heads broke the build when a range was written with "se". | The heads keep "to", which the builder reads. | Do not translate a word that the builder reads. |
 | The quick notes left out most condition lists of the course. | The quick notes print every list from the course chapters with `%guide`. | Print the notes from the course, and do not write them a second time by hand. |
 | The course had no combined results, common mistakes and points to remember at the end of a topic. | All 40 topics now have the three parts. | Check every topic for the full order before delivery. |
+| The date readings of the clients showed the wrong lines, because the row numbers were counted in the order of the `list=` part. | The rows are counted in the order of the book. | Read every printed reading against the facts of the day. |
+| The dashas and transits of the clients were printed for a day before their session. | `today` is set in `book.json`. | Check the printed date on a dasha page. |
+| Only a few chapters had remedies, and nothing said where the set ends. | 42 numbered remedies, one page with the full set, and clients who only get remedies from it. | Add a remedy only as a `!rem` line. |
