@@ -1,5 +1,5 @@
 @ch 9 | Each planet in each house | You know the characters, and you know the houses. In this chapter you will put them together.
-@can join a planet and a house in one line; explain how benefics and malefics affect a house; find the right line quickly in nine tables
+@can join a planet and a house in one line; explain how benefics and malefics affect a house; find the right line quickly in nine lists; use a combination of a planet and a lord
 ## The method: character and house
 !picture The same guest behaves differently in different rooms. When Grandfather sits in the living room, he tells stories. When he sits in the kitchen, he says that there is not enough salt. A planet also speaks according to its house.
 %flow Word for the planet::Mars is courage. > Word for the house::House 10 is work. > Join them::Courage joins with work. > Line::The person is fearless and fast at work.
@@ -10,150 +10,174 @@
 | Moon (mind) | 12 (distance, sleep) | The mind rests when the person is alone. |
 !rule Saravali 30.86-87 :: Benefics support the house where they sit. Malefics bring hard work to it. ~n It is the reverse in houses 6, 8 and 12. Malefics hold down rivals and expenses there, and benefics become a little weak. A planet in house 8 or 12 also becomes weak **itself**, so it gets a minus when you measure its strength in Chapter 11.
 ===
-## How to read these tables
-- **Good signal:** You will see more of this when the planet is in a comfortable sign. This means its exalted sign, its own sign or the sign of a friend.
-- **Take care:** You will see more of this when the planet is in a difficult sign. This means its debilitated sign or the sign of an enemy.
-- Both can be true at the same time, because people are complex.
-%steps Find the house first :: In which house is the planet? || Look at the sign :: Is it a comfortable sign, a difficult sign or a neutral one? || Choose the column :: Use the left column for a comfortable sign and the right column for a difficult sign. For a neutral sign, use a little of both. || Look at the lord of the house at the end :: If it is also good, the line becomes firm.
-!example Rohan's Mars is in house 3, in Leo, the sign of a friend. The table says, "The person has courage, victory and a good name." It also warns about quarrels with siblings. It is a friend's sign, so the good part is stronger than the warning.
+## How to read these lists
+- **The first sentence** is the meaning. Say this one when you are in a hurry.
+- **"Please note"** adds what happens when the planet is in a difficult sign. This means its debilitated sign or the sign of an enemy. In its exalted sign, its own sign or the sign of a friend, the first sentence is stronger.
+- **The points** show the side. Green points are support, red points are pressure, and the third kind counts on both sides, because both are true at the same time.
+%steps Find the house first :: In which house is the planet? || Look at the sign :: Is it a comfortable sign, a difficult sign or a neutral one? || Read the line :: In a comfortable or a neutral sign, the first sentence is enough. In a difficult sign, read the note too. || Look at the lord of the house at the end :: If it is also good, the line becomes firm.
+!example Rohan's Mars is in house 3, in Leo, the sign of a friend. The list says, "The person has courage, victory and a good name." It also warns about quarrels with siblings. It is a friend's sign, so the good part is stronger than the warning.
 !caution Never give a client a single line about marriage, health, children or death. We changed the harsh lines of the old book into advice, and you should do the same.
 ====
 ## The Sun in the twelve houses
 The king brings light to the room where he sits. He also brings some heat.
-| House | Good signal | Take care |
-| 1 | The person has courage, leads others and wants respect. | Anger should be controlled, and the eyes and the head need care. |
-| 2 | The person is able to earn and has helpers. | There can be money disputes with the government or with elders. |
-| 3 | The person is very brave, wise and liked by people. | The person can become distant from siblings. |
-| 4 | The person is determined to build their own house. | The mind has less peace, and the heart needs care. |
-| 5 | The person has a sharp mind and loves open places. | The person needs patience in the matter of children. |
-| 6 | The person overcomes rivals, has a good name and is full of energy. | The body can heat up, and digestion needs care. |
-| 7 | The spouse is a respected person. | The person should reduce pride in the relationship. |
-| 8 | The person has a habit of research. | The eyes and the energy level need care. |
-| 9 | The person has faith, friends and money. | There can be disagreement with the father, and restlessness. |
-| 10 | The person has a big name, a vehicle and success at work. | Work can become everything in life. |
-| 11 | The person collects money and finishes tasks. | The person should be softer with friends. |
-| 12 | The person gains knowledge in solitude. | The eyes, sleep and the bond with the father need care. |
-^ Saravali 30.2-30.13, softened summary. Some lines are drawn from the natural rulers of the planet and the house.
-====
+%list sun-houses
+!if {Sun@1} :: The person has courage and leads others, but anger comes quickly. The eyes and the head need care. ^ Saravali 30.2 =~2
+!if {Sun@2} :: The person is able to earn and has helpers, but money disputes with the government or with elders are possible. Clear papers help. ^ Saravali 30.3 =~2
+!if {Sun@3} :: The person is very brave, wise and liked by people. ~! In a difficult sign, the person becomes distant from siblings. ^ Saravali 30.4 =+2
+!if {Sun@4} :: The mind has less peace, although the person is determined to build their own house. The heart needs regular checks with a doctor. ^ Saravali 30.5 =-2
+!if {Sun@5} :: The person has a sharp mind and loves open places, but the matter of children needs patience. ^ Saravali 30.6 =~2
+!if {Sun@6} :: The person overcomes rivals, has a good name and is full of energy. ~! The body can heat up, so digestion needs care. ^ Saravali 30.7 =+2
+!if {Sun@7} :: The spouse is a respected person, but pride can enter the relationship. The person should let the partner decide in some matters. ^ Saravali 30.8 =~2
+!if {Sun@8} :: Energy goes up and down, although the person has a gift for research. The eyes need care. ^ Saravali 30.9 =-2
+!if {Sun@9} :: The person has faith, friends and money, but there can be disagreement with the father. Respect for elders keeps the luck open. ^ Saravali 30.10 =~2
+!if {Sun@10} :: The person has a big name, a vehicle and success at work. ~! In a difficult sign, work becomes everything in life. ^ Saravali 30.11 =+2
+!if {Sun@11} :: The person collects money and finishes tasks. ~! In a difficult sign, the person should be softer with friends. ^ Saravali 30.12 =+2
+!if {Sun@12} :: The person gains knowledge in solitude, but the bond with the father becomes weak. The eyes and sleep need care. ^ Saravali 30.13 =-2
+===
 ## The Moon in the twelve houses
 Wherever the mind sits, that place begins to feel like home.
-| House | Good signal | Take care |
-| 1 | The person is generous, attractive and gentle. A growing Moon makes this better. | With a shrinking Moon, the person should watch their mood. |
-| 2 | The person has much comfort, friends and money. | Food and spending need a limit. |
-| 3 | The person is brave and cheerful, and siblings support them. | The mind changes over small things. |
-| 4 | The person has a family, a vehicle and a generous heart, and loves water. | The mind stays busy with worries about home. |
-| 5 | The person has education, friends, clothes and good food. | The person can be afraid and think too much. |
-| 6 | The person likes to serve others. | The stomach and sleep need care. |
-| 7 | The person is sweet and happy, and the spouse is attractive. | With a shrinking Moon, the person can feel insecure in the relationship. |
-| 8 | The person has a quick mind and deep understanding. | Regular health check-ups are important. |
-| 9 | The person has faith, comfort, money and children. | The person decides with emotion. |
-| 10 | The person succeeds at work, and is pure and generous. | The person changes work again and again. |
-| 11 | The person has money, friends and a sharp mind. | The person spends when friends ask. |
-| 12 | The person has imagination and a spiritual side. | The eyes, sleep and laziness need attention. |
-^ Saravali 30.14-30.25, softened summary. Some lines are drawn from the natural rulers of the planet and the house.
-====
+%list moon-houses
+!if {Moon@1} :: The person is generous, attractive and gentle. ~+ {moon=growing} ~~ {moon=shrinking} ^ Saravali 30.14 =+2
+!if {Moon@2} :: The person has much comfort, friends and money. ~! In a difficult sign, food and spending need a limit. ^ Saravali 30.15 =+2
+!if {Moon@3} :: The person is brave and cheerful, and siblings support them. ~! In a difficult sign, the mind changes over small things. ^ Saravali 30.16 =+2
+!if {Moon@4} :: The person has a family, a vehicle and a generous heart, and loves water. ~! In a difficult sign, the mind stays busy with worries about home. ^ Saravali 30.17 =+2
+!if {Moon@5} :: The person has education, friends, clothes and good food. ~! In a difficult sign, the person can be afraid and think too much. ^ Saravali 30.18 =+2
+!if {Moon@6} :: The mind becomes tired from worries and daily work. The person likes to serve others, and the stomach and sleep need care. ^ Saravali 30.19 =-2
+!if {Moon@7} :: The person is sweet and happy, and the spouse is attractive. ~~ {moon=shrinking} ^ Saravali 30.20 =+2
+!if {Moon@8} :: The mind goes through deep changes, although it is quick and understands much. Regular health check-ups are important. ^ Saravali 30.21 =-2
+!if {Moon@9} :: The person has faith, comfort, money and children. ~! In a difficult sign, the person decides with emotion. ^ Saravali 30.22 =+2
+!if {Moon@10} :: The person succeeds at work, and is pure and generous. ~! In a difficult sign, the person changes work again and again. ^ Saravali 30.23 =+2
+!if {Moon@11} :: The person has money, friends and a sharp mind. ~! In a difficult sign, the person spends when friends ask. ^ Saravali 30.24 =+2
+!if {Moon@12} :: The person has imagination and a spiritual side, but laziness and poor sleep hold them back. ^ Saravali 30.25 =~2
+===
 ## Mars in the twelve houses
 The commander works fast in any house, and he also makes noise there.
-| House | Good signal | Take care |
-| 1 | The person is daring, respected and attractive. | The person should avoid injuries and haste. |
-| 2 | The person has great energy to earn. | The person should avoid bitter words and eat with care. |
-| 3 | The person has courage, victory and a good name. | There can be quarrels with siblings. |
-| 4 | The person builds a house by their own effort. | There can be fights at home, and the mother's health needs care. |
-| 5 | The person is strong and good at sports. | The person decides too fast and gets angry with children. |
-| 6 | The person works fast, is strong and leads their own people. | Digestion needs care, and injuries should be avoided. |
-| 7 | The spouse is full of energy. | There can be arguments in the relationship. Please read Chapter 17. |
-| 8 | The person is good at research or work such as surgery. | The person should be careful about injuries. |
-| 9 | Elders respect the person. | There can be arguments about faith or with the father. |
-| 10 | The person is skilled, fearless and supported by important people. | The person should be softer with colleagues. |
-| 11 | The person has money, courage and good qualities. | There can be arguments with friends. |
-| 12 | The person finds strength when alone. | The eyes need care, and legal fights should be avoided. |
-^ Saravali 30.26-30.37, softened summary. Some lines are drawn from the natural rulers of the planet and the house.
-====
+%list mars-houses
+!if {Mars@1} :: The person is daring, respected and attractive, but haste brings small injuries. ^ Saravali 30.26 =~2
+!if {Mars@2} :: Bitter words and quick expenses disturb the savings. The person has great energy to earn, so a rest before speaking helps them. ^ Saravali 30.27 =-2
+!if {Mars@3} :: The person has courage, victory and a good name. ~! There can be quarrels with siblings. ^ Saravali 30.28 =+2
+!if {Mars@4} :: There can be fights at home, although the person builds a house by their own effort. The health of the mother needs care. ^ Saravali 30.29 =-2
+!if {Mars@5} :: The person is strong and good at sports, but decides too fast. They should be patient with children. ^ Saravali 30.30 =~2
+!if {Mars@6} :: The person works fast, is strong and leads their own people. ~! Digestion needs care, and injuries should be avoided. ^ Saravali 30.31 =+2
+!if {Mars@7} :: There can be arguments in the relationship, because the spouse is also full of energy. Chapter 17 explains when this becomes mild. ^ Saravali 30.32 =-2
+!if {Mars@8} :: The person should be careful about injuries and sudden anger. The same place helps in research or in work such as surgery. ^ Saravali 30.33 =-2
+!if {Mars@9} :: Elders respect the person, but there can be arguments about faith or with the father. ^ Saravali 30.34 =~2
+!if {Mars@10} :: The person is skilled, fearless and supported by important people. ~! In a difficult sign, the person should be softer with colleagues. ^ Saravali 30.35 =+2
+!if {Mars@11} :: The person has money, courage and good qualities. ~! In a difficult sign, there can be arguments with friends. ^ Saravali 30.36 =+2
+!if {Mars@12} :: Energy and money leak away, and legal fights should be avoided. The person finds strength when alone. ^ Saravali 30.37 =-2
+===
 ## Mercury in the twelve houses
 In the room of the prince you will find conversation and books.
-| House | Good signal | Take care |
-| 1 | The person speaks sweetly, is intelligent, and likes numbers and poetry. | The person can think too much. |
-| 2 | The person earns through intelligence and speaks well. | The person is too fond of food and drink. |
-| 3 | The person works hard, is skilled and has siblings. | The person should avoid clever tricks, and the mind is restless. |
-| 4 | The person has money, a family, a vehicle and knowledge. | There can be debates at home. |
-| 5 | The person has faith, learning and children, and is happy. | The mind needs rest. |
-| 6 | The person wins debates and disputes. | The person should avoid harsh words and laziness. |
-| 7 | The spouse is wise and attractive. | The couple can argue over small things. |
-| 8 | The person has a good name, a sense of justice and deep understanding. | The person hides what they feel. |
-| 9 | The person has money, learning and good habits. | The person has too many ideas at the same time. |
-| 10 | The person completes big tasks and has knowledge. | The person does too many tasks together. |
-| 11 | The person has money, joy and a good name. | Accounts with friends should be kept clear. |
-| 12 | The person speaks well and has knowledge. | The person delays work. |
-^ Saravali 30.38-30.49, softened summary. Some lines are drawn from the natural rulers of the planet and the house.
-====
+%list mercury-houses
+!if {Mercury@1} :: The person speaks sweetly, is intelligent, and likes numbers and poetry. ~! In a difficult sign, the person thinks too much. ^ Saravali 30.38 =+2
+!if {Mercury@2} :: The person earns through intelligence and speaks well. ~! In a difficult sign, the person is too fond of food and drink. ^ Saravali 30.39 =+2
+!if {Mercury@3} :: The person works hard, is skilled and has siblings. ~! In a difficult sign, the person should avoid clever tricks. ^ Saravali 30.40 =+2
+!if {Mercury@4} :: The person has money, a family, a vehicle and knowledge. ~! In a difficult sign, there are many debates at home. ^ Saravali 30.41 =+2
+!if {Mercury@5} :: The person has faith, learning and children, and is happy. ~! In a difficult sign, the mind needs rest. ^ Saravali 30.42 =+2
+!if {Mercury@6} :: The person wins debates and disputes, but harsh words make new opponents. ^ Saravali 30.43 =~2
+!if {Mercury@7} :: The spouse is wise and attractive. ~! In a difficult sign, the couple argues over small things. ^ Saravali 30.44 =+2
+!if {Mercury@8} :: The person has a good name, a sense of justice and deep understanding. ~! The person hides what they feel. ^ Saravali 30.45 =+2
+!if {Mercury@9} :: The person has money, learning and good habits. ~! In a difficult sign, the person has too many ideas at the same time. ^ Saravali 30.46 =+2
+!if {Mercury@10} :: The person completes big tasks and has knowledge. ~! In a difficult sign, the person does too many tasks together. ^ Saravali 30.47 =+2
+!if {Mercury@11} :: The person has money, joy and a good name. ~! In a difficult sign, accounts with friends should be kept clear. ^ Saravali 30.48 =+2
+!if {Mercury@12} :: The person speaks well and has knowledge, but delays work. ^ Saravali 30.49 =~2
+===
 ## Jupiter in the twelve houses
 Wherever the wise minister sits, there is good advice and growth.
-| House | Good signal | Take care |
-| 1 | The person is attractive, thoughtful and wise. | Weight and love of comfort need attention. |
-| 2 | The person has money and good speech, and is generous. | The person should control eating. |
-| 3 | The person succeeds at work. | The person can be too careful with money, and feels less brave than others. |
-| 4 | The person has a family, comfort, a vehicle and intelligence. | The expenses at home are high. |
-| 5 | The person has children, friends, knowledge and courage. | The person believes that only they are right. |
-| 6 | The person defeats rivals with understanding and has a good name. | Digestion and laziness need attention. |
-| 7 | The spouse is attractive, and the person speaks well and has a good name. | The person is compared with the father. |
-| 8 | The person is patient and serves others. | The person values themselves too little. |
-| 9 | The person has faith and knowledge, and leads others. | The person can lecture people. |
-| 10 | The person begins well and has respect, comfort and a good name. | The person takes too much responsibility. |
-| 11 | The person has large gains, helpers and good qualities. | The person can leave their studies unfinished. |
-| 12 | The person has faith and serves others. | The person can be lazy and finds it hard to speak up. |
-^ Saravali 30.50-30.61, softened summary. Some lines are drawn from the natural rulers of the planet and the house.
-====
+%list jupiter-houses
+!if {Jupiter@1} :: The person is attractive, thoughtful and wise. ~! In a difficult sign, weight and love of comfort need attention. ^ Saravali 30.50 =+2
+!if {Jupiter@2} :: The person has money and good speech, and is generous. ~! In a difficult sign, the person should control eating. ^ Saravali 30.51 =+2
+!if {Jupiter@3} :: The person succeeds at work, but is too careful with money and feels less brave than others. ^ Saravali 30.52 =~2
+!if {Jupiter@4} :: The person has a family, comfort, a vehicle and intelligence. ~! In a difficult sign, the expenses at home are high. ^ Saravali 30.53 =+2
+!if {Jupiter@5} :: The person has children, friends, knowledge and courage. ~! In a difficult sign, the person believes that only they are right. ^ Saravali 30.54 =+2
+!if {Jupiter@6} :: The person defeats rivals with understanding, but laziness and digestion need attention. ^ Saravali 30.55 =~2
+!if {Jupiter@7} :: The spouse is attractive, and the person speaks well and has a good name. ~! In a difficult sign, people compare the person with the father. ^ Saravali 30.56 =+2
+!if {Jupiter@8} :: The person is patient and serves others, but values themselves too little. ^ Saravali 30.57 =~2
+!if {Jupiter@9} :: The person has faith and knowledge, and leads others. ~! In a difficult sign, the person lectures people. ^ Saravali 30.58 =+2
+!if {Jupiter@10} :: The person begins well and has respect, comfort and a good name. ~! In a difficult sign, the person takes too much responsibility. ^ Saravali 30.59 =+2
+!if {Jupiter@11} :: The person has large gains, helpers and good qualities. ~! In a difficult sign, the person leaves their studies unfinished. ^ Saravali 30.60 =+2
+!if {Jupiter@12} :: The person has faith and serves others, but laziness holds them back, and it is hard for them to speak up. ^ Saravali 30.61 =~2
+===
 ## Venus in the twelve houses
 Wherever Venus sits, you will find flowers.
-| House | Good signal | Take care |
-| 1 | The person has beautiful eyes and comfort. | The person spends on looks. |
-| 2 | The person has good food, wealth and sweet speech. | The person spends on hobbies. |
-| 3 | The person has art, comfort and money. | The person can lose enthusiasm. |
-| 4 | The person has a house, a vehicle, friends and beauty around them. | The person spends on decorating the house. |
-| 5 | The person has comfort, children, friends and a high post. | Romance can take the attention away from other work. |
-| 6 | The person brings art into service work. | Relationships can turn bitter, and money needs care. |
-| 7 | The person is attractive, lucky and happy with the spouse. | The person expects too much. |
-| 8 | The person has much comfort and money. | The person gets used to comfort. |
-| 9 | The person is generous, has faith and is happy with the spouse. | Expenses need attention. |
-| 10 | The person has comfort, respect and money, and wins disputes. | The person has strong likes and dislikes at work. |
-| 11 | The person has large gains and helpers. | The person spends on friends. |
-| 12 | The person has rest, good food and sleep. Uttara Kalamrita 4.14 also calls this a good place. | The person can become lazy. |
-^ Saravali 30.62-30.73, softened summary. Some lines are drawn from the natural rulers of the planet and the house.
-====
+%list venus-houses
+!if {Venus@1} :: The person has beautiful eyes and comfort. ~! In a difficult sign, the person spends too much on looks. ^ Saravali 30.62 =+2
+!if {Venus@2} :: The person has good food, wealth and sweet speech. ~! In a difficult sign, the person spends too much on hobbies. ^ Saravali 30.63 =+2
+!if {Venus@3} :: The person has art, comfort and money. ~! In a difficult sign, the person loses enthusiasm quickly. ^ Saravali 30.64 =+2
+!if {Venus@4} :: The person has a house, a vehicle, friends and beauty around them. ~! In a difficult sign, the person spends too much on decorating the house. ^ Saravali 30.65 =+2
+!if {Venus@5} :: The person has comfort, children, friends and a high post. ~! In a difficult sign, romance takes the attention away from other work. ^ Saravali 30.66 =+2
+!if {Venus@6} :: Relationships can turn bitter, and money needs care. The person does well when they bring art into service work. ^ Saravali 30.67 =-2
+!if {Venus@7} :: The person is attractive, lucky and happy with the spouse. ~! In a difficult sign, the person expects too much. ^ Saravali 30.68 =+2
+!if {Venus@8} :: The person has much comfort and money. ~! The person gets used to comfort, and a change is hard for them. ^ Saravali 30.69 =+2
+!if {Venus@9} :: The person is generous, has faith and is happy with the spouse. ~! In a difficult sign, expenses need attention. ^ Saravali 30.70 =+2
+!if {Venus@10} :: The person has comfort, respect and money, and wins disputes. ~! In a difficult sign, the person shows strong likes and dislikes at work. ^ Saravali 30.71 =+2
+!if {Venus@11} :: The person has large gains and helpers. ~! In a difficult sign, the person spends too much on friends. ^ Saravali 30.72 =+2
+!if {Venus@12} :: The person has rest, good food and sleep. ~! In a difficult sign, the person becomes lazy. ^ Saravali 30.73 =+2
+===
 ## Saturn in the twelve houses
 Wherever the servant works, the work is slow and firm.
-| House | Good signal | Take care |
-| 1 | In a comfortable sign, the person gets a high post. | Childhood has some shortage, and laziness should be avoided. |
-| 2 | The person earns later in life, far from home. | In the beginning the person is distant from the family, and can speak bitterly. |
-| 3 | The person is brave, generous and very intelligent. | The person can be lazy and lonely. |
-| 4 | The person is attached to an old house or land. | The mind feels heavy, and the mother may be far away. |
-| 5 | The person studies seriously. | Joy and the matter of children can be delayed. |
-| 6 | The person is brave and overcomes many rivals. | The person should avoid overeating and tiredness. |
-| 7 | The marriage comes late and lasts. | The relationship can feel cold, and health needs care. |
-| 8 | The person is patient and researches deeply. | An old health problem should be checked by a doctor. |
-| 9 | The person lives simply and follows rules. | Luck comes late, and siblings may be distant. |
-| 10 | The person has money, knowledge, leadership and a place in society. | The work is a heavy load. |
-| 11 | The person has lasting wealth, courage, skill and good health. | The person has few friends. |
-| 12 | The person works hard alone. | Expenses, the eyes and harsh words need attention. |
-^ Saravali 30.74-30.85, softened summary. Some lines are drawn from the natural rulers of the planet and the house.
-====
-## Rahu and Ketu in the twelve houses
-Saravali does not give this table for Rahu and Ketu. We have joined the meaning of the house with the nature of these two. Treat these lines as mild signals.
-| House | Rahu: hunger | Ketu: letting go |
-| 1 | The person wants a different identity. | The person is absorbed in themselves and has a spiritual side. |
-| 2 | The person is hungry for money, and should be careful in food and speech. | The person is less attached to money and speaks little. |
-| 3 | The person has great courage and likes media and technology. | The person has courage and fine skills. Uttara Kalamrita calls this Ketu's best house. |
-| 4 | The person changes homes or lives abroad. Uttara Kalamrita calls this a good house for Rahu. | The person can feel lonely even at home. |
-| 5 | The person thinks differently and worries a lot about children. | The person has deep learning and little interest in play. |
-| 6 | The person overcomes rivals and does unusual work. | Rivals get tired, and the person serves others. |
-| 7 | The spouse may come from another culture. The person has many customers. | There is a little distance in the relationship. |
-| 8 | The person likes research and meets sudden events. | The person likes spiritual life, research or surgery. |
-| 9 | The person questions old customs and travels abroad. | The person takes a path that is different from the father or the teacher. |
-| 10 | The person rises fast at work and becomes known. | The person loses interest in work quickly. |
-| 11 | The person has big gains and many friends. | The person does not care much about gains. |
-| 12 | The person is linked with foreign lands, and should watch expenses and sleep. | The person is drawn to meditation and spiritual freedom. |
-^ Uttara Kalamrita 4.9 for Rahu in houses 4, 7, 8, 10 and 11, and for Ketu in house 3. The other lines are drawn from Phaladeepika 1.10-1.16 and 2.26.
+%list saturn-houses
+!if {Saturn@1} :: Childhood has some shortage, and the person begins slowly. ~x {Saturn=exalted or Saturn=own} The person gets a high post. ^ Saravali 30.74 =-2
+!if {Saturn@2} :: The person earns later in life and far from home, but is distant from the family in the beginning. Gentle speech helps them. ^ Saravali 30.75 =~2
+!if {Saturn@3} :: The person is brave, generous and very intelligent. ~! In a difficult sign, the person can be lazy and lonely. ^ Saravali 30.76 =+2
+!if {Saturn@4} :: The mind feels heavy, and the mother may live far away. The person is attached to an old house or land. ^ Saravali 30.77 =-2
+!if {Saturn@5} :: Joy and the matter of children can be delayed. The person studies seriously. ^ Saravali 30.78 =-2
+!if {Saturn@6} :: The person is brave and overcomes many rivals. ~! The person should avoid overeating and tiredness. ^ Saravali 30.79 =+2
+!if {Saturn@7} :: The marriage comes late and lasts, but the relationship can feel cold. Small daily warmth is necessary. ^ Saravali 30.80 =~2
+!if {Saturn@8} :: The person is patient and researches deeply, but should take an old health problem to a doctor early. ^ Saravali 30.81 =~2
+!if {Saturn@9} :: The person lives simply and follows rules, but luck comes late. ^ Saravali 30.82 =~2
+!if {Saturn@10} :: The person has money, knowledge, leadership and a place in society. ~! The work is a heavy load. ^ Saravali 30.83 =+2
+!if {Saturn@11} :: The person has lasting wealth, courage, skill and good health. ~! The person has few friends. ^ Saravali 30.84 =+2
+!if {Saturn@12} :: Expenses and harsh words need attention, and the person works hard alone. The eyes need care. ^ Saravali 30.85 =-2
+===
+## Rahu in the twelve houses
+Saravali does not give a list for Rahu and Ketu. Uttara Kalamrita names their good houses, and those lines have 2 points. In the other lines the meaning of the house is joined with the nature of the planet, so they are mild signals with 1 point.
+%list rahu-houses
+!if {Rahu@1} :: The person wants a different identity, and people notice them. They should not copy others. ^ Common tradition =~1
+!if {Rahu@2} :: The person is hungry for money, and should be careful with food and speech. ^ Common tradition =~1
+!if {Rahu@3} :: The person has great courage and likes media and technology. ^ Common tradition =+1
+!if {Rahu@4} :: The person changes homes or lives abroad, and wants a big house. ^ Uttara Kalamrita 4.9 =+2
+!if {Rahu@5} :: The person thinks differently, but worries a lot about children or study. ^ Common tradition =~1
+!if {Rahu@6} :: The person overcomes rivals and does unusual work. ^ Common tradition =+1
+!if {Rahu@7} :: The person has many customers, and the spouse may come from another culture. ^ Uttara Kalamrita 4.9 =+2
+!if {Rahu@8} :: The person likes research and meets sudden events. An emergency fund gives safety. ^ Uttara Kalamrita 4.9 =~2
+!if {Rahu@9} :: The person questions old customs and travels abroad. ^ Common tradition =~1
+!if {Rahu@10} :: The person rises fast at work and becomes known. ^ Uttara Kalamrita 4.9 =+2
+!if {Rahu@11} :: The person has big gains and many friends. ^ Uttara Kalamrita 4.9 =+2
+!if {Rahu@12} :: The person is linked with foreign lands, but should watch expenses and sleep. ^ Common tradition =~1
+===
+## Ketu in the twelve houses
+Rahu is hunger, and Ketu is letting go. Read the two lists together.
+%list ketu-houses
+!if {Ketu@1} :: The person has a spiritual side, but is absorbed in themselves. ^ Common tradition =~1
+!if {Ketu@2} :: The person is less attached to money and speaks little, so they should write their accounts down. ^ Common tradition =~1
+!if {Ketu@3} :: The person has courage and fine skills. This is the best house for Ketu. ^ Uttara Kalamrita 4.9 =+2
+!if {Ketu@4} :: The person can feel lonely even at home. A regular evening with the family helps them. ^ Common tradition =-1
+!if {Ketu@5} :: The person has deep learning, but little interest in play. ^ Common tradition =~1
+!if {Ketu@6} :: Rivals get tired, and the person serves others. ^ Common tradition =+1
+!if {Ketu@7} :: There is a little distance in the relationship. The person should say in words what they feel. ^ Common tradition =-1
+!if {Ketu@8} :: The person likes spiritual life, research or surgery, and wants to be left alone. ^ Common tradition =~1
+!if {Ketu@9} :: The person takes a path that is different from the father or the teacher. ^ Common tradition =~1
+!if {Ketu@10} :: The person loses interest in work quickly, and needs a meaning in it. ^ Common tradition =~1
+!if {Ketu@11} :: The person does not care much about gains, so friends should not manage their money. ^ Common tradition =~1
+!if {Ketu@12} :: The person is drawn to meditation and spiritual freedom. ^ Common tradition =+1
 !remember Rahu and Ketu are always opposite each other, so read both lines together. You can say, "There is hunger here, and letting go on the other side."
+====
+## Special combinations: the guest and another signal
+One planet in one house is a single signal. When a second signal says the same thing, the meaning becomes firm. When you find one of these combinations, read it **before** the single lines.
+%list guest-combinations
+!combo {L2@11 & L11@2} :: The income and the savings feed each other, so wealth grows. The person keeps what they earn. ~~ {malefic+L2} ^ Brihat Parashara Hora Shastra 13.4 =+5
+!combo {L9@10 & L10@9} :: Luck and work support each other, and the person gets much fame and power. ^ Bhavartha Ratnakara 9.17 =+5
+!combo {L4@4 & benefic@4} :: The person has a comfortable home, a vehicle and good friends. ~~ {malefic>4} ^ Sarvartha Chintamani 4.164-167 =+4
+!combo {Sun@10 & Mercury@10} :: The person becomes widely known through intelligent work. ~~ Mercury is very close to the Sun ~x {Mercury=debilitated or Sun=debilitated} ^ Saravali 31.13 =+4
+!combo {Sun@10 & Mars@10} :: The person commands other people and becomes famous after a hard struggle. ~! There is also sorrow on the way, so rest is necessary. ^ Phaladeepika 16.28 =+4
+!combo {L3@3 & Mars@3} :: Courage and siblings are a real strength of this chart. ^ Brihat Parashara Hora Shastra 14.2 =+4
+!combo All benefics are in houses 1, 4, 7 and 10, and the malefics are in houses 3, 6 and 11 :: The person rises far above the place where they began. ^ Brihat Parashara Hora Shastra 39.48 =+5
+!combo {L9@9 & Jupiter@9} :: The person is lucky in the full sense, because faith, teachers and luck come together. ^ Jataka Tattva M.81 =+5
+!combo {Saturn@3,6,11 & Mars@3,6,11} :: The person defeats rivals and rises through hard work. ^ Bhavartha Ratnakara 8.5 =+4
+!combo {Moon@12 & Saturn@12} :: The person needs regular sleep and one trusted person to talk to, because worry stays inside. ~~ {Jupiter>12} ^ Modern practice =-3
+!combo {L4@6,8,12 & malefic@4} :: Peace at home comes late, and the person changes houses. ~~ {Jupiter>4} ^ Brihat Parashara Hora Shastra 24.42 =-4
+!remember A combination takes the place of its single lines. If you say the combination, do not count the same planet and the same house again.
 ====
 ## Rohan's nine planets in one line each
 %kundli s=235 chart=rohan || Until now you only knew the names. Now every planet will get one line. // Follow this order. First take the planet, then its house, and then the condition of its sign. At the end, make a sentence.
@@ -177,9 +201,9 @@ Look at Meera's chart from Checkpoint 1 again. Write four lines yourself.
 | Rule | What to remember |
 | Benefic planet | It supports the house. In houses 6, 8 and 12 it is a little weaker. |
 | Malefic planet | It brings hard work. In houses 3, 6, 10 and 11 it is useful. |
-| Condition of the sign | Use the left column for a comfortable sign and the right column for a difficult one. |
+| Condition of the sign | In a comfortable sign the first sentence is stronger. In a difficult sign read the note too. |
 | One line | Join the character with the house. |
 ?? What is the good signal of Saturn in house 11? :: The person has lasting wealth, courage, skill and good health.
 ?? Is a malefic in house 6 good or bad? :: It is usually useful, because it holds down rivals.
 ?? Say one line for Jupiter in house 2. :: The person has money and good speech, and is generous.
-?? A planet is in a difficult sign. Which column will you see more? :: You will see more of the "Take care" column.
+?? A planet is in a difficult sign. What do you read after the first sentence? :: You read the line "Please note".

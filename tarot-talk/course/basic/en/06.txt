@@ -95,9 +95,7 @@ The old books place the twelve signs on a standing human body. Aries is the head
 Each sign has its own page now. Every page has the same parts, so you can find things quickly.
 - **The strip at the top** shows the lord, the element, the movement and the body part. It also shows which planet is exalted or debilitated in that sign.
 - **The two columns** show the good side and the difficult side.
-- **The rising sign row** shows how the person meets the world.
-- **The Moon sign row** shows how the mind works. This part is based on Chapter 17 of Brihat Jataka.
-- **The work row** shows which kind of work attracts the person.
+- **The three conditions** show what the sign means as the rising sign, as the sign of the Moon and as the sign of the lord of house 10. The rising sign shows how the person meets the world, the Moon shows how the mind works, and the lord of house 10 shows which work attracts the person.
 - **Your turn** gives you space to write three things from your own chart.
 !rule Brihat Jataka 17.13 :: A sign gives its full result only when three things are strong. These are the Moon, the sign of the Moon and the lord of that sign. A sign is strong when its lord, Jupiter or Mercury sits in it or looks at it (Brihat Jataka 1.19). ~~ If one of the three is weak, the qualities look milder. So never tell someone, "You are exactly like this," only because of their sign.
 ====
@@ -105,11 +103,10 @@ Each sign has its own page now. Every page has the same parts, so you can find t
 A child rides a bicycle for the first time. The child falls, gets up and rides again. Aries is like this child. It takes the first step before it thinks.
 %facts Lord: Mars; Element: Fire; Movement: Movable; Body: Head; Exalted here: Sun; Debilitated here: Saturn
 %vs Good side :: They have courage.;They take the first step.;They speak directly.;They forgive quickly. || Difficult side :: They hurry too much.;They leave work half done.;They get angry fast.;They have little patience.
-| If Aries is | What it usually shows |
-| The rising sign | The person walks fast, speaks clearly and likes to decide alone. It is hard for them to follow someone else. |
-| The Moon sign | The person is always busy, brave and quick to become happy. They have to work to keep their money steady. |
-| Linked with work | The person is drawn to sports, the army, engineering or their own business. |
-^ Moon sign: Brihat Jataka 17.1. Lord, exalted and debilitated: Brihat Jataka 1.6 and 1.13. Rising sign and work: drawn from the lord and the element.
+%list sign1
+!if {rising=Aries} :: The person walks fast, speaks clearly and likes to decide alone. It is hard for them to follow someone else. ^ Common tradition =+1
+!if {Moon@Aries} :: The person is always busy, brave and quick to become happy. They have to work to keep their money steady. ^ Brihat Jataka 17.1 =+1
+!if {L10@Aries} :: The person is drawn to sports, the army, engineering or their own business. ^ Common tradition =+1
 ### Your turn
 | In which house of my chart is this sign? | Which planets are here? | Where does its lord sit? |
 | | | |
@@ -120,11 +117,10 @@ Think of a person you know who is like this. Write one of their habits here.
 Think of your grandmother's old wooden trunk. It is heavy and beautiful, and everything inside is kept with care. Taurus is like this trunk.
 %facts Lord: Venus; Element: Earth; Movement: Fixed; Body: Face and throat; Exalted here: Moon; Debilitated here: No planet
 %vs Good side :: They are patient.;They are loyal.;They save money.;They love good food and music. || Difficult side :: They can be stubborn.;They are afraid of change.;They get used to comfort.;They hold on to things.
-| If Taurus is | What it usually shows |
-| The rising sign | The person is calm, speaks slowly and can be trusted. They do not like to hurry. |
-| The Moon sign | The person is generous, tolerant and forgiving, and is a firm friend. Life becomes more comfortable in the middle and later years. |
-| Linked with work | The person is drawn to banking, food, farming, music or jewellery. |
-^ Moon sign: Brihat Jataka 17.2. Lord, exalted and debilitated: Brihat Jataka 1.6 and 1.13. Rising sign and work: drawn from the lord and the element.
+%list sign2
+!if {rising=Taurus} :: The person is calm, speaks slowly and can be trusted. They do not like to hurry. ^ Common tradition =+1
+!if {Moon@Taurus} :: The person is generous, tolerant and forgiving, and is a firm friend. Life becomes more comfortable in the middle and later years. ^ Brihat Jataka 17.2 =+1
+!if {L10@Taurus} :: The person is drawn to banking, food, farming, music or jewellery. ^ Common tradition =+1
 ### Your turn
 | In which house of my chart is this sign? | Which planets are here? | Where does its lord sit? |
 | | | |
@@ -135,11 +131,10 @@ Think of a person you know who is like this. Write one of their habits here.
 You have a friend at the tea stall who hears every piece of news first. This friend does three things at once and still remembers everything. Gemini is like this friend.
 %facts Lord: Mercury; Element: Air; Movement: Dual; Body: Arms and shoulders; Exalted here: No planet; Debilitated here: No planet
 %vs Good side :: They learn quickly.;They talk well.;They make people laugh.;They can do two things together. || Difficult side :: They lose focus.;They are restless.;They leave a talk unfinished.;They change decisions.
-| If Gemini is | What it usually shows |
-| The rising sign | The person looks young, moves their hands while talking and mixes easily with new people. |
-| The Moon sign | The person is educated and quick with answers. They can guess what others are thinking. They enjoy food and dance. |
-| Linked with work | The person is drawn to writing, teaching, sales, media or computers. |
-^ Moon sign: Brihat Jataka 17.3. Lord, exalted and debilitated: Brihat Jataka 1.6 and 1.13. Rising sign and work: drawn from the lord and the element.
+%list sign3
+!if {rising=Gemini} :: The person looks young, moves their hands while talking and mixes easily with new people. ^ Common tradition =+1
+!if {Moon@Gemini} :: The person is educated and quick with answers. They can guess what others are thinking. They enjoy food and dance. ^ Brihat Jataka 17.3 =+1
+!if {L10@Gemini} :: The person is drawn to writing, teaching, sales, media or computers. ^ Common tradition =+1
 ### Your turn
 | In which house of my chart is this sign? | Which planets are here? | Where does its lord sit? |
 | | | |
@@ -150,11 +145,10 @@ Think of a person you know who is like this. Write one of their habits here.
 A crab is hard on the outside and soft inside. When it sees danger, it goes back into its shell. Cancer is like this crab.
 %facts Lord: Moon; Element: Water; Movement: Movable; Body: Chest; Exalted here: Jupiter; Debilitated here: Mars
 %vs Good side :: They take care of others.;They have a good memory.;They make a house feel like home.;They understand another person's pain. || Difficult side :: Their mood changes.;They do not forget old matters.;They feel hurt easily.;They worry too much.
-| If Cancer is | What it usually shows |
-| The rising sign | The person is warm, loves to feed people and puts the family first. |
-| The Moon sign | The person is a good friend and is won over by sweet words. They love water and gardens. Their money grows and shrinks like the Moon. |
-| Linked with work | The person is drawn to food, hospitals, work with children, houses or land. |
-^ Moon sign: Brihat Jataka 17.4. Lord, exalted and debilitated: Brihat Jataka 1.6 and 1.13. Rising sign and work: drawn from the lord and the element.
+%list sign4
+!if {rising=Cancer} :: The person is warm, loves to feed people and puts the family first. ^ Common tradition =+1
+!if {Moon@Cancer} :: The person is a good friend and is won over by sweet words. They love water and gardens. Their money grows and shrinks like the Moon. ^ Brihat Jataka 17.4 =+1
+!if {L10@Cancer} :: The person is drawn to food, hospitals, work with children, houses or land. ^ Common tradition =+1
 ### Your turn
 | In which house of my chart is this sign? | Which planets are here? | Where does its lord sit? |
 | | | |
@@ -165,11 +159,10 @@ Think of a person you know who is like this. Write one of their habits here.
 The music at a wedding suddenly stops. One man climbs on the stage and starts singing by himself. Leo is like this man.
 %facts Lord: Sun; Element: Fire; Movement: Fixed; Body: Upper belly; Exalted here: No planet; Debilitated here: No planet
 %vs Good side :: They lead people.;They are generous.;They are brave.;They keep their word. || Difficult side :: They can be proud.;They want praise.;They can be stubborn.;They stay angry for a long time.
-| If Leo is | What it usually shows |
-| The rising sign | The person stands straight and looks you in the eye. Respect matters to them more than anything else. |
-| The Moon sign | The person is full of energy, generous and steady, and is deeply attached to the mother. Their anger lasts for a long time. |
-| Linked with work | The person is drawn to leadership, government, the stage or management. |
-^ Moon sign: Brihat Jataka 17.5. Lord, exalted and debilitated: Brihat Jataka 1.6 and 1.13. Rising sign and work: drawn from the lord and the element.
+%list sign5
+!if {rising=Leo} :: The person stands straight and looks you in the eye. Respect matters to them more than anything else. ^ Common tradition =+1
+!if {Moon@Leo} :: The person is full of energy, generous and steady, and is deeply attached to the mother. Their anger lasts for a long time. ^ Brihat Jataka 17.5 =+1
+!if {L10@Leo} :: The person is drawn to leadership, government, the stage or management. ^ Common tradition =+1
 ### Your turn
 | In which house of my chart is this sign? | Which planets are here? | Where does its lord sit? |
 | | | |
@@ -180,11 +173,10 @@ Think of a person you know who is like this. Write one of their habits here.
 One of your friends makes the packing list for the trip and carries the medicines and the charger. The same friend also tells you what you forgot. Virgo is like this friend.
 %facts Lord: Mercury; Element: Earth; Movement: Dual; Body: Waist and intestines; Exalted here: Mercury; Debilitated here: Venus
 %vs Good side :: They notice small details.;They work hard.;They like to serve.;They are good at accounts. || Difficult side :: They think too much.;They criticise themselves.;They find faults.;They worry.
-| If Virgo is | What it usually shows |
-| The rising sign | The person is neat, shy and careful to do the work correctly. |
-| The Moon sign | The person speaks sweetly, tells the truth and enjoys art and study. They may live away from home. |
-| Linked with work | The person is drawn to accounts, medicine, testing, writing or service. |
-^ Moon sign: Brihat Jataka 17.6. Lord, exalted and debilitated: Brihat Jataka 1.6 and 1.13. Rising sign and work: drawn from the lord and the element.
+%list sign6
+!if {rising=Virgo} :: The person is neat, shy and careful to do the work correctly. ^ Common tradition =+1
+!if {Moon@Virgo} :: The person speaks sweetly, tells the truth and enjoys art and study. They may live away from home. ^ Brihat Jataka 17.6 =+1
+!if {L10@Virgo} :: The person is drawn to accounts, medicine, testing, writing or service. ^ Common tradition =+1
 ### Your turn
 | In which house of my chart is this sign? | Which planets are here? | Where does its lord sit? |
 | | | |
@@ -195,11 +187,10 @@ Think of a person you know who is like this. Write one of their habits here.
 Two friends are fighting. A third friend makes tea for both and helps them to talk. Libra is like this third friend.
 %facts Lord: Venus; Element: Air; Movement: Movable; Body: Lower belly; Exalted here: Saturn; Debilitated here: Sun
 %vs Good side :: They are fair.;They find a compromise.;They have good taste.;They understand trade. || Difficult side :: They delay decisions.;They try to please everyone.;They cannot stay alone.;They care too much about looks.
-| If Libra is | What it usually shows |
-| The rising sign | The person has a smiling face, wears good clothes and listens to both sides. |
-| The Moon sign | The person respects learned people and faith, is clever in trade and helps relatives. |
-| Linked with work | The person is drawn to trade, law, art or advisory work. |
-^ Moon sign: Brihat Jataka 17.7. Lord, exalted and debilitated: Brihat Jataka 1.6 and 1.13. Rising sign and work: drawn from the lord and the element.
+%list sign7
+!if {rising=Libra} :: The person has a smiling face, wears good clothes and listens to both sides. ^ Common tradition =+1
+!if {Moon@Libra} :: The person respects learned people and faith, is clever in trade and helps relatives. ^ Brihat Jataka 17.7 =+1
+!if {L10@Libra} :: The person is drawn to trade, law, art or advisory work. ^ Common tradition =+1
 ### Your turn
 | In which house of my chart is this sign? | Which planets are here? | Where does its lord sit? |
 | | | |
@@ -210,11 +201,10 @@ Think of a person you know who is like this. Write one of their habits here.
 A well looks small from above. You learn how deep it is only when you let the rope down. Scorpio is like this well.
 %facts Lord: Mars; Element: Water; Movement: Fixed; Body: Private parts; Exalted here: No planet; Debilitated here: Moon
 %vs Good side :: They think deeply.;They keep secrets.;They stay firm in trouble.;They like to investigate. || Difficult side :: They are suspicious.;They keep things inside.;They want revenge.;They want all or nothing.
-| If Scorpio is | What it usually shows |
-| The rising sign | The person speaks little, watches closely and does not trust quickly. |
-| The Moon sign | Important people respect this person. They hide their own matters. They may have lived away from home when they were young. |
-| Linked with work | The person is drawn to research, surgery, investigation, insurance or spiritual work. |
-^ Moon sign: Brihat Jataka 17.8. Lord, exalted and debilitated: Brihat Jataka 1.6 and 1.13. Rising sign and work: drawn from the lord and the element.
+%list sign8
+!if {rising=Scorpio} :: The person speaks little, watches closely and does not trust quickly. ^ Common tradition =+1
+!if {Moon@Scorpio} :: Important people respect this person. They hide their own matters. They may have lived away from home when they were young. ^ Brihat Jataka 17.8 =+1
+!if {L10@Scorpio} :: The person is drawn to research, surgery, investigation, insurance or spiritual work. ^ Common tradition =+1
 ### Your turn
 | In which house of my chart is this sign? | Which planets are here? | Where does its lord sit? |
 | | | |
@@ -225,11 +215,10 @@ Think of a person you know who is like this. Write one of their habits here.
 An archer looks into the distance first and then lets the arrow go. Sagittarius is like this archer. It wants a big goal.
 %facts Lord: Jupiter; Element: Fire; Movement: Dual; Body: Thighs; Exalted here: No planet; Debilitated here: No planet
 %vs Good side :: They are hopeful.;They love knowledge.;They love to travel.;They speak the truth. || Difficult side :: They lecture others.;They make big promises.;They skip the details.;They are restless.
-| If Sagittarius is | What it usually shows |
-| The rising sign | The person is open-hearted, laughs loudly and loves to learn and teach. |
-| The Moon sign | The person is generous, speaks well and is devoted to work. You can win them with love, and you cannot win them by force. |
-| Linked with work | The person is drawn to teaching, law, travel, religion or publishing. |
-^ Moon sign: Brihat Jataka 17.9. Lord, exalted and debilitated: Brihat Jataka 1.6 and 1.13. Rising sign and work: drawn from the lord and the element.
+%list sign9
+!if {rising=Sagittarius} :: The person is open-hearted, laughs loudly and loves to learn and teach. ^ Common tradition =+1
+!if {Moon@Sagittarius} :: The person is generous, speaks well and is devoted to work. You can win them with love, and you cannot win them by force. ^ Brihat Jataka 17.9 =+1
+!if {L10@Sagittarius} :: The person is drawn to teaching, law, travel, religion or publishing. ^ Common tradition =+1
 ### Your turn
 | In which house of my chart is this sign? | Which planets are here? | Where does its lord sit? |
 | | | |
@@ -240,11 +229,10 @@ Think of a person you know who is like this. Write one of their habits here.
 A mountain goat climbs slowly, but it does not fall. It stops only when it reaches the top. Capricorn is like this goat.
 %facts Lord: Saturn; Element: Earth; Movement: Movable; Body: Knees; Exalted here: Mars; Debilitated here: Jupiter
 %vs Good side :: They work hard.;They plan well.;They take responsibility.;They are patient. || Difficult side :: They carry too much.;They look cold.;They do not rest.;They can be too careful with money.
-| If Capricorn is | What it usually shows |
-| The rising sign | The person looks older than their age, talks about work and respects time. |
-| The Moon sign | The person accepts advice quickly, cares for the family, likes to travel and can write well. They do not like cold weather. |
-| Linked with work | The person is drawn to management, government, construction or industry. |
-^ Moon sign: Brihat Jataka 17.10. Lord, exalted and debilitated: Brihat Jataka 1.6 and 1.13. Rising sign and work: drawn from the lord and the element.
+%list sign10
+!if {rising=Capricorn} :: The person looks older than their age, talks about work and respects time. ^ Common tradition =+1
+!if {Moon@Capricorn} :: The person accepts advice quickly, cares for the family, likes to travel and can write well. They do not like cold weather. ^ Brihat Jataka 17.10 =+1
+!if {L10@Capricorn} :: The person is drawn to management, government, construction or industry. ^ Common tradition =+1
 ### Your turn
 | In which house of my chart is this sign? | Which planets are here? | Where does its lord sit? |
 | | | |
@@ -255,11 +243,10 @@ Think of a person you know who is like this. Write one of their habits here.
 One boy in the neighbourhood gives his internet password to everybody. He says that life is better when everyone is connected. Aquarius is like this boy.
 %facts Lord: Saturn; Element: Air; Movement: Fixed; Body: Calves and ankles; Exalted here: No planet; Debilitated here: No planet
 %vs Good side :: They think in a new way.;They are good friends.;They care about people.;They have principles. || Difficult side :: They stay distant.;They can be stubborn.;They want to look different.;They do not share feelings.
-| If Aquarius is | What it usually shows |
-| The rising sign | The person has an unusual style, many friends and many questions about rules. |
-| The Moon sign | The person has good friends, loves flowers and perfume, and can bear long journeys. Their money comes and goes. |
-| Linked with work | The person is drawn to technology, social work, science or networks. |
-^ Moon sign: Brihat Jataka 17.11. Lord, exalted and debilitated: Brihat Jataka 1.6 and 1.13. Rising sign and work: drawn from the lord and the element.
+%list sign11
+!if {rising=Aquarius} :: The person has an unusual style, many friends and many questions about rules. ^ Common tradition =+1
+!if {Moon@Aquarius} :: The person has good friends, loves flowers and perfume, and can bear long journeys. Their money comes and goes. ^ Brihat Jataka 17.11 =+1
+!if {L10@Aquarius} :: The person is drawn to technology, social work, science or networks. ^ Common tradition =+1
 ### Your turn
 | In which house of my chart is this sign? | Which planets are here? | Where does its lord sit? |
 | | | |
@@ -270,11 +257,10 @@ Think of a person you know who is like this. Write one of their habits here.
 A river reaches the sea and forgets its own name. Pisces is like this river. Another person's sorrow begins to feel like its own.
 %facts Lord: Jupiter; Element: Water; Movement: Dual; Body: Feet; Exalted here: Venus; Debilitated here: Mercury
 %vs Good side :: They are kind.;They have imagination.;They are devoted.;They love art. || Difficult side :: They get confused.;They do not set limits.;They run away from the truth.;They lose focus.
-| If Pisces is | What it usually shows |
-| The rising sign | The person has soft eyes, gets lost in dreams and helps everybody. |
-| The Moon sign | The person loves the family, has beautiful eyes and is educated. They can gain from work connected with water. |
-| Linked with work | The person is drawn to art, hospitals, spiritual work, films or foreign countries. |
-^ Moon sign: Brihat Jataka 17.12. Lord, exalted and debilitated: Brihat Jataka 1.6 and 1.13. Rising sign and work: drawn from the lord and the element.
+%list sign12
+!if {rising=Pisces} :: The person has soft eyes, gets lost in dreams and helps everybody. ^ Common tradition =+1
+!if {Moon@Pisces} :: The person loves the family, has beautiful eyes and is educated. They can gain from work connected with water. ^ Brihat Jataka 17.12 =+1
+!if {L10@Pisces} :: The person is drawn to art, hospitals, spiritual work, films or foreign countries. ^ Common tradition =+1
 ### Your turn
 | In which house of my chart is this sign? | Which planets are here? | Where does its lord sit? |
 | | | |
@@ -298,82 +284,88 @@ Rohan has Mars in Leo and Venus in Libra. Write one line for each.
 **A good answer:** Mars in Leo means that he has courage and also wants respect, so he likes to stand in front and lead. Venus in Libra means that he wants fairness and good manners in love.
 ====
 ## Each planet in each sign
-Use these tables to look up any planet in any sign. You do not have to learn them by heart. The lines for the Moon are already on the page of each sign.
+Use these lists to look up any planet in any sign. You do not have to learn them by heart. The lines for the Moon are already on the page of each sign.
 !caution The old book uses very harsh words in some places. We kept only the useful advice from those lines. A result is complete only when the planet, the sign and its lord are all strong (Brihat Jataka 17.13).
 ### Sun
-| Sign | What it usually shows |
-| 1 Aries | The person becomes known, is clever and travels a lot. |
-| 2 Taurus | The person has a talent for clothes, perfume or music. |
-| 3 Gemini | The person is educated, earns money, and likes accounts and astrology. |
-| 4 Cancer | The person works hard for others and makes long journeys. |
-| 5 Leo | The person is strong and wise, and loves open places. |
-| 6 Virgo | The person is good at writing, drawing and mathematics. |
-| 7 Libra | The person has skilled hands and has to work harder for recognition. |
-| 8 Scorpio | The person is fearless and sharp, and does risky work. |
-| 9 Sagittarius | Good people respect this person. They may work in medicine or a craft. |
-| 10 Capricorn | The person grows slowly and should watch their expenses. |
-| 11 Aquarius | The person lives among many people and finds their own identity late. |
-| 12 Pisces | The person earns from work connected with water and is respected. |
-^ Brihat Jataka 18.1 to 18.4, softened summary
+%list sun-signs
+!if {Sun@Aries} :: The person becomes known, is clever and travels a lot. ^ Brihat Jataka 18.1-18.4 =+1
+!if {Sun@Taurus} :: The person has a talent for clothes, perfume or music. ^ Brihat Jataka 18.1-18.4 =+1
+!if {Sun@Gemini} :: The person is educated, earns money, and likes accounts and astrology. ^ Brihat Jataka 18.1-18.4 =+1
+!if {Sun@Cancer} :: The person works hard for others and makes long journeys, but gets little rest. ^ Brihat Jataka 18.1-18.4 =~1
+!if {Sun@Leo} :: The person is strong and wise, and loves open places. ^ Brihat Jataka 18.1-18.4 =+1
+!if {Sun@Virgo} :: The person is good at writing, drawing and mathematics. ^ Brihat Jataka 18.1-18.4 =+1
+!if {Sun@Libra} :: Recognition needs more work than usual. The person has skilled hands. ^ Brihat Jataka 18.1-18.4 =-1
+!if {Sun@Scorpio} :: The person is fearless and sharp, and does risky work. ^ Brihat Jataka 18.1-18.4 =+1
+!if {Sun@Sagittarius} :: Good people respect this person. They may work in medicine or a craft. ^ Brihat Jataka 18.1-18.4 =+1
+!if {Sun@Capricorn} :: The person grows slowly and should watch their expenses. ^ Brihat Jataka 18.1-18.4 =-1
+!if {Sun@Aquarius} :: The person lives among many people, but finds their own identity late. ^ Brihat Jataka 18.1-18.4 =~1
+!if {Sun@Pisces} :: The person earns from work connected with water and is respected. ^ Brihat Jataka 18.1-18.4 =+1
 ### Mars
-| Sign | What it usually shows |
-| 1 Aries, 8 Scorpio | Officers respect this person. They lead or trade, and they earn well. |
-| 2 Taurus, 7 Libra | The person is passionate in love and dresses well. They should take care to stay loyal. |
-| 3 Gemini, 6 Virgo | The person is fearless and helpful, and is skilled in both music and fighting. |
-| 4 Cancer | The person has money and intelligence, and gains from distant journeys. They should watch their anger. |
-| 5 Leo | The person can bear hardship and makes their own way. |
-| 9 Sagittarius, 12 Pisces | The person advises important people, becomes known and is fearless. |
-| 10 Capricorn | The person earns a lot and reaches a high position. |
-| 11 Aquarius | The person has a sharp mind, moves around and struggles in the beginning. |
-^ Brihat Jataka 18.5 to 18.7, softened summary
+%list mars-signs
+!if {Mars@Aries or Mars@Scorpio} :: Officers respect this person. They lead or trade, and they earn well. ^ Brihat Jataka 18.5-18.7 =+1
+!if {Mars@Taurus or Mars@Libra} :: The person is passionate in love and dresses well, but loyalty needs care. ^ Brihat Jataka 18.5-18.7 =~1
+!if {Mars@Gemini or Mars@Virgo} :: The person is fearless and helpful, and is skilled in both music and fighting. ^ Brihat Jataka 18.5-18.7 =+1
+!if {Mars@Cancer} :: The person has money and intelligence and gains from distant journeys, but anger needs care. ^ Brihat Jataka 18.5-18.7 =~1
+!if {Mars@Leo} :: The person can bear hardship and makes their own way. ^ Brihat Jataka 18.5-18.7 =+1
+!if {Mars@Sagittarius or Mars@Pisces} :: The person advises important people, becomes known and is fearless. ^ Brihat Jataka 18.5-18.7 =+1
+!if {Mars@Capricorn} :: The person earns a lot and reaches a high position. ^ Brihat Jataka 18.5-18.7 =+1
+!if {Mars@Aquarius} :: The person has a sharp mind and moves around, but struggles in the beginning. ^ Brihat Jataka 18.5-18.7 =~1
 ### Mercury
-| Sign | What it usually shows |
-| 1 Aries, 8 Scorpio | The person has a quick mind. They should control the habit of betting and taking risks. |
-| 2 Taurus, 7 Libra | The person teaches others, is generous and respects elders. |
-| 3 Gemini | The person speaks very well and knows both art and science. |
-| 4 Cancer | The person earns from work connected with water or food. |
-| 5 Leo | The person has to work to convince others, and they travel. |
-| 6 Virgo | The person is wise, generous, inventive and fearless. |
-| 9 Sagittarius | Important people respect this person, who is skilled in debate. |
-| 10 Capricorn, 11 Aquarius | The person works for others and knows a craft. They should be careful with loans. |
-| 12 Pisces | The person wins hearts through service and has skilled hands. |
-^ Brihat Jataka 18.8 to 18.11, softened summary
+%list mercury-signs
+!if {Mercury@Aries or Mercury@Scorpio} :: The person has a quick mind, but the habit of betting and taking risks needs control. ^ Brihat Jataka 18.8-18.11 =~1
+!if {Mercury@Taurus or Mercury@Libra} :: The person teaches others, is generous and respects elders. ^ Brihat Jataka 18.8-18.11 =+1
+!if {Mercury@Gemini} :: The person speaks very well and knows both art and science. ^ Brihat Jataka 18.8-18.11 =+1
+!if {Mercury@Cancer} :: The person earns from work connected with water or food. ^ Brihat Jataka 18.8-18.11 =+1
+!if {Mercury@Leo} :: The person travels, but has to work to convince others. ^ Brihat Jataka 18.8-18.11 =~1
+!if {Mercury@Virgo} :: The person is wise, generous, inventive and fearless. ^ Brihat Jataka 18.8-18.11 =+1
+!if {Mercury@Sagittarius} :: Important people respect this person, who is skilled in debate. ^ Brihat Jataka 18.8-18.11 =+1
+!if {Mercury@Capricorn or Mercury@Aquarius} :: The person works for others and knows a craft, but should be careful with loans. ^ Brihat Jataka 18.8-18.11 =~1
+!if {Mercury@Pisces} :: The person wins hearts through service and has skilled hands. ^ Brihat Jataka 18.8-18.11 =+1
 ### Jupiter
-| Sign | What it usually shows |
-| 1 Aries, 8 Scorpio | The person leads others, has money, and is generous and forgiving. |
-| 2 Taurus, 7 Libra | The person has good health and money, and everyone likes them. |
-| 3 Gemini, 6 Virgo | The person has many friends and helpers, gives advice and is happy. |
-| 4 Cancer | The person has intelligence, comfort, money and a good family. |
-| 5 Leo | The results are like Cancer, and the person also leads others. |
-| 9 Sagittarius, 12 Pisces | The person gets a big responsibility or a lot of money. |
-| 10 Capricorn | The person learns to trust slowly and works harder than others. |
-| 11 Aquarius | The results are as good as in Cancer. |
-^ Brihat Jataka 18.12 and 18.13, softened summary
+%list jupiter-signs
+!if {Jupiter@Aries or Jupiter@Scorpio} :: The person leads others, has money, and is generous and forgiving. ^ Brihat Jataka 18.12-18.13 =+1
+!if {Jupiter@Taurus or Jupiter@Libra} :: The person has good health and money, and everyone likes them. ^ Brihat Jataka 18.12-18.13 =+1
+!if {Jupiter@Gemini or Jupiter@Virgo} :: The person has many friends and helpers, gives advice and is happy. ^ Brihat Jataka 18.12-18.13 =+1
+!if {Jupiter@Cancer} :: The person has intelligence, comfort, money and a good family. ^ Brihat Jataka 18.12-18.13 =+1
+!if {Jupiter@Leo} :: The person has intelligence, comfort, money and a good family, and also leads others. ^ Brihat Jataka 18.12-18.13 =+1
+!if {Jupiter@Sagittarius or Jupiter@Pisces} :: The person gets a big responsibility or a lot of money. ^ Brihat Jataka 18.12-18.13 =+1
+!if {Jupiter@Capricorn} :: The person learns to trust slowly and works harder than others. ^ Brihat Jataka 18.12-18.13 =-1
+!if {Jupiter@Aquarius} :: The person has intelligence, comfort, money and a good family. ^ Brihat Jataka 18.12-18.13 =+1
 ### Venus
-| Sign | What it usually shows |
-| 1 Aries, 8 Scorpio | The person hurries in love. They should be careful with money and reputation. |
-| 2 Taurus, 7 Libra | The person earns through effort and intelligence, and is respected and known. |
-| 3 Gemini | The person works in government or in a big post, and has a talent for art. |
-| 4 Cancer | The person is emotional in love. They can be shy at one time and proud at another. |
-| 5 Leo | The spouse is attractive, and the person gains through relationships. |
-| 6 Virgo | The person looks for faults in love and learns through service. |
-| 9 Sagittarius | People respect this person for their good qualities. |
-| 10 Capricorn, 11 Aquarius | Everyone likes this person. They should choose their company with care. |
-| 12 Pisces | The person is wise, respected by elders and very well liked. |
-^ Brihat Jataka 18.14 to 18.16, softened summary
+%list venus-signs
+!if {Venus@Aries or Venus@Scorpio} :: The person hurries in love. They should be careful with money and reputation. ^ Brihat Jataka 18.14-18.16 =-1
+!if {Venus@Taurus or Venus@Libra} :: The person earns through effort and intelligence, and is respected and known. ^ Brihat Jataka 18.14-18.16 =+1
+!if {Venus@Gemini} :: The person works in government or in a big post, and has a talent for art. ^ Brihat Jataka 18.14-18.16 =+1
+!if {Venus@Cancer} :: The person loves with much feeling, but is shy at one time and proud at another. ^ Brihat Jataka 18.14-18.16 =~1
+!if {Venus@Leo} :: The spouse is attractive, and the person gains through relationships. ^ Brihat Jataka 18.14-18.16 =+1
+!if {Venus@Virgo} :: The person looks for faults in love and learns through service. ^ Brihat Jataka 18.14-18.16 =-1
+!if {Venus@Sagittarius} :: People respect this person for their good qualities. ^ Brihat Jataka 18.14-18.16 =+1
+!if {Venus@Capricorn or Venus@Aquarius} :: Everyone likes this person. They should choose their company with care. ^ Brihat Jataka 18.14-18.16 =+1
+!if {Venus@Pisces} :: The person is wise, respected by elders and very well liked. ^ Brihat Jataka 18.14-18.16 =+1
 ### Saturn
-| Sign | What it usually shows |
-| 1 Aries | The person wanders a lot and makes friends slowly. |
-| 2 Taurus | Money comes slowly, and relationships need understanding. |
-| 3 Gemini, 6 Virgo | The person works in protection or supervision. Comfort comes late. |
-| 4 Cancer | The comfort of a home comes late, and health needs care. |
-| 5 Leo | The person carries heavy responsibility and gets little praise. |
-| 7 Libra | The person gains a name, leadership and money. |
-| 8 Scorpio | The person should not break rules and should keep the mind steady. |
-| 9 Sagittarius, 12 Pisces | Comfort grows with age. The person gets a post of trust and has a good family. |
-| 10 Capricorn, 11 Aquarius | The person has a place in society, with lasting money and position. |
-^ Brihat Jataka 18.17 to 18.19, softened summary
+%list saturn-signs
+!if {Saturn@Aries} :: The person wanders a lot and makes friends slowly. ^ Brihat Jataka 18.17-18.19 =-1
+!if {Saturn@Taurus} :: Money comes slowly, and relationships need understanding. ^ Brihat Jataka 18.17-18.19 =-1
+!if {Saturn@Gemini or Saturn@Virgo} :: The person works in protection or supervision, but comfort comes late. ^ Brihat Jataka 18.17-18.19 =~1
+!if {Saturn@Cancer} :: The comfort of a home comes late, and health needs care. ^ Brihat Jataka 18.17-18.19 =-1
+!if {Saturn@Leo} :: The person carries heavy responsibility and gets little praise. ^ Brihat Jataka 18.17-18.19 =-1
+!if {Saturn@Libra} :: The person gains a name, leadership and money. ^ Brihat Jataka 18.17-18.19 =+1
+!if {Saturn@Scorpio} :: The person should not break rules and should keep the mind steady. ^ Brihat Jataka 18.17-18.19 =-1
+!if {Saturn@Sagittarius or Saturn@Pisces} :: Comfort grows with age. The person gets a post of trust and has a good family. ^ Brihat Jataka 18.17-18.19 =+1
+!if {Saturn@Capricorn or Saturn@Aquarius} :: The person has a place in society, with lasting money and position. ^ Brihat Jataka 18.17-18.19 =+1
 Brihat Jataka gives no results for Rahu and Ketu in the signs. Read these two from their house and from the planet that sits with them.
+===
+## Special combinations with signs
+The rising sign, the Moon and the Sun are the three main voices of a person. When two or three of them say the same thing, the character is easy to see.
+%list sign-combinations
+!combo The rising sign and the Moon sign are the same :: What people see is also what the person feels. The good and the difficult side of the sign are both strong. ^ Modern practice =+4
+!combo The rising sign, the Moon sign and the Sun sign belong to the same element :: The person has one clear nature, and other people understand it at once. ~! The other three elements are weak, so the person needs friends who have them. ^ Modern practice =+4
+!combo {rising=movable & Moon@Aries,Cancer,Libra,Capricorn} :: The person starts many things and needs one partner who finishes them. ^ Phaladeepika 1.9 =~4
+!combo {rising=fixed & Moon@Taurus,Leo,Scorpio,Aquarius} :: The person is loyal and steady, but a change takes a very long time. ^ Phaladeepika 1.9 =~4
+!combo {rising=dual & Moon@Gemini,Virgo,Sagittarius,Pisces} :: The person adjusts to everyone, but a final decision is difficult. ^ Phaladeepika 1.9 =~4
+!combo The Moon, the Moon sign and the lord of that sign are all strong :: The qualities of the Moon sign show fully, so you can speak about them with confidence. ^ Brihat Jataka 17.13 =+5
+!combo The Moon, the Moon sign and the lord of that sign are all weak :: The qualities of the Moon sign hardly show. Read the rising sign first. ^ Brihat Jataka 17.13 =-4
+!combo The lord of a sign, Jupiter or Mercury sits in the sign or looks at it :: The sign is strong, so its good side is easy to see. ^ Brihat Jataka 1.19 =+4
 ====
 ## Quick guide: the twelve signs on one page
 %data signs

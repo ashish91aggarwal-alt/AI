@@ -1,5 +1,5 @@
 @ch 10 | Aspects and conjunctions | Planets affect other houses as well as their own. Sometimes two planets sit in the same house. Both of these change the reading.
-@can say which planet looks at which house; read two planets that sit together; recognise two planets that have exchanged signs
+@can say which planet looks at which house; read two planets that sit together; recognise two planets that have exchanged signs; find the special combinations of two lords
 ## The aspect of a planet
 You are sitting on the sofa, and your eyes are on the door in front of you. You are not sitting at the door, but your attention is there. An aspect works like this. The Indian word for it is drishti. In this book we say that a planet **looks at** a house, or that it has an **aspect** on it.
 !rule Phaladeepika 2.23, Brihat Jataka 2.13 :: **Every planet** from the Sun to Saturn looks fully at the seventh house from itself, which is exactly opposite. ~~ If the planet that looks is weak, its aspect is also mild.
@@ -50,6 +50,52 @@ You can always count on your fingers, but this table is faster. Find the house o
 | Saturn | The house gets delay, discipline and lasting results. |
 ^ Uttara Kalamrita 4.11, Phaladeepika 2.23 and 2.27
 ===
+## What Jupiter's aspect does to each house
+An aspect has only 1 point, because the planet is not in the house. But it is important when it agrees with another signal.
+%list jupiter-aspects
+!if {Jupiter>1} :: The person is known, respected and keeps good company. ^ Saravali 34.1-7 =+1
+!if {Jupiter>2} :: The savings and the speech get protection, and the person uses money for good work. ^ Phaladeepika 15.1 =+1
+!if {Jupiter>3} :: Courage becomes wise, and efforts succeed. Siblings support the person. ^ Bhavartha Ratnakara 3.4 =+1
+!if {Jupiter>4} :: The person is happy at home. A peaceful house and a place for prayer are likely. ^ Bhavartha Ratnakara 4.2 =+1
+!if {Jupiter>5} :: Study, children and faith get support. ^ Phaladeepika 15.1 =+1
+!if {Jupiter>6} :: Loans and arguments become smaller, because good advice comes at the right time. ^ Uttara Kalamrita 4.11 =+1
+!if {Jupiter>7} :: The marriage has protection, and the couple finds a way to agree again. ^ Phaladeepika 15.1 =+1
+!if {Jupiter>8} :: Help comes in the middle of a difficulty, and the person learns from it. ^ Uttara Kalamrita 4.11 =+1
+!if {Jupiter>9} :: The person is lucky, has faith and gets support from teachers. ^ Jataka Tattva M.81 =+1
+!if {Jupiter>10} :: The work has a good name, and seniors help. ^ Phaladeepika 15.1 =+1
+!if {Jupiter>11} :: The person gains through respected people and good work. ^ Saravali 34.58-64 =+1
+!if {Jupiter>12} :: Money goes to good causes, and the person sleeps with a clear mind. ^ Uttara Kalamrita 4.11 =+1
+===
+## What Saturn's aspect does to each house
+%list saturn-aspects
+!if {Saturn>1} :: The person is serious and patient, but feels a load early in life. ^ Modern practice =~1
+!if {Saturn>2} :: Savings grow slowly, and the family needs careful words. ^ Modern practice =-1
+!if {Saturn>3} :: The person learns courage by practice, but the bond with siblings needs effort. ^ Modern practice =~1
+!if {Saturn>4} :: A home comes late, but land and an old house suit the person. ^ Hora Shatak, page 93 =~1
+!if {Saturn>5} :: Study needs repetition, and the matter of children needs patience. ^ Modern practice =-1
+!if {Saturn>6} :: The person works regularly, and rivals and loans get smaller with time. ^ Bhavartha Ratnakara 8.5 =+1
+!if {Saturn>7} :: The marriage comes late or carries duties. Patience makes it last. ^ Modern practice =-1
+!if {Saturn>8} :: The person can live through difficulty with discipline, but changes take a long time. ^ Modern practice =~1
+!if {Saturn>9} :: The person is hard-working, honest and depends on themselves, but luck comes late. ^ Phalit Rajendra, page 144 =~1
+!if {Saturn>10} :: The work brings responsibility over many people, but recognition is slow. ^ Jyotish Ratnakar, page 377 =~1
+!if {Saturn>11} :: Gains come from lasting work, land and older people. ^ Saravali 34.58-64 =+1
+!if {Saturn>12} :: The person learns to control spending, but rest is short. ^ Modern practice =~1
+===
+## What the aspect of Mars does to each house
+%list mars-aspects
+!if {Mars>1} :: The person is bold and speaks plainly, but becomes angry quickly. ^ Hora Ratnam 7.8 =~1
+!if {Mars>2} :: Words become sharp, and money is spent in haste. ^ Modern practice =-1
+!if {Mars>3} :: The person has courage and takes the first step. ^ Brihat Parashara Hora Shastra 14.2 =+1
+!if {Mars>4} :: The person gets a strong house of their own, but peace at home needs care. ^ Bharatiya Jyotish, page 304 =~1
+!if {Mars>5} :: The mind is quick and logical, but patience in study and with children is less. ^ Commentary on Sapta Rishi Nadi, page 106 =~1
+!if {Mars>6} :: The person fights well against rivals and debts. ^ Bhavartha Ratnakara 8.5 =+1
+!if {Mars>7} :: Both partners react quickly, so small matters become arguments. ^ Modern practice =-1
+!if {Mars>8} :: Changes come suddenly, so the person should drive with care and avoid haste. ^ Modern practice =-1
+!if {Mars>9} :: The person defends their beliefs, but can argue with the father or a teacher. ^ Modern practice =~1
+!if {Mars>10} :: The person works with energy and wants to lead. ^ How to Judge a Horoscope, Volume 2, page 260 =+1
+!if {Mars>11} :: Gains come through courage, travel, land and machines. ^ Saravali 34.58-64 =+1
+!if {Mars>12} :: Money and energy leak away through haste. ^ Modern practice =-1
+===
 ## The three aspects of Mars, one by one
 Mars, Jupiter and Saturn have three aspects each. The nature of the planet stays the same, but the **count** changes what it does.
 | Count from Mars | What it brings to that house | In Rohan's chart, Mars is in house 3 |
@@ -78,36 +124,78 @@ A [[conjunction|two or more planets sitting together in the same house; the Indi
 !rule Uttara Kalamrita 4.32 :: The **closer** two planets are, the deeper their effect on each other. You can see the effect when they are within 12 degrees, and it is full when they are very close. ~~ If two planets are in the same house but more than 12 degrees apart, treat the effect as mild.
 !example Rohan's Mercury is at 9 degrees of Sagittarius, and Jupiter is at 26 degrees. The gap is 17 degrees. They are in one house, but they are not close. So he has the gift of wise speech, but it is **mild**. Please be honest about this in every reading.
 ===
-## Two planets together: a working table
-| Pair | Two words | One simple line |
-| Sun and Moon | Soul and mind | The person is determined and does what they decide. |
-| Sun and Mars | Respect and courage | The person has great energy and should control anger. |
-| Sun and Mercury | Respect and intellect | The person understands study and work well. |
-| Sun and Jupiter | Respect and wisdom | Elders support the person, who can also teach. |
-| Sun and Venus | Respect and love | The person loves art, and pride can disturb the relationship. |
-| Sun and Saturn | Respect and effort | The person has tension with the father or the boss, and succeeds late. |
-| Moon and Mars | Mind and courage | The person acts at once and is keen to earn. |
-| Moon and Mercury | Mind and speech | The person speaks sweetly and tells good stories. |
-| Moon and Jupiter | Mind and wisdom | The person is respected, kind and trusted. |
-| Moon and Venus | Mind and comfort | The person loves art, clothes and comfort. |
-| Moon and Saturn | Mind and burden | The person is serious and responsible, and should watch for sadness. |
-| Mars and Mercury | Courage and speech | The person speaks sharply, argues well and can sell. |
-| Mars and Jupiter | Courage and wisdom | The person fights for the right cause. |
-| Mars and Venus | Courage and love | The person feels strong attraction. |
-| Mars and Saturn | Speed and delay | The person is good with machines, and work stops and starts. |
-| Mercury and Jupiter | Speech and wisdom | The person is a good speaker and adviser. |
-| Mercury and Venus | Speech and art | The person is good at writing, design and sweet speech. |
-| Mercury and Saturn | Speech and time | The person is careful with details and accounts. |
-| Jupiter and Venus | Wisdom and comfort | The person has learning and comfort. The two advisers may give two opinions. |
-| Jupiter and Saturn | Wisdom and effort | The person takes big responsibility and rises slowly. |
-| Venus and Saturn | Love and time | The person works hard at art, and love comes late. |
-^ Drawn by joining the natural rulers of both planets (Phaladeepika, Chapter 2 and Saravali 4.1-2)
+## Two planets together: a working list
+%list pairs
+!if {Sun+Moon} :: The person is determined and skilled in work, but the mind becomes tired of its own pressure. ^ Jataka Parijata 8.1 =~2
+!if {Sun+Mars} :: The person has great energy and courage, but should control anger. ^ Saravali 15.3 =~2
+!if {Sun+Mercury} :: The person understands study and work well, speaks sweetly and gets a good name. ^ Saravali 15.4 =+2
+!if {Sun+Jupiter} :: Elders and people in power support the person, who can also teach. ^ Saravali 15.5 =+2
+!if {Sun+Venus} :: The person loves art and earns through it, but pride can disturb the relationship. ^ Saravali 15.6 =~2
+!if {Sun+Saturn} :: There is tension with the father or the boss, and success comes late. The person is skilled in technical work. ^ Saravali 15.7 =-2
+!if {Moon+Mars} :: The person acts at once, is brave and earns well. ^ Jataka Tattva D.9 =+2
+!if {Moon+Mercury} :: The person speaks sweetly, tells good stories and is cheerful. ^ Saravali 15.9 =+2
+!if {Moon+Jupiter} :: The person is respected, modest and trusted, and helps relatives. ^ Saravali 15.10 =+2
+!if {Moon+Venus} :: The person loves art, clothes and comfort, and is good at trade. ^ Saravali 15.11 =+2
+!if {Moon+Saturn} :: The mind carries a load and becomes sad easily. The person is serious and responsible, and good company helps. ~~ {Jupiter>Moon} ^ Hora Sara 23.15 =-2
+!if {Mars+Mercury} :: The person argues well and can sell, but the words are sharp. ^ Jataka Tattva K.167 =~2
+!if {Mars+Jupiter} :: The person is intelligent, speaks well and fights for the right cause. ^ Saravali 15.14 =+2
+!if {Mars+Venus} :: The person feels strong attraction and is skilled, but decides fast in love. ^ Saravali 15.15 =~2
+!if {Mars+Saturn} :: Work stops and starts, and anger stays inside. The person is good with machines. ~~ {Mars@3,6,10,11} ^ Hora Sara 23.19 =-2
+!if {Mercury+Jupiter} :: The person is wise, happy and a good speaker, and may love music. ^ Saravali 15.17 =+2
+!if {Mercury+Venus} :: The person speaks beautifully, and is good at writing, design and business. ^ Saravali 15.18 =+2
+!if {Mercury+Saturn} :: The person is skilled and careful with details, but debts and worry need attention. ^ Saravali 15.19 =~2
+!if {Jupiter+Venus} :: The person has learning, comfort and a good partner. ~! The two advisers may give two opinions. ^ Saravali 15.20 =+2
+!if {Jupiter+Saturn} :: The person rises slowly to a position of responsibility and becomes known. ^ Saravali 15.21 =+2
+!if {Venus+Saturn} :: The person works hard at art or a craft, but love comes late. ^ Saravali 15.22 =~2
+!remember A pair has 2 points when the two planets are close. When they are more than 12 degrees apart, take away 1 point.
 ===
 ## Three special cases
 %cards 1 || {p}Rahu or Ketu with a planet :: Rahu **increases and confuses** the planet. Ketu **cuts it down and makes it deeper**. When Rahu is with the Moon, the person thinks too much. When Ketu is with the Moon, the person loses interest easily and is good at meditation. || {r}A planet very close to the Sun :: We cannot see a star that is close to the Sun. In the same way, the planet's own colour is hidden. Chapter 11 has the full rule. || {g}Two planets in each other's signs :: Suppose Mars is in a sign of Venus, and Venus is in a sign of Mars. They have exchanged keys. This is called an [[exchange|two planets sitting in each other's signs; the Indian word is parivartan]]. It joins the two houses, and they usually help each other.
 ^ Exchange: based on the examples in Brihat Parashara Hora Shastra 13.4 and 22.9-22.10
 !example Rohan has the Moon and Rahu in house 4. The Moon is at 29 degrees and Rahu is at 11 degrees. The gap is 18 degrees, so the effect is mild. He thinks a little too much at night. This is not an illness.
 !caution Never say, "Rahu is with your Moon, so something is wrong with your mind." It is untrue, and it hurts people.
+===
+## Rahu or Ketu with a planet
+%list node-pairs
+!if {Rahu+Sun} :: The person wants a big name and has questions about the father or the boss. ^ Modern practice =-1
+!if {Rahu+Moon} :: The person thinks too much and sleeps lightly. A quiet hour before bed helps. ~~ {Jupiter>Moon} ^ Modern practice =-1
+!if {Rahu+Mars} :: The person is very daring, but takes risks without a plan. ^ Modern practice =~1
+!if {Rahu+Mercury} :: The person is clever with technology and new languages, but the mind jumps. ^ Modern practice =~1
+!if {Rahu+Jupiter} :: The person questions old beliefs and learns from many teachers, but trusts the wrong adviser at times. ^ Modern practice =~1
+!if {Rahu+Venus} :: The person is drawn to glamour and unusual love, but should check facts before a promise. ^ Modern practice =~1
+!if {Rahu+Saturn} :: Work brings pressure and sudden changes. Patience and clear papers protect the person. ^ Modern practice =-1
+!if {Ketu+Sun} :: The person feels unseen and does good work without asking for credit. ^ Modern practice =-1
+!if {Ketu+Moon} :: The person is good at meditation, but loses interest easily. ^ Modern practice =~1
+!if {Ketu+Mars} :: The person has exact, fine skills, but anger comes without warning. ^ Modern practice =~1
+!if {Ketu+Mercury} :: The person goes deep into one subject, but finds it hard to explain it. ^ Modern practice =~1
+!if {Ketu+Jupiter} :: The person has soft manners and real faith. ^ Modern practice =+1
+!if {Ketu+Venus} :: The person loves quietly, but may look distant to the partner. ^ Modern practice =~1
+!if {Ketu+Saturn} :: The beginning of life is slow, but the person becomes steady and simple. ^ Modern practice =~1
+====
+## Special combinations: two lords together
+When the lords of two houses sit together or exchange their signs, the two matters become one story. These are the combinations that you will use most.
+%list lord-pairs
+!combo {L1<>L2} :: The person earns through their own name and effort. ^ Phaladeepika 6.34 =+4
+!combo {L1<>L4} :: The person gets a home, a vehicle and peace through their own decisions. ^ Phaladeepika 6.34 =+4
+!combo {L1<>L5} :: The mind and the person work as one, so study and creative work bring success. ^ Phaladeepika 6.34 =+4
+!combo {L1<>L7} :: The person and the partner live for each other. Public work also suits the person. ^ Phaladeepika 6.34 =+4
+!combo {L1<>L9} :: Luck follows the person, and teachers open doors. ^ Phaladeepika 6.34 =+5
+!combo {L1<>L10} :: The person and the work become one, and people know them through it. ^ Phaladeepika 6.34 =+5
+!combo {L2<>L11} :: Income turns into savings, and savings bring new income. ^ Brihat Parashara Hora Shastra 13.4 =+5
+!combo {L4<>L10} :: Home and work support each other. Work with property or from home is possible. ^ Phaladeepika 6.34 =+4
+!combo {L9<>L10} :: Luck and work join hands, so the person gets fame and power. ^ Bhavartha Ratnakara 9.17 =+5
+!combo {L3<>L10} :: The person rises through effort, writing or selling, and falls when the effort stops. ^ Phaladeepika 6.33 =~4
+!combo {L1<>L6} :: The person is always in a contest, and the body needs a routine. ~~ {Jupiter>1} ^ Phaladeepika 6.33 =-4
+!combo {L7<>L12} :: The marriage has distance or heavy expenses, so clear plans are necessary. ~~ {Jupiter>7} ^ Phaladeepika 6.33 =-4
+!combo {L2<>L12} :: Money comes and leaves again. A fixed saving on the first day of the month is necessary. ~~ {Jupiter>2} ^ Phaladeepika 6.33 =-4
+!combo {L2+L11} :: Income and savings meet, so many sources of money are possible. ^ Sarvartha Chintamani 3.69 =+4
+!combo {L1+L4} :: The person has the comfort of a home. ^ Sarvartha Chintamani 4.55 =+4
+!combo {L4+L10} :: The person can own a good house through work. ^ Sarvartha Chintamani 4.62 =+4
+!combo {L1+L7} :: The person marries a mature partner, and the two live as a team. ^ Jataka Parijata 14.19 =+4
+!combo {L7+L9} :: Luck grows through marriage or through the family of the spouse. ^ Bharatiya Jyotish, page 295 =+4
+!combo {L9+L10} :: The person rises in work, and faith and work go together. ^ Phaladeepika 6.37 =+5
+!combo {L5+L9} :: Knowledge and luck join, so wealth grows with time. ^ Uttara Kalamrita 4.28 =+4
+!remember An exchange with the lord of house 6, 8 or 12 brings a load. An exchange with the lord of house 3 brings ups and downs. All the other exchanges help both houses (Phaladeepika 6.32-6.34).
 ===
 ## Use the lord, the guest and the aspect together
 You have three tools now. Use all three to read any house.
@@ -119,6 +207,7 @@ You have three tools now. Use all three to read any house.
 | Counting | The planet's own house is 1. |
 | Conjunction | The effect is deep when the planets are close, and mild beyond 12 degrees. |
 | Exchange | When two planets exchange signs, their houses are joined. |
+| Points | A pair has 2 points, an aspect has 1 point, and two lords together have 4 or 5 points. |
 ?? Saturn is in house 2. Which houses does it look at? :: It looks at houses 4, 8 and 11.
 ?? Jupiter is in house 12. Which houses does it look at? :: It looks at houses 4, 6 and 8.
 ?? Venus is in house 3. Which house does it look at? :: It looks only at house 9.

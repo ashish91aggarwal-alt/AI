@@ -1,5 +1,5 @@
 @ch 5 | The nine planets | Each planet has its own character. When you know the character, you do not have to learn long lists by heart.
-@can describe every planet in your own words; explain the good side and the difficult side of each planet; choose the right planet for any subject
+@can describe every planet in your own words; explain the good side and the difficult side of each planet; choose the right planet for any subject; read a condition list
 ## A royal court
 The old books compare the planets with the people of a royal court. This makes it easy to remember the work of each planet.
 %cards 3 || {y}Sun: the king :: The Sun stands for command, respect and the soul. He stands in front of everyone. || {b}Moon: the queen :: The Moon stands for the mind, love and the mother. She takes care of everyone. || {r}Mars: the commander :: Mars stands for courage, strength and fighting. || {g}Mercury: the prince :: Mercury stands for intelligence, speech, learning and accounts. || {y}Jupiter: the wise minister :: Jupiter stands for wisdom, advice, faith and children. || {p}Venus: the minister of arts :: Venus stands for love, beauty, comfort and marriage. || {b}Saturn: the servant :: Saturn stands for hard work, time and discipline. || {n}Rahu: the foreign guest :: Rahu stands for new things, hunger and confusion. || {n}Ketu: the monk :: Ketu stands for letting go, looking within and fine detail.
@@ -28,6 +28,22 @@ Every planet also has an example from Rohan's chart. You will study the houses i
 | 3 | Courage | 7 | Spouse | 11 | Gains |
 | 4 | Home and mother | 8 | Change | 12 | Spending |
 ====
+## How to read a condition list
+From here on, almost every topic in this book has a condition list. It tells you in one line: **when you see this, it means that.** The list on this page is only a sample.
+!if {Jupiter=exalted} :: The person becomes known, learned and respected. ^ Saravali 45.1-4 =+1
+!if {Moon+Saturn} :: The person is serious and responsible, and sometimes sad. ~~ {Jupiter>Moon} ^ Hora Sara 23.15 =-2
+%steps The first column :: This is the **condition**. Look at the chart. The condition is present, or it is not present. Do not guess. || The second column :: This is the **meaning**. The first sentence is enough when you are in a hurry. || The small lines :: "Stronger" and "Weaker" name a second signal that changes the meaning. "Cancelled" means that the condition does not count. || The last column :: These are the **points**. They show how heavy the signal is. The small grey text is the name of the old book.
+| Points | Which side |
+| **+** and a number | It is support. This matter goes well. |
+| **−** and a number | It is pressure. This matter needs work, time or care. |
+| **±** and a number | It is mixed. Both sides are true at the same time. |
+| The size of the number | Kind of signal |
+| 1 | It is a small signal, for example the sign of a planet. |
+| 2 | It is a middle signal, for example a planet in a house. |
+| 3 | It is a big signal, for example the lord of a house. |
+| 4 or 5 | It is a special combination, in which several signals say the same thing. |
+!caution One line is never a full reading. In Chapter 20 you will learn to add the points of all the conditions that are present. Until then, only find the condition and say its meaning.
+====
 %planet Sun | Sun (Surya) | The king: soul, respect and father
 When the Sun rises, the whole street wakes up. Nobody has to call it. The planet Sun is like this too. Wherever it goes, people notice it.
 %facts Day: Sunday; Colour: Copper red; Direction: East; Own sign: Leo (5); Exalted in: Aries (1); Debilitated in: Libra (7)
@@ -40,12 +56,14 @@ When the Sun rises, the whole street wakes up. Nobody has to call it. The planet
 ===
 ## Recognise the Sun in daily life
 !picture At every wedding there is one uncle who takes charge without being asked. He tells people where to keep the water and where to park the cars. This is a strong Sun. If the same uncle listens to nobody and scolds the cook, you are seeing the difficult side of the Sun.
-| The Sun in a chart | What it usually shows |
-| Alone and in a comfortable sign | The person builds their own name. |
-| In a difficult sign | The person depends on other people's opinion and gains confidence slowly. |
-| With Saturn | Respect comes after hard work. The person can feel distant from the father or the boss. |
-| With Rahu or Ketu | The person is confused about who they are, and then finds an unusual path. |
-^ Drawn from Phaladeepika 2.1, 2.21-22 and 2.26
+%list sun-signals
+!if {Sun=exalted} :: The person becomes important and earns well. ^ Saravali 45.1-4 =+1
+!if {Sun=own} :: The person does big tasks and builds their own name. ^ Saravali 45.8-11 =+1
+!if {Sun=debilitated} :: The person depends on other people's opinion and gains confidence slowly. ^ Saravali 45.15-18 =-1
+!if {Sun=enemy} :: The person wants respect and has to work longer for it. ^ Saravali 45.19-21 =-1
+!if {Sun+Jupiter} :: The person is honest, and elders support them. ^ Saravali 15.5 =+2
+!if {Sun+Saturn} :: Respect comes after hard work, and the person feels distant from the father or the boss. ^ Saravali 15.7 =-2
+!if {Rahu+Sun} :: The person is confused about who they are, and then finds an unusual path. ^ Modern practice =-1
 !example Rohan's Sun is in house 6, in Scorpio. The lord of Scorpio is Mars, and Mars is a friend of the Sun. So the Sun is comfortable here. House 6 is the house of hard work. Our first guess is that Rohan earns respect **through effort and competition**.
 !remedy Subject from Phaladeepika 2.1, method from tradition :: Sit in the morning sun for a few minutes every day. Ask your father or an older person how they are. **Why:** The Sun rules light and the father, so these steps bring more of both into daily life.
 ====
@@ -62,13 +80,16 @@ On a [[New Moon|the night when the Moon cannot be seen at all]] the Moon is dark
 %cards 3 || People :: It rules the mother and any woman who is like a mother. || Work :: It is linked with food, water, milk, farming, care and work with the public. || Body :: It is linked with blood, water in the body, sleep and the mind.
 ^ Phaladeepika 2.2, 2.9 and 2.25; Saravali 4.1-2
 !rule Saravali 4.1-2 :: With a strong Moon, the mind stays steady and the person recovers quickly from trouble. With a weak Moon, the mind gets upset quickly. ~+ If Jupiter sits with the Moon or looks at it, the mind gets support.
-| The Moon in a chart | What it usually shows |
-| Growing, with a benefic | The mind feels supported, and people are helpful. |
-| Shrinking | The person gets energy back by spending time alone. |
-| With Saturn | The person is serious and responsible, and sometimes sad. |
-| With Mars | The person gets angry fast and also works fast. |
-| With Rahu | The person has a strong imagination and thinks too much. |
-^ Drawn from Phaladeepika 2.2, 2.3 and 2.7
+%list moon-signals
+!if {Moon=exalted} :: The person has good food, good clothes and a calm mind. ^ Saravali 45.1-4 =+1
+!if {Moon=own} :: The person is kind, intelligent and pleasant. ^ Saravali 45.8-11 =+1
+!if {Moon=debilitated} :: The person feels small hurts deeply and needs a steady routine. ^ Saravali 45.15-18 =-1
+!if {moon=growing} :: The mind feels supported, and people are helpful. ^ Phaladeepika 2.27 =+1
+!if {moon=shrinking} :: The person gets energy back by spending time alone, but becomes tired in a crowd. ^ Phaladeepika 2.27 =~1
+!if {Moon+Jupiter} :: The person is respected and stays loyal to friends. ^ Saravali 15.10 =+2
+!if {Moon+Saturn} :: The person is serious and responsible, and sometimes sad. ^ Hora Sara 23.15 =-2
+!if {Moon+Mars} :: The person works fast and earns well, and also gets angry fast. ^ Jataka Tattva D.9 =+2
+!if {Rahu+Moon} :: The person has a strong imagination and thinks too much. ^ Modern practice =-1
 ===
 !picture Everybody in the house is fighting. The mother says nothing and puts a cup of tea in front of each person. The mood of the whole house changes. This is the Moon. She did not try to win. She took care of everyone.
 !example Rohan's Moon is in house 4, in Virgo, together with Rahu. House 4 is the home and the mother, so his mind is close to his family. Rahu is with the Moon, so he thinks too much at night. The Moon is also shrinking. Our first guess is that he should take care of his sleep and his daily routine.
@@ -86,13 +107,14 @@ Someone in the street is troubling a small child. Everyone is watching. One boy 
 !rule Saravali 4.1-2, Phaladeepika 2.3 :: A strong Mars gives courage, strength and the ability to decide quickly. When Mars is too hot, for example when it sits with the Sun or Rahu, the person should be careful about anger and injury. ~+ If Jupiter looks at Mars, the same heat goes into useful work.
 ===
 !picture A knife can cut vegetables, and it can also cut a finger. The knife is not bad. Mars is like this knife. Give it work, and it protects you. Leave it idle, and it starts a fight.
-| Mars in a chart | What it usually shows |
-| In a comfortable sign | The person has disciplined strength and stays with one goal. |
-| In a difficult sign | The anger stays inside and comes out suddenly. |
-| With Mercury | The person speaks sharply and argues well. |
-| With Saturn | It feels like pressing the accelerator and the brake together. Work stops and starts. |
-| With Venus | Love is full of energy, and attraction is quick. |
-^ Drawn from Phaladeepika 2.3 to 2.7
+%list mars-signals
+!if {Mars=exalted} :: The person is brave and does well away from the place of birth. ^ Saravali 45.1-4 =+1
+!if {Mars=own} :: The person has disciplined strength and stays with one goal. ^ Saravali 45.8-11 =+1
+!if {Mars=debilitated} :: The anger stays inside and comes out suddenly. ^ Saravali 45.15-18 =-1
+!if {Jupiter>Mars} :: The energy goes into useful work, and anger becomes smaller. ^ Uttara Kalamrita 4.11 =+1
+!if {Mars+Mercury} :: The person argues well, but speaks sharply. ^ Jataka Parijata 8.3 =~2
+!if {Mars+Saturn} :: It feels like pressing the accelerator and the brake together, so work stops and starts. ^ Hora Sara 23.19 =-2
+!if {Mars+Venus} :: Love is full of energy, but decisions are too quick. ^ Saravali 15.15 =~2
 !example Rohan's Mars is in house 3, in Leo. The lord of Leo is the Sun, who is a friend of Mars. House 3 is the house of courage. Our first guess is that Rohan takes the first step and makes his own way with effort.
 !remedy Subject from Phaladeepika 2.3, method from tradition :: Walk or play every day for twenty minutes, until you sweat. When you are angry, count to ten before you answer. **Why:** Mars rules energy. When the energy has work to do, it does not turn into a quarrel.
 !caution Many people are frightened when they hear, "Mars will break the marriage." This is not true. Chapter 17 explains the matter fully.
@@ -106,16 +128,18 @@ One child in the class answers before the teacher has finished the question. In 
 !rule Phaladeepika 2.27 :: Mercury becomes like the planet it sits with. When it is alone or with a benefic, it is a benefic. When it is with a malefic, it behaves like a malefic. ~+ When Mercury is in its own sign, it keeps its own nature.
 ===
 !picture Water takes the shape of the glass that you pour it into. Mercury is like water. Never read Mercury alone. Always look at the planet that sits with it.
-| Mercury sits with | How the person speaks |
-| Sun | They speak clearly and with confidence, and they like to study. |
-| Moon | They speak with feeling and tell good stories. |
-| Mars | They speak directly and fast, and sometimes sharply. |
-| Jupiter | They speak like an adviser. |
-| Venus | They speak sweetly and have a beautiful way of writing. |
-| Saturn | They speak little and choose every word. |
-| Rahu | They have new ideas and like computers or foreign languages. |
-| Ketu | They research deeply and speak little. |
-^ Based on Phaladeepika 2.27, joined with the nature of the other planet
+%list mercury-signals
+!if {Mercury=exalted} :: The person is intelligent, speaks with skill and leads the family. ^ Saravali 45.1-4 =+1
+!if {Mercury=own} :: The person speaks sweetly and has learned a lot. ^ Saravali 45.8-11 =+1
+!if {Mercury=debilitated} :: The person has many ideas and needs to check facts and numbers twice. ^ Saravali 45.15-18 =-1
+!if {Sun+Mercury} :: They speak clearly and with confidence, and they like to study. ^ Saravali 15.4 =+2
+!if {Moon+Mercury} :: They speak with feeling and tell good stories. ^ Saravali 15.9 =+2
+!if {Mars+Mercury} :: They speak directly and fast, but sometimes sharply. ^ Jataka Parijata 8.3 =~2
+!if {Mercury+Jupiter} :: They speak like an adviser. ^ Saravali 15.17 =+2
+!if {Mercury+Venus} :: They speak sweetly and have a beautiful way of writing. ^ Saravali 15.18 =+2
+!if {Mercury+Saturn} :: They speak little and choose every word, but worry about small things. ^ Saravali 15.19 =~2
+!if {Rahu+Mercury} :: They have new ideas and like computers or foreign languages, but the mind jumps. ^ Modern practice =~1
+!if {Ketu+Mercury} :: They research deeply, but speak little. ^ Modern practice =~1
 !example Rohan's Mercury is in house 7 with Jupiter. Both are in Sagittarius. Our first guess is that Rohan speaks with understanding, and people ask for his advice. House 7 is partnership, so this skill will show when he works with others.
 !remedy Subject from Phaladeepika 2.4, method from tradition :: Write something new for ten minutes every day. Make fewer promises, and keep every one that you make. **Why:** Mercury rules writing and the spoken word.
 ====
@@ -128,13 +152,14 @@ There is an old teacher in the neighbourhood. When you go to him with a problem,
 !rule Phaladeepika 2.27, Uttara Kalamrita 4.11 :: Jupiter supports every house that it looks at. In a difficult chart, look for Jupiter first. ~~ The support is weaker when Jupiter is in a difficult sign or very close to the Sun.
 ===
 !picture A guest comes to your house and brings sweets. Wherever Jupiter sits, it **increases** things. An increase is not always good. Knowledge can grow, and so can weight and expenses.
-| Jupiter in a chart | What it usually shows |
-| In a comfortable sign | The person finds good advisers and also gives good advice. |
-| In a difficult sign | Their faith grows from experience, and less from books. |
-| With the Moon | The heart and the mind work together, and people respect them. |
-| With Saturn | Growth is slow and firm. |
-| With Rahu | The person questions old ideas and finds a new path. |
-^ Drawn from Phaladeepika 2.5
+%list jupiter-signals
+!if {Jupiter=exalted} :: The person becomes known, learned and respected. ^ Saravali 45.1-4 =+1
+!if {Jupiter=own} :: The person finds good advisers and also gives good advice. ^ Saravali 45.8-11 =+1
+!if {Jupiter=debilitated} :: Faith grows from experience, and less from books. ^ Saravali 45.15-18 =-1
+!if {Moon+Jupiter} :: The heart and the mind work together, and people respect the person. ^ Saravali 15.10 =+2
+!if {Jupiter+Saturn} :: Growth is slow and firm. ^ Saravali 15.21 =+2
+!if {Rahu+Jupiter} :: The person questions old ideas and finds a new path, but trusts the wrong adviser at times. ^ Modern practice =~1
+!if {Jupiter=combust} Jupiter is very close to the Sun :: The person believes only their own judgement, so good advice comes late. ^ Saral Jyotish, Part 1, page 38 =-1
 !example Rohan's Jupiter is in house 7, in Sagittarius. Sagittarius is Jupiter's **own sign**. This is the strongest support in Rohan's chart. Our first guess is that he will get good help in partnership, in marriage and in advisory work.
 !remedy Subject from Phaladeepika 2.5, method from tradition :: Teach someone something for free once a week, and remember one of your own teachers. **Why:** Jupiter rules knowledge, and knowledge grows when we share it.
 ====
@@ -147,13 +172,14 @@ Some people walk into an empty room, put two flowers and a clean sheet in it, an
 !rule Phaladeepika 2.6 :: A strong Venus brings sweetness in relationships, love of beautiful things and a chance of comforts. With a weak Venus, a person takes time to know their own worth in a relationship. ~+ A benefic sitting with Venus reduces the weakness.
 ===
 !picture Two people buy cloth in the same shop. One looks only for the lowest price. The other touches the cloth and compares the colours. Venus is strong in the second person.
-| Venus in a chart | What it usually shows |
-| In a comfortable sign | Art, comfort and relationships come easily. |
-| In a difficult sign | The person looks for faults in love. |
-| Very close to the Sun | The person hides what they really want. |
-| With Saturn | Love comes late and lasts long. |
-| With Mars | Love is passionate, and decisions are quick. |
-^ Drawn from Phaladeepika 2.6
+%list venus-signals
+!if {Venus=exalted} :: The person loves music, beauty and good company. ^ Saravali 45.1-4 =+1
+!if {Venus=own} :: The person earns well, and art and relationships come easily. ^ Saravali 45.8-11 =+1
+!if {Venus=debilitated} :: The person looks for faults in love and learns to value themselves slowly. ^ Saravali 45.15-18 =-1
+!if {Venus=combust} Venus is very close to the Sun :: The person hides what they really want. ^ Saravali 5.12 =-1
+!if {Venus+Saturn} :: Love lasts long, but it comes late. ^ Saravali 15.22 =~2
+!if {Mars+Venus} :: Love is passionate, but decisions are quick. ^ Saravali 15.15 =~2
+!if {Jupiter+Venus} :: The person has comfort, learning and a good partner. ^ Saravali 15.20 =+2
 !example Rohan's Venus is in house 5, in Libra. Libra is Venus's **own sign**. House 5 is creative work and love. Our first guess is that Rohan has a talent for design, music or something beautiful.
 !remedy Subject from Phaladeepika 2.6, method from tradition :: Keep your clothes and your room clean, and speak with respect to the women of the house. **Why:** Venus rules beauty and women.
 ====
@@ -166,13 +192,15 @@ A strict teacher marks every mistake with a red pen. We do not like it at that t
 !rule Saravali 4.1-2 :: Saturn is the natural ruler of sorrow and burden. When Saturn is **strong**, the burden is **less** and hard work brings a firm reward. When Saturn is weak, work gets stuck and the person feels tired. ~+ Saturn becomes gentle if Jupiter sits with it or looks at it.
 ===
 !picture A farmer plants a seed and does not dig it up every day to check. Saturn is this farmer. If you hurry, you spoil the crop. If you are patient, you get a full harvest.
-| Saturn in a chart | What it usually shows |
-| In a comfortable sign | The person gets big responsibility and rises slowly and firmly. |
-| In a difficult sign | The person is pulled between haste and delay. |
-| With the Sun | They feel distant from the boss or the father, and find their identity late. |
-| With the Moon | The mind is serious, and responsibility comes early. |
-| With Rahu | Work changes suddenly. |
-^ Drawn from Phaladeepika 2.7 and 2.21-22
+%list saturn-signals
+!if {Saturn=exalted} :: The person leads many people and gets a post of trust. ^ Saravali 45.1-4 =+1
+!if {Saturn=own} :: The person is respected and content, and rises slowly and firmly. ^ Saravali 45.8-11 =+1
+!if {Saturn=debilitated} :: The person is pulled between haste and delay. ^ Saravali 45.15-18 =-1
+!if {Saturn=enemy} :: The person gets tired and needs rest between tasks. ^ Saravali 45.19-21 =-1
+!if {Jupiter>Saturn} :: Hard work is noticed, and the load becomes lighter. ^ Uttara Kalamrita 4.11 =+1
+!if {Sun+Saturn} :: The person feels distant from the boss or the father, and finds their identity late. ^ Saravali 15.7 =-2
+!if {Moon+Saturn} :: The mind is serious, and responsibility comes early. ^ Hora Sara 23.15 =-2
+!if {Rahu+Saturn} :: Work changes suddenly. ^ Modern practice =-1
 !example Rohan's Saturn is in house 10, in Pisces. House 10 is the house of work. Our first guess is that his career will grow slowly and will carry responsibility. He should not expect everything quickly.
 !remedy Subject from Phaladeepika 2.7, method from tradition :: Do one small task at the same time every day. Pay workers on time, and treat them with respect. **Why:** Saturn rules time and working people.
 !caution Frightening people with Saturn is a very old business. It is wrong to say, "Saturn has come, so pay me for a ritual." Discipline is the best way to honour Saturn.
@@ -186,13 +214,15 @@ A man comes to a big city for the first time. Everything shines. He wants all of
 ^ Phaladeepika 2.20 and 2.26. The relatives come from tradition, and the modern list of work comes from modern writers.
 !rule Uttara Kalamrita 4.9 and 4.16 :: In houses 3, 6, 10 and 11, Rahu gives a big result for hard work. These houses grow with time, as you will read in Chapter 7. In the houses of work and gains, Rahu pushes a person ahead in the world. ~~ If the lord of that house is weak, confusion comes along with the result.
 ===
-| Rahu in a chart | What it usually shows |
-| With the Moon | The person has a strong imagination and thinks too much. |
-| With the Sun | The person is confused about who they are, and then finds an unusual path. |
-| With Mercury | They have new ideas and like computers or foreign languages. |
-| With Jupiter | The person questions old ideas and finds a new path. |
-| With Saturn | Work changes suddenly. |
-^ Phaladeepika 2.16, joined with the nature of the other planet
+%list rahu-signals
+!if {Rahu@3,6,10,11} :: The person gets a big result for hard work. ^ Uttara Kalamrita 4.16 =+1
+!if {Rahu+Moon} :: The person has a strong imagination and thinks too much. ^ Modern practice =-1
+!if {Rahu+Sun} :: The person is confused about who they are, and then finds an unusual path. ^ Modern practice =-1
+!if {Rahu+Mercury} :: The person has new ideas and likes computers or foreign languages, but the mind jumps. ^ Modern practice =~1
+!if {Rahu+Jupiter} :: The person questions old ideas and finds a new path, but trusts the wrong adviser at times. ^ Modern practice =~1
+!if {Rahu+Venus} :: The person is drawn to glamour, but should check facts before a promise. ^ Modern practice =~1
+!if {Rahu+Mars} :: The person is very daring, but takes risks without a plan. ^ Modern practice =~1
+!if {Rahu+Saturn} :: Work changes suddenly. ^ Modern practice =-1
 !example Rohan's Rahu is in house 4 with the Moon. Our first guess is that he longs for a home and for peace, and his mind runs fast at night.
 !remedy Based on the nature of Rahu, method from tradition :: Fix a time at night to switch off the phone and the news. Stay away from alcohol and drugs. **Why:** Rahu increases confusion and hunger, so it helps to feed it less.
 !caution Never look at Rahu and say, "Somebody has done something to you." Rahu is a calculated point in the chart. It is not proof against any person.
@@ -205,11 +235,13 @@ There is an old craftsman whose hands can work without his eyes. When you ask hi
 %cards 3 || People :: It rules monks. In some traditions it also rules the mother's father. || Work :: It is linked with programming, medicine, research, spiritual work and fine machines. || Body :: Take care of the feet and avoid injuries. Never guess an illness. Send the client to a doctor.
 ^ Phaladeepika 2.20 and 2.26. The relatives come from tradition, and the modern list of work comes from modern writers.
 ===
-| Ketu in a chart | What it usually shows |
-| With the Sun | The person is confused about who they are, and then finds an unusual path. |
-| With Mercury | They research deeply and speak little. |
-| With Saturn | They do detailed work, and they also lose interest quickly. |
-^ Phaladeepika 2.16, joined with the nature of the other planet
+%list ketu-signals
+!if {Ketu@3} :: The person has courage and exact hands. ^ Uttara Kalamrita 4.9 =+2
+!if {Ketu+Sun} :: The person does good work without asking for credit, and feels unseen. ^ Modern practice =-1
+!if {Ketu+Moon} :: The person is good at meditation, but loses interest easily. ^ Modern practice =~1
+!if {Ketu+Mercury} :: The person researches deeply, but speaks little. ^ Modern practice =~1
+!if {Ketu+Jupiter} :: The person has soft manners and real faith. ^ Modern practice =+1
+!if {Ketu+Saturn} :: The person does detailed work, but also loses interest quickly. ^ Modern practice =~1
 !example Rohan's Ketu is in house 10 with Saturn. Ketu makes him ask, "What else is there?" Our first guess is that Rohan needs work that has meaning. A big job title alone will not satisfy him.
 !remedy Based on the nature of Ketu, method from tradition :: Sit in silence for ten minutes every day, and finish one task that you left half done. **Why:** Ketu is the planet of meditation and letting go. It is peaceful to let go of a finished task, and it is not peaceful to leave one unfinished.
 !picture Rahu says, "I want more." Ketu says, "I have had enough." Most people move between these two feelings all their lives.
@@ -275,6 +307,18 @@ The gods and the asuras churned the ocean together to get nectar, the drink that
 | Ketu | Matsya | He saves what matters and leaves the rest. |
 ^ Brihat Parashara Hora Shastra 2.5-7. The qualities are a simple way to remember each avatar.
 !tip A client is often afraid of Saturn or Rahu. Tell the story of the tortoise or the boar in two lines. A story of patience or rescue calms the person before you begin the reading.
+===
+## Special combinations: many planets in the same condition
+Count how many of the seven planets from the Sun to Saturn are in the same condition. The number itself has a meaning.
+%list planet-counts
+!combo Two planets are in their exalted signs :: The person earns well and becomes known. ^ Saravali 45.23-26 =+4
+!combo Three or more planets are in their exalted signs :: The person leads many people. ^ Saravali 45.23-26 =+5
+!combo Two planets are in their own signs :: The person is important in the family, and relatives respect them. ^ Saravali 45.32-34 =+4
+!combo Three or more planets are in their own signs :: The person gets a position, money and a good name. ^ Saravali 45.32-34 =+5
+!combo Two or three planets are in the signs of friends :: The person has good friends and good manners. ^ Saravali 45.35-37 =+4
+!combo Two planets are in their debilitated signs :: The person becomes irritated quickly and needs patience with themselves. ~x the debilitation is cancelled, as Chapter 11 explains ^ Saravali 45.38-41 =-4
+!combo Two planets are in the signs of enemies :: The person feels that others do not value them, so arguments come easily. ^ Saravali 45.42-45 =-4
+!example Rohan has Jupiter and Venus in their own signs. So he is important in his family, and his relatives respect him.
 ====
 ## Friends and enemies among the planets
 In an office, some people get along well and some do not. The old books say the same about planets. You will use this table many times. A planet is comfortable in the sign of a friend and uneasy in the sign of an enemy.

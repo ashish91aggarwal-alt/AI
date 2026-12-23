@@ -1,5 +1,5 @@
 @ch 14 | Dasha | The chart shows which seed is in the ground. The dasha shows the season in which it will grow. This is where the answer to "when" comes from.
-@can find the running dasha in an app; read the planet of a dasha with four questions; answer "when" without giving a guarantee
+@can find the running dasha in an app; read the planet of a dasha with four questions; answer "when" without giving a guarantee; read the dasha of the lord of any house
 ## The relay race of life
 !picture Nine friends run a long relay race. Only one of them holds the baton at a time. While a friend holds the baton, that friend leads. The others are also on the track, but the baton is not in their hands.
 The baton in this race is called the [[dasha|the period of life in which the effect of one planet is the strongest]]. There are many kinds of dashas. The most common one is [[Vimshottari|the dasha of 120 years, in which nine planets come one after another]].
@@ -41,19 +41,58 @@ You have to look at the long season and at the short week.
 !example **Rohan's antardasha of Venus, from 30 December 2026 to 30 August 2029.** Venus is in house 5, in its own sign, and it supports Gemini rising. Jupiter, the planet of the mahadasha, is strong but testing. So the path is good, and it comes with a test. **One line:** "In these two and a half years, give time to art, study and love." Venus also owns house 12, so expenses will increase too.
 ====
 ## The dashas of the nine planets in one line each
-This table is a first guess. The real answer comes from the four questions.
-| Dasha | If the planet is strong | If the planet is weak |
-| Sun, 6 years | Respect, position, help from the government | Tension with the father, tiredness |
-| Moon, 10 years | Comfort, family, love of the public | Changing moods, expenses |
-| Mars, 7 years | Land, courage, victory | Quarrels, injuries, haste |
-| Rahu, 18 years | A new path, foreign lands, a quick rise | Confusion, wrong company |
-| Jupiter, 16 years | Wisdom, children, respect, comfort | Worry, too much trust, and improvement later |
-| Saturn, 19 years | A firm position, land, a good name | Delay, loneliness, tiredness |
-| Mercury, 17 years | Trade, study, good news | Mistakes in papers, nerves and skin |
-| Ketu, 7 years | Spirituality, research, a sudden position | A restless mind, a change of place |
-| Venus, 20 years | Vehicle, home, marriage, comfort | Friction in relationships, expenses |
-^ Softened summary of Brihat Parashara Hora Shastra 47.7-47.84
+This list is a first guess. When the planet is middle, both lines are partly true. The real answer comes from the four questions.
+%list dasha-planets
+!if {dasha=Sun & Sun=strong} :: Respect and position grow, and help comes from people in power. ^ Brihat Parashara Hora Shastra 47 =+3
+!if {dasha=Sun & Sun=weak} :: There is tension with the father or the boss, and the person gets tired. ^ Brihat Parashara Hora Shastra 47 =-3
+!if {dasha=Moon & Moon=strong} :: Comfort, family and the love of the public increase. ^ Brihat Parashara Hora Shastra 47 =+3
+!if {dasha=Moon & Moon=weak} :: The mood changes often, and expenses rise. ^ Brihat Parashara Hora Shastra 47 =-3
+!if {dasha=Mars & Mars=strong} :: Land, courage and victory are possible. ^ Brihat Parashara Hora Shastra 47 =+3
+!if {dasha=Mars & Mars=weak} :: Quarrels, haste and small injuries need care. ^ Brihat Parashara Hora Shastra 47 =-3
+!if The dasha of Rahu is running, and the lord of its sign is strong :: A new path, foreign lands and a quick rise are possible. ^ Brihat Parashara Hora Shastra 47 =+3
+!if The dasha of Rahu is running, and the lord of its sign is weak :: The person is confused or meets the wrong company. ^ Brihat Parashara Hora Shastra 47 =-3
+!if {dasha=Jupiter & Jupiter=strong} :: Wisdom, children, respect and comfort increase. ^ Brihat Parashara Hora Shastra 47 =+3
+!if {dasha=Jupiter & Jupiter=weak} :: There is worry and too much trust at first, and later life improves. ^ Brihat Parashara Hora Shastra 47 =-3
+!if {dasha=Saturn & Saturn=strong} :: A firm position, land and a good name come through work. ^ Brihat Parashara Hora Shastra 47 =+3
+!if {dasha=Saturn & Saturn=weak} :: Delay, loneliness and tiredness need a routine. ^ Brihat Parashara Hora Shastra 47 =-3
+!if {dasha=Mercury & Mercury=strong} :: Trade, study and good news increase. ^ Brihat Parashara Hora Shastra 47 =+3
+!if {dasha=Mercury & Mercury=weak} :: Papers have mistakes, and the nerves and the skin need care. ^ Brihat Parashara Hora Shastra 47 =-3
+!if The dasha of Ketu is running, and the lord of its sign is strong :: Research, spiritual life and a sudden position are possible. ^ Brihat Parashara Hora Shastra 47 =+3
+!if The dasha of Ketu is running, and the lord of its sign is weak :: The mind is restless, and the place of living changes. ^ Brihat Parashara Hora Shastra 47 =-3
+!if {dasha=Venus & Venus=strong} :: A vehicle, a home, marriage and comfort are possible. ^ Brihat Parashara Hora Shastra 47 =+3
+!if {dasha=Venus & Venus=weak} :: Relationships have friction, and expenses rise. ^ Brihat Parashara Hora Shastra 47 =-3
 !caution Never call any dasha "the dasha of death" or "the dasha of ruin". The old book has such lines, and we have left them out on purpose.
+===
+## The dasha of the lord of each house
+Look at the houses that the dasha planet owns. The topics of these houses wake up. The points show the general side, and the strength of the planet corrects them.
+%list dasha-lords
+!if {dasha=L1} :: The person thinks about themselves, health and a new beginning. ^ Uttara Kalamrita 6.22-23 =+3
+!if {dasha=L2} :: Money, family and food become the main topics. ^ Uttara Kalamrita 6.22-23 =~3
+!if {dasha=L3} :: The person makes efforts, travels and works with siblings. ^ Uttara Kalamrita 6.22-23 =~3
+!if {dasha=L4} :: A home, a vehicle, study or the mother comes to the front. ^ Uttara Kalamrita 6.22-23 =+3
+!if {dasha=L5} :: Study, children, love or creative work grows. ^ Uttara Kalamrita 6.22-23 =+3
+!if {dasha=L6} :: Work becomes a contest, and health habits and loans need order. ^ Uttara Kalamrita 6.22-23 =-3
+!if {dasha=L7} :: Marriage, partnership or customers come to the front. ^ Uttara Kalamrita 6.22-23 =~3
+!if {dasha=L8} :: Life changes, so savings, patience and check-ups are important. ^ Uttara Kalamrita 6.22-23 =-3
+!if {dasha=L9} :: Luck opens through a teacher, the father or a journey. ^ Uttara Kalamrita 6.22-23 =+3
+!if {dasha=L10} :: The career moves, and more people see the work. ^ Uttara Kalamrita 6.22-23 =+3
+!if {dasha=L11} :: Income, friends and wishes grow. ^ Uttara Kalamrita 6.22-23 =~3
+!if {dasha=L12} :: Expenses, rest and distant places take the attention. ^ Uttara Kalamrita 6.22-23 =-3
+===
+## Special combinations with the dasha
+%list dasha-combinations
+!combo {dasha=L9 & L9@1,4,7,10} :: This is one of the best periods for a rise, because the lord of luck sits in a pillar. ^ Brihat Parashara Hora Shastra 48.9-13 =+5
+!combo {dasha=L10 & L10@1,5,9} :: The career rises, because the lord of work sits in a house of luck. ^ Brihat Parashara Hora Shastra 48.9-13 =+5
+!combo {dasha=L5 & L5@1,4,7,10} :: Study, children or a creative skill brings a clear step ahead. ^ Brihat Parashara Hora Shastra 48.9-13 =+4
+!combo {dasha=L4 & L4@1,5,9} :: A home, a vehicle or peace of mind is easier to reach now. ^ Brihat Parashara Hora Shastra 48.9-13 =+4
+!combo {dasha=L7 & L7@1,5,9} :: Marriage or a partnership goes well in this time. ^ Brihat Parashara Hora Shastra 48.9-13 =+4
+!combo {dasha=L11 & L2@11} :: Income turns into savings in this time. ^ Brihat Parashara Hora Shastra 13.4 =+4
+!combo {dasha=L6 & L6@8,12} :: A loan or an opponent loses power in this time. ^ Uttara Kalamrita 4.22 =+4
+!combo {dasha=L8 & L8@6,8,12} :: A difficult time ends in a useful change. ^ Uttara Kalamrita 4.22 =+4
+!combo {dasha=L12 & L12@7} :: The person spends on the spouse or lives at a distance, so the couple needs a plan. ^ Brihat Parashara Hora Shastra 24.139 =-4
+!combo The mahadasha and the antardasha belong to the lords of an angle and a trine :: The two planets work as a team, and the person moves ahead. ^ Brihat Parashara Hora Shastra 48.9-13 =+5
+!combo The antardasha planet is in house 6, 8 or 12 from the mahadasha planet :: The two planets pull in different directions, so big steps need more time. ~~ Jupiter is one of the two planets ^ Uttara Kalamrita 6.23-24 =-4
+!combo The antardasha planet is in house 2, 3, 4, 5, 9, 10 or 11 from the mahadasha planet :: The two planets help each other, so the small period goes well. ^ Uttara Kalamrita 6.23-24 =+4
 ===
 ## The right answer to "When will it happen?"
 A client will always ask for a date. You will give a **window**, which means a period of time. You will not give a date.
