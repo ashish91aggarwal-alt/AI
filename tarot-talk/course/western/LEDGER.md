@@ -1,7 +1,6 @@
 # Mistakes found while making the Western course
 | Mistake | Fix | Check |
 | --- | --- | --- |
-| Quick notes were longer than 20 pages. | Aspect combinations were joined and three lists shortened. | Page count after each build |
 | A number in one Hinglish line differed from the English line. | The line was corrected. | `translate.py apply` compares the numbers of every line |
 | One table called the same thing "natural ruler" and "natural planet". | "Natural planet" everywhere. | Search |
 | Book and chapter titles got "aur" for "and" in the Hinglish source lines. | English titles restored. | Search of all source lines |
@@ -9,3 +8,6 @@
 | "Pakka hai" was used for stable things and reads like a promise. | "Strong" or "stable". | Style check of the kit |
 | Practice answers used unnatural first person forms. | Plain instructions with "kijiye". | Reading |
 | Contents and one sheet list ran over by one to three lines onto a new page. | Tighter lines, page numbers no longer wrap. | Low fill list of the build |
+| The first quick notes held only a selection, so topics, combined results, mistakes and points were missing. | Every topic is printed from the main course. | The build stops if a chapter is missing in the notes |
+| One combined result joined two conditions that cannot be true together. | It was replaced. | Reading all computed sums |
+| Tables about one made-up person came into the notes as general meanings. | They are listed as WORKED and left out. | Reading |

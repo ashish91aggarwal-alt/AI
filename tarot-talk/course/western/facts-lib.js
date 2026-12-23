@@ -58,5 +58,13 @@ module.exports=(M,folders=["data"],opt={})=>{const D={};for(const f of folders){
    const say=z=>z[0]==="Asc"?`${sg(0)}, ${sg(1)}`:typeof z[2]==="number"?(hi?`${N[z[1]]} ka ${P[z[0]]}, ${N[1-z[1]]} ka house ${z[2]}`:`${N[z[1]]}'s ${P[z[0]]}, ${N[1-z[1]]}'s house ${z[2]}`):`${N[z[1]]}${hi?" ka ":"'s "}${P[z[0]]}, ${N[z[3]]}${hi?" ka ":"'s "}${P[z[2]]}`;
    return [row([hi?"Yeh contact hai{33}":"This contact is present{31}",(hi?"Kahan":"Where")+"{25}",s.means+"{32}",s.pts+"{12}"]),...w.rows.map(x=>row([x.say+".",x.who.map(say).join("; ")+(x.who.length>1?".":""),X.sent(x.mean),`${x.tone==="+"?"+":x.tone==="-"?"−":"±"}${x.pts}`])),"",`**${s.sum(w.S,w.Q,w.mx)}** ${s[w.v]}`];};}}
  function reading(w,sent){const s=t.rd;return [row([s.has+"{33}",s.means,s.pts+"{17}"]),...w.rows.map(x=>row([x.say+".",sent(x.mean)+(x.d?` **${x.d>0&&x.up||x.d<0&&x.down?cap((x.d>0?x.mk["+"]:x.mk["~"])||"").replace(/([^.])$/,"$1."):s.force(P[x.p],x.f)}**`:""),`${x.tone==="+"?"+":x.tone==="-"?"−":"±"}${x.n}${x.d?` (${x.pts} ${x.d>0?"+":"−"} 1)`:""}`])),"",...w.notes.map(([p,a,b,r])=>"- "+s.note(P[p],a,b,r)),`**${s.sum(w.S,w.Q,w.mx)}** ${s[w.v]}`];}
+ // "%data ls_23" is the first line of a topic in the quick notes: the chapter and the page of the full lesson, from the pages.json that the build of the main book writes
+ if(opt.book&&fs.existsSync(path.join(opt.book,"pages.json")))for(const [n,p] of Object.entries(JSON.parse(fs.readFileSync(path.join(opt.book,"pages.json")))))O["ls_"+n]=()=>[hi?`Poora lesson Chapter ${n} mein page ${[].concat(p).pop()} par hai.`:`The full lesson is in Chapter ${n}, on page ${[].concat(p).pop()}.`];
+ // the quick notes: "%data qt_23" prints the meaning tables of Chapter 23 of the main book with their headings, so the two can never differ. WORKED are tables about one made-up person
+ if(opt.book){const WORKED=["01.txt/2","18.txt/2","33.txt/3","35.txt/1","35.txt/2","35.txt/3"];
+  for(const f of fs.readdirSync(opt.book).filter(x=>/^\d+\.txt$/.test(x)))O["qt_"+ +f.slice(0,2)]=()=>{const out=[];let head="",last="",n=0,on=false;
+   for(const l of fs.readFileSync(path.join(opt.book,f),"utf8").split("\n")){const m=l.match(/^###? (.+)$/);if(m)head=m[1];if(l[0]!=="|"){if(on)out.push("");on=false;continue;}
+    if(!on){on=true;n++;}if(WORKED.includes(f+"/"+n))continue;if(head!==last)out.push("#### "+head);last=head;out.push(l.replace(/\[\[([^|\]]+)\|[^\]]+\]\]/g,"$1"));}
+   if(!out.length)throw Error("no tables in "+f);return out;};}
  O._reading=reading;return O;};
 module.exports.T=T;module.exports.TEN=TEN;module.exports.RUL=RUL;module.exports.MOD=MOD;

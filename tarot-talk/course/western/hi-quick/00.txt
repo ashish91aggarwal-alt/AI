@@ -1,13 +1,39 @@
-@sec In notes ko kaise use karein
-In notes mein "Western Astrology" course ke main points hain. Pehle course padhiye, aur chart ke saath baithte time yeh notes kholiye.
+@sec Is guide ko kaise use karein
+Is guide mein "Western Astrology" course ka har topic chhoti tables mein hai. Har table course se hi aati hai, isliye guide aur course hamesha ek hi baat kehte hain. Har topic ki pehli line batati hai ki poora lesson kis chapter mein aur kis page par hai.
+
+Har topic ka order ek hi hai:
+- Pehle conditions aati hain, unke matlab aur points ke saath.
+- Uske baad special combinations aate hain.
+- Combined results batate hain ki kai conditions saath aayein ya alag baat kahein to iska kya matlab hai.
+- Common mistakes ke saath sahi tareeka likha hai.
+- Topic ke end mein yaad rakhne wale points hain.
 
 ## Reading ke das steps
 %steps Birth details :: Date, time, place aur time ka source check kijiye. || Poora wheel :: Dekhiye ki planets kahan jama hain. || Elements aur modes :: Bataiye ki kya strong hai aur kya missing hai. || Core :: Surya, Chandra aur Ascendant padhiye. || Weights :: Har planet ko 0 se 5 dijiye. || Patterns :: Special combinations dhundhiye. || House aur lord :: Yeh vote 1 hai. || Natural planet :: Yeh vote 2 hai. || Time :: Yeh vote 3 hai. || Answer :: Haan, lekin aur isliye kahiye.
 
+## Points ek table mein
+| Points | Condition |
+| 4, kabhi 3 ya 5 | Yeh special combination hai. |
+| 3 | Yeh house ke lord ke baare mein hai. |
+| 2 | Yeh house mein planet ya saath wale do planets ke baare mein hai. |
+| 1 | Yeh aspect, sign, natural planet ya transit hai. |
+
+- Special combination apni single conditions ki jagah leta hai.
+- Agar ek planet ke paas support aur pressure dono hain, to sirf fark bachta hai.
+- Answer woh side hai jo doosri side se kam se kam double ho. Agar aisa nahi hai, to dono sides sach hain.
+- 3 se kam total bahut kam batata hai.
+- ± wala mark rang jodta hai aur decide nahi karta.
+- "Combined results" ke total lists ke points se bane hain. Asli chart mein strong ya weak planet apni line ko 1 se badalta hai.
+
 !caution Astrology ek traditional belief system hai aur iski koi guarantee nahi hoti. Health, law aur paise ke questions doctor, lawyer aur accountant ke hain.
 ====
-@sec Planets aur signs
-## Planets ek line mein
+@sec Contents
+%toc
+===
+@sec Basic course se kya badalta hai
+%data ls_1
+
+#### Planets ek line mein
 | Planet | Key words | Natural subject |
 | Surya | Will, pride, goal | Yeh identity aur father dikhata hai. |
 | Chandra | Feeling, habit, need | Yeh mood, ghar aur mother dikhata hai. |
@@ -20,168 +46,270 @@ In notes mein "Western Astrology" course ke main points hain. Pehle course padhi
 | Neptune | Sapna, faith, fog | Yeh art, ideals aur unclear cheezein dikhata hai. |
 | Pluto | Power, crisis, renewal | Yeh gehra badlaav dikhata hai. |
 
-## Signs ek line mein
-| Sign | Element aur mode | Lord | Key words |
-| Aries | Fire, cardinal | Mangal | Shuruaat, himmat |
-| Taurus | Earth, fixed | Shukra | Safety, enjoyment |
-| Gemini | Air, mutable | Budh | Curiosity, baatcheet |
-| Cancer | Water, cardinal | Chandra | Care, memory |
-| Leo | Fire, fixed | Surya | Pride, warmth |
-| Virgo | Earth, mutable | Budh | Order, service |
-| Libra | Air, cardinal | Shukra | Balance, partnership |
-| Scorpio | Water, fixed | Mangal (modern: Pluto) | Depth, loyalty |
-| Sagittarius | Fire, mutable | Guru | Meaning, distance |
-| Capricorn | Earth, cardinal | Shani | Duty, goal |
-| Aquarius | Air, fixed | Shani (modern: Uranus) | Freedom, group |
-| Pisces | Water, mutable | Guru (modern: Neptune) | Empathy, imagination |
-====
-@sec Houses aur dignities
-## Houses ek line mein
-| House | Subject | House | Subject |
-| 1 | Khud, body, style | 7 | Partner, contracts |
-| 2 | Paisa, values | 8 | Shared paisa, trust |
-| 3 | Learning, bhai behen, chhote trips | 9 | Higher study, travel, belief |
-| 4 | Ghar, roots, property | 10 | Career, naam |
-| 5 | Bachche, romance, creation | 11 | Friends, ummeedein |
-| 6 | Roz ka kaam, habits, health | 12 | Rest, retreat, chhupi baatein |
+%data qt_1
 
-## Dignities
+%guide ch=1
+===
+@sec Tropical zodiac
+%data ls_2
+
+%data qt_2
+
+%guide ch=2
+===
+@sec Round chart banaiye
+%data ls_3
+
+%data qt_3
+
+%guide ch=3
+===
+@sec Western tareeke se barah signs
+%data ls_4
+
+#### Har planet ke signs
 %data wdig
-====
-@sec Aspects
-## Aspects
+
+%data qt_4
+
+%guide ch=4
+===
+@sec Western tareeke se barah houses
+%data ls_5
+
+%data qt_5
+
+%guide ch=5
+===
+@sec Surya, Chandra aur Ascendant
+%data ls_6
+
+%data qt_6
+
+%guide ch=6
+===
+@sec Signs mein Budh, Shukra aur Mangal
+%data ls_7
+
+%data qt_7
+
+%guide ch=7
+===
+@sec Signs mein Guru aur Shani
+%data ls_8
+
+%data qt_8
+
+%guide ch=8
+===
+@sec Uranus, Neptune aur Pluto
+%data ls_9
+
+%data qt_9
+
+%guide ch=9
+===
+@sec Houses mein saat dikhne wale planets
+%data ls_10
+
+%data qt_10
+
+%guide ch=10
+===
+@sec Houses mein Uranus, Neptune aur Pluto
+%data ls_11
+
+%data qt_11
+
+%guide ch=11
+===
+@sec Chaar angles
+%data ls_12
+
+%data qt_12
+
+%guide ch=12
+===
+@sec Chiron, Lilith, Nodes aur Part of Fortune
+%data ls_13
+
+%data qt_13
+
+%guide ch=13
+===
+@sec Strong aur weak planets
+%data ls_14
+
+%data qt_14
+
+%guide ch=14
+===
+@sec Aspects kaise dhundhein
+%data ls_15
+
 %aspglyphs
 
-| Aspect | Kind | Ek sentence |
-| Conjunction | Yeh planets par depend karta hai. | Dono planets ek ki tarah kaam karte hain. |
-| Sextile | Easy | Ek mauka hai, aur insaan ko use lena hota hai. |
-| Square | Hard | Friction hai, aur woh insaan ko action ki taraf dhakelta hai. |
-| Trine | Easy | Ek gift hai jo apne aap behta hai. |
-| Opposition | Hard | Do sides hain, aur doosre log unhe saamne laate hain. |
+%data qt_15
 
-## Orbs
-Main aspects ke liye 8° aur sextile ke liye 6° use kijiye. 2° se kam orb wala aspect chart ki main voice hai.
+%guide ch=15
+===
+@sec Surya aur Chandra ke aspects
+%data ls_16
 
-%listtop list=aspect-strength n=5
-====
-@sec Weights aur points
-## Planet ke paanch weights
-| Question | Points |
-| Kya woh angular hai ya angle se 8° ke andar hai? | 1 |
-| Kya woh apne sign mein ya exalted hai? | 1 |
-| Kya uska 2° ya kam orb wala aspect hai? | 1 |
-| Kya woh Surya, Chandra ya chart ruler hai? | 1 |
-| Kya uske chaar ya zyada aspects hain? | 1 |
+%guide ch=16
+===
+@sec Budh, Shukra aur Mangal ke aspects
+%data ls_17
 
-## Ek page par weigh karna
-%steps Jo conditions maujood hain unhe likhiye :: Subject ki lists use kijiye. || Special combination ko pehle rakhiye :: Uske alag parts dobara nahi gine jaate. || 1 se correct kijiye :: Strong planet help karta hai, aur weak planet rokta hai. || Dono sides jodiye :: Do opposite matlab wale ek planet ka sirf difference bachta hai. || Compare kijiye :: Double ya zyada se answer milta hai. Isse paas ka result kehta hai ki dono sach hain. Total 3 points se kam ka matlab hai ki chart kam batata hai.
+%data qt_17
 
-| Points | Condition |
-| 4, kabhi 3 ya 5 | Yeh special combination hai. |
-| 3 | Yeh house ke lord ke baare mein hai. |
-| 2 | Yeh house mein planet ya saath wale do planets ke baare mein hai. |
-| 1 | Yeh aspect, sign, natural planet ya transit hai. |
+%guide ch=17
+===
+@sec Slow planets ke aspects
+%data ls_18
+
+%data qt_18
+
+%guide ch=18
+===
+@sec Special combinations
+%data ls_19
+
+%data qt_19
+
+%guide ch=19
+===
+@sec Houses mein house lords
+%data ls_20
+
+%data qt_20
+
+%guide ch=20
+===
+@sec Western chart ko kaise weigh karein
+%data ls_21
 
 %scale
-====
-@sec Special combinations
-%listtop list=patterns n=9
 
-%listtop list=asp-slow-combinations n=4
-====
-@sec Houses ke lords
-%listtop list=ruler-condition n=8
+%data qt_21
 
-## Aspects ke combinations
-%listtop list=asp-lights-combinations,asp-personal-combinations n=4
+%guide ch=21
+===
+@sec Self aur mind
+%data ls_22
 
-!remember Cusp ka sign dhundhiye, uska purana lord lijiye, aur woh house padhiye jahan yeh lord hai. Mangal Scorpio ka lord hai, Shani Aquarius ka aur Guru Pisces ka.
-====
-@sec Khud aur mind ki shaanti
-%listtop list=self-confidence,self-peace n=8
+%data qt_22
 
-## Special combinations
-
-%listtop list=self-combinations n=4
-====
+%guide ch=22
+===
 @sec Love aur shaadi
-%listtop list=love-ruler,love-planets n=8
+%data ls_23
 
-## Special combinations
+%data qt_23
 
-%listtop list=love-combinations n=4
-====
+%guide ch=23
+===
 @sec Paisa
-%listtop list=money-ruler,money-planets n=8
+%data ls_24
 
-## Special combinations
+%data qt_24
 
-%listtop list=money-combinations n=4
-====
+%guide ch=24
+===
 @sec Kaam aur career
-%listtop list=work-ruler,work-planets n=8
+%data ls_25
 
-## Special combinations
+%data qt_25
 
-%listtop list=work-combinations n=4
-====
-@sec Ghar aur bachche
-%listtop list=home,children n=8
+%guide ch=25
+===
+@sec Ghar, parents aur bachche
+%data ls_26
 
-## Special combinations
+%data qt_26
 
-%listtop list=family-combinations n=4
-====
-@sec Energy, padhai, travel aur friends
-%listtop list=energy,energy-combinations n=4
+%guide ch=26
+===
+@sec Health habits aur energy
+%data ls_27
 
-%listtop list=study n=3
+%data qt_27
 
-%listtop list=travel n=3
+%guide ch=27
+===
+@sec Padhai, travel, faith aur friends
+%data ls_28
 
-%listtop list=friends n=3
-====
-@sec Time ke tools
-| Tool | Yeh kya dikhata hai | Yeh kitne time kaam karta hai |
-| Progression | Yeh zindagi ka andar ka stage dikhata hai. | Yeh ek se do saal kaam karta hai. |
-| Slow transit | Yeh bahar se events aur pressure dikhata hai. | Yeh kuch mahine ya do saal tak kaam karta hai. |
-| Solar return | Yeh ek saal ke subjects dikhata hai. | Yeh ek saal kaam karta hai. |
-| Eclipse aur New Moon | Yeh hafta ya mahina dikhate hain. | Yeh kuch din ya kuch mahine kaam karte hain. |
+%data qt_28
 
-%listtop list=transit-planets,progression n=7
+%guide ch=28
+===
+@sec Houses se transits
+%data ls_29
 
-## Age ke cycles
-| Age | Contact |
-| 12, 24, 36, 48, 60, 72 | Guru lautta hai. |
-| 19, 37, 56 | Nodes lautte hain. |
-| 28 se 30 aur 57 se 60 | Shani lautta hai. |
-| 36 se 45 | Pluto apni birth wali jagah se square banata hai. |
-| 38 se 44 | Uranus apni birth wali jagah ke saamne aata hai. |
-| Lagbhag 41 | Neptune apni birth wali jagah se square banata hai. |
-| Lagbhag 50 | Chiron lautta hai. |
-====
-@sec 2027 se 2031 tak aasmaan ki dates
-## Slow planets ke sign changes
+%data qt_29
+
+%guide ch=29
+===
+@sec Birth planets par transits aur zindagi ke cycles
+%data ls_30
+
+#### 2027 se 2031 tak slow planets kab sign badalte hain
 %data sky_slow
 
-## Eclipses
+%data qt_30
+
+%guide ch=30
+===
+@sec Secondary progressions
+%data ls_31
+
+%data qt_31
+
+%guide ch=31
+===
+@sec Solar return
+%data ls_32
+
+%data qt_32
+
+%guide ch=32
+===
+@sec Eclipses, New Moons aur fast planets
+%data ls_33
+
+#### 2027 se 2031 tak ke eclipses
 %data sky_ecl
-====
-@sec Do charts
-%listtop list=pair-ease,pair-houses n=7
 
-%listtop list=pair-attraction,pair-pressure n=7
+#### 2027 se 2031 tak retrograde periods
+%data sky_retro
 
-%listtop list=pair-combinations n=4
-====
-@sec Client ke saath
-| Situation | Aap kya karenge |
-| Client marne ki baat karta hai. | Reading rok dijiye, client ke saath rahiye, aur 14416 ya 112 par call kijiye. |
-| Ghar mein violence hai. | Pehle safety sochiye. Numbers 181, 1098 aur 112 hain. |
-| Question illness, medicine ya pregnancy ke baare mein hai. | Client ko doctor ke paas bhejiye. |
-| Question court case ke baare mein hai. | Client ko lawyer ke paas bhejiye. Free legal aid ka number 15100 hai. |
-| Paisa online fraud mein gaya hai. | Client turant 1930 par call kare. |
+%data qt_33
+
+%guide ch=33
+===
+@sec Do charts compare karna
+%data ls_34
+
+%guide ch=34
+===
+@sec Ek poori reading
+%data ls_35
+
+%guide ch=35
+===
+@sec Western aur Vedic saath saath
+%data ls_36
+
+%data qt_36
+
+%guide ch=36
+===
+@sec Client session
+%data ls_37
 
 %vs Yeh kahiye :: "May aur November ke beech yeh subject dhyan maangta hai."; "Aapne ab tak kya try kiya hai?"; "Is hafte ke liye yeh ek step hai." || Yeh chhod dijiye :: "Aapki shaadi kabhi nahi hogi."; "May mein kuch bura hoga."; "Yeh khareediye aur yeh chala jaayega."
 
-!remember Western reading aur Vedic reading alag alag poori kijiye. Sirf dono answers compare kijiye.
+%data qt_37
+
+%guide ch=37
