@@ -1,0 +1,135 @@
+@ch 26 | Ghar, zameen ya vehicle | Aap judge karte hain ki khareedne ko support hai ya nahi.
+>> Khareedne mein do insaan aur ek cheez hoti hai. Buyer house 1 hai, seller house 7 hai, aur ghar, zameen ya vehicle house 4 hai.
+@can Khareedna judge karna.; Papers ya repairs ki problem dekhna.; Same chart ko seller ke liye padhna.
+## Houses kya dikhate hain
+| House{10} | Is question mein yeh kya dikhata hai |
+| 1 | Yeh buyer hai. |
+| 2 | Yeh haath ka paisa hai. |
+| 4 | Yeh ghar, zameen ya vehicle hai. |
+| 6 | Yeh loan ya jhagda hai. |
+| 7 | Yeh seller hai. |
+| 8 | Yeh chhupa hua paper ya fault hai. |
+| 10 | Yeh price hai, aur registry office bhi. |
+| 11 | Yeh khareedne ka fayda hai. |
+| 12 | Yeh kharch hai. |
+
+%list home | Ek ek condition
+!if House 1 ka lord house 4 ke Chandra ki taraf aa raha hai, ya apne own sign mein hai. :: Client ko property milti hai. ^ Prashna Tantra 2.17-19 (house 4) =+3
+!if House 1 ka lord malefic ke saath hai, ya malefic use dekhta hai. :: Property haath se nikal sakti hai. ^ Prashna Tantra 2.17-19 (house 4) =-1
+!if House 4 mein benefic hai. :: Zameen, vehicle ya comfort milta hai. ^ Prasna Marga 14.54 =+2
+!if House 4 mein aisa malefic hai jo house 4 ka lord nahi hai. :: Client yeh property chhod deta hai. ^ Prashna Tantra 2.21 (house 4) =-2
+!if House 4 aur house 11 ke lords milte hain. :: Khareedne ko support milta hai. ^ Astrology Reader 6, house 4 questions =+2
+!if House 1 mein benefic hai, ya score card mein house 1 ka lord strong hai. :: Khareed sakte hain, aur paise ki value milti hai. ^ Prashna Tantra 3.184 (trade) =+2
+!if House 7 mein malefic hai. :: Doosri side ko problem hai. ^ Prashna Tantra 2.24-24.5 (house 4) =-2
+!if House 10 mein malefic hai. :: Client ko isse kam fayda hota hai. ^ Prashna Tantra 2.24-24.5 (house 4) =-2
+!if House 4 ka lord house 6, 8 ya 12 mein hai. :: Iske saath loan, chhupa hua paper ya bada kharch aata hai. ^ Modern practice =-1
+!if House 1 aur house 7 ke lords dono weak hain. :: Buyer aur seller deal poori nahi karte. ^ Modern practice =-1
+
+### Special combinations
+!combo House 1 aur house 4 ke lords paas aa rahe hain, aur Chandra unmein se ek se milta hai. :: Ghar ka kaam achha hota hai. ^ Prashna Tantra 2.59-60.5 (service) =+3
+
+%list home-planets | House 4 mein har planet
+!if Surya house 4 mein hai. :: Property mein light aur achha naam hai, ya government paper chahiye. ^ Modern practice, from Prasna Marga 14.31 =-2
+!if Chandra house 4 mein hai. :: Jagah paani ya market ke paas hai, aur price badal sakta hai. ^ Modern practice, from Prasna Marga 14.31 =~2
+!if Mangal house 4 mein hai. :: Zameen ho sakti hai, par boundary aur jhagde check kijiye. ^ Modern practice, from Prasna Marga 14.31 =-2
+!if Budh house 4 mein hai. :: Papers aur broker baat decide karte hain. ^ Modern practice, from Prasna Marga 14.31 =+2
+!if Guru house 4 mein hai. :: Property badi ya shaant hai, aur value badh sakti hai. ^ Modern practice, from Prasna Marga 14.31 =+2
+!if Shukra house 4 mein hai. :: Ghar ya vehicle sundar aur comfortable hai. ^ Modern practice, from Prasna Marga 14.31 =+2
+!if Shani house 4 mein hai. :: Property purani hai ya repair chahiye, aur khareedna slow hai. ^ Modern practice, from Prasna Marga 14.31 =-2
+!if Rahu house 4 mein hai. :: Ownership ka paper saaf nahi hai. ^ Modern practice, from Prasna Marga 14.31 =-2
+!if Ketu house 4 mein hai. :: Client ko is jagah se lagaav nahi hota. ^ Modern practice, from Prasna Marga 14.31 =-2
+
+## Solved question: Flat
+%kundli s=275 chart=flat hl=1g,4b || **Question:** Vikram poochte hain: Main yeh flat khareed paunga kya? // **Kab poocha:** 16 August 2026, 9:01 AM, Kolkata. // **Lagna (rising sign):** Virgo 20°12′, dual sign. // **Chandra:** badhta hua, house 1. // **Baat ka house:** 4. Iska lord hai Guru.
+
+### Step 1: Planets likhiye
+| Planet | Sign aur degree | House | Kis house ka lord | Haalat |
+| Surya | Cancer 29°04′ | 11 | 12 | normal |
+| Chandra | Virgo 13°05′ | 1 | 11 | normal |
+| Mangal | Gemini 8°55′ | 10 | 3, 8 | normal |
+| Budh | Cancer 17°12′ | 11 | 1, 10 | combust |
+| Guru | Cancer 16°03′ | 11 | 4, 7 | exalted |
+| Shukra | Virgo 14°57′ | 1 | 2, 9 | debilitated |
+| Shani | Pisces 20°10′ | 7 | 5, 6 | retrograde |
+| Rahu | Aquarius 5°54′ | 6 | koi nahi | normal |
+| Ketu | Leo 5°54′ | 12 | koi nahi | normal |
+
+### Step 2: Chaar tests kijiye
+| Test{22} | Chart kya dikhata hai | Point{10} |
+| 1. Lagna aur house 1 | (+) Virgo ug raha hai, aur yeh head-first sign hai. (+) Shukra aur Chandra benefic hokar house 1 mein hain. (−) Mangal aur Shani malefic hokar house 1 ko dekhte hain. | 1 |
+| 2. Chandra | (+) Chandra badhta hua hai. (0) Chandra house 1 mein hai, jo yahan koi point nahi deta. (+) Chandra ko Shukra ka support milta hai. (−) Chandra par Mangal aur Shani ka pressure hai. | 1 |
+| 3. House 4 aur uska lord | (−) House 4 par Mangal aur Shani ka pressure hai. (+) House 4 ka lord Guru house 11 mein hai, jo difficult house nahi hai. (+) Guru exalted hai. | 1 |
+| 4. Dono lords ka milna | Budh Guru se faster hai. Budh se Guru tak ginti 1 hai. Budh 17°12′ par hai aur Guru 16°03′ par, isliye gap 1°08′ hai, aur is pair ki limit 8° hai. Budh Guru se aage nikal chuka hai, isliye dono door ja rahe hain. | 0 |
+
+### Step 3: Condition list padhiye
+| Chart mein yeh hai{33} | Iska matlab | Points{12} |
+| House 1 ka lord malefic ke saath hai, ya malefic use dekhta hai. | Property haath se nikal sakti hai. | <b class="pt dn">−1</b> |
+| House 4 aur house 11 ke lords milte hain. | Khareedne ko support milta hai. | <b class="pt up">+2</b> |
+| House 1 mein benefic hai, ya score card mein house 1 ka lord strong hai. | Khareed sakte hain, aur paise ki value milti hai. | <b class="pt up">+2</b> |
+| House 7 mein malefic hai. | Doosri side ko problem hai. | <b class="pt dn">−2</b> |
+| House 10 mein malefic hai. | Client ko isse kam fayda hota hai. | <b class="pt dn">−2</b> |
+
+**Support: 2 + 2 = 4. Pressure: 1 + 2 + 2 = 5.**
+
+### Step 4: Answer dijiye
+Chaaron tests 1 + 1 + 1 + 0 = 3 dete hain, jo **High** hai. List ki koi side doosri se double nahi hai, isliye answer nahi badalta. Answer **High** hai.
+
+**Kab:** House 4 se uske lord Guru tak ginti 8 hai. Guru movable sign mein hai, isliye 8 × 1 = 8. Yeh house 11 mein hai, isliye lagbhag 8 din sochiye.
+
+!example Aap yeh keh sakte hain :: Flat khareedna supported hai, aur flat aapko suit karta hai. Seller ki apni ek problem hai, isliye baat kuch din ruk sakti hai. Paise dene se pehle lawyer se papers check karwaiye.
+
+===
+## Solved question: Purani car
+%kundli s=275 chart=car hl=1g,4b || **Question:** Sana poochti hain: Yeh purani car khareedun kya? // **Kab poocha:** 17 April 2026, 2:31 PM, Chandigarh. // **Lagna (rising sign):** Leo 7°48′, fixed sign. // **Chandra:** ghatta hua, house 9. // **Baat ka house:** 4. Iska lord hai Mangal.
+
+### Step 1: Planets likhiye
+| Planet | Sign aur degree | House | Kis house ka lord | Haalat |
+| Surya | Aries 3°08′ | 9 | 1 | exalted |
+| Chandra | Aries 1°30′ | 9 | 12 | combust |
+| Mangal | Pisces 11°38′ | 8 | 4, 9 | normal |
+| Budh | Pisces 8°59′ | 8 | 2, 11 | debilitated |
+| Guru | Gemini 22°59′ | 11 | 5, 8 | normal |
+| Shukra | Aries 27°29′ | 9 | 3, 10 | normal |
+| Shani | Pisces 13°19′ | 8 | 6, 7 | normal |
+| Rahu | Aquarius 12°18′ | 7 | koi nahi | normal |
+| Ketu | Leo 12°18′ | 1 | koi nahi | normal |
+
+### Step 2: Chaar tests kijiye
+| Test{22} | Chart kya dikhata hai | Point{10} |
+| 1. Lagna aur house 1 | (+) Leo ug raha hai, aur yeh head-first sign hai. (−) Ketu malefic hokar house 1 mein hai. | ½ |
+| 2. Chandra | (−) Chandra ghatta hua hai. (+) Chandra house 9 mein hai, jo difficult house nahi hai. (+) Chandra ko Shukra ka support milta hai. (−) Chandra par Surya ka pressure hai. | ½ |
+| 3. House 4 aur uska lord | (−) House 4 ka lord Mangal house 8 mein hai, jo difficult house hai. | 0 |
+| 4. Dono lords ka milna | Surya Mangal se faster hai. Surya se Mangal tak ginti 12 hai. Surya 3°08′ par hai aur Mangal 11°38′ par, isliye gap 8°30′ hai, aur is pair ki limit 11.5° hai. Is ginti mein dono ek doosre ko nahi dekhte. Koi aur planet unhe nahi milata. | 0 |
+
+### Step 3: Condition list padhiye
+| Chart mein yeh hai{33} | Iska matlab | Points{12} |
+| House 4 aur house 11 ke lords milte hain. | Khareedne ko support milta hai. | <b class="pt up">+2</b> |
+| House 1 mein benefic hai, ya score card mein house 1 ka lord strong hai. | Khareed sakte hain, aur paise ki value milti hai. | <b class="pt up">+2</b> |
+| House 7 mein malefic hai. | Doosri side ko problem hai. | <b class="pt dn">−2</b> |
+| House 4 ka lord house 6, 8 ya 12 mein hai. | Iske saath loan, chhupa hua paper ya bada kharch aata hai. | <b class="pt dn">−1</b> |
+
+**Support: 2 + 2 = 4. Pressure: 2 + 1 = 3.**
+
+### Step 4: Answer dijiye
+Chaaron tests ½ + ½ + 0 + 0 = 1 dete hain, jo **Low** hai. List ki koi side doosri se double nahi hai, isliye answer nahi badalta. Answer **Low** hai.
+
+!example Aap yeh keh sakte hain :: Yeh car is time achhi choice nahi hai. Seller ki apni ek problem hai. Do aur cars dekhiye, aur mechanic ko saath le jaaiye.
+
+## Agar client bechna chahe
+Client ab bhi house 1 hai, aur buyer house 7 hai. Ab house 4 ke saath lamba bond rukawat hai, kyunki cheez wahin rehti hai.
+%list selling | Bechna
+!if House 4 ka lord house 7 mein hai. :: Cheez buyer ke paas jaati hai. ^ Modern practice =+3
+!if House 7 ka lord house 1 ke lord ki taraf aata hai. :: Buyer aapke paas aata hai. ^ Prashna Tantra 4.54 =+3
+!if House 4 ka lord house 4 mein hai, aur fixed sign ugta hai. :: Cheez abhi aapke paas rehti hai. ^ Prashna Tantra 3.17 =-3
+!if House 10 mein benefic hai. :: Price achha hai. ^ Prashna Tantra 2.23 =+2
+!if Shani house 7 mein hai. :: Buyer slow hai ya bahut mol bhaav karta hai. ^ Modern practice =-1
+!if House 11 mein strong planet hai. :: Bechne se profit hota hai. ^ Prashna Tantra 3.176 =+2
+!if Teen ya zyada planets house 3, 5 aur 10 ko jodte hain. :: Number method mein bechne ko support hai. ^ Astrology Reader 6, house 4 questions =+1
+## Paisa dene se pehle real checks
+%cards 2 || {b} Zameen ya flat :: Lawyer se owner, purane loans, approved plan aur tax receipts check karwaiye. || {b} Vehicle :: Mechanic se test karwaiye aur registration, insurance aur unpaid fines check kijiye.
+!remember Chart se "papers check kijiye" pata chal sakta hai. Papers saaf hain, yeh sirf lawyer bata sakta hai.
+?? Client flat khareedna chahta hai. House 7 kaun hai? :: House 7 seller hai.
+?? House 4 ka lord house 8 mein hai. Aap client ko kya batayenge? :: Aap client ko chhupa hua paper, loan ya bada kharch check karne ke liye kahenge.
+?? House 4 mein aisa malefic hai jo uska lord nahi hai. Iska kya matlab hai? :: Insaan yeh property chhod deta hai.
+?? Client bechna chahta hai, aur house 4 ka lord house 7 mein hai. Kya yeh achha hai? :: Haan, kyunki cheez buyer ke paas jaati hai.
+?? Kya chart prove kar sakta hai ki papers saaf hain? :: Nahi, yeh sirf lawyer check kar sakta hai.

@@ -1,0 +1,72 @@
+@ch 38 | Kya yeh khabar sach hai | Rumour aage jaane se pehle aap use check karte hain.
+>> Koi likhta hai ki kal prices badhenge, school band hai ya bonus aane wala hai. Question chart dikha sakta hai ki khabar par trust kar sakte hain ya nahi. Sahi insaan ko ek call karne se bhi yeh pata chal jaata hai, isliye dono kijiye.
+@can Chaar tests se message judge karna.; Dekhna ki kisne galat samjha.; Rumour ko politely rokna.
+## Houses kya dikhate hain
+| House{10} | Is question mein yeh kya dikhata hai |
+| 1 | Yeh khabar sunne wala insaan hai. |
+| 3 | Yeh message hai. |
+| 5 | Yeh woh matlab hai jo log jod dete hain. |
+| 7 | Yeh bhejne wala insaan hai. |
+| 9 | Yeh printed ya official source hai. |
+| 12 | Yeh galti hai ya kuch chhoot gaya hai. |
+
+%list news | Ek ek condition
+!if House 1 ka lord aur Chandra angle houses mein hain. :: Achhi khabar sach hai. ^ Prashna Tantra 3.181 (news) =+2
+!if House 1 ka lord retrograde hai. :: Achhi ho ya buri, khabar par trust nahi kar sakte. ^ Prashna Tantra 3.182 (news) =-2
+!if Malefics house 1 ke lord aur Chandra ke saath hain, ya unhe dekhte hain. :: Achhi khabar confirm nahi hai. ^ Prashna Tantra 3.182 (news) =-2
+!if Rahu ya Ketu house 3 mein hai. :: Message ka ek hissa galat hai. ^ Modern practice =-1
+!if Budh retrograde ya combust hai. :: Koi word ya number galat samjha gaya. ^ Modern practice =-1
+
+### Special combinations
+!combo Benefics house 1 ke lord ke saath hain ya use dekhte hain, aur Chandra ke saath bhi aisa hi hai. :: Achhi khabar sach hai. ^ Prashna Tantra 3.181 (news) =+4
+!combo House 3 ka lord weak nahi hai, aur benefic uske saath hai ya use dekhta hai. :: Message aise insaan se aaya hai jise pata hai. ^ Modern practice =+3
+
+## Achhi khabar aur buri khabar
+Purane rules achhi khabar ke liye likhe gaye hain. Buri khabar ke liye unhe dhyan se ulta kijiye. Jab house 1 ka lord retrograde ho, to na achhi khabar par trust kar sakte hain aur na buri khabar par.
+^ Prashna Tantra 3.172 se 3.173
+## Solved question: Group ka message
+%kundli s=275 chart=rumour hl=1g,3y || **Question:** Mohan poochte hain: Group message kehta hai ki hamari branch ko bonus milega. Kya yeh sach hai? // **Kab poocha:** 18 January 2026, 4:52 PM, Lucknow. // **Lagna (rising sign):** Gemini 25°18′, dual sign. // **Chandra:** ghatta hua, house 8. // **Baat ka house:** 3. Iska lord hai Surya.
+
+### Step 1: Planets likhiye
+| Planet | Sign aur degree | House | Kis house ka lord | Haalat |
+| Surya | Capricorn 4°08′ | 8 | 3 | normal |
+| Chandra | Capricorn 0°05′ | 8 | 2 | combust |
+| Mangal | Capricorn 1°57′ | 8 | 6, 11 | exalted, combust |
+| Budh | Capricorn 2°05′ | 8 | 1, 4 | combust |
+| Guru | Gemini 24°47′ | 1 | 7, 10 | retrograde |
+| Shukra | Capricorn 6°57′ | 8 | 5, 12 | combust |
+| Shani | Pisces 3°11′ | 10 | 8, 9 | normal |
+| Rahu | Aquarius 17°01′ | 9 | koi nahi | normal |
+| Ketu | Leo 17°01′ | 3 | koi nahi | normal |
+
+### Step 2: Chaar tests kijiye
+| Test{22} | Chart kya dikhata hai | Point{10} |
+| 1. Lagna aur house 1 | (+) Gemini ug raha hai, aur yeh head-first sign hai. (+) Guru benefic hokar house 1 mein hai. | 1 |
+| 2. Chandra | (−) Chandra ghatta hua hai. (−) Chandra house 8 mein hai, jo difficult house hai. (+) Chandra ko Shukra aur Budh ka support milta hai. (−) Chandra par Surya aur Mangal ka pressure hai. | 0 |
+| 3. House 3 aur uska lord | (−) House 3 par Mangal aur Ketu ka pressure hai. (−) House 3 ka lord Surya house 8 mein hai, jo difficult house hai. | 0 |
+| 4. Dono lords ka milna | Budh Surya se faster hai. Budh se Surya tak ginti 1 hai. Budh 2°05′ par hai aur Surya 4°08′ par, isliye gap 2°03′ hai, aur is pair ki limit 11° hai. Dono tense way mein paas aa rahe hain. Budh weak hai, isliye sirf aadha point milta hai. Mangal tense aspect se beech mein aata hai, isliye sirf aadha point milta hai. Chandra unmein se ek ki taraf aa raha hai, isliye help aati hai. | ½ |
+
+### Step 3: Condition list padhiye
+| Chart mein yeh hai{33} | Iska matlab | Points{12} |
+| Malefics house 1 ke lord aur Chandra ke saath hain, ya unhe dekhte hain. | Achhi khabar confirm nahi hai. | <b class="pt dn">−2</b> |
+| Rahu ya Ketu house 3 mein hai. | Message ka ek hissa galat hai. | <b class="pt dn">−1</b> |
+| Budh retrograde ya combust hai. | Koi word ya number galat samjha gaya. | <b class="pt dn">−1</b> |
+| Benefics house 1 ke lord ke saath hain ya use dekhte hain, aur Chandra ke saath bhi aisa hi hai. | Achhi khabar sach hai. | <b class="pt up">+4</b> |
+| House 3 ka lord weak nahi hai, aur benefic uske saath hai ya use dekhta hai. | Message aise insaan se aaya hai jise pata hai. | <b class="pt up">+3</b> |
+
+**Support: 4 + 3 = 7. Pressure: 2 + 1 + 1 = 4.**
+
+### Step 4: Answer dijiye
+Chaaron tests 1 + 0 + 0 + ½ = 1½ dete hain, jo **Low** hai. List ki koi side doosri se double nahi hai, isliye answer nahi badalta. Answer **Low** hai.
+
+!example Aap yeh keh sakte hain :: Message reliable nahi hai. Kisi ko batane se pehle manager se poochiye ya official notice padhiye. Bonus ka paisa abhi kharch mat kijiye.
+
+## Message jo paisa maangta hai
+!caution Message paisa, code ya password maange, to bina chart ke use jhootha maaniye. Koi honest insaan code nahi maangta. Paisa ja chuka ho, to turant 1930 par call kijiye.
+## Share karne se pehle teen questions
+%steps Pehle kisne bola :: Pehla insaan ya official page dhoondhiye. || Kab bola gaya :: Kai messages purane hote hain. || Isse kiska gain hai :: Jo message darr ya jaldi paida karta hai, woh aksar aapse kuch chahta hai.
+?? Message kaun sa house dikhata hai? :: House 3 message dikhata hai.
+?? House 1 ka lord retrograde hai. Khabar ke liye iska kya matlab hai? :: Khabar achhi ho ya buri, us par trust nahi kar sakte.
+?? House 1 ka lord aur Chandra angle houses mein hain. Iska kya matlab hai? :: Achhi khabar sach hai.
+?? Message code maangta hai. Kya aap chart banayenge? :: Nahi, aap message ko jhootha maanenge.
+?? Khabar ke question mein Budh combust hai. Yeh kya dikhata hai? :: Koi word ya number galat samjha gaya.

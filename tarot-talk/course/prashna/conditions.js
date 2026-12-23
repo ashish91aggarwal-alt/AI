@@ -156,7 +156,7 @@ T.deal=[
 [-1,"kp_reader_6_h7_1","The lord of house 7 is in house 6 or 12.","The partnership breaks.","House 7 ka lord house 6 ya 12 mein hai.","Partnership toot jaati hai.",c=>[6,12].includes(c.lh(7))],
 [1,"mp","The lords of houses 1 and 7 are in the same house, and it is not house 6, 8 or 12.","Both sides finish it quickly.","House 1 aur house 7 ke lords ek hi house mein hain, aur woh house 6, 8 ya 12 nahi hai.","Dono sides jaldi final karte hain.",c=>c.lh(1)===c.lh(7)&&![6,8,12].includes(c.lh(1))],
 [-1,"mp","The lord of house 1 or 7 is retrograde.","Someone asks to discuss the terms again.","House 1 ya 7 ka lord retrograde hai.","Koi terms par dobara baat karna chahta hai.",c=>c.P[L(c,1)].r||c.P[L(c,7)].r],
-[-1,"mp","Rahu is in house 7 or 2.","The papers hide something, so read them twice.","Rahu house 7 ya 2 mein hai.","Papers mein kuchh chhupa hai, isliye do baar padhiye.",c=>inn(c,"Rahu",7,2)],
+[-1,"mp","Rahu is in house 7 or 2.","The papers hide something, so read them twice.","Rahu house 7 ya 2 mein hai.","Papers mein kuch chhupa hai, isliye do baar padhiye.",c=>inn(c,"Rahu",7,2)],
 ];
 T.money=[
 [1,"prashna_tantra_2_13","The lord of house 2 comes together with the lord of house 1 or with the Moon.","Money comes in.","House 2 ka lord house 1 ke lord ya Chandra ke paas aa raha hai.","Paisa aata hai.",c=>c.app(L(c,2),L(c,1))||c.app(L(c,2),"Moon")],
@@ -225,7 +225,7 @@ T.marriage=[
 [1,"shatpanchasika_7_3","The Moon is in house 3, 5, 6, 7 or 11, and Jupiter is with it or looks at it.","The marriage takes place.","Chandra house 3, 5, 6, 7 ya 11 mein hai, aur Guru uske saath hai ya use dekhta hai.","Shaadi hoti hai.",c=>inn(c,"Moon",3,5,6,7,11)&&c.with("Moon",["Jupiter"]).length>0],
 [1,"shatpanchasika_7_3","A benefic other than the Moon is in an angle or a trine house.","The marriage is supported.","Chandra ke alawa koi benefic angle ya trine house mein hai.","Shaadi ko support milta hai.",c=>G.some(p=>c.ben.includes(p)&&(c.angle(p)||c.trine(p)))],
 [1,"shatpanchasika_7_2","Saturn is in an even house.","The match is gained.","Shani even house mein hai.","Rishta pakka hota hai.",c=>c.h("Saturn")%2===0],
-[-1,"shatpanchasika_7_2","Saturn is in an odd house.","The match is not gained easily.","Shani odd house mein hai.","Rishta aasani se pakka nahi hota.",c=>c.h("Saturn")%2===1],
+[-1,"shatpanchasika_7_2","Saturn is in an odd house.","The match is not gained easily.","Shani odd house mein hai.","Rishta aasaani se pakka nahi hota.",c=>c.h("Saturn")%2===1],
 [1,"prashna_marga_b_17_5","A benefic is in house 7.","The marriage is a good one.","House 7 mein benefic hai.","Shaadi achhi hoti hai.",c=>c.in(7,c.ben).length>0],
 [1,"prashna_marga_b_17_32","Venus and the lord of house 7 are both in houses 3, 6, 10 and 11.","The couple is happy after marriage.","Shukra aur house 7 ka lord dono house 3, 6, 10 aur 11 mein hain.","Shaadi ke baad couple khush rehta hai.",c=>inn(c,"Venus",3,6,10,11)&&[3,6,10,11].includes(c.lh(7))],
 [-1,"prashna_tantra_2_58","A malefic owns house 3 or 4 and looks at house 7.","A person of the family has an objection.","House 3 ya 4 ka lord malefic hai aur house 7 ko dekhta hai.","Family ke kisi insaan ko objection hai.",c=>[3,4].some(h=>c.mal.includes(L(c,h))&&c.sees(L(c,h),7))],
