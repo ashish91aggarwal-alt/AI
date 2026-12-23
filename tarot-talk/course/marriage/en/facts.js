@@ -14,7 +14,7 @@ const T={en:{pl:"Planet",deg:"Place in its sign",part:"Part",nav:"Navamsha sign"
   period:"Mahadasha aur antardasha",from:"Kab se",to:"Kab tak",jup:"Guru ka transit",why:"Guru kyun gina gaya",sgn:"Yeh lord ke kundli wale sign se trine hai.",ngn:"Yeh lord ke Navamsha sign se trine hai.",both:"Dono reason maujood hain.",
   count:"Kahan se gina",h:"Mangal ka house",dosha:"Mangal dosha",yes:"Haan",no:"Nahi",cf:{rising:"Lagna",Moon:"Chandra",Venus:"Shukra"},
   role:"Shaadi se link",
-  order:"Number",degree:"Sign mein degree",name:"Role",vote:"Vote",votes:["Kundli","Navamsha","Time"],ans:"Jawab",sign:"Sign",year:"Dates",jtr:"Guru kahan",person:"Naam",lord:"Lord",step:"Step"}};
+  order:"Number",degree:"Sign mein degree",name:"Role",vote:"Vote",votes:["Kundli","Navamsha","Time"],ans:"Answer",sign:"Sign",year:"Dates",jtr:"Guru kahan",person:"Naam",lord:"Lord",step:"Step"}};
 module.exports=(M,file=__dirname+"/../data/marriage.json")=>{const J=JSON.parse(F.readFileSync(file)),hi=M.P.Sun==="Surya",L=hi?"hi":"en",t=T[L],P=M.P,R=M.R,row=M.row,D={};
  const dt=s=>{const [y,m,d]=s.split("-").map(Number);return `${d} ${MON[L][m-1]} ${y}`;},cap=s=>s[0].toUpperCase()+s.slice(1);
  const DM=x=>{const d=Math.floor(x),m=Math.floor((x-d)*60+1e-6);return `${d}° ${String(m).padStart(2,"0")}′`;};
