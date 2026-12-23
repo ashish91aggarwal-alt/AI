@@ -1,4 +1,6 @@
 # Course kit: builds every Tarot Talk By Sakshi course as an A4 PDF
+**This is the one kit for every course (joined on 23 December 2026). The copy in the shared project folder and the copy in the repository are the same. If you need a new part, add it here and in the shared copy, and do not keep a second version.**
+
 Read `RULES.md` before writing a word.
 
 ## Start a new course
