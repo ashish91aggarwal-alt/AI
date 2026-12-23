@@ -125,3 +125,4 @@ How the lists were made:
 | Remedies of Vastu and prayer | Lines such as "keep it there" had no meaning outside their table | Every line names the place or the deity |
 | Hinglish remedies | "Modern practice" and "Aaj ki practice" were both used as a source | It is always "Aaj ki practice" |
 | Quick notes | The column for the number was wider than the remedy | The widths are correct |
+| Transits, Chapters 17 and 42 | Sign changes of Saturn and Jupiter were one day late in the tables of Chapter 17 and in the text, because the day was read at its start | Every date is now the Indian day on which the planet changes sign |
