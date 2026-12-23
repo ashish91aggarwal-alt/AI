@@ -1,6 +1,6 @@
 {
  "title": "Finance quick notes",
- "subtitle": "The whole finance course on a few pages",
+ "subtitle": "Every topic of the finance course in short tables",
  "blurb": "For students who have finished Finance Astrology",
  "lang": "en",
  "theme": "finance",
@@ -14,5 +14,12 @@
  "knowsBasic": true,
  "file": "finance-quick-notes-english",
  "out": "../out",
- "mainBook": "../en"
+ "mainBook": "../en",
+ "guideSkip": [
+  31,
+  32,
+  33,
+  34,
+  35
+ ]
 }

@@ -23,3 +23,5 @@
 | Sub lord lines stood before the chapter that explains the word. | Moved to Chapter 27. | Search Chapters 2 to 26 for "sub lord". |
 | A dasha line counted when that planet's period was not running. | The period is part of the condition. | Read the dasha example with its dates. |
 | The word "to" in an English book title became "se" in the Hinglish sources. | Only numbers are changed. | Search the Hinglish sources for English titles. |
+| The quick notes had only the strongest lines and no mistakes or combined results. | Every topic is printed from the main book in five parts. | The build stops when a chapter or a part is missing. |
+| A combined result can join two conditions that cannot both be true. | Each pair was read against the chart rules, and its points were added. | Ask for each pair: in which chart are both true? |
