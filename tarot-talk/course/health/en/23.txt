@@ -27,6 +27,51 @@ Now find a helper. Mars is Strong in house 5 in a friend's sign. Mars gives cour
 | Yellow eyes or skin | "Please see a doctor today." |
 | Back pain with numbness between the legs, or loss of control over urine | "Please go to a hospital now." |
 !caution Never tell a person with diabetes to fast, and never call any food a cure. A long gap between meals can make blood sugar fall dangerously when a person takes insulin or tablets.
+## If you see this, look at digestion
+
+%list digestion
+!if {Sun@6 & !Sun=weak or Mars@6 & !Mars=weak} The Sun or Mars is in house 6 and is not Weak :: Digestion is strong. ^ Saravali 30.7 =+2
+!if {Mars@5} :: Hunger is strong, and there is heat. ^ Chamatkar Chintamani 3.5 =~2
+!if {Jupiter@3,6 & Jupiter=weak} :: Digestion is slow. ^ Saravali 30.52 =-3
+!if {Moon@6} :: The stomach is sensitive. ~~ {benefic>6} ^ Brihat Jataka 20.4 =-2
+!if {Mercury@11 & Mercury=weak} :: Digestive fire is low. ~~ {benefic>11} ^ Hora Ratnam 7 =-3
+!if {Rahu@5} :: The stomach is disturbed by odd food. ~~ {benefic>5} ^ Chamatkar Chintamani 8.5 =-2
+!if {Ketu@5,11} :: Wind and pain come after wrong meals. ^ Chamatkar Chintamani 9.11 =-2
+!if {Saturn@5} :: The stomach hurts under stress. ~~ {benefic>5} ^ Chamatkar Chintamani 7.5 =-2
+!if {Mercury@5 & Mercury+malefic} :: The bowels need care. ^ Jyotish mein Rog Nidan, page 76 =-3
+!if {malefic@4 & malefic@6} :: The upper belly feels tight. ~~ {Jupiter>5} ^ Jyotish mein Rog Nidan, page 76 =-3
+!if {Saturn>1 & L1+L6} :: Acidity and slow bowels need care. ~~ {Jupiter>1} ^ Jyotish mein Rog Nidan, page 76 =-4
+!if {Mars@1 & L6=weak} :: Food is not digested on time. ~~ {benefic>1} ^ Jataka Parijata 6.90 =-4
+!if {L1@8 & L1+malefic} :: Appetite is poor. ~~ {Jupiter>L1} ^ Jataka Tattva, section R, verse 65 =-4
+!if {L6@3} :: The bowels react to hurry. ~~ {benefic>3} ^ Jataka Tattva, section H, verse 60 =-3
+!if {Saturn@5 & Moon@5} :: Digestion is slow with worry. ^ Jyotish mein Rog Nidan, page 76 =-4
+!if {Jupiter=weak & Jupiter+malefic} :: The liver area needs normal tests. ^ Jyotish mein Rog Nidan, page 76 =-3
+## If you see this, look at the lower back and the water system
+
+%list lower-back
+!if {Venus@7 & Venus=weak} :: The back hurts. ~~ {benefic>7} ^ Chamatkar Chintamani 6.7 =-3
+!if {Mars@7 & Mars+malefic} :: Urine burns or hurts. ^ Jataka Tattva, section R, verse 75 =-3
+!if {Mars@8 & Mars=weak} :: The water system needs care. ~~ {benefic>8} ^ Bhrigu Sutras 3.66 to 3.71 =-3
+!if {Ketu@7} :: The water system needs care. ~~ {benefic>7} ^ Jyotish mein Rog Nidan, page 69 =-2
+!if {Saturn@5 & Sun@5 & Venus@5} :: The kidney area needs normal tests. ^ Jataka Tattva, section H, verse 106 =-4
+!if {Mars@10 & Mars+Saturn or Mars@10 & Saturn>Mars} Mars is in house 10 and linked with Saturn :: The kidney area needs normal tests. ^ Jataka Tattva, section H, verse 107 =-3
+!if {Sun@1 & Mars@6} :: The kidney area needs normal tests. ^ Jataka Tattva, section H, verse 108 =-4
+!if {Sun=debilitated & Sun@1,7 or Mars=debilitated & Mars@1,7 or Saturn=debilitated & Saturn@1,7} A debilitated harsh planet is in house 1 or 7 :: Drink enough water, and do not hold urine. ^ Jyotish mein Rog Nidan, page 83 =-2
+!if {Rahu@6} :: The waist hurts. ~~ {benefic>6} ^ Hora Ratnam 3.102 =-2
+!if Many harsh planets are in house 7 or on both sides of it :: Urine needs early care. ~~ a gentle planet looks at house 7 ^ Sarvartha Chintamani 6.112 =-3
+!if {Moon+Saturn & Moon@Virgo} :: The back and the legs hurt. ^ Jyotish mein Rog Nidan, page 84 =-3
+### Special combinations for this part
+
+%list belly-combinations
+!combo {Mars@5 & Mars+L6 or Mars@5 & Mars+L8} Mars is in house 5 with the lord of house 6 or 8 :: Ask about heat after meals. ~~ {Jupiter>5} ^ Phaladeepika 14.10 =-4
+!combo House 5, its lord and Jupiter are all under pressure :: Ask about meal times, weight and the last blood sugar test. ~~ Jupiter looks at house 5 ^ Modern practice =-5
+!combo House 6, its lord and Mercury are all under pressure :: Ask about bowels and worry. ~~ Jupiter looks at house 6 ^ Modern practice =-5
+!combo House 7, its lord and Venus are all under pressure :: Ask about water, urine and sitting. ~~ Jupiter looks at house 7 ^ Modern practice =-5
+!combo One of these combinations is present, and a strong Jupiter is in an angle :: Good advice helps quickly, so give a clear habit. ^ Brihat Parashara Hora Shastra 10.2 =+4
+**How to weigh it.** Digestion is the most common area in life, so many charts reach three pointers here. Ask only if it has the most points of all areas. If digestion and the mind are equal, begin with the mind, because the stomach often follows.
+### The digestion of Nisha, weighed
+%reading chart=nisha list=digestion,lower-back,belly-combinations
+You ask, "Does your stomach react when you worry?" Then you give a fixed time for dinner.
 ## Practice
 %kundli s=280 chart=kavita hl=5g,6r,7b || **Kavita** has Rahu in house 5 and the Sun in house 6. Venus, the lord of house 6, is in house 8 with a Strong growing Moon.
 ?? Which planets point to digestion before cleaning? :: Rahu in house 5, the Sun in house 6, and Venus as the Weak lord of house 6. That makes three.

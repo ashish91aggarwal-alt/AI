@@ -27,6 +27,48 @@ Harish had only one yes vote on the health card, and still he has two real helpe
 %kundli s=260 chart=kavita hl=7b,8r,1g || **Helper 1:** Mercury is in house 7 in its own sign, and it is Strong. // **Helper 5:** her Moon is in house 8. The 12th sign from it is Gemini, where Mercury sits. This is Anapha. // Mercury gives both helpers, so Mercury is the planet to support.
 How do you support Mercury in daily life? You use its own language: writing, learning, talking and breathing. For Kavita this means a health diary, a clear question for the doctor, and a daily walk with a friend.
 ====
+## If you see this, there is protection
+The seven helpers are the first list. The old books give more. Look for these after the seven.
+
+%list protection
+!if {Jupiter>1} :: The body is well built, and trouble meets good advice. ~~ {Jupiter=combust or Jupiter=debilitated} ^ Jataka Tattva, section C, verse 25 =+2
+!if {Jupiter+L1+L6} :: The person stays free of disease. ^ Bhavartha Ratnakara 5.4 =+4
+!if {benefic@3 & benefic@6 & benefic@11} :: Early life is comfortable, and energy is good. ^ Modern practice =+4
+!if {benefic@4} :: The chest and the mind are calm. ~~ {malefic>4} ^ Jataka Tattva, section F, verse 52 =+2
+!if {benefic@6} :: Trouble goes away. ~~ {malefic>6} ^ Prashna Marga 14.56 =+2
+!if {benefic@8} :: Courage stays, and illness becomes less. ~~ {malefic>8} ^ Prashna Marga 14.59 =+2
+!if The lord of house 11 is gentle and strong :: The ears stay healthy. ^ Sarvartha Chintamani 8.48 to 8.51 =+3
+!if {L12+benefic} :: The eyes and sleep stay healthy. ^ Sarvartha Chintamani 8.78 =+3
+!if {L4@1,4,5,7,9,10 & L4=strong} :: Life at home helps recovery. ^ Sarvartha Chintamani 2.108 =+4
+!if {Mercury@1} :: It removes harm caused by other planets. ~~ {Mercury=combust} ^ Chamatkar Chintamani 4.1 =+2
+!if A strong gentle planet leads the chart :: The body is soft, clean and healthy. ^ Phaladeepika 16.17 =+2
+!if {Saturn@3,11} :: Endurance is long, and health is good. ^ Saravali 30.84 =+2
+!if {Mars@3} :: The body has courage and freedom from illness. ^ Hora Ratnam 3.39 =+2
+!if {Ketu@6 or Sun@6 & Sun=strong} Ketu or a strong Sun is in house 6 :: The body wins over illness. ^ Jataka Tattva, section R, verse 99 =+2
+### Special combinations that protect
+
+%list protection-combinations
+!combo {L9@1,4,5,7,9,10 & L9=own & Venus@1,4,5,7,9,10 & Venus=own or L9@1,4,5,7,9,10 & L9=exalted & Venus@1,4,5,7,9,10 & Venus=exalted or L9@1,4,5,7,9,10 & L9=own & Venus@1,4,5,7,9,10 & Venus=exalted or L9@1,4,5,7,9,10 & L9=exalted & Venus@1,4,5,7,9,10 & Venus=own} The lord of house 9 and Venus are each in their own or exalted sign in an angle or a trine :: It gives health and comfort. This is Lakshmi yoga. ^ Phaladeepika 6.24 =+5
+!combo {Jupiter@angle & Jupiter=own or Jupiter@angle & Jupiter=exalted} Jupiter is in its own or exalted sign in an angle :: The body is well formed. This is Hamsa yoga. ~~ Jupiter is combust ^ Phaladeepika 6.1 to 6.4 =+4
+!combo {Venus@angle & Venus=own or Venus@angle & Venus=exalted} Venus is in its own or exalted sign in an angle :: The limbs are strong, and the skin is bright. This is Malavya yoga. ~~ Venus is combust ^ Phaladeepika 6.1 to 6.4 =+4
+!combo {Mars@angle & Mars=own or Mars@angle & Mars=exalted} Mars is in its own or exalted sign in an angle :: Muscles and courage are strong. This is Ruchaka yoga. ~~ Mars is combust ^ Phaladeepika 6.1 to 6.4 =+4
+!combo {Saturn@angle & Saturn=own or Saturn@angle & Saturn=exalted} Saturn is in its own or exalted sign in an angle :: Endurance is strong. This is Shasha yoga. ~~ Saturn is combust ^ Phaladeepika 6.1 to 6.4 =+4
+!combo {Mercury@angle & Mercury=own or Mercury@angle & Mercury=exalted} Mercury is in its own or exalted sign in an angle :: The mind and the breath are quick. This is Bhadra yoga. ~~ Mercury is combust ^ Phaladeepika 6.1 to 6.4 =+4
+!combo {Mars+Mercury+Jupiter+Venus & Mars+Mercury+Jupiter+Venus} Mars, Mercury, Jupiter and Venus sit together :: The person is free from sickness, if none of them is combust. ~x one of them is combust ^ Saravali 17.31 =+5
+## Which helper wins against which trouble?
+
+| Trouble | The best helper against it |
+| A harsh planet is in house 1. | Jupiter or the lord of house 1 looks at house 1. |
+| The lord of house 1 is Weak. | A gentle planet is in an angle. |
+| The lord of house 6 is strong. | A gentle planet joins it, or Jupiter looks at it. |
+| House 8 is full. | A gentle planet looks at house 8. |
+| The Moon is under pressure. | Jupiter looks at the Moon, or gentle planets stand beside it. |
+| Rahu disturbs a house. | The lord of that house is Strong. |
+^ The helpers are the rules of this chapter, placed beside the trouble that each one answers.
+**How to weigh helpers.** Add the points of the helpers to the side of support before you speak about any trouble. A Strong helper gives 1 more point. A Weak helper gives 1 less, but you still mention it kindly. Two helpers of different kinds are better than two of the same kind.
+### The helpers of Harish, weighed
+%reading chart=harish list=protection,protection-combinations
+These points stand on the side of support in every other chapter about Harish.
 ## Practice
 %kundli s=245 chart=meera hl=1g,7b,6r || **Meera** was born on 14 August 1992 at 06:45 in Jaipur. Her rising sign is Leo. // Jupiter and Venus sit in house 1. The Moon is in house 7 and Saturn is in house 6. // Find her helpers.
 ?? Which helpers does Meera have? :: Helper 1, because Jupiter and Venus are in an angle. Helper 3, because Jupiter is Strong in house 1. Helper 5, because Saturn is in the 12th sign from the Moon.

@@ -42,6 +42,52 @@ Look at the card of Harish again. The only yes is time. This tells you something
 %data card3_geeta
 %data card_geeta
 In Pisces, Saturn has 7 bindus for her, which is very good support. The sub-period of the Sun rules house 8, so the yearly check-up stays on the list. The words for Geeta are, "There is good support, and one habit will make it better." Her habit is a fixed time to stop work.
+## If Saturn passes this house
+Read the bindus first. With 4 or more bindus, use only the habit. With 3 or fewer, use both columns.
+
+%list saturn-transit
+!if Saturn passes house 1 from the rising sign :: It feels slow, dry and serious. Oil massage and fixed hours. ^ Modern practice =-2
+!if Saturn passes house 2 from the rising sign :: Food is dry, and the teeth need care. Warm meals and a dentist. ^ Modern practice =-2
+!if Saturn passes house 3 from the rising sign :: Endurance increases. Begin an exercise plan. ^ Common tradition =+2
+!if Saturn passes house 4 from the rising sign :: The chest and the home feel heavy. Keep one calm room. ^ Modern practice =-2
+!if Saturn passes house 5 from the rising sign :: The stomach and the mind feel pressure. Eat early, and play a little. ^ Modern practice =-2
+!if Saturn passes house 6 from the rising sign :: The body fights well. Finish an old treatment. ^ Common tradition =+2
+!if Saturn passes house 7 from the rising sign :: The lower back and the partner need time. Sit less, and talk more. ^ Modern practice =-2
+!if Saturn passes house 8 from the rising sign :: Slow matters come up. Do the full check-up. ^ Modern practice =-2
+!if Saturn passes house 9 from the rising sign :: Travel tires, and faith is tested. Travel with rest days. ^ Modern practice =-2
+!if Saturn passes house 10 from the rising sign :: Work and knees carry weight. Take real holidays. ^ Modern practice =-2
+!if Saturn passes house 11 from the rising sign :: Health improves with regular friends. Exercise in company. ^ Common tradition =+2
+!if Saturn passes house 12 from the rising sign :: Sleep and feet need care. Go to bed early. ^ Modern practice =-2
+
+%list saturn-from-moon
+!if Saturn passes house 12, 1 or 2 from the Moon :: This is Sade Sati. The mind is tired, and duties increase. ~~ Saturn has 5 or more bindus in the sign ^ Gochar Vichar, page 69 =-1
+!if Saturn passes house 4 from the Moon :: Home and chest feel heavy. ~~ Saturn has 5 or more bindus in the sign ^ Gochar Vichar, page 69 =-1
+!if Saturn passes house 8 from the Moon :: Old matters and fear come up. ~~ Saturn has 5 or more bindus in the sign ^ Gochar Vichar, page 69 =-1
+!if Saturn passes house 3, 6 or 11 from the Moon :: The mind is firm. ^ Common tradition =+1
+!if Saturn passes house 5, 7, 9 or 10 from the Moon :: Work and people ask for patience. ^ Modern practice =~1
+## If another planet passes here
+
+%list other-transits
+!if Jupiter passes house 1, 5 or 9, or looks at house 1 :: Good advice comes. Begin a treatment or a habit. ^ Common tradition =+1
+!if Jupiter passes house 6, 8 or 12 :: Weight, sugar and expense need care. ^ Gochar Vichar, page 69 =-1
+!if Rahu passes house 1 :: The person wants to try everything. Keep one doctor. ^ Modern practice =~1
+!if Rahu passes house 6 :: The person fights trouble boldly. ^ Modern practice =+1
+!if Rahu passes house 8 :: Fear and unclear signs come. Prefer tests over guesses. ^ Modern practice =-1
+!if Rahu passes house 12 :: Sleep and screens need rules. ^ Modern practice =-1
+!if Ketu passes house 1 :: The person forgets the body. Set reminders. ^ Modern practice =-1
+!if Mars passes house 1, 6 or 8 :: Heat and hurry rise for about six weeks. Drive slowly. ^ Modern practice =-1
+!if The Sun passes the birth Saturn or house 6 or 8 :: Energy is lower for some days. Rest more. ^ Modern practice =-1
+!if A slow planet passes the birth degree of the lord of house 1 :: The body becomes the main subject for some months. ^ Modern practice =~1
+### Special combinations of transit and period
+
+%list transit-combinations
+!combo Saturn has 0 to 3 bindus, and the main and sub-period votes are both no :: Reduce duties, and do the check-ups now. ~~ Jupiter looks at house 1 ^ Modern practice =-4
+!combo Saturn has 5 or more bindus, and the periods are difficult :: The time is tiring, but it gives results. ^ Modern practice =~3
+!combo Saturn is hard, and Jupiter looks at house 1 :: Help arrives in the hard time. ^ Modern practice =+3
+!combo Saturn and Rahu both touch house 1 or the Moon :: Sleep and fear need the most care. ~~ Jupiter looks at the Moon ^ Modern practice =-4
+!combo A hard transit touches an area that already has three pointers :: This is the right time for the question about this area. ^ Modern practice =-4
+!combo A hard transit touches an area without pointers :: Nothing is mentioned. ^ Modern practice =~1
+**How to weigh time.** The birth promise has the first place, the period has the second, and the transit has the third. A transit alone has 1 point. A transit that agrees with the period has 2, and a transit that also touches a pointer in the birth chart has 3.
 ## Practice
 %kundli s=280 chart=arjun hl=1g,6r,11y || **Arjun** has Taurus rising. He is in the main period of Rahu and the sub-period of Venus until 16 January 2027. // Rahu is in Cancer. Venus is in house 6 in its own sign and is Strong. // Saturn in Pisces is in his house 11, with 5 bindus.
 ?? Which planet do you read for his main period, and what is the vote? :: The Moon, because Rahu is in Cancer. The Moon is Middle and rules house 3, so the vote is yes.

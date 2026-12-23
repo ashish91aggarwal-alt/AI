@@ -32,6 +32,46 @@ A water sign ends where a fire sign begins. This happens between Cancer and Leo,
 %kundli s=280 chart=om hl=1g,4b || **Om** has Virgo rising. Mercury, the lord of house 1, is in Sagittarius at 1.4 degrees. // It has just crossed the border from Scorpio. By the wide modern measure it is on the border. By the thin old measure it is outside. // Mercury is Strong on his score card.
 A strong planet that has just crossed a border is like a person who has just moved to a new city. It is able, but it needs a settled routine. This is the only use we make of it.
 !caution Never frighten parents with this word. Some old books ask the father to stay away from such a child for months. That is harmful, and no astrologer should repeat it. The child needs love, milk, vaccines and a children's doctor.
+## If a planet is combust
+
+%list combust
+!if {Moon=combust} :: Feelings and sleep are hidden behind duty. Ask: "Do you rest, or do you only stop?" ~~ {Moon=own or Moon=exalted} ^ Horasara 10.33 =-1
+!if {Mars=combust} :: Anger and small injuries are noticed late. Ask: "Do you find bruises that you do not remember?" ~~ {Mars=own or Mars=exalted} ^ Horasara 11.22 =-1
+!if {Mercury=combust} :: The nerves and the skin are ignored during work. Ask: "When did you last take a day without a screen?" ~~ {Mercury=own or Mercury=exalted} ^ Horasara 12.22 =-1
+!if {Jupiter=combust} :: Weight, sugar and advice are ignored. Ask: "When did you last test your blood sugar?" ~~ {Jupiter=own or Jupiter=exalted} ^ Horasara 13.23 =-1
+!if {Venus=combust} :: Private health and pleasure are put aside. Ask: "Is there anything private that you should show a doctor?" ~~ {Venus=own or Venus=exalted} ^ Modern practice =-1
+!if {Saturn=combust} :: Joint pain and age are ignored through pride. Ask: "Do you hide pain from your family?" ~~ {Saturn=own or Saturn=exalted} ^ Horasara 15.18 =-1
+## If a planet is retrograde
+
+%list retrograde
+!if {Mars=retrograde} :: Old injuries and old anger return. ^ Modern practice =-1
+!if {Mercury=retrograde} :: Skin trouble, nerves and unfinished tests return. ^ Modern practice =-1
+!if {Jupiter=retrograde} :: Weight and digestion change again and again. ^ Modern practice =-1
+!if {Venus=retrograde} :: Private troubles and sweets return. ^ Modern practice =-1
+!if {Saturn=retrograde} :: Joint pain and old tiredness return. ^ Modern practice =-1
+!if {L6=retrograde} :: A treated trouble needs a second check. ^ Modern practice =-1
+!if {L1=retrograde} :: The person falls back into old habits. ^ Modern practice =-1
+## If the age of the planet is this
+
+%list ages
+!if The lord of house 1 is an Adult. :: The body gives full strength by itself. ^ Brihat Parashara Hora Shastra 45.3 to 45.4 =+3
+!if The lord of house 1 is a Youth. :: Strength is half ready, and training completes it. ^ Brihat Parashara Hora Shastra 45.3 to 45.4 =+2
+!if The lord of house 1 is an Infant. :: Strength is present but needs protection. ^ Brihat Parashara Hora Shastra 45.3 to 45.4 =~1
+!if The lord of house 1 is Old. :: Strength is small, so save it. ^ Brihat Parashara Hora Shastra 45.3 to 45.4 =-2
+!if The lord of house 1 is Worn out. :: Daily support matters more than effort. ^ Brihat Parashara Hora Shastra 45.3 to 45.4 =-3
+!if The lord of house 6 is Old or Worn out. :: Trouble has little force. This is good news. ^ Brihat Parashara Hora Shastra 45.3 to 45.4 =+2
+!if A helper planet is an Infant or Worn out. :: The helper is kind but slow. Build it with a habit. ^ Brihat Parashara Hora Shastra 45.3 to 45.4 =~1
+### Special combinations of state
+
+%list state-combinations
+!combo The planet is combust, but it is in its own or exalted sign :: The planet keeps much of its force. ^ Modern practice =~3
+!combo The planet is combust and debilitated :: The matter is weak and also hidden. Ask directly. ^ Modern practice =-4
+!combo The planet is retrograde and debilitated :: Many books treat it as strong again. Read it as strong but irregular. ^ Uttara Kalamrita 2.6 =~3
+!combo The planet is retrograde and exalted :: The planet is strong but works unevenly. ^ Uttara Kalamrita 2.6 =~3
+!combo The planet is an Adult, and it is in its own sign :: This is the best state for a helper. ^ Brihat Parashara Hora Shastra 45.3 to 45.4 =+4
+!combo The planet is Weak, and it is on a border degree :: The planet needs a settled routine. ^ Modern practice =-3
+!combo The planet is on a border degree, and Jupiter looks at it :: The danger of the border is removed. ^ Modern practice =~1
+**How to weigh the states.** The sign comes first, the combust state comes second, and age and motion come last. A planet in its own sign that is Old is still a good planet.
 ## Practice
 %data ages_kavita
 ?? The Moon of Kavita is at 11.4 degrees of Cancer. Check its age by hand. :: Cancer is an even sign. In even signs, 6 to 12 degrees is Old. So the table is correct.

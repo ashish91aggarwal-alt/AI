@@ -33,6 +33,61 @@ There is only one sign, which is Saturn in house 12. So you ask only the first q
 ## Worked example: Harish
 %kundli s=280 chart=harish hl=8r,12r,4b || Mars, Mercury and Ketu sit in house 8. // Jupiter is the lord of house 12. It sits in house 10 with Venus, and Saturn looks at it. // Saturn is the lord of house 1 and it is debilitated.
 The lord of house 1 is debilitated, so one sign of poor rest is present. Three planets in house 8 ask for a regular check-up. For Harish the two habits are clear: a yearly check-up on a fixed date, and a fixed time for bed.
+## If the lord of house 8 is in this house
+
+%list lord-8-in-houses
+!if {L8@1} :: Bodily ease is less, and small wounds happen. Keep one doctor and a first aid box. ~~ {Jupiter>L8} ^ Brihat Parashara Hora Shastra 24.85 =-3
+!if {L8@2} :: Vigour is low, and food decides energy. Eat simple meals on time. ~~ {Jupiter>L8} ^ Brihat Parashara Hora Shastra 24.86 =-3
+!if {L8@3} :: Effort drops, and the person postpones exercise. Begin with ten minutes. ~~ {Jupiter>L8} ^ Brihat Parashara Hora Shastra 24.87 =-3
+!if {L8@4} :: Rest at home is disturbed. Make one quiet corner at home. ~~ {Jupiter>L8} ^ Brihat Parashara Hora Shastra 24.88 =-3
+!if {L8@5} :: The mind becomes heavy with worry. Learn something with a friend. ~~ {Jupiter>L8} ^ Brihat Parashara Hora Shastra 24.89 =-3
+!if {L8@6} :: Troubles come but are overcome. Do not leave a treatment half done. ^ Brihat Parashara Hora Shastra 24.90 =+3
+!if {L8@7} :: The partner's routine disturbs health. Plan meals and sleep together. ~~ {Jupiter>L8} ^ Brihat Parashara Hora Shastra 24.91 =-3
+!if {L8@8} :: Endurance is good. If the planet is Weak, it is medium. Keep the yearly check-up. ^ Brihat Parashara Hora Shastra 24.92 =+3
+!if {L8@9} :: Beliefs may delay the doctor. See the doctor first, and pray beside it. ~~ {Jupiter>L8} ^ Brihat Parashara Hora Shastra 24.93 =-3
+!if {L8@10} :: Work hides tiredness. A gentle look removes this. Write rest in the diary. ~~ {Jupiter>L8} ^ Brihat Parashara Hora Shastra 24.94 =-3
+!if {L8@11} :: Early years are harder, and later years are better. Keep friends who care about health. ^ Brihat Parashara Hora Shastra 24.95 =~3
+!if {L8@12} :: Energy and money leak through bad habits. Fix the hour of sleep. ~~ {Jupiter>L8} ^ Brihat Parashara Hora Shastra 24.96 =-3
+## If the lord of house 12 is in this house
+
+%list lord-12-in-houses
+!if {L12@1} :: The base is weak, and phlegm increases. Walk daily and avoid late food. ~~ {Jupiter>L12} ^ Brihat Parashara Hora Shastra 24.133 =-3
+!if {L12@2} :: Spending is on good things, and the mind is calm. Keep the calm hour before bed. ^ Brihat Parashara Hora Shastra 24.134 =+3
+!if {L12@3} :: The person rests alone and shares little. Call one friend each week. ~~ {Jupiter>L12} ^ Brihat Parashara Hora Shastra 24.135 =-3
+!if {L12@4} :: Changes at home disturb sleep. Keep the bed and the time fixed. ~~ {Jupiter>L12} ^ Brihat Parashara Hora Shastra 24.136 =-3
+!if {L12@5} :: Hopes and worry about children take sleep. Write the worry down before bed. ~~ {Jupiter>L12} ^ Brihat Parashara Hora Shastra 24.137 =-3
+!if {L12@6} :: Anger takes away rest. Finish arguments before evening. ~~ {Jupiter>L12} ^ Brihat Parashara Hora Shastra 24.138 =-3
+!if {L12@7} :: Married life and sleep affect each other. Talk early, and not in bed. ~~ {Jupiter>L12} ^ Brihat Parashara Hora Shastra 24.139 =-3
+!if {L12@8} :: Rest returns after difficulty. Trust slow recovery. ^ Brihat Parashara Hora Shastra 24.140 =~3
+!if {L12@9} :: The person argues with elders and loses peace. Spend a quiet morning without debate. ~~ {Jupiter>L12} ^ Brihat Parashara Hora Shastra 24.141 =-3
+!if {L12@10} :: Work follows the person to bed. Close the laptop two hours before sleep. ~~ {Jupiter>L12} ^ Brihat Parashara Hora Shastra 24.142 =-3
+!if {L12@11} :: Friends and events shorten the night. Choose two late evenings a month. ~~ {Jupiter>L12} ^ Brihat Parashara Hora Shastra 24.143 =-3
+!if {L12@12} :: Bodily ease is less, and irritation is more. Reduce screens and expenses together. ~~ {Jupiter>L12} ^ Brihat Parashara Hora Shastra 24.144 =-3
+## If you see this, rest is good or poor
+
+%list rest
+!if {L12=exalted or L12+benefic} The lord of house 12 is exalted, or with gentle planets :: The bed is comfortable, and sleep is deep. ^ Jataka Tattva, section F, verses 139 to 144 =+3
+!if {L12=debilitated} :: Rest is rough or short. ~~ {benefic>12} ^ Jataka Tattva, section F, verses 139 to 144 =-3
+!if {L1+Saturn or L1+Rahu or L1+L6} Saturn, Rahu or the lord of house 6 joins the lord of house 1 :: Sleep is broken by thoughts or pain. ~~ {Jupiter>L1} ^ Jataka Tattva, section F, verse 144 =-3
+!if {Saturn@12} :: Sleep comes late. ~~ {Venus>12} ^ Modern practice =-2
+!if {Rahu@12} :: Thoughts, screens or a new place disturb sleep. ~~ {Jupiter>12} ^ Jyotish mein Rog Nidan, page 69 =-2
+!if {Ketu@12} :: Sleep is light. ~~ {Jupiter>12} ^ Modern practice =-2
+!if {Mars@12} :: The mind stays active, and the eyes need rest. ~~ {Jupiter>12} ^ Saravali 30.37 =-2
+!if {Moon@12 & Moon=weak} :: Feelings disturb sleep, and the eyes tire. ~~ {Jupiter>Moon} ^ Saravali 30.25 =-3
+!if {Venus@12 & !Venus=weak or Jupiter@12 & !Jupiter=weak} Venus or Jupiter is in house 12 and is not Weak :: Rest is protected. ^ Jataka Tattva, section F, verses 139 to 144 =+2
+!if {Mars@12 & Saturn@12} :: The body does not relax, so stretching before bed helps. ~~ {Jupiter>12} ^ Jyotish mein Rog Nidan, page 28 =-4
+### Special combinations of houses 8 and 12
+
+%list houses-8-12-combinations
+!combo Many harsh planets are in house 8, and no gentle planet looks :: Private health and organs of removal need an early doctor. ~x a gentle planet looks at house 8 ^ Sarvartha Chintamani 7.57 =-4
+!combo {malefic@8 & benefic>8} :: The trouble is removed or becomes small. ^ Sarvartha Chintamani 7.57 =~2
+!combo {Moon@8 & Saturn@8 & Moon=weak} :: The body reacts to stress, and the pain is real. ~~ {Jupiter>8} ^ Phaladeepika 14.11 =-4
+!combo {benefic@8 & !malefic@12} A gentle planet is in house 8 and house 12 is clean :: Recovery is slow but complete. ^ Prashna Marga 14.59 =+4
+!combo {L12@8 or L8@12} The lord of house 12 is in house 8, or the lord of house 8 is in house 12 :: Rest improves after a difficult time. This is a Viparita yoga. ~~ the lord sits with the lord of house 1 ^ Phaladeepika 6.57 to 6.69 =+4
+**How to weigh rest.** The lord of house 12 is the heaviest, the planets in house 12 come second, and the Moon comes third. If two of the three are under pressure, ask about sleep. If Venus or Jupiter protects house 12, one habit is enough.
+### The rest of Arjun, weighed
+%reading chart=arjun list=lord-8-in-houses,lord-12-in-houses,rest,houses-8-12-combinations
+You begin with the good line, because his rest has real protection. Then you give one habit for a fixed hour of sleep.
 ## Practice
 %kundli s=280 chart=om hl=12r,1g,4b || **Om** was born on 8 January 1978 at 23:25 in Indore. His rising sign is Virgo. // Saturn is in house 12 in Leo. // The Sun, the lord of house 12, is in house 4 with the Moon, Mercury and Venus.
 ?? Does the lord of house 12 have harsh company? :: No. The Sun sits with Mercury and Venus, which are gentle. The Moon there is close to new Moon, so it is a shrinking Moon and counts as harsh. That makes a very light sign, and we write it with a question mark.
