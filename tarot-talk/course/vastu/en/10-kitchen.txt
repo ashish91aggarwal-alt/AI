@@ -59,6 +59,42 @@ Mars stands for fire, so present-day teachers read the state of a kitchen as the
 ## Why the tank rule changes with height
 An underground tank is a hollow place, so it belongs on the low side of the plot. The low side is the north-east. An overhead tank is a heavy weight, so it belongs on the heavy side. The heavy side is the south-west.
 %plans 2 || r=2.4,2.4,4.2,4.2,Home,p o=7.7,1.7,Underground,b :: Below the ground :: Place it on the low north-east side. || r=0,0,9,9,Roof,n o=1.8,6.9,Overhead,b :: On the roof :: Place it on the heavy south-west side.
+===
+## If this is present, it means this
+Mark the stove, the prayer place and every place with water. Then find their lines here.
+%list kitchen | What the kitchen tells you
+!if The kitchen is in the south-east :: Fire is in its own place, and food and comfort are supported. ~~ water stands beside the stove ^ Vishwakarma Prakash 2.94; Mayamata 26.215; Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 129 =+3
+!if The kitchen is in the north-west :: It is accepted, and more guests and movement are likely. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 129; Sampurna Vastushastra by Bhojraj Dwivedi, page 172 =+1
+!if The kitchen is in the north or north-east :: Manasara accepts it, and the modern books do not. ^ Manasara 36.26 =~2
+!if The kitchen is in another place :: The kitchen gives less comfort, so put the stove in its south-east corner. ~~ the stove is in the south-east part of the room ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 129 and 209 =-2
+!if The cook faces east :: It is the right way to stand. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 129 =+1
+!if The stove and the water are side by side :: Fire and water disturb each other, and tempers rise more easily. ~~ a dry gap or a wooden board lies between them ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 209 =-2
+!if Drinking water is in the north-east of the kitchen :: It is in its right place. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 129; Mayamata 27.100 =+1
+!if Heavy shelves are on the south and west walls :: The weight is on the right sides. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 129 =+1
+%list prayer | What the prayer place tells you
+!if The prayer place is in the north-east :: Prayer has its best place. ~~ boxes, shoes or old things are kept there ^ Vishwakarma Prakash 2.94; Mayamata 26.216; Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 176 =+3
+!if The images face east or west :: They are placed correctly. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 114 =+1
+!if The prayer place is in the south :: Prayer does not get its light and quiet side. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 113 =-2
+!if A toilet is above or below the prayer place :: The prayer place loses its clean surroundings, so move the shelf. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 113 =-2
+!if The prayer shelf shares the kitchen :: It is accepted in the north-east corner of the kitchen. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 193 =+1
+!if The prayer place is in a bedroom :: It is the last choice, so use a curtain. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 113 and 193 =-1
+%list water | What the water tells you
+!if The well or bore is in the north-east :: It brings prosperity. ^ Brihat Samhita 54.98; Mayamata 26.216; Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 116 =+3
+!if The well is on the exact north-east diagonal or in front of the gate :: Water stands in the way of the main lines, so it is a fault. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 116 =-1
+!if The well is in the middle of the east or north side :: It is a good second choice. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 116 =+2
+!if There is water in the centre of the home :: All the old teachers avoid it. ~n A small pot of drinking water is not counted here. ^ Vishwakarma Prakash 8.16 =-3
+!if The roof tank is in the south-west :: Its weight supports the home. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 179; Vyavsayik Vastu by Pramod Kumar Sinha, page 96 =+2
+!if The roof tank is in the north-east :: It makes the light corner heavy, so plan to move it. ~+ the tank leaks ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 118 =-2
+!if Used water leaves from the north, east or north-east :: The flow is right. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 175; Sampurna Vastushastra by Bhojraj Dwivedi, page 155 =+2
+%list kitchen-combos | Special combinations of fire, prayer and water
+!combo The kitchen is in the south-east, the cook faces east, and drinking water is in the north-east of the room :: Fire, the cook and water are all in place. ~~ the stove and the tap touch each other ^ Vishwakarma Prakash 2.94; Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 129 =+5
+!combo The kitchen is in the south-east, the prayer place in the north-east and the main bedroom in the south or south-west :: The three most important rooms follow the old plan. ~~ the centre is blocked ^ Muhurta Chintamani 12.21; Vishwakarma Prakash 2.94 =+5
+!combo The kitchen is in the north-west, and the stove is in its south-east part :: The room is the second choice, and the stove corrects it. The kitchen works well. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 129; Vyavsayik Vastu by Pramod Kumar Sinha, page 110 =+3
+!combo The kitchen is in the north-east, and the prayer shelf is in the same room :: Keep the shelf in the north-east corner of the room and the stove far away in its south-east corner. ~+ the bin stands under the shelf ^ Manasara 36.26; Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 193 =~3
+!combo A prayer place is under a toilet, and its room is also damp :: Move the shelf to a dry wall in the north or east. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 113 =-4
+!combo Underground water is in the north-east, and the roof tank is in the south-west :: The hollow is on the low side and the weight is on the heavy side. ~~ one of the two tanks leaks ^ Mayamata 26.216; Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 179 =+5
+!combo The roof tank is in the north-east, and it leaks :: The weight and the damp come to one corner. Repair the leak this week. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 118 =-4
+===
 ?? A cook faces west while cooking. What small change will you suggest? :: You suggest moving the stove to the east wall if the gas line allows it, so that the cook faces east.
 ?? A roof tank stands in the north-east. What is the usual advice? :: Move it to the south-west or west when it is replaced, and repair any leak now.
 ?? The stove and the sink touch each other. What is the free correction? :: Keep a clear gap, or put a wooden board between them.

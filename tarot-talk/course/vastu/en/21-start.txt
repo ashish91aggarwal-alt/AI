@@ -78,6 +78,50 @@ A builder may ask you for a day for one piece of work. Use the same panchang ste
 ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 33 and 140
 For the main door, the same page also accepts Ashwini, Rohini, Mrigashira, Pushya, Hasta, Swati, Shravana, Revati and the three Uttara nakshatras.
 !remember The ninth tithi is avoided for starting a home, but this book allows it for fitting a door. One day can suit one kind of work and not another.
+===
+## If this is present, it means this
+Make the chart of the starting minute, and read it with these lists.
+%list start-chart | What the starting chart tells you
+!if {rising=Taurus,Leo,Aquarius} :: It is a fixed sign, and the work stays firm. ^ Jyotishsar, page 131 =+3
+!if {rising=movable} :: Movement enters the work, so this rising sign is left out. ^ Vishwakarma Prakash 3.18; Muhurta Chintamani 12.18 =-3
+!if {8=empty} :: The chart is clean. ^ Vishwakarma Prakash 3.18 =+3
+!if {benefic@3} :: The work moves quickly. ^ Vishwakarma Prakash 3.53 =+2
+!if {malefic@3} :: The work moves slowly, though the place is accepted. ^ Vishwakarma Prakash 3.53; Muhurta Chintamani 12.18 =~1
+!if {Jupiter@4} :: The home gets honour. ^ Vishwakarma Prakash 3.54 =+2
+!if {Mercury@4} :: The home gets gains. ^ Vishwakarma Prakash 3.54 =+2
+!if {Venus@4} :: The home gets land. ^ Vishwakarma Prakash 3.54 =+2
+!if {Sun@4} :: The owner becomes distant from friends. ^ Vishwakarma Prakash 3.54 =-2
+!if {Mars@4} :: Private family matters become public. ^ Vishwakarma Prakash 3.54 =-2
+!if {Moon@4} :: Thinking becomes unclear. ^ Vishwakarma Prakash 3.54 =-2
+!if {Saturn@4} :: Progress becomes less on every side. ^ Vishwakarma Prakash 3.54 =-2
+!if {Jupiter@9} :: The home has learning and guests. ^ Vishwakarma Prakash 3.64 =+2
+!if {Venus@9} :: The home has success. ^ Vishwakarma Prakash 3.64 =+2
+!if {Jupiter@10} :: The home has great comfort. ^ Vishwakarma Prakash 3.66 =+2
+!if {Venus@10} :: The home has fine beds and seats. ^ Vishwakarma Prakash 3.66 =+2
+!if {Sun@10} :: Friends and relatives increase. ^ Vishwakarma Prakash 3.66 =+2
+!if {Saturn@10} :: The good name of the home becomes less. ^ Vishwakarma Prakash 3.66 =-2
+!if Any planet is in house 11 :: It brings gain of the things that it stands for. ^ Vishwakarma Prakash 3.68 =+1
+!if Any planet is in house 12 :: It brings expense on the things that it stands for. ^ Vishwakarma Prakash 3.68 =-1
+!if The count from the Sun is 1 to 7, or 19 to 28 :: It is not good for starting. ^ Muhurta Chintamani 12.14 =-2
+!if The count from the Sun is 8 to 18 :: It is good for starting. ^ Muhurta Chintamani 12.14 =+2
+%list start-combos | Special combinations of the starting chart
+!combo Jupiter is in house 1, the Sun in 6, Mercury in 7, Venus in 4 and Saturn in 3 :: The home stands for a very long time. ^ Vishwakarma Prakash 3.23; Muhurta Chintamani 12.22; Jyotishsar, page 134 =+5
+!combo Venus is in house 1, Mercury in 10, the Sun in 11 and Jupiter in a central house :: The home stands for a very long time. ^ Vishwakarma Prakash 3.23; Muhurta Chintamani 12.23 =+5
+!combo Exalted Venus is in house 1, or exalted Jupiter is in house 4, or exalted Saturn is in house 11 :: The home keeps its prosperity for long. ^ Muhurta Chintamani 12.24 =+4
+!combo Cancer rises with the Moon in it, and Jupiter is in a central house :: Prosperity stays in the home for long. ^ Vishwakarma Prakash 3.30 =+4
+!combo The owner's running dasha planet is weak, and the Sun is harmed :: Wait before you build. ^ Vishwakarma Prakash 3.39 =-4
+!combo {rising=fixed & 8=empty} :: The two first conditions of a firm start are both present. ~~ {malefic@4} ^ Vishwakarma Prakash 3.18; Muhurta Chintamani 12.18 =+4
+!combo {malefic@8 & malefic@4} :: Two important houses are troubled, so choose another hour. ^ Vishwakarma Prakash 3.18 and 3.54 =-5
+!combo Jupiter or Venus is combust, and the building is new :: Wait until both planets can be seen again. ^ Vishwakarma Prakash 3.18 and 10.1 =-4
+%list start-strength | How much a planet gives in the starting chart
+!if The planet is exalted :: It gives its full result. ^ Vishwakarma Prakash 3.69 =+4
+!if The planet is in its own sign :: It gives three quarters. ^ Vishwakarma Prakash 3.69 =+3
+!if The planet is in its moolatrikona :: It gives half. ^ Vishwakarma Prakash 3.69 =+2
+!if The planet is in a friend's sign :: It gives one quarter. ^ Vishwakarma Prakash 3.69 =+1
+!if The planet is in a neutral sign :: It gives a middle result. ^ Vishwakarma Prakash 3.69 =~1
+!if The planet is in an enemy's sign :: It gives trouble in place of its good result. ^ Vishwakarma Prakash 3.69 =-2
+!if The planet is debilitated :: It gives nothing. ^ Vishwakarma Prakash 3.69 =-3
+===
 ?? The Sun is in Sagittarius. Where does the digging begin? :: It begins in the north-east.
 ?? The Sun is in Leo. Where does it begin? :: It begins in the south-east.
 ?? The Sun is in Bharani, and the Moon is in Hasta. What is the count? :: Bharani is 1, and Hasta is 12. The count is good.

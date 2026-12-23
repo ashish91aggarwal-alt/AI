@@ -53,6 +53,35 @@ A practical way to separate a piece is to use half of the difference. If the pie
 ## Buying the land next door
 !rule Sampurna Vastushastra by Bhojraj Dwivedi, page 99 :: Land next to your own plot in the east or north is worth buying. A piece in the north-east is worth a higher price.
 !rule Sampurna Vastushastra by Bhojraj Dwivedi, page 154 :: Do not sell a piece of open land that lies to the north-east of your home.
+===
+## If this is present, it means this
+Look at the outline of the plot and find the line that fits.
+%list shapes | What the shape tells you
+!if The plot is a square :: It is the best shape for a home. ^ Vishwakarma Prakash 1.27; Manasara 4.2; Samarangana Sutradhara, chapter 8 =+3
+!if The plot is a rectangle, and it is not longer than twice its width :: It supports a comfortable home. ^ Mayamata 3.1; Manasara 35.18; Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 83 =+3
+!if The plot is more than twice as long as it is wide :: It does not support a home well, so build on a shorter part. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 86; Vyavsayik Vastu by Pramod Kumar Sinha, page 95 =-2
+!if The plot is narrow in front and wide at the back :: It gives comfort, property and peace to a family. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 87 =+2
+!if The plot is wide in front and narrow at the back :: It is weak for a home and good for a business. ~x the wide front opens to the north-east ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 79 =-2
+!if The plot has three sides :: Family life gets less support, so the old books reject this plot for a home. ^ Vishwakarma Prakash 1.28; Mayamata 3.12; Manasara 4.23 =-3
+!if The plot looks like a cart, a drum or a winnowing tray :: Comfort and savings become less, so the old books reject this plot for a home. ^ Vishwakarma Prakash 1.28 and 1.44; Mayamata 3.14; Manasara 4.23 =-3
+!if The plot is round :: Vishwakarma Prakash accepts it, but Mayamata and Manasara reject it for a home. ^ Vishwakarma Prakash 1.27; Mayamata 3.12; Manasara 4.23 =~1
+!if The plot has six or eight equal sides :: A modern book reads it as lucky and good for progress. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 86 =+1
+!if The plot is raised in the middle :: Mayamata and Manasara reject it, and a modern book reads it as good for energy and grain. ^ Mayamata 3.12; Manasara 4.23; Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 154 =~1
+!if The plot is sunk in the middle :: Water collects there and the centre stays damp, so the plot is rejected for a home. ~n The place can be filled and made level before building. ^ Mayamata 3.14 =-2
+!if The north-east side is longer than a right angle needs :: It is the one extra corner that helps the home. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 55; Vyavsayik Vastu by Pramod Kumar Sinha, page 95 =+2
+!if The south-east side is longer :: Arguments and small troubles are more likely. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 89 =-2
+!if The south-west or the north-west side is longer :: The extra part does not help, so leave it outside the building. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 55 =-1
+!if The plot has an irregular shape :: Build on its square part, and close off the rest with a wall. ~~ the main building stands on a square part ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 55 =-2
+!if The corners of the plot point to the four main directions :: The benefit is small, unless a road runs on the north-east. ^ Vyavsayik Vastu by Pramod Kumar Sinha, page 62 =~1
+!if One side is long and the opposite side is short, like tongs :: The two sides pull the home out of balance, so give up this plot. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 87 =-2
+!if The land next door on the north or east is for sale :: It is worth buying, and the north-east part is worth the most. ^ Sampurna Vastushastra by Bhojraj Dwivedi, page 99 =+2
+%list shapes-combos | Special combinations of shape
+!combo The wide front of such a plot opens to the north-east :: The weakness goes away, and the plot is good. ^ Vyavsayik Vastu by Pramod Kumar Sinha, page 72 =+4
+!combo The plot is a square, its corners pass the rope test, and the south-west is high :: Shape, corner and height all support the home. This is the strongest shape reading. ~~ a road strikes the main door ^ Vishwakarma Prakash 1.27; Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 188 =+5
+!combo The plot is long, and it is also narrow in front with the back in the south-west :: The weight can stand at the back, so the long shape hurts less. ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 87; Vishwakarma Prakash 13.43 =+2
+!combo The north-east corner is missing, and the south-west corner is longer :: The light side is small and the heavy side is large. Leave the south-west extra part outside the building. ~~ the north and east sides have open space ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 55 and 188 =-4
+!combo Two corners of the plot are missing :: The outline is weak on two sides, so build on the largest rectangle inside it. ~~ the missing corners are not the north-east or the south-west ^ Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 55 =-4
+===
 ## Practice
 %plans 3 || shape=0,2:9,2:9,7:0,7 :: Plot A || shape=0,0:9,0:9,9 :: Plot B || shape=0,0:9,0:9,9:3.2,9:3.2,5.8:0,5.8 ghost :: Plot C
 ?? Which plot would you choose for a home? :: Plot A is a rectangle, so it is the best of the three.
