@@ -20,16 +20,16 @@
 %% cond
 ## Agar yeh ho, to yeh matlab
 %list which-planet-receives-the-remedy
-!if Problem wala planet doubtful hai :: Isi planet ki remedy kijiye. ~n 40 se 43 din tak kijiye. ^ Lal Kitab ke Arman (1940), sections 9, 10 and 144, and Lal Kitab 1952, pages 151 to 160 =+2
-!if Problem wala planet fixed hai :: Uske house ke helper planet ki remedy kijiye. ~n Dekhiye ki helper bhi fixed na ho. ^ Lal Kitab ke Arman (1940), sections 9, 10 and 144, and Lal Kitab 1952, pages 151 to 160 =~2
-!if Problem wala planet companions ke saath hai :: Har companion ki remedy alag kijiye. ~n Do remedies ke beech 40 din rakhiye. ^ Lal Kitab ke Arman (1940), sections 9, 10 and 144, and Lal Kitab 1952, pages 151 to 160 =~2
-!if Pareshani Rahu se hai :: Ketu ka kaam kijiye. ~n Pareshani Ketu se ho, to Rahu ka kaam kijiye. ^ Lal Kitab ke Arman (1940), sections 9, 10 and 144, and Lal Kitab 1952, pages 151 to 160 =-2
-!if Chandra ya Shukra pareshan hai :: Budh ki strength use kijiye. ~n Budh house 3, 6, 7 ya 9 mein ho, to Guru use kijiye. ^ Lal Kitab ke Arman (1940), sections 9, 10 and 144, and Lal Kitab 1952, pages 151 to 160 =-2
-!if Surya aur Shani ladte hain :: Guru use kijiye. ~n Guru house 2 mein ho, to Mangal use kijiye. ^ Lal Kitab ke Arman (1940), sections 9, 10 and 144, and Lal Kitab 1952, pages 151 to 160 =-2
-!if Shani, Rahu aur Ketu mein se do milkar pareshan karte hain :: Mangal use kijiye. ~n Mangal house 1, 3 ya 8 mein ho, to Budh use kijiye. ^ Lal Kitab ke Arman (1940), sections 9, 10 and 144, and Lal Kitab 1952, pages 151 to 160 =-2
-!if Luck ka planet soya hai :: Pehle khaali house ke owner ki help kijiye. ~n Phir Surya ko theek kijiye, aur Budh ko sabse aakhir mein. ^ Lal Kitab ke Arman (1940), sections 9, 10 and 144, and Lal Kitab 1952, pages 151 to 160 =~2
-!if Ek female planet aur ek male planet, dono ko help chahiye :: Male planet se shuru kijiye. ~n Budh sabse aakhir mein aata hai. ^ Lal Kitab ke Arman (1940), sections 9, 10 and 144, and Lal Kitab 1952, pages 151 to 160 =~2
-!if Remedy ka ek din chhoot gaya :: Phir se shuru kijiye aur day 1 se giniye. ~n Beech mein rukne se koi nuksan nahi hota. ^ Lal Kitab ke Arman (1940), sections 9, 10 and 144, and Lal Kitab 1952, pages 151 to 160 =-2
+!if Problem wala planet doubtful hai :: Isi planet ki remedy kijiye. ~! 40 se 43 din tak kijiye. ^ Lal Kitab ke Arman (1940), sections 9, 10 and 144, and Lal Kitab 1952, pages 151 to 160 =+2
+!if Problem wala planet fixed hai :: Uske house ke helper planet ki remedy kijiye. ~! Dekhiye ki helper bhi fixed na ho. ^ Lal Kitab ke Arman (1940), sections 9, 10 and 144, and Lal Kitab 1952, pages 151 to 160 =~2
+!if Problem wala planet companions ke saath hai :: Har companion ki remedy alag kijiye. ~! Do remedies ke beech 40 din rakhiye. ^ Lal Kitab ke Arman (1940), sections 9, 10 and 144, and Lal Kitab 1952, pages 151 to 160 =~2
+!if Pareshani Rahu se hai :: Ketu ka kaam kijiye. ~! Pareshani Ketu se ho, to Rahu ka kaam kijiye. ^ Lal Kitab ke Arman (1940), sections 9, 10 and 144, and Lal Kitab 1952, pages 151 to 160 =-2
+!if Chandra ya Shukra pareshan hai :: Budh ki strength use kijiye. ~! Budh house 3, 6, 7 ya 9 mein ho, to Guru use kijiye. ^ Lal Kitab ke Arman (1940), sections 9, 10 and 144, and Lal Kitab 1952, pages 151 to 160 =-2
+!if Surya aur Shani ladte hain :: Guru use kijiye. ~! Guru house 2 mein ho, to Mangal use kijiye. ^ Lal Kitab ke Arman (1940), sections 9, 10 and 144, and Lal Kitab 1952, pages 151 to 160 =-2
+!if Shani, Rahu aur Ketu mein se do milkar pareshan karte hain :: Mangal use kijiye. ~! Mangal house 1, 3 ya 8 mein ho, to Budh use kijiye. ^ Lal Kitab ke Arman (1940), sections 9, 10 and 144, and Lal Kitab 1952, pages 151 to 160 =-2
+!if Luck ka planet soya hai :: Pehle khaali house ke owner ki help kijiye. ~! Phir Surya ko theek kijiye, aur Budh ko sabse aakhir mein. ^ Lal Kitab ke Arman (1940), sections 9, 10 and 144, and Lal Kitab 1952, pages 151 to 160 =~2
+!if Ek female planet aur ek male planet, dono ko help chahiye :: Male planet se shuru kijiye. ~! Budh sabse aakhir mein aata hai. ^ Lal Kitab ke Arman (1940), sections 9, 10 and 144, and Lal Kitab 1952, pages 151 to 160 =~2
+!if Remedy ka ek din chhoot gaya :: Phir se shuru kijiye aur day 1 se giniye. ~! Beech mein rukne se koi nuksan nahi hota. ^ Lal Kitab ke Arman (1940), sections 9, 10 and 144, and Lal Kitab 1952, pages 151 to 160 =-2
 %% end cond
 ## Example 1: Rohan paisa save nahi kar pata
 %teva who=rohan s=260 hl=2y || House 2 khaali hai. // House 8 bhi khaali hai, isliye house 2 ko koi planet nahi dekhta. Savings ka house soya hai.

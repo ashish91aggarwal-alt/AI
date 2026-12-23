@@ -69,3 +69,4 @@ The answers of the drills are worked out by `drills.js` from `lk.js`, so they fo
 | Ch 1 to 40 and 43, both editions | Only Ch 3 had a table of common mistakes, and no chapter had points to remember | Common mistakes and points to remember at the end of each chapter. The old table of Ch 3 is replaced |
 | Quick notes, both editions | The notes were grouped by table, and combined results, mistakes and points were missing | One place for each chapter, always in the order of the book, printed from the book itself |
 | Quick notes, both editions | The page of the lesson was typed by hand | The build of the main book writes it |
+| Quick notes, both editions | The extra notes beside 564 conditions stood only in the main book | They are printed as "Please note" (Dhyan rakhiye) in both books |

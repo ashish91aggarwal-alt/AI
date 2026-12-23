@@ -16,12 +16,12 @@ Only when all three answers are yes do you speak about a debt at all.
 %% cond
 ## If this is present, it means this
 %list family-debts | Family debts
-!if The same planet is disturbed in the charts of several relatives :: The debt belongs to the family and not to one person. ~n The family act is shared by all. ^ Lal Kitab 1952, pages 117 to 126 =-2
-!if The debt planet stands in its second round of 35 years :: Jupiter makes up for the loss. ~n No special act is needed. ^ Lal Kitab 1952, pages 117 to 126 =+2
+!if The same planet is disturbed in the charts of several relatives :: The debt belongs to the family and not to one person. ~! The family act is shared by all. ^ Lal Kitab 1952, pages 117 to 126 =-2
+!if The debt planet stands in its second round of 35 years :: Jupiter makes up for the loss. ~! No special act is needed. ^ Lal Kitab 1952, pages 117 to 126 =+2
 %list family-debts-combinations | Special combinations
-!combo A debt stands in the table, and houses 9 and 12 are calm :: The debt is light. ~n Do not raise the subject. ^ Lal Kitab 1952, pages 117 to 126 =~3
-!combo A debt stands in the table, and house 9 or 12 is disturbed as well :: The debt has weight. ~n Ask whether relatives know the same difficulty. ^ Lal Kitab 1952, pages 117 to 126 =-3
-!combo Rahu is in house 12 and Ketu in house 6, and no good planet supports houses 3 to 8 :: The debt touches worldly matters only. ~n Peace of mind is not affected. ^ Lal Kitab 1952, pages 117 to 126 =~3
+!combo A debt stands in the table, and houses 9 and 12 are calm :: The debt is light. ~! Do not raise the subject. ^ Lal Kitab 1952, pages 117 to 126 =~3
+!combo A debt stands in the table, and house 9 or 12 is disturbed as well :: The debt has weight. ~! Ask whether relatives know the same difficulty. ^ Lal Kitab 1952, pages 117 to 126 =-3
+!combo Rahu is in house 12 and Ketu in house 6, and no good planet supports houses 3 to 8 :: The debt touches worldly matters only. ~! Peace of mind is not affected. ^ Lal Kitab 1952, pages 117 to 126 =~3
 %% end cond
 ## Example: Rohan
 %teva who=rohan s=260 hl=5g || Venus sits in house 5. // House 5 belongs to two debts, so Venus touches both. // Houses 9 and 12 are empty.
