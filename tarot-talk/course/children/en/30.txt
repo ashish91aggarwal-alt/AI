@@ -1,0 +1,68 @@
+@ch 30 | The dashas of childhood | The first periods of life colour the home, the school and the health of the mood.
+@can list the dashas up to the age of 20; describe each period for a child; tell the parents what helps in it
+
+>> A child lives inside the home of the parents. So a period in the child's chart often shows an event of the family, such as a move, a new school or a new brother or sister.
+
+## The first dasha comes from the birth star
+| Birth star | First dasha | It lasts at most |
+| Ashwini, Magha, Mula | Ketu | 7 years |
+| Bharani, Purva Phalguni, Purva Ashadha | Venus | 20 years |
+| Krittika, Uttara Phalguni, Uttara Ashadha | Sun | 6 years |
+| Rohini, Hasta, Shravana | Moon | 10 years |
+| Mrigashira, Chitra, Dhanishta | Mars | 7 years |
+| Ardra, Swati, Shatabhisha | Rahu | 18 years |
+| Punarvasu, Vishakha, Purva Bhadrapada | Jupiter | 16 years |
+| Pushya, Anuradha, Uttara Bhadrapada | Saturn | 19 years |
+| Ashlesha, Jyeshtha, Revati | Mercury | 17 years |
+
+===
+## What each period means for a child
+%list child-dasha
+!if {dasha=Sun} :: The child wants to be seen, and the father is important. ^ Phaladeepika 19.18 =~1
+!if {dasha=Moon} :: Feeling, food and the mother are in the centre. ^ Phaladeepika 19.7 =+2
+!if {dasha=Mars} :: The child has much energy, so sport and safe play are needed. ^ Phaladeepika 21.29 =~2
+!if {dasha=Rahu} :: The child is curious about everything new, and fears and screens grow too. ~~ {Jupiter>Rahu} ^ Phaladeepika 19.14 =-2
+!if {dasha=Jupiter} :: Good teachers come, and the child enjoys stories and values. ^ Phaladeepika 19.11 =+2
+!if {dasha=Saturn} :: The child learns duty early and needs time to play. ~~ {Saturn=strong} ^ Phaladeepika 19.13 =-2
+!if {dasha=Mercury} :: Language, school and friends are in the centre. ^ Phaladeepika 21.33 =+2
+!if {dasha=Ketu} :: The child is quiet or lives in a world of its own, and needs patience with noise and crowds. ^ Mansagari 5 =-1
+!if {dasha=Venus} :: The child enjoys beauty, friends and comfort, and hard work needs a pleasant frame. ^ Jataka Parijata 18.158 =+2
+!if {dasha=L4} :: The home changes, for example through a move or a new school. ^ Uttara Kalamrita 6.26 =~3
+!if {dasha=L5} :: Study and creative joy are strong. ^ How to Judge a Horoscope 1, page 223 =+3
+!if {dasha=L3} :: A brother, a sister or a new friend is important. ^ Uttara Kalamrita 6.26 =~3
+### Special combinations
+%list child-dasha-combinations
+!combo {dasha=L5 & L5=strong} :: This is the best time for a new subject, an instrument or a contest. ^ How to Judge a Horoscope 1, page 223 =+5
+!combo {dasha=Moon & Moon=weak} :: The child is tender in these years, so changes come one by one. ~~ {benefic>Moon} ^ Phaladeepika 19.7 =-4
+!combo {dasha=Saturn & Saturn>Moon} :: The child carries too much, so somebody else should do one of the duties. ~~ {Jupiter>Moon} ^ Phaladeepika 19.13 =-4
+!combo {dasha=Venus & Venus=strong} :: Joy, art and friends grow in these years. ^ Jataka Parijata 18.158 =+4
+
+!caution Never frighten parents with a period. A child who hears "You have a bad time" believes it. Speak about needs and help only.
+
+====
+## Example: Ishaan's first forty years
+%data life_ishaan
+
+He was born in the dasha of Ketu and was a quiet small boy. Since November 2016 he is in the dasha of Venus. Friends, music and comfort are important, and they stay important until he is 24.
+
+### How to weigh them: Ishaan on 22 December 2026
+%reading chart=ishaan list=child-dasha,child-dasha-combinations
+
+Venus is strong, so these are good years. Rahu ends on 9 January 2027, and the restless part becomes smaller then.
+
+## Example: Kiaan's change in October 2027
+%data life_kiaan
+
+The first line begins before his birth, because a part of the dasha of Ketu was already over when he was born. Kiaan runs Ketu until 20 October 2027. He may be quiet in his first school year. Then Venus starts, and Venus is strong in his chart.
+
+%steps Before the change :: Choose a small class, and keep the mornings slow. || At the change :: Let him begin music or drawing at the end of 2027. || After the change :: Expect more friends, more colours and more wishes in the shop.
+
+!example "Your son is not shy forever. The next months are quiet ones, and he fills himself with pictures. From the end of 2027 he will probably show more of himself."
+
+===
+## Practice
+%data life_diya
+?? Which mahadasha does Diya run in December 2026? :: She runs Venus. It began in January 2021 and lasts until January 2041.
+?? Ketu ruled her first years. What do you say about them? :: She was quiet and lived in a world of her own, and she needed patience with noise.
+?? A child runs Saturn from the age of six. How do you say it to the parents? :: "Your child learns duty early. Please plan time to play as you plan homework."
+?? Why do you look at the parents' charts too? :: A child lives inside the home of the parents. A move or a change of work is also in their charts.

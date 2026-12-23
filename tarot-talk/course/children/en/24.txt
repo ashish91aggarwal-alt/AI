@@ -1,0 +1,63 @@
+@ch 24 | Twins | Two children can have almost the same chart, and they still have two lives.
+@can explain why twins differ; find the lines that change within minutes; use each twin's own dasha dates
+
+>> Clients love to ask, "If two children are born together, why are they so different?" You can answer this with a pencil.
+
+## What the old books say about twins
+Old books connect twins with the four dual signs, which are Gemini, Virgo, Sagittarius and Pisces, and with Mercury. Most of these verses speak about the moment of conception, and nobody knows this moment exactly. So you do not use them to predict twins.
+
+%list twin-signs
+!if {rising=dual} :: The person often meets things in pairs, for example two jobs, two homes or two hobbies. ^ Brihat Parashara Hora Shastra 12.9 =+1
+!if {Mercury@5} :: Two interests or two talents share the house of children. ^ Brihat Jataka 4.11 =+2
+!if {L5@Gemini,Virgo,Sagittarius,Pisces} :: The subject of children has two sides, such as a child by birth and pupils. ^ Jataka Parijata 3.39 =+1
+### Special combinations
+%list twin-signs-combinations
+!combo {rising=dual & Mercury@5} :: The theme of two is strong in the subject of children. ~! It is not a prediction of twins. About eight of a hundred charts have Mercury in house 5. ^ Brihat Jataka 4.11 =+3
+
+!caution Never predict twins. In a treatment the doctor knows from a scan. The question about the sex of the twins has only one answer: you do not speak about it.
+
+===
+## Example: Avni and Aarav
+They were born in Indore on 15 March 2019. Avni came at 9:02 AM and Aarav at 9:14 AM.
+
+%grid 2 s=205 chart=avni hl=5g :: **Avni's birth chart:** Aries is rising at 16.0 degrees. || s=205 chart=aarav hl=5g :: **Aarav's birth chart:** Aries is rising at 19.5 degrees.
+
+The two birth charts look the same. Now look at D7.
+
+%grid 2 s=205 chart=avni zoom=D7 hl=5g :: **Avni's D7:** Cancer is rising. || s=205 chart=aarav zoom=D7 hl=5g :: **Aarav's D7:** Leo is rising.
+
+| Line | Avni | Aarav |
+| Rising degree | Aries 16.0° | Aries 19.5° |
+| D7 rising sign | Cancer | Leo |
+| Birth star | Ardra, part 1 | Ardra, part 1 |
+| Mahadasha of Rahu ends | 5 November 2033 | 10 September 2033 |
+| Antardasha of Venus starts | 26 May 2027 | 30 March 2027 |
+
+===
+## What changes within minutes?
+%list twin-change
+!if The rising degree crosses the edge of a sign :: The whole birth chart changes, so the twins differ in body, manner and houses. ^ Modern practice =+3
+!if The rising degree crosses the edge of a part in D9 or D7 :: The inner charts differ, so the twins want different things from love and family. ^ Modern practice =+2
+!if The Moon moves a little :: The dates of the dashas differ by days or weeks, so the same theme arrives at different times. ^ Modern practice =+1
+!if The fifth cusp gets a new sub lord :: The KP method gives them different answers for the same subject. ^ Modern practice =+2
+!if Nothing crosses an edge :: Family, school and the place in the group make most of the difference. ^ Modern practice =~1
+### Special combinations
+%list twin-change-combinations
+!combo The part charts differ, and the dasha dates differ by some weeks :: The two children show the same nature in a different order. ^ Modern practice =+3
+
+### How to weigh them: Avni and Aarav
+The rising sign of D7 changes, and the dates of the dashas differ by about two months. This is the special combination. Two other lines are not true for them.
+%reading list=twin-change,twin-change-combinations rows=6
+
+!rule Hora Ratnam 3.154 :: Twins get different results because the fine state of the planets differs between the two births.
+
+### A good habit for parents of twins
+%cards 2 || {g}Do :: Praise each child for something different. Give each of them one hour alone with a parent every week. || {r}Do not :: Do not call one of them "the clever one" and the other "the quiet one". A name like this stays for life.
+
+!example "Avni and Aarav have the same outer nature. Both are quick and brave. Avni needs comfort at home, and Aarav needs applause. Do not compare them. Give her a quiet evening, and come to his match."
+
+## Practice
+?? Two twins have the same rising sign. Where do you look for the difference? :: You look at the part charts, at the exact dates of the dashas and at the sub lord of the cusps.
+?? Which twin starts the antardasha of Venus first? :: Aarav starts it first, on 30 March 2027. Avni follows on 26 May 2027.
+?? A pregnant client asks, "Will I have twins?" What do you say? :: "A scan can tell you this. A chart cannot."
+?? Why is the birth time in minutes so important for twins? :: A few minutes can change the rising sign of a part chart and the dates of the dashas.

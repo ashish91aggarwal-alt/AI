@@ -1,0 +1,81 @@
+@ch 28 | Study and school | A chart shows how a child learns, and the parents can use this every day.
+@can find the way a child learns; read concentration, memory and exams; give three study habits that fit the chart
+
+>> Parents ask about marks, and children need a way to learn. Read the way first. The marks follow later.
+
+## The houses and planets of study
+%cards 2 || {b}House 4 :: It shows school, the desk at home and calm. || {g}House 5 :: It shows understanding, judgement and exams that need thinking. || {y}House 2 :: It shows memory, speech and the first years of learning. || {g}House 9 :: It shows higher study, teachers and luck. || {n}Mercury :: It shows language, numbers and quick learning. || {n}Jupiter :: It shows deep understanding and good teachers.
+
+===
+## The conditions of learning
+%list study
+!if {benefic@5 or benefic>5} :: The child understands quickly. ^ Jataka Tattva G.1 =+2
+!if {L5=strong} :: Judgement is good, and the child can think alone. ^ Jataka Tattva G.2 =+3
+!if {L5=weak} :: The child understands well and doubts the answer, so practice tests help. ~~ {Jupiter>L5} ^ Jataka Tattva G.2 =-3
+!if {L5@10,11} :: Learning brings a good name, and the child likes to show knowledge. ^ Jataka Tattva G.54 =+3
+!if {Mercury@5} :: Language and numbers are easy. ^ Jataka Tattva G.5 =+2
+!if {Mercury=strong} :: The child learns fast by reading, writing and talking. ^ Jataka Tattva G.5 =+1
+!if {Mercury=weak} :: Reading and copying take longer, so read aloud with the child for ten minutes a day. ~~ {Jupiter>Mercury} ^ Jataka Tattva G.5 =-1
+!if {Jupiter@angle or Jupiter@trine} :: The child understands the meaning behind the words. ^ Jataka Tattva G.3 =+2
+!if {Jupiter@2} :: The child remembers stories, songs and long texts. ^ Bhavartha Ratnakara 2.E7 =+2
+!if {L4=strong} :: The child studies well at a fixed place at home. ^ Modern practice =+1
+!if {L4=weak} :: Noise and changes at home disturb study. ~~ {benefic>4} ^ Modern practice =-1
+!if {Saturn>4 or Saturn@4} :: The child is slow and thorough, and forgets little. ^ Modern practice =~1
+!if {Mars@5 or Mars>5} :: The child learns by doing, and long sitting is hard. ^ Modern practice =~1
+!if {Rahu@5 or Rahu@4} :: Interest jumps from topic to topic, and screens win easily. ~~ {Jupiter>5 or Jupiter>4} ^ Modern practice =-2
+!if {Moon=weak} :: Worry steals the memory before an exam. ~~ {benefic>Moon} ^ Phaladeepika 19.7 =-1
+### Special combinations
+%list study-combinations
+!combo {L2@angle & Jupiter@angle or L2@trine & Jupiter@trine} The lord of house 2 and Jupiter are both in angles, or both in trines :: The child can learn many subjects and is respected for it. ^ Bhavartha Ratnakara 2.E8 =+5
+!combo {L5@1,4,5,7,9,10 & L5=strong} The lord of house 5 is strong, and it is in an angle or a trine :: The child is learned and goes far in study. ^ Jataka Tattva G.52 =+5
+!combo {Jupiter@5 & L5@Cancer,Taurus,Gemini,Virgo,Libra,Sagittarius,Pisces} Jupiter is in house 5, and its lord is in a sign of a benefic :: Understanding is deep, and good teachers notice the child. ^ Jataka Tattva G.4 =+4
+!combo {L5+benefic & L5@angle} :: The child understands on the first day. ^ Jataka Tattva G.6 =+4
+!combo {Moon@Jupiter5,9 & Mercury@Mars5,9} The Moon is in a trine from Jupiter, and Mercury is in a trine from Mars :: The child is good at many things at the same time. ^ Jataka Tattva G.58 =+4
+!combo {Mercury=weak & Moon=weak} :: Reading is slow, and worry is high. Ask the school about support early, and do not wait for bad marks. ~~ {Jupiter>Moon or Jupiter>Mercury} ^ Phaladeepika 15.6 =-4
+
+!caution Slow reading, mixed letters or no concentration for months can have a cause that a specialist can help with. Never say that a planet is the reason. Send the family to the school counsellor or to a doctor for children.
+
+====
+## Example: Ishaan before his exams
+%kundli s=235 chart=ishaan hl=4b,5g || **Ishaan** is 14 and has important exams in two years. // The Sun, lord of house 5, is exalted in house 1. // Mars sits in house 5, and Jupiter looks at it.
+
+### How to weigh them: Ishaan
+%reading chart=ishaan list=study,study-combinations
+
+The support is very large. The one thing to respect is Mars: he learns by doing, and long sitting is hard.
+
+| What the chart shows | A habit for the week |
+| The Sun is strong, and he wants to lead. | He explains one topic to his sister every Saturday. |
+| Mars sits in house 5. | He studies for 25 minutes and then moves for five minutes. |
+| Saturn looks at house 4. | He keeps the same desk and the same hour every day. |
+
+===
+### How to weigh them: Diya
+%reading chart=diya list=study,study-combinations
+
+The pressure is bigger, and this does not say that Diya is less intelligent. Jupiter in an angle gives real understanding. Worry, noise and a slow start hide it. So the family works on calm and not on more hours.
+
+!example "Diya understands more than her marks show. The worry comes the evening before. Let her finish the revision two days earlier, and keep the last evening for a story and early sleep."
+
+## The time of exams
+%list exam-time
+!if {dasha=Mercury} :: Practice and language bring results. ~~ {Mercury=weak} ^ Phaladeepika 21.33 =+2
+!if {dasha=Jupiter} :: Teachers help, and understanding grows. ~~ {Jupiter=weak} ^ Phaladeepika 19.11 =+2
+!if {dasha=Venus} :: Comfort and friends call, so study needs a pleasant place and fixed hours. ^ Jataka Parijata 18.158 =~1
+!if {dasha=Rahu} :: Interest jumps, so the phone stays in another room. ^ Phaladeepika 19.14 =-2
+!if {dasha=Saturn} :: Success comes from many small steps. ^ Phaladeepika 19.13 =~2
+!if {dasha=L5} :: The mind is fresh, and it is a good time for a new subject. ^ How to Judge a Horoscope 1, page 223 =+3
+### Special combinations
+%list exam-combinations
+!combo {dasha=Venus & dasha=Rahu} :: Fun and screens are at their strongest, so the family makes one clear rule for the evening. ^ Modern practice =-4
+!combo {dasha=Venus & dasha=Jupiter} :: Joy and guidance meet, so a good teacher can change a whole year. ^ Phaladeepika 21.43 =+4
+
+Ishaan runs Venus and Rahu until 9 January 2027. Then Venus and Jupiter begin and last until September 2029, and his exams fall into this better time.
+
+===
+## Practice
+%kundli s=225 chart=kiaan hl=4b,5g || **Kiaan** has Virgo rising. // Mercury is in its own sign in house 10. // Jupiter, lord of house 4, is in its own sign in house 7.
+?? How will Kiaan learn? :: He learns fast by reading, writing and talking, because Mercury is strong.
+?? What does the lord of house 4 say? :: Jupiter is strong, so he studies well at a fixed place at home.
+?? A child has Rahu in house 4 and Jupiter looks at it. What do you say about screens? :: Interest jumps, and screens win easily. The look of Jupiter helps, so a clear rule from a respected adult works.
+?? A mother says, "My daughter mixes letters. Is it her Mercury?" What do you say? :: "Please ask the school counsellor or a doctor for children. There are good methods for this, and early help makes it easier."

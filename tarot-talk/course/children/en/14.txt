@@ -9,7 +9,7 @@
 !if {Saturn>L5} :: Duty comes before pleasure, and children come after other tasks. ~~ {Jupiter>L5} ^ Modern practice =-1
 !if {L5+Rahu or L5+Ketu} :: The usual road does not fit fully, so the client looks for a new one. ~~ {benefic>L5} ^ Jataka Parijata 13.14 =-2
 !if {L5=enemy} :: The owner lives in a house that is not friendly, so relatives have many opinions. ~~ {benefic>L5} ^ Brihat Parashara Hora Shastra 16.8 =-1
-!if {Jupiter@6,8,12} :: Trust is tested, and good advice has to be looked for. ~x {Jupiter=own or Jupiter=exalted} ^ Prasna Marga 19.38 =-1
+!if {Jupiter@6,8,12} :: Trust is tested, and good advice has to be looked for. ~x {Jupiter=own or Jupiter=exalted} ^ Modern practice =-1
 !if {Jupiter=debilitated} :: The client expects little from teachers and from fortune, and small successes help. ~~ {Jupiter@angle} ^ Phaladeepika 15.6 =-1
 !if {L1@6,8,12} :: The client is tired from work or worry, so rest is part of the plan. ~x {L1=own} ^ Jataka Tattva G.154 =-1
 !if {malefic+L5} :: The owner has difficult company, so outside pressure has to become smaller first. ~~ {benefic>L5} ^ Phaladeepika 15.3 =-2
@@ -19,9 +19,9 @@
 %list patience-combinations
 !combo {L5=debilitated & L9@1 & Mercury@5 & Ketu@5} :: Children come after great effort. ~~ {Jupiter>5} ^ Brihat Parashara Hora Shastra 16.7 =-5
 !combo {L1@6,8,12 & L5@6,8,12 & L9@6,8,12} :: The three lords of good fortune stand in difficult houses, and children come after a long delay. ~~ {benefic+L5} ^ Jataka Tattva G.154 =-5
-!combo {Saturn@1 & Jupiter@8 & Mars@12} :: The joy of a child comes late in life. ^ Jataka Parijata 13.45 =-4
+!combo {Saturn@1 & Jupiter@8 & Mars@12 & L5=weak} :: The joy of a child comes late in life. ^ Jataka Parijata 13.45 =-4
 !combo {malefic@4 & Moon@5,6} :: Children come after the age of thirty. ~n In a city today this is quite normal. ^ Jataka Tattva G.174 =-3
-!combo {rising=Aries,Leo,Aquarius & malefic@1 & Sun=weak} :: Children come after the age of thirty. ^ Jataka Tattva G.175 =-3
+!combo {rising=Aries,Leo,Aquarius & malefic@1 & Sun=weak & Mars@Gemini,Virgo,Sagittarius,Pisces} :: Children come after the age of thirty. ^ Jataka Tattva G.175 =-3
 !combo {L5@6,8,12 & Saturn>5} :: Two different planets say "slowly", so the client needs a plan for years and not for weeks. ~~ {Jupiter>5 or Jupiter>L5} ^ Modern practice =-4
 !combo {L5=combust & malefic+L5} :: The owner is hidden and has hard company. The client keeps the worry secret, and talking about it is the first help. ~~ {benefic>L5} ^ Phaladeepika 15.3 =-4
 !combo {Jupiter=weak & L5=weak} :: The owner and the natural ruler are both tired, so teachers, doctors and friends must carry a part of the load. ~~ {L9=strong} ^ Phaladeepika 15.6 =-4
