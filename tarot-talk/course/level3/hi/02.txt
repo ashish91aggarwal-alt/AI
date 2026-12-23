@@ -20,8 +20,40 @@ Ab Leo lijiye. Leo fixed hai, isliye uske partners Aries, Cancer, Libra aur Capr
 ## Nazar se kya hota hai
 Benefic kisi house ko dekhe to use support milta hai. Malefic dekhe to pressure ya zyada mehnat aati hai. House ka lord apne hi house ko dekhe to use protection milti hai.
 !rule Brihat Parashara Hora Shastra 33.2-8 :: Jab benefic kisi zaroori sign ko dekhta hai, to wahan likhi kaafi mushkil kam ho jaati hai. Jab malefic dekhta hai, to help kam milti hai.
-## Meera ke chart par practice
-%kundli s=270 chart=meera || Meera ka birth 14 August 1992 ko subah 6:45 baje Jaipur mein hua. Unka Lagna Leo hai. // Pehle nikaaliye ki unke Lagna ko kaun se planets dekhte hain. Phir house 10 ke liye yahi kijiye.
+## Conditions aur unka matlab
+### Jab koi sign kisi house ko dekhta hai
+%list c02-a
+!if Benefic sign ki nazar se house ko dekhta hai :: Us house ki baat ko help milti hai, aur wahan ki pareshani kam ho jaati hai. ~~ Ek malefic bhi house ko dekhta hai. ^ Books neeche =+1
+!if Malefic sign ki nazar se house ko dekhta hai :: Us house ki baat mein zyada mehnat lagti hai, aur help kam milti hai. ~~ Ek benefic bhi house ko dekhta hai. ^ Books neeche =-1
+!if House ka lord apne hi house ko dekhta hai :: House safe rehta hai, aur uski baat aksar thodi der ke baad sambhal jaati hai. ~+ Lord own sign mein ya exalted hai. ^ Books neeche =+1
+^ Brihat Parashara Hora Shastra 33.2-8 benefics aur malefics ke liye, aur Jaimini Upadesha Sutras 1.1 lord ke liye
+%list c02-b
+!if House 5 ka lord Lagna ko dekhta hai :: Insaan ko respect aur influence milta hai. ^ Books neeche =+1
+!if House 4 ka lord Lagna ko dekhta hai :: Insaan ghar mein settled aur khush rehta hai. ^ Books neeche =+1
+!if House 2 ka lord Lagna ko dekhta hai :: Insaan ka chehra aur behaviour achha lagta hai. ^ Books neeche =+1
+!if House 12 ka lord Lagna ko dekhta hai :: Insaan ko kamaane ka achha tareeka milta hai, aksar ghar se door. ^ Books neeche =+1
+^ Jaimini Upadesha Sutras 4.2.36 se 4.2.41, jahan verses question ke chart aur conception ke chart ki baat karte hain
+### Sign kitna strong hai
+| Condition{36} | Matlab |
+| Sign mein benefics hain. | Sign strong hai, aur uske andar ka planet us strength ko use kar sakta hai. |
+| Sign dual hai. | Baaki sab barabar ho to yeh fixed sign se strong hota hai. |
+| Sign fixed hai. | Baaki sab barabar ho to yeh movable sign se strong hota hai. |
+| Benefics us sign ko ya usse paanchve ya nauve sign ko dekhte hain. | Sign ko poori strength ka teen chauthai milta hai. |
+^ Jaimini Upadesha Sutras 3.3.111 se 3.3.118
+### Special combinations
+%list c02-p
+!combo Bahut saare planets ek saath Lagna ko dekhte hain :: Insaan ka apni life par zyada control hota hai, aur log use notice karte hain. ^ Books neeche =+4
+^ Jaimini Upadesha Sutras 4.2.42
+### Jab signs alag baat kahein
+| Situation{36} | Aap kya karein |
+| Ek benefic aur ek malefic same house ko dekhte hain. | Pehle achha result batayiye, phir us mein lagne wali mehnat batayiye. |
+| Ek planet sign ke andar hai aur doosra use sirf dekhta hai. | Andar wale planet ko zyada weight dijiye. |
+| Ek hi tarah ke do planets house ko dekhte hain. | Jo planet apne sign mein zyada degrees chal chuka hai, use zyada weight dijiye. |
+^ Jaimini Upadesha Sutras 4.3.96 degrees ke liye. Pehle do steps aaj ki practice hain.
+### Ek case, weigh karke
+Maan lijiye ek malefic house 5 ko dekhta hai, aur ek benefic bhi use dekhta hai. House 5 aur house 2 ke lords Lagna ko dekhte hain.
+%reading list=c02-a,c02-b rows=1,2,4,6 down=1,2
+===
 ?? Meera ke chart mein Leo ko kaun se planets dekhte hain? :: Leo fixed hai. Use Libra, Capricorn aur Aries dekhte hain, kyunki Cancer theek pehle hai aur hat jaata hai. Inme sirf Capricorn mein planet hai, yani house 6 ka Shani. Guru aur Shukra Leo ke andar baithe hain, isliye woh Leo ke saath hain aur use dekhte nahi.
 ?? Unke house 10 ke Taurus ko kaun se planets dekhte hain? :: Taurus fixed hai. Use Cancer, Libra aur Capricorn dekhte hain. Aries hat jaata hai. Cancer ke Surya aur Budh, aur Capricorn ka Shani house 10 ko dekhte hain.
 ?? Ek planet Virgo mein hai. Woh kaun se signs ko dekhta hai? :: Virgo dual hai, isliye woh Sagittarius, Pisces aur Gemini ko dekhta hai.

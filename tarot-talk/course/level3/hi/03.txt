@@ -54,9 +54,42 @@ Is book ke har example mein saat karakas use hue hain. Ek list chuniye aur usi p
 Jaimini mein ek doosri list bhi hai jo kabhi nahi badalti. Books inhe **sthira karakas** kehti hain, yani fixed karakas. Parashara har rishte ke liye ek counting rule bhi dete hain.
 !rule Brihat Parashara Hora Shastra 32.22-24 :: Father ko Surya se nauve sign se padhte hain. Maa ko Chandra se chauthe sign se padhte hain. Bhai-behen ko Mangal se teesre sign se padhte hain. Maa ke bhai ko Budh se chhathe sign se padhte hain. Bachchon ko Guru se paanchve sign se padhte hain. Wife ko Shukra se saatve sign se padhte hain.
 !example Rohan ka Surya Scorpio mein hai. Scorpio se nauva sign Cancer hai, isliye father ke baare mein padhne ki doosri jagah Cancer hai. Unka Shukra Libra mein hai. Libra se saatva sign Aries hai, isliye shaadi ke baare mein padhne ki doosri jagah Aries hai.
-## Kabir ke chart par practice
-%kundli s=260 chart=kabir || Kabir ka birth 3 March 1988 ko dopahar 1:45 baje Mumbai mein hua. // Table dekhne se pehle unke planets ko degree ke order mein lagaiye.
-%data kar_kabir
+## Conditions aur unka matlab
+### Atma karaka ki conditions
+%list c03-a
+!if Atma karaka own sign mein ya exalted hai :: Baaki chhe karakas apna achha result aasaani se dete hain. ~+ Uske saath benefics hain. ^ Books neeche =+3
+!if Atma karaka debilitated hai ya malefics ke saath hai :: Baaki karakas strong hokar bhi kam dete hain. ~~ Ek benefic use dekhta hai. ^ Books neeche =-3
+!if Atma karaka house 9 mein hai :: Insaan authority wale logon ke kareeb aata hai. ^ Books neeche =+3
+!if Atma karaka ka Navamsha sign Lagna se angle ya trine mein hai :: Insaan jaani-maani ya respected family se hota hai. ^ Books neeche =+3
+^ Brihat Parashara Hora Shastra 32.9-12 aur 40.11, aur Jaimini Upadesha Sutras 3.1.26
+### Amatya karaka ki conditions
+%list c03-b
+!if Amatya karaka Lagna se angle ya trine mein hai :: Insaan ko seniors ka trust aur support milta hai, aur kaam se khushi milti hai. ~+ Woh own sign mein ya exalted hai. ^ Brihat Parashara Hora Shastra 40.6, 40.13 aur 32.35-37 =+3
+!if Amatya karaka house 6, 8 ya 12 mein hai :: Kaam mein service, research ya doori hoti hai, aur support der se milta hai. ~~ Ek benefic use dekhta hai. ^ Brihat Parashara Hora Shastra 40.6, 40.13 aur 32.35-37 =-3
+!if House 1 aur 10 ke lords ne signs badal liye hain :: Insaan kisi office, government ya badi institution se gehra juda rehta hai. ^ Brihat Parashara Hora Shastra 40.6, 40.13 aur 32.35-37 =+3
+### Fixed karakas se log
+%list c03-c
+!if Surya se nauve sign mein benefics hain :: Father ka support milta hai. ^ Books neeche =+2
+!if Chandra se chauthe sign mein benefics hain :: Maa ka support milta hai. ^ Books neeche =+2
+!if Mangal se teesre sign mein benefics hain :: Bhai-behen ka support milta hai. ^ Books neeche =+2
+!if Guru se paanchve sign mein benefics hain :: Bachche, students aur padhai khushi dete hain. ^ Books neeche =+2
+!if Shukra se saatve sign mein benefics hain :: Shaadi ki life mein pyaar rehta hai. ^ Books neeche =+2
+!if Relative ke liye gine gaye sign mein sirf malefics hain :: Us rishte ko zyada patience aur time chahiye. ^ Books neeche =-2
+^ Brihat Parashara Hora Shastra 32.9-12 aur 40.11, aur Jaimini Upadesha Sutras 3.1.26
+### Special combinations
+%list c03-p
+!combo Do planets ki degree aur minute same hai :: Dono wahi ek karaka lete hain aur ek karaka khaali rehta hai. Us insaan ko fixed karaka se padhiye. ^ Brihat Parashara Hora Shastra 32.13-17 aur 32.25-30 =~4
+!combo Do ya zyada planets ek doosre se angle mein hain, aur har ek own, exalted ya friend ke sign mein hai :: Woh ek doosre ke helper ban jaate hain aur poore chart ko upar uthaate hain. ^ Brihat Parashara Hora Shastra 32.13-17 aur 32.25-30 =+4
+### Jab signs alag baat kahein
+| Situation{36} | Aap kya karein |
+| Atma karaka strong hai aur koi doosra karaka weak hai. | Weak karaka ki baat phir bhi ban jaati hai, bas result chhota hota hai. |
+| Atma karaka weak hai aur koi doosra karaka strong hai. | Strong karaka ke result ko ek step kam kijiye. |
+| Kisi insaan ke baare mein movable karaka aur fixed karaka alag baat kehte hain. | Is client ke liye movable karaka padhiye, aur general background ke liye fixed karaka. |
+^ Brihat Parashara Hora Shastra 32.22-24 jagahon ke liye, aur uske saath 32.35-37
+### Ek case, weigh karke
+Maan lijiye Atma karaka malefics ke saath hai, Amatya karaka angle mein hai, aur Surya se nauve sign mein benefics hain.
+%reading list=c03-a,c03-b,c03-c rows=2,5,8
+===
 ?? Kabir ka Atma karaka kaun hai aur woh kya batata hai? :: Budh ki degree sabse zyada hai, isliye Budh Atma karaka hai. Unka main lesson imaandaar baat, padhai aur business ke baare mein hai.
 ?? Unka Dara karaka kaun sa planet hai? :: Shukra ki degree sabse kam hai, isliye Shukra Dara karaka hai. Unka partner comfort, beauty aur achhe manners pasand karne wala ho sakta hai.
 ?? Rahu kisi sign mein 4° par hai. Aath karakas ki list mein aap kaun sa number lenge? :: 30 mein se 4 ghataiye. Number 26 hai.

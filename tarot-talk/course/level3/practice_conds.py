@@ -36,7 +36,7 @@ for s, x in cases.items():
         part = x[i:i + 2]; chs = ", ".join(str(c) for c in sorted({p[0] for p in part}))
         no = "" if len(x) < 3 else f", part {i // 2 + 1}"
         t = f"Weigh kijiye: {THEME[s][1]}{no}" if hi else f"Weigh the conditions: {THEME[s][0]}{no}"
-        do = ("Jo conditions yahan hain unhe likhiye, unke points likhiye, aur Stronger, Weaker ya Cancelled ka mark dekhiye. Phir dono sides ka alag total kijiye."
+        do = ("Jo conditions yahan hain unhe likhiye, unke points likhiye, aur Zyada asar, Kam asar ya Cancel ka mark dekhiye. Phir dono sides ka alag total kijiye."
               if hi else "Write the conditions that are present and their points, and look for the marks Stronger, Weaker and Cancelled. Then add each side.")
         sets[s].append(f"%sheet hard | {chs} | {15 * len(part)} | {t}\n{do}\n" + "\n".join(p[1] for p in part) + "\n" + "\n".join(p[2] for p in part))
 for s, x in sets.items(): (HERE / f"{L}-practice" / f"{s}c.txt").write_text("\n".join(x) + "\n")

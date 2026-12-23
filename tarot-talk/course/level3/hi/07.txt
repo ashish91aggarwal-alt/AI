@@ -51,9 +51,46 @@ Parts ka order bhi nauve sign wale test se nikalta hai, lekin is baar period ke 
 | Gnati karaka | Rivals, loan aur zyada mehnat saamne aati hai. |
 !example Rohan ka Capricorn period 2025 se 2035 tak chalta hai. Capricorn khaali hai. Leo ka Mangal aur Scorpio ka Surya use dekhte hain. Capricorn se house 10 giniye. Woh Libra hai, aur wahan Shukra apne own sign mein hai. Kaam se comfort aur achhi company milti hai, jabki Mangal aur Surya mehnat maangte hain. Sagittarius ka period 2035 se 2047 tak hai. Usme unka Amatya karaka Guru aur Lagna lord Budh dono hain. Naam aur position ke liye woh zyada strong period hai.
 !caution Dasha ko season ki tarah batayiye. Shaadi, job ya nuksan ke liye ek din ya ek mahina mat boliye. Real birth dates par kiye gaye tests mein koi sign dasha chance se behtar time nahi bata payi. Details Chapter 40 mein hain.
-## Meera ke chart par practice
-%kundli s=260 chart=meera || Meera ka Lagna Leo hai. Pehle paper par order aur saal nikaaliye. // Phir apna answer table se milaiye.
-%data chara_meera
+## Conditions aur unka matlab
+### Chalta hua sign kya deta hai
+%list c07-a
+!if Chalte hue sign ka lord strong hai :: Poora result aata hai. Medium strength ka lord medium result deta hai, aur weak lord kam deta hai. ~+ Period ke time sky mein bhi lord strong hai. ~~ Period ke time sky mein lord weak hai. ^ Brihat Parashara Hora Shastra 50.1-22 =+3
+!if Chalte hue sign mein uska apna lord ya exalted planet hai :: Period achha hota hai. ^ Brihat Parashara Hora Shastra 50.1-22 =+3
+!if Chalta hua sign khaali hai :: Period shaant hota hai, aur aap lord aur nazar padhte hain. ^ Brihat Parashara Hora Shastra 50.1-22 =~3
+!if Chalte hue sign se house 1, 5 aur 9 mein malefics hain :: Period thakaane wala hota hai. ~~ Wahan benefics bhi hain. ^ Brihat Parashara Hora Shastra 50.1-22 =-3
+!if Chalte hue sign se house 3 aur 6 mein malefics hain :: Insaan rivals se jeetta hai aur satisfied rehta hai. ^ Brihat Parashara Hora Shastra 50.1-22 =+3
+!if Chalte hue sign se house 3 aur 6 mein benefics hain :: Insaan jaldi haar maan leta hai aur contests haar jaata hai. ^ Brihat Parashara Hora Shastra 50.1-22 =-3
+!if Chalte hue sign se house 11 mein koi bhi planet hai :: Gains aur khushi aati hai. ~+ Wahan benefic hai. ^ Brihat Parashara Hora Shastra 50.1-22 =+3
+!if Chalte hue sign se house 5 aur 9 mein benefics hain :: Period achha hota hai. ^ Brihat Parashara Hora Shastra 50.1-22 =+3
+### Chalte hue sign se special jagah
+%list c07-b
+!if Chalte hue sign se house 9, 10 aur 11 mein benefics hain :: Kamaai, achha kaam aur achha naam aata hai. ^ Brihat Parashara Hora Shastra 50.26-72 =+2
+!if Chalte hue sign se house 5, 7 aur 9 mein benefic ya exalted planets hain :: Bachche, shaadi aur pehchaan khushi laate hain. ^ Brihat Parashara Hora Shastra 50.26-72 =+2
+!if Guru chalte hue sign se house 4 mein hai :: Achha vehicle ya behtar ghar milta hai. ^ Brihat Parashara Hora Shastra 50.26-72 =+2
+!if Chalte hue sign se house 4 mein exalted planet ya trine ka lord hai :: Vehicles aur property milti hai. ^ Brihat Parashara Hora Shastra 50.26-72 =+2
+!if Rahu chalte hue sign se house 10 mein hai :: Insaan holy places ki journey karta hai. ^ Brihat Parashara Hora Shastra 50.26-72 =+2
+!if Chalte hue sign mein hi Guru, Shukra ya trine ka lord hai :: Khushhaali, respect aur faith badhte hain. ^ Brihat Parashara Hora Shastra 50.26-72 =+2
+!if Chalte hue sign mein hi house 1, 9 aur 10 ke lords ya benefics hain :: Insaan ko success aur oonchi position milti hai. ^ Brihat Parashara Hora Shastra 50.26-72 =+2
+!if Chalte hue sign mein hi house 8 ya 12 ka lord, ya Surya, Mangal ya Shani hai :: Period mein dhyan aur patience chahiye. ~~ Us sign mein benefic bhi hai. ^ Brihat Parashara Hora Shastra 50.26-72 =-2
+### Special combinations
+%list c07-p
+!combo Sign ko aise planet se bina rukawat support milta hai jo Lagna ko bhi dekhta hai :: Period saaf taur par achha hota hai. ^ Brihat Parashara Hora Shastra 50.18-28 aur 50.53-55 =+4
+!combo Chhote part ke sign se trine mein exalted planet hai :: Us part mein khushi, tarakki aur leader ka role milta hai. ^ Brihat Parashara Hora Shastra 50.18-28 aur 50.53-55 =+4
+!combo Chalte hue sign aur usse pehle wale sign dono mein benefics hain :: Achha result jaldi shuru hota hai aur tikta hai. ^ Brihat Parashara Hora Shastra 50.18-28 aur 50.53-55 =+4
+### Jab signs alag baat kahein
+| Situation{36} | Aap kya karein |
+| Sign benefic ka hai aur uske andar malefic hai. | Pehla hissa achha hota hai aur baad ka hissa mushkil. |
+| Sign malefic ka hai aur uske andar benefic hai. | Pehla hissa achha hota hai aur baad ka hissa mushkil. |
+| Sign benefic ka hai aur us mein dono tarah ke planets hain. | Pehla hissa mushkil hota hai aur baad ka hissa achha. |
+| Sign malefic ka hai aur us mein malefic hai. | Shuru se end tak mehnat lagti hai. |
+| Lord birth mein strong hai aur period ke time sky mein bhi strong hai. | Poora achha result dijiye. |
+| Lord birth mein strong hai aur period ke time sky mein weak hai. | Mixed result dijiye. |
+| Lord dono time weak hai. | Promise chhota rakhiye aur practical help dijiye. |
+^ Brihat Parashara Hora Shastra 50.4-17
+### Ek case, weigh karke
+Maan lijiye chalte hue sign ka lord strong hai, aur usse house 4 mein Guru hai. House 1, 5 aur 9 mein malefics hain, aur house 1 mein ek benefic bhi hai.
+%reading list=c07-a,c07-b rows=1,4,11 down=4
+===
 ?? Meera ke signs seedhe kyun chalte hain? :: Leo se nauva sign Aries hai. Aries odd footed hai, isliye order seedha hai.
 ?? Meera ke liye Capricorn ko 12 saal kyun milte hain? :: Uska lord Shani Capricorn mein hi baitha hai. Own sign mein baitha lord 12 saal deta hai.
 ?? Unke Aquarius ke liye kaun sa lord lete hain, aur kyun? :: Aquarius ka lord Shani hai, jo Capricorn mein hai. Rahu Sagittarius mein hai. Dono ke saath koi planet nahi hai. Sagittarius dual hai aur Capricorn movable hai, isliye Rahu zyada strong hai. Aquarius se Sagittarius tak ulta ginne par 2 saal aate hain.

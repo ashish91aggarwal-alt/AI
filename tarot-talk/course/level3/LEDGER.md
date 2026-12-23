@@ -79,3 +79,27 @@ How it was checked:
 What was not checked:
 - No teacher and no Hinglish reader has tried the sheets yet, so the minutes on each sheet are an estimate.
 - Verse and page numbers were not compared again with the printed books.
+
+## Third round, 23 December 2026: conditions and their meaning
+
+| Where | What was added |
+|---|---|
+| Course, Chapters 2 to 39 | Lists "Conditions and their meaning", special combinations, what to do when signs disagree, and a weighed case in 17 chapters. 766 lines have points. |
+| Course, Chapter 1 | How to read the lists, and a table of the seven subjects that have their own course |
+| Quick notes | One page pair on weighing the points and 20 pages with the strongest conditions of each school |
+| Practice book | 30 sheets on the meaning of conditions, 24 weighing cases with worked answers, and a form for points |
+
+Mistakes found while the lists were made:
+
+| Where | What was wrong | Fix |
+|---|---|---|
+| Lists of Chapters 3 to 5, 7, 14, 15, 20, 28, 32, 36 and 37 | Lines such as "Jupiter is in one of these places" could not be understood outside their list | Every line now names its own place |
+| Chapter 1 | The list did not say on which side a line with ± counts | The first chapter and the quick notes say that its points go to both sides |
+| Hinglish, Chapter 7 | "Mila hua result" could be read as "the result that was received" | "Mixed result" |
+
+How the lists were made:
+- The meanings come from the coded rules of the engine and from the books named under each list. A line without a book says "modern practice".
+- The points from 1 to 4 are a working tool of modern practice. No book gives them, and no test has confirmed them.
+- Hard meanings were left out: death, illness as a verdict, the sex of a child, a thief, a court result.
+- The checker gives no messages for the six books, and a script compared the numbers of the English and Hinglish lines.
+

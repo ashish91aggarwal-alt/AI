@@ -1,0 +1,41 @@
+%sheet medium | 23 | 18 | Iska kya matlab hai: Zameen, roads aur mitti
+%drill condmean list=c23-a,c23-b,c23-c n=12 seed=3
+%sheet medium | 24, 25 | 18 | Iska kya matlab hai: Door aur ghar ki jagahein
+%drill condmean list=c24-a,c24-c,c25-a,c25-b n=12 seed=4
+%sheet hard | 23, 24 | 30 | Weigh kijiye: Vastu, part 1
+Jo conditions yahan hain unhe likhiye, unke points likhiye, aur Zyada asar, Kam asar ya Cancel ka mark dekhiye. Phir dono sides ka alag total kijiye.
+### Plot jise level kiya ja sakta hai
+Zameen north-east mein oonchi hai aur baaki corners mein neechi, aur engineer use bhar kar paani nikaal sakta hai. North aur east mein roads hain. Mitti ka colour aur smell achha hai. **Chapter 23 ki condition lists se kaam kijiye.**
+| Condition{42} | Iska matlab | Points{14} |
+| | | |
+| | | |
+| | | |
+**Support:** ______ **Pressure:** ______
+**Client ke liye mera answer:**
+%blank 2
+### West ka door jo awaaz karta hai
+Door west side mein hai. Woh andar khulta hai, par awaaz karta hai aur mushkil se khulta hai. **Chapter 24 ki condition lists se kaam kijiye.**
+| Condition{42} | Iska matlab | Points{14} |
+| | | |
+| | | |
+| | | |
+**Support:** ______ **Pressure:** ______
+**Client ke liye mera answer:**
+%blank 2
+@@ ### Plot jise level kiya ja sakta hai
+@@ %reading list=c23-a,c23-b,c23-c rows=5,8,15 down=5
+@@ ### West ka door jo awaaz karta hai
+@@ %reading list=c24-a,c24-c rows=3,7,11
+%sheet hard | 25 | 15 | Weigh kijiye: Vastu, part 2
+Jo conditions yahan hain unhe likhiye, unke points likhiye, aur Zyada asar, Kam asar ya Cancel ka mark dekhiye. Phir dono sides ka alag total kijiye.
+### North-East mein store room
+North-East bhaari hai, par ghar ka centre saaf aur khula hai. South disturbed hai. Seedhiyan clockwise ghoomti hain. **Chapter 25 ki condition lists se kaam kijiye.**
+| Condition{42} | Iska matlab | Points{14} |
+| | | |
+| | | |
+| | | |
+**Support:** ______ **Pressure:** ______
+**Client ke liye mera answer:**
+%blank 2
+@@ ### North-East mein store room
+@@ %reading list=c25-a,c25-c rows=2,5,13 down=2
