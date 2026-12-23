@@ -36,3 +36,4 @@
 - 16 new made-up people. Nikhil's and Deepa's birth times were chosen away from the edge of a sign.
 - Remedies are modern practice, except teaching a child (Prasna Marga 19.32). They promise no result.
 - Pages now: course 413 (English) and 427 (Hinglish), quick notes 142 and 146, practice book 216 and 219.
+- Sign changes of Jupiter and Saturn now carry their own date in India. Some dates were one day late, because the sky was read at noon. Sunita's birth time is 12:17 PM, away from the edge of the sign. Diya stays near the edge on purpose, because Chapter 8 teaches this case with her chart.

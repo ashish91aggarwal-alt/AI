@@ -12,11 +12,11 @@ from notes_layer import bija_kshetra
 from score import chart as score_chart,LORD,EX,FRIEND,ENEMY
 NOW="2026-12-22";END="2032-12-31";ASP={"Mars":(4,7,8),"Jupiter":(5,7,9),"Saturn":(3,7,10)};HARD=("Mars","Saturn","Rahu","Ketu")
 swe.set_sid_mode(swe.SIDM_LAHIRI)
-def pos(d,pl):return swe.calc_ut(swe.julday(d.year,d.month,d.day,6.5),pl,swe.FLG_SWIEPH|swe.FLG_SIDEREAL)[0][0]
+def pos(d,pl,ut=6.5):return swe.calc_ut(swe.julday(d.year,d.month,d.day,ut),pl,swe.FLG_SWIEPH|swe.FLG_SIDEREAL)[0][0]
 def runs(pl):
     out=[];d=date(2026,12,22);s=int(pos(d,pl)//30);st=d
     while d<date(2032,12,31):
-        d+=timedelta(1);n=int(pos(d,pl)//30)
+        d+=timedelta(1);n=int(pos(d,pl,18.49)//30)   # the end of the day in India, so a change of sign gets its own date
         if n!=s:out.append([s,str(st),str(d)]);s,st=n,d
     return out+[[s,str(st),END]]
 def touch(pl,frm,to):return (to-frm)%12+1 in (1,)+ASP[pl]
