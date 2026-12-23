@@ -1,0 +1,40 @@
+@ch 3 | Chandra ki degree se birth star tak | Star matching ka har point Chandra ki do positions se shuru hota hai.
+@can degree se nakshatra aur pada nikal payenge; couple ki facts sheet likh payenge; app ki sheet check kar payenge
+>> App aapko ek second mein birth star bata deta hai. Phir bhi aapko ise haath se nikalna aana chahiye, kyunki tab aap galat entry pakad sakte hain.
+## Ek chhota reminder
+Zodiac mein 30 degree ke 12 signs hote hain. Wahi circle 13 degree 20 minutes ke 27 nakshatras mein bhi banta hua hai. Har nakshatra mein 3 degree 20 minutes ke 4 padas hote hain. Ek degree mein 60 minutes hote hain, jo chhote mark ′ se likhe jaate hain.
+## Har nakshatra ki starting degree
+%data nakstart
+## Chaar padas
+Chandra ki degree mein se nakshatra ki starting degree minus kijiye. Jo jawab aaye, usse pada pata chalta hai.
+%data padas
+## Aarav, ek ek step mein
+%kundli s=280 chart=aarav hl=7b || Aarav ka Lagna Libra hai. Uska Chandra house 7 mein, Aries mein, 1 degree 0 minutes par hai. // House 7 mein colour hai kyunki uska Chandra wahan hai.
+%steps Moon sign dhoondhiye :: Chandra Aries mein hai. || Table mein row dhoondhiye :: Ashwini Aries 0°00′ se shuru hota hai aur Bharani Aries 13°20′ se. Chandra 1°00′ par in dono ke beech mein hai, isliye nakshatra Ashwini hai. || Start ko minus kijiye :: 1°00′ minus 0°00′ ka jawab 1°00′ hai. || Pada padhiye :: 1°00′ ka number 3°20′ se kam hai, isliye yeh pada 1 hai.
+## Ishita, ek ek step mein
+%kundli s=280 chart=ishita hl=9g || Ishita ka Lagna Cancer hai. Uska Chandra house 9 mein, Pisces mein, 14 degree 18 minutes par hai. // House 9 mein colour hai kyunki uska Chandra wahan hai.
+%steps Moon sign dhoondhiye :: Chandra Pisces mein hai. || Table mein row dhoondhiye :: Uttara Bhadrapada Pisces 3°20′ se shuru hota hai aur Revati Pisces 16°40′ se. Chandra 14°18′ par in dono ke beech mein hai, isliye nakshatra Uttara Bhadrapada hai. || Start ko minus kijiye :: 14°18′ minus 3°20′ ka jawab 10°58′ hai. || Pada padhiye :: 10°58′ ka number 10°00′ se zyada hai, isliye yeh pada 4 hai.
+## Do numbers jo baar baar kaam aayenge
+Nakshatras ko Ashwini se number 1 maankar giniye. Aarav ka star number 1 hai aur Ishita ka star number 26 hai. Signs ko Aries se number 1 maankar giniye. Aarav ka Moon sign 1 hai aur Ishita ka 12 hai.
+## Couple ki facts sheet
+Points ginne se pehle ek sheet likhiye. Iski har line Part 2 ke kisi chapter ki hai, jahan woh word samjhaya gaya hai. Yahan aapko bas yeh dekhna hai ki har line Moon sign ya nakshatra se aati hai.
+| Fact | Aarav | Ishita |
+| Moon sign | Aries | Pisces |
+| Moon sign ka lord | Mangal | Guru |
+| Nakshatra | Ashwini (1) | Uttara Bhadrapada (26) |
+| Pada | 1 | 4 |
+!tip App ko ek nazar mein check kijiye. Chandra ki degree, nakshatra aur pada table se milne chahiye. Agar nahi milte, to ho sakta hai ki app doosra ayanamsha use kar raha ho.
+## Practice
+Chandra ki har position ke liye nakshatra aur pada nikaliye.
+| Naam | Chandra ki position |
+| Vikram | Virgo 1°54′ |
+| Pooja | Scorpio 29°00′ |
+| Karan | Scorpio 11°18′ |
+| Divya | Taurus 25°12′ |
+?? Vikram ka nakshatra aur pada kya hai? :: Uttara Phalguni Leo 26°40′ se Virgo 10°00′ tak chalta hai. Uska Chandra start se 5°14′ aage hai, isliye uska nakshatra Uttara Phalguni, pada 2 hai.
+?? Pooja ka nakshatra aur pada kya hai? :: Jyeshtha Scorpio 16°40′ se shuru hota hai. Uska Chandra start se 12°20′ aage hai, isliye uska nakshatra Jyeshtha, pada 4 hai.
+?? Karan ka nakshatra aur pada kya hai? :: Anuradha Scorpio 3°20′ se shuru hota hai. Uska Chandra start se 7°58′ aage hai, isliye uska nakshatra Anuradha, pada 3 hai.
+?? Divya ka nakshatra aur pada kya hai? :: Mrigashira Taurus 23°20′ se shuru hota hai. Uska Chandra start se 1°52′ aage hai, isliye uska nakshatra Mrigashira, pada 1 hai.
+## Chapter 3 ki quick guide
+%flow Chandra ki degree::Ise chart se padhiye. > Nakshatra::Isse pehle ka last start dhoondhiye. > Minus::Starting degree minus kijiye. > Pada::3°20′ ke steps mein baantiye.
+!remember Ek nakshatra ek sign se agle sign mein ja sakta hai. Uttara Phalguni Leo mein shuru hota hai aur Virgo mein khatam hota hai. Sign aur nakshatra ko hamesha do alag facts ki tarah likhiye.

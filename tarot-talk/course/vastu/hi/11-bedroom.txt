@@ -1,0 +1,56 @@
+@ch 11 | Bedroom, study, sitting aur storage | Insaan apni life ka lagbhag one third bedroom mein bitata hai, isliye yeh chapter aaram se padhiye.
+@can family ke har member ka bedroom chunna; bed ka head set karna; study table ki jagah tay karna; cash, papers aur bhaari storage ki jagah batana
+>> Bedroom mein do baatein zaroori hain: woh ghar ke kis hisse mein hai, aur head kis taraf hai.
+## Kaun kahan sota hai
+%plan s=420 grid=3 r=0,0,3,3,Guests,b;3,0,3,3,Young/adults,n;6,0,3,3,Avoid_as/bedroom,r;0,3,3,3,Children,y;3,3,3,3,Centre,p;6,3,3,3,Children/or_guests,y;0,6,3,3,Head_of/family,g;3,6,3,3,Bedroom,g;6,6,3,3,Avoid_for/couple,r
+| Insaan | First choice | Second choice |
+| Family ka head | South-west | South |
+| Couple | South-west, south | North of north-west |
+| Bachche | West | East |
+| Parents jinhe shaanti chahiye | South-west, south | West |
+| Guests | North-west | East |
+| Kirayedar | North-west | North |
+!rule Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 131, 196 and 199 :: Family ka head south-west ya south mein sota hai. Naya married couple south-east aur north-east se bachta hai.
+!rule Vishwakarma Prakash 2.94-97 :: Bedroom south mein hai.
+!rule Manasara 36.37 :: Bedroom east side ke south-east hisse par hai. ~~ Modern authors south-east nahi chunte.
+Yahan bhi books ek se zyada jawab deti hain. South aur south-west ko sabse zyada books ka support hai, isliye woh pehle aate hain.
+!rule Bhavan Bhaskar by Rajendra Kumar Dhawan, page 71 :: Guests ya kirayedar ko south-west mat dijiye, kyunki woh hamesha ke liye ruk sakte hain. Unhe north-west dete hain.
+===
+## Head kis taraf ho?
+%plans 4 || r=3,1,4,6,Bed/head_south,g s=170 o=5,6.4,,g :: South :: Yeh sabse achhi direction hai. || r=1.6,2.6,6,3.8,Head_east,g s=170 o=6.8,4.5,,g :: East :: Yeh students ke liye achhi hai. || r=1.6,2.6,6,3.8,Head_west,y s=170 o=2.4,4.5,,y :: West :: Yeh first choice nahi hai. || r=3,1,4,6,Head_north,r s=170 o=5,1.8,,r :: North :: Books isse bachti hain.
+Har picture mein chhota circle pillow dikhata hai.
+!rule Mayamata 32.9 :: Bed ka head east mein ya south mein hota hai.
+!rule Brihat Samhita 53.124 :: North ya west ki taraf head karke mat soiye, aur beam ke neeche mat soiye.
+%steps Deewar dhoondhiye :: Bedroom mein khade hokar south deewar dhoondhiye. || Bed ko rakhiye :: Bed ka head south deewar se lagaiye. || Upar dekhiye :: Dekhiye ki bed ke upar bhaari beam ya bhaari shelf na ho. || Door dekhiye :: Bed se door dikhna chahiye, lekin feet seedhe door ki taraf na hon. || Jagah chhodiye :: Couple ke bed ki dono sides par kaafi jagah rakhiye.
+!example Meera ke bedroom mein south deewar par window hai, isliye bed wahan nahi lag sakta. Aap east deewar suggest karte hain. Mayamata 32.9 east wale head ko accept karti hai.
+===
+## Bedroom ke andar
+%plan s=350 r=0,6.6,3,2.4,Heavy/cupboard,n;3.4,5,3.4,4,Bed,g;7.4,0,1.6,3.4,Mirror,b;0,.6,1.7,3,Desk,y door=N7 || **Bed:** Head south deewar par hai. // **Heavy cupboard:** Yeh south-west mein hai. // **Mirror:** Yeh east deewar par hai aur isme bed nahi dikhta. // **Desk:** Yeh west side par hai, aur baithne wala east ya north ki taraf dekhta hai. // **Door:** Yeh north side par hai.
+!rule Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 131-134 :: Heavy cupboard bedroom ke south-west mein hota hai. Door aur windows zyada tar north aur east mein hote hain.
+!tip Bed ke neeche ki jagah saaf rakhiye. Phone charger ko pillow se dur rakhiye. Raat ko halki, warm light jalaiye. Yeh steps kundli se nahi aate, lekin zyada tar logon ko behtar neend dete hain.
+!caution Client kai hafton se theek se nahi so raha ho, to doctor ke paas jaane ko kahiye. Bed hilana treatment nahi hai.
+===
+## Study
+%plan s=310 r=.4,3,2.4,3.4,Desk,g;0,7.4,9,1.6,Bookshelf,n o=4,4.7,,g;8.3,4.6,Window,b || Student kamre ki west side par baithta hai aur east ki taraf dekhta hai. // Student ke peeche solid deewar hai. // Khuli jagah aur window saamne hain. // Books south ya west deewar par hain.
+!rule Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 201 and 208 :: Student east ki taraf dekhta hai. Desk west ya south-west hisse mein hoti hai, peeche solid deewar aur saamne khuli jagah ke saath.
+%cards 2 || {g}Study ki achhi jagahein :: West, east, north aur south-west ka west wala hissa, sab books mein accept hain. || {y}In jagahon se bachiye :: Beam ke neeche ya desk ke side mein mirror ke saath mat padhiye. South aur south-west ke beech ka hissa modern system mein nahi chunte.
+!rule Vishwakarma Prakash 2.94-97 :: Study south-west aur west ke beech mein hai.
+!example Riya drawing room ki table par south ki taraf dekhkar padhti hain. Aap table ghumate hain, taaki Riya east ki taraf dekhein. Lamp likhne wale hand ki doosri side par jaata hai, taaki page par hand ki shadow na aaye.
+===
+## Sitting room aur dining room
+%cards 2 || {b}Sitting room :: North, east aur north-east ka north wala hissa achha hai. Host south ya west mein baithta hai aur north ya east ki taraf dekhta hai. || {y}Dining room :: West do purani books ki first choice hai. Mayamata south deti hai, aur Manasara south ya south-west deti hai. || {b}Television :: Ise kamre ke south-east, south ya west mein rakhiye. || {y}Bhaari sofa :: Ise south ya west side par rakhiye.
+!rule Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 132 and 137 :: Khaate time family ka head east ki taraf dekhta hai. Bhaari furniture sitting room ke south-west mein hota hai.
+!rule Bhavan Bhaskar by Rajendra Kumar Dhawan, page 76 :: East ya north ki taraf dekhkar khaiye.
+## Cash, papers aur storage
+%plan s=300 r=0,4.4,2,4.6,Heavy/cupboard,g;6.6,7.2,2.4,1.8,Avoid,r;3.4,0,2.6,1.8,Accounts/desk,g flow=2.2/6.4>5.6/6.4 || Cash wali cupboard south-west ya south mein hai. // Uska door north ya east ki taraf khulta hai. // Accounts north mein likhe jaate hain. // Arrow dikhata hai ki cupboard ka door east ki taraf khul raha hai.
+!rule Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 131, 135 and 205 :: Cash south-west ya south mein rakhte hain, aur uska door north ki taraf hota hai. North ke beech ka kamra bhi achha hai.
+!rule Muhurta Chintamani 12.21 :: Treasury north mein aur grain store north-west mein hai.
+!example Geeta seedhiyon ke neeche ek drawer mein cash rakhti hain. Aap bedroom ke south-west mein lock wali cupboard suggest karte hain, jiska door north ki taraf khule. Aap Geeta ko yeh bhi yaad dilate hain ki bank account cupboard se zyada safe hai.
+===
+## Saare kamron ki quick guide
+%data rooms
+?? Couple south-east mein sota hai. Sabse achha free suggestion kya hai? :: South-west ya south ka kamra khaali ho, to woh use kar sakte hain. Na ho, to bed ka head south ya east mein rakh sakte hain.
+?? Bachcha padhte time west deewar ki taraf dekhta hai. Aap desk kaise ghumayenge? :: Desk aise ghumayenge ki bachcha east ya north ki taraf dekhe.
+?? Bed ke head ke liye kaun si do directions achhi hain? :: South aur east achhi hain.
+?? Milne aaye cousin ko kahan sona chahiye? :: Guest room north-west mein hai.
+?? Teen books dining room ko teen alag directions mein rakhti hain. Aap pehle kaun si direction lenge? :: West, kyunki Muhurta Chintamani aur Vishwakarma Prakash dono wahi deti hain.

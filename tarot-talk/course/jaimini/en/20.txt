@@ -1,0 +1,45 @@
+@ch 20 | The years of each sign | Count from the sign to its lord. The number tells you how many years the period lasts.
+@can choose the direction of the count for a sign; work out the years; write a full table with dates; explain why some apps differ by one year
+>> A sign can rule for one year or for twelve years. The distance between the sign and its lord decides it.
+## Which way do you count?
+%cards 2 || {b}Count forward for these signs :: Aries, Taurus, Gemini, Libra, Scorpio and Sagittarius. || {y}Count backward for these signs :: Cancer, Leo, Virgo, Capricorn, Aquarius and Pisces.
+!remember You meet the same two lists again. In Chapter 19 the ninth sign decided the order of the periods. Here each period sign decides the direction of its own count.
+## Three steps
+%steps Start from the period sign and count to the sign of its lord. :: Count the period sign as 1. Go forward or backward according to the list. || Subtract 1 from the number. :: The answer is the number of years. || Is the lord in the period sign itself? :: Then the period lasts 12 years.
+!rule Brihat Parashara Hora Shastra 46.155-157 :: The years of a sign are counted from the sign to the sign of its lord. The count goes forward for the odd groups and backward for the even groups.
+For Scorpio and Aquarius, use the lord that you chose in Chapter 3.
+===
+## Worked example: four periods of Rohan
+%kundli s=300 chart=rohan || Keep the birth chart in front of you. // Say the signs aloud while you count. // Always subtract 1 at the end.
+%steps Gemini :: Its lord, Mercury, is in Sagittarius. Gemini counts forward. Gemini is 1 and Sagittarius is 7. Subtract 1, and you get **6 years**. || Taurus :: Its lord, Venus, is in Libra. Taurus counts forward. Taurus is 1 and Libra is 6. Subtract 1, and you get **5 years**. || Pisces :: Its lord, Jupiter, is in Sagittarius. Pisces counts backward. Pisces is 1, Aquarius is 2, Capricorn is 3 and Sagittarius is 4. Subtract 1, and you get **3 years**. || Sagittarius :: Its lord, Jupiter, is in Sagittarius itself. The period lasts **12 years**.
+===
+## The full table with dates
+Begin on the birth date. Add the years of the first sign, and you get the date on which the second period begins. Continue in the same way.
+%data chara_rohan
+Each period ends on the day when the next one begins. The last one, Cancer, ends on 6 December 2085.
+!example On 22 December 2026 Rohan is in the Capricorn period. It began on 6 December 2019 and ends on 6 December 2029.
+!tip After the twelfth period the first sign begins again with the same number of years. Most clients need only the first round.
+===
+## Why apps differ by one year
+!rule Brihat Parashara Hora Shastra 46.158-166 :: Add one year when the lord of the sign is exalted. Subtract one year when the lord is debilitated.
+K. N. Rao teaches the dasha without this change. **This course follows K. N. Rao.** Other schools follow the verse.
+%vs {n}Without the change (this course) :: The years come only from the count.; The dates are easy to check by hand.; Most students in India learn this form. || {n}With the change :: One year is added or taken away for some signs.; All later dates move by the same amount.; Some apps offer it as an option.
+!example No lord in Kabir's chart is exalted or debilitated, so both schools give him the same dates. In a chart with several exalted planets, the dates can move by a few years.
+!caution Write the name of the school on every table that you give to a client. Do not mix the dates of two schools.
+===
+## Your turn: Meera
+%kundli s=290 chart=meera || Work out the years of Leo, Libra, Capricorn and Pisces. // Leo, Capricorn and Pisces count backward. Libra counts forward. // Then check your answers in the table.
+%data chara_meera
+!example **Leo.** The Sun is in Cancer. Leo is 1 and Cancer is 2, so the period lasts 1 year. **Libra.** Venus is in Leo. You count 11 signs forward, so the period lasts 10 years. **Capricorn.** Saturn is in Capricorn itself, so the period lasts 12 years. **Pisces.** Jupiter is in Leo. You count 8 signs backward, so the period lasts 7 years.
+===
+## Quick guide to Chapter 20
+| Question | Answer |
+| Where do I begin to count? | Begin with the period sign, and count it as 1. |
+| Where do I stop? | Stop at the sign of its lord. |
+| Which direction do I use? | Use the list for that sign. |
+| What do I do at the end? | Subtract 1. |
+| What if the lord is at home? | The period lasts 12 years. |
+?? The period sign is Aries and Mars is in Cancer. How many years does it last? :: Aries counts forward. Cancer is 4, so the period lasts 3 years.
+?? The period sign is Cancer and the Moon is in Aries. How many years does it last? :: Cancer counts backward. Aries is 4, so the period lasts 3 years.
+?? The period sign is Virgo and Mercury is in Virgo. How many years does it last? :: The lord is at home, so the period lasts 12 years.
+?? An app shows 9 years for a sign and you get 8. What do you check first? :: Check whether the app adds one year for an exalted lord, and then check the lord of Scorpio or Aquarius.

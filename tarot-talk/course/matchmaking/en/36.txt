@@ -1,0 +1,57 @@
+@ch 36 | Ready reference | These are the tables that you will need during a reading.
+@can find any number quickly; use the pages without reading the chapters again
+## The 27 nakshatras for matching
+%data naks
+## Where each nakshatra starts
+%data nakstart
+## The eight kutas
+%data kutas
+| Kuta | Short rule |
+| **Varna** | 1 point is given when his rank is equal to hers or higher. |
+| **Vashya** | The same group gives 2, Human with Lion gives 0, and all others give 1. |
+| **Tara** | Count both ways and divide by nine. The remainders 3, 5 and 7 give 0. Others give 1½ each. |
+| **Yoni** | Use the table of animals. |
+| **Graha Maitri** | Look at the two lords from both sides. |
+| **Gana** | The same group gives 6, Deva with Manushya 5, Deva with Rakshasa 1 and Manushya with Rakshasa 0. |
+| **Bhakoot** | The distances 2 and 12, 5 and 9, and 6 and 8 give 0. Others give 7. |
+| **Nadi** | Different groups give 8 and the same group gives 0. |
+====
+## Yoni points
+%data yonigrid
+## Graha Maitri points
+%data maitri
+## Cancellations at a glance
+| Dosha | It is cancelled when |
+| **Bhakoot** | The lords of the Moon signs are the same, or friends from both sides. |
+| **Nadi** | The star is the same with different padas, or the Moon sign is the same with different stars. |
+| **Gana, Rajju and Vedha** | The lords are the same or friends, or the Moon signs are opposite. |
+| **Mangal dosha by sign** | Mars is in Aries, Scorpio, Capricorn, Leo or Aquarius. |
+| **Mangal dosha by planet** | Jupiter is with Mars or looks at it, or the Moon is with Mars. |
+## Signs that cancel Mangal dosha in a house
+%data marshouse
+## Rajju groups
+%data rajjus
+## Opposed stars for Vedha
+%data vedhas
+Mrigashira, Chitra and Dhanishta are also opposed to one another.
+## Places for Moon points
+%data moonav
+## The distances
+| Distance | Bhakoot | D9 with D9 | Venus, Mars and Jupiter |
+| 1 and 1 | 7 | Yes | Good |
+| 2 and 12 | 0 | No | Not listed |
+| 3 and 11 | 7 | Yes | Good |
+| 4 and 10 | 7 | Half | Not listed |
+| 5 and 9 | 0 | Yes | Good |
+| 6 and 8 | 0 | No | Not listed |
+| 7 and 7 | 7 | Yes | Not listed |
+## The final count
+%flow Stars::Checks 1 to 3 need 2 points. > Charts::Checks 4 to 9 need 4 points. > Time::Check 10 needs a full yes. > Support::3 votes are High, 2 are Medium, 1 or 0 is Low.
+## Helplines in India
+| Number | Use it for |
+| 112 | It is for any emergency. |
+| 181 | It is for women who face violence. |
+| 1098 | It is for children. |
+| 14416 | It is for mental distress. |
+| 15100 | It is for free legal aid. |
+| 1930 | It is for fraud on the internet. |

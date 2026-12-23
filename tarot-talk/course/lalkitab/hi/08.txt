@@ -1,0 +1,41 @@
+@level 2 | Lal Kitab ki grammar | Aap seekhenge ki kaun sa house kis house ko dekhta hai, kaun sa planet soya hai, aur remedy kis result ko badal sakta hai. | chart ki har nazar dhoondhna; soye hue planets aur houses pehchanna; fixed aur doubtful results alag karna; poore chart ka type batana
+@ch 8 | Kaun sa house kis house ko dekhta hai | Basic course mein har planet ki apni nazar thi. Lal Kitab mein planet kahan dekhega, yeh uska house tay karta hai.
+@can aathon nazar yaad se draw karna; batana ki kaun sa planet kis par asar karta hai; house 8 ka special case padhna
+>> Barah rooms wala ek ghar sochiye. Kuch rooms ki khidki doosre room mein khulti hai. Pehle room ka lamp doosre room ko roshan karta hai, par light wapas nahi aati.
+Is system mein [[nazar|woh asar jo planet apne house se doosre house tak bhejta hai, yani aspect]] house ki hoti hai. House 1 mein baitha har planet house 7 ko dekhta hai. House 7 ka koi planet house 1 ko nahi dekhta.
+## Aath nazar
+%looks || Ek baar mein ek arrow follow kijiye. // House 1 house 7 ko dekhta hai, aur house 4 house 10 ko dekhta hai. // House 3 house 9 aur 11 ko dekhta hai. House 5 house 9 ko dekhta hai. // House 2 house 6 ko dekhta hai, aur house 6 house 12 ko dekhta hai. // House 8 peeche house 2 ko dekhta hai.
+%data lk_looks
+^ Lal Kitab 1952, from page 98
+!remember House 7, 9, 10, 11 aur 12 kisi house ko nahi dekhte. Wahan ke planets ko light milti hai. Woh light bhejte nahi hain.
+## Pehle wale aur baad wale houses
+House 1 se 6 [[earlier side|house 1 se 6, jo apna asar aage bhejte hain]] hain. House 7 se 12 [[later side|house 7 se 12, jinhe asar milta hai]] hain. Earlier side ka planet pehle act karta hai.
+!rule Lal Kitab ke Arman (1940), sections 14 and 15 :: Pehle wale houses ke planets apna asar baad wale houses ko dete hain. Jab tak pehle wale house ka bura asar chalta hai, baad wale house ka achha result nahi dikhta.
+!example Rohan ke chart mein house 4 ke Chandra aur Rahu house 10 ke Shani aur Ketu ko dekhte hain. Ghar ki shanti uske kaam tak pahunchti hai. Ghar disturbed ho to pehle uska kaam bigadta hai, chahe Shani strong hai.
+## House 8 peeche dekhta hai
+%teva t=8:Mercury;2:Jupiter;6:Venus s=270 hl=8r,2y,6r arrows=8>2;2>6 || Sirf house 8 peeche dekhta hai. Uska asar house 2 tak jaata hai, aur wahan se house 6 aur 12 tak ja sakta hai. // Is chhote example mein house 8 ka Budh house 2 ke Guru ko disturb karta hai. Uske baad disturbance house 6 ke Shukra tak pahunchta hai.
+!rule Goswami and Vashisth, Lal Kitab, chapter on the fixed houses :: House 8 mein Surya, Chandra ya Guru baitha ho, to house 8 house 2 ko nahi dekhta.
+!tip House 8 ko jaldi check kijiye. Khaali ho to notes mein "house 2 free hai" likhiye aur aage badhiye.
+## Full, half aur quarter
+| Strength | Houses | Kaise bolna hai |
+| Full | 1 se 7, 4 se 10 | Dono baatein doodh aur cheeni ki tarah mil jaati hain. |
+| Half | 3 se 9, 3 se 11, 5 se 9 | Ek baat doosri par saaf asar daalti hai. |
+| One quarter | 2 se 6, 6 se 12, 8 se 2 | Ek baat doosri ko kabhi kabhi chhooti hai. |
+Har number par books ek raay nahi rakhti. 1952 ki book mein 5 se 9 aur 3 se 11 ki nazar saaf half hai. 3 se 9 ka number saaf nahi hai, isliye yahan Goswami and Vashisth ki table li gayi hai, jisme yeh half hai.
+## Seventh house ki nazar
+!rule Lal Kitab 1952, page 102 :: Closed fist houses mein dono asar poori tarah mil jaate hain. Inke bahar ka planet apne se seventh house ko dekhe, jaise 3 se 9 ya 6 se 12, to baad wale house ke relatives ke liye uska asar ulta ho jaata hai. Insaan par seedha asar nahi padta.
+!example House 6 ka Shukra debilitated hai, aur woh house 12 ke Mangal ko dekhta hai. Insaan ko Shukra se kam comfort milta hai. Bhai, jo Mangal ka relative hai, ulta result paata hai aur achha karta hai.
+## Nazar kaise dhoondhein
+%steps House 1 se 6 aur 8 ke planets likhiye :: Sirf yeh houses nazar bhejte hain. || Har arrow follow kijiye :: Jis house ko nazar milti hai, use likhiye. Woh house khaali ho to likhiye "kisi ko nahi milti". || Friends aur enemies dekhiye :: Friend baad wale planet ko uthata hai. Enemy use bigaadta hai. || Result boliye :: Dono baaton ka naam lijiye aur direction bataiye, pehle wale house se baad wale house tak.
+### Kabir ke chart par steps
+%teva who=kabir s=270 hl=3y,9g,11y,4b,10b arrows=3>9,11;4>10 || House 3 ka Chandra house 9 ke Surya ko aur house 11 ke Guru aur Shukra ko dekhta hai. // House 4 ka Ketu house 10 ke Rahu ko dekhta hai. // House 8 ka Budh peeche house 2 ko dekhta hai, jo khaali hai.
+| Kahan se | Kahan tak | Iska matlab |
+| Chandra 3 mein | Surya 9 mein | Chandra Surya ko friend maanta hai. Himmat aur shanti uske luck ki help karte hain. |
+| Chandra 3 mein | Guru, Shukra 11 mein | Dono Chandra ke liye equal hain. Achhe contacts se uski income thodi badhti hai. |
+| Ketu 4 mein | Rahu 10 mein | Rahu aur Ketu ek doosre ko friend maante hain. Ghar ki advice kaam mein help karti hai. |
+| Budh 8 mein | House 2, khaali | Nazar kisi ko nahi milti. House 2 seedhe takraav se bacha rehta hai. |
+?? Kaun sa house peeche dekhta hai? :: House 8 peeche house 2 ko dekhta hai.
+?? Kya house 9 ka planet house 3 ko dekhta hai? :: Nahi. House 3 house 9 ko dekhta hai, aur nazar sirf ek taraf jaati hai.
+?? House 3 ka planet kahan dekhta hai? :: Woh house 9 aur 11 ko dekhta hai.
+?? Meera ka Shani house 6 mein hai, aur Surya aur Budh house 12 mein hain. Kaun kis par asar karta hai? :: Shani ka asar Surya aur Budh par padta hai, kyunki house 6 house 12 ko dekhta hai.
+?? Kaun se houses nazar nahi bhejte? :: House 7, 9, 10, 11 aur 12 nazar nahi bhejte.

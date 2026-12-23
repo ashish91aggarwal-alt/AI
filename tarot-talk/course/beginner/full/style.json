@@ -1,0 +1,18 @@
+{"spelling":{"abhyaas":"abhyas","aakar":"aakaar","akhir":"aakhir","akhiri":"aakhri","andaaza":"andaza","andaaze":"andaze","aaram":"aaraam","aawaaz":"awaaz","aawaz":"awaaz","aashirvaad":"aashirwad","bachaav":"bachav","bataayenge":"batayenge","bataenge":"batayenge","bataunga":"bataunga","bhaavna":"bhavna","bhaavuk":"bhavuk","bima":"beema","beemaar":"beemar","bimari":"beemari","buddhvaar":"budhvaar","bujurg":"buzurg","bujurgon":"buzurgon","bhook":"bhookh","chaahe":"chahe","charon":"chaaron","choti":"chhoti","chhupaana":"chhupana","dhaarmik":"dharmik","doonga":"dunga","dusron":"doosron","fayda":"faayda","fayde":"faayde","garib":"gareeb","gehraai":"gehrai","halat":"haalat","imaandar":"imaandaar","imandaari":"imaandaari","jaadu":"jadu","jaata":"jata","jaati":"jati","jaate":"jate","jayein":"jaayein","jaayenge":"jayenge","jaayengi":"jayengi","jaaiye":"jaiye","jaun":"jaaun","jawaab":"jawab","jhukaav":"jhukav","kamaai":"kamai","khambhe":"khambe","kaanoon":"kanoon","khareedne":"kharidne","kaarigar":"karigar","khinchaav":"khinchav","kiraaya":"kiraya","kyonki":"kyunki","laabh":"labh","ladaai":"ladai","lakhon":"laakhon","lalach":"laalach","majboot":"mazboot","majdoor":"mazdoor","malik":"maalik","milan":"milaan","milakar":"milaakar","mithai":"mithaai","naazuk":"nazuk","napenge":"naapenge","napta":"naapta","nikalenge":"nikaalenge","nikaliye":"nikaaliye","paseena":"pasina","pehchan":"pehchaan","pooche":"poochhe","poocha":"poochha","punji":"poonji","poorab":"purab","paayenge":"payenge","raahu":"Rahu","rutin":"routine","sabit":"saabit","saade":"saadhe","samne":"saamne","sarkaar":"sarkar","sarkaari":"sarkari","saavdhani":"savdhaani","savdhaan":"savdhaan","shanti":"shaanti","shaniwar":"Shanivaar","mangalwar":"Mangalvaar","sewa":"seva","sooraj":"suraj","takat":"taakat","taakatvar":"taakatwar","takatwar":"taakatwar","tattva":"tatva","taiyar":"taiyaar","taarikhein":"tareekhein","umeed":"ummeed","upaay":"upay","vazan":"wazan","wakeel":"vakeel","vigyaan":"vigyan","vishwaas":"vishwas","vyapar":"vyapaar","yaani":"yani","graha":"grah","shehar":"sheher","vahan":"gaadi","kaunsa":"kaun sa","kaunse":"kaun se","kaunsi":"kaun si","kabhi-kabhi":"kabhi kabhi","behan":"behen","dakshin-paschim":"dakshin-paschim","achhai":"achhai","vyast":"vyast","dhyaan":"dhyan","zimmedaari":"zimmedari","parivaar":"parivar","mahine":"mahine","dukaan":"dukaan","dashaayein":"dashayein","khushhaali":"khushhaali"},
+"banned":[
+["\\b(mitra|mitron)\\b","dost likhiye, mitra nahi"],
+["\\basahaj\\b","neech / mushkil likhiye"],
+["divisional","zoom chart likhiye"],
+["course ki (salah|tarkeeb)|course ka (tareeka|niyam|saaransh|roop)|hamari salah|astro engine","kitaab khud ko srot na bataye"],
+["\\b(is|yeh|yahi) course\\b(?! ke baad)","kitaab apne baare mein na bole"],
+["\\b(doosre|is|us|ke|kis|purane) naksha\\b|\\bnaksha (ko|mein|se|par)\\b","nakshe"],
+["\\blog (ko|se|ke|ka|ki|mein)\\b","logon"],
+["\\b(do|dono|teen|chaar|kuch|kai|kitni|sab|barah|chhah|baaki|saari) (rashi|suchi|paddhati|bindu|dasha|kundli) (ko|mein|se|ka|ki|ke|hain|hoti)\\b","bahuvachan: rashiyan, suchiyan, dashayein, kundliyan"],
+["\\bjeevan saathi\\b","jeevansaathi (ek shabd)"],
+["apn[aei] ghar:|apna ghar\\*\\* hai","rashi ke liye 'apni rashi'"],
+["\\b(karoge|doge|jaaoge|rakhoge|karogi|yaad karo|mehnat karo)\\b","aap wali bhasha"],
+["\\((\\d+z?\\.\\d+)\\)|G\\.\\d","kitaab ka naam poora likhiye"],
+["\\b[Aa]gle page|[Pp]ichhle page|[Pp]age \\d+ se \\d+","page {pN} ya naam se bataiye"],
+["graha kharab|graha\\b","grah"],
+["lagna=0","lagna 1 se 12"]
+]}

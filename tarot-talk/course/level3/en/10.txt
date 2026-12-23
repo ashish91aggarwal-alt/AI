@@ -1,0 +1,51 @@
+@level 2 | The Krishnamurti system | You will learn a school that divides each nakshatra again and answers with yes, no or wait. | draw its chart; list what each planet shows; read a cusp; answer a question from one number
+@ch 10 | The Krishnamurti chart | The houses are measured by degree, and each nakshatra is cut into nine unequal parts.
+@can say how this chart differs from yours; read a table of cusps; find the sub lord of any degree
+>> K. S. Krishnamurti was a teacher from Tamil Nadu who wrote six books called the Krishnamurti Paddhati Readers. His students still use his system because it gives a direct answer to a direct question.
+Most apps call it the KP system. This book uses the full name Krishnamurti system. Your app will show the word KP on its menu.
+## Four things that change
+%cards 2 || {g}The zodiac :: Every Indian school subtracts a few degrees from the position of a planet, because the sky has shifted slowly against the seasons. This system subtracts about six minutes of a degree less than the Lahiri value used in your basic charts. || {b}The houses :: Each house begins at its own exact degree. A house may be larger or smaller than a sign. || {y}The nakshatra :: The lord of the nakshatra is more important than the lord of the sign. || {n}The sub :: Each nakshatra is divided into nine parts. The lord of the part decides if the result is favourable.
+## New words
+- The [[cusp|the exact degree where a house begins]] is the most important point of a house.
+- [[Placidus|a method that measures the houses by the time the sky takes to rise at a place]] is the way of finding these degrees. Your app does it for you. Choose "KP" or "Placidus" in the settings.
+- The [[star lord|the planet that rules the nakshatra where a planet or a cusp stands]] is the nakshatra lord that you know from the Vimshottari dasha.
+- The [[sub lord|the planet that rules the small part of the nakshatra where a planet or a cusp stands]] is new.
+===
+## Rohan's chart in this system
+%kundli s=290 lagna=3 t=3:Mars;4:Moon,Rahu;5:Venus;6:Sun,Mercury;7:Jupiter;9:Saturn;10:Ketu || The planets stand in the same signs, but two of them move to another house. // **Mercury** is at 9 degrees of Sagittarius. House 7 begins at 19 degrees of Sagittarius. So Mercury is still in house 6. // **Saturn** is at 6 degrees 53 minutes of Pisces. House 10 begins at 7 degrees 59 minutes of Pisces. So Saturn is still in house 9.
+!remember In this drawing a planet is written in the house that it occupies. Read its sign from the table and not from the box.
+%data cusp_rohan
+A house begins at its cusp and ends at the next cusp. Rohan's house 6 begins at Scorpio 17 degrees and ends at Sagittarius 19 degrees.
+===
+## The nine subs of a nakshatra
+A nakshatra has 13 degrees 20 minutes, which is 800 minutes of a degree. The Vimshottari dasha has 120 years. Each planet gets a share of the nakshatra in the same proportion as its years.
+%flow Years of the planet :: For example, Venus has 20 years. > Multiply by 800 :: 20 times 800 is 16,000. > Divide by 120 :: The result is 133 minutes and 20 seconds, which is 2 degrees 13 minutes 20 seconds.
+%data sublen
+The nine lengths add up to 13 degrees 20 minutes.
+!rule K. S. Krishnamurti, Krishnamurti Paddhati Reader 1 :: The first sub of a nakshatra belongs to the lord of that nakshatra. The other subs follow the order of the Vimshottari dasha.
+===
+### The subs of Ashwini
+Ashwini belongs to Ketu, so its first sub also belongs to Ketu. The order is Ketu, Venus, Sun, Moon, Mars, Rahu, Jupiter, Saturn and Mercury.
+%data ashwini_sub
+!example Suppose a planet is at 8 degrees of Aries. This is in Ashwini. The table shows that 8 degrees lies between 7 degrees 33 minutes and 9 degrees 20 minutes. So the sign lord is Mars, the star lord is Ketu and the sub lord is Jupiter.
+### Find the sub lord by hand
+%steps Find the nakshatra :: Note where it starts and who rules it. || Subtract :: Take the start of the nakshatra away from the degree of the planet. || Add the subs :: Begin with the nakshatra lord and add the lengths until you pass your number. || Read the lord :: The sub where your number falls gives the sub lord.
+!example Rohan's Venus is at Libra 23 degrees. Vishakha begins at Libra 20 degrees and belongs to Jupiter. The difference is 3 degrees. The sub of Jupiter ends at 1 degree 46 minutes 40 seconds. The sub of Saturn ends at 3 degrees 53 minutes 20 seconds. So the sub lord of Venus is Saturn.
+There are 27 nakshatras with nine subs each, which makes 243. Six subs cross from one sign to the next and are counted as two. So the full table has 249 numbers. It is printed in Chapter 41 on {p41}.
+===
+## The planets of Rohan
+%data kpl_rohan
+===
+## What each lord tells you
+| Level | What it shows | A simple picture |
+| The planet | It shows the source of the result. | It is the tap. |
+| The star lord | It shows what kind of result comes. | It is the water in the pipe. |
+| The sub lord | It shows if the result is good or bad for the question. | It is the hand on the valve. |
+^ K. S. Krishnamurti, Krishnamurti Paddhati Reader 2 and Reader 3
+!caution A sub can be as small as 40 minutes of a degree. The rising degree covers 40 minutes in less than three minutes of time. This system needs a birth time that is right to the minute. If the time is a guess, use the number method in Chapter 14.
+====
+## Practice
+?? What is the difference between a sign and a house in this system? :: A sign always has 30 degrees. A house begins at its cusp and ends at the next cusp, so its size can change.
+?? Why is Rohan's Saturn in house 9 here and in house 10 in the basic chart? :: In the basic chart the whole sign Pisces is house 10. In this chart house 10 begins at 7 degrees 59 minutes of Pisces, and Saturn is before that point.
+?? How long is the sub of Jupiter? :: Jupiter has 16 years. 16 times 800 divided by 120 is 106 minutes and 40 seconds, which is 1 degree 46 minutes 40 seconds.
+?? A planet is at 2 degrees of Aries. Name its three lords. :: The sign lord is Mars. The star lord is Ketu. The sub lord is Venus, because 2 degrees lies between 46 minutes and 3 degrees.

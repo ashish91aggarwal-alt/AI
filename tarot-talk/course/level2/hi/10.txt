@@ -1,0 +1,67 @@
+@level 2 | Sixteen divisional charts | Aap har divisional chart haath se banayenge aur har chart ko uske topic ke liye padhenge. | ek degree se sixteen charts banana; sawaal ke liye sahi chart chunna; divisional chart ko six steps mein padhna; sab charts mein planet kitna steady hai, yeh judge karna
+@ch 10 | Sixteen charts banana | Ek degree se sixteen signs milte hain. Sirf ek table aur chhote hisaab chahiye.
+@can sign ko barabar parts mein baantna; ginti kahan se shuru hoti hai, yeh nikaalna; sixteen mein se koi bhi chart haath se banana; birth time kitna exact chahiye, yeh jaanna
+>> Basic course mein aapne Navamsha chart banaya tha. Baaki divisional charts bhi isi tarah bante hain. Har chart 30 degrees ke sign ko kuch parts mein baantta hai aur har part ko ek sign deta hai.
+Chhota name parts ka number batata hai. D9 mein nine parts hain aur D10 mein ten. Birth chart D1 hai.
+^ Brihat Parashara Hora Shastra, Chapter 6
+## Tareeka
+%steps Sign ke andar ki degree lijiye :: Rohan ka Shukra Libra ke 22° 54′ par hai. Thodi der ke liye sign bhool jaaiye aur 22.9 degrees rakhiye. || Ek part ke size se divide kijiye :: D10 mein ek part 3 degrees ka hai. 22.9 ÷ 3 = 7.6. || Agle poore number tak jaaiye :: Jo part shuru ho gaya, woh poora gina jaata hai. 7.6 part 8 ban jaata hai. || Ginti kahan se shuru hogi, dekhiye :: D10 ki table use kijiye. Libra odd sign hai, isliye ginti Libra se hi shuru hoti hai. || Giniye :: Libra 1 hai, Scorpio 2 hai, aur eighth sign Taurus hai. D10 mein Shukra Taurus mein hai.
+!remember Pehle sign ko one giniye. Divisional charts mein sabse common galti yahi hai.
+===
+## Ginti kahan se shuru hoti hai
+Is table mein "odd" ka matlab Aries, Gemini, Leo, Libra, Sagittarius aur Aquarius hai. "Even" ka matlab baaki six signs hai.
+| Chart | Ek part ka size | Ginti kahan se shuru hoti hai |
+| D2 | 15° | Isme ginti nahi hoti. Odd signs mein pehla half Leo aur doosra Cancer hai. Even signs mein pehla half Cancer aur doosra Leo hai. |
+| D3 | 10° | Part 1 wahi sign hai, part 2 usse fifth sign hai, aur part 3 ninth sign hai. |
+| D4 | 7° 30′ | Parts wahi sign, usse fourth, seventh aur tenth sign hain. |
+| D7 | 4° 17′ | Odd signs khud se shuru hote hain. Even signs apne seventh sign se shuru hote hain. |
+| D9 | 3° 20′ | Fire signs Aries se, earth signs Capricorn se, air signs Libra se aur water signs Cancer se shuru hote hain. |
+| D10 | 3° | Odd signs khud se shuru hote hain. Even signs apne ninth sign se shuru hote hain. |
+| D12 | 2° 30′ | Har sign khud se shuru hota hai. |
+| D16 | 1° 52′ 30″ | Movable signs Aries se, fixed signs Leo se aur dual signs Sagittarius se shuru hote hain. |
+| D20 | 1° 30′ | Movable signs Aries se, fixed signs Sagittarius se aur dual signs Leo se shuru hote hain. |
+| D24 | 1° 15′ | Odd signs Leo se shuru hote hain. Even signs Cancer se shuru hote hain. |
+| D27 | 1° 06′ 40″ | Fire signs Aries se, earth signs Cancer se, air signs Libra se aur water signs Capricorn se shuru hote hain. |
+| D30 | Barabar nahi | D30 ki alag table dekhiye. |
+| D40 | 0° 45′ | Odd signs Aries se shuru hote hain. Even signs Libra se shuru hote hain. |
+| D45 | 0° 40′ | Movable signs Aries se, fixed signs Leo se aur dual signs Sagittarius se shuru hote hain. |
+| D60 | 0° 30′ | Har sign khud se shuru hota hai. |
+Part number 12 se bada ho, to 12 tab tak ghataiye jab tak woh 12 ya kam na ho jaaye. Part 46 aur part 10 same hain.
+### D30 ke five parts barabar nahi hain
+| Odd sign | Kaun sa sign | Even sign | Kaun sa sign |
+| 0° se 5° | Aries | 0° se 5° | Taurus |
+| 5° se 10° | Aquarius | 5° se 12° | Virgo |
+| 10° se 18° | Sagittarius | 12° se 20° | Pisces |
+| 18° se 25° | Gemini | 20° se 25° | Capricorn |
+| 25° se 30° | Libra | 25° se 30° | Scorpio |
+Surya aur Chandra D30 ke kisi part ke lord nahi hain.
+====
+## Example: Rohan ke Shukra ke sixteen charts
+Last column ko dhak dijiye aur har line khud try kijiye.
+%data vone_rohan_Venus
+Yahan three lines poori likhi hain.
+- **D12.** 22.9 ÷ 2.5 = 9.16, isliye part 10 hai. Ginti Libra se shuru hoti hai. Libra se tenth sign Cancer hai.
+- **D24.** 22.9 ÷ 1.25 = 18.3, isliye part 19 hai. Libra odd hai, isliye ginti Leo se shuru hoti hai. 19 − 12 = 7. Leo se seventh sign Aquarius hai.
+- **D60.** 22.9 ÷ 0.5 = 45.8, isliye part 46 hai. 46 − 36 = 10. Libra se tenth sign Cancer hai.
+## Signs se chart banana
+Lagna ki degree aur har planet ke liye yahi kijiye. Lagna ki degree ka sign naye chart ka house 1 ban jaata hai. Phir planets ko sign ke hisaab se rakhiye.
+%data vb_rohan
+%kundli s=280 chart=rohan_D10 || **Rohan ka D10.** Lagna ki degree Sagittarius mein aati hai, isliye Sagittarius house 1 hai. // Shukra Taurus mein hai, jo yahan house 6 hai. // Aries ka Mangal house 5 mein hai.
+===
+## Birth time kitna exact hona chahiye?
+Lagna lagbhag do ghante mein 30 degrees chalta hai. Yaani lagbhag chaar minute mein ek degree. Part jitna chhota hai, birth time utna hi exact chahiye.
+| Chart | Lagna ek part mein kitna time leta hai | Kab use karein |
+| D3 aur D4 | 30 se 40 minutes | Jab time ten minutes tak exact ho. |
+| D7, D9, D10 aur D12 | 10 se 17 minutes | Jab time three minutes tak exact ho. |
+| D16 se D30 | 4 se 8 minutes | Jab time one minute tak exact ho. |
+| D40, D45 aur D60 | 2 se 3 minutes | Jab time minute tak likha ho aur life events match karein. |
+**Planets Lagna se zyada safe hain.** Chandra ko D9 ka ek part paar karne mein lagbhag six ghante lagte hain. Baaki planets ko din lagte hain. Isliye D9 ka Lagna pakka na ho, tab bhi aap planet ka D9 sign padh sakte hain.
+!tip Pehle kinare check kijiye. Lagna ki degree part ke border ke paas ho, to do minute pehle aur do minute baad ke time ka chart banaiye. Agar divisional chart ka Lagna badal jaata hai, to uske houses mat padhiye.
+## Practice: Meera ke Lagna ki degree
+Meera ka Lagna Leo ke 7° 11′ par hai. Unke D9, D10 aur D12 ka Lagna nikaaliye.
+%data vone_meera_Lagna
+**Jawab.** D9 ke liye 7.18 ÷ 3.33 = 2.2, isliye part 3 hai. Leo fire sign hai aur ginti Aries se shuru hoti hai. Third sign Gemini hai. D10 ke liye 7.18 ÷ 3 = 2.4, isliye part 3 hai. Leo se third sign Libra hai. D12 ke liye 7.18 ÷ 2.5 = 2.9, isliye part 3 hai aur sign phir se Libra hai.
+?? Planet Taurus ke 14° par hai. D9 mein uska sign kya hai? :: 14 ÷ 3.33 = 4.2, isliye part 5 hai. Taurus earth sign hai, isliye ginti Capricorn se shuru hoti hai. Fifth sign Taurus hai.
+?? Surya Pisces ke 26° par hai. D10 mein uska sign kya hai? :: 26 ÷ 3 = 8.7, isliye part 9 hai. Pisces even hai, isliye ginti uske ninth sign Scorpio se shuru hoti hai. Scorpio se ninth sign Cancer hai.
+?? Mangal ek even sign ke 6° par hai. D30 mein uska sign kya hai? :: Yeh even sign ke 5 aur 12 degrees ke beech hai, isliye sign Virgo hai.
+?? Birth time sirf "6 aur 6:30 ke beech" pata hai. Kaun se divisional charts use kar sakte hain? :: Kisi divisional chart ke houses mat padhiye. D9 mein planets ke signs dekh sakte hain, kyunki planets dheere chalte hain. Chandra ko dono times par check kijiye.
