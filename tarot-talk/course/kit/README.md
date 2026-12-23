@@ -111,7 +111,7 @@ The points tell **what** to say. The three votes of the basic course (birth char
 | `%reading list=a rows=1,3 up=3 down=1 off=2` | the same for lists in free words: numbers of the lines that are present, and which are stronger, weaker or cancelled |
 | `%housesum chart=meera` | support, pressure and answer of all twelve houses in one table. The book needs lists with the names `house1`, `lord1` to `house12`, `lord12` |
 | `%listtop list=a,b n=8` | short table for the quick guide: the lines with the most points. Also `ch=24` for all lists of a chapter |
-| `%drill condmean list=a n=8 seed=1` | practice: write the meaning of each condition |
+| `%drill condmean list=a n=8 seed=1` | practice: write the meaning of each condition. `high=62` makes every row 62 pixels high, so that there is room to write |
 | `%drill condfind list=a,b chart=divya n=8` | practice: which of these conditions are in this chart |
 | `%drill condweigh list=a,b chart=divya rows=6` | practice: find, weigh and answer, with the full answer |
 
