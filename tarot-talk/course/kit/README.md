@@ -68,7 +68,7 @@ In `book.json` set `"practice": true`, `"words": {"chapter": "Set", "level": "Pa
 | `%kundli s=300 num1=4` | chart with only the number of house 1. `%emptychart` has no number |
 | `%kundli chart=rohan zoom=D9` | the divisional chart (D7, D9 or D10) of a person |
 | `%grid 2 s=300 num1=1 :: A. Write the lords. \|\| s=300 num1=2 :: B. Write the signs.` | charts side by side |
-| `\| Planet{16} \| My line \|` | column width in percent, for columns to write in |
+| `\| Planet{16} \| My line \|` | column width in percent, for columns to write in. `{16/70}` also makes every row with an empty cell 70 pixels high |
 | `%marks`, `%tick` | box for points, boxes to tick |
 
 Drills for every course: `count`, `signs`, `lords`, `dignity`, `combust`, `aspects`, `together`, `western`, `nakshatra`, `navamsha`, `firstdasha`, `antardasha`, `transit`, `relatives`, `degrees` (each with `n=` questions and `seed=`, another seed gives other questions), and for one person: `risingchart r=3 chart=divya`, `place chart=`, `about chart=` (chart, birth details and running dasha), `score chart=`, `lordwork chart= houses=2,7,10`, `whosees chart= houses=`, `patterns chart=`, `seven chart= house=10 ruler=Saturn,Sun zoom=D10` (the seven steps with three votes). Other drills go in `drills.js` in your book folder, in the same form: `module.exports=(M,{lang,charts,score,today})=>({name:({n,seed})=>({q:[page lines],a:[page lines]})})`.
