@@ -27,5 +27,5 @@ G.combos=a=>{const [k,ti]=a.split(" | ");return [`%list combo-${k}${ti?" | "+ti:
 G.weigh=a=>L.weigh(a).lines;
 if(require.main===module){const S=`${__dirname}/src/${book}`,O=`${__dirname}/${book}`;fs.mkdirSync(O,{recursive:true});
  for(const f of fs.readdirSync(O))if(/^\d.*\.txt$/.test(f))fs.unlinkSync(O+"/"+f);
- for(const f of fs.readdirSync(S).filter(f=>/^\d.*\.txt$/.test(f)))fs.writeFileSync(O+"/"+f,fs.readFileSync(S+"/"+f,"utf8").split("\n").flatMap(l=>{const m=l.match(/^(@@ )?%%gen (\w+) ?(.*)$/);if(!m)return [l];if(!G[m[2]])throw Error(f+" "+l);return G[m[2]](m[3]).map(x=>(m[1]||"")+x);}).join("\n"));}
+ for(const f of fs.readdirSync(S).filter(f=>/^\d.*\.txt$/.test(f)))fs.writeFileSync(O+"/"+f,fs.readFileSync(S+"/"+f,"utf8").split("\n").flatMap(l=>{const m=l.match(/^(@@ )?%%gen (\w+) ?(.*)$/);if(!m)return [/^%(tick|marks) /.test(l)&&X.fixed?Object.entries(X.fixed).reduce((a,[e,h])=>a.replace(e,h),l):l];if(!G[m[2]])throw Error(f+" "+l);return G[m[2]](m[3]).map(x=>(m[1]||"")+x);}).join("\n"));}
 module.exports=G;

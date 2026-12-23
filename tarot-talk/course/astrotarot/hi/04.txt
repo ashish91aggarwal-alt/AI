@@ -1,0 +1,44 @@
+@ch 4 | 36 parts ka wheel | Zodiac mein 360 degrees hain aur 2 se 10 tak ke 36 number cards hain. Har card ko 10 degrees milte hain. Yeh wheel Astro-Tarot ka heart hai.
+@can zodiac ki kisi bhi degree ka card nikaalna; har part ka planet bataana; samjhana ki yeh list Indian list se alag kyun hai
+## Degrees se card tak
+Har sign mein 30 degrees hote hain, isliye uske teen [[parts of a sign|10 degrees ke barabar tukde: 0 se 10, 10 se 20 aur 20 se 30]] hote hain. Indian book aise part ko drekkana kehti hai. Western book ise decan kehti hai.
+Teen rules aapko har card de dete hain.
+1. Sign ka element suit deta hai. Fire Wands deta hai, earth Pentacles, air Swords aur water Cups deta hai.
+2. Sign ki movement numbers ka group deti hai. Movable signs 2, 3 aur 4 lete hain. Fixed signs 5, 6 aur 7 lete hain. Dual signs 8, 9 aur 10 lete hain.
+3. Degree group ke andar ka number deti hai. Pehla part pehla number leta hai, doosra part doosra number aur teesra part teesra number.
+| Movement{18} | Signs{44} | Numbers |
+| Movable | Aries, Cancer, Libra, Capricorn | 2, 3, 4 |
+| Fixed | Taurus, Leo, Scorpio, Aquarius | 5, 6, 7 |
+| Dual | Gemini, Virgo, Sagittarius, Pisces | 8, 9, 10 |
+%steps Example :: Client ka Chandra Scorpio ke 14 degrees par hai. || Suit :: Scorpio water sign hai, isliye suit Cups hai. || Group :: Scorpio fixed sign hai, isliye numbers 5, 6 aur 7 hain. || Part :: 14 degrees 10 aur 20 ke beech hai, isliye yeh doosra part hai. || Card :: Card Six of Cups hai.
+!caution Jo planet theek 10.0 degrees par hai, woh doosre part mein aa chuka hai, aur 20.0 degrees wala planet teesre part mein aa chuka hai. Decimal wala number padhiye, round kiya hua nahi.
+====
+### Poora wheel
+%wheel36 640
+====
+## Wheel par planets
+Planets ek fixed order mein aate hain: Mangal, Surya, Shukra, Budh, Chandra, Shani, Guru. Order Aries ke pehle part par Mangal se shuru hota hai aur Pisces ke end tak repeat hota hai. Saat planets 36 parts mein barabar nahi baithte, isliye Mangal ko ek part zyada milta hai. Woh Pisces ke aakhri part ko rule karta hai aur Aries ke pehle part ko bhi. Book T samjhati hai ki lambi thandi winter ko paar karne ke liye badi energy chahiye.
+%data wheel
+^ Golden Dawn, Book T, Of the Thirty-Six Decans
+## Indian list alag kyun hai
+Birth chart ke lesson mein aapne shayad seekha hoga ki sign ke teen parts usi sign ke lord, usse paanchve sign ke lord aur nauve sign ke lord ke hote hain. Woh Indian drekkana hai. Woh bhai, behen aur himmat ke questions ka answer deta hai. Book T ka wheel planets ka alag order use karta hai. Dono lists apne apne system mein sahi hain.
+!remember Book T ka wheel card nikaalne ke liye hi use kijiye. Indian drekkana divisional chart ke liye hi use kijiye. Dono lists ko ek sentence mein kabhi mix mat kijiye.
+## Apne part mein planet
+Card ka planet aise sign mein baithta hai jo use pasand hai ya nahi hai. Isse samajh aata hai ki kuch cards aasaan kyun lagte hain aur kuch bhaari kyun. Three of Wands mein Surya Aries mein hai, jahan Surya exalted hai. Four of Wands mein Shukra Aries mein hai, jo neutral sign hai.
+%data decdig
+^ Titles short form mein: Golden Dawn, Book T
+%list ch4-planetstate | Drawn number card ka planet apne part mein
+!if Planet wheel mein exalted hai ya apne sign mein hai :: Card mein saaf aur natural force hai. ^ Modern practice =+2
+!if Planet wheel mein friend ke sign mein hai :: Card thodi help ke saath kaam karta hai. ^ Modern practice =+1
+!if Planet wheel mein enemy ke sign mein hai :: Card zyada mehnat maangta hai. ^ Modern practice =-1
+!if Planet wheel mein debilitated hai :: Card tabhi achha ya useful hai jab insaan apni ek weakness theek kare. ^ Modern practice =-2
+!if Client ka koi planet drawn card ke part mein baitha hai :: Card client ko seedha touch karta hai. Us planet ka topic padhiye. ^ Modern practice =+2
+!if Client ki rising degree drawn card ke part mein hai :: Card client ko ek insaan ki tarah describe karta hai. ^ Modern practice =+2
+!if Drawn card ka part chart mein khaali hai :: Card andar ki habit se zyada bahar ka event dikhata hai. ^ Modern practice =~1
+%list ch4-special | Special combinations
+!combo Drawn card Chandra ka birth card hai, aur question mann ya ghar ka hai :: Card client ki sabse gehri feelings ki baat karta hai. ^ Modern practice =+4
+!combo Drawn card ka planet chart mein strong hai aur uski dasha chal rahi hai :: Card ka matlab abhi daily life mein aasaani se dikhta hai. ^ Modern practice =+4
+!combo Drawn card ka planet chart mein weak hai aur uski dasha chal rahi hai :: Card is period ka exact lesson dikhata hai. ^ Modern practice =-4
+?? Virgo ke 27 degrees ka card kaun sa hai? :: Virgo earth sign hai aur dual sign hai. 27 degrees teesra part hai, isliye card Ten of Pentacles hai.
+?? Wheel par Leo ke pehle part ko kaun sa planet rule karta hai? :: Shani rule karta hai. Card Five of Wands hai.
+?? Kis planet ke paas paanch ki jagah chhah parts hain? :: Mangal ke paas chhah parts hain.

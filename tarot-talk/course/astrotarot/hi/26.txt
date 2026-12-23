@@ -1,0 +1,25 @@
+@ch 26 | Question aur uska house | Saaf question aadha answer hai. Har question ka ek house, ek lord, ek natural ruler aur kuch cards hote hain.
+@can unclear question ko saaf banana; question ka house nikaalna; cards nikaalne se pehle chart ready karna
+## Question saaf kijiye
+%vs Achha question :: Agle teen mahine mein mujhe apne kaam ke baare mein kya samajhna chahiye?; Is rishte ko shaant hone mein kya help karta hai?; Sign karne se pehle mujhe kya check karna chahiye? || Weak question :: Kya main ameer banunga?; Kya woh mujhse pyaar karta hai, haan ya na?; Mera neighbour magic karna kab band karega?
+Achha question ek topic, ek time aur ek aisi cheez batata hai jo client kar sakta hai.
+%data questions
+## Do minute mein chart ready kijiye
+%steps House :: Question ka main house nikaaliye. || Lord :: Uska lord, lord ka house aur uska score dekhiye. || Dasha :: Dono dasha planets likhiye. || Watch list :: Woh cards likhiye jo match karenge: house ka sign card, lord ka planet card aur dono dasha planets ke cards.
+### Example: Ishwar apne kaam ke baare mein poochhta hai
+%kundli s=300 chart=ishwar hl=10b || **Leo Lagna.** // House 10 mein Taurus hai. Uska lord Shukra house 8 mein baitha hai aur exalted aur strong hai. // Shani aur Guru house 10 mein baithe hain. // Guru mahadasha ko lead karta hai aur Shani antardasha ko.
+Uski watch list mein paanch cards hain: Taurus ke liye Hierophant, Shukra ke liye Empress, Guru ke liye Wheel of Fortune, Shani ke liye World, aur Taurus ke zone ke liye King of Pentacles. Inmein se koi card aaye to use seedha answer milta hai.
+%list ch26-watch | Watch list ke cards
+!if Main house ka sign card aata hai :: Cards question ko accept karte hain. Use seedha padhiye. ^ Modern practice =+3
+!if House ke lord ka planet card aata hai :: Decide karne wali force dikhti hai. Uski strength dekhiye. ^ Modern practice =+3
+!if Natural ruler ka planet card aata hai :: General topic confirm hota hai. ^ Modern practice =+1
+!if Watch list ka koi card nahi aata :: Asli topic alag hai, ya time ready nahi hai. Ek aur question poochhiye. ^ Modern practice =~1
+!if Main card chart ke house 6, 8 ya 12 ka hai :: Pehle ek obstacle solve karna hoga. ^ Modern practice =-2
+!if Main card house 1 ka hai :: Client ka apna action decide karta hai. ^ Modern practice =+2
+%list ch26-special | Special combinations
+!combo House ka sign card aur uske lord ka planet card dono aate hain :: Topic par chart aur cards poori tarah agree karte hain. ^ Modern practice =+5
+!combo Main card house 7 ka hai, aur question kaam ka hai :: Partner, client ya contract key hai. ^ Modern practice =+4
+!combo Main card house 4 ka hai, aur question kaam ka hai :: Ghar ki situation decide karti hai ki insaan kitna kaam kar sakta hai. ^ Modern practice =~4
+!combo Main card house 5 ka hai, aur question paise ka hai :: Speculation ya creative idea maujood hai. Risk ki limit rakhiye. ^ Modern practice =~4
+?? Is question ko behtar banaiye: "Kya mujhe job milegi?" :: Aap poochh sakte hain: "Agle do mahine ke interviews mein meri kya help karta hai, aur mujhe kya improve karna chahiye?"
+?? Charvi ka Lagna Cancer hai aur woh apni shaadi ke baare mein poochhti hai. Uski watch list mein kaun sa sign card hai? :: House 7 mein Capricorn hai, isliye Devil list mein hai. Uske liye woh bas Capricorn ki picture hai.
