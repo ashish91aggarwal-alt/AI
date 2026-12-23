@@ -112,3 +112,8 @@
 
 ## Quality notes: wedding-ritual dialogue text (2026-12-21 preview Dc8aycwJzJU)
 - Wide stock couple footage: crop ~1.25x biased to the top (scale 1350x2400, crop y≈120) so faces and hands fill the frame and the table/foreground is ≤20% of the height; put each speaker's line on their own clothes at chest height, never over the table.
+
+## Quality notes: fake chat overlay (2026-12-23, preview Ddi2s5XuiQ4)
+- Emoji in PIL: NotoColorEmoji only renders at size 109 with embedded_color=True; draw at 109 on RGBA, crop to bbox, resize to the text size.
+- Overlays that just appear read static: 0.96→1 scale-in over 0.2 s and 0.25 s caption fades lift motion to 4.
+- Melancholic piano from the CC0 lofi track: asetrate ×0.89 + lowpass 3.5 kHz + aecho 90|160 ms. Pink-noise riser needs a≈0.6 or it measures as silence after loudnorm.
