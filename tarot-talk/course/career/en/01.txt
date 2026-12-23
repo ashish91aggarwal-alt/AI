@@ -33,6 +33,21 @@ Most clients mix two or three types in one breath. Write each one on its own lin
 | Field | This is the area of work, such as law, food or software. |
 | Skill | This is what the person actually does all day, such as writing, selling or repairing. |
 !remember A field and a skill are different things. A hospital needs surgeons, accountants, cooks and drivers. All four work in the field of health, and their charts can look completely different.
+===
+## How the condition lists work
+From Chapter 2 onward, most chapters have a list. Each line has a condition, its meaning, the book behind it and its points. Look for the condition in the chart. When it is there, the meaning belongs to this person. When it is not there, leave the line out.
+| Points | What they tell you |
+| Plus | The line supports the career, or it names work that suits the person. |
+| Minus | The line puts pressure on the career. |
+| Plus and minus together | The line has a good side and a hard side, and both count. |
+| 3 | It is the main factor of the question, for example the lord of house 10. |
+| 2 | It is a planet in the house, or two planets together. |
+| 1 | It is a small hint, such as a sign or a transit. |
+| 4 | It is a special combination of several conditions. |
+## Five steps to weigh the lines
+%steps Write :: Write every line that is present in the chart. || Join :: When a special combination is present, do not count its single parts again. || Correct :: A strong planet gives 1 more point of support or 1 less point of pressure. A weak planet does the opposite. A line that is present keeps at least 1 point. || Add :: Add the support and add the pressure. When one planet gives both, only the difference stays. Two different planets do not cancel each other. || Answer :: When one side is double the other or more, it is your answer, and the smaller side is the "but". Otherwise both are true, and you say the bigger side first.
+^ Brihat Jataka 8.23 for the rule that only the difference of one planet stays; the points and the other steps are a teaching aid from modern practice
+!remember The points tell you what to say. They do not prove that it will happen. With fewer than 3 points in all, say that the chart shows too little.
 ?? A client asks, "Will I get promoted by March?" Which type of question is it? :: It is a question about time. Read the nature and the form of work first, and then give a period and never a promise.
 ?? Why do you offer three lines of work? :: House 10 alone is often not enough, and several planets have a say. Three lines also leave the choice with the client.
 ?? Which three things show how much pressure a person can carry? :: The Moon, Mercury and the rising sign with its lord show it.
@@ -79,6 +94,43 @@ This is a simple tool that you will use often. House 10 shows the work of house 
 A career needs all three. A strong house 10 with a weak house 11 often means hard and respected work with a modest reward. A strong house 11 with a weak house 10 often means good contacts without a clear role.
 !rule Phaladeepika 24.38 :: When house 11 holds more points than house 10, and house 12 holds fewer than house 11, the person enjoys comfort and wealth. ~n You will learn to count these points in Chapter 17.
 !example Meera has a Leo rising sign. Her house 10 is Taurus and holds Mars. Her house 6 is Capricorn and holds Saturn in its own sign. Her house 7 is Aquarius and holds the Moon. All three main work houses have a planet in them, so work will always be a large part of her life.
+## Conditions and their meanings
+Put a finger on house 10 and check each line. A line counts only when it is really in the chart.
+%list ch2 | Houses that touch house 10
+!if {L1@10} :: The person earns their own success and becomes known in their field. ^ Brihat Parashara Hora Shastra 24.10; How to Judge a Horoscope, Volume 1, by B.V. Raman, page 32 =+2
+!if {L2@10} :: The person earns through more than one useful kind of work and is respected. ^ Brihat Parashara Hora Shastra 24.22; How to Judge a Horoscope, Volume 1, by B.V. Raman, page 84 =+2
+!if {L4@10} :: The person receives honour through officials, land or learning. ^ Brihat Parashara Hora Shastra 24.46 =+2
+!if {L5@10} :: Intelligence and study turn into rank and a good name. ^ Brihat Parashara Hora Shastra 24.58 =+2
+!if {L6@10} :: The person speaks well, is known among their own people and does well in a distant place. ^ Brihat Parashara Hora Shastra 24.70 =+2
+!if {L7@10} :: Work grows through travel, customers or a partner. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 11 =+2
+!if {L7@10 & L7=weak or L7@10 & Mars>L7 or L7@10 & Saturn>L7} The lord of house 7 sits in house 10 and is weak or looked at by Mars or Saturn :: A partner or a customer puts pressure on the career. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 11 =-2
+!if {L8@10} :: The income from work has gaps, and juniors may move ahead first. ^ Brihat Parashara Hora Shastra 24.94; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 82 =-2
+!if {L9@10} :: The person reaches the rank of a minister or a head of a team, which means a senior and trusted post. ^ Brihat Parashara Hora Shastra 24.106; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 189 =+2
+!if {L11@10} :: Officials honour the person, and the business brings profit. ^ Brihat Parashara Hora Shastra 24.130; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 371 =+2
+!if {L12@10} :: The person works hard with tiring travel, and work itself costs money. ^ Brihat Parashara Hora Shastra 24.142; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 420 =-2
+!if {benefic@10 & !malefic@10} A benefic sits in house 10 and no malefic is there :: The person keeps a lasting good name. ^ Brihat Parashara Hora Shastra 36.5; Phaladeepika 6.12 =+2
+!if {malefic@10 & malefic@11} Malefics sit in both house 10 and house 11 :: The person has to guard their name, because quick gains tempt them. ^ Brihat Parashara Hora Shastra 21.5 =-2
+!if {!malefic@10 & !malefic@11 & L11>11} Houses 10 and 11 are free of malefics, and house 11 is looked at by its own lord :: The person becomes a chief officer near people of power. ^ Brihat Parashara Hora Shastra 40.2 =+2
+%list ch2-special | Special combinations of houses
+!combo {L9<>L10 & L10<>L9} The lords of houses 9 and 10 exchange houses :: This gives fame and power through right action. It is one of the best links for a career. ^ Phaladeepika 7.9; Bhavartha Ratnakara 9.16 =+4
+!combo {L1<>L10 & L10<>L1} The lords of houses 1 and 10 exchange houses :: The person stays closely connected with officials and people in charge. ^ Brihat Parashara Hora Shastra 40.13 =+4
+!combo {L4<>L10 & L5>L10 & L9>L10} The lords of houses 4 and 10 exchange houses, and the lords of houses 5 and 9 look at them :: The person rises to the top of an organisation. ^ Brihat Parashara Hora Shastra 39.35 =+4
+!combo {L4+L5 or L4+L9 or L10+L5 or L10+L9} The lord of house 4 or house 10 joins the lord of house 5 or house 9 :: Rank comes together with intelligence or luck. ^ Brihat Parashara Hora Shastra 39.37 =+4
+!combo {L9@9 & L10@10} The lord of house 9 sits in house 9 and the lord of house 10 sits in house 10 :: The person receives much fame and power. ^ Bhavartha Ratnakara 9.18 =+4
+!combo {L5@5 & L10@10} The lord of house 5 sits in house 5 and the lord of house 10 sits in house 10 :: Learning and position both become strong. ^ Bhavartha Ratnakara 9.19 =+4
+!combo {L9@7 & L10@1} The lord of house 9 sits in house 7 and the lord of house 10 sits in house 1 :: The person gains power and fame through people. ^ Bhavartha Ratnakara 9.20 =+4
+!combo {L10<>L6 or L10<>L8 or L10<>L12} The lord of house 10 exchanges houses with the lord of house 6, 8 or 12 :: Work meets breaks and rivals, and the person must keep their speech calm. ^ Phaladeepika 6.33 =-4
+!combo {L3<>L10 & L10<>L3} The lord of house 3 exchanges houses with the lord of house 10 :: Success comes and goes, so the effort must be steady. ^ Phaladeepika 6.33 =~3
+## When houses disagree
+| When you see this | Do this |
+| A good lord and a hard lord both sit in house 10. | Weigh both with the score card. The stronger one describes the work, and the other one describes the problem to manage. |
+| House 10 is empty and its lord is strong. | The work is good. An empty house is never a weak house by itself. |
+| The same planet owns a good house and a hard house. | Give the good result first and add effort to it. Never drop either half. |
+^ Brihat Parashara Hora Shastra 21.22; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 253; Modern practice
+## One weighing
+Here is Meera. The table holds every line of this chapter that is true in her chart.
+%reading chart=meera list=ch2,ch2-special
+**What you say:** "You can reach a senior and trusted post. Guard your good name when someone offers a quick gain."
 ?? Which three houses show steady work under a system? :: Houses 2, 6 and 10 show it.
 ?? Where do you look for the work of the client's child? :: Count ten from house 5. You reach house 2.
 ?? A client has a strong house 10 and a weak house 11. What do you expect? :: The work is respected, and the reward or the network needs extra effort.

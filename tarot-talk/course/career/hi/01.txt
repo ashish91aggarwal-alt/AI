@@ -33,6 +33,21 @@ Zyadatar clients ek hi baar mein do ya teen types mila dete hain. Har question k
 | Field | Yeh kaam ka area hai, jaise law, food ya software. |
 | Skill | Yeh woh cheez hai jo insaan din bhar karta hai, jaise likhna, bechna ya repair karna. |
 !remember Field aur skill alag cheezein hain. Hospital mein surgeon, accountant, cook aur driver sab chahiye. Chaaron health ke field mein hain, lekin unke charts bilkul alag ho sakte hain.
+===
+## Condition lists kaise kaam karti hain
+Chapter 2 se zyada chapters mein ek list hai. Har line mein condition, uska matlab, uski book aur uske points hain. Condition ko chart mein dekhiye. Woh chart mein ho to matlab is insaan ka hai. Woh chart mein na ho to line chhod dijiye.
+| Points | Yeh kya batate hain |
+| Plus | Line career ko support karti hai, ya suit karne wala kaam batati hai. |
+| Minus | Line career par pressure daalti hai. |
+| Plus aur minus saath | Line ki ek achhi side aur ek hard side hai, aur dono count hoti hain. |
+| 3 | Yeh question ka main factor hai, jaise house 10 ka lord. |
+| 2 | Yeh house mein baitha planet hai, ya do planets saath hain. |
+| 1 | Yeh chhota hint hai, jaise sign ya transit. |
+| 4 | Yeh kai conditions ka special combination hai. |
+## Lines ko tolne ke five steps
+%steps Likhiye :: Chart mein jo bhi line present hai, use likhiye. || Jodiye :: Special combination present ho to uske alag parts dobara count mat kijiye. || Correct kijiye :: Strong planet support mein 1 point badhata hai ya pressure mein 1 point kam karta hai. Weak planet ulta karta hai. Present line ka kam se kam 1 point rehta hai. || Total kijiye :: Support ka total aur pressure ka total kijiye. Ek hi planet dono de to sirf farq bachta hai. Do alag planets ek doosre ko cancel nahi karte. || Answer dijiye :: Ek side doosri se double ya zyada ho to wahi aapka answer hai, aur chhoti side "lekin" hai. Warna dono sach hain, aur aap badi side pehle bolte hain.
+^ Brihat Jataka 8.23 for the rule that only the difference of one planet stays; the points and the other steps are a teaching aid from modern practice
+!remember Points batate hain ki kya bolna hai. Yeh prove nahi karte ki waisa hi hoga. Total 3 points se kam ho to boliye ki chart mein bahut kam dikhta hai.
 ?? Client poochta hai, "Kya March tak mera promotion hoga?" Yeh kaun sa type hai? :: Yeh time ka question hai. Pehle nature aur form dekhiye. Phir ek period bataiye, promise mat kijiye.
 ?? Aap kaam ki teen lines kyun dete hain? :: Akela house 10 aksar kaafi nahi hota aur kai planets ka role hota hai. Teen lines dene se choice client ke paas rehti hai.
 ?? Insaan kitna pressure utha sakta hai, yeh kaun si teen cheezein batati hain? :: Chandra, Budh aur Lagna apne lord ke saath yeh batate hain.
@@ -79,6 +94,43 @@ Yeh ek simple tool hai aur aap ise baar baar use karenge. House 10 mein house 1 
 Career ko teeno chahiye. House 10 strong ho aur house 11 weak ho, to kaam mehnat wala aur respected hota hai lekin reward kam milta hai. House 11 strong ho aur house 10 weak ho, to contacts achhe hote hain lekin role saaf nahi hota.
 !rule Phaladeepika 24.38 :: House 11 mein house 10 se zyada points hon aur house 12 mein house 11 se kam hon, to insaan comfort aur wealth enjoy karta hai. ~n Yeh points ginna aap Chapter 17 mein seekhenge.
 !example Meera ka Lagna Leo hai. Uska house 10 Taurus hai aur usmein Mangal hai. Uska house 6 Capricorn hai aur usmein Shani apne sign mein hai. Uska house 7 Aquarius hai aur usmein Chandra hai. Kaam ke teeno main houses mein planet hai. Isliye kaam hamesha uski life ka bada hissa rahega.
+## Conditions aur unka matlab
+House 10 par finger rakhiye aur har line check kijiye. Line tabhi count hoti hai jab woh chart mein sach mein ho.
+%list ch2 | House 10 se jude houses
+!if {L1@10} :: Insaan apni mehnat se success paata hai aur apni field mein jaana jaata hai. ^ Brihat Parashara Hora Shastra 24.10; How to Judge a Horoscope, Volume 1, by B.V. Raman, page 32 =+2
+!if {L2@10} :: Insaan ek se zyada kaam se kamata hai aur respect paata hai. ^ Brihat Parashara Hora Shastra 24.22; How to Judge a Horoscope, Volume 1, by B.V. Raman, page 84 =+2
+!if {L4@10} :: Officials, zameen ya padhai se insaan ko honour milta hai. ^ Brihat Parashara Hora Shastra 24.46 =+2
+!if {L5@10} :: Dimaag aur padhai se rank aur achha naam milta hai. ^ Brihat Parashara Hora Shastra 24.58 =+2
+!if {L6@10} :: Insaan achha bolta hai, apne logon mein jaana jaata hai aur door ki jagah par achha karta hai. ^ Brihat Parashara Hora Shastra 24.70 =+2
+!if {L7@10} :: Travel, customers ya partner se kaam badhta hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 11 =+2
+!if {L7@10 & L7=weak or L7@10 & Mars>L7 or L7@10 & Saturn>L7} House 7 ka lord house 10 mein ho aur weak ho, ya us par Mangal ya Shani ki nazar ho :: Partner ya customer career par pressure daalta hai. ^ How to Judge a Horoscope, Volume 2, by B.V. Raman, page 11 =-2
+!if {L8@10} :: Kaam ki income mein gap aate hain aur juniors pehle aage nikal sakte hain. ^ Brihat Parashara Hora Shastra 24.94; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 82 =-2
+!if {L9@10} :: Insaan minister ya team head jaisi rank tak jaata hai, yaani senior aur trusted post. ^ Brihat Parashara Hora Shastra 24.106; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 189 =+2
+!if {L11@10} :: Officials insaan ko honour dete hain aur business mein profit hota hai. ^ Brihat Parashara Hora Shastra 24.130; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 371 =+2
+!if {L12@10} :: Insaan thakane wale travel ke saath mehnat karta hai, aur kaam par khud paisa lagta hai. ^ Brihat Parashara Hora Shastra 24.142; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 420 =-2
+!if {benefic@10 & !malefic@10} House 10 mein benefic ho aur koi malefic na ho :: Insaan ka achha naam lambe time tak rehta hai. ^ Brihat Parashara Hora Shastra 36.5; Phaladeepika 6.12 =+2
+!if {malefic@10 & malefic@11} House 10 aur house 11 dono mein malefics hon :: Insaan ko apna naam bachana padta hai, kyunki jaldi ka fayda use kheenchta hai. ^ Brihat Parashara Hora Shastra 21.5 =-2
+!if {!malefic@10 & !malefic@11 & L11>11} House 10 aur house 11 mein malefic na ho, aur house 11 par uske apne lord ki nazar ho :: Insaan powerful logon ke paas chief officer ban sakta hai. ^ Brihat Parashara Hora Shastra 40.2 =+2
+%list ch2-special | Houses ke special combinations
+!combo {L9<>L10 & L10<>L9} House 9 aur house 10 ke lords ek doosre ke house mein hon :: Isse sahi kaam ke through fame aur power milti hai. Career ke liye yeh sabse achhe links mein se ek hai. ^ Phaladeepika 7.9; Bhavartha Ratnakara 9.16 =+4
+!combo {L1<>L10 & L10<>L1} House 1 aur house 10 ke lords ek doosre ke house mein hon :: Insaan officials aur incharge logon se close rehta hai. ^ Brihat Parashara Hora Shastra 40.13 =+4
+!combo {L4<>L10 & L5>L10 & L9>L10} House 4 aur house 10 ke lords ek doosre ke house mein hon, aur un par house 5 aur house 9 ke lords ki nazar ho :: Insaan organisation mein top tak pahunchta hai. ^ Brihat Parashara Hora Shastra 39.35 =+4
+!combo {L4+L5 or L4+L9 or L10+L5 or L10+L9} House 4 ya house 10 ka lord house 5 ya house 9 ke lord ke saath ho :: Rank ke saath dimaag ya luck bhi milta hai. ^ Brihat Parashara Hora Shastra 39.37 =+4
+!combo {L9@9 & L10@10} House 9 ka lord house 9 mein aur house 10 ka lord house 10 mein ho :: Insaan ko bahut fame aur power milti hai. ^ Bhavartha Ratnakara 9.18 =+4
+!combo {L5@5 & L10@10} House 5 ka lord house 5 mein aur house 10 ka lord house 10 mein ho :: Padhai aur position dono strong hote hain. ^ Bhavartha Ratnakara 9.19 =+4
+!combo {L9@7 & L10@1} House 9 ka lord house 7 mein aur house 10 ka lord house 1 mein ho :: Logon ke through insaan ko power aur fame milti hai. ^ Bhavartha Ratnakara 9.20 =+4
+!combo {L10<>L6 or L10<>L8 or L10<>L12} House 10 ka lord house 6, 8 ya 12 ke lord ke saath house exchange kare :: Kaam mein breaks aur rivals aate hain, aur insaan ko apni baat calm rakhni hoti hai. ^ Phaladeepika 6.33 =-4
+!combo {L3<>L10 & L10<>L3} House 3 aur house 10 ke lords ek doosre ke house mein hon :: Success aati jaati rehti hai, isliye mehnat regular honi chahiye. ^ Phaladeepika 6.33 =~3
+## Jab houses alag baat kahein
+| Jab yeh dikhe | To yeh kijiye |
+| Ek achha lord aur ek hard lord dono house 10 mein hon. | Dono ko score card se tolein. Zyada strong wala kaam batata hai, aur doosra woh problem batata hai jise manage karna hai. |
+| House 10 khaali ho aur uska lord strong ho. | Kaam achha hai. Khaali house apne aap mein weak nahi hota. |
+| Ek hi planet ek achhe house aur ek hard house ka lord ho. | Pehle achha result boliye aur usme mehnat jodiye. Koi bhi aadhi baat mat chhodiye. |
+^ Brihat Parashara Hora Shastra 21.22; How to Judge a Horoscope, Volume 2, by B.V. Raman, page 253; Modern practice
+## Ek example tol kar
+Yeh Meera ka chart hai. Is chapter ki jo lines uske chart mein sach hain, woh sab yahan hain.
+%reading chart=meera list=ch2,ch2-special
+**Aap kya bolenge:** "Aap senior aur trusted post tak pahunch sakti hain. Jab koi jaldi ka fayda offer kare, to apne naam ka dhyan rakhiye."
 ?? System ke andar steady kaam kaun se teen houses dikhate hain? :: House 2, 6 aur 10 yeh dikhate hain.
 ?? Client ke bachche ka kaam kahan dekhenge? :: House 5 se das giniye. House 2 aata hai.
 ?? Client ka house 10 strong hai aur house 11 weak hai. Aap kya expect karenge? :: Kaam ki respect hogi, lekin reward ya network ke liye extra mehnat lagegi.
