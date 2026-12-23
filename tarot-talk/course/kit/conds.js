@@ -88,7 +88,9 @@ module.exports=({W,B,charts,score,main=[]})=>{
   if(!c&&!nos(o.rows).every(n=>L[n-1]))throw Error(`%reading needs chart=NAME, or rows=1,3 with numbers up to ${L.length}`);
   const hit=L.filter(is),covered=hit.filter(x=>x.kind==="combo"&&x.c).map(x=>x.c.codes);
   const rows=hit.filter(x=>x.kind==="combo"||!x.c||!covered.some(cs=>x.c.codes.length&&x.c.codes.every(q=>cs.includes(q)))).map(x=>{const by={"+":o.up,"~":o.down,x:o.off},mk=m=>c?x.marks.find(y=>y[0]===m&&y[2]&&cond(y[2]).test(c)):nos(by[m]).includes(L.indexOf(x)+1)?x.marks.find(y=>y[0]===m):null,off=mk("x"),up=mk("+"),dn=mk("~");
-    const stated=x.c&&x.c.codes.some(q=>/=(?!empty)/.test(q)),p=c&&x.kind!=="combo"&&x.c.who&&!["benefic","malefic"].includes(x.c.who)?pl(c,real(c,x.c.who)):null,r=p&&!stated&&x.tone!=="~"?res(c,p):"";
+    const stated=x.c&&x.c.codes.some(q=>/=(?!empty)/.test(q)),dv=x.c&&(x.c.atoms[0].code.match(/^!?(D\d+):/)||[])[1],who=x.c&&x.c.who,
+     // the lord of a house in a zoom chart is counted from the rising sign of that chart, and the strength of the birth chart does not apply there
+     name=!who?"":dv&&/^L\d+$/.test(who)?LORD[(varga(c,dv).r+ +who.slice(1)-1)%12]:c&&!["benefic","malefic"].includes(who)?real(c,who):"",p=c&&x.kind!=="combo"&&name?pl(c,name):null,r=p&&!dv&&!stated&&x.tone!=="~"?res(c,p):"";
     // a strong planet gives more support and less pressure, a weak planet gives less support and more pressure
     const s=r==="strong"?1:r==="weak"?-1:0,own=x.tone==="+"?s:-s,say=s>0?t(`${the(p&&p.p)} is strong.`,`${P[p&&p.p]} strong hai.`):s?t(`${the(p&&p.p)} is weak.`,`${P[p&&p.p]} weak hai.`):"";
     let d=Math.sign((up?1:0)-(dn?1:0)+own),why=d>0?[up&&up[1],own>0&&cap(say)]:d<0?[dn&&dn[1],own<0&&cap(say)]:[];why=why.filter(Boolean).join(" ");
