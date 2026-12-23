@@ -75,7 +75,7 @@ One line is one condition. Lines that follow each other become one table. The or
 | Code | Meaning |
 | --- | --- |
 | `Mars@7`, `Mars@1,4,7`, `L7@6`, `malefic@7`, `benefic@7` | a planet, the lord of house 7, a malefic or a benefic is in this house. Also `@angle`, `@trine`, `@difficult` (6, 8, 12), `@growth` (3, 6, 10, 11) |
-| `Mars@Cancer`, `Moon@Rohini` | in a sign, in a nakshatra |
+| `Mars@Cancer`, `Moon@Rohini`, `Moon@Rohini pada 2`, `Lagna@Rohini` | in a sign, in a nakshatra, in a pada of it, the rising degree in a nakshatra |
 | `Saturn@Moon8` | in house 8 from the Moon (also from Sun, Venus, Jupiter, Saturn, Mars, Mercury) |
 | `Saturn>7`, `Jupiter>L7`, `Saturn>Moon`, `benefic>7` | looks at a house, a lord, a planet |
 | `Moon+Saturn`, `L5+L9` | sit together |
