@@ -51,7 +51,47 @@ Is khaali card ko print ya copy karein. Notebook ki har kundli ke liye ek card b
 ?? Shukra aur Guru ka mark kya hai? :: Dono strong hain, isliye dono lines support karti hain.
 ?? Chandra se house 7 ka mark kya hai? :: Chandra Leo mein hai, isliye house Aquarius hai. Wahan Surya hai. Badhta hua Chandra aur is house ka lord Shani dono dekhte hain. Shani yahan lord hai, isliye use hard nahi ginte. Yeh line support karti hai.
 
-===
+====
+## Condition se uske matlab tak
+!remember In lists mein **D9** Navamsha ka short name hai. "D9 mein house 7 ka lord" woh planet hai jo Navamsha ke rising sign se ginne par house 7 ka lord banta hai.
+%list card | Saat lines, conditions ki tarah
+!if {benefic@7 or benefic>7} :: Line 1 ko support hai. ~~ {malefic@7} ^ Phaladeepika 10.1 =+2
+!if {malefic@7 or malefic>7} :: Line 1 par dhyan chahiye. ~~ {benefic>7} ~x {L7@7 or L7>7} ^ Phaladeepika 10.4 =-2
+!if {L7@7 or L7>7} :: Line 1 khud ko bachati hai, kyunki lord apne house ko dekhta hai. ^ Phaladeepika 10.1 =+3
+!if {L7=strong} :: Line 2 ko support hai, aur yeh card ka sabse heavy support hai. ^ Brihat Parashara Hora Shastra 18.1 =+3
+!if {L7=weak} :: Line 2 par dhyan chahiye, aur yeh card ka sabse heavy pressure hai. ~~ {Jupiter>L7} ^ Brihat Parashara Hora Shastra 18.2 =-3
+!if {Venus=strong} :: Line 3 ko support hai, isliye pyaar aasaani se aata hai. ^ Phaladeepika 10.1 =+1
+!if {Venus=weak} :: Line 3 par dhyan chahiye, isliye pyaar dikhane ki practice karni hogi. ~~ {Jupiter>Venus} ^ Phaladeepika 10.4 =-1
+!if {Jupiter=strong} :: Line 4 ko support hai, isliye trust maujood hai. ^ Prasna Marga 20.28 =+1
+!if {Jupiter=weak} :: Line 4 par dhyan chahiye, isliye achhi salah ki kami hai. ^ Modern practice =-1
+!if {benefic@Moon7} :: Line 5 ko support hai, isliye dil ko ghar jaisa lagta hai. ~~ {malefic@Moon7} ^ Brihat Jataka 23.1 =+2
+!if {malefic@Moon7} :: Line 5 par dhyan chahiye, isliye dil pressure expect karta hai. ~~ {benefic@Moon7} ^ Brihat Jataka 23.1 =-2
+!if {D9:L7=strong} :: Line 6 ko support hai, isliye private life strong hai. ^ Modern practice =+3
+!if {L7=vargottama} :: Line 6 ko support hai, kyunki lord ka sign same rehta hai. ^ Prasna Marga 20.27 =+2
+!if {D9:L7=debilitated} :: Line 6 par dhyan chahiye, isliye private life par kaam karna hoga. ^ Modern practice =-3
+!if Upapada se house 2 mein benefic hai :: Line 7 ko support hai, isliye rishta tikta hai. ^ Brihat Parashara Hora Shastra 30.7 =+2
+!if Upapada se house 2 mein sirf malefics hain :: Line 7 par dhyan chahiye, isliye rishte ko baar baar repair karna hoga. ~~ koi benefic use dekhta hai ^ Brihat Parashara Hora Shastra 30.8 =-2
+%list card-combos | Do lines ke special combinations
+!combo {L7=strong & Venus=strong} :: Lines 2 aur 3 agree karti hain, isliye rishta aur pyaar dono achhe hain. ^ Brihat Parashara Hora Shastra 18.1 =+5
+!combo {L7=weak & D9:L7=strong} :: Bahar mushkil hai, aur andar strong hai. Shuruaat slow hai, aur rishta badh sakta hai. ^ Prasna Marga 20.27 =~4
+!combo {L7=strong & D9:L7=debilitated} :: Shaadi aasaani se ho jaati hai, aur private life ko dhyan chahiye. ^ Prasna Marga 20.39 =~4
+!combo {L7=weak & Venus=weak} :: Lines 2 aur 3 dono par dhyan chahiye, isliye pehle patience aata hai. ~~ {Jupiter>L7 or Jupiter>7} ^ Brihat Parashara Hora Shastra 18.2 =-5
+!combo {malefic@7 & L7=strong} :: House 7 par pressure hai, lekin uska lord use sambhal sakta hai. ^ Brihat Parashara Hora Shastra 18.1 =+3
+!combo {benefic@7 & L7=weak} :: Partner achha hai, aur situation mushkil hai. ^ Brihat Parashara Hora Shastra 18.2 =~3
+====
+## Jab signals agree na karein, to kaise weigh karein
+Asli kundli mein dono taraf signals hote hain. Har baar yahi paanch steps use karein.
+%steps Jo present hai, uski list banayein :: Sirf woh conditions likhein jo kundli mein dikhti hain. || Combination use karein :: Special combination present ho, to uske alag alag hisse dobara nahi gine jaate. || Points theek karein :: Strong planet 1 point zyada support deta hai, ya 1 point kam pressure. Weak planet iska ulta karta hai. "Zyada asar" aur "Kam asar" wali lines bhi aise hi kaam karti hain. Badlaav kabhi 1 se zyada nahi hota. || Har side jodein :: Support jodein, aur pressure jodein. Ek hi planet dono de, to sirf farak bachta hai. || Answer bolein :: Ek side doosri se double ya zyada ho, to wahi answer hai. Chhoti side aapke sentence ka "lekin" hai. Warna dono sach hain, aur dasha batati hai ki kaun kab feel hoga.
+!rule Brihat Jataka 8.23 :: Ek hi planet do ulte results de, to dono kat jaate hain, aur sirf zyada strong hissa bachta hai. Do alag planets ek doosre ko nahi kaatte. Har planet apna result apni dasha mein deta hai.
+!remember Points batate hain ki **kya** bolna hai. Teen votes batate hain ki aap **kitne sure** hain. Total 3 points se kam ho, to bolein ki is question par kundli bahut kam dikhati hai.
+### Card ke liye
+- Points aapke apne notes ke liye hain. Client sentences sunta hai, number kabhi nahi.
+## Points ke saath card
+**Rohan ki kundli.** Jo lines present hain, woh yahan apne points ke saath hain.
+%reading chart=rohan list=card,card-combos
+**Asha ki kundli.** Jo lines present hain, woh yahan apne points ke saath hain.
+%reading chart=asha list=card,card-combos
+====
 ## Card se pehli summary
 Teen lines mein bolein. Client ke saamne table mat padhein.
 

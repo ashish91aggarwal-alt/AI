@@ -88,6 +88,53 @@ Marriage reading mein couples aksar bachchon ke baare mein poochhte hain. House 
 Kabhi yeh predict na karein ki couple ke bachche nahi honge. Baby ladka hai ya ladki, is par kabhi na bolein. India mein birth se pehle yeh pata karna ya batana illegal hai.
 
 ====
+## Condition se uske matlab tak
+%list luck-after | Shaadi ke baad paisa aur luck
+!if {L2+L7} :: Paisa partner ke through aata hai. ^ Sarvartha Chintamani 3.67 =+3
+!if {L7@2,11} :: Partner gains laata hai. ^ Brihat Parashara Hora Shastra 24.83 =+3
+!if {L2<>L11} :: Shaadi ke baad luck badhta hai. ^ Phalit Rajendra (Brajesh Pathak), page 145 =+4
+!if {L7<>L9} :: Partner ke through achha luck aata hai. ^ Bhavartha Ratnakara 8.19 =+4
+!if {L9@7} :: Shaadi ke baad paisa aur comfort badhte hain. ^ Brihat Parashara Hora Shastra 24.103 =+2
+!if {L7@3,6,7,10,11} :: Shaadi ke baad life step by step behtar hoti hai. ~~ {malefic>L7} ^ Jataka Tattva M.73 =+1
+!if {Venus@6,8,12} :: Comforts ko plan karna hoga, kyunki unka kharch socha tha usse zyada hai. ~~ {Jupiter>Venus} ^ Sarvartha Chintamani 6.63 =-1
+!if {L2@6,8,12} :: Shaadi ke baad savings ke liye likha hua plan chahiye. ~~ {benefic>L2} ^ Sarvartha Chintamani 6.63 =-3
+!if {L12@7} :: Couple khul kar kharch karta hai. ^ Brihat Parashara Hora Shastra 24.139 =-2
+%list partner-work | Partner ka kaam
+!if {4=empty} :: Partner ke kaam ke liye house 4 ka lord padhein. ^ K.P. Reader 4 (K.S. Krishnamurti), work of the partner =~1
+!if {L4=strong} :: Partner ka career hai. ^ K.P. Reader 4 (K.S. Krishnamurti), work of the partner =+3
+!if {L7+L10 or L7@10 or L10@7} :: Partner insaan ke career mein help karta hai, ya dono saath kaam karte hain. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 11 =+3
+!if {L10=weak & L10@7 or L10=weak & L7+L10} :: Kaam ka stress shaadi mein aata hai. ~~ {benefic>L10} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 247 =-3
+!if House 4 ka sabse strong planet Surya hai :: Kaam official ya management ka hai. ^ K.P. Reader 4 (K.S. Krishnamurti), work of the partner =+1
+!if Wahan ka sabse strong planet Budh hai :: Kaam trade, accounts ya writing ka hai. ^ K.P. Reader 4 (K.S. Krishnamurti), work of the partner =+1
+!if Wahan ka sabse strong planet Shani hai :: Kaam service, industry ya law ka hai. ^ K.P. Reader 4 (K.S. Krishnamurti), work of the partner =+1
+%list far-away | Door rehna
+!if {L7@12 or L12@7} :: Couple ghar se door reh sakta hai. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 25 =~3
+!if {L7+L9} :: Couple travel karta hai, aur doosra country luck laata hai. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 201 =+3
+!if {L7+L12} :: Couple abroad reh sakta hai. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 25 =~3
+!if {Venus+L9 or Venus+L12} :: Shaadi ke baad insaan abroad jaata hai. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 226 =~2
+!if {Rahu@7,9,12} :: Doosre country ka theme strong ho jaata hai. ^ Modern practice =~2
+%list children | Bachche
+!if {benefic@5} :: Bachchon ke topic ko support hai. ~~ {malefic@5} ^ Phaladeepika 12 =+2
+!if {L5=strong} :: Bachchon ki wish ki base achhi hai. ^ Phaladeepika 12 =+3
+!if {Jupiter=strong} :: Insaan caring parent hai. ^ Phaladeepika 12 =+1
+!if {L5=weak} :: Is topic ko patience aur doctor ki salah chahiye. ~~ {Jupiter>L5} ^ Phaladeepika 12 =-3
+!if {Saturn@5 or Saturn>5} :: Couple baad mein decide karta hai. ~~ {Jupiter>5} ^ Modern practice =-1
+%list after-combos | Special combinations
+!combo {L2=strong & malefic@12} :: Couple achha kamata hai aur achha kharch karta hai. Saving ka ek rule kaafi hai. ^ Jataka Tattva Q.20 =~3
+!combo {L10=strong & L7=weak} :: Kaam woh time le leta hai jo shaadi ko chahiye. ~~ {Jupiter>L7} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 247 =-3
+!combo {L7+L9 & L4=weak} :: Birthplace se door jaana luck laata hai, aur ghar ki yaad bhi. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 201 =~4
+!combo {L7@10 & L7=strong} :: Roles likhe hon, to couple business bana sakta hai. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 11 =+4
+!combo {L5=strong & Jupiter=strong} :: Bachchon ke saath family life ko achha support hai. ^ Phaladeepika 12 =+4
+## Is topic ko kaise weigh karein
+- Har list ko akele weigh karein. Paisa, kaam, doori aur bachche chaar alag questions hain.
+- Door ki jagah ka ek signal journey dikhata hai. Teen signals door ka ghar dikhate hain.
+- Bachchon ke signals ko promise dene ke liye kabhi weigh na karein. Is question ka answer doctor deta hai.
+## Yahi lists ek asli kundli mein
+**Kabir ki kundli.** Jo lines present hain, woh yahan apne points ke saath hain.
+%reading chart=kabir list=luck-after,after-combos
+**Mona ki kundli.** Jo lines present hain, woh yahan apne points ke saath hain.
+%reading chart=mona list=far-away
+====
 ## Practice
 %kundli s=225 chart=sana || **Sana** ka rising sign Sagittarius hai. House 7 ka lord Budh house 2 mein Surya, Shani aur Rahu ke saath hai.
 

@@ -1,6 +1,16 @@
 # Ledger of the marriage course
 Every fact that was changed or added after the first edition, and why. "Modern practice" means that no old verse was found for it, and the page says so.
 
+## Third edition, 23 December 2026
+| Chapter | Change | Support |
+|---|---|---|
+| 2 to 27, 29 | 800 conditions with exact meanings, special combinations and points; each topic ends with a rule for weighing | The source stands at the end of every line; "Modern practice" where no book was found |
+| 4 | The five steps of weighing | Brihat Jataka 8.23 for one planet with two results; the points are modern practice |
+| 13 | Love and introduction are two lists that are added separately, because one sum hid Rohan's introduction | Checked against the readings of the chapter |
+| 30, 31 | Points for the four practice charts; tables of the heaviest conditions | From the lists |
+| Practice book | Set 8 (meanings) and Set 9 (find and weigh); the later sets moved by two | From the lists |
+| Quick notes | Pages 17 to 40 | From the lists |
+
 ## Second edition, 23 December 2026
 | Chapter | Change | Support |
 |---|---|---|

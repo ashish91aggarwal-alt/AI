@@ -1,0 +1,95 @@
+@ch 9 | Dhoondhein, weigh karein aur answer dein | Ab conditions asli kundli ke andar hain. Aap unhe dhoondhte hain, points ginte hain aur answer likhte hain.
+%sheets
+
+### Weigh karne ke paanch steps
+%steps List :: Kundli mein jo conditions present hain, sab likhein. || Combine :: Special combination apne alag alag hisson ki jagah leta hai. || Theek karein :: Strong planet 1 point zyada support deta hai, ya 1 point kam pressure. Weak planet iska ulta karta hai. || Jodein :: Support aur pressure ko alag alag jodein. Ek hi planet dono de, to sirf farak bachta hai. || Answer :: Ek side doosri se double ho, to wahi answer hai. Warna dono sides bolein.
+
+Kaam karte time chapter ki list saamne khuli rakhein. Pehli barah sheets mein sirf conditions dhoondhni hain. Baaki sheets mein unhe weigh bhi karna hai.
+%sheet easy | 2 | 15 | Dhoondhein: Shaadi ke houses, Aisha
+%drill condfind list=house7,houses-of-marriage,house7-combos chart=aisha n=8 seed=2
+%drill facts chart=aisha strength=1
+%sheet easy | 3 | 15 | Dhoondhein: Shaadi ke planets, Bhavna
+%drill condfind list=venus-state,venus-company,venus-houses,helpers-of-marriage,love-combos chart=bhavna n=8 seed=3
+%drill facts chart=bhavna strength=1 d9=1
+%sheet easy | 5 | 15 | Dhoondhein: House 7 ka lord, Deepa
+%drill condfind list=l7-state,l7-houses,lords-in-7,l7-combos-links,l7-combos chart=deepa n=8 seed=5
+%drill facts chart=deepa strength=1
+%sheet medium | 6 | 15 | Dhoondhein: House 7 ke planets, Qasim
+%drill condfind list=guests-of-7,looks-at-7,two-guests,guest-signs,guest-combos chart=qasim n=8 seed=6
+%drill facts chart=qasim
+%sheet medium | 8 | 15 | Dhoondhein: Navamsha, Chirag
+%drill condfind list=birth-lord-navamsha,navamsha-house7,navamsha-rising,navamsha-planets,navamsha-combos chart=chirag n=8 seed=8
+%drill facts chart=chirag strength=1 d9=1
+%sheet medium | 11 | 15 | Dhoondhein: Partner kahan se aata hai, Gauri
+%drill condfind list=meeting,distance,partner-family,partner-manner,partner-combos-links,partner-combos chart=gauri n=6 seed=11
+%drill facts chart=gauri strength=1
+%sheet medium | 12 | 15 | Dhoondhein: Promise, Fatima
+%drill condfind list=promise-yes,promise-effort,promise-repair,promise-combos chart=fatima n=8 seed=12
+%drill facts chart=fatima strength=1 d9=1
+%sheet medium | 14 | 15 | Dhoondhein: Jaldi ya late, Ira
+%drill condfind list=early,late,ages,delay-combos chart=ira n=8 seed=14
+%drill facts chart=ira strength=1 d9=1
+%sheet hard | 21 | 15 | Dhoondhein: Harmony, Eshan
+%drill condfind list=harmony,strain,quarrel-kind,harmony-combos chart=eshan n=8 seed=21
+%drill facts chart=eshan strength=1
+%sheet hard | 23 | 15 | Dhoondhein: In-laws aur shared ghar, Jatin
+%drill condfind list=in-laws,joint-home,family-gain,in-law-combos chart=jatin n=8 seed=23
+%drill facts chart=jatin strength=1
+%sheet hard | 24 | 15 | Dhoondhein: Paisa, kaam aur doori, Kiran
+%drill condfind list=luck-after,partner-work,far-away,children,after-combos chart=kiran n=8 seed=24
+%drill facts chart=kiran strength=1
+%sheet hard | 25 | 15 | Dhoondhein: Separation aur wapas aana, Hemant
+%drill condfind list=break-signs,who-strains,return-signs,break-combos chart=hemant n=6 seed=25
+%drill facts chart=hemant strength=1 dasha=1 d9=1
+%sheet easy | 2 | 20 | Weigh karein: Shaadi ke houses, Deepa
+%drill condweigh list=house7,houses-of-marriage,house7-combos chart=deepa rows=6
+%drill facts chart=deepa strength=1
+%sheet easy | 3 | 20 | Weigh karein: Shaadi ke planets, Hemant
+%drill condweigh list=venus-state,venus-company,helpers-of-marriage,love-combos chart=hemant rows=6
+%drill facts chart=hemant strength=1 d9=1
+%sheet easy | 4 | 20 | Weigh karein: Saat lines, Fatima
+%drill condweigh list=card,card-combos chart=fatima rows=6
+%drill facts chart=fatima strength=1 d9=1
+%sheet easy | 5 | 20 | Weigh karein: House 7 ka lord, Uday
+%drill condweigh list=l7-state,l7-houses,lords-in-7,l7-combos-links,l7-combos chart=uday rows=6
+%drill facts chart=uday strength=1
+%sheet medium | 6 | 20 | Weigh karein: House 7 ke planets, Nandini
+%drill condweigh list=guests-of-7,looks-at-7,two-guests,guest-combos chart=nandini rows=5
+%drill facts chart=nandini strength=1
+%sheet medium | 8 | 20 | Weigh karein: Navamsha, Ishaan
+%drill condweigh list=birth-lord-navamsha,navamsha-house7,navamsha-rising,navamsha-planets,navamsha-combos chart=ishaan rows=5
+%drill facts chart=ishaan strength=1 d9=1
+%sheet medium | 12 | 20 | Weigh karein: Promise, Bhavna
+%drill condweigh list=promise-yes,promise-effort,promise-repair,promise-combos chart=bhavna rows=6
+%drill facts chart=bhavna strength=1 d9=1
+%sheet medium | 13 | 20 | Weigh karein: Love match ke signals, Yamini
+%drill condweigh list=love-match chart=yamini rows=6
+%drill facts chart=yamini strength=1
+%sheet medium | 13 | 20 | Weigh karein: Introduction ke signals, Ira
+%drill condweigh list=introduced-match chart=ira rows=5
+%drill facts chart=ira strength=1
+%sheet medium | 14 | 20 | Weigh karein: Jaldi ya late, Pallavi
+%drill condweigh list=early,late,delay-combos chart=pallavi rows=6
+%drill facts chart=pallavi strength=1 d9=1
+%sheet medium | 15 | 20 | Weigh karein: Abhi ki dasha, Radha
+%drill condweigh list=dasha-link,dasha-quality,dasha-combos chart=radha rows=5
+%drill facts chart=radha strength=1 dasha=1
+%sheet hard | 21 | 20 | Weigh karein: Harmony, Tanvi
+%drill condweigh list=harmony,strain,harmony-combos chart=tanvi rows=6
+%drill facts chart=tanvi strength=1
+%sheet hard | 22 | 20 | Weigh karein: Mangal dosha, Balraj
+%drill condweigh list=mars-houses,dosha-mild,dosha-combos chart=balraj rows=5
+%drill facts chart=balraj strength=1
+%sheet hard | 23 | 20 | Weigh karein: In-laws, Kiran
+%drill condweigh list=in-laws,joint-home,in-law-combos chart=kiran rows=5
+%drill facts chart=kiran strength=1
+%sheet hard | 24 | 20 | Weigh karein: Paisa aur kaam, Gopal
+%drill condweigh list=luck-after,partner-work,after-combos chart=gopal rows=5
+%drill facts chart=gopal strength=1
+%sheet hard | 25 | 20 | Weigh karein: Separation aur wapas aana, Aisha
+%drill condweigh list=break-signs,return-signs,break-combos chart=aisha rows=5
+%drill facts chart=aisha strength=1 dasha=1 d9=1
+%sheet hard | 26 | 20 | Weigh karein: Doosri shaadi, Jatin
+%drill condweigh list=new-marriage,new-time,new-combos chart=jatin rows=6
+%drill facts chart=jatin strength=1 dasha=1
+%answers

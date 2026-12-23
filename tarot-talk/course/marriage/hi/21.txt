@@ -94,6 +94,54 @@ Time ko use karke honest ummeed dein.
 %vs Client ki help karta hai :: Jhagde ke topic par baat karein, partner par nahi.; Poochhein ki ab tak kya try kiya gaya hai.; Marriage counsellor suggest karein. || Client ko nuksan karta hai :: Haan mein haan milana ki partner bura hai.; Kehna ki sab apne aap theek ho jayega.; Mehngi puja offer karna.
 
 ====
+## Condition se uske matlab tak
+%list harmony | Closeness
+!if Houses 1 aur 7 ke lords friends hain :: Couple aasaani se agree karta hai. ^ Prasna Marga 20.34 =+3
+!if Houses 1 aur 7 ke lords enemies hain :: Dono ki habits alag hain, aur unhe fair rules chahiye. ^ Prasna Marga 20.34 =-2
+!if {L1>L7 or L7>L1} :: Dono ek doosre ko saaf dekhte hain. ^ Sarvartha Chintamani 6.47 =+2
+!if {benefic@7} :: Har jhagde ke baad pyaar bana rehta hai. ~~ {malefic>7} ^ Phaladeepika 10.1 =+2
+!if {benefic>L7} :: Koi na koi couple ko hamesha shaanti ki taraf wapas laata hai. ^ Prasna Marga 20.30 =+1
+!if {Moon+Jupiter or Moon+Venus or Jupiter>Moon} :: Insaan jaldi maaf kar deta hai. ^ Modern practice =+1
+!if {Venus+Jupiter or Jupiter>Venus} :: Pyaar aur respect saath rehte hain. ^ Saravali 15.20 =+2
+!if {L5+L7} :: Pyaar aur commitment achhe friends hain. ^ Phalit Rajendra (Brajesh Pathak), page 143 =+3
+!if {benefic@12} :: Private life warm hai. ~~ {malefic@12} ^ Phalit Rajendra (Brajesh Pathak), page 146 =+1
+%list strain | Strain
+!if {Mars@7} :: Jhagde baar baar hote hain. ~~ {benefic>7} ~x {Mars=own or Mars=exalted} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 69 =-2
+!if {Mars>7} :: Chhoti baatein urgent ban jaati hain. ~~ {Jupiter>7} ~x {rising=Taurus,Libra} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 69 =-1
+!if {Saturn@7} :: Rishta stable hai, aur pyaar dikhana hoga. ~~ {benefic>7} ~x {rising=Cancer,Leo} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 69 =-2
+!if {Saturn@8 & Mars>Saturn} :: Dono ek doosre ko galat samajhte hain. ~~ {Jupiter>Saturn} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 69 =-3
+!if {malefic@4 & !benefic>4} :: Ghar ki shaanti disturb hoti hai. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 70 =-2
+!if {Venus=combust} :: Pride ya kaam pehli jagah le le, to attraction kam hota hai. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 19 =-1
+!if {Mercury+Mars or Mercury+Saturn or Mercury+Rahu} :: Words se jhagda banta hai. ~~ {Jupiter>Mercury} ^ Modern practice =-1
+!if {malefic@2} :: Bolne ki tone aur family ki baatein hurt karti hain. ~~ {benefic>2} ^ Prasna Marga 14.52 =-2
+!if {Moon+Rahu} :: Bina facts ke dar aur doubt badhte hain. ~~ {Jupiter>Moon} ^ Modern practice =-2
+%list quarrel-kind | Yeh kis type ka jhagda hai?
+!if Strain Mangal se hai :: Jhagda zor ka aur chhota hai. Pause help karta hai. ^ Modern practice =-2
+!if Strain Shani se hai :: Jhagda silent aur lamba hai. Baat karne ka fixed time help karta hai. ^ Modern practice =-2
+!if Strain Surya se hai :: Baat respect ki hai. Private mein sorry bolna help karta hai. ^ Modern practice =-2
+!if Strain Rahu se hai :: Baat doubt ki hai. Facts aur khuli baat help karte hain. ^ Modern practice =-2
+!if Strain Ketu se hai :: Baat doori ki hai. Roz ki ek chhoti habit saath mein help karti hai. ^ Modern practice =-2
+!if Strain Budh se hai :: Baat words ki hai. Point ko likh lena help karta hai. ^ Modern practice =-1
+!if Strain Chandra se hai :: Baat mood ki hai. Khana, neend aur sunna help karte hain. ^ Modern practice =-1
+!if Strain Shukra se hai :: Baat attention ya comfort ke paise ki hai. Saath ka plan help karta hai. ^ Modern practice =-1
+!if Strain Guru se hai :: Baat advice aur values ki hai. Advice dene se pehle poochhna help karta hai. ^ Modern practice =-1
+%list harmony-combos | Special combinations
+!combo House 7 par pressure hai, lekin houses 1 aur 7 ke lords friends hain :: Couple jhagadta hai aur hamesha wapas saath aata hai. ^ Prasna Marga 20.34 =+3
+!combo House 7 achha hai, lekin houses 1 aur 7 ke lords enemies hain :: Bahar se life achhi dikhti hai, aur roz ki chhoti habits ko rules chahiye. ^ Prasna Marga 20.34 =~3
+!combo {Venus=strong & Moon=weak} :: Attraction hai, aur emotional safety ki kami hai. ~~ {Jupiter>Moon} ^ Modern practice =~3
+!combo {Venus=weak & Moon=strong} :: Care hai, aur romance ko plan karna hoga. ^ Modern practice =~3
+!combo {Mars@7 & Saturn>7 or Saturn@7 & Mars>7 or Mars@7 & Saturn@7} :: Gussa aur silence ek ke baad ek aate hain. Couple jaldi counsellor se mile. ~~ {Jupiter>7} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 19 =-4
+!combo {malefic@7 & Jupiter>7} :: Couple samajhdaar insaan ki baat sunta hai, isliye help kaam karti hai. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 69 =+3
+## Is topic ko kaise weigh karein
+- Houses 1 aur 7 ke lords ki dosti ka weight ek malefic se zyada hai.
+- Ek hi jagah par strain ke do signals pattern dikhate hain. Ek signal sirf habit dikhata hai.
+- Violence kabhi weigh nahi hoti. Kundli band karein, aur 112 aur 181 dein.
+## Yahi lists ek asli kundli mein
+**Kabir ki kundli.** Jo lines present hain, woh yahan apne points ke saath hain.
+%reading chart=kabir list=harmony,strain,harmony-combos
+**Jai ki kundli.** Jo lines present hain, woh yahan apne points ke saath hain.
+%reading chart=jai list=harmony,strain,harmony-combos
+====
 ## Practice
 %kundli s=225 chart=jai || **Jai** ka rising sign Cancer hai. House 1 ka lord Chandra hai, aur house 7 ka lord Shani hai.
 

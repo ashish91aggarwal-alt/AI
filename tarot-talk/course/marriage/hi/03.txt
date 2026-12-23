@@ -60,7 +60,70 @@ Bahar se Rohan ka shaadi ka house strong hai. Andar se woh careful ho sakta hai,
 
 !example Rohan ke Shukra se house 7 ginein. Shukra Libra mein hai. Libra se saatvan sign Aries hai. Aries mein koi planet nahi hai. Guru Sagittarius se Aries ko dekhta hai, kyunki Aries wahan se paanchvan sign hai. Shukra bhi ise dekhta hai. Is view se bhi use support milta hai.
 
-===
+====
+## Condition se uske matlab tak
+%list venus-state | Shukra: uska sign aur uski haalat
+!if {Venus=exalted or Venus=own} :: Partner pleasant hai, aur pyaar apne aap aata hai. ~~ {malefic>Venus} ^ Phaladeepika 10.1 =+2
+!if {Venus=debilitated} :: Insaan pyaar mein bahut kami nikaalta hai, aur use tareef karna seekhna hai. ~~ {Jupiter>Venus} ~x {D9:Venus=exalted} ^ Modern practice =-2
+!if {Venus=combust} :: Partner ki zarooratein chhoot sakti hain, isliye saath ka time plan karna hoga. ~~ {Venus=exalted or Venus=own} ^ Saral Jyotish (V.P. Goel), part 1, page 39 =-2
+!if {Venus=retrograde} :: Kareebi moments mein misunderstanding hoti hai, aur shuru ka affair toot sakta hai. ~x {Jupiter>Venus} ^ Saptarishis Astrology, volume 8, page 27 =-1
+!if {Venus@Aries,Scorpio} :: Attraction strong aur fast hai, aur patience kam hai. ~~ {Jupiter>Venus} ^ Prasna Marga 20.11 =~1
+!if {Venus@Capricorn,Aquarius} :: Pyaar serious aur loyal hai, aur dheere se bolta hai. ^ Prasna Marga 20.12 =~1
+!if Shukra do malefics ke beech mein hai :: Pyaar par dono taraf se pressure hai. ~~ {Jupiter>Venus} ^ Phaladeepika 10.1 =-1
+!if Shukra do benefics ke beech mein hai :: Pyaar safe hai. ^ Jataka Tattva K.99 =+1
+%list venus-company | Shukra ke saath kaun hai ya use kaun dekhta hai
+!if {Venus+Jupiter} :: Partner ka character achha hai, aur couple ek doosre ki respect karta hai. ^ Saravali 15.20 =+2
+!if {Venus+Mercury} :: Partner charming hai aur achha bolta hai. ^ Modern practice =+2
+!if {Venus+Moon} :: Insaan ko aasaani se pyaar ho jaata hai, aur use narmi chahiye. ^ Saptarishis Astrology, volume 8, page 28 =+2
+!if {Venus+Sun} :: Insaan ko partner se gains milte hain, aur woh in-laws ki respect karta hai. ~x {Venus=combust} ^ Jataka Parijata 8.2 =+2
+!if {Venus+Mars} :: Desire strong hai, aur insaan us par jaldi kaam karta hai. ~~ {Jupiter>Venus} ^ Saptarishis Astrology, volume 8, page 29 =~2
+!if {Venus+Saturn} :: Pyaar loyal aur careful hai, aur khulne mein time leta hai. ~~ {Jupiter>Venus} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 64 =~2
+!if {Venus+Rahu} :: Shaadi achanak ho sakti hai ya kisi custom se alag ho sakti hai. ~~ {Jupiter>Venus} ^ Graha Vichaar (H.N. Katwe), page 513 =~2
+!if {Venus+Ketu} :: Insaan ko pyaar mein zyada private space chahiye. ~~ {Jupiter>Venus} ^ Modern practice =-1
+!if {Jupiter>Venus} :: Trust aur samajh pyaar ko bachate hain. ^ Bhrigu Nandi Nadi, chart 255 =+1
+!if {Saturn>Venus} :: Insaan apne pyaar ka lamba wait karta hai. ~~ {Jupiter>Venus} ^ Saptarishis Astrology, volume 8, page 28 =-1
+!if {Mars>Venus} :: Desire jaldbaazi wale faisle karwa sakti hai. ~~ {Jupiter>Venus} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 65 =-1
+%list venus-houses | Shukra barah houses mein
+!if {Venus@1} :: Insaan romantic hai, aur partner use pyaar karta hai. ^ Bhrigu Sutras 6.1 =+2
+!if {Venus@2} :: Shaadi ke baad paisa aur comfort badhte hain. ^ Graha Vichaar (H.N. Katwe), page 276 =+2
+!if {Venus@3} :: Partner friend jaisa hai, aur match late ya alag tareeke se aa sakta hai. ^ Graha Vichaar (H.N. Katwe), page 280 =~1
+!if {Venus@4} :: Shaadi ke baad ghar aur comforts behtar hote hain. ^ Graha Vichaar (H.N. Katwe), page 285 =+2
+!if {Venus@5} :: Pyaar mein tameez aur respect hai. ^ Happiness in Married Life (D.P. Saxena), page 129 =+2
+!if {Venus@6} :: Shukra yahan pressure mein kaam karta hai, isliye chhote jhagde jaldi suljhane hain. ~~ {Jupiter>Venus} ^ Graha Vichaar (H.N. Katwe), page 293 =-2
+!if {Venus@7} :: Partner attractive, sachcha aur kind hai, aur expectations high hain. ~~ {malefic>7} ^ Hora Ratnam 3.79 =+2
+!if {Venus@8} :: Partner patient, private aur proud hai. ^ Graha Vichaar (H.N. Katwe), page 302 =~1
+!if {Venus@9} :: Partner ke through luck behtar hota hai. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 195 =+2
+!if {Venus@10} :: Kaam set hone ke baad insaan shaadi ke baare mein sochta hai, aur dono ek doosre ki position mein help karte hain. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 257 =+1
+!if {Venus@11} :: Friends match mein help karte hain, aur wishes poori hoti hain. ^ Modern practice =+1
+!if {Venus@12} :: Comfort private mein milta hai, aur kharche se jhagde ho sakte hain. ~~ {Jupiter>Venus} ^ Graha Vichaar (H.N. Katwe), page 319 =~1
+%list helpers-of-marriage | Guru, Chandra, Mangal aur Budh
+!if {Jupiter>7} :: Shaadi ko protection hai, aur mushkil signals ka bahut sa force kam ho jaata hai. ~~ {Jupiter=combust} ^ Jataka Tattva K.108 =+1
+!if {Jupiter>L7} :: Partner achhi salah sunta hai, aur couple agree karne ka rasta dhoondh leta hai. ^ Prasna Marga 20.28 =+1
+!if {Jupiter@Moon7} :: Trust se insaan ke dil ko aaram milta hai. ^ Brihat Jataka 23.1 =+2
+!if {moon=growing} :: Insaan aasaani se care deta aur leta hai. ^ Modern practice =+1
+!if {Moon+Saturn} :: Insaan feelings chhupata hai, aur shaadi late aa sakti hai. ~~ {Jupiter>Moon} ^ Jataka Parijata 8.3 =-2
+!if {Saturn>Moon} :: Logon ke beech bhi insaan akela feel karta hai, isliye pyaar ke words zaroori hain. ~~ {Jupiter>Moon} ^ Happiness in Married Life (D.P. Saxena), page 77 =-1
+!if {Moon@Taurus,Libra} :: Mind pyaar ke liye bahut sensitive hai. ^ Saptarishis Astrology, volume 8, page 27 =~1
+!if {Mars+Moon or Mars>Moon} :: Feelings jaldi garam hoti hain. ~~ {Jupiter>Moon} ^ Modern practice =-1
+!if {Mars=weak} :: Insaan seedhi baat se bachta hai, aur gussa andar jama hota hai. ^ Modern practice =-1
+!if {Mercury@7 or Mercury>7} :: Couple baat karke problems suljhata hai. ~~ {malefic@7} ^ Hora Ratnam 3.55 =+1
+%list love-combos | Special combinations
+!combo {Venus=weak & Jupiter>Venus} :: Insaan pyaar par doubt se shuru karta hai, aur dheere dheere steady partner banta hai. ^ Prasna Marga 20.28 =+3
+!combo {Venus=strong & L7=weak} :: Attraction aasaan hai, aur saath mein ghar banane mein zyada mehnat lagti hai. ~~ {Jupiter>L7} ^ Brihat Parashara Hora Shastra 18.2 =~3
+!combo {Venus=weak & L7=strong} :: Partner achha hai, aur insaan ko is rishte ko enjoy karna seekhna hai. ^ Brihat Parashara Hora Shastra 18.1 =~3
+!combo {Venus=strong & L7=strong} :: Pyaar aur shaadi ek doosre ko support karte hain. ^ Brihat Parashara Hora Shastra 18.1 =+5
+!combo {Venus+Mars & Jupiter>Venus} :: Strong passion aisi energy ban jaata hai jise couple achhe se use karta hai. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 64 =+3
+!combo {Venus+Mars & Venus+Rahu} :: Strong desire se jaldi mein choice ho sakti hai, isliye thoda wait karna help karta hai. ~~ {Jupiter>Venus} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 64 =-3
+!combo {Saturn>Venus & Saturn>Moon} :: Insaan ko jaldi lagta hai ki use pyaar nahi mil raha, aur shaadi ko time aur support chahiye. ~~ {Jupiter>Venus or Jupiter>Moon} ^ Happiness in Married Life (D.P. Saxena), page 77 =-3
+!combo {Jupiter>7 & Jupiter@Moon7} :: Do jagah se protection dikhta hai, isliye couple mushkil time ke baad achhe se sambhal jaata hai. ^ Brihat Jataka 23.1 =+4
+## Is topic ko kaise weigh karein
+- Pehle Shukra ka sign dekhein, phir uske saath ke planets, aur house sabse baad mein.
+- Shukra aur house 7 ka lord alag baat bolein, to Shukra pyaar ke baare mein bolta hai, aur lord shaadi ke baare mein.
+- Guru ki ek nazar do chhote strain signals se zyada repair karti hai.
+## Yahi lists ek asli kundli mein
+**Rohan ki kundli.** Jo lines present hain, woh yahan apne points ke saath hain.
+%reading chart=rohan list=venus-state,venus-company,venus-houses,helpers-of-marriage,love-combos
+====
 ## Practice
 %kundli s=235 chart=vikram || **Vikram** ka rising sign Leo hai. Pehle teen questions ke liye yeh kundli use karein.
 

@@ -51,7 +51,54 @@ Sign yeh bhi dikhata hai ki partner life ko kaise leta hai. Signs teen type ke h
 
 Rohan ke liye house 7 ka lord Sagittarius mein hai. Iske trine signs Aries aur Leo hain. Guru Cancer mein exalted hota hai. Is verse se chaar signs milte hain: Sagittarius, Aries, Leo aur Cancer. Yeh saare signs ka ek third hai. Bahut log chance se hi isme fit ho jaayenge, isliye sign match na ho to achha rishta mana mat karein.
 
-===
+====
+## Condition se uske matlab tak
+%list rising-lords | Aam strong point aur aam weak point
+!if {rising=Aries & Venus=strong} :: Partner tez insaan ki life mein charm aur balance laata hai. ^ Modern practice =+3
+!if {rising=Aries & Venus=weak} :: Insaan jaldi karta hai, aur partner ko lagta hai ki uski baat suni nahi gayi. ^ Modern practice =-3
+!if {rising=Taurus & Mars=strong} :: Partner loyal aur passionate hai, aur family ko bachata hai. ^ Modern practice =+3
+!if {rising=Taurus & Mars=weak} :: Paisa aur gussa saath aate hain, kyunki Mangal house 12 ka bhi lord hai. ^ Modern practice =-3
+!if {rising=Gemini & Jupiter=strong} :: Partner ki values hain aur woh career mein help karta hai, kyunki Guru house 10 ka bhi lord hai. ^ Modern practice =+3
+!if {rising=Gemini & Jupiter=weak} :: Advice criticism jaisi lagti hai, aur kaam ghar ka time le leta hai. ^ Modern practice =-3
+!if {rising=Cancer & Saturn=strong} :: Partner responsible hai, aur rishta tikta hai. ^ Modern practice =+3
+!if {rising=Cancer & Saturn=weak} :: Doori aur slow badlaav couple ka test lete hain, kyunki Shani house 8 ka bhi lord hai. ^ Modern practice =-3
+!if {rising=Leo & Saturn=strong} :: Partner mehnati aur fair hai. ^ Modern practice =+3
+!if {rising=Leo & Saturn=weak} :: Duties aur behas badhti hain, kyunki Shani house 6 ka bhi lord hai. ^ Modern practice =-3
+!if {rising=Virgo & Jupiter=strong} :: Partner achha ghar banata hai, kyunki Guru house 4 ka bhi lord hai. ^ Modern practice =+3
+!if {rising=Virgo & Jupiter=weak} :: Ghar ke baare mein expectations boli nahi jaati. ^ Modern practice =-3
+!if {rising=Libra & Mars=strong} :: Partner active hai aur paise mein support karta hai, kyunki Mangal house 2 ka bhi lord hai. ^ Modern practice =+3
+!if {rising=Libra & Mars=weak} :: Sakht words couple ko hurt karte hain. ^ Modern practice =-3
+!if {rising=Scorpio & Venus=strong} :: Partner loving hai, aur private life khush hai, kyunki Shukra house 12 ka bhi lord hai. ^ Modern practice =+3
+!if {rising=Scorpio & Venus=weak} :: Kharche aur secrets trust ko disturb karte hain. ^ Modern practice =-3
+!if {rising=Sagittarius & Mercury=strong} :: Partner clever hai aur career mein help karta hai, kyunki Budh house 10 ka bhi lord hai. ^ Modern practice =+3
+!if {rising=Sagittarius & Mercury=weak} :: Partner restless hai, aur chhoti baat debate ban jaati hai. ^ Modern practice =-3
+!if {rising=Capricorn & Moon=strong} :: Partner caring hai aur family ke kareeb hai. ^ Modern practice =+3
+!if {rising=Capricorn & Moon=weak} :: Mood badalta hai, aur insaan ko pyaar ki kami lagti hai. ^ Modern practice =-3
+!if {rising=Aquarius & Sun=strong} :: Partner honourable aur confident hai. ^ Modern practice =+3
+!if {rising=Aquarius & Sun=weak} :: Pride aur authority se jhagde hote hain. ^ Modern practice =-3
+!if {rising=Pisces & Mercury=strong} :: Partner intelligent hai aur achha ghar banata hai, kyunki Budh house 4 ka bhi lord hai. ^ Modern practice =+3
+!if {rising=Pisces & Mercury=weak} :: Chinta aur criticism ghar ki shaanti disturb karte hain. ^ Modern practice =-3
+%list kind-of-7 | House 7 ka sign kis type ka hai
+!if {rising=movable} :: House 7 ka sign bhi movable hai, isliye partner active hai, aur shaadi life mein movement laati hai. ^ Prasna Marga 20.52 =~1
+!if {rising=fixed} :: House 7 ka sign bhi fixed hai, isliye partner steady hai aur apni opinion lambe time tak rakhta hai. ^ Prasna Marga 20.52 =~1
+!if {rising=dual} :: House 7 ka sign bhi dual hai, isliye partner adjust karta hai, aur ek se zyada serious match ho sakte hain. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 29 =~1
+!if {rising=Aquarius,Gemini,Libra} :: House 7 fire sign hai, isliye partner direct aur warm hai. ^ Prasna Marga 20.4 =+1
+!if {rising=Scorpio,Pisces,Cancer} :: House 7 earth sign hai, isliye partner practical hai aur paise mein careful hai. ^ Prasna Marga 20.4 =+1
+!if {rising=Sagittarius,Aries,Leo} :: House 7 air sign hai, isliye partner ko baatein aur friends chahiye. ^ Prasna Marga 20.4 =+1
+!if {rising=Capricorn,Taurus,Virgo} :: House 7 water sign hai, isliye partner ko feelings aur family chahiye. ^ Prasna Marga 20.4 =+1
+%list rising-combos | Special combinations
+!combo {rising=Taurus & Venus<>Mars} :: Attraction strong hai, aur couple kareeb rehta hai. ^ Modern practice =+4
+!combo {rising=Cancer & Venus+Saturn} :: Serious insaan ko lamba chalne wala pyaar milta hai. ^ Modern practice =+4
+!combo {rising=Cancer,Leo & Mars@1,2,4,7,8,12} :: In do signs ke liye Mangal special helper hai, isliye Mangal dosha ki heat mild hai. ^ Modern practice =+3
+!combo {rising=Gemini,Virgo & Jupiter@7} :: Guru apne hi sign mein hai, isliye partner honourable hai aur shaadi steady hai. ^ Brihat Parashara Hora Shastra 18.1 =+5
+!combo {rising=Pisces & Venus>Saturn} :: Shukra aur Shani aamne saamne hain, isliye couple ko pyaar aur time bachana hoga. ~~ {Jupiter>Venus} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 65 =-3
+## Is topic ko kaise weigh karein
+- Sign partner ka style batata hai, lord quality batata hai, aur house ke planets detail dete hain.
+- Sign aur wahan baitha planet alag bolein, to pehle planet ki baat karein, kyunki uska asar zyada strong hai.
+## Yahi lists ek asli kundli mein
+**Rohan ki kundli.** Jo lines present hain, woh yahan apne points ke saath hain.
+%reading chart=rohan list=rising-lords,kind-of-7,rising-combos
+====
 ## Practice
 ?? Kisi ka rising sign Capricorn hai. House 7 ka sign aur lord batayein. :: House 7 Cancer hai, aur uska lord Chandra hai.
 ?? Kis rising sign mein Mangal house 7 aur house 12 ka lord hai? :: Taurus rising mein. House 7 Scorpio hai, aur house 12 Aries hai.

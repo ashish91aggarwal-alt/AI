@@ -80,6 +80,53 @@ Pratyantar dasha antardasha ka ek hissa hai. App ise print karta hai. Iski lengt
 !caution Is level se koi ek week na batayein. Birth time kuch minute galat ho, to yeh chhoti dates kai din ya weeks khisak jaati hain.
 
 ====
+## Condition se uske matlab tak
+%list dasha-link | Kaun sa period shaadi la sakta hai
+!if {dasha=L7} :: Yeh shaadi ka main period hai. ~~ {L7=combust} ^ Phaladeepika 10.12 =+3
+!if {dasha=Venus} :: Zyadatar kundliyon mein shaadi possible hai. ~~ {Venus=combust} ^ Jataka Parijata 18.158 =+3
+!if Dasha ka lord house 7 mein hai :: Yeh shaadi ka main period hai. ^ Phaladeepika 10.13 =+3
+!if Dasha ka lord house 7 ko dekhta hai :: Shaadi possible hai. ^ Phaladeepika 10.13 =+1
+!if Dasha ka lord house 7 ke lord ke saath hai :: Shaadi possible hai. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 26 =+2
+!if {dasha=L2} :: Shaadi possible hai, kyunki nayi family shuru hoti hai. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 29 =+2
+!if {dasha=L11} :: Ek wish poori hoti hai, isliye shaadi possible hai. ^ K.P. Reader 6 (K.S. Krishnamurti), house 7 =+2
+!if {dasha=Moon} :: Shaadi tab possible hai jab Chandra ka shaadi se ek aur link ho. ^ Phaladeepika 19.7 =+1
+!if {dasha=Jupiter} :: Blessings aur family badhne ko support hai. ^ Jataka Parijata 18.110 =+1
+!if {dasha=L9} :: Pehle ke periods shaadi na laaye hon, to achha luck ab support karta hai. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 29 =+1
+!if {dasha=L10} :: Is period mein shaadi late aa sakti hai, jab kaam set ho jaaye. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 29 =+1
+!if {dasha=Rahu & Rahu@7 or dasha=Rahu & Rahu>7 or dasha=Rahu & Venus+Rahu} :: Shaadi possible hai aur achanak aa sakti hai. ^ Modern practice =~3
+!if {dasha=L6} :: Service ya jhagde aage aa jaate hain. ^ Modern practice =-2
+!if {dasha=L12} :: Doori ya kharche aage aa jaate hain. ^ Modern practice =-1
+%list dasha-quality | Period ki quality
+!if {dasha=L7 & L7=strong} :: Is period ki shaadi khush hai aur respect laati hai. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 25 =+4
+!if {dasha=L7 & L7=weak} :: Is period mein couple ko patience aur clear words chahiye. ~~ {Jupiter>L7} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 25 =-3
+!if {dasha=L7 & L1+L7} :: Shaadi lucky hai, aur travel likely hai. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 22 =+4
+!if {dasha=L7 & L2+L7} :: Shaadi se paisa badhta hai. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 22 =+4
+!if {dasha=L7 & L5+L7} :: Love shaadi ban jaata hai, ya family khushi laati hai. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 23 =+4
+!if {dasha=L7 & L7+L6} :: Jhagde ya loan par dhyan chahiye. ~~ {Jupiter>L7} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 23 =-4
+!if {dasha=L7 & L7+L9} :: Shaadi achha luck aur learning laati hai. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 24 =+4
+!if {dasha=L7 & L7+L10} :: Kaam aur shaadi ek doosre ki help karte hain. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 24 =+4
+!if {dasha=L7 & L7+L11} :: Partner ke through friends aur gains aate hain. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 25 =+4
+!if {dasha=L7 & L7+L12} :: Couple doosre country mein reh sakta hai. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 25 =~3
+%list dasha-when | Period mein kab
+!if Dasha ka lord benefic hai aur achhe house mein hai :: Result period ke shuru mein aata hai. ^ Jataka Parijata 14.30 =+1
+!if Dasha ka lord achha hai, lekin uska house hard hai :: Result period ke beech mein aata hai. ^ Jataka Parijata 14.30 =~1
+!if Dasha ka lord malefic hai aur hard house mein hai :: Result end ke paas aata hai. ^ Jataka Parijata 14.30 =-1
+!if Antardasha ka lord mahadasha ke lord se house 1, 4, 5, 7, 9, 10 ya 11 mein hai :: Dono planets ek doosre ki help karte hain. ^ Uttara Kalamrita 6.23 =+2
+!if Antardasha ka lord mahadasha ke lord se house 6, 8 ya 12 mein hai :: Result mehnat ya delay ke saath aata hai. ^ Uttara Kalamrita 6.23 =-2
+%list dasha-combos | Special combinations
+!combo {dasha=L7 & dasha=Venus} :: Is period mein shaadi ke dono main planets hissa lete hain. ^ Phaladeepika 10.12 =+5
+!combo Mahadasha ka lord aur antardasha ka lord dono marriage planets hain :: Period strong hai. Transit wale months chunein. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 26 =+5
+!combo Mahadasha ke lord ka koi link nahi hai, lekin antardasha ka lord house 7 ka lord hai :: Period possible hai. Transit mein strong support dhoondhein. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 26 =+3
+!combo Mahadasha ka lord marriage planet hai, lekin antardasha ka lord house 6 ka lord hai :: Baatein shuru hokar ruk jaati hain, isliye agli antardasha behtar hai. ^ Modern practice =~4
+!combo Dasha ke dono lords sirf houses 1, 6 aur 10 se jude hain :: In saalon mein kaam aur apni life pehle aati hai. ^ K.P. Reader 6 (K.S. Krishnamurti), house 7 =-4
+!combo Dasha achhi hai, lekin promise halka hai :: Achhi meetings hoti hain, aur result ke liye mehnat chahiye. ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 26 =~3
+## Is topic ko kaise weigh karein
+- Mahadasha ka lord permission deta hai, aur antardasha ka lord months decide karta hai.
+- Period sirf wahi la sakta hai jiska birth kundli mein promise hai.
+## Yahi lists ek asli kundli mein
+**Rohan ki kundli.** Jo lines present hain, woh yahan apne points ke saath hain.
+%reading chart=rohan list=dasha-link,dasha-quality,dasha-combos
+====
 ## Practice
 %kundli s=225 chart=kabir || Kabir ke periods neeche diye gaye hain.
 %data ads_kabir

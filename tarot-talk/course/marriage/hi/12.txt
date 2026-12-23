@@ -57,6 +57,51 @@ Bolne se pehle help dhoondhein. Lagbhag har kundli mein kuch na kuch help hoti h
 Kuch log bina shaadi ke khush hain. Kundli shaadi ko duty nahi banati. Agar client sirf family ki tension ki wajah se aaya hai, to wahi padhein jo client khud poochhta hai. Baaki chhod dein.
 
 ====
+## Condition se uske matlab tak
+%list promise-yes | Promise ko support karne wale signals
+!if {L7=strong} :: Shaadi ka promise strong hai. ^ Brihat Parashara Hora Shastra 18.1 =+3
+!if {L7@angle or L7@trine} :: Promise bina zyada mehnat ke sach hota hai. ~~ {malefic>L7} ^ Phaladeepika 10.1 =+3
+!if {L7@7 or L7>7} :: House apna promise nibhata hai. ^ Phaladeepika 10.1 =+3
+!if {benefic@7} :: Partner achha hai, aur ghar achha chalta hai. ~~ {malefic@7} ^ Phaladeepika 10.1 =+2
+!if {Jupiter>7} :: Ek heavy hard signal ka force kam ho jaata hai. ^ Prasna Marga 20.28 =+1
+!if {Venus=strong} :: Pyaar ummeed ko zinda rakhta hai. ^ Phaladeepika 10.1 =+1
+!if {benefic@Moon7} :: Chandra se bhi promise confirm hota hai. ^ Brihat Jataka 23.1 =+2
+!if {D9:L1=strong} :: Insaan andar se shaadi ke liye ready hai. ^ Happiness in Married Life (D.P. Saxena), page 74 =+1
+!if {D9:L7=strong} :: Navamsha promise ko confirm karta hai. ^ Modern practice =+3
+!if House 7 ke lord se houses 2, 7 aur 11 mein benefics hain :: Shaadi satisfaction laati hai. ^ Phaladeepika 10.10 =+2
+%list promise-effort | Mehnat maangne wale signals
+!if {L7=weak} :: Insaan ko active hokar dhoondhna hoga aur dhyan se choose karna hoga. ~~ {Jupiter>L7} ~x {D9:L7=strong} ^ Modern practice =-3
+!if {L7@6,8,12} :: Shaadi se pehle duty, badlaav ya doori aati hai. ~~ {Jupiter>L7} ~x {L7=own or L7=exalted} ^ Brihat Parashara Hora Shastra 18.2 =-3
+!if {malefic@7} :: Achhe chances kam hain, isliye unhe dhyan chahiye. ~~ {benefic>7} ~x {L7@7} ^ Phaladeepika 10.4 =-2
+!if {Venus=weak} :: Insaan pyaar par bahut jaldi doubt karta hai. ~~ {Jupiter>Venus} ^ Phaladeepika 10.4 =-1
+!if {Saturn>Venus & Saturn>Moon} :: Insaan khud ko rokta hai ya akela feel karta hai. ~~ {Jupiter>Moon} ^ Happiness in Married Life (D.P. Saxena), page 77 =-2
+!if {Rahu@7 & malefic>7} :: Search confusing hai, aur facts check karne hain. ~~ {Jupiter>7} ^ Happiness in Married Life (D.P. Saxena), page 77 =-3
+!if {Moon@7 & Saturn@7} :: Low mood shaadi ki wish kam karta hai. ~~ {Jupiter>7} ^ How to Judge a Horoscope (B.V. Raman), volume 2, page 19 =-3
+!if {Venus@7 & Mercury@7 & malefic>7} :: Insaan decide nahi kar paata. ~~ {Jupiter>7} ^ Happiness in Married Life (D.P. Saxena), page 76 =-2
+!if {L6@7 & L8@7} :: Duties aur badlaav promise ko disturb karte hain. ~~ {Jupiter>7} ^ Phaladeepika 10.4 =-4
+%list promise-repair | Promise ko repair karne wale signals
+!if House 7 ka lord birth par weak hai, lekin Navamsha mein strong hai :: Halka promise mixed ho jaata hai, aur mixed promise clear ho jaata hai. ^ Prasna Marga 20.27 =+3
+!if House 7 ke lord ka debilitation cancel hota hai :: Pehle saal mushkil hain, aur uske baad success aati hai. ^ Phaladeepika 7.26 =+2
+!if {benefic@1,4,10} :: Sahi time par log insaan ko support karte hain. ^ Phaladeepika 10.1 =+1
+%list promise-combos | Special combinations
+!combo {L7=strong & Venus=strong & benefic@7} :: Shaadi ka promise saaf hai. ^ Phaladeepika 10.1 =+5
+!combo {L7=exalted & L1@7} :: Shaadi khush hai, aur family badhti hai. ^ Brihat Parashara Hora Shastra 18.15 =+5
+!combo {L7=weak & Venus=weak & malefic@7} :: Promise halka hai, aur patience chahiye. ~~ {Jupiter>7 or Jupiter>L7} ^ Phaladeepika 10.4 =-5
+!combo {L7=weak & L7>7} :: Promise ko mixed bolein, aur batayein ki lord apne house ko kya support deta hai. ^ Phaladeepika 10.1 =~4
+!combo {L7=weak & Jupiter>L7} :: Elders ya teachers se help aati hai, aur promise behtar hota hai. ^ Prasna Marga 20.28 =+3
+!combo Vote 1 haan hai, aur vote 2 nahi hai :: Shaadi likely hai, aur couple ko closeness par kaam karna hoga. ^ Modern practice =~4
+!combo Vote 1 nahi hai, aur vote 2 haan hai :: Search lambi hai, aur shaadi achhi hai. ^ Modern practice =~4
+!combo Dono votes haan hain, aur Guru house 7 ko touch karta hai :: Promise bahut clear hai. Seedha timing par jaayein. ^ Prasna Marga 20.28 =+5
+## Is topic ko kaise weigh karein
+- Do votes pehle aate hain. Points unhe samjhate hain aur batate hain ki pehle kya bolna hai.
+- Baaki har signal grade ko sirf ek step badalta hai. Ek chhota signal clear promise ko halka nahi kar sakta.
+- Faisla insaan ki wish karti hai. Insaan shaadi na chahe, to press na karein.
+## Yahi lists ek asli kundli mein
+**Vikram ki kundli.** Jo lines present hain, woh yahan apne points ke saath hain.
+%reading chart=vikram list=promise-yes,promise-effort,promise-repair,promise-combos
+**Leela ki kundli.** Jo lines present hain, woh yahan apne points ke saath hain.
+%reading chart=leela list=promise-yes,promise-effort,promise-repair,promise-combos
+====
 ## Practice
 %kundli s=230 chart=jai hl=7b || **Jai** ka rising sign Cancer hai. Navamsha mein uske house 7 ka lord vargottama hai.
 
