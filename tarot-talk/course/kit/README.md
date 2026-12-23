@@ -6,6 +6,7 @@ Read `RULES.md` before writing a word.
 2. For a course that follows the basic course, set `"knowsBasic": true` and list its own new words in `lexicon.json`, for example `[["pada lagna","pada lagnas?"]]`. The checker then wants each word explained with `[[word|meaning]]` before it is used.
 3. Charts: put `charts.json` in the course folder and point `"charts"` to that folder. `../basic/charts.json` holds the 20 made-up people of the basic course (Rohan, Meera, Kabir and others). New people: `charts.py`. Then run `python3 score.py <folder>`.
 4. Own tables: `facts.js` next to the pages, `module.exports=M=>({name:()=>["| A | B |","| 1 | 2 |"]})`, printed with `%data name`.
+   Own page parts: `comps.js` next to the pages, `module.exports=(K,M,W)=>({name:(text,format)=>html})`, used as `%name text`. Own styles: `book.css` next to the pages.
 5. Build: `export NODE_PATH=$(npm root -g); node make.js ../<course>/en` (whole book) or `... 3-4 part` (chapters 3 and 4 as `part.pdf`). The PDF goes to `../<course>/out/`.
 6. Look: `./sheet.sh book.pdf look.png 7 40 1-35`.
 

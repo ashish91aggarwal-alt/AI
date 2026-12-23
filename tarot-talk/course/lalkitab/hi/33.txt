@@ -1,0 +1,48 @@
+@ch 33 | Sahi remedy chuniye | Achhe remedy ka reason aap do sentences mein samjha sakte hain. Is chapter mein wahan tak pahunchne ka raasta hai.
+@can client ki problem se ek remedy tak pahunchna; poora reason likhna; birth ke din aur time ke planet ko use karna; galat remedy ko politely mana karna
+>> Bahut log ek list kholte hain, "house 6 mein Shani" dhoondhte hain aur jo likha hai woh karne lagte hain. Yeh kisi anjaan insaan ki medicine lene jaisa hai. Pehle dekhiye ki problem kis planet se aa rahi hai.
+## Chhe steps ka raasta
+%steps Problem ek line mein likhiye :: "Paisa aata hai, par tikta nahi hai." || Problem ka house dhoondhiye :: Jo paisa tikta hai woh house 2 ka hai. || Disturb karne wala planet dhoondhiye :: House ke planets, uska owner aur enemy ki nazar dekhiye. || Dekhiye ki yeh badal sakta hai ya nahi :: Kya result doubtful hai, ya planet soya hai? Fixed ho, to uske helper par jaaiye. || Tareeka chuniye :: Chapter 32 ke chaar tareeke use kijiye. || Reason likhiye :: Problem, planet, rule aur kaam ka naam likhiye.
+## Problem aur uska house
+| Problem | Pehle kaun sa house | Phir kya check karein |
+| Paisa tikta nahi hai. | 2 | 11 aur 12 |
+| Income der se aati hai. | 11 | 3 |
+| Kaam mein direction nahi hai. | 10 | 2 |
+| Ghar mein shanti nahi hai. | 4 | Chandra |
+| Couple mein jhagda hota hai. | 7 | Shukra |
+| Bachchon ko padhai mein help chahiye. | 5 | Guru |
+| Opponents aur chhote jhagde disturb karte hain. | 6 | Budh, Ketu |
+| Neend kam hai aur kharch zyada hai. | 12 | Rahu |
+| Darr aur achanak changes disturb karte hain. | 8 | Mangal, Chandra |
+| Family mein respect weak hai. | 9 | Guru |
+| Confidence kam hai. | 1 | Surya |
+| Bhai aur padosi mushkil hain. | 3 | Mangal, Budh |
+## Example 1: Rohan paisa save nahi kar pata
+%teva who=rohan s=260 hl=2y || House 2 khaali hai. // House 8 bhi khaali hai, isliye house 2 ko koi planet nahi dekhta. Savings ka house soya hai.
+%steps Problem :: Rohan achha kamata hai, par bank mein kuch nahi tikta. || House :: House 2 khaali hai aur soya hai. || Planet :: Chandra house 2 ko jagata hai. Uska Chandra house 4 mein Rahu ke saath hai. || Kya yeh badal sakta hai? :: Chandra ka result remedy ke liye hamesha khula hota hai. || Tareeka :: Woh Chandra ka kaam karta hai. Disturb karne wala saathi Rahu hai, jo clear soch ko weak karta hai. || Reason :: Savings ka house soya hai, Chandra use jagata hai, aur Chandra ko khud shanti chahiye kyunki Rahu uske saath hai.
+!remedy Lal Kitab 1952, page 95. Lal Kitab ke Arman (1940), sections 62 and 94 :: Rohan 43 din tak har subah maa ya kisi buzurg ka blessing leta hai. Salary ke din woh kharch se pehle ek fixed chhota part save karta hai. Isme kharch nahi hai.
+!example Rohan ke page par likha hai: "Aapke chart mein savings ka house khaali hai, aur koi planet use nahi dekhta. Chandra use jagata hai. Aapka Chandra Rahu ke saath hai, isliye chinta aur achanak ideas aapki pocket khaali karte hain. 43 din tak subah maa ke blessing se shuru kijiye, aur salary ke din savings pehle nikaliye."
+## Example 2: Tara ko steady income chahiye
+%teva who=tara s=260 hl=11y,3y || House 11 khaali hai, aur koi planet use nahi dekhta kyunki house 3 bhi khaali hai. // Guru house 11 ko jagata hai.
+Tara ka Guru house 2 mein hai, jo Guru ka fixed house hai. Yeh strong hai, isliye yeh patient nahi hai. Yeh doctor hai. Uska kaam ise use karna hai: woh regular kuch sikhati hai, paise ki baat par apna promise rakhti hai aur family ke ek buzurg ki respect karti hai. Woh yellow cheezein nahi deti, kyunki use apne Guru ki zaroorat hai.
+## Birth ke din aur time ka planet
+Books har insaan ke liye ek aur helper deti hain. Yeh weekday aur birth time se aata hai.
+%data lk_time
+^ Goswami and Vashisth, Lal Kitab, pages 164 and 165
+%steps Weekday ka planet dhoondhiye :: Rohan Friday ko janma, isliye yeh Shukra hai. || Time ka planet dhoondhiye :: Woh shaam 7:10 par, sunset ke paas janma, isliye yeh Rahu hai. || Time ke planet ko din ke planet ke fixed house mein rakhiye :: Shukra ka fixed house 7 hai. || Is house ke liye din ke planet ko helper banaiye :: House 7 ki baaton mein problem ho, to Shukra ka kaam Rohan ki help karta hai.
+!example Meera bhi Friday ko janmi, sunrise ke thik baad. Time ka planet Guru hai, aur house phir 7 hai. Partnership mushkil ho, to Shukra ka kaam help karta hai: saaf kapde, pyaar ke words aur partner ki respect.
+## Galat remedy ko mana kijiye
+| Client poochta hai | Aapka jawab |
+| "Kaun sa gemstone ise solve karega?" | "Main gemstone nahi batata. Lal Kitab mein free kaam hain, aur unme se ek aapke chart mein fit hota hai." |
+| "Kya main is list ke saare remedies kar loon?" | "Ek kaafi hai. Das karenge, to pata nahi chalega ki kisne help ki." |
+| "Kisi ne kaha ki roz river mein coins daalne hain." | "Utna hi paisa us insaan ko dijiye jise khana chahiye. River saaf rehti hai, aur kisi tak help pahunchti hai." |
+| "Kya aap paisa lekar mere liye remedy karenge?" | "Nahi. Aapko ya blood relative ko karna hai. Isme lagbhag koi kharch nahi hai." |
+| "Kya isse court case jeet jaayenge?" | "Koi remedy case ka faisla nahi karta. Apne lawyer se baat kijiye. Legal aid ka number 15100 hai." |
+====
+## Practice
+%teva who=dev s=260 || Dev kehta hai ki ghar mein shor hai aur use wahan aaram nahi milta. Chandra aur Shukra house 4 mein hain.
+?? Aap pehle kaun sa house check karenge? :: Aap house 4 check karenge.
+?? Kya Chandra wahan weak hai? :: Nahi. House 4 uska own aur fixed house hai, isliye woh strong hai.
+?? Use kaun disturb karta hai? :: House 4 ki nazar house 10 ke Guru par jaati hai, par Guru wapas nahi dekhta. Usi house ka Shukra Chandra ko enemy maanta hai, isliye comfort aur care do taraf kheenchte hain.
+?? Chandra aur Shukra ke pair ki help kaun sa planet karta hai? :: 1941 ki book mein Budh ka naam hai. House 6 mein Budh ka result fixed hai, isliye 1940 ki book ke rule se aap Guru par jaate hain.
+?? Aap kaun sa kaam chunenge? :: Aap buzurg ki respect aur har shaam ghar mein ek shant, fixed hour chunenge, 43 din ke liye.

@@ -14,6 +14,8 @@ const LV=(B.levels||["Start"]).map((n,i)=>[TH.levels?TH.levels[i]:i%2?shade(TH.m
 const CD=path.resolve(BD,B.charts||"."),CJ=f=>fs.existsSync(CD+"/"+f)?JSON.parse(fs.readFileSync(CD+"/"+f)):{};
 const load=(f,d)=>fs.existsSync(BD+"/"+f)?JSON.parse(fs.readFileSync(BD+"/"+f)):d;
 const M=require("./master")(B.lang||"en",CJ("score.json"));if(fs.existsSync(BD+"/facts.js"))Object.assign(M.DATA,require(BD+"/facts.js")(M));
+// a book may also bring its own page parts: comps.js, module.exports=(K,M,W)=>({name:(text,format)=>html}), and its own book.css
+if(fs.existsSync(BD+"/comps.js"))Object.assign(K.C,require(BD+"/comps.js")(K,M,W));
 const ST=JSON.parse(fs.readFileSync(`${__dirname}/style-${B.lang||"en"}.json`)),SX=load("style.json",{});
 const STYLE={spelling:{...ST.spelling,...SX.spelling},banned:[...ST.banned,...(SX.banned||[])]};
 // a course for students who finished the basic course sets "knowsBasic": true and lists only its own new words in lexicon.json
@@ -87,7 +89,7 @@ if(!NOLINT)stream.forEach((s,ix)=>{if(s.def){for(const [k,re] of LEX)if(new RegE
 const fdir=__dirname+"/fonts";
 const face=(fam,pkg,w,sub="latin",st="normal")=>`@font-face{font-family:"${fam}";font-weight:${w};font-style:${st};src:url(data:font/woff2;base64,${fs.readFileSync(`${fdir}/${pkg}-${sub}-${w}-${st}.woff2`).toString("base64")})}`;
 const fonts=[face("Cinzel","cinzel",600),face("Cinzel","cinzel",700),...[400,500,600,700].map(w=>face("Poppins","poppins",w)),face("Noto Sans Symbols","noto-sans-symbols",500,"symbols")].join("\n");
-const css=`:root{--main:${TH.main};--deep:${TH.deep};--gold:${TH.gold};--shine:${TH.shine};--paper:${TH.paper}}`+fs.readFileSync(__dirname+"/book.css","utf8")+(B.css||"");
+const css=`:root{--main:${TH.main};--deep:${TH.deep};--gold:${TH.gold};--shine:${TH.shine};--paper:${TH.paper}}`+fs.readFileSync(__dirname+"/book.css","utf8")+(B.css||"")+(fs.existsSync(BD+"/book.css")?fs.readFileSync(BD+"/book.css","utf8"):"");
 const cover=K.wheel(235,{gold:TH.shine,pale:"#fbf3da"});
 (async()=>{
  const b=await chromium.launch(),p=await b.newPage({viewport:{width:794,height:1123}});
