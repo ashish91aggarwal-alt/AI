@@ -15,6 +15,7 @@ for f in sorted(glob.glob(src+"/[0-9]*.txt")):
         if l.startswith("!rule "):
             s=l[6:l.index(" ::")];rules+=1;trad+=l[6:l.index(" ::")] in("Common tradition","Common parampara");s+="; Kalaprakasika 13" if "Kalaprakasika 13" in l else ""
         elif l.startswith("!remedy ") and " :: " in l: s=l[8:l.index(" ::")]
+        elif re.match(r"!(if|combo) ",l): s=l.rsplit(" ^ ",1)[1].rsplit(" =",1)[0]
         elif l.startswith("^ "): s=l[2:]
         else: dot=True;s=". ".join(re.findall(r"\(([^()]*)\)",l))+" . "+(l if re.search(r"Kalaprakasika 13|Rigveda|Yavanajataka|Tetrabiblos",l) else "")
         pos=list(names.finditer(s))
