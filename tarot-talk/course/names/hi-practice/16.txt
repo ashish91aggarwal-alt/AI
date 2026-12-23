@@ -64,6 +64,22 @@ Client yeh sentences bolta hai. Likhiye ki aap kya answer denge, ek ya do kind a
 @@ | 4 | "Best naam pehle se registered hai. Kya hum ek letter badal sakte hain?" | Please aisa mat kijiye. Customers dono shops mein confuse honge, aur yeh legal problem ban sakti hai. |
 @@ | 5 | "Mera business nahi badh raha. Kya naam galat hai?" | Pehle product, price aur accounts dekhiye. Naam check karna easy hai, lekin reason bahut kam baar naam hota hai. |
 @@ | 6 | "Yeh mera personal year 4 hai. Main nayi job ko mana kar dungi." | Saal sirf ek theme deta hai. Job achhi hai, to le lijiye, aur apna time achhe se plan kijiye. |
+%sheet easy | 34 | 15 | Kaun si remedy fit hoti hai?
+Har client ke liye course ke numbered set se ek remedy choose kijiye. Uska number likhiye, aur ek sentence mein bataiye ki woh kyun fit hoti hai.
+| Number{11/104} | Client kehta hai{44} | Meri remedy aur mera reason |
+| 1 | "Mere papers mein mera naam teen spellings mein hai." | |
+| 2 | "Mere naye ghar se 8 aata hai, aur main paise de chuka hoon." | |
+| 3 | "Main har dikhne wala number count karti hoon, aur thak jaati hoon." | |
+| 4 | "Main aur mera cousin sirf trust par shop shuru kar rahe hain." | |
+| 5 | "Mera Mulank 2 hai, aur main har din alag time par soti hoon." | |
+| 6 | "Main aise town mein ja raha hoon jahan main kisi ko nahi jaanta." | |
+@@ | Number{11} | Client kehta hai{44} | Ek achhi remedy |
+@@ | 1 | "Mere papers mein mera naam teen spellings mein hai." | Remedy {r:onespelling} se ek ke baad ek saare papers mein ek hi spelling aati hai. |
+@@ | 2 | "Mere naye ghar se 8 aata hai, aur main paise de chuka hoon." | Remedy {r:housename} ghar ko friendly naam deti hai, aur family wahin rehti hai. |
+@@ | 3 | "Main har dikhne wala number count karti hoon, aur thak jaati hoon." | Remedy {r:stopcount} mann ko counting se rest deti hai. |
+@@ | 4 | "Main aur mera cousin sirf trust par shop shuru kar rahe hain." | Remedy {r:agreement} paise aur friendship ko likhkar protect karti hai. |
+@@ | 5 | "Mera Mulank 2 hai, aur main har din alag time par soti hoon." | Remedy {r:num2} sone ka fixed time maangti hai, aur yeh number 2 ki habit hai. |
+@@ | 6 | "Main aise town mein ja raha hoon jahan main kisi ko nahi jaanta." | Remedy {r:trialstay} se insaan pehle rent ke room mein rehkar town ko try karta hai. |
 %sheet medium | 1 to 9 | 15 | Sahi tareeka dhoondhiye: numbers
 %drill wrong ch=1,2,3,4,5,6,7,8,9 n=7 seed=311
 %sheet medium | 1 to 9 | 15 | Sahi tareeka dhoondhiye: numbers, doosra round

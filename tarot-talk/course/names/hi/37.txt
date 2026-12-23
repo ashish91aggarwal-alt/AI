@@ -1,51 +1,213 @@
-@ch 37 | Ready reference | Client ke saath baithte time aapko jo tables chahiye, woh sab yahan ek saath hain.
-@can har value kuch seconds mein dhoondh payenge
-## Letters aur numbers
-%data alpha
-%data letters
-## Friends aur dhyan wale numbers
-%data friends
-## Mulank aur Bhagyank ke best numbers
-Left column mein Mulank hai. Top row mein Bhagyank hai.
-%data pairs
+@ch 37 | Clients: naam aur family | Chaar log naam ki asli chinta lekar aate hain, aur har case pehle question se remedy tak padha jaata hai.
+@can nau parts mein poori consultation kar payenge; names, numbers aur birth chart ek saath padh payenge; sirf is course ke set se remedies choose kar payenge
+>> Ab tak aapne names, stars aur numbers calculate kiye. Asli life mein yeh sab ek pareshan insaan ke saath aata hai. Is chapter mein aur agle chapter mein aap reader ke paas baithte hain. Yeh log imaginary hain, lekin unke questions roz ki life se aate hain.
+%steps Suniye. :: Questions client ke hi words mein likhiye. || Calculate kijiye. :: Birth numbers, name numbers aur chart banaiye. || Padhiye. :: Sirf woh houses dekhiye jo question se jude hain. || Time dekhiye. :: Mahadasha, antardasha aur transit dekhiye. || Weigh kijiye aur answer dijiye. :: Dono sides jodiye, har question ka answer dijiye, aur remedy {p34} se lijiye.
+## Clients ke liye chart ki chhoti list
+Names aur numbers life ka chhota hissa dikhate hain. Kaam, ghar aur shaanti ke liye aap birth chart dekhte hain. Is chhoti list mein woh conditions hain jo in do chapters ke clients ke liye chahiye.
+%list clientwork | Chart mein kaam aur paisa
+!if {L10@1} :: Insaan learning aur apne kaam se achha naam banata hai. ^ Brihat Parashara Hora Shastra 24.109 =+3
+!if {L10@2} :: Kaam se income aati hai aur family mein respect milti hai. ^ Brihat Parashara Hora Shastra 24.110 =+3
+!if {L10@11} :: Kaam se gains hote hain, aur honest log help karte hain. ^ Brihat Parashara Hora Shastra 24.119 =+3
+!if {L2@11} :: Steady effort se income aur achha naam milta hai. ^ Brihat Parashara Hora Shastra 24.23 =+3
+!if {L2@12} :: Paisa aane se zyada tezi se jaata hai, isliye savings ko fixed plan chahiye. ^ Brihat Parashara Hora Shastra 24.24 =-3
+!if {Sun@10} :: Insaan kaam mein nazar aata hai aur responsibility utha sakta hai. ^ Saravali 30.11 =+2
+!if {Moon@10} :: Public ya koi senior mahila kaam mein help karti hai. ^ Saravali 30.23 =+2
+!if {Jupiter@10} :: Kaam ki achhi shuruaat se respect milti hai. ^ Saravali 30.59 =+2
+!if {Saturn@10} :: Responsible position aur tikne wali respect dikhti hai. ^ Saravali 30.83 =+2
+!if {Sun@1} :: Insaan brave hai aur respect chahta hai. ^ Saravali 30.2 =+2
+!if {dasha=Rahu} :: Mann tez bhaagta hai, isliye exact facts galat promises se protect karte hain. ^ Phaladeepika 19.14 =-2
+!if {dasha=Mercury} :: Learning, friends aur trade aage aate hain. ^ Phaladeepika 21.33 =+2
+%list clienthome | Chart mein ghar, partner aur shaanti
+!if {L1@11} :: Insaan steady gains karta hai aur achhi qualities ke liye jaana jaata hai. ^ Brihat Parashara Hora Shastra 24.11 =+3
+!if {L1@6} :: Insaan ko opposition milta hai, aur woh service ke through seekhta hai. ^ Brihat Parashara Hora Shastra 24.6 =-3
+!if {L4@1} :: Insaan ko mother se learning aur khushi milti hai. ^ Brihat Parashara Hora Shastra 24.37 =+3
+!if {L4@6} :: Bachpan ka ghar shaant nahi tha, aur insaan baad mein shaant ghar banata hai. ^ Brihat Parashara Hora Shastra 24.42 =-3
+!if {L4@7} :: Insaan achha padha likha hai aur badi meetings mein shaant rehta hai. ^ Brihat Parashara Hora Shastra 24.43 =~3
+!if {L5@7} :: Insaan ko respect milti hai, aur woh doosron ki help karta hai. ^ Brihat Parashara Hora Shastra 24.55 =+3
+!if {L7@3} :: Marriage apna effort maangti hai, aur insaan brothers aur sisters ke kareeb rehta hai. ^ Mansagari 3 =~3
+!if {L9@11} :: Gains time ke saath badhte hain, aur insaan bade logon ki respect karta hai. ^ Brihat Parashara Hora Shastra 24.107 =+3
+!if {L12@2} :: Insaan achhi cheezon par kharch karta hai aur meetha bolta hai. ^ Brihat Parashara Hora Shastra 24.134 =+3
+!if {Venus@7} :: Partner loving hai, aur rishte se comfort milta hai. ^ Saravali 30.68 =+2
+!if {Mercury@7} :: Partner ke saath khuli baat achha kaam karti hai. ^ Saravali 30.44 =+2
+!if {Venus@11} :: Friends aur help karne wale log gains aur comfort laate hain. ^ Saravali 30.72 =+2
+!if {Rahu@7} :: Insaan barabar ke partner ke saath life share karna seekhta hai. ^ Modern practice =~2
+!if {Jupiter>1} :: Achhi advice sahi time par aati hai. ^ Phaladeepika 15.1 =+1
+### Special combinations
+!combo {Moon+Jupiter} :: Insaan friendship mein sachcha hai, aur wisdom mann ko support karti hai. ^ Saravali 15.10 =+4
+!combo {L10@11 & dasha=L10} :: Is time mein kaam aur income ek saath aage badhte hain. ^ Modern practice =+4
+%clientlist
+@client sudha | Sudha, 33, nurse, isi saal shaadi hui | Meri mother-in-law chahti hain ki main apna naam badal doon. Kya yeh zaroori hai?
+%step ask
+Sudha Trivedi ki shaadi saat months pehle Nitin Pathak se hui. Woh Vadodara ke ek hospital mein kaam karti hain, aur unke saare papers mein Sudha Trivedi likha hai. Unki mother-in-law ne ek guest se suna ki purana naam naye ghar mein ladaai laata hai. Ab dono ke beech bahut kam baat hoti hai. Sudha teen questions poochhti hain. Kya unhe naam badalna chahiye? Kya dono ke numbers ladte hain? Ghar kab shaant hoga?
+!tip Sudha "naam" kehti hain, lekin woh respect ki bhi baat kar rahi hain. Dono baatein likh lijiye.
+%step make
+%make chart=sudha
+### Unke numbers
+%data bd_16_5_1993
+%data pd_SUDHA_TRIVEDI__SUDHA_PATHAK__SUDHA_TRIVEDI_PATHAK
+Mulank 7 ke liye best numbers 7, 1 aur 2 hain, aur number 5 easy hai. Teeno forms se 6, 4 aur 9 aata hai.
+| Form{30} | Number | Mulank 7 ke liye |
+| Sudha Trivedi | 6 | Iska koi khaas link nahi hai. |
+| Sudha Pathak | 4 | Yeh 7 ke friends mein hai, lekin 4 serious number hai, isliye ise neutral ginte hain. |
+| Sudha Trivedi Pathak | 9 | Iska koi khaas link nahi hai. |
+Koi form bura nahi hai, aur koi form bahut behtar nahi hai. Isliye number is question ka decision nahi le sakta.
+%step read
+Naam ke liye aapko numbers chahiye. Ghar ke liye aap house 7 aur uska lord dekhte hain. House 10, house 7 se fourth house hai, isliye yeh husband ki mother ko dikhata hai.
+| Hum kahan dekhte hain{24} | Hum kya dekhte hain | Iska matlab |
+| House 7 | House 7 mein Scorpio hai, aur wahan Rahu baithe hain. | Marriage se alag habits wali family milti hai, aur Sudha naye tareeke seekhti hain. |
+| House 7 ka lord | Mangal house 3 mein debilitated hai, jo baat cheet ka house hai. | Words weak jagah hain. Chhote aur teekhe sentences dono ko hurt karte hain. |
+| House 10 | Shani house 10 mein apne sign mein hai, aur Chandra saath mein hai. | Mother-in-law strict hain aur bahut si duties sambhalti hain. Sudha unki baat dil par le leti hain. |
+| Shukra | Shukra house 11 mein exalted hai, aur house 1 ka lord bhi hai. | Sudha pyaar se milti hain, aur unke achhe friends hain. Yeh unki sabse badi strength hai. |
+| Guru | Guru house 5 mein hai aur house 1 ko dekhta hai. | Achhi advice unhe sahi time par milti hai. |
+| Unka first name | Sudha se 19 aur 1 aata hai, jo 7 ka friend hai. | Jo naam sab bulate hain, woh unke liye friendly hai. |
+%step dasha
+%dashas chart=sudha
+Budh house 2 aur house 5 ka lord hai, aur house 1 mein baitha hai. House 2 family aur speech ka house hai, isliye in saalon ka topic family hai. Mangal ki antardasha 15 January 2027 tak hai. Mangal house 7 ka lord hai aur baat cheet ke house mein weak hai, isliye abhi teekhe words sunai dete hain. Phir Rahu ki antardasha August 2029 tak chalti hai. Rahu house 7 mein hai, isliye Sudha nayi family ke tareeke dheere dheere seekhti hain.
+%step gochar
+%gochar chart=sudha
+Sudha apni Sade Sati ke aakhri part mein hain, kyunki Shani unke Chandra se house 2 mein hai. Yeh part family aur words ke baare mein hai. Shani 3 June 2027 ko Aries mein jaata hai. Woh 20 October 2027 se 23 February 2028 tak Pisces mein wapas aata hai, aur uske baad Sade Sati khatam hoti hai. Guru 25 January 2027 tak Chandra se house 7 mein hai. Family ke saath shaant baat ke liye 15 se 25 January tak ke din sabse achhe hain.
+%step weigh
+Pehle hum naam ka question weigh karte hain. Sudha naam rakhna chahti hain, kaam mein sab ise jaante hain, aur family pressure daalti hai.
+%reading list=spousename rows=1,6,9
+Ab hum chart ko ghar aur partner ke liye weigh karte hain.
+%reading chart=sudha list=clienthome
+Unki wish aur unka kaam purane naam ko support karte hain. Family ka pressure asli hai, isliye answer pyaar se kehna hoga.
+%step answer
+!ask High | Kya mujhe apna naam badalna zaroori hai? :: Nahi. Aapki wish pehla rule hai, aur aapke purane naam ka number bura nahi hai. Hospital ke saare papers mein bhi yahi naam hai.
+!ask High | Kya hamare numbers ladte hain? Unka birthday 8 June hai. :: Nahi. Aapka number 7 hai aur unka 8. Inka koi khaas link nahi hai, aur yeh achhe rishte ko nahi rokta. Number 8 pyaar ko duty se dikhata hai, aur number 7 hurt hone par chup ho jaata hai. Aap dono intezaar karte hain ki pehle doosra bole.
+!ask Medium | Hamara ghar kab shaant hoga? :: Pehla aaraam June 2027 ke baad aata hai, aur February 2028 ke baad chart saaf taur par soft hota hai. Aapko tab tak rukne ki zaroorat nahi hai. 15 se 25 January ke beech ki baat cheet ko achha support hai.
+!caution Is situation mein har client ko yeh bataiye: dhamki, paise ki demand ya violence ho, to women's helpline 181 par call kijiye. Yeh kabhi chart ka question nahi hai.
+%step remedy
+%pick wishline :: Yeh bina ladaai ke unki wish ko protect karti hai, aur baat cheet ke house mein weak Mangal ki help karti hai. || elderhour :: House 10 ka Shani aise bade ko dikhata hai jo respect chahte hain. || num7 :: Mulank 7 apni chinta chhupata hai, isliye woh ek insaan ko bataati hain ki woh kya mehsoos karti hain.
+%step close
+!example "Sudha, please apna naam rakhiye. Ladaai ka reason naam nahi hai. Aapki mother-in-law respect chahti hain, aur aap bhi respect chahti hain. Is week unse ek purani recipe poochhiye. Naam ki baat aaye, to apna ek shaant sentence boliye aur smile kijiye. Chhah weeks baad aaiye aur mujhe bataiye ki ghar kaisa lagta hai."
+@client baby | Hetal aur Jay Bhatt, solah din ki beti ke parents | Hum apni beti ka kaun sa naam rakhein?
+%step ask
+Hetal aur Jay ki beti 7 December 2026 ko subah 6:40 baje Ahmedabad mein paida hui. Dono parents ko Tejasvi naam bahut pasand hai. Grandmother Tulsi chahti hain, aur ek aunt Tejal suggest karti hain. Mother thaki hui thin, isliye family barahvan din nahi kar payi. Woh teen questions poochhte hain. Kaun sa naam suit karta hai? Kya yeh bura hai ki barahvan din nikal gaya? Grandmother ko kya mil sakta hai?
+!tip Chhote bachche ke liye aap sirf star, birth numbers aur names padhte hain. Aap parents ko bachche ka fate nahi bataate.
+%step make
+%make chart=baby
+### Naam ka letter aur numbers
+%data qt_baby
+%data bd_7_12_2026
+%data pd_TEJASVI__TEJAL__TULSI
+%data pd_TEJASVI_BHATT__TEJAL_BHATT__TULSI_BHATT
+%step read
+| Hum kahan dekhte hain{24} | Hum kya dekhte hain | Iska matlab |
+| Star | Chandra Vishakha ke quarter 3 mein hai. | Naam ka letter Te hai. |
+| Tejasvi | Yeh Te se shuru hota hai. Isse 21 aur 3 aata hai, aur poore naam se 10 aur 1. | Letter bilkul sahi hai. Poore naam se 1 aata hai, jo Mulank 7 ka friend hai. |
+| Tejal | Yeh Te se shuru hota hai. Isse 14 aur 5 aata hai, aur poore naam se 12 aur 3. | Letter bilkul sahi hai, aur 5 easy hai. Poora naam neutral hai. |
+| Tulsi | Yeh Tu se shuru hota hai, jo quarter 2 ki sound hai. Isse 17 aur 8 aata hai, aur poore naam se 15 aur 6. | Sound usi star ki hai, aur dono numbers neutral hain. |
+| Chandra | Chandra house 12 mein strong Shukra ke saath hai. | Bachchi bahut kuch mehsoos karti hai, aur kindness uske dil ke kareeb hai. Parents ke liye yeh ek achha sentence hai. |
+%step dasha
+%dashas chart=baby
+Pehli mahadasha birth star ke lord se aati hai. Vishakha ka lord Guru hai, isliye bachchi ki life Guru ki mahadasha mein shuru hoti hai. Birth ke time iska ek hissa nikal chuka tha. Itne chhote bachche ke liye yeh periods ghar ka mood dikhate hain: Guru aur Shukra care, blessings aur relatives ki baat karte hain.
+%step gochar
+%gochar chart=baby
+Kuch din ke bachche ke liye transit lagbhag birth chart jaisa hi hota hai. Ise sirf naming ke din ke liye use kijiye. Guru 25 January 2027 tak Chandra ko support karta hai, isliye family in weeks mein ek din choose kar sakti hai. Star, tithi aur weekday {p16} ki list se choose hote hain.
+%step weigh
+Hum Tejasvi naam ko weigh karte hain. Iska letter sahi hai, dono numbers friendly ya easy hain, aur dono parents ko yeh bahut pasand hai.
+%reading list=childname rows=1,7,8,9,11
+Ab hum Tulsi ko weigh karte hain, jo grandmother ki wish hai.
+%reading list=childname rows=2,12
+%step answer
+!ask High | Hum apni beti ka kaun sa naam rakhein? :: Tejasvi pehli choice hai. Letter uske star se aata hai, poora naam uske birth number ka friend hai, aur aap dono ko yeh bahut pasand hai.
+!ask High | Kya yeh bura hai ki barahvan din nikal gaya? :: Nahi. Books mein doosre din bhi diye gaye hain. Mother ko rest mil jaaye, tab achhe star wala ek din choose kijiye.
+!ask Medium | Meri mother Tulsi naam ke liye udaas hain. Hum kya kar sakte hain? :: Tulsi mein usi star ki sound hai, isliye yeh pooja wala naam ho sakta hai. Grandmother ise sabse pehle bolengi, aur pyaar se use karengi.
+%step remedy
+%pick twonames :: Tejasvi roz ki life ke liye hai, aur Tulsi pooja ke liye. || namestory :: Parents likhte hain ki kaun sa naam kisne choose kiya aur kyun. || elderhour :: Grandmother family mein Tulsi plant ki story sunaati hain.
+%step close
+!example "Aapki beti ke liye ek pyaara naam taiyaar hai. Use Tejasvi bulaiye. Pooja mein grandmother ko Tulsi bolne dijiye. January mein ek shaant din choose kijiye, jab aap sab achhe se so chuke hon."
+@client shobha | Shobha, 52, ghar par clothes silti hain | Maine teen baar apni spelling badli hai. Kya main phir se badloon?
+%step ask
+Shobha Sinha Patna mein house number 26 mein rehti hain. Pichhle chaar saal mein unhone teen nayi spellings ke paise diye hain. Bank mein Shobhaa Sinha likha hai, electricity bill mein Shobbha Sinha, aur identity card mein Shobha Sinha. Unhe ab bhi achhi neend nahi aati. Ab wahi adviser kehta hai ki unke house ka number bhi dangerous hai, aur phir se paise maangta hai. Woh teen questions poochhti hain. Kya unhe fourth spelling chahiye? Kya house 26 unke liye bura hai? Unka mann kab halka hoga?
+!tip Numbers se shuru mat kijiye. Pehle poochhiye ki neend kab se kharab hai, aur unki help kaun karta hai.
+%step make
+%make chart=shobha
+### Unke numbers
+%data bd_26_10_1974
+%data pd_SHOBHA_SINHA__SHOBHAA_SINHA__SHOBBHA_SINHA
+%data num_26
+%step read
+| Hum kahan dekhte hain{24} | Hum kya dekhte hain | Iska matlab |
+| Birth ka naam | Shobha se 23 aur 5 aata hai, aur poore naam se 11 aur 2. | First name Mulank 8 ke liye friendly hai. Poora naam neutral hai. Change ka koi reason kabhi nahi tha. |
+| Paise dekar li hui spellings | Shobhaa Sinha se 3 aata hai, aur Shobbha Sinha se 4. | Pehli spelling friendly hai, aur doosri Mulank 8 ke liye dhyan wala number hai. Advice bina kisi system ke badalti rahi. |
+| House 26 | Isse 8 aata hai. | Yeh Mulank 8 ke liye dhyan wala number hai, aur woh wahan gyarah saal se achhe se reh rahi hain. |
+| House 1 aur uska lord | Shukra house 1 ka lord hai, aur house 6 mein hai. Wahan chaar planets hain. | Woh subah se raat tak doosron ke liye kaam karti hain aur khud ko bhool jaati hain. |
+| House 4 aur uska lord | Surya house 4 ka lord hai. Woh house 6 mein debilitated hai. | Unki andar ki shaanti thaki hui hai, isliye rest spelling se zyada zaroori hai. |
+| Chandra | Chandra house 10 mein strong hai, aur Guru uske saath hai. | Chinta ke neeche ek clear aur kind mann hai. |
+%step dasha
+%dashas chart=shobha
+Budh ki mahadasha 2013 se chal rahi hai. Budh house 6 mein hai aur weak hai, isliye soch gol gol ghoomti hai. Budh words aur spelling ka bhi ruler hai, aur isiliye chinta ne naam ko pakda hai. Guru ki antardasha 21 August 2027 tak hai. Guru unke Chandra ke saath hai, isliye honest help lene ka yeh achha time hai.
+%step gochar
+%gochar chart=shobha
+Shani Chandra se house 2 mein hai. Yeh Sade Sati ka aakhri part hai, aur yeh family aur paise ki baat karta hai. Shani 3 June 2027 ko Aries mein jaata hai aur 20 October 2027 se 23 February 2028 tak ek baar wapas aata hai. Guru 25 January 2027 tak Chandra se house 7 mein hai, aur 26 June se 26 November 2027 tak is jagah par wapas aata hai.
+%step weigh
+Pehle naam. Unhe apna birth ka naam pasand hai, papers mein alag spellings hain, woh teen baar naam badal chuki hain, aur ek adviser paise maangta hai.
+%reading list=ownname rows=1,5,9,11,15
+Phir ghar. Family wahan kai saal se achhe se reh rahi hai, aur ghar ka naam number ko balance kar sakta hai.
+%reading list=homefit rows=7,11
+Phir chart.
+%reading chart=shobha list=clienthome,clientwork
+Naam ka answer clear hai: koi naya change nahi. Ghar ne khud ko prove kiya hai. Chart mein Guru ke saath achha Chandra, thake hue house 6 ke saamne khada hai.
+%step answer
+!ask High | Kya mujhe fourth spelling chahiye? :: Nahi. Aapka birth ka naam kabhi bura nahi tha. Saare papers mein wapas Shobha Sinha karwaiye, jaise identity card mein hai, aur naam ke liye phir kisi ko paise mat dijiye.
+!ask High | Kya house 26 mere liye bura hai? :: Nahi. Aap wahan gyarah saal se achhe se reh rahi hain, isliye ghar ne khud ko prove kiya hai. Aap chahein, to ghar ko ek friendly naam dijiye. Anand Kunj se 12 aur 3 aata hai, aur 3 aapke best numbers mein se ek hai.
+!ask Medium | Mera mann kab halka hoga? :: Chart August 2027 tak zyada help dikhata hai, aur pressure ka time February 2028 mein khatam hota hai. Aapki neend ko kisi date ka intezaar nahi karna chahiye, isliye please isi week doctor se miliye.
+%step remedy
+%pick realhelp :: Unhe kaafi time se achhi neend nahi aayi hai, aur yeh sabse pehle aata hai. || stopcount :: Unka Budh counting se thak gaya hai. || onespelling :: Unke papers mein teen spellings hain. || housename :: Anand Kunj se 3 aata hai, jo Mulank 8 ke liye best number hai.
+%step close
+!example "Shobha, aapke naam mein koi problem nahi hai. Aap thaki hui hain, kyunki aap sabka khayal rakhti hain. Please isi week doctor se miliye. Saat din tak koi number count mat kijiye. Uske baad har month ek paper theek karwaiye. Agli spelling ka paisa aapka apna hai."
+@client devansh | Devansh, 25, hotel mein kaam karne wale singer | Main kaun sa stage name loon?
+%step ask
+Devansh Rawat Dehradun ke ek hotel ke reception par kaam karte hain. Shaam ko woh pahaadon ke folk songs gaate hain, aur unke videos ko pehle listeners mil gaye hain. Ek studio January khatam hone se pehle unka stage name chahta hai. Woh teen questions poochhte hain. Unhe kaun sa stage name lena chahiye? Kya woh hotel chhod sakte hain? Kya unhe lucky name ke liye paise dene chahiye?
+!tip Artist se poochhiye ki listeners pehle se kaun sa naam use karte hain. Aksar aadha answer yahi hota hai.
+%step make
+%make chart=devansh
+### Unke numbers
+%data bd_15_11_2001
+%data pd_DEVANSH_RAWAT__DEV_RAWAT__DEVANSH_SAGAR__DEV_GEET
+%step read
+| Hum kahan dekhte hain{24} | Hum kya dekhte hain | Iska matlab |
+| Devansh Rawat | Isse 7 aata hai. | Iska Mulank 6 se koi khaas link nahi hai. |
+| Dev Rawat | Isse 11 aur 2 aata hai. | Iska koi khaas link nahi hai, aur 11 kehta hai ki promises check kijiye. |
+| Devansh Sagar | Isse 3 aata hai. | Number 3, 6 ka friend hai, aur bolne aur gaane ko suit karta hai. |
+| Dev Geet | Isse 14 aur 5 aata hai. | Number 5 easy hai, lekin naam music shop jaisa lagta hai. |
+| House 3 aur uska lord | Budh house 3 ka lord hai. Woh house 7 mein Shukra ke saath strong hai. | House 3 artist ki awaaz aur haath dikhata hai. Woh logon tak easily pahunchte hain. |
+| Shukra | Shukra house 7 mein apne sign mein hai. | Art aur charm is chart ke asli talents hain. |
+| House 10 | Mangal house 10 mein exalted hai. | Woh mehnat kar sakte hain aur stage par khade ho sakte hain. |
+| Chandra | Chandra house 8 mein debilitated hai. | Bure comments unhe bahut hurt karte hain, isliye unhe rest aur ek achha friend chahiye. |
+%step dasha
+%dashas chart=devansh
+Budh unki awaaz ka ruler hai, aur Shukra unki art ka. Dono house 7 mein hain, jo public ka house hai. Isliye January 2029 tak ka time music ko bahut suit karta hai. Yeh stage name ke number se zyada strong hai.
+%step gochar
+%gochar chart=devansh
+Guru 25 January 2027 ko unke Chandra se house 9 mein jaata hai, aur 26 June 2027 tak wahan rehta hai. Yeh paanch months pehli release ko support karte hain. Shani rising sign se house 12 mein hai, isliye kharcha badh sakta hai. Bade loan se chhota studio behtar hai.
+%step weigh
+Hum Devansh Sagar naam ko weigh karte hain. Number unke Mulank ko suit karta hai, yeh public wale friendly numbers mein hai, phone par spelling bataaye bina bola ja sakta hai, aur har app mein free hai.
+%reading list=secondname rows=3,4,6,8
+Ab hum unke public kaam ke liye chart ko weigh karte hain.
+%reading chart=devansh list=clienthome,clientwork
+Dono readings unhe support karti hain. Weak Chandra is case ka "lekin" hai.
+%step answer
+!ask High | Main kaun sa stage name loon? :: Devansh Sagar lijiye. Isse 3 aata hai, jo aapke 6 ka friend hai, aur aapka apna first name bana rehta hai. Papers mein Devansh Rawat hi rahega.
+!ask Medium | Kya main hotel chhod sakta hoon? :: Abhi nahi. Time January 2029 tak aapke music ko support karta hai, lekin shuruaat mein kharcha zyada hai. Jab singing se chhah months tak mahine ka kharcha nikal aaye, tab chhodiye.
+!ask High | Kya mujhe lucky name ke liye paise dene chahiye? :: Nahi. Aapko abhi bina fees ke apna naam mil gaya hai. Yeh paisa ek achhi recording mein lagaiye.
+%step remedy
+%pick register :: Studio ke print karne se pehle woh har app mein naam dhoondhte hain. || threeears :: Teen anjaan log Devansh Sagar ko ek baar sunkar likhte hain. || num2 :: Unka Chandra weak hai, isliye neend aur ek kind insaan unhe bure comments se protect karte hain.
+%step close
+!example "Devansh, Devansh Sagar naam lijiye. Aaj hi saare apps check kijiye, aur naam reserve kar lijiye. Abhi hotel ki job rakhiye, aur pehla song January ke end aur June ke beech release kijiye. Bure comments wale dinon mein jaldi so jaaiye aur mother ko call kijiye."
 ===
-## Compound numbers, kuch words mein
-| Easy{33} | Mixed{33} | Dhyan chahiye |
-| 10 wheel of fortune hai. | 13 change laata hai. | 11 promises check karne ko kehta hai. |
-| 15 charm deta hai. | 14 movement aur paisa laata hai. | 12 limits maangta hai. |
-| 17 peace deta hai. | 20 naye purpose ki call hai. | 16 second plan maangta hai. |
-| 19 Surya hai. | 30 soch deta hai. | 18 likhe hue agreements maangta hai. |
-| 21 crown hai. | 31 soch aur doori deta hai. | 22 second opinion maangta hai. |
-| 23 royal star hai. | 51 achanak progress deta hai. | 26 loans mein dhyan maangta hai. |
-| 24 help laata hai. | | 28 savings maangta hai. |
-| 25 experience se strength deta hai. | | 29 clear facts maangta hai. |
-| 27 authority deta hai. | | 43 doosri spelling maangta hai. |
-| 32 bahut saare logon ko saath laata hai. | | |
-| 37 achhi friendship deta hai. | | |
-%data alias
-===
-## Stars ki sounds
-%data syll1
-===
-%data syll2
-===
-## Signs, groups aur vowels
-%data signsyl
-%data groups
-===
-%data swara
-%data stages
-## Colours aur din
-| Number | Colours | Achhe din |
-| 1 | Yellow, golden, brown | Sunday, Monday |
-| 2 | Green, cream, white | Monday, Sunday, Friday |
-| 3 | Violet, light purple, purple | Thursday, Friday, Tuesday |
-| 4 | Grey, electric blue | Saturday, Sunday, Monday |
-| 5 | Light grey, white, light shades | Wednesday, Friday |
-| 6 | Blue, rose, pink | Tuesday, Thursday, Friday |
-| 7 | Light green, white, yellow | Sunday, Monday |
-| 8 | Dark grey, dark blue, purple | Saturday, Sunday, Monday |
-| 9 | Red, rose, dark red | Tuesday, Thursday, Friday |
-^ Cheiro, Book of Numbers, page 37 se page 64
-!mistake Saari tables ek hi din mein yaad karna. :: Pehle letters ki values aur friends yaad kijiye. Baaki table mein dekhiye.
-!point Friends wali table woh table hai jo aap sabse zyada use karenge.
+!together Client naam rakhna chahta hai, aur family pressure daalti hai :: Support pressure se bada hai. Insaan ki wish answer hai, aur family ko respect doosre tareeke se milti hai. ^ Modern practice
+!together Insaan kai baar paise de chuka hai aur ab bhi dara hua hai :: Pressure bahut bada hai. Har change band kijiye, aur insaan ko asli help ke paas bhejiye. ^ Modern practice
+!together Number, chart aur time agree karte hain, jaise Devansh ke case mein :: Support bahut bada hai. Haan boliye, aur dhyan ka ek point bataiye. ^ Modern practice
+!together Family ki do sides ko do alag names pasand hain :: Dono kareeb hain. Ek naam roz ki life ke liye hai, aur doosra pooja ke liye. ^ Paraskara Grihya Sutra 1.17
+!mistake Pareshan client ko chart ki saari details batana. :: Woh teen facts choose kijiye jo question ka answer dete hain.
+!mistake Parents ko chhote bachche ka fate batana. :: Letter, number aur ek pyaara sentence dijiye.
+!mistake Aap aisi remedy dete hain jo set mein nahi hai. :: Sirf numbered set se choose kijiye. Kuch fit na ho, to koi remedy mat dijiye.
+!point Har consultation mein wahi nau parts hote hain.
+!point Pehle chinta, phir naam, phir number.
+!point Dasha time ka topic dikhati hai, aur transit dikhata hai ki time kaisa lagta hai.
+?? Sudha ke teen forms se 6, 4 aur 9 aata hai. Number decision kyun nahi leta? :: Kisi bhi form ka Mulank 7 se khaas link nahi hai, isliye unki wish decision leti hai.
+?? Married mahila apni mother-in-law ke baare mein poochhti hai. House 10 kya dikhata hai? :: Yeh house 7 se fourth house hai, isliye husband ki mother ko dikhata hai.
+?? Shobha ko kaafi time se achhi neend nahi aayi. Kaun si remedy pehle aati hai? :: Remedy {r:realhelp} pehle aati hai: woh doctor se baat karti hain.

@@ -1,51 +1,213 @@
-@ch 37 | Ready reference | All tables that you need at the table with a client stand together here.
-@can find every value in a few seconds
-## Letters and numbers
-%data alpha
-%data letters
-## Friends and care numbers
-%data friends
-## Best numbers for Mulank and Bhagyank
-The left column shows the Mulank. The top row shows the Bhagyank.
-%data pairs
+@ch 37 | Clients: names and family | Four people come with a real worry about a name, and each one is read from the first question to the remedy.
+@can lead a full consultation in nine parts; read names, numbers and the birth chart together; choose remedies only from the set of this course
+>> Until now you calculated names, stars and numbers. In real life all of them come together with a person who is worried. In this chapter and in the next one you sit beside the reader. The people are made up, and their questions come from daily life.
+%steps Listen. :: Write the questions in the words of the client. || Calculate. :: Make the birth numbers, the name numbers and the chart. || Read. :: Look only at the houses that belong to the question. || Time. :: Look at the mahadasha, the antardasha and the gochar. || Weigh and answer. :: Add both sides, answer every question, and take the remedy from {p34}.
+## A short chart list for the clients
+Names and numbers show a small part of life. For work, home and peace you look at the birth chart. This short list has the conditions that you need for the clients of the two chapters.
+%list clientwork | Work and money in the chart
+!if {L10@1} :: The person builds a good name through learning and own work. ^ Brihat Parashara Hora Shastra 24.109 =+3
+!if {L10@2} :: Work brings income and respect in the family. ^ Brihat Parashara Hora Shastra 24.110 =+3
+!if {L10@11} :: Work brings gains, and honest people help. ^ Brihat Parashara Hora Shastra 24.119 =+3
+!if {L2@11} :: Steady effort brings income and a good name. ^ Brihat Parashara Hora Shastra 24.23 =+3
+!if {L2@12} :: Money goes out faster than it comes in, so savings need a fixed plan. ^ Brihat Parashara Hora Shastra 24.24 =-3
+!if {Sun@10} :: The person is seen at work and can carry responsibility. ^ Saravali 30.11 =+2
+!if {Moon@10} :: The public or a woman in charge helps the work. ^ Saravali 30.23 =+2
+!if {Jupiter@10} :: A good start at work brings honour. ^ Saravali 30.59 =+2
+!if {Saturn@10} :: A responsible position and lasting respect are shown. ^ Saravali 30.83 =+2
+!if {Sun@1} :: The person is brave and wants to be respected. ^ Saravali 30.2 =+2
+!if {dasha=Rahu} :: The mind runs fast, so exact facts protect from wrong promises. ^ Phaladeepika 19.14 =-2
+!if {dasha=Mercury} :: Learning, friends and trade come to the front. ^ Phaladeepika 21.33 =+2
+%list clienthome | Home, partner and peace in the chart
+!if {L1@11} :: The person gains steadily and is known for good qualities. ^ Brihat Parashara Hora Shastra 24.11 =+3
+!if {L1@6} :: The person meets opposition and learns through service. ^ Brihat Parashara Hora Shastra 24.6 =-3
+!if {L4@1} :: The person receives learning and happiness from the mother. ^ Brihat Parashara Hora Shastra 24.37 =+3
+!if {L4@6} :: The early home was not calm, and the person builds a peaceful home later. ^ Brihat Parashara Hora Shastra 24.42 =-3
+!if {L4@7} :: The person is well educated and is quiet in big meetings. ^ Brihat Parashara Hora Shastra 24.43 =~3
+!if {L5@7} :: The person is honoured and helps others. ^ Brihat Parashara Hora Shastra 24.55 =+3
+!if {L7@3} :: Marriage asks for own effort, and the person stays close to brothers and sisters. ^ Mansagari 3 =~3
+!if {L9@11} :: Gains grow with time, and the person honours elders. ^ Brihat Parashara Hora Shastra 24.107 =+3
+!if {L12@2} :: The person spends on good things and speaks sweetly. ^ Brihat Parashara Hora Shastra 24.134 =+3
+!if {Venus@7} :: The partner is loving, and the relationship brings comfort. ^ Saravali 30.68 =+2
+!if {Mercury@7} :: An open talk with the partner works well. ^ Saravali 30.44 =+2
+!if {Venus@11} :: Friends and helpers bring gain and comfort. ^ Saravali 30.72 =+2
+!if {Rahu@7} :: The person learns to share life with an equal. ^ Modern practice =~2
+!if {Jupiter>1} :: Good advice comes at the right time. ^ Phaladeepika 15.1 =+1
+### Special combinations
+!combo {Moon+Jupiter} :: The person is a firm friend, and wisdom supports the mind. ^ Saravali 15.10 =+4
+!combo {L10@11 & dasha=L10} :: This is a time in which work and income move forward together. ^ Modern practice =+4
+%clientlist
+@client sudha | Sudha, 33, a nurse who married this year | My mother-in-law wants me to change my name. Must I do it?
+%step ask
+Sudha Trivedi married Nitin Pathak seven months ago. She works in a hospital in Vadodara, and all her papers say Sudha Trivedi. Her mother-in-law heard from a visitor that the old name brings quarrels into the new home. Now the two women hardly speak. Sudha asks three things. Must she change her name? Do the numbers of the two women fight? When will the home become calmer?
+!tip Sudha says "name", but she also speaks about respect. Write down both.
+%step make
+%make chart=sudha
+### Her numbers
+%data bd_16_5_1993
+%data pd_SUDHA_TRIVEDI__SUDHA_PATHAK__SUDHA_TRIVEDI_PATHAK
+The best numbers for Mulank 7 are 7, 1 and 2, and number 5 is easy. The three forms give 6, 4 and 9.
+| Form{30} | Number | For Mulank 7 |
+| Sudha Trivedi | 6 | It has no special link. |
+| Sudha Pathak | 4 | It belongs to the friends of 7, but 4 is a serious number, so it counts as neutral. |
+| Sudha Trivedi Pathak | 9 | It has no special link. |
+No form is bad, and no form is much better. So the number cannot decide this question.
+%step read
+For the name you need the numbers. For the home you look at house 7 and its lord. House 10 is the fourth house from house 7, so it shows the mother of the husband.
+| Where we look{24} | What we see | What it means |
+| House 7 | Scorpio is in house 7, and Rahu sits there. | Marriage brings a family with other habits, and Sudha learns new ways. |
+| The lord of house 7 | Mars is debilitated in house 3, the house of talk. | Words are the weak place. Short and sharp sentences hurt both sides. |
+| House 10 | Saturn is in its own sign in house 10, together with the Moon. | The mother-in-law is strict and carries many duties. Sudha takes her words to heart. |
+| Venus | Venus is exalted in house 11, and it is also the lord of house 1. | Sudha is warm and has good friends. This is her biggest strength. |
+| Jupiter | Jupiter is in house 5 and looks at house 1. | Good advice reaches her at the right time. |
+| Her first name | Sudha gives 19 and 1, a friend of 7. | The name that everybody calls is friendly to her. |
+%step dasha
+%dashas chart=sudha
+Mercury is the lord of houses 2 and 5, and it sits in house 1. House 2 is the house of family and speech, so the family is the subject of these years. The antardasha of Mars runs until 15 January 2027. Mars is the lord of house 7 and is weak in the house of talk, so sharp words are heard now. Then the antardasha of Rahu runs until August 2029. Rahu sits in house 7, so Sudha learns the ways of the new family step by step.
+%step gochar
+%gochar chart=sudha
+Sudha is in the last part of her Sade Sati, because Saturn stands in house 2 from her Moon. This part is about family and words. Saturn goes into Aries on 3 June 2027. It comes back to Pisces from 20 October 2027 to 23 February 2028, and after that the Sade Sati is over. Jupiter stands in house 7 from the Moon until 25 January 2027. The days between 15 and 25 January are the best ones for a calm family talk.
+%step weigh
+First we weigh the question of the name. She wants to keep it, it is known at work, and the family presses her.
+%reading list=spousename rows=1,6,9
+Now we weigh the chart for home and partner.
+%reading chart=sudha list=clienthome
+Her wish and her work speak for the old name. The pressure of the family is real, so the answer needs a kind way of saying it.
+%step answer
+!ask High | Must I change my name? :: No. Your wish is the first rule, and your old name has no bad number. It is also the name in all your hospital papers.
+!ask High | Do our two numbers fight? Her birthday is 8 June. :: No. Your number is 7 and hers is 8. They have no special link, and this says nothing against a good relationship. Number 8 shows love through duty, and number 7 becomes quiet when it is hurt. Both of you wait for the other one to speak.
+!ask Medium | When will our home become calmer? :: The first relief comes after June 2027, and the chart becomes clearly softer after February 2028. You do not have to wait for it. A talk between 15 and 25 January has good support.
+!caution Tell every client in this situation: if there are threats, demands for money or violence, call the women's helpline 181. This is never a question for a chart.
+%step remedy
+%pick wishline :: It protects her wish without a quarrel, and it helps the weak Mars in the house of talk. || elderhour :: Saturn in house 10 shows an elder who wants to be respected. || num7 :: Mulank 7 hides its worries, so she tells one person how she feels.
+%step close
+!example "Sudha, please keep your name. It is not the reason for the quarrel. Your mother-in-law wants respect, and you want it too. Ask her for one old recipe this week. When the name comes up, say your one calm sentence and smile. Come back after six weeks and tell me how your home feels."
+@client baby | Hetal and Jay Bhatt, parents of a daughter who is sixteen days old | Which name should we give our daughter?
+%step ask
+The daughter of Hetal and Jay was born in Ahmedabad on 7 December 2026 at 6:40 in the morning. Both parents love the name Tejasvi. The grandmother wants Tulsi, and an aunt suggests Tejal. The family missed the twelfth day because the mother was tired. They ask three things. Which name fits? Is it bad that the twelfth day is over? What can the grandmother get?
+!tip For a small child you read only the star, the birth numbers and the names. You do not tell the parents a fate.
+%step make
+%make chart=baby
+### The naming letter and the numbers
+%data qt_baby
+%data bd_7_12_2026
+%data pd_TEJASVI__TEJAL__TULSI
+%data pd_TEJASVI_BHATT__TEJAL_BHATT__TULSI_BHATT
+%step read
+| Where we look{24} | What we see | What it means |
+| The star | The Moon is in Vishakha, quarter 3. | The naming letter is Te. |
+| Tejasvi | It begins with Te. It gives 21 and 3, and the full name gives 10 and 1. | The letter is exactly right. The full name gives 1, a friend of Mulank 7. |
+| Tejal | It begins with Te. It gives 14 and 5, and the full name gives 12 and 3. | The letter is exactly right, and 5 is easy. The full name is neutral. |
+| Tulsi | It begins with Tu, the sound of quarter 2. It gives 17 and 8, and the full name gives 15 and 6. | The sound belongs to the same star, and both numbers are neutral. |
+| The Moon | The Moon sits with a strong Venus in house 12. | The child feels much, and kindness is close to her heart. This is a good sentence for the parents. |
+%step dasha
+%dashas chart=baby
+The first mahadasha comes from the lord of the birth star. Vishakha belongs to Jupiter, so the child begins life in the mahadasha of Jupiter. A part of it was already over at the birth. For a baby these periods describe the mood in the home: Jupiter and Venus speak of care, blessings and relatives.
+%step gochar
+%gochar chart=baby
+For a child of a few days the gochar is almost the same as the birth chart. Use it only for the day of the naming. Jupiter supports the Moon until 25 January 2027, so the family can choose a day in these weeks. The star, the tithi and the weekday are chosen with the list in {p16}.
+%step weigh
+We weigh the name Tejasvi. It has the right letter, both numbers are friendly or easy, and both parents love it.
+%reading list=childname rows=1,7,8,9,11
+Now we weigh Tulsi, the wish of the grandmother.
+%reading list=childname rows=2,12
+%step answer
+!ask High | Which name should we give our daughter? :: Tejasvi is the first choice. The letter comes from her star, the full name is friendly to her birth number, and both of you love it.
+!ask High | Is it bad that we missed the twelfth day? :: No. The books also give other days. Choose a day with a good star when the mother has rested.
+!ask Medium | My mother is sad about Tulsi. What can we do? :: Tulsi has a sound of the same star, so it can be the prayer name. The grandmother says it first, and she will use it with love.
+%step remedy
+%pick twonames :: Tejasvi is for daily life, and Tulsi is for prayer. || namestory :: The parents write down who chose which name and why. || elderhour :: The grandmother tells the story of the plant Tulsi in the family.
+%step close
+!example "Your daughter has a lovely name waiting for her. Call her Tejasvi. Let the grandmother say Tulsi during the prayer. Choose a quiet day in January, when all of you have slept well."
+@client shobha | Shobha, 52, sews clothes at home | I have changed my spelling three times. Should I change it again?
+%step ask
+Shobha Sinha lives in Patna in the house with the number 26. During the last four years she has paid for three new spellings. Her bank says Shobhaa Sinha, her electricity bill says Shobbha Sinha, and her identity card says Shobha Sinha. She still sleeps badly. Now the same adviser says that her house number is also dangerous, and he asks for money again. She asks three things. Does she need a fourth spelling? Is house 26 bad for her? When will she feel lighter?
+!tip Do not begin with the numbers. Ask first how long she has slept badly, and who helps her.
+%step make
+%make chart=shobha
+### Her numbers
+%data bd_26_10_1974
+%data pd_SHOBHA_SINHA__SHOBHAA_SINHA__SHOBBHA_SINHA
+%data num_26
+%step read
+| Where we look{24} | What we see | What it means |
+| The birth name | Shobha gives 23 and 5, and the full name gives 11 and 2. | The first name is friendly to Mulank 8. The full name is neutral. There was never a reason for a change. |
+| The paid spellings | Shobhaa Sinha gives 3, and Shobbha Sinha gives 4. | The first one is friendly, and the second one is a care number for Mulank 8. The advice changed without a system. |
+| House 26 | It gives 8. | It is a care number for Mulank 8, and she has lived there well for eleven years. |
+| House 1 and its lord | Venus is the lord of house 1, and it is in house 6. Four planets sit there. | She works for others from morning to night and forgets herself. |
+| House 4 and its lord | The Sun is the lord of house 4. It is debilitated in house 6. | Her inner peace is tired, so rest is more important than a spelling. |
+| The Moon | The Moon is strong in house 10, and Jupiter sits beside it. | Under the worry there is a clear and kind mind. |
+%step dasha
+%dashas chart=shobha
+Mercury has ruled since 2013. It sits in house 6 and is weak, so the thoughts turn in circles. Mercury also rules words and spellings, and this is why the worry has chosen the name. The antardasha of Jupiter runs until 21 August 2027. Jupiter sits beside her Moon, so this is a good time to get honest help.
+%step gochar
+%gochar chart=shobha
+Saturn stands in house 2 from the Moon. This is the last part of the Sade Sati, and it speaks about family and money. Saturn goes into Aries on 3 June 2027 and comes back once from 20 October 2027 to 23 February 2028. Jupiter stands in house 7 from the Moon until 25 January 2027, and it comes back to this place from 26 June to 26 November 2027.
+%step weigh
+First the name. She likes her birth name, the papers show different spellings, she has already changed three times, and an adviser asks for money.
+%reading list=ownname rows=1,5,9,11,15
+Then the house. The family has lived there well for years, and a house name can balance the number.
+%reading list=homefit rows=7,11
+Then the chart.
+%reading chart=shobha list=clienthome,clientwork
+The answer for the name is clear: no new change. The house has proved itself. In the chart the good Moon with Jupiter stands against a tired house 6.
+%step answer
+!ask High | Do I need a fourth spelling? :: No. Your birth name was never bad. Bring all papers back to Shobha Sinha, as it stands on your identity card, and do not pay anybody for a name again.
+!ask High | Is house 26 bad for me? :: No. You have lived there well for eleven years, so the house has proved itself. If you like, give it a friendly name. Anand Kunj gives 12 and 3, and 3 is one of your best numbers.
+!ask Medium | When will I feel lighter? :: The chart shows more help until August 2027, and the time of pressure ends in February 2028. Your sleep should not wait for a date, so please see a doctor this week.
+%step remedy
+%pick realhelp :: She has slept badly for a long time, and this comes first. || stopcount :: Her Mercury is tired from counting. || onespelling :: Her papers show three spellings. || housename :: Anand Kunj gives 3, a best number for Mulank 8.
+%step close
+!example "Shobha, nothing is wrong with your name. You are tired, because you care for everybody. Please see a doctor this week. For seven days you do not count any number. After that you correct one paper every month. The money for the next spelling belongs to you."
+@client devansh | Devansh, 25, a singer who works in a hotel | Which stage name should I take?
+%step ask
+Devansh Rawat works at the reception of a hotel in Dehradun. In the evening he sings folk songs of the hills, and his videos have found their first listeners. A studio asks for his stage name before the end of January. He asks three things. Which stage name should he take? Can he leave the hotel? Should he pay for a lucky name?
+!tip Ask an artist which name the listeners already use. This is often half of the answer.
+%step make
+%make chart=devansh
+### His numbers
+%data bd_15_11_2001
+%data pd_DEVANSH_RAWAT__DEV_RAWAT__DEVANSH_SAGAR__DEV_GEET
+%step read
+| Where we look{24} | What we see | What it means |
+| Devansh Rawat | It gives 7. | It has no special link with Mulank 6. |
+| Dev Rawat | It gives 11 and 2. | It has no special link, and 11 asks him to check promises. |
+| Devansh Sagar | It gives 3. | The number 3 is a friend of 6, and it suits speaking and singing. |
+| Dev Geet | It gives 14 and 5. | The number 5 is easy, but the name sounds like a music shop. |
+| House 3 and its lord | Mercury is the lord of house 3. It is strong in house 7, together with Venus. | House 3 shows the voice and the hands of an artist. He reaches people easily. |
+| Venus | Venus is in its own sign in house 7. | Art and charm are real talents in this chart. |
+| House 10 | Mars is exalted in house 10. | He can work hard and stand on a stage. |
+| The Moon | The Moon is debilitated in house 8. | Bad comments hurt him deeply, so he needs rest and one good friend. |
+%step dasha
+%dashas chart=devansh
+Mercury rules his voice, and Venus rules his art. Both sit in house 7, the house of the public. So the time until January 2029 suits music very well. This is stronger than the number of the stage name.
+%step gochar
+%gochar chart=devansh
+Jupiter moves into house 9 from his Moon on 25 January 2027, and it stays there until 26 June 2027. These five months support a first release. Saturn stands in house 12 from the rising sign, so costs can grow. A small studio is wiser than a large loan.
+%step weigh
+We weigh the name Devansh Sagar. The number suits his Mulank, it belongs to the friendly public numbers, it can be said on the phone without spelling, and it is free in every app.
+%reading list=secondname rows=3,4,6,8
+Now we weigh the chart for his public work.
+%reading chart=devansh list=clienthome,clientwork
+Both readings support him. The weak Moon is the "but" of this case.
+%step answer
+!ask High | Which stage name should I take? :: Take Devansh Sagar. It gives 3, a friend of your 6, and it keeps your own first name. Your papers stay Devansh Rawat.
+!ask Medium | Can I leave the hotel? :: Not yet. The time supports your music until January 2029, but the costs are high at the beginning. Leave when your singing has paid your monthly expenses for six months.
+!ask High | Should I pay for a lucky name? :: No. You have just found your name without a fee. Use the money for one good recording.
+%step remedy
+%pick register :: He looks for the name in every app before the studio prints it. || threeears :: Three strangers write Devansh Sagar after hearing it once. || num2 :: His Moon is weak, so sleep and one kind person protect him from bad comments.
+%step close
+!example "Devansh, take the name Devansh Sagar. Check all apps today, and reserve it. Keep the hotel for now, and release your first song between the end of January and June. On days with bad comments, go to bed early and call your mother."
 ===
-## Compound numbers in a few words
-| Easy{33} | Mixed{33} | Needs care |
-| 10 is the wheel of fortune. | 13 brings change. | 11 asks you to check promises. |
-| 15 gives charm. | 14 brings movement and money. | 12 asks for limits. |
-| 17 gives peace. | 20 calls for a new purpose. | 16 asks for a second plan. |
-| 19 is the Sun. | 30 gives thought. | 18 asks for written agreements. |
-| 21 is the crown. | 31 gives thought and distance. | 22 asks for a second opinion. |
-| 23 is the royal star. | 51 gives sudden progress. | 26 asks for care with loans. |
-| 24 brings help. | | 28 asks for savings. |
-| 25 gives strength through experience. | | 29 asks for clear facts. |
-| 27 gives authority. | | 43 asks for another spelling. |
-| 32 brings many people together. | | |
-| 37 gives good friendship. | | |
-%data alias
-===
-## The sounds of the stars
-%data syll1
-===
-%data syll2
-===
-## Signs, groups and vowels
-%data signsyl
-%data groups
-===
-%data swara
-%data stages
-## Colours and days
-| Number | Colours | Good days |
-| 1 | Yellow, gold, brown | Sunday, Monday |
-| 2 | Green, cream, white | Monday, Sunday, Friday |
-| 3 | Violet, mauve, purple | Thursday, Friday, Tuesday |
-| 4 | Grey, electric blue | Saturday, Sunday, Monday |
-| 5 | Light grey, white, light shades | Wednesday, Friday |
-| 6 | Blue, rose, pink | Tuesday, Thursday, Friday |
-| 7 | Pale green, white, yellow | Sunday, Monday |
-| 8 | Dark grey, dark blue, purple | Saturday, Sunday, Monday |
-| 9 | Red, rose, crimson | Tuesday, Thursday, Friday |
-^ Cheiro, Book of Numbers, page 37 to page 64
-!mistake Learning all tables by heart on one day. :: Learn the letter values and the friends first. Look up the rest.
-!point The table of friends is the table that you will use most.
+!together The client wants to keep a name, and the family presses :: The support is bigger than the pressure. The wish of the person is the answer, and the family gets respect in another way. ^ Modern practice
+!together A person has paid many times and is still afraid :: The pressure is much bigger. Stop every change, and send the person to real help. ^ Modern practice
+!together The number, the chart and the time agree, as for Devansh :: The support is much bigger. Say yes, and name one point of care. ^ Modern practice
+!together Two names are loved by two sides of a family :: Both are close. One name is for daily life, and the other one is for prayer. ^ Paraskara Grihya Sutra 1.17
+!mistake Telling a worried client all the details of the chart. :: Choose the three facts that answer the question.
+!mistake Telling parents the fate of a small child. :: Give the letter, the number and a kind sentence.
+!mistake You give a remedy that does not stand in the set. :: Choose only from the numbered set. If nothing fits, give no remedy.
+!point A consultation always has the same nine parts.
+!point First the worry, then the name, then the number.
+!point The dasha shows the subject of a time, and the gochar shows how the time feels.
+?? Sudha's three forms give 6, 4 and 9. Why does the number not decide? :: None of them has a special link with Mulank 7, so her wish decides.
+?? What does house 10 show when a married woman asks about her mother-in-law? :: It is the fourth house from house 7, so it shows the mother of the husband.
+?? Shobha has not slept well for a long time. Which remedy comes first? :: Remedy {r:realhelp} comes first: she speaks with a doctor.

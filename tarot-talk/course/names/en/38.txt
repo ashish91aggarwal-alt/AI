@@ -1,63 +1,188 @@
-@ch 38 | Final test, glossary and books | Thirty questions show what you know, and the last pages explain every special word.
-@can test yourself; look up a word; find the book behind a rule
->> Take a pencil and one hour. Every question has its answer at the end of the section.
-### Part A: numbers
-?? What are the Mulank and the Bhagyank for 23 May 1990? :: 2 plus 3 is 5, so the Mulank is 5. The digits 2, 3, 5, 1, 9, 9 and 0 give 29. 2 plus 9 is 11, and 1 plus 1 is 2. The Bhagyank is 2.
-?? Which planet belongs to 4? :: Rahu belongs to 4.
-?? What is the number of the name ANITA RAO? :: ANITA gives 12 and 3. RAO gives 10 and 1. 3 plus 1 is 4.
-?? Which letters have the value 5? :: The letters E, H, N and X have the value 5.
-?? Which numbers does a person with Mulank 8 choose? :: The person chooses 1, 3, 5 or 6.
-?? What does the compound number 23 say? :: It is the royal star. Help comes from people in high places.
-?? How do you read 44? :: You read it as 26.
-?? Which digits are added to the Lo Shu grid beside the date? :: The Bhagyank is always added, and the Mulank is added when the day has two digits.
-?? Which two groups of friends does Cheiro name? :: They are 1, 2, 4 and 7, and 3, 6 and 9.
-?? A person has Mulank 9 and Mars is weak. What do you give? :: You give the habit of number 9: a fast walk or sport, and one night of waiting before an angry answer.
+@ch 38 | Clients: work, vehicles and towns | Four people ask about an occupation, a shop, a car and a new town, and each one is read from the first question to the remedy.
+@can answer a question about an occupation with numbers and chart; weigh a business name, a car and a town; say what the number cannot decide
+>> These four questions come up every week. The client asks for a lucky number, and behind it stands a big decision. You read the number, and then you show what is really important.
+@client nikhil | Nikhil, 22, has finished his studies in commerce | Which occupation should I choose?
+%step ask
+Nikhil Kale from Pune finished his degree in commerce in May 2026. His father wants him to join the cloth shop of the family. A friend wants to open a café with him. He himself likes accounts and taxes. He asks four things. Which work fits him? Should he open the café? Which name suits an own office later? When does the good time begin?
+!tip Ask a young person what he does without being told. The answer is often the occupation.
+%step make
+%make chart=nikhil
+### His numbers
+%data bd_12_3_2004
+%data nw_NIKHIL_KALE
+%data nw_NIKHIL_KALE_ACCOUNTS
+%step read
+House 10 shows the work, house 2 shows the money that stays, and house 6 shows a job with daily duties. The Mulank gives a small hint.
+| Where we look{24} | What we see | What it means |
+| Mulank 3 and Bhagyank 3 | Both numbers belong to Jupiter. | The fields in {p4} are teaching, law, finance and writing. People like to ask him for advice. |
+| House 10 | The Sun is in house 10. | He can carry responsibility, and he wants to be seen. |
+| The lord of house 10 | Saturn is the lord of houses 9 and 10. It is strong in house 2, the house of money. | Work with money, order and patience suits him very well. |
+| The lord of house 2 | Mercury is debilitated in house 11, and it is also combust. | He has a sense for income, but calculation needs training and checking. |
+| Jupiter | Jupiter is in house 4 and looks at house 10. | A teacher or an older adviser opens the first door. |
+| Venus, the ruler of comfort and cafés | Venus is weak in house 12, together with Rahu. | Money for beauty and comfort goes out quickly. A café is a risk for him. |
+%step dasha
+%dashas chart=nikhil
+Mercury rules until April 2036. It is the lord of house 2, and it sits in house 11. So ten years of accounts, trade and income lie before him, and training makes the weak Mercury useful. The antardasha of the Moon runs until 19 October 2027. The Moon is weak, so his mood changes, and he should not decide on a bad day.
+%step gochar
+%gochar chart=nikhil
+Saturn stands in house 11 from the rising sign, the house of income. It rewards steady work. Jupiter moves into house 9 from the Moon on 25 January 2027 and stays there until 26 June 2027. This is the best time of the year for a course, a teacher or a first job.
+%step weigh
+We weigh the chart for his work.
+%reading chart=nikhil list=clientwork
+Then we weigh the theme of the year. His personal year 2026 is 7, a year for study. His personal year 2027 is 8, a year for money and career.
+%reading list=yearlist rows=8
+Then we weigh the name Nikhil Kale Accounts. The number 6 suits him, and the planet of the trade, Mercury, is weak in his chart.
+%reading list=tradefit rows=2,5
+The chart says yes to accounts, and it says that training comes first.
+%step answer
+!ask High | Which work fits me? :: Accounts, tax and financial advice fit you. The lord of your house of work is strong in the house of money, and your number 3 likes to advise. Begin with a job under a good senior.
+!ask Medium | Should I open the café with my friend? :: Not now. Venus is weak in the house of expenses, and you have no training for it. Help your friend for one hour a week with the accounts.
+!ask Medium | Which name suits my own office later? :: Nikhil Kale Accounts gives 15 and 6, a friend of your 3, and 15 is easy to use. First collect three years of experience.
+!ask Medium | When does the good time begin? :: Look for a course or a job between the end of January and June 2027. The personal year 8 also supports work and money.
+%step remedy
+%pick twohours :: He practises tax forms and shows them to a tax adviser. || num5 :: His Mercury is weak, and writing makes the mind clear. || num2 :: The antardasha of a weak Moon is running, so sleep comes first.
+%step close
+!example "Nikhil, your chart and your number both like money matters and good advice. Take a training place in an accounts office before June. Speak openly with your father. You can look after the books of his shop on Sunday, and so nobody loses."
+@client mahesh | Mahesh, 47, leaves his job after twenty years | Is Vyas Masala a good name for my spice shop?
+%step ask
+Mahesh Vyas has worked in a spice factory in Jodhpur for twenty years. Now he wants to open his own shop. He likes three names: Vyas Masala, Marwar Masala and Desi Masala. His cousin wants to be a partner, but they have not written anything. He asks three things. Which name is good? When should he open? Is it right to start with the cousin?
+!tip For a shop you ask for the savings, the papers and the partner before you count one letter.
+%step make
+%make chart=mahesh
+### His numbers and the three names
+%data bd_23_8_1979
+%data pd_VYAS_MASALA__MARWAR_MASALA__DESI_MASALA
+%step read
+| Where we look{24} | What we see | What it means |
+| Vyas Masala | It gives 6. | It is easy for Mulank 5, and it is a friend of Bhagyank 3. Venus rules 6 and good food. |
+| Marwar Masala | It gives 11 and 2. | It is easy for Mulank 5, but 11 asks him to check promises. |
+| Desi Masala | It gives 8. | It is easy for Mulank 5, but many shops use this word. |
+| House 1 | The Sun is in its own sign in house 1. Four other bodies sit there too. | He is a strong person, and he wants to stand on his own feet. |
+| The lord of house 10 | Venus is the lord of house 10, and it is in house 1. | His work carries his own name and his own face. |
+| The lord of houses 2 and 11 | Mercury is weak in house 12. | Money can leave quickly, so the accounts need daily care. |
+| House 7 | The lord of house 7 is Saturn. It sits in house 1 with Rahu. | A partner brings duty and confusion, so everything is written down. |
+%step dasha
+%dashas chart=mahesh
+Rahu rules from 2024, and its own antardasha runs until 12 June 2027. Rahu wants to move fast and to begin big. The antardasha of Jupiter follows. Jupiter is exalted in his chart and is the lord of house 5, so good advice becomes stronger then. The better order is to prepare now and to open after June 2027.
+%step gochar
+%gochar chart=mahesh
+Saturn stands in house 8 from his Moon until 3 June 2027. This is a Dhaiya, a time for patience. From 20 October 2027 to 23 February 2028 Saturn comes back to this place once more. So the opening fits well between the middle of June and the beginning of October 2027, and the first bigger expense can wait until March 2028.
+%step weigh
+We weigh the name Vyas Masala. It is easy to say, it shows the work, the number is easy for him and suits his Bhagyank, 6 fits food, and it carries his family name.
+%reading list=bizname rows=2,3,4,6,9,11
+Then we weigh the cousin as a partner. The numbers of the cousin are not known, so only the paper counts.
+%reading list=partners rows=9
+Then we weigh the chart.
+%reading chart=mahesh list=clientwork
+The name is a clear yes. The missing paper is a clear no. The chart supports his own work and warns about money.
+%step answer
+!ask High | Which name is good? :: Take Vyas Masala, when the register is free. People can say it at once, it shows your work, and the number 6 suits food and both of your birth numbers.
+!ask Medium | When should I open? :: Prepare until June 2027, and open between the middle of June and the beginning of October. Keep your job until then, if you can. Then choose the exact day with the list of days for an opening.
+!ask High | Is it right to start with my cousin? :: Only with a written agreement. Write down who pays, who decides and how one of you can leave. If your cousin does not want to sign, start alone and smaller.
+%step remedy
+%pick register :: He checks the name before he pays for the board. || agreement :: Saturn, the lord of his house of partners, sits with Rahu. || accountbook :: Mercury, the lord of money, is weak in house 12.
+%step close
+!example "Mahesh, your name on the board is a good idea. Vyas Masala is short, and people will trust it. Use the next six months for the register, for the agreement and for the accounts. Open after the middle of June, begin small, and put money aside for one full year."
+@client farida | Farida, 41, a school teacher | Which number should I take for my first car?
+%step ask
+Farida Khan lives in Hyderabad and drives to school with her two children. She has saved for a small car. The dealer offers the numbers 1004, 3210 and 7000. For 5005 he asks for a high fee. She asks four things. Which number suits her? Is 5005 worth the money? Is this a good time to buy? Which colour is good?
+!tip Before you count a number, ask for the monthly payment and the insurance.
+%step make
+%make chart=farida
+### Her numbers
+%data bd_14_1_1985
+| Last digits | Total | For Mulank 5 | For Bhagyank 2 |
+| 1004 | It gives 5. | It is her own number. | It is easy. |
+| 3210 | It gives 6. | It is easy. | It has no special link. |
+| 7000 | It gives 7. | It is easy. | It is a friend. |
+| 5005 | It gives 10 and then 1. | It is easy. | It is a friend. |
+%step read
+| Where we look{24} | What we see | What it means |
+| House 4 and its lord | The Moon is the lord of house 4, and it is in house 7. | The car serves the whole family and not only her. |
+| Venus, the ruler of vehicles | Venus is in house 11, the house of gains. | Comfort comes through her own income. |
+| Saturn | Saturn is the lord of house 10. It is weak in house 8. | Money comes slowly, so a long loan would be heavy. |
+| Mars | Mars is the lord of house 1 and is strong in house 11. | She is active and decides quickly. On the road she keeps calm. |
+%step dasha
+%dashas chart=farida
+The antardasha of Venus began on 30 August 2026 and runs until October 2029. Venus rules vehicles and sits in the house of gains, so the wish for a car comes at the right time. The mahadasha of Saturn asks for a modest car and a small loan.
+%step gochar
+%gochar chart=farida
+Jupiter stands in house 11 from her Moon until 25 January 2027 and supports a purchase. Saturn stands in house 12 from the rising sign, so running costs are felt. She can buy in January, when the budget is clear. She can also wait until Jupiter comes back to this place from 26 June to 26 November 2027.
+%step weigh
+We weigh the number 1004. It is her own number, and it is a 5.
+%reading list=carfit,carnumber rows=1,5,15
+Then we weigh 5005. It suits her Bhagyank, and it costs a high fee.
+%reading list=carfit rows=6,10
+Then we weigh the vehicle in her chart.
+%reading chart=farida list=carchart
+The time supports a car. The free number is better for her than the expensive one.
+%step answer
+!ask High | Which number suits me? :: Take 1004. It gives 5, your own number, and it costs nothing extra.
+!ask High | Is 5005 worth the money? :: No. It gives 1, and this is only easy for you. Use the fee for the insurance and for good tyres.
+!ask Medium | Is this a good time to buy? :: Yes, the antardasha of Venus supports a vehicle until October 2029. Buy when the monthly payment is less than a fifth of your income. The weeks before 25 January have extra support.
+!ask Medium | Which colour is good? :: White and light grey belong to number 5, and other drivers see them well at night. If you love another colour, take the one that you love.
+%step remedy
+%pick papersfirst :: Loan, insurance and registration are read before she pays. || safedrive :: The two children ride with her every day. || accountbook :: Her Saturn is weak, so the running costs stand in a notebook.
+%step close
+!example "Farida, take the number 1004 and a light colour. The time is good, and your own number is free. Read the loan papers slowly at home before you sign. Everybody in the car wears the belt, also on the short way to school."
+@client ananya | Ananya, 27, tests software | Should I take the job in Gurugram or the job in Pune?
+%step ask
+Ananya Mohanty lives with her parents in Bhubaneswar. She has two job offers with almost the same salary, one in Gurugram and one in Pune. Her parents worry about both. A cousin in Gurugram also wants to sell her a flat. She asks three things. Which town suits her? Should she buy the flat? How can she calm her parents?
+!tip A town is read with the name sign. The dasha and the gochar are read with the birth chart.
+%step make
+%make chart=ananya
+### Her numbers and the two towns
+%data bd_20_6_1999
+%data nw_ANANYA_MOHANTY
+%data pd_GURUGRAM__PUNE
+%step read
+The first sound of her name is A. It belongs to Krittika, quarter 1, so her name sign is Aries.
+| The count{30} | Gurugram | Pune |
+| Star and sign of the town | Gu belongs to Dhanishta and Aquarius. | Pu belongs to Hasta and Virgo. |
+| Count of the sign | Aquarius is number 11 from Aries. | Virgo is number 6 from Aries. |
+| Letter groups | Group 1 and group 2 have no special link. | Group 1 and group 6 have no special link. |
+| Kakini | The rest is 4 for her and 5 for the town. | The rest is 0 for her and 5 for the town. |
+| Star count with 28 stars | From Dhanishta to Krittika it is 8. | From Hasta to Krittika it is 19. |
+| Number of the town | 27 gives 9, and it has no special link with 2. | 24 gives 6, and it has no special link with 2. |
+Now you look at the birth chart.
+| Where we look{24} | What we see | What it means |
+| House 1 | Mercury is in its own sign in house 1. | She learns fast, and she can look after herself in a new place. |
+| The lord of house 10 | Jupiter is the lord of house 10. It is in house 11. | Work brings income and good contacts. |
+| The lord of house 4 | Mercury is also the lord of house 4, and it is in house 1. | She carries her home inside her, and the bond with her mother stays strong. |
+| Saturn | Saturn is debilitated in house 11, together with Jupiter. | Income grows slowly at first. Overtime must have a limit. |
+| Rahu | Rahu is in house 2, the house of money. | Big offers sound tempting. She checks every promise. |
+%step dasha
+%dashas chart=ananya
+Rahu rules, and the antardasha of Jupiter runs from August 2026 to January 2029. Jupiter is the lord of house 10 and sits in house 11. So a new job with more income fits this time. Rahu in house 2 warns about quick purchases.
+%step gochar
+%gochar chart=ananya
+Saturn stands in house 10 from the rising sign, so there is much work. From the Moon it stands in house 8, a Dhaiya, and it asks for patience until 3 June 2027. It comes back once from 20 October 2027 to 23 February 2028. So the first year is a year for learning, and it is not a year for a flat.
+%step weigh
+We weigh Gurugram first. The numbers continue from the first list to the second one.
+%reading list=townlist,townnumber rows=1,6,9,15
+Now we weigh Pune.
+%reading list=townlist,townnumber rows=3,6,10,15
+Then we weigh the chart for the new job.
+%reading chart=ananya list=clientwork,clienthome
+Gurugram is ahead, but the difference is a small hint. The chart supports the job in both towns.
+%step answer
+!ask Medium | Which town suits me? :: Gurugram has more support in the old counts, and Pune is more comfortable but slower at the beginning. Compare the team, the way to work and the working hours. If they are equal, take Gurugram.
+!ask High | Should I buy the flat of my cousin? :: Not now. Saturn asks for patience, and Rahu in the house of money likes quick promises. Rent for the first year, and let a lawyer read every paper.
+!ask High | How can I calm my parents? :: Show them the job letter, the address and the telephone number of a colleague. Then agree on a fixed time for a call. A plan calms parents more than a chart.
+%step remedy
+%pick trialstay :: She rents for the first months, and she buys nothing big. || quietphone :: Rahu runs, and work messages must not take her sleep. || talk15 :: Every Sunday she speaks with her parents without another screen.
+%step close
+!example "Ananya, your chart supports the new job. The old counts lean towards Gurugram. Visit both offices, if you can, and look at the way home in the evening. Rent a room first, say no to the flat, and call your parents every Sunday."
 ===
-### Part B: sounds
-%quizfrom 11
-?? How many sounds belong to one sign? :: Nine sounds belong to one sign.
-?? Which sound belongs to the second quarter of Rohini? :: The sound is Va.
-?? Which sign belongs to a name that begins with Ma? :: The sign is Leo, because Ma is the first sound of Magha.
-?? Which sign do you use for Sade Sati? :: You use the birth sign.
-?? Which sign do you use for a town? :: You use the name sign.
-?? Which letter group is opposite to ka? :: Count from group 2 to the fifth group. It is group 6, pa.
-?? Which vowel belongs to the first sound Sa? :: Sa belongs to the vowel e.
-?? Which step of the tithi is the strongest? :: The third step is the strongest.
-?? What does Manusmriti ask of a name? :: The name should be easy to say, soft, clear, pleasing and auspicious.
-?? A star has only rare sounds for this quarter. What can the family do? :: The family can use another sound of the star, a sound of the sign or a replacement letter.
-===
-### Part C: names and things
-%quizfrom 21
-?? Which three points come before the number of a business name? :: The name must be free, easy to say and clear.
-?? Which digits of a number plate are read first? :: The last four digits are read first.
-?? What do you add for a phone number? :: You add all ten digits without the country code.
-?? A family loves its house 17, and the father has Mulank 8. What do you say? :: You say that the house has proved itself, and that nothing needs to change.
-?? The personal year is 9. May a couple marry in this year? :: Yes. The personal year is a theme, and it never forbids an event.
-?? Which tithis suit a vehicle? :: The tithis 2, 7 and 12 suit a vehicle.
-?? Twins have the same birth numbers. What must be different? :: Their names should have different initials, a different length and different endings.
-?? A wife does not want the new family name. What decides? :: Her wish decides.
-?? A client asks for a lucky number for a bet. What do you say? :: You refuse kindly, because no method can do this.
-?? What are the two sentences at the end of every reading? :: The first sentence gives the answer, and the second sentence gives one point of care or one habit.
-!tip If 24 answers or more are right, you are ready to read for friends and family. If fewer are right, repeat the chapters of the weak part and take the test again after a week.
-!mistake Practising only with your own name. :: Read the names of ten different people before your first client.
-!point Every reading begins with listening, and it ends with one clear sentence.
-====
-## Glossary
-%glossary
-====
-## Books used
-The rules are given in simple words. The page or verse numbers let you check them.
-| Book | Used for |
-| Cheiro, Book of Numbers, 1926 | It gives the planets of the numbers, the letter values, the friends, the compound numbers, and the rules for names, houses, towns and dates. |
-| Hora Ratnam, Chapter 2 | It gives the sounds of the 108 quarters. |
-| Jyotishsar | It gives the sounds, the letter groups, the towns, and the use of weekdays, tithis and stars. |
-| Jyotish Sarva Sangrah | It gives the choice between birth sign and name sign, and the star of a town. |
-| Muhurta Chintamani, Chapters 5 and 12 | They give the naming day, the good signs of a town and the kakini. |
-| Kalaprakasika, Chapters 3, 21, 24 and 27 | They give the naming day, trade and the first ride. |
-| Narapati Jayacharya, Chapters 2 and 3 | They give the five vowels, the good tithis and the rules for rare sounds. |
-| Paraskara Grihya Sutra 1.17 and Ashvalayana Grihya Sutra 1.15 | They give the shape of a good name. |
-| Manusmriti 2.33 | It gives the sound and the meaning of a good name. |
-| Brihat Samhita, Chapter 98 | It gives the light stars for buying a vehicle. |
-| Jataka Parijata, Saravali, Phaladeepika and Uttara Kalamrita | They give the few lines about vehicles in the birth chart. |
-Lines that are marked "Modern practice" come from the daily work of present readers. Lines that are marked "Common tradition" are found in many families and almanacs.
-!caution Names, numbers and astrology are a traditional belief. They carry no guarantee, and they never replace a doctor, a lawyer, a bank adviser or the police.
+!together The number, the time and the practical side agree, as for the car of Farida :: The support is much bigger. Say yes, and speak about safety. ^ Modern practice
+!together The name is good, but the agreement is missing, as for Mahesh :: The pressure is much bigger. Nothing begins before the paper is signed. ^ Modern practice
+!together Two towns or two jobs are nearly equal :: Both are close. Salary, team and way to work decide, and the counts are a small hint. ^ Modern practice
+!mistake Choosing an occupation only with the Mulank. :: Read house 10, its lord and the dasha. The Mulank is a small hint.
+!mistake Giving a date for success. :: Say what a period supports, and say what the person can do in it.
+!mistake Telling a client to give up a job because of a good dasha. :: The savings and the first real income decide the day.
+!point The number answers a small question, and the chart answers a big one.
+!point House 10 shows work, house 2 shows money, house 4 shows home and vehicles, and house 7 shows partners.
+!point Every client leaves with two to four remedies from the set and never with more.
+?? Nikhil's Saturn is strong in house 2 and is the lord of house 10. What does it show? :: Work with money, order and patience suits him.
+?? Why does Mahesh wait until the middle of June 2027? :: The antardasha of Rahu and the Dhaiya end in June 2027, and Jupiter begins to help.
+?? Farida can have 5005 for a high fee. Why does she take 1004? :: It gives 5, her own number, and it is free.
