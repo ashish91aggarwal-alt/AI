@@ -60,3 +60,12 @@ The answers of the drills are worked out by `drills.js` from `lk.js`, so they fo
 | Ch 9 and 10, Hinglish | Soya planet and doubtful result were explained here, although Ch 4 now uses them first | Explained in Ch 4, repeated as plain sentences here |
 | Ch 25, Hinglish | Two old tables repeated the new list | Replaced by the list |
 | Ch 11, 17, 18, 24, 32, both editions, and Ch 22 Hinglish | A list title stood alone at the end of a page | The title moves to the page of its list |
+
+### Combined results, mistakes and points to remember
+
+| Place | Mistake or gap | Fix |
+| --- | --- | --- |
+| Ch 4 to 34 and 36 to 40, both editions | The meaning of several conditions together was shown only in Ch 25 and in the full readings | A table of combined results at the end of each chapter, checked against the condition lines |
+| Ch 1 to 40 and 43, both editions | Only Ch 3 had a table of common mistakes, and no chapter had points to remember | Common mistakes and points to remember at the end of each chapter. The old table of Ch 3 is replaced |
+| Quick notes, both editions | The notes were grouped by table, and combined results, mistakes and points were missing | One place for each chapter, always in the order of the book, printed from the book itself |
+| Quick notes, both editions | The page of the lesson was typed by hand | The build of the main book writes it |

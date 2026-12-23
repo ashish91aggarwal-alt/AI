@@ -1,38 +1,43 @@
 @sec How to use these notes
-These pages hold the rules and tables of the book "Lal Kitab Astrology". Read the full book first. After that, keep these notes open while you prepare a chart. Every page ends with the chapter and the page of the full book.
-| Page | What it has | When to open it |
-| 3 | Chart and houses | You draw the chart. |
-| 4 and 5 | Homes, friends, enemies | You judge a planet. |
-| 6 | People and things | You explain a planet. |
-| 7 and 8 | Looks, sleep and waking | You test each planet. |
-| 9 | Fixed or doubtful | You ask if a remedy can help. |
-| 10 | Made planets, companions | Two planets share a house. |
-| 11 | Type of chart, planet of fortune | You look at the whole chart. |
-| 12 | The 35 year cycle | You need the ruler of an age. |
-| 13 to 16 | Year and month | You make a yearly chart. |
-| 17 | Family debts | The client speaks about pitri rin. |
-| 18 and 19 | Remedy rules, gifts | You choose the act. |
-| 20 | Refused remedies | The client brings an unsafe act. |
-| 21 | Problem and house, ready sentences | You sit with the client. |
+These pages hold the rules and tables of the book "Lal Kitab Astrology". Read the full book first. After that, keep these notes open while you prepare a chart. Each topic has one place here, in the order of the book. First come the tables. Then you find what each condition means with its points, the special combinations, the combined results, the common mistakes and the points to remember. Each topic also names the page of the full lesson.
 !caution Astrology is a traditional belief, and it is not a guarantee. It does not take the place of a doctor, a lawyer or a financial advisor.
 !remember Never speak about death, the name of an illness or the sex of a child. Never confirm black magic. Never sell a remedy.
 ====
-@sec The chart and its houses
+@sec Contents
+%toc
+====
+@sec 1. What Lal Kitab is
+%guide ch=1
+====
+@sec 2. How Lal Kitab differs from the chart you know
+%guide ch=2
+====
+@sec 3. Making the Lal Kitab chart
 %steps Draw the birth chart || Erase the sign numbers and leave the planets where they are || Write 1 in the top middle box and count to the left up to 12 || Check that every planet kept its house
 The result is the [[Lal Kitab chart|a birth chart in which the boxes carry house numbers, and the signs are removed]].
 %data lk_houses
 **[[Throne|house 1, whose planet rules the chart or the year like a king]]:** house 1. **[[Closed fist houses|houses 1, 4, 7 and 10, which show what a person brings along at birth]]:** 1, 4, 7 and 10. Read houses 6, 8 and 12 first.
-%full 3, 4
+%guide ch=3
 ====
-@sec Homes of the planets
+@sec 4. The twelve houses in Lal Kitab
+%guide ch=4
+====
+@sec 5. The nine planets in daily life
+%data lk_people
+## Day, time and colour
+%data lk_time
+The day begins at sunrise.
+%guide ch=5
+====
+@sec 6. Homes of the planets
 A [[fixed house|the permanent seat of a planet in Lal Kitab, called pakka ghar]] belongs to this system alone. A planet in it is always awake.
 %data lk_homes
 ## The same facts by house
 %data lk_byhouse
 !remember Rahu in 12 follows Mercury, and Ketu in 6 follows Jupiter. Look at that planet before you speak.
-%full 6
+%guide ch=6
 ====
-@sec Friends, enemies and condition
+@sec 7. Friends and enemies
 %data lk_rel
 Read the table from the left. When the two rows disagree, the planet in the earlier house counts more.
 ## How good is the place?
@@ -45,16 +50,9 @@ Read the table from the left. When the two rows disagree, the planet in the earl
 | Planet | Sun | Moon | Venus | Jupiter | Mars | Mercury | Saturn | Rahu | Ketu |
 ^ Lal Kitab 1952, pages 31, 37 and 188
 **Stern planets:** Saturn, Rahu and Ketu. **[[Bad Mars|Mars that acts from anger, usually without help from the Sun or the Moon]]:** Mars in house 4, or in house 8 without help from the Sun, the Moon or Jupiter.
-%full 5, 7
+%guide ch=7
 ====
-@sec People, things and work
-%data lk_people
-## Day, time and colour
-%data lk_time
-The day begins at sunrise.
-%full 5
-====
-@sec Which house looks at which house
+@sec 8. Which house looks at which house
 %looks || House 1 looks at house 7. // House 2 looks at house 6. // House 3 looks at houses 9 and 11. // House 4 looks at house 10. // House 5 looks at house 9. // House 6 looks at house 12. // House 8 looks back at house 2.
 %data lk_looks
 - Houses 7, 9, 10, 11 and 12 send no look.
@@ -62,9 +60,9 @@ The day begins at sunrise.
 - House 8 does not look at house 2 when the Sun, the Moon or Jupiter sits in house 8.
 - A friend lifts the later planet, and an enemy spoils it.
 ^ Lal Kitab 1952, from page 98. Goswami and Vashisth, Lal Kitab, chapter on the fixed houses
-%full 8
+%guide ch=8
 ====
-@sec Sleeping planets and houses
+@sec 9. Sleeping planets and sleeping houses
 A [[sleeping planet|a planet whose results do not show, because no other planet meets its look]] waits. A [[sleeping house|an empty house at which no planet looks]] waits too.
 %steps Is the planet in its fixed house? :: Then it is awake. Stop here. || Does its house send a look? :: It is awake if a planet sits where it looks. || Is it in house 7, 9, 10, 11 or 12? :: It is awake if a planet looks at it. || Is the answer no? :: The planet is asleep.
 ## Who wakes a house, and when a planet wakes
@@ -76,9 +74,9 @@ A [[sleeping planet|a planet whose results do not show, because no other planet 
 %data lk_ages
 ^ Lal Kitab 1952, pages 95 and 97
 !tip Say "This part of life starts late, and your effort wakes it." Never say "This planet is dead."
-%full 9, 27
+%guide ch=9
 ====
-@sec Can a remedy change it?
+@sec 10. Fixed results and doubtful results
 %cards 2 || {b}Fixed result :: The planet sits in its own, fixed, exalted or debilitated house. A remedy does not change it. || {p}Doubtful result :: The planet sits in any other house, or it has exchanged houses. A remedy can help.
 The Moon is always doubtful, and the Sun never is. If the Sun is outside houses 1 and 5, work with the owner of its house. A [[helper planet|the planet whose remedy is done to repair another planet]] works for a doubtful one.
 ## Helpers for twelve places
@@ -91,11 +89,14 @@ The Moon is always doubtful, and the Sun never is. If the Sun is outside houses 
 | Rahu is disturbed. | Ketu | Ketu is fixed. | Saturn or Mercury |
 | Ketu is disturbed. | Rahu | Rahu is fixed. | Venus |
 ^ Lal Kitab ke Arman (1940), sections 6, 18 and 144
-%full 10
+%guide ch=10
 ====
-@sec Made planets and companions
+@sec 11. When two planets make a third
 A [[made planet|a planet whose nature appears when two other planets sit in one house, called masnui or artificial planet in the books]] adds a third tone. The two planets keep their own results.
 %data lk_made
+%guide ch=11
+====
+@sec 12. Companions, distances and steady planets
 [[Companions|two planets that sit in each other's own, fixed or exalted houses, called saathi]] do not harm each other, even when they are enemies.
 ## Distance from the first planet to the second
 | Count | Name | What it does |
@@ -106,28 +107,74 @@ A [[made planet|a planet whose nature appears when two other planets sit in one 
 | Ninth | Foundation | They support each other. |
 | Tenth | Deception | The strength doubles, for good or for bad. |
 ^ Lal Kitab 1952, pages 26, 43 and 108
-%full 11, 12
+%guide ch=12
 ====
-@sec Type of chart and fortune planet
+@sec 13. The type of the whole chart
 %cards 2 || {n}Minor :: Houses 1, 4, 7 and 10 are empty, or they hold only stern planets or Mercury alone. || {r}Blind :: Planets that are enemies sit together in house 10. || {y}Half-blind :: The Sun sits in house 4 and Saturn in house 7. || {g}Pious :: Rahu or Ketu is in house 4 or with the Moon, and Saturn is in house 11 or with Jupiter. || {b}Adult :: The Sun sits in house 1, 5 or 11. || {p}Ordinary :: None of these conditions is present.
 !tip In a blind chart the client asks one trusted person before a large decision. The word is about work and has nothing to do with eyesight.
+%guide ch=13
+====
+@sec 14. The planet of fortune
 ## The search for the [[fortune planet|the planet that carries the largest part of a person's luck, called kismat ka grah]]
 %steps Look at the exalted planets first || Then look at planets in a fixed or own house || Search the houses in the order 1, 7, 4, 10, 9, 3, 11, 5, 2, 6, 12, 8 || Take the first clean planet :: No enemy sits with it, and no enemy looks at it.
 ## If it sleeps or suffers, help in this order
 %flow Owner::Help the owner of the empty house, if it is a friend. > Friends::Help the friends of the planet. > Enemy::Calm the enemy that disturbs it. > Sun::Make the Sun strong. > Planet::Help the planet itself.
 ^ Lal Kitab 1952, pages 42 and 161. Lal Kitab ke Arman (1940), section 10
-%full 13, 14
+%guide ch=14
 ====
-@sec The 35 year cycle
+@sec 15. The Sun in the twelve houses
+%guide ch=15
+====
+@sec 16. The Moon in the twelve houses
+%guide ch=16
+====
+@sec 17. Mars in the twelve houses
+%guide ch=17
+====
+@sec 18. Mercury in the twelve houses
+%guide ch=18
+====
+@sec 19. Jupiter in the twelve houses
+%guide ch=19
+====
+@sec 20. Venus in the twelve houses
+%guide ch=20
+====
+@sec 21. Saturn in the twelve houses
+%guide ch=21
+====
+@sec 22. Rahu in the twelve houses
+%guide ch=22
+====
+@sec 23. Ketu in the twelve houses
+%guide ch=23
+====
+@sec 24. Two planets in one house
+%guide ch=24
+====
+@sec 25. Three or more planets in one house
+%steps House :: Choose the house of the question. Write down the planets in it, its owner and the planets that look at it. || Lines :: Take every line of these planets from the next pages. An exact line goes before a wide one. || Combination :: A line that joins planets replaces their single lines. A look replaces nothing. || Correct by 1 :: A sleeping planet loses 1 point. An enemy in the same house makes a plus smaller and a minus bigger. A friend does the opposite. No line falls below 1. || Add :: Add the support and add the pressure. When one planet gives both, keep the difference. || Answer :: One side is at least double: this is the answer. If not, both are true. Under three points in all, the chart says too little.
+| Points | Which line has them |
+| 1 | It is a look or an empty house. |
+| 2 | It is one clear condition, such as a planet in a house. |
+| 3 | It is a strong or a weak home, two planets together, or a condition with a habit. |
+| 4 | It is a special combination of two or more conditions. |
+^ The points and the six steps are modern practice.
+%guide ch=25
+====
+@sec 26. The 35 year cycle
 The [[running year|the year of life that is going on now, which is your completed age plus one]] is one more than the age that people tell you. The [[35 year cycle|a round of 35 years in which the nine planets rule one after the other in a fixed order]] uses the running year.
 %data lk_cycle
 ## The three parts of a period or of a year
 %data lk_third
 ^ Lal Kitab 1952, page 224. Goswami and Vashisth, Lal Kitab, pages 73 and 74
 !rule Lal Kitab ke Arman (1940), section 60 :: A planet that gave bad results in its first round does not give bad results again in its second round. This does not promise a good result.
-%full 26
+%guide ch=26
 ====
-@sec The yearly and the monthly chart
+@sec 27. The ages of the planets
+%guide ch=27
+====
+@sec 28. The yearly chart
 The [[yearly chart|a chart for one year of life, in which every planet moves from its birth house to a new house, called varshphal]] starts on the birthday.
 %steps Find the running year :: Add 1 to the completed years. || Find the row :: Open the table on the next pages at this year. || Move each planet :: Look under the house where the planet sits at birth. The number there is its new house. || Check :: Planets that sit together at birth still sit together.
 %pair who=meera c1=Meera_at_birth y2=35 c2=Meera_in_year_35
@@ -137,91 +184,26 @@ The [[yearly chart|a chart for one year of life, in which every planet moves fro
 3. Mark the planets that reach a strong or a weak house.
 4. Compare each planet with its place at birth.
 5. The month of the result has the number of the Sun's house.
-## The monthly chart
-Take the yearly chart. Give the box of the Sun the number of the month, and number the other boxes in order. This is the [[monthly chart|a chart for one month of the running year, made by turning the yearly chart]].
-^ Lal Kitab 1952, the yearly table and pages 163 and 227. Lal Kitab, third part (1941), page 369
-%full 28, 29, 30
-====
-@sec Yearly table: years 1 to 34
+## Yearly table: years 1 to 34
 The heading shows the house at birth. The body shows the house in the year.
 %data lk_year_a
-====
-@sec Yearly table: years 35 to 67
+## Yearly table: years 35 to 67
 The heading shows the house at birth. The body shows the house in the year.
 %data lk_year_b
-====
-@sec Yearly table: years 68 to 100
+## Yearly table: years 68 to 100
 The heading shows the house at birth. The body shows the house in the year.
 %data lk_year_c
+%guide ch=28
 ====
-@sec Weigh the lines of a chart
-%steps House :: Choose the house of the question. Write down the planets in it, its owner and the planets that look at it. || Lines :: Take every line of these planets from the next pages. An exact line goes before a wide one. || Combination :: A line that joins planets replaces their single lines. A look replaces nothing. || Correct by 1 :: A sleeping planet loses 1 point. An enemy in the same house makes a plus smaller and a minus bigger. A friend does the opposite. No line falls below 1. || Add :: Add the support and add the pressure. When one planet gives both, keep the difference. || Answer :: One side is at least double: this is the answer. If not, both are true. Under three points in all, the chart says too little.
-| Points | Which line has them |
-| 1 | It is a look or an empty house. |
-| 2 | It is one clear condition, such as a planet in a house. |
-| 3 | It is a strong or a weak home, two planets together, or a condition with a habit. |
-| 4 | It is a special combination of two or more conditions. |
-^ The points and the six steps are modern practice.
-%full 14, 25
+@sec 29. The month, the day and the Moon chart
+Take the yearly chart. Give the box of the Sun the number of the month, and number the other boxes in order. This is the [[monthly chart|a chart for one month of the running year, made by turning the yearly chart]].
+^ Lal Kitab 1952, the yearly table and pages 163 and 227. Lal Kitab, third part (1941), page 369
+%guide ch=29
 ====
-@sec Houses, sleep and the whole chart
-%listtop list=houses-that-decide-for-other-houses,houses-that-decide-for-other-houses-combinations,asleep-or-awake,the-whole-chart,the-whole-chart-combinations n=18
-%full 4, 9, 13
+@sec 30. Read a full year
+%guide ch=30
 ====
-@sec The Sun: house by house
-%listtop list=sun
-%full 15
-====
-@sec The Moon: house by house
-%listtop list=moon
-%full 16
-====
-@sec Mars: house by house
-%listtop list=mars
-%full 17
-====
-@sec Mercury: house by house
-%listtop list=mercury
-%full 18
-====
-@sec Jupiter: house by house
-%listtop list=jupiter
-%full 19
-====
-@sec Venus: house by house
-%listtop list=venus
-%full 20
-====
-@sec Saturn: house by house
-%listtop list=saturn n=17
-%full 21
-====
-@sec Rahu: house by house
-%listtop list=rahu
-%full 22
-====
-@sec Ketu: house by house
-%listtop list=ketu
-%full 23
-====
-@sec Special combinations with one planet in front
-%listtop list=sun-combinations,moon-combinations,mars-combinations,mercury-combinations,jupiter-combinations,venus-combinations,saturn-combinations,rahu-combinations,ketu-combinations n=33
-%full 15, 23
-====
-@sec Two planets together
-%listtop ch=24 n=48
-%full 24
-====
-@sec Three and more planets together
-%listtop ch=25
-%full 25
-====
-@sec Time, family debts, home and money
-%listtop ch=28,30,31 n=12
-%listtop ch=36,37,38,39 n=21
-%full 28, 31, 36, 38
-====
-@sec Family debts
+@sec 31. Family debts
 [[Family debts|troubles that repeat among blood relatives because of unfinished matters of the family, called rin in the books]] are read only from the birth chart.
 %data lk_debts
 ^ Lal Kitab 1952, from page 121
@@ -232,9 +214,9 @@ Speak about a debt only when all three answers are yes.
 - Do it once a week for 40 to 43 weeks, or together on one day.
 - Work on one debt at a time, and force nobody.
 !caution Grey hair, lost gold or a dry tree proves nothing. A debt is never a proof of guilt.
-%full 31
+%guide ch=31
 ====
-@sec The rules of a remedy
+@sec 32. The rules of a remedy
 %steps Check if a remedy can work || Do one remedy at a time, and leave a gap of about 40 days || Do it every day for 43 days || If a day is missed, begin again without fear || Do it between sunrise and sunset || Begin on any weekday || A blood relative may do it for the person || Check that the helper is not fixed || Keep it small, clean, free and kind
 ^ Lal Kitab 1952, from page 153. Goswami and Vashisth, Lal Kitab, pages 164 and 165
 ## Do not give away
@@ -250,18 +232,30 @@ Speak about a debt only when all three answers are yes.
 | Jupiter in house 7 | Do not give new clothes to a priest. |
 ^ Goswami and Vashisth, Lal Kitab, page 300
 These lines are about gifts as a remedy. A person in need is always helped.
-%full 32
+%guide ch=32
 ====
-@sec One safe act for every planet
+@sec 33. Choose the right remedy
+| Problem | House first | Then check |
+| Money does not stay. | 2 | 11 and 12 |
+| Income is late. | 11 | 3 |
+| Work has no direction. | 10 | 2 |
+| There is no peace at home. | 4 | The Moon |
+| The couple quarrels. | 7 | Venus |
+| Children need help with study. | 5 | Jupiter |
+| Sleep is poor and spending is high. | 12 | Rahu |
+| Fear and sudden changes disturb. | 8 | Mars, Moon |
+%guide ch=33
+====
+@sec 34. A library of safe acts
 Look at conduct first, and then at a small gift.
 %data lk_give
 ^ Lal Kitab ke Farman (1939), section 113. Lal Kitab ke Arman (1940), sections 62 and 94
 ## The reason in four lines
 %steps The problem and its house || The planet that causes it, and the rule || The act, its days and its cost || What the act does not do
 !caution Sweets are not for people with diabetes, and honey is not for babies under one year. A doctor's diet comes first.
-%full 33, 34
+%guide ch=34
 ====
-@sec Remedies that we refuse
+@sec 35. Remedies that we do not give
 Ask four questions. Does it hurt someone? Is it against the law? Does it cost much? Does it control another person? One yes is enough to refuse.
 | Old remedy | Safe form |
 | Things are thrown into a river. | Give the same food to a person who needs it. |
@@ -277,18 +271,21 @@ Ask four questions. Does it hurt someone? Is it against the law? Does it cost mu
 | Liquor is offered or thrown away. | Decide not to drink, and give the money for food. |
 | Separation or a fixed age for marriage is ordered. | Suggest an honest talk between the partners. |
 | A widow or a disabled person is avoided. | Offer respect and help. |
-%full 35
+%guide ch=35
 ====
-@sec With the client
-| Problem | House first | Then check |
-| Money does not stay. | 2 | 11 and 12 |
-| Income is late. | 11 | 3 |
-| Work has no direction. | 10 | 2 |
-| There is no peace at home. | 4 | The Moon |
-| The couple quarrels. | 7 | Venus |
-| Children need help with study. | 5 | Jupiter |
-| Sleep is poor and spending is high. | 12 | Rahu |
-| Fear and sudden changes disturb. | 8 | Mars, Moon |
+@sec 36. The home in Lal Kitab
+%guide ch=36
+====
+@sec 37. Marriage and family life
+%guide ch=37
+====
+@sec 38. Work and money
+%guide ch=38
+====
+@sec 39. Children, study and health habits
+%guide ch=39
+====
+@sec 40. Fear, black magic and bad luck
 ## Ready sentences
 | The client says | You say |
 | "My chart is blind." | "You work hard. Ask one trusted person before a large decision." |
@@ -296,7 +293,10 @@ Ask four questions. Does it hurt someone? Is it against the law? Does it cost mu
 | "My planet is dead." | "It starts late, and your effort wakes it." |
 | "Did somebody do black magic?" | "No chart can show that. Tell me what happened." |
 | "Will I win the case?" | "No remedy decides a case. The legal aid number is 15100." |
+%guide ch=40
+====
+@sec 43. A Lal Kitab session of 45 minutes
 ## Numbers for help
 | 112 | 14416 | 181 | 1098 | 15100 | 1930 | 14567 |
 | Danger now | Tele-MANAS, for the mind | Women | Children | Legal aid | Online fraud | Older people |
-%full 33, 40, 43
+%guide ch=43
