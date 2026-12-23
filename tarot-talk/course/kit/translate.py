@@ -60,7 +60,7 @@ def auto(l):
         for a,b in [(r"\bRising sign\b","Lagna"),(r"\bsame all day\b","din bhar same"),(r"\bcan change\b","badal sakta hai"),(r"\b(\d+) hours\b",r"\1 ghante"),(r":to (\w{3} \d{4})\b",r":\1 tak")]:r=re.sub(a,b,r)
         return r
     l=l.rstrip("\n")
-    if not l.strip() or re.match(r"^(===+|%(data|list [\w-]+$|reading|listtop|drill|sheets|answers|marks|tick|blank|toc|glossary|quizfrom|emptychart|sky|horizon|zodiac|body|orbs|halves|phases|scale|naks|dasha)\b.*)$",l):return l
+    if not l.strip() or re.match(r"^(===+|%(data|list [\w-]+$|reading|listtop|housesum|drill|sheets|answers|marks|tick|blank|toc|glossary|quizfrom|emptychart|sky|horizon|zodiac|body|orbs|halves|phases|scale|naks|dasha)\b.*)$",l):return l
     if l.startswith("^ "):
         r=src(l[2:]);return "^ "+r if r else None
     if l.startswith("| "):

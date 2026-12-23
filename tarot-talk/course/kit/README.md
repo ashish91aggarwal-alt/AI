@@ -66,7 +66,7 @@ One line is one condition. Lines that follow each other become one table. The or
 | `{code}` | the condition as a code. The builder prints it as a sentence in English or Hinglish and can test it in a chart, so one condition always has the same words. Add your own words after the brace if you want other words: `{Mars@7} Mars sits in the house of marriage ::` |
 | no braces | a condition in your own words, for tarot, Vastu, Lal Kitab, western orbs and everything that has no code |
 | meaning | one or two complete sentences. The first sentence must be enough alone, because the quick guide, the worked readings and the practice book print only that one |
-| `~+` stronger, `~~` weaker, `~x` cancelled, `~!` please note, `~n` note | what changes the meaning, as a code in braces or in words. **Do not write that the planet itself is strong or weak**, because that rule counts for every line |
+| `~+` stronger, `~~` weaker, `~x` cancelled, `~!` please note, `~n` note | what changes the meaning, as a code in braces or in words. When the code is long, write `~x {code} \| own words`: the builder tests the code and prints the words. **Do not write that the planet itself is strong or weak**, because that rule counts for every line |
 | `^ source` | the outside book with verse or page, or `Modern practice`, or `Common tradition` |
 | `=+3`, `=-2`, `=~1` | the points: support, pressure, or mixed (counts on both sides) |
 
@@ -82,7 +82,7 @@ One line is one condition. Lines that follow each other become one table. The or
 | `L1<>L9` | exchange signs. An exchange or two lords together can be a `!combo` alone, and an exchange takes the place of the two lines "lord in house" when it is weighed |
 | `Venus=strong` | also middle, weak, exalted, own, debilitated, friend, neutral, enemy, combust, retrograde, vargottama. Strong, middle and weak come from the score card |
 | `7=empty`, `rising=Cancer`, `rising=dual`, `moon=growing` | an empty house, the rising sign or its movement, the growing or shrinking Moon |
-| `D9:Venus=exalted`, `D9:L7@6,8,12` | the same in a zoom chart that is in `charts.json` (D7, D9, D10) |
+| `D9:Venus=exalted`, `D9:L7@6,8,12`, `D9:birthL7@6,8,12` | the same in a zoom chart that is in `charts.json` (D7, D9, D10). Be careful: `L7` here is the lord of house 7 **of the zoom chart**, and `birthL7` is the lord of house 7 of the birth chart |
 | `dasha=L7`, `dasha=Venus` | this dasha or antardasha is running |
 
 **Where the meanings come from.** Never invent one. Ask the engine first: `python3 conditions.py "L7@6"` prints every rule of our books about this condition, `python3 conditions.py "Mars@7" "L7@8"` prints the rules that need both (use this for special combinations), and `python3 conditions.py --words "kitchen.*south-east" --field vastu` searches in the words. Take the meaning that most books share, write it in your own complete sentences, and cite the book. A line marked SOFTEN is harsh: say its real topic in a safe way or leave it out. Text about death, illness, the character of a wife, caste or the sex of a child never goes into a list. A meaning that is only used by astrologers today gets the source `Modern practice`.
@@ -97,7 +97,7 @@ One line is one condition. Lines that follow each other become one table. The or
 | 4 | a special combination: its heaviest part and one more, and never more than 5 | the same |
 
 **Weighing: the same five steps in every course.**
-1. Write every condition that is present. Leave out what you cannot see in the chart.
+1. Write every condition that is present. Leave out what you cannot see in the chart. A condition that stands in two lists is counted once.
 2. When a special combination is present, its single parts are not counted again. Write the combination with the same codes as the single lines, so that the builder can do this too.
 3. Correct the points by 1. A strong planet gives 1 more point of support or 1 less point of pressure, and a weak planet does the opposite. "Stronger" and "Weaker" work in the same way. The change is never more than 1, a line that is present keeps at least 1 point, and a cancelled line has 0. A special combination changes only through its own marks.
 4. Add the support and add the pressure. When one planet gives both, only the difference stays. Two different planets do not cancel each other, and each one gives its result in its own dasha (Brihat Jataka 8.23).
@@ -109,6 +109,7 @@ The points tell **what** to say. The three votes of the basic course (birth char
 | --- | --- |
 | `%reading chart=meera list=a,b` | the worked weighing of a chart: every line of these lists that is true, its points, the sum and the answer. Nothing is typed by hand |
 | `%reading list=a rows=1,3 up=3 down=1 off=2` | the same for lists in free words: numbers of the lines that are present, and which are stronger, weaker or cancelled |
+| `%housesum chart=meera` | support, pressure and answer of all twelve houses in one table. The book needs lists with the names `house1`, `lord1` to `house12`, `lord12` |
 | `%listtop list=a,b n=8` | short table for the quick guide: the lines with the most points. Also `ch=24` for all lists of a chapter |
 | `%drill condmean list=a n=8 seed=1` | practice: write the meaning of each condition |
 | `%drill condfind list=a,b chart=divya n=8` | practice: which of these conditions are in this chart |
