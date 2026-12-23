@@ -1,38 +1,100 @@
-@ch 34 | Ready reference | Client ke liye padhte time yeh pages khule rakhiye.
-@can 78 cards ka har link dhoondhna; kuch seconds mein card check karna; weighing ke paanch steps repeat karna
-## Short mein saare 78 cards
-%data keys
-## 36 parts aur unke planets
-%data wheel
-## Barah court zones
-%data courts
-## Sign cards
-%data signcards
-## Planet cards
-%data planetcards
-## Ek page par weighing
-%steps Likhiye :: Main card 3, doosra card 2, neighbours ka pair 4, chart ka hint 1. || Pairs jodiye :: Special pair apne do single cards ki jagah leta hai. || Correct kijiye :: Same element 1 jodta hai. Opposite element 1 ghataata hai. || Jodiye :: Support jodiye, pressure jodiye, aur mixed line ko dono sides mein giniye. || Answer :: Double ka matlab saaf answer hai. Warna dono sides boliye.
-%list ch34-rules | Sabse important conditions
-!if Dasha lord, house aur main card agree karte hain :: Saaf boliye aur ek step dijiye. ^ Modern practice =+5
-!if Inmein se bas ek wish ko support karta hai :: Mehnat aur patience ki baat kijiye. ^ Modern practice =~3
-!if Inmein se koi wish ko support nahi karta :: Pause aur review suggest kijiye. ^ Modern practice =-4
-!combo Client safe nahi hai, aur table par mushkil card hai :: Cards ko side mein rakhiye aur help bulaiye. ^ Modern practice =-5
-!together Support double hai, house ka lord strong hai, aur dasha house ko touch karti hai :: Direction ke liye answer clear haan hai. ^ Modern practice
-!together Pressure double hai, house ka lord weak hai, aur dasha house ko touch nahi karti :: Pause aur agle review ki date suggest kijiye. ^ Modern practice
-!together Cards aur chart alag baat kehte hain :: Card abhi ka mood hai, aur chart lamba pattern hai. Dono bataiye. ^ Modern practice
-!mistake Aap 78 cards ke bas short words yaad karte hain. :: Yaad rakhne ke liye short words use kijiye, aur padhne ke liye card ka page use kijiye.
-!mistake Client bolta hai, aur aap tables se shuru karte hain. :: Pehle suniye aur table baad mein kholiye.
-!mistake Aap main card ka planet bhool jaate hain. :: Har baar sign card, number card ya court card ka table dekhiye.
-!point Question, chart, cards, link, weighing: yeh order kabhi nahi badalta.
-!point Special pair apne do single cards ki jagah leta hai.
-!point Client decide karta hai, aur reading bas sochne mein help karti hai.
-@sec Is book ke words
-%glossary
-@sec Is course ke peeche ki books
-| Book{44} | Yahan woh kya deti hai |
-| Golden Dawn, Book T, about 1888 | Planets, signs aur elements ke links, core matlab, neighbours ke rules aur same numbers ki lists deti hai. |
-| Arthur Edward Waite, The Pictorial Key to the Tarot, 1910 | Common pictures, reversed matlab aur Celtic cross deti hai. |
-| Brihat Parashara Hora Shastra | Rahu aur Ketu ke liye aur dasha ke andar ke time ke liye rules deti hai. |
-| Saravali | Barah houses mein planets ka base deti hai. |
-Saare matlab naye words mein likhe gaye hain. Modern practice wali lines cards ko Indian chart se jodti hain. Aaj ke readers unhe use karte hain, aur woh kisi purani book mein nahi milti.
-!caution Astrology aur tarot traditional belief systems hain, aur inki koi guarantee nahi hai. Inhe sochne aur pyaar bhari baat ke liye use kijiye.
+@level 8 | Poore consultations | Aap sab kuch jodte hain: birth chart, dasha, transit, cards, weighing aur remedy. | transit ko card ke saath padhna; remedy sirf fixed set se chunna; ek poora consultation birth details se remedy tak follow karna; alag alag problems wale das clients ko answer dena
+@ch 34 | Transit aur cards | Birth chart insaan ko dikhata hai, aur dasha season dikhati hai. Transit us din ka weather dikhata hai jab client aapke saamne baitha hai.
+@can birth Chandra se Shani, Guru aur Rahu ka transit ginna; chalte hue planet ka card nikaalna; transit ko weighing mein jodna
+## Is chapter mein aap kya jodte hain
+[[Transit|planet ki abhi ki movement, jise birth chart ke saath dekha jaata hai]] aap basic course se jaante hain. Ise birth Chandra ke sign se ginte hain, aur yeh sign house 1 hota hai. Consultation ke liye sirf teen planets zaroori hain, kyunki woh ek sign mein lambe time tak rehte hain: Shani lagbhag dhai saal, Rahu lagbhag dedh saal, aur Guru lagbhag ek saal.
+!rule Kalaprakasika 36 :: Transit birth ke time wale Chandra ke sign se gina jaata hai. ~! Lagna se bhi dekhiye. Jab dono ek hi baat kehte hain, to signal strong hai.
+## Chalte hue planet ke bhi cards hote hain
+Is part ke saare examples mein consultation ka din 23 December 2026 hai. Table dikhati hai ki us din teeno planets kahan hain aur in jagahon ke kaun se cards hain. Yeh cards aap birth cards ki tarah hi nikaalte hain: sign se sign card milta hai, aur 10 degrees ke part se number card milta hai.
+%data gochar_cards
+!example Shani Pisces ke 13.8 degrees par hai. Pisces ka card Moon hai. 13.8 doosre part mein aata hai, aur is part ka card Nine of Cups hai. Us din client ke paas Moon ya Nine of Cups aaye, to card abhi ke time ki baat karta hai.
+!caution Transit teeno mein sabse chhota signal hai. Jo birth chart aur dasha nahi dikhate, woh achha transit nahi de sakta. Aur jo woh dikhate hain, use hard transit chheen nahi sakta.
+===
+## Shani, Guru aur Rahu aage kahan jaate hain
+%data saturn_dates
+
+%data jupiter_dates
+
+%data rahu_dates
+^ Lahiri setting se calculate kiya gaya. App mein ek ya do din ka, aur Rahu ke liye kuch hafton ka farq ho sakta hai.
+====
+## Birth Chandra se Shani
+%list ch34-saturn | Birth Chandra se barah houses mein Shani
+!if Shani birth Chandra se house 1 mein chal raha hai :: Kaam aur duty heavy hain, aur rest kam milta hai. Yeh Sade Sati ka beech wala part hai, isliye neend aur khaane ka time fix rakhiye. ^ Phaladeepika 26 =-1
+!if Shani birth Chandra se house 2 mein chal raha hai :: Family mein paise aur words par dhyan chahiye. Yeh Sade Sati ka aakhri part hai, isliye kharche likhiye aur dheere boliye. ^ Phaladeepika 26 =-1
+!if Shani birth Chandra se house 3 mein chal raha hai :: Steady mehnat ka saaf result aata hai. Himmat badhti hai, aur mushkil insaan ka asar kam hota hai. ^ Phaladeepika 26 =+1
+!if Shani birth Chandra se house 4 mein chal raha hai :: Ghar roz se zyada kaam maangta hai. Is time ko Dhaiya kehte hain, isliye ek time par ek cheez theek kijiye aur rest ka time bachaiye. ^ Phaladeepika 26 =-1
+!if Shani birth Chandra se house 5 mein chal raha hai :: Padhai aur bachchon ko patience aur rules chahiye. Naye idea se behtar woh plan chalta hai jo roz repeat hota hai. ^ Phaladeepika 26 =~1
+!if Shani birth Chandra se house 6 mein chal raha hai :: Mehnat opposition se jeet jaati hai. Purane loans aur jhagde order mein laaye ja sakte hain. ^ Phaladeepika 26 =+1
+!if Shani birth Chandra se house 7 mein chal raha hai :: Rishta dono taraf se duty maangta hai. Saaf agreements use stable banate hain. ^ Phaladeepika 26 =~1
+!if Shani birth Chandra se house 8 mein chal raha hai :: Badlav dheere aate hain aur care maangte hain. Ise bhi Dhaiya kehte hain, isliye bade risk mat lijiye aur chinta jaldi bataiye. ^ Phaladeepika 26 =-1
+!if Shani birth Chandra se house 9 mein chal raha hai :: Luck discipline se aata hai. Bade logon ki salah ki respect kijiye aur use check bhi kijiye. ^ Phaladeepika 26 =~1
+!if Shani birth Chandra se house 10 mein chal raha hai :: Kaam mein pehle responsibility aati hai aur tareef baad mein. Jo kaam poora ho, uska record rakhiye. ^ Phaladeepika 26 =~1
+!if Shani birth Chandra se house 11 mein chal raha hai :: Income aur doosron ka support steady hota hai. Lamba plan poora karne ke liye yeh achha time hai. ^ Phaladeepika 26 =+1
+!if Shani birth Chandra se house 12 mein chal raha hai :: Kharche badhte hain, aur neend par dhyan chahiye. Yeh Sade Sati ka pehla part hai, isliye naya kaam jodne se pehle purane kaam poore kijiye. ^ Phaladeepika 26 =-1
+====
+## Birth Chandra se Guru
+%list ch34-jupiter | Birth Chandra se barah houses mein Guru
+!if Guru birth Chandra se house 1 mein chal raha hai :: Naye ideas ke saath naye kharche aate hain. Ek idea chuniye aur uska budget banaiye. ^ Phaladeepika 26 =~1
+!if Guru birth Chandra se house 2 mein chal raha hai :: Paise, khaane aur family ki baaton ko support milta hai. Regular saving shuru karne ka yeh achha time hai. ^ Phaladeepika 26 =+1
+!if Guru birth Chandra se house 3 mein chal raha hai :: Result ke liye ummeed se zyada mehnat lagti hai. Bade promises se zyada chhote courses aur practice help karte hain. ^ Phaladeepika 26 =-1
+!if Guru birth Chandra se house 4 mein chal raha hai :: Mind comfort chahta hai, aur ghar attention chahta hai. Mood dekhkar decision mat lijiye. ^ Phaladeepika 26 =-1
+!if Guru birth Chandra se house 5 mein chal raha hai :: Padhai, bachchon aur creative kaam ko support milta hai. Teacher ki salah abhi kaam aati hai. ^ Phaladeepika 26 =+1
+!if Guru birth Chandra se house 6 mein chal raha hai :: Chhoti duties aur disagreements time lete hain. Khaana simple rakhiye aur papers order mein rakhiye. ^ Phaladeepika 26 =-1
+!if Guru birth Chandra se house 7 mein chal raha hai :: Rishton aur agreements ko support milta hai. Honest baat ke liye yeh achha time hai. ^ Phaladeepika 26 =+1
+!if Guru birth Chandra se house 8 mein chal raha hai :: Result der se aate hain, aur energy kam rehti hai. Yeh time research aur purane kaamon ke liye use kijiye. ^ Phaladeepika 26 =-1
+!if Guru birth Chandra se house 9 mein chal raha hai :: Guidance, travel aur padhai ko support milta hai. Achha teacher ya adviser aasani se milta hai. ^ Phaladeepika 26 =+1
+!if Guru birth Chandra se house 10 mein chal raha hai :: Kaam apna form badalta hai. Apne naam ka dhyan rakhiye, aur agli duty saaf hone se pehle pehli mat chhodiye. ^ Phaladeepika 26 =~1
+!if Guru birth Chandra se house 11 mein chal raha hai :: Gains aur help karne wale friends aasani se aate hain. Jo goal aapne pehle se prepare kiya hai, uske liye yeh time use kijiye. ^ Phaladeepika 26 =+1
+!if Guru birth Chandra se house 12 mein chal raha hai :: Paisa travel, family ya achhe kaam par jaata hai. Kharch karne se pehle limit fix kijiye. ^ Phaladeepika 26 =-1
+====
+## Birth Chandra se Rahu
+Ketu hamesha Rahu ke saamne hota hai, isliye use alag se nahi ginte.
+%list ch34-rahu | Birth Chandra se barah houses mein Rahu
+!if Rahu birth Chandra se house 1 mein chal raha hai :: Insaan sab kuch ek saath badalna chahta hai. Ek time par ek badlav kaafi hai. ^ Phaladeepika 26 =~1
+!if Rahu birth Chandra se house 2 mein chal raha hai :: Words aur paise ko doosri baar check kijiye. Jaldi mein mat boliye aur jaldi mein payment mat kijiye. ^ Phaladeepika 26 =-1
+!if Rahu birth Chandra se house 3 mein chal raha hai :: Himmat aur contacts naya rasta kholte hain. Messages, media aur chhote trips help karte hain. ^ Phaladeepika 26 =+1
+!if Rahu birth Chandra se house 4 mein chal raha hai :: Mind aur ghar mein bechaini aati hai. Phone ko bed se door rakhiye. ^ Phaladeepika 26 =-1
+!if Rahu birth Chandra se house 5 mein chal raha hai :: Quick ideas jitne safe dikhte hain, utne hote nahi. Padhai ya savings ke saath risk mat lijiye. ^ Phaladeepika 26 =-1
+!if Rahu birth Chandra se house 6 mein chal raha hai :: Mushkil kaam aur competition achhe chalte hain. Insaan alag tarah ka solution nikaal leta hai. ^ Phaladeepika 26 =+1
+!if Rahu birth Chandra se house 7 mein chal raha hai :: Rishta ya agreement poori tarah clear nahi hai. Sign ya promise karne se pehle questions poochhiye. ^ Phaladeepika 26 =-1
+!if Rahu birth Chandra se house 8 mein chal raha hai :: Achanak aayi news plan ko hila sakti hai. Thoda reserve aur apne papers ready rakhiye. ^ Phaladeepika 26 =-1
+!if Rahu birth Chandra se house 9 mein chal raha hai :: Purane beliefs par questions uthte hain. Naye teacher ko follow karne se pehle check kijiye. ^ Phaladeepika 26 =~1
+!if Rahu birth Chandra se house 10 mein chal raha hai :: Kaam naye methods maangta hai. Apne results ke baare mein honest rahiye. ^ Phaladeepika 26 =~1
+!if Rahu birth Chandra se house 11 mein chal raha hai :: Naye friends aur income ke naye sources aate hain. Har offer check kijiye aur achha wala lijiye. ^ Phaladeepika 26 =+1
+!if Rahu birth Chandra se house 12 mein chal raha hai :: Neend, doori aur chhupe hue kharchon par dhyan chahiye. Shaant shaam help karti hai. ^ Phaladeepika 26 =-1
+%list ch34-cards | Transit aur drawn card
+!if Drawn card us sign ka card hai jahan abhi Shani hai :: Is time matter mein patience chahiye. ^ Modern practice =~1
+!if Drawn card us sign ka card hai jahan abhi Guru hai :: Is time help ya achhi salah mil sakti hai. ^ Modern practice =+1
+!if Drawn card kisi chalte hue planet ka number card hai :: In mahinon mein matter active hai. Dekhiye ki planet sign ke is part se kab nikalta hai. ^ Modern practice =+1
+!if Shani chhah mahine ke andar sign badalta hai :: Abhi ka pressure ya support jaldi badalta hai. Badalne ki date bataiye. ^ Modern practice =~1
+!if Chalta hua planet apni birth position ke sign mein wapas aata hai :: Is planet ka purana topic phir se saamne aata hai. ^ Modern practice =~1
+%list ch34-special | Transit ke saath special combinations
+!combo Main card pleasant hai, uska planet dasha ko lead karta hai, aur Guru birth Chandra se house 2, 5, 7, 9 ya 11 mein hai :: Card, season aur weather teeno agree karte hain. Mehnat ke liye yeh achha time hai. ^ Modern practice =+4
+!combo Main card hard hai, aur Shani birth Chandra se house 1, 4, 8 ya 12 mein hai :: Is time load sach mein hai. Shani ke sign chhodne tak plan chhota rakhiye. ^ Modern practice =-4
+!combo Shani birth Chandra se house 3, 6 ya 11 mein hai, aur mehnat wala card aata hai, jaise Eight of Pentacles :: Steady kaam ka result dikhta hai. ^ Modern practice =+4
+!combo Birth Chandra se Guru support karta hai, aur Shani pressure deta hai :: Help maujood hai, lekin kaam rehta hai. Sirf luck ka wait mat kijiye. ^ Modern practice =~4
+## Transit ko weighing mein jodiye
+Cards ke neeche do aur hints likhiye. Shani ke transit ka 1 point hai, aur Guru ke transit ka bhi 1 point hai. Rahu ke points nahi hote, lekin aap uska topic words mein bata sakte hain. Chapter 27 ke paanch steps mein aur kuch nahi badalta.
+!example Asmita ka birth Chandra Libra mein hai. Shani Pisces mein, yani house 6 mein hai, aur yeh support hai. Guru Leo mein, yani house 11 mein hai, aur yeh bhi support hai. Chapter 32 ki uski reading ko support ke 2 aur points milte hain.
+| Spread mein yeh hai{34} | Matlab | Points{21} |
+| Eight of Pentacles. | Training, nayi job, craft aur steady practice ke liye achha hai. | <b class="pt up">+2</b> |
+| The World aur Wheel of Fortune, special pair. | Ek cycle khatam hota hai aur usse behtar cycle shuru hota hai. | <b class="pt up">+4</b> |
+| Birth chart mein Shani strong hai. | Insaan lambi responsibility utha sakta hai. | <b class="pt up">+1</b> |
+| Shani ki dasha chal rahi hai. | Kaam, patience, service aur purani mehnat ke results main topics hain. | <b class="pt up">+1</b> |
+| Shani birth Chandra se house 6 mein chal raha hai. | Mehnat opposition se jeet jaati hai. | <b class="pt up">+1</b> |
+| Guru birth Chandra se house 11 mein chal raha hai. | Gains aur help karne wale friends aasani se aate hain. | <b class="pt up">+1</b> |
+
+**Support: 2 + 4 + 1 + 1 + 1 + 1 = 10. Pressure: 0.** Support saaf taur par bada hai.
+!together Birth Chandra se Shani aur Guru dono support karte hain, aur dasha question ko support karti hai :: Teeno clocks agree karte hain. Asli step ke liye yeh sahi time hai. ^ Modern practice
+!together Transit support karta hai, aur dasha pressure dikhati hai :: Thodi rahat aati hai, lekin bada season hard rehta hai. Plan chhota rakhiye. ^ Modern practice
+!together Transit pressure deta hai, aur dasha support karti hai :: Plan sahi hai, aur use zyada time aur rest chahiye. ^ Modern practice
+!mistake Aap transit birth Surya se ginte hain. :: Pehle birth Chandra ke sign se giniye, aur phir Lagna se dekhiye.
+!mistake Aap client ko Sade Sati se daraate hain. :: Kahiye ki yeh duty aur kam rest ka time hai, aur uske khatam hone ki date dijiye.
+!mistake Aap weighing mein Rahu ko points dete hain. :: Sirf Shani aur Guru gine jaate hain, dono ka 1 point hai.
+!point Birth chart promise hai, dasha season hai, aur transit weather hai.
+!point Shani ek sign mein lagbhag dhai saal rehta hai, aur Guru lagbhag ek saal.
+!point Chalte hue planet ka sign aur degree uske cards tak le jaate hain.
+?? Client ka birth Chandra Gemini mein hai. Pisces wala Shani kis house mein hai? :: Gemini se giniye: Gemini 1, Cancer 2, aur isi tarah aage. Pisces house 10 hai. Kaam mein pehle responsibility aati hai aur tareef baad mein.
+?? Guru birth Chandra se achha hai, lekin main card aur dasha pressure dikhate hain. Aap kya kahenge? :: Aap kahenge ki time hard hai aur ek helper maujood hai. Transit bas ek chhota hint hai.
+?? Bade decision ke liye aap Chandra ka transit kyun nahi dekhte? :: Chandra ek sign mein sirf sawa do din rehta hai, isliye woh mood dikhata hai, period nahi.

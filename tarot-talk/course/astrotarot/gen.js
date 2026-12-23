@@ -25,6 +25,17 @@ G.suits=s=>[`%list suit-${s}`,...lines("suits",s,l=>{const m=l.match(/^(\w) (\d+
 G.pairs=()=>[`%list pairs`,...read("pairs").map(l=>{const m=l.match(/^(\w+) (\w+) (.) (.*)$/);return `!combo ${m[1]===m[2]?X.twice(P[m[1]]):X.two(N(T.MP[m[1]]),N(T.MP[m[2]]),P[m[1]],P[m[2]])} :: ${m[4]} ^ ${X.srcs.modern} =${m[3]}4`;})];
 G.combos=a=>{const [k,ti]=a.split(" | ");return [`%list combo-${k}${ti?" | "+ti:""}`,...lines("combos",k,l=>{const m=l.match(/^(\S+) (\S+) (.) (.*)$/),c=m[2].split("+").map(x=>x.endsWith("r")?N(x.slice(0,-1))+" "+X.rev2:N(x));c.length;return `!combo ${X.together(c)} :: ${m[4]} ^ ${X.srcs.modern} =${m[3]}4`;})];};
 G.weigh=a=>L.weigh(a).lines;
+// gochar of one planet through the twelve houses from the birth Moon
+G.gochar=p=>[`%list ch34-${p.toLowerCase()} | ${X.gt.list(P[p])}`,...Object.entries(L.GT[p]).map(([h,o])=>`!if ${X.gi(P[p],h)} :: ${o.m} ^ Phaladeepika 26 =${o.t}1`)];
+// the fixed remedy set, data/remedy: "%%gen remedy Sun" writes the four !rem lines of one planet
+const RM={};{let k;for(const l of read("remedy")){if(l[0]==="@")RM[k=l.slice(1)]={};else{const m=l.match(/^(\w+): (.*)$/);RM[k][m[1]]=m[2];}}}
+const EL=["Fire","Earth","Air","Water"];
+G.remedy=p=>{const r=RM[p],w=X.rm,n=P[p]&&X.thel(P[p]),e=EL.indexOf(p),id=p.toLowerCase(),line=(k,when,what,why,time,care,src)=>`!rem ${id}-${k} | ${when} :: ${what} ~w ${why} ~d ${time}${care?` ~! ${care}`:""} ^ ${src}`;
+ if(e>=0)return [line("habit",w.el(X.El[e]),r.habit,w.elwhy(X.el[e]),w.days,"",X.srcs.modern)];
+ return ["====",`### ${w.of(n)}`,`**${w.when}:** ${r.when} **${w.measure}:** ${r.measure}`,
+  line("habit",/^(Rahu|Ketu)$/.test(p)?w.node(X.the(P[p])):w.first(n),r.habit,r.why,w.days,r.limit,r.src),line("service",w.more(n),r.service,w.swhy(n),w.weeks,"",r.src),
+  line("gift",w.instead(n),r.giving,w.gwhy(n),w.once,w.gcare,X.srcs.trad),line("prayer",w.pray(n),r.prayer,w.pwhy,w.days,w.pcare,X.srcs.trad)];};
+G.elements=()=>EL.flatMap(e=>G.remedy(e));
 // the end of a chapter: combined results, common mistakes, points to remember. The quick notes print the same lines
 const GU={};{let n=0;for(const l of read("guide")){const m=l.match(/^(.)\s?(.*)$/);if(m[1]==="@")GU[n=+m[2]]={both:[],mist:[],rem:[]};else if(m[1]==="+")GU[n].both.push(m[2]);else if(m[1]==="x")GU[n].mist.push(m[2].split(" :: "));else if(m[1]==="*")GU[n].rem.push(m[2]);else throw Error("guide: "+l);}}
 G.guide=n=>[...GU[n].both.map(x=>`!together ${x} ^ ${X.srcs.modern}`),...GU[n].mist.map(a=>`!mistake ${a.join(" :: ")}`),...GU[n].rem.map(x=>"!point "+x)];

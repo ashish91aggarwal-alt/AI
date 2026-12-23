@@ -1,38 +1,100 @@
-@ch 34 | Ready reference | Keep these pages open while you read for a client.
-@can find every link of the 78 cards; check a card in a few seconds; repeat the five steps of weighing
-## All 78 cards in short
-%data keys
-## The 36 parts and their planets
-%data wheel
-## The twelve court zones
-%data courts
-## Sign cards
-%data signcards
-## Planet cards
-%data planetcards
-## Weighing on one page
-%steps Write :: Main card 3, other card 2, pair of neighbours 4, hint of the chart 1. || Join :: A special pair replaces its two single cards. || Correct :: The same element adds 1. An opposing element takes 1 away. || Add :: Add the support, add the pressure, and count a mixed line on both sides. || Answer :: Double means a clear answer. Otherwise say both sides.
-%list ch34-rules | The most important conditions
-!if The dasha lord, the house and the main card agree :: Speak clearly and give a step. ^ Modern practice =+5
-!if Only one of them supports the wish :: Speak about effort and patience. ^ Modern practice =~3
-!if None of them supports the wish :: Suggest a pause and a review. ^ Modern practice =-4
-!combo The client is not safe, and a hard card is on the table :: Put the cards away and get help. ^ Modern practice =-5
-!together The support is double, the lord of the house is strong, and the dasha touches the house :: The answer is a clear yes to the direction. ^ Modern practice
-!together The pressure is double, the lord of the house is weak, and the dasha does not touch the house :: Suggest a pause and a date for the next review. ^ Modern practice
-!together The cards and the chart say different things :: The card is the present mood, and the chart is the long pattern. Say both. ^ Modern practice
-!mistake You learn only the short words of the 78 cards. :: Use the short words to remember, and use the page of the card to read.
-!mistake You begin with the tables when the client speaks. :: Listen first and open the table later.
-!mistake You forget the planet of the main card. :: Look at the sign card, the number card or the court card table every time.
-!point Question, chart, cards, link, weighing: this order never changes.
-!point A special pair replaces its two single cards.
-!point The client decides, and the reading only helps to think.
-@sec Words of this book
-%glossary
-@sec Books behind this course
-| Book{44} | What it gives here |
-| Golden Dawn, Book T, about 1888 | It gives the links with planets, signs and elements, the core meanings, the rules for neighbours and the lists of equal numbers. |
-| Arthur Edward Waite, The Pictorial Key to the Tarot, 1910 | It gives the common pictures, the reversed meanings and the Celtic cross. |
-| Brihat Parashara Hora Shastra | It gives the rules for Rahu and Ketu and for the time inside a dasha. |
-| Saravali | It gives the base for the planets in the twelve houses. |
-All meanings are written in new words. The lines marked as modern practice connect the cards with the Indian chart. They are used by readers today and are not found in an old book.
-!caution Astrology and tarot are traditional belief systems without a guarantee. Use them for reflection and for a kind talk.
+@level 8 | Complete consultations | You join everything: the birth chart, the dasha, the gochar, the cards, the weighing and the remedy. | read the gochar together with a card; choose a remedy only from the fixed set; follow one complete consultation from birth details to remedy; answer ten clients with different problems
+@ch 34 | The gochar and the cards | The birth chart shows the person, and the dasha shows the season. The gochar shows the weather on the day when the client sits in front of you.
+@can count the gochar of Saturn, Jupiter and Rahu from the birth Moon; find the card of a moving planet; add the gochar to the weighing
+## What you add in this chapter
+You know the [[gochar|the present movement of a planet, compared with the birth chart; it is also called transit]] from the basic course. You count it from the sign of the birth Moon, and this sign is house 1. Only three planets matter for a consultation, because they stay in one sign for a long time: Saturn for about two and a half years, Rahu for about one and a half years, and Jupiter for about one year.
+!rule Kalaprakasika 36 :: Gochar is counted from the sign of the Moon at birth. ~! Look from the rising sign too. When both say the same, the signal is firm.
+## A moving planet has cards too
+The day of a consultation is 23 December 2026 in all examples of this part. The table shows where the three planets are on this day and which cards belong to these places. You find the cards in the same way as birth cards: the sign gives the sign card, and the part of 10 degrees gives the number card.
+%data gochar_cards
+!example Saturn is at 13.8 degrees of Pisces. Pisces belongs to the Moon card. 13.8 is in the second part, and this part belongs to the Nine of Cups. When a client draws the Moon or the Nine of Cups on this day, the card speaks about the present time.
+!caution The gochar is the smallest of the three voices. A good gochar cannot give what the birth chart and the dasha do not show, and a hard gochar does not take away what they promise.
+===
+## Where Saturn, Jupiter and Rahu go next
+%data saturn_dates
+
+%data jupiter_dates
+
+%data rahu_dates
+^ Calculated with the Lahiri setting. An app can differ by one or two days, and by a few weeks for Rahu.
+====
+## Saturn from the birth Moon
+%list ch34-saturn | Saturn in the twelve houses from the birth Moon
+!if Saturn moves through house 1 from the birth Moon :: Work and duty are heavy, and rest is short. This is the middle part of Sade Sati, so keep fixed times for sleep and meals. ^ Phaladeepika 26 =-1
+!if Saturn moves through house 2 from the birth Moon :: Money and words in the family need care. This is the last part of Sade Sati, so write down expenses and speak softly. ^ Phaladeepika 26 =-1
+!if Saturn moves through house 3 from the birth Moon :: Steady effort brings a clear result. Courage grows, and a difficult person loses influence. ^ Phaladeepika 26 =+1
+!if Saturn moves through house 4 from the birth Moon :: The home asks for more work than usual. This time is called Dhaiya, so repair one thing at a time and protect the hours of rest. ^ Phaladeepika 26 =-1
+!if Saturn moves through house 5 from the birth Moon :: Study and children need patience and rules. A plan that is repeated every day works better than a new idea. ^ Phaladeepika 26 =~1
+!if Saturn moves through house 6 from the birth Moon :: Hard work wins against opposition. Old loans and disputes can be put in order. ^ Phaladeepika 26 =+1
+!if Saturn moves through house 7 from the birth Moon :: A relationship asks for duty from both sides. Clear agreements make it stable. ^ Phaladeepika 26 =~1
+!if Saturn moves through house 8 from the birth Moon :: Changes come slowly and ask for care. This time is also called Dhaiya, so avoid big risks and share your worries early. ^ Phaladeepika 26 =-1
+!if Saturn moves through house 9 from the birth Moon :: Luck comes through discipline. Respect the advice of older people and check it. ^ Phaladeepika 26 =~1
+!if Saturn moves through house 10 from the birth Moon :: Work brings more responsibility before it brings praise. Keep a record of what you finish. ^ Phaladeepika 26 =~1
+!if Saturn moves through house 11 from the birth Moon :: Income and support from others become steady. This is a good time to complete a long plan. ^ Phaladeepika 26 =+1
+!if Saturn moves through house 12 from the birth Moon :: Expenses rise, and sleep needs care. This is the first part of Sade Sati, so finish old matters before you add new ones. ^ Phaladeepika 26 =-1
+====
+## Jupiter from the birth Moon
+%list ch34-jupiter | Jupiter in the twelve houses from the birth Moon
+!if Jupiter moves through house 1 from the birth Moon :: New ideas come together with new expenses. Choose one idea and give it a budget. ^ Phaladeepika 26 =~1
+!if Jupiter moves through house 2 from the birth Moon :: Money, food and family talk receive support. This is a good time to begin regular savings. ^ Phaladeepika 26 =+1
+!if Jupiter moves through house 3 from the birth Moon :: Results need more effort than expected. Short courses and practice help more than big promises. ^ Phaladeepika 26 =-1
+!if Jupiter moves through house 4 from the birth Moon :: The mind wants comfort, and the home wants attention. Do not decide because of a mood. ^ Phaladeepika 26 =-1
+!if Jupiter moves through house 5 from the birth Moon :: Study, children and creative work receive support. Advice from a teacher is useful now. ^ Phaladeepika 26 =+1
+!if Jupiter moves through house 6 from the birth Moon :: Small duties and disagreements take time. Keep meals simple and papers in order. ^ Phaladeepika 26 =-1
+!if Jupiter moves through house 7 from the birth Moon :: Relationships and agreements receive support. It is a good time for an honest talk. ^ Phaladeepika 26 =+1
+!if Jupiter moves through house 8 from the birth Moon :: Results are delayed, and energy is low. Use the time for research and for old matters. ^ Phaladeepika 26 =-1
+!if Jupiter moves through house 9 from the birth Moon :: Guidance, travel and study receive support. A good teacher or adviser is easier to find. ^ Phaladeepika 26 =+1
+!if Jupiter moves through house 10 from the birth Moon :: Work changes its form. Be careful with your name, and do not leave one duty before the next one is clear. ^ Phaladeepika 26 =~1
+!if Jupiter moves through house 11 from the birth Moon :: Gains and helpful friends come more easily. Use the time for the goal that you already prepared. ^ Phaladeepika 26 =+1
+!if Jupiter moves through house 12 from the birth Moon :: Money goes out for travel, family or good causes. Set a limit before you spend. ^ Phaladeepika 26 =-1
+====
+## Rahu from the birth Moon
+Ketu always stands opposite Rahu, so you do not count it again.
+%list ch34-rahu | Rahu in the twelve houses from the birth Moon
+!if Rahu moves through house 1 from the birth Moon :: The person wants to change everything at once. One change at a time is enough. ^ Phaladeepika 26 =~1
+!if Rahu moves through house 2 from the birth Moon :: Words and money need a second look. Do not speak or pay in a hurry. ^ Phaladeepika 26 =-1
+!if Rahu moves through house 3 from the birth Moon :: Courage and contacts open a new way. Messages, media and short travel help. ^ Phaladeepika 26 =+1
+!if Rahu moves through house 4 from the birth Moon :: The mind and the home become restless. Keep the phone away from the bed. ^ Phaladeepika 26 =-1
+!if Rahu moves through house 5 from the birth Moon :: Quick ideas look safer than they are. Do not take risks with study or savings. ^ Phaladeepika 26 =-1
+!if Rahu moves through house 6 from the birth Moon :: Difficult work and competition go well. The person finds an unusual solution. ^ Phaladeepika 26 =+1
+!if Rahu moves through house 7 from the birth Moon :: A relationship or an agreement is not fully clear. Ask questions before you sign or promise. ^ Phaladeepika 26 =-1
+!if Rahu moves through house 8 from the birth Moon :: Sudden news can disturb the plan. Keep a reserve and your papers ready. ^ Phaladeepika 26 =-1
+!if Rahu moves through house 9 from the birth Moon :: Old beliefs are questioned. Check a new teacher before you follow. ^ Phaladeepika 26 =~1
+!if Rahu moves through house 10 from the birth Moon :: Work asks for new methods. Be honest about your results. ^ Phaladeepika 26 =~1
+!if Rahu moves through house 11 from the birth Moon :: New friends and new sources of income appear. Check each offer and use the good one. ^ Phaladeepika 26 =+1
+!if Rahu moves through house 12 from the birth Moon :: Sleep, distance and hidden expenses need attention. A quiet evening helps. ^ Phaladeepika 26 =-1
+%list ch34-cards | The gochar and a drawn card
+!if The drawn card is the sign card of the place of Saturn :: The matter asks for patience at this time. ^ Modern practice =~1
+!if The drawn card is the sign card of the place of Jupiter :: Help or good advice is available at this time. ^ Modern practice =+1
+!if The drawn card is the number card of a moving planet :: The matter is active during these months. Look when the planet leaves this part of the sign. ^ Modern practice =+1
+!if Saturn changes its sign within six months :: The present pressure or support changes soon. Give the date of the change. ^ Modern practice =~1
+!if A moving planet returns to the sign of its birth position :: The old subject of this planet comes back for a review. ^ Modern practice =~1
+%list ch34-special | Special combinations with the gochar
+!combo The main card is pleasant, its planet leads the dasha, and Jupiter is in house 2, 5, 7, 9 or 11 from the birth Moon :: The card, the season and the weather agree. This is a good time for effort. ^ Modern practice =+4
+!combo The main card is hard, and Saturn is in house 1, 4, 8 or 12 from the birth Moon :: The load is real at this time. Make the plan smaller until Saturn leaves the sign. ^ Modern practice =-4
+!combo Saturn is in house 3, 6 or 11 from the birth Moon, and a card of effort such as the Eight of Pentacles comes :: Steady work gives a visible result. ^ Modern practice =+4
+!combo Jupiter supports from the birth Moon, and Saturn presses from the birth Moon :: Help is present, but the work stays. Do not wait for luck alone. ^ Modern practice =~4
+## Add the gochar to the weighing
+Write two more hints under the cards. The gochar of Saturn counts 1, and the gochar of Jupiter counts 1. Rahu is not counted, but you may mention its subject in words. Nothing else in the five steps of Chapter 27 changes.
+!example Asmita has the birth Moon in Libra. Saturn in Pisces is in house 6, and this is support. Jupiter in Leo is in house 11, and this is support too. Her reading in Chapter 32 receives 2 more points of support.
+| The spread has this{34} | It means | Points{21} |
+| Eight of Pentacles. | Training, a new job, craft and steady practice are favoured. | <b class="pt up">+2</b> |
+| The World and Wheel of Fortune, a special pair. | One cycle ends and a better one starts. | <b class="pt up">+4</b> |
+| Saturn is strong in the birth chart. | The person can carry long responsibility. | <b class="pt up">+1</b> |
+| The dasha of Saturn is running. | Work, patience, service and results of old effort are the main subjects. | <b class="pt up">+1</b> |
+| Saturn moves through house 6 from the birth Moon. | Hard work wins against opposition. | <b class="pt up">+1</b> |
+| Jupiter moves through house 11 from the birth Moon. | Gains and helpful friends come more easily. | <b class="pt up">+1</b> |
+
+**Support: 2 + 4 + 1 + 1 + 1 + 1 = 10. Pressure: 0.** The support is clearly bigger.
+!together Saturn and Jupiter both support from the birth Moon, and the dasha supports the question :: Three clocks agree. This is a time for a real step. ^ Modern practice
+!together The gochar supports, and the dasha shows pressure :: A small relief comes, but the larger season stays hard. Keep the plan small. ^ Modern practice
+!together The gochar presses, and the dasha supports :: The plan is right, and it needs more time and rest. ^ Modern practice
+!mistake You count the gochar from the birth Sun. :: Count from the sign of the birth Moon first, and then look from the rising sign.
+!mistake You frighten a client with Sade Sati. :: Say that it is a time of duty and little rest, and give the date of its end.
+!mistake You give Rahu points in the weighing. :: Only Saturn and Jupiter count, with 1 point each.
+!point The birth chart is the promise, the dasha is the season, and the gochar is the weather.
+!point Saturn stays for about two and a half years in a sign, and Jupiter stays for about one year.
+!point The sign and the degree of a moving planet lead to its cards.
+?? A client has the birth Moon in Gemini. In which house is Saturn in Pisces? :: Count from Gemini: Gemini 1, Cancer 2, and so on. Pisces is house 10. Work brings responsibility first and praise later.
+?? Jupiter is good from the birth Moon, but the main card and the dasha show pressure. What do you say? :: You say that the time is hard and that one helper is available. The gochar is only a small hint.
+?? Why do you not use the gochar of the Moon for a big decision? :: The Moon stays in one sign for only two and a quarter days, so it shows a mood and not a period.

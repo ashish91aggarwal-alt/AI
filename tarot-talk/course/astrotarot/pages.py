@@ -17,7 +17,7 @@ for number, text in enumerate(pages, 1):
             if code not in cards and title.lower() in lines:
                 cards[code] = number
 missing = [c for c in names if c not in cards]
-if missing or len(chapters) != 34:
+if missing or len(chapters) != 38:
     sys.exit(f"not found: {missing}, chapters {len(chapters)}")
 json.dump({"ch": chapters, "card": cards}, open(f"{here}/data/pages.{lang}.json", "w"))
 print("pages written:", len(chapters), "chapters,", len(cards), "cards")
