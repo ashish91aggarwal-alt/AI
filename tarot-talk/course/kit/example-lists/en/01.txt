@@ -1,0 +1,39 @@
+@ch 1 | From a condition to its meaning | This chapter shows the format of a condition list, a list of special combinations, and the way to weigh them.
+@can read a condition list; find special combinations; weigh several conditions that disagree
+A condition is something that you can see in the chart, for example "Saturn looks at house 7". Each condition has one meaning, and it has points that show how much it matters.
+## Marriage: the lord of house 7
+%list marriage-lord
+!if {L7@1} :: The partner stays close to the person, and both take decisions together. The person thinks about the relationship a lot. ~~ {malefic>L7} ^ Brihat Parashara Hora Shastra 24.73 =+3
+!if {L7@4} :: The home becomes the centre of the marriage. The partner values truth, study and faith. ~+ {benefic>L7} ^ Brihat Parashara Hora Shastra 24.76 =+3
+!if {L7@6} :: Arguments and daily worries enter the marriage easily, so the couple needs clear rules for work and money. ~~ {Jupiter>L7} ^ Brihat Parashara Hora Shastra 24.78 =-3
+!if {L7@7} :: The person receives happiness through the partner. The marriage stands on its own strength. ~~ {L7=combust} ^ Brihat Parashara Hora Shastra 24.79 =+3
+!if {L7@8} :: Sudden changes test the marriage, and trust has to be built with patience. ~~ {Jupiter>L7} ~x {L7=own} ^ Brihat Parashara Hora Shastra 24.80 =-3
+!if {L7@9} :: The person is kind to the partner, and marriage brings growth and new work. ~~ {malefic>L7} ^ Brihat Parashara Hora Shastra 24.81 =+3
+!if {L7@12} :: Distance or expenses play a large part in the marriage. Some couples live apart for work. ~~ {L7=exalted or L7=own} ^ Brihat Parashara Hora Shastra 24.84 =-3
+## Marriage: planets in house 7 and their looks
+%list marriage-planets
+!if {Jupiter@7} :: The partner is wise, respectful and helpful. ~~ {Saturn>7} ^ Phaladeepika 8.12 =+2
+!if {Mars@7} :: Both partners react quickly, so small matters become quarrels. ~~ {benefic>7} ~x {Mars=own or Mars=exalted} ^ Phaladeepika 8.8 =-2
+!if {Mercury@7} :: The partner is intelligent and enjoys conversation. ^ Phaladeepika 8.10 =+2
+!if {Saturn>7} :: Marriage comes with patience and responsibility, and the bond grows slowly. ^ Phaladeepika 8.21 =-1
+!if {Jupiter>7} :: The marriage has protection, and the couple finds a way to agree again. ^ Phaladeepika 8.21 =+1
+## Special combinations for marriage
+%list marriage-combinations
+!combo {L7@7 & Jupiter@7 & Mercury@7} :: The partner is a friend and an adviser. Good conversation is the strongest part of this marriage. ~~ {Saturn>7} ^ Brihat Parashara Hora Shastra 18.1 =+4
+!combo {Mars@7 & Saturn>7} :: One partner is in a hurry and the other one delays. The couple does well when each one has a separate area to decide. ~~ {Jupiter>7} ^ Modern practice =-3
+!combo {L7@6,8,12 & Venus=weak} :: Both the lord of marriage and the natural ruler of love need support, so an early decision is a mistake. ~x {Jupiter>L7} ^ Brihat Parashara Hora Shastra 18.2 =-4
+## A condition in free words
+%list free-words
+!if The Ace of Cups comes upright in the place of the partner :: A new feeling begins, and it is honest. ~~ the next card is a Five ^ Modern practice =+2
+!if The kitchen is in the south-east :: Fire is in its own direction, so the meaning is good. ^ Common tradition =+3
+====
+## How to weigh: one chart, step by step
+%steps List what is present :: Write only the conditions that you can see in the chart. || Use the combination :: When a special combination is present, its single parts are not counted again. || Correct the points :: A strong planet gives 1 more point of support, or 1 less point of pressure. A weak planet does the opposite. The lines "Stronger" and "Weaker" work in the same way. The change is never more than 1. || Add each side :: Add the support, and add the pressure. || Say the answer :: When one side is double the other or more, it is the answer. Otherwise both are true.
+%kundli s=280 chart=meera || **This is Meera's chart.** // Look at house 7 and at its lord. Then compare your list with the table.
+%reading chart=meera list=marriage-lord,marriage-planets,marriage-combinations
+%kundli s=280 chart=rohan || **This is Rohan's chart.** // The same lists are used here.
+%reading chart=rohan list=marriage-lord,marriage-planets,marriage-combinations
+**One case in free words.** Both lines are present, and the next card is a Five.
+%reading list=free-words rows=1,2 down=1
+## Short table for the quick guide
+%listtop list=marriage-lord n=5
