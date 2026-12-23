@@ -1,6 +1,6 @@
 // Tables for the ready reference and the quick guide, in English and in Hinglish. master.js adds them to %data:
 // saturn_dates, jupiter_dates and rahu_dates (Lahiri, calculated with the Swiss Ephemeris; add new years here),
-// lord_matrix, dasha_<Planet> (one page for each mahadasha), nakshatras_1, nakshatras_2, jupiter_houses, saturn_houses, planets_quick, rising_quick, houses_quick
+// lord_matrix, dasha_<Planet> (one page for each mahadasha), nakshatras_1, nakshatras_2, nakshatras_quick (all 27), jupiter_houses, saturn_houses, planets_quick, rising_quick, houses_quick
 const Y={Ketu:7,Venus:20,Sun:6,Moon:10,Mars:7,Rahu:18,Jupiter:16,Saturn:19,Mercury:17},O=Object.keys(Y);
 const C={Ketu:"#7b6248",Venus:"#b0588a",Sun:"#c0701a",Moon:"#5a6a8f",Mars:"#a5331b",Rahu:"#55486a",Jupiter:"#a07a14",Saturn:"#22379a",Mercury:"#2f6b4f"};
 const CODE={Sun:"Su",Moon:"Mo",Mars:"Ma",Mercury:"Me",Jupiter:"Ju",Venus:"Ve",Saturn:"Sa"};
@@ -47,7 +47,7 @@ module.exports=(lang,{P,R,SW,LAG,DIG,HOUSE,X,row,who,yk})=>{const T=lang==="hi"?
  D.lord_matrix=()=>[row([T.mx,...[...Array(12).keys()].map(i=>i+1)]),...R.map((r,l)=>row([r,...[...Array(12).keys()].map(h=>CODE[SW[(l+h)%12]])]))];
  for(const m of O)D["dasha_"+m]=()=>{const i=O.indexOf(m),sq=[...O.slice(i),...O.slice(0,i)];return [T.title(P[m],Y[m]),`**${T.season}:** ${cap(T.T[m][0])}.`,`**${T.habit}:** ${T.T[m][1]}`,"%dasha "+sq.map(a=>`${P[a]}:${(Y[m]*Y[a]/120).toFixed(2)}:-:${C[a]}`).join(";"),row(T.th),...sq.map((a,j)=>row([P[a],dur(Y[m]*Y[a]/120),cap(T.P[m][j])]))];};
  const nak=(a,b)=>[row(T.nh),...NAK.slice(a,b).map((n,j)=>{const k=a+j;return row([k+1,n,signs(k),P[O[k%9]],GN[GANA[k]],NADI[k%6]]);})];
- D.nakshatras_1=()=>nak(0,14);D.nakshatras_2=()=>nak(14,27);
+ D.nakshatras_1=()=>nak(0,14);D.nakshatras_2=()=>nak(14,27);D.nakshatras_quick=()=>nak(0,27);
  const see=(h,l)=>l.map(x=>(h+x-2)%12+1).join(", ");
  D.jupiter_houses=()=>[row(T.jh),...T.J.map((t,i)=>row([i+1,cap(t),see(i+1,[5,7,9])]))];D.saturn_houses=()=>[row(T.sh),...T.S.map((t,i)=>row([i+1,cap(t),see(i+1,[3,7,10])]))];
  D.planets_quick=()=>[row(T.pq),...Object.keys(P).map(k=>row([P[k],X.rules[k],...(DIG[k]?[DIG[k][0].map(n=>`${R[n-1]} (${n})`).join(", "),`${R[DIG[k][1]-1]} (${DIG[k][1]})`,`${R[DIG[k][2]-1]} (${DIG[k][2]})`]:["","",""])]))];
