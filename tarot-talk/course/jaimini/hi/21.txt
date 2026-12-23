@@ -21,6 +21,43 @@ Kabir 3 March 2025 se 3 March 2027 tak Aquarius period mein hai. Yeh period 2 sa
 %data sub_kabir_5
 !example Period 2 saal ka hai, isliye ek sub-period 2 mahine ka hai. Aquarius se ninth sign Libra hai, isliye ginti aage jaati hai. Pisces pehle aata hai. 22 December 2026 ko Capricorn sub-period chal raha hai.
 !tip Chhote periods mein change jaldi aate hain. Ek saal ke period mein har mahine naya sub-period aata hai. Isliye period sign ko hi padhiye, aur har mahine ki chinta mat kijiye.
+%% conditions
+===
+## Condition se matlab tak
+Sub-period sign ko period sign se giniye, aur phir special combinations dhoondhiye.
+%list sub-place | Sub-period sign period sign se kahan hai
+!if Sub-period sign wahi hai jo period sign hai :: Period ka main topic sabse clear hota hai. ^ Modern practice =+2
+!if Sub-period sign period sign se second hai :: Period ke paise aur family wale topics active hote hain. ^ Modern practice =+1
+!if Sub-period sign period sign se third hai :: Insaan ko himmat chahiye, aur woh pehla step leta hai. ^ Modern practice =~1
+!if Sub-period sign period sign se fourth hai :: Ghar aur mann ki shanti important ho jaati hai. ^ Modern practice =+1
+!if Sub-period sign period sign se fifth hai :: Achhi judgement, padhai aur support growth ko aasaan banate hain. ^ Modern practice =+2
+!if Sub-period sign period sign se sixth hai :: Kaam zyada hota hai, aur rivals ya loans par dhyan chahiye. ~~ Sub-period ke sign mein koi benefic hai. ^ Modern practice =-2
+!if Sub-period sign period sign se seventh hai :: Partners, clients aur life partner saath aate hain. ^ Modern practice =+2
+!if Sub-period sign period sign se eighth hai :: Plans badalte hain, isliye savings aur patience zaroori hain. ~~ Sub-period ke sign mein uska apna lord hai. ^ Modern practice =-2
+!if Sub-period sign period sign se ninth hai :: Luck, teachers aur ghar ke bade log help karte hain. ^ Modern practice =+2
+!if Sub-period sign period sign se tenth hai :: Position aur sabko dikhne wala kaam saamne aata hai. ^ Modern practice =+2
+!if Sub-period sign period sign se eleventh hai :: Fayda aur friends saamne aate hain. ^ Modern practice =+2
+!if Sub-period sign period sign se twelfth hai :: Kharcha, travel aur rest saamne aate hain. ^ Modern practice =-1
+%list sub-combo | Special combinations
+!combo Sub-period sign se first, fifth ya ninth mein exalted planet hai :: Insaan ko growth, fayda aur leading role milta hai. ^ Brihat Parashara Hora Shastra 50.26-28 =+4
+!combo Sub-period sign mein uska apna lord hai :: Insaan in months mein upar jaata hai. ^ Brihat Parashara Hora Shastra 50.90-96 =+3
+!combo Sub-period sign mein debilitated planet ya enemy ke sign wala planet hai :: Loss aur jhagde ho sakte hain, isliye papers aur savings zaroori hain. ^ Brihat Parashara Hora Shastra 50.90-96 =-3
+!combo Sub-period sign achha hai, aur period sign mushkil hai :: Yeh months relief dete hain. ^ Modern practice =+3
+!combo Sub-period sign mushkil hai, aur period sign achha hai :: Yeh months ek chhota test hote hain. ^ Modern practice =-3
+!combo Atmakaraka, Amatyakaraka aur sub-period sign jude hain :: Kaam ka ek decision important ho jaata hai. ^ Modern practice =+4
+## Sub-period ka weight kaise dekhein
+- Period ka weight sub-period se zyada hai. Sub-period wahi la sakta hai jo period allow karta hai.
+- Sub-period ko teen jagah se padhiye: uske apne planets, period sign se uski jagah aur birth chart mein uska house. Teen mein se do jo kahein, wahi decide karta hai.
+- Period ek ya do saal ka ho, to sub-periods bahut chhote hote hain. Tab period aur transits use kijiye.
+### Rohan ka Aries sub-period
+Aries Capricorn se chautha sign hai.
+%data weigh_rohan_months
+!example Sirf ek halki line present hai. Itne kam points wala sub-period chhota topic laata hai, aur main answer period ka sign deta hai.
+### Dev ka Pisces sub-period
+Dev ka Gemini period chal raha hai, aur Pisces usse daswa sign hai.
+%data weigh_dev_months
+!example Uska Atmakaraka aur Amatyakaraka, dono Pisces mein hain. In mahino ka main topic kaam ka ek decision hai.
+%% end of conditions
 ===
 ## Chapter 21 ki quick guide
 | Period ki length | Sub-period ki length |

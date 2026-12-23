@@ -124,6 +124,79 @@ Jaimini method mein ek chhoti list aisi bhi hai jo kabhi nahi badalti. Jab koi k
 %kundli s=290 chart=kavita || Kavita ka birth 11 June 1986 ko 20:40 par Nagpur mein hua. Uska Lagna Sagittarius hai. // **1.** Uske kaam ka planet kaun sa hai, aur woh kaisa baitha hai? // **2.** Uske life partner ka planet kaun sa hai, aur woh kaisa baitha hai?
 %data karakas_kavita
 !example **Answer 1.** Amatyakaraka Guru hai, jo Aquarius mein house 3 mein hai. Teaching, writing aur salah ka kaam use suit karta hai, aur aage badhne ke liye use apni himmat use karni hogi. Guru angle house ya trine house mein nahi hai, isliye bade logon ka support apne aap nahi milta. // **Answer 2.** Darakaraka Shukra hai, jo Cancer mein house 8 mein Chandra ke saath hai. Life partner caring hai aur use comfort pasand hai. House 8 ki wajah se dono ko paisa aur in-laws ke baare mein khulkar baat karni chahiye.
+%% conditions
+===
+## Condition se matlab tak
+Har karaka ki ek list hai. Line tabhi ginti hai jab woh aapko chart mein dikhe.
+%list amk-house | Har house mein Amatyakaraka
+!if Amatyakaraka house 1 mein hai :: Insaan apne naam ke aas-paas kaam banata hai. ^ Brihat Parashara Hora Shastra 40.6 =+3
+!if Amatyakaraka house 2 mein hai :: Kaam se savings hoti hain, aur ismein bolna, food, finance ya family ka kaam aata hai. ^ Modern practice =+3
+!if Amatyakaraka house 3 mein hai :: Kaam mein writing, media, sales, travel ya haathon ki skill aati hai. ^ Modern practice =~3
+!if Amatyakaraka house 4 mein hai :: Ghar, land, vehicles, school ya ghar ke paas ka kaam suit karta hai. ^ Brihat Parashara Hora Shastra 40.6 =+3
+!if Amatyakaraka house 5 mein hai :: Kaam mein intelligence, teaching, salah ya creative skill aati hai. ^ Brihat Parashara Hora Shastra 40.6 =+3
+!if Amatyakaraka house 6 mein hai :: Service, law, health care, loans ya roz ke competition wali job suit karti hai. ^ Modern practice =~3
+!if Amatyakaraka house 7 mein hai :: Kaam clients, partners aur trade se badhta hai. ^ Brihat Parashara Hora Shastra 40.6 =+3
+!if Amatyakaraka house 8 mein hai :: Research, insurance, tax, repair ya achanak aane wale projects suit karte hain, aur kaam zyada baar badalta hai. ~~ Guru use dekhta hai. ^ Modern practice =-3
+!if Amatyakaraka house 9 mein hai :: Higher teaching, law, faith, travel ya publishing suit karte hain, aur teachers help karte hain. ^ Brihat Parashara Hora Shastra 40.6 =+3
+!if Amatyakaraka house 10 mein hai :: Kaam aur position life ke centre mein hote hain, aur authority wale log insaan ko notice karte hain. ~+ House 10 ka lord uske saath hai. ^ Brihat Parashara Hora Shastra 40.6 =+3
+!if Amatyakaraka house 11 mein hai :: Networks aur friends ke through achhi income aati hai. ^ Modern practice =+3
+!if Amatyakaraka house 12 mein hai :: Foreign places, hospitals, charity ya public ki nazar se door ka kaam suit karta hai. ~~ Client pehle se foreign company ya hospital mein kaam karta hai. ^ Modern practice =-3
+%list dk-house | Har house mein Darakaraka
+!if Darakaraka house 1 mein hai :: Partner insaan ki roz ki life aur choices ke paas hota hai. ^ Modern practice =+3
+!if Darakaraka house 2 mein hai :: Savings, khane aur family life mein partner ka role hota hai. ^ Modern practice =+3
+!if Darakaraka house 3 mein hai :: Partner neighbours, media, chhoti trips ya same hobby se mil sakta hai. ^ Modern practice =~3
+!if Darakaraka house 4 mein hai :: Partner ko ghar pasand hota hai, aur couple ki shanti ghar se decide hoti hai. ^ Modern practice =+3
+!if Darakaraka house 5 mein hai :: Romance, padhai ya creative kaam dono ko milata hai. ^ Modern practice =+3
+!if Darakaraka house 6 mein hai :: Kaam ya service dono ko milati hai, aur roz ke kaam fair tareeke se baantne chahiye. ~~ Guru use dekhta hai. ^ Modern practice =-3
+!if Darakaraka house 7 mein hai :: Shaadi main topic hoti hai, aur partner ki baat ka weight hota hai. ^ Modern practice =+3
+!if Darakaraka house 8 mein hai :: Yeh bond insaan ko andar se badalta hai, aur couple ko paise ke baare mein khulkar baat karni chahiye. ~~ Guru use dekhta hai. ^ Modern practice =-3
+!if Darakaraka house 9 mein hai :: Faith, padhai, travel ya ghar ke bade log dono ko milate hain. ^ Modern practice =+3
+!if Darakaraka house 10 mein hai :: Kaam dono ko milata hai, ya partner ka career sabko dikhta hai. ^ Modern practice =+3
+!if Darakaraka house 11 mein hai :: Friends dono ko milate hain, aur partner income mein help karta hai. ^ Modern practice =+3
+!if Darakaraka house 12 mein hai :: Partner door se aa sakta hai, ya couple ko private time chahiye. ^ Modern practice =~3
+%list family-karaka | Matrikaraka, Putrakaraka aur Bhratrikaraka
+!if Strong Matrikaraka house 4 mein hai :: Ghar, property aur mother ka support steady rehta hai. ^ Modern practice =+3
+!if Matrikaraka house 12 mein hai :: Insaan birthplace se door reh sakta hai. ^ Modern practice =~3
+!if Matrikaraka house 6 ya 8 mein hai :: Ghar ko repair, clear papers aur patience chahiye. ^ Modern practice =-3
+!if Matrikaraka house 10 mein hai :: Mother ya ghar career ko support karta hai. ^ Modern practice =+3
+!if Strong Putrakaraka house 5 ya 9 mein hai :: Padhai, teaching aur achhi judgement main strengths hain. ^ Modern practice =+3
+!if Putrakaraka house 10 ya 11 mein hai :: Ideas aur teaching kaam ya income ban jaate hain. ^ Modern practice =+3
+!if Putrakaraka house 6, 8 ya 12 mein hai :: Padhai ya bachchon ko zyada time, ek plan aur achhi salah chahiye. ^ Modern practice =-3
+!if Bhratrikaraka house 3 ya 9 mein hai :: Bhai-behen ya teachers insaan ko aage badhate hain. ^ Modern practice =+3
+!if Bhratrikaraka house 11 mein hai :: Bada bhai, badi behen ya senior friend income mein help karta hai. ^ Modern practice =+3
+!if Bhratrikaraka house 6, 8 ya 12 mein hai :: Bhai-behen ke beech paise ki baat likhkar rakhni chahiye. ^ Modern practice =-3
+%list gk | Gnatikaraka
+!if Gnatikaraka strong hai :: Insaan competition jeetta hai aur loan chuka deta hai. ^ Modern practice =+3
+!if Gnatikaraka weak hai :: Insaan kam jhagde chune, to behtar karta hai. ^ Modern practice =-3
+!if Gnatikaraka house 3, 6 ya 11 mein hai :: Rivals ke saamne mehnat ka result milta hai. ^ Modern practice =+3
+!if Gnatikaraka house 1 mein hai :: Insaan zyada tar khud se competition karta hai. ^ Modern practice =~3
+!if Gnatikaraka house 7 mein hai :: Contracts aur partners ke liye clear papers chahiye. ^ Modern practice =-3
+!if Gnatikaraka house 10 mein hai :: Office mein rivals hote hain, isliye record rakhna zaroori hai. ^ Modern practice =-3
+!if Gnatikaraka house 12 mein hai :: Purane loans band hote hain, aur chhupe hue rivals ka interest kam hota hai. ^ Modern practice =+3
+%list karaka-combo | Special combinations
+!combo Strong Amatyakaraka benefic ke saath hai, ya woh exalted ya apne sign mein hai :: Insaan senior aur trust wale role tak pahunchta hai. ^ Brihat Parashara Hora Shastra 40.4 =+5
+!combo Amatyakaraka house 1, 5 ya 9 mein hai :: Insaan adviser ke roop mein famous hota hai. ^ Brihat Parashara Hora Shastra 40.5 =+4
+!combo House 10 ka lord Amatyakaraka ke saath hai, ya Amatyakaraka use dekhta hai :: Insaan kaam mein leader banta hai. ^ Sahasra Jyotish Yoga, page 153 =+5
+!combo Darakaraka aur Amatyakaraka saath hain :: Partner kaam mein hissa leta hai, ya kaam se partner milta hai. ~~ Shani ya Rahu unke saath hai. ^ Modern practice =+4
+!combo Darakaraka aur Gnatikaraka saath hain :: Couple ko roz ke jhagde suljhane ka fair tareeka chahiye. ~~ Guru unhe dekhta hai. ^ Modern practice =-4
+!combo Matrikaraka aur Darakaraka saath hain :: Ghar mein mother aur partner dono ki baat chalti hai. ^ Modern practice =~4
+!combo Putrakaraka aur Amatyakaraka saath hain :: Teaching, salah ya naye ideas kaam ban jaate hain. ^ Modern practice =+4
+!combo Atmakaraka aur Bhratrikaraka saath hain :: Teacher, bhai ya behen insaan ki direction banate hain. ^ Modern practice =+4
+## Ek topic ke witnesses ka weight kaise dekhein
+- House aur uska lord first vote dete hain. Natural ruler second vote deta hai, aur karaka third vote deta hai.
+- Do votes ek taraf hon, to direction wahi hoti hai. Weak vote dikhata hai ki dhyan kahan chahiye.
+- Karaka strong ho aur house weak ho, to insaan ya topic achha hai, aur aas-paas ki situation mushkil hai.
+- Karaka weak ho aur house strong ho, to situation achhi hai, aur us rishtedaar ko help chahiye.
+- Karaka na mile ya doubt ho, to fixed karaka use kijiye aur usse giniye.
+### Rohan ke baaki karakas
+Guru, Shani, Surya, Mangal aur Budh, har ek ke paas yahan ek kaam hai.
+%data weigh_rohan_karakas
+!example Kaam aur partners strong hain. Students aur contracts ko zyada time aur clear papers chahiye.
+### Meera ke baaki karakas
+Un lines ko dekhiye jinme Guru aata hai.
+%data weigh_meera_karakas
+!example Uska kaam Guru sambhalta hai. Shani aur Budh ki lines kehti hain ki woh jhagde kam kare aur family ke paise ki baat likhkar rakhe.
+%% end of conditions
 ## Chapter 7 ki quick guide
 | Karaka | Ise kiske saath padhein |
 | Amatyakaraka | House 10, Shani aur Dashamsha ke saath padhiye. |
