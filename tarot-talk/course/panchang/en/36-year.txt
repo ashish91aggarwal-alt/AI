@@ -1,0 +1,75 @@
+@ch 36 | The year 2027 | You get the whole year on a few pages: festivals, Ekadashis, full Moons, new Moons and the days that need no long search.
+@can find each festival of 2027; use the days that are open for everybody; plan a year for a client; read a Sankranti for a person
+>> Make this year plan once, in one quiet evening. For the rest of the year you answer most questions in one minute.
+## The festivals
+%data festivals
+^ Calculated for Delhi with the sunrise day
+Dates in the south and the west can differ by one day, and family customs differ too. Sharad Navratri begins on 30 September. It ends with Dussehra on 9 October.
+===
+## Ekadashis of the year
+%data ekadashis
+^ Calculated for Delhi, with the Ekadashi that runs at sunrise
+## Full Moons and new Moons
+%data moons
+^ Calculated for Delhi, with the tithi that runs at sunrise
+===
+## Eclipses
+| Date in 2027 | Kind | What to tell a client |
+| 6 February | It is a solar eclipse. | It is not visible in India, so normal life goes on. |
+| 2 August | It is a solar eclipse. | It is partial in the west of India. Nobody looks at the Sun without safe glasses. |
+Shadow eclipses of the Moon in 2027 are very faint. The customs of an eclipse are not used for them.
+^ Modern practice
+===
+## Days that need no long search
+Some days are so well known that a family begins without a calculation. [[Swayam siddha muhurta|a day that is counted as good for everybody without a search]] is the name of such a day.
+%list opendays | The open days of the year
+!if The day is Gudi Padwa, 7 April 2027 :: The new lunar year begins. A new account, a new plan or a new habit starts well. ^ Common tradition =+3
+!if The day is Akshaya Tritiya, 9 May 2027 :: What begins on this day is believed to last. Gold, gifts and a new shop are common. ^ Common tradition =+4
+!if The day is Dussehra, 9 October 2027 :: The day of victory suits a journey, a tool, a vehicle and a new task. ^ Common tradition =+4
+!if The day is Govardhan Puja, 30 October 2027 :: The day after Diwali is a half open day. Traders in the west begin the new account books. ^ Common tradition =+2
+!if The day is Vasant Panchami, 11 February 2027 :: The day of Sarasvati suits study, music and writing. ^ Common tradition =+3
+!if The day is Dhanteras, 27 October 2027 :: Families buy metal, a pot or a small piece of gold. ^ Common tradition =+3
+!if The day is Dev Uthani Ekadashi, 10 November 2027 :: The four closed months end, and many weddings begin. ^ Common tradition =+3
+!if The star of the day is Pushya :: A purchase, a study start or a healing plan is supported. A wedding is not held. ^ Jyotishsar, page 41, and Kalaprakasika 14 =+3
+!if The open day falls while Jupiter or Venus is combust :: Small beginnings are fine, but a wedding still waits. ^ Jyotishsar, page 92 =-3
+!if The open day carries Rahu Kaal or Vishti in the chosen hour :: The day stays, and the hour is changed. ^ Common tradition =-1
+!combo The open day also has a good tara and a good Moon for the person :: The general day becomes a personal day. ^ Kalaprakasika 33 =+4
+!caution An open day is no excuse for a hurried contract. Read every paper first.
+### A worked example: Dussehra for Geeta
+Geeta was born in Swati, with the Moon in Libra. On 9 October 2027 the star is Shravana after 10:18. From Swati to Shravana you count eight stars, so the tara is Maitra. The Moon is in Capricorn, the fourth sign from Libra, and this is a weak place.
+%reading list=opendays rows=3
+The day is good, and the person is only half supported. Geeta may buy a new sewing machine on this day. She keeps the large step, the second shop, for a day with a stronger Moon.
+===
+## A Sankranti for a person
+Twelve times in a year the Sun changes its sign. Muhurta Chintamani gives a small count for the coming solar month.
+%steps Find the star. :: Which star does the Moon hold when the Sun enters the new sign? || Go one star back. :: Begin with the star before it. || Count. :: Count from there to the birth star, and include both. || Read the group. :: The list gives the meaning for the coming month.
+%list ingresslist | The count from the Sankranti star to the birth star
+!if The count is 1, 2 or 3 :: The month brings travel or running about. ^ Muhurta Chintamani 3.18 =~1
+!if The count is from 4 to 9 :: The month feels light and happy. ^ Muhurta Chintamani 3.18 =+2
+!if The count is 10, 11 or 12 :: The body asks for sleep and regular meals. ^ Muhurta Chintamani 3.18 =-1
+!if The count is from 13 to 18 :: The month brings new clothes or small gains. ^ Muhurta Chintamani 3.18 =+2
+!if The count is 19, 20 or 21 :: Expenses rise, so the person keeps a list of them. ^ Muhurta Chintamani 3.18 =-2
+!if The count is from 22 to 27 :: The month supports income. ^ Muhurta Chintamani 3.18 =+3
+!combo The Moon has a good tara for the person when it changes its sign :: Even a weak Moon helps for the next two days. ^ Muhurta Chintamani 3.19 =+3
+### A worked example: the Sun enters Aries on 14 April 2027
+At 15:28 the Moon is in Pushya. One star back is Punarvasu, star 7.
+| Person | Birth star | Count | Meaning |
+| Riya | Swati, star 15 | 7 to 15 is 9 | The month feels light. |
+| Dev | Revati, star 27 | 7 to 27 is 21 | Dev writes down his expenses. |
+This count is a small hint. The birth chart and the period of a planet are always stronger.
+## The ruler of the year
+[[The ruler of the year|the lord of the weekday on which the Sun enters Aries]] gives the old books a word about rain, harvest and prices. In 2027 the Sun enters Aries on a Wednesday, so the ruler is Mercury.
+%list yearruler | The ruler of the year
+!if The ruler is the Sun :: Rulers disagree, and fire needs care. ^ Kalaprakasika 41 =-1
+!if The ruler is the Moon :: Rain and harvest are good. ^ Kalaprakasika 41 =+3
+!if The ruler is Mars :: Rain is thin, and quarrels rise. ^ Kalaprakasika 41 =-2
+!if The ruler is Mercury :: Rain is uneven, and winds are strong. ^ Kalaprakasika 41 =-1
+!if The ruler is Jupiter :: Fair rule and good health are named. ^ Kalaprakasika 41 =+3
+!if The ruler is Venus :: Rain, crops and cattle do well. ^ Kalaprakasika 41 =+3
+!if The ruler is Saturn :: Rain is thin, and patience is needed. ^ Kalaprakasika 41 =-2
+!combo The Moon, Jupiter or Venus rules the year, and another one of them rules the weekday on which the Sun enters Taurus :: The ruler and the minister of the year are both kind. ^ Kalaprakasika 41 =+4
+!caution These lines speak about a whole country in an old farming world. Never use them for the life of one client, and never sell a remedy for them. A weather report is better for rain.
+?? Which four days are the most common open days? :: They are Gudi Padwa, Akshaya Tritiya, Dussehra and, as a half day, Govardhan Puja.
+?? Is an open day also open for a wedding while Venus is combust? :: No. The wedding waits, and small beginnings are fine.
+?? The Sankranti star is Rohini, and the birth star is Hasta. What is the count? :: The star before Rohini is Krittika, star 3. From 3 to 13 the count is 11, so the body asks for rest.
+?? Who rules the year 2027? :: Mercury rules it, because the Sun enters Aries on a Wednesday.
