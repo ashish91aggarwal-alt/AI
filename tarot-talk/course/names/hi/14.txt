@@ -1,0 +1,55 @@
+@ch 14 | Achha naam kaisa hota hai | Ghar ki purani books achhe naam ko kuch clear rules mein batati hain, aur woh aaj bhi kaam karte hain.
+@can naam ka shape aur matlab test kar payenge; purane rules simple words mein samjha payenge; naam fix hone se pehle practical problems dhoondh payenge
+>> Ek bhi letter ginne se pehle naam zor se boliye. Use room ke doosre end se pukaariye. Phir poochhiye ki uska matlab kya hai. Zyadatar galat choices isi tareeke se pakdi jaati hain.
+### Purani books kya maangti hain
+!rule Paraskara Grihya Sutra 1.17 :: Father do ya chaar syllables wala naam dete hain. Naam voiced letter se shuru hota hai aur uske andar ek half vowel hota hai.
+!rule Ashvalayana Grihya Sutra 1.15 :: Do syllables us insaan ko suit karte hain jo strong position chahta hai, aur chaar syllables us insaan ko jo learning ki light chahta hai.
+!rule Manusmriti 2.33 :: Naam bolne mein easy ho, harsh na ho, uska matlab clear ho, woh achha lage, shubh ho aur blessing jaisa sunaayi de. ~n Yeh verse daughters ke liye likha gaya tha. Yeh har bachche ke liye achhi advice hai.
+**Voiced letter** woh letter hai jise bolte time throat hum karta hai, jaise Ga, Ja, Da, Ba aur unke baad wale letters. **Half vowel** Ya, Ra, La ya Va hai.
+!example Gaurav naam Ga se shuru hota hai, aur uske andar Ra aur Va hain. Divya naam Da se shuru hota hai aur uske andar Va aur Ya hain.
+===
+### Sound aur shape
+%list goodsound | Naam ki sound aur shape
+!if Naam chhote bachche aur grandparent dono ke liye bolna easy hai :: Sab use sahi bolenge, aur insaan use pyaar ke saath sunega. ^ Manusmriti 2.33 =+3
+!if Naam voiced letter se shuru hota hai :: Shuruaat soft aur full hai. ^ Paraskara Grihya Sutra 1.17 =+1
+!if Naam ke andar Ya, Ra, La ya Va hai :: Naam achhe se flow karta hai. ^ Ashvalayana Grihya Sutra 1.15 =+1
+!if Naam mein do syllables hain :: Naam strong aur chhota hai. ^ Ashvalayana Grihya Sutra 1.15 =+1
+!if Naam mein chaar syllables hain :: Naam padhe likhe insaan jaisa sunaayi deta hai. ^ Ashvalayana Grihya Sutra 1.15 =+1
+!if Naam long vowel par khatam hota hai :: Naam door se pukaara ja sakta hai. ^ Manusmriti 2.33 =+1
+!if Naam mein teen hard sounds ek ke baad ek aati hain :: Log galtiyan karenge. Soft form choose kijiye. ^ Manusmriti 2.33 =-2
+!if First name aur family name saath mein joke ya kisi aur word jaise lagte hain :: Bachche school mein ise use karenge. Doosra naam choose kijiye. ^ Modern practice =-3
+### Matlab
+%list goodmean | Naam ka matlab
+!if Matlab clear aur kind hai :: Naam har baar use hone par ek blessing hai. ^ Manusmriti 2.33 =+3
+!if Naam bhagwan, kisi achhi quality ya nature ki kisi sundar cheez ka hai :: Matlab garv se bataana easy hai. ^ Manusmriti 2.33 =+2
+!if Naam ek grandparent ko respect deta hai :: Bachche ko family ki ek story milti hai. ^ Kalaprakasika 3 =+2
+!if Family mein kisi ko matlab pata nahi hai :: Decide karne se pehle achhi dictionary mein dekhiye. ^ Modern practice =-1
+!if Hindi ya family ki kisi doosri language mein matlab sad, harsh ya insult wala hai :: Doosra naam choose kijiye. ^ Manusmriti 2.33 =-3
+!if Jis country mein family rehti hai, wahan naam ka matlab ajeeb hai :: Kisi aise insaan se poochhiye jo us country ki language bolta ho. ^ Modern practice =-1
+!if Naam naya banaya gaya hai aur uski sirf sound achhi hai :: Naam ke saath koi purani picture nahi judi hai. Family use apna matlab de sakti hai. ^ Modern practice =~1
+### Practical life
+%list goodpractice | Roz ki life mein naam
+!if Spelling wahi hai jo zyadatar log expect karte hain :: Papers, bookings aur exams easily chalte hain. ^ Modern practice =+2
+!if Sirf total badalne ke liye ek letter joda gaya :: Insaan ko naam ki spelling baar baar bolni padti hai. ^ Modern practice =-2
+!if Usi ghar mein kisi aur ka naam lagbhag same hai :: Letters aur calls mix ho jaate hain. ^ Modern practice =-1
+!if Initials se koi bura word banta hai :: Order badliye ya doosra middle name choose kijiye. ^ Modern practice =-1
+!if Naam teen saal ke bachche ko bhi theek lagta hai aur pachaas saal ke adult ko bhi :: Naam insaan ke saath bada hota hai. ^ Modern practice =+2
+===
+### Special combinations
+!combo Naam bolna easy hai, matlab kind hai, aur spelling common hai :: Kuch calculate karne se pehle hi naam achha hai. ^ Manusmriti 2.33 =+5
+!combo Naam ka total perfect hai, lekin log use bol ya likh nahi paate :: Total help nahi karta. Zyada simple naam choose kijiye. ^ Modern practice =-4
+!combo Naam kisi bade ko respect deta hai aur star letter se bhi shuru hota hai :: Family aur star ek hi word mein jud jaate hain. ^ Kalaprakasika 3 =+4
+### Ek worked test: Tejal
+Tejal bolna easy hai. Iska matlab hai light se bhari hui. Yeh consonant par khatam hota hai aur iske letters achhe se flow karte hain. Spelling common hai.
+%reading list=goodsound,goodmean,goodpractice rows=1,3,9,16
+Yeh lines teen lists se aati hain. Tejal bina kisi number ke test pass karta hai.
+!together Sound, matlab aur spelling teeno achhe hain :: Support bahut bada hai. Ab numbers sirf aise do names ke beech choose karte hain. ^ Modern practice
+!together Matlab bura hai, ya log sound par haste hain :: Pressure bahut bada hai. Yeh naam chhod dijiye, chahe total bahut achha ho. ^ Manusmriti 2.33
+!together Matlab sundar hai, lekin naam bolna mushkil hai :: Dono kareeb hain. Ise formal naam ki tarah rakhiye, aur roz ke liye ek easy short form choose kijiye. ^ Modern practice
+!mistake Total se shuru karna aur matlab bhool jaana. :: Pehle sound aur matlab test kijiye, aur number last mein use kijiye.
+!mistake Bachche ke naam mein silent letter jodna aur family ko papers ki pareshani na bataana. :: Samjhaiye ki alag spelling se roz kitna kaam badhta hai.
+!point Pehle boliye, samjhiye, spelling likhiye, aur uske baad hi giniye.
+!point Achha naam easy, kind aur clear hota hai.
+!point Do ya chaar syllables classical length hai, aur doosri lengths bhi allowed hain.
+?? Voiced letter kya hai? :: Yeh woh letter hai jise bolte time throat hum karta hai, jaise Ga, Ja, Da ya Ba.
+?? Family ko naam pasand hai, lekin initials se bura word banta hai. Aap kya suggest karenge? :: Family names ka order badal sakti hai ya doosra middle name choose kar sakti hai.

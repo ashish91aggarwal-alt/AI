@@ -1,0 +1,27 @@
+@level 3 | Names for people and work | You will practise the lists for children, adults, couples and businesses, and add the points of real situations. | explain every line in one sentence; add support and pressure; choose between several names
+@ch 7 | Names for people | Learn the lists of the third part, and then add the points.
+%sheets
+%sheet medium | 15 | 15 | A name for a child: the list
+%drill condmean list=childname n=9 seed=182 high=66
+%sheet medium | 15 | 12 | A name for a child: add the points
+%drill points rows=childname:2,childname:4,childname:8,childname:10,childname:11
+%sheet medium | 15 | 12 | A name for a child: a divided family
+%drill points rows=childname:1,childname:6,childname:10,childname:12
+%sheet medium | 16 | 15 | The naming day
+%drill condmean list=nameday n=9 seed=185 high=66
+%sheet medium | 17 | 15 | Twins, brothers and sisters
+%drill condmean list=siblings n=9 seed=186 high=66
+%sheet medium | 18 | 15 | The present name of an adult
+%drill condmean list=ownname n=9 seed=187 high=66
+%sheet medium | 18 | 12 | Keep the name or change it? The first case
+%drill points rows=ownname:1,ownname:5,ownname:8
+%sheet medium | 18 | 12 | Keep the name or change it? The second case
+%drill points rows=ownname:6,ownname:9,ownname:4
+%sheet medium | 19 | 15 | Names after marriage
+%drill condmean list=spousename n=9 seed=190 high=66
+%sheet medium | 19 | 12 | The numbers of a couple
+%drill condmean list=couple n=6 seed=191 high=66
+%sheet medium | 20 | 15 | Pet name, stage name and signature
+%drill condmean list=secondname,signature n=9 seed=192 high=66
+%sheet medium | 15 to 20 | 18 | Special combinations for people
+%drill condmean list=childname,siblings,ownname,couple,signature n=9 seed=193 high=66

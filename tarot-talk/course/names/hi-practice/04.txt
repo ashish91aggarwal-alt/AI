@@ -1,0 +1,32 @@
+@ch 4 | Grid aur number ka planet | Nau boxes bhariye, aur phir birth chart dekhiye.
+%sheets
+%sheet easy | 8 | 15 | Lo Shu grid: pehla round
+%drill loshu seed=143
+%sheet easy | 8 | 15 | Lo Shu grid: doosra round
+%drill loshu seed=144
+%sheet medium | 8 | 15 | Lo Shu grid: teesra round
+%drill loshu seed=145
+%sheet medium | 8 | 15 | Lo Shu grid: chautha round
+%drill loshu seed=146
+%sheet medium | 8 | 15 | Lo Shu grid: paanchva round
+%drill loshu seed=147
+%sheet medium | 8 | 12 | Grid ki full lines
+%drill condmean list=loline n=8 seed=148 high=66
+%sheet medium | 8 | 15 | Repeat aur missing numbers
+%drill condmean list=lorepeat,lomiss n=9 seed=149 high=66
+%sheet medium | 9 | 12 | Number ka planet: list
+%drill condmean list=numplanet,numchoose n=9 seed=150 high=66
+%sheet hard | 9 | 15 | Mulank ka planet: Gagan ka chart
+%drill numplanet chart=gagan
+%sheet hard | 9 | 15 | Mulank ka planet: Neha ka chart
+%drill numplanet chart=neha
+%sheet hard | 9 | 15 | Mulank ka planet: Komal ka chart
+%drill numplanet chart=komal
+%sheet hard | 9 | 15 | Mulank ka planet: Bhavna ka chart
+%drill numplanet chart=bhavna
+%sheet hard | 9 | 15 | Mulank ka planet: Vinay ka chart
+%drill numplanet chart=vinay
+%sheet hard | 9 | 15 | Mulank ka planet: Yogita ka chart
+%drill numplanet chart=yogita
+%sheet hard | 9 | 15 | Mulank ka planet: Mohan ka chart
+%drill numplanet chart=mohan

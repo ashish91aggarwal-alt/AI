@@ -1,0 +1,58 @@
+@level 6 | Tests, answers aur forms | Aap apna test lenge, apna kaam check karenge aur clients ke liye blank forms copy karenge. | time ke pressure mein reading karna; apni weak jagah dhoondhna; real session mein forms use karna
+@ch 17 | Teen tests | Har test ek ghante ka hai aur 50 points ka hai. Do tests ke beech kam se kam ek week ruk jaaiye.
+%sheets
+%sheet hard | 1 to 36 | 60 | Test 1
+%marks Name || Date || Points out of 50
+**Question 1.** Har line ke do points milte hain.
+%drill fullnames n=5 seed=811
+**Question 2.** Har line ke do points milte hain.
+%drill dates n=5 seed=812
+====
+**Question 3.** Har line ke do points milte hain.
+%drill namesign n=5 seed=813
+**Question 4.** Har insaan ke paanch points milte hain.
+%drill choose kind=car n=2 seed=814
+====
+**Question 5.** Har line ka ek point milta hai.
+%drill condmean list=childname,ownname,carfit n=5 seed=815 high=60
+====
+**Question 6.** Iske paanch points milte hain. Neha Indore mein teen flats compare kar rahi hain. Flat **109** mein achhi light hai, aur uske papers clear hain. Ise weigh kijiye.
+%drill case kind=homefit who=neha options=109__213__1204 pick=1
+@@ **Aapka answer:** "Flat 109 number 1 deta hai, jo aapka apna number hai, aur practical side achhi hai. Lawyer ko papers padhne dijiye, aur phir decide kijiye."
+%sheet hard | 1 to 36 | 60 | Test 2
+%marks Name || Date || Points out of 50
+**Question 1.** Har line ke do points milte hain.
+%drill fullnames n=5 seed=821
+**Question 2.** Har line ke do points milte hain.
+%drill dates n=5 seed=822
+====
+**Question 3.** Har line ke do points milte hain.
+%drill namesign n=5 seed=823
+**Question 4.** Har insaan ke paanch points milte hain.
+%drill choose kind=phone n=2 seed=824
+====
+**Question 5.** Har line ka ek point milta hai.
+%drill condmean list=bizname,partners,homefit n=5 seed=825 high=60
+====
+**Question 6.** Iske paanch points milte hain. Yogita ghar par cakes banati hain. **Yogita Cakes** naam free hai, bolne mein easy hai, aur kaam dikhata hai. Ise weigh kijiye.
+%drill case kind=bizname who=yogita options=Yogita_Cakes__Cake_Corner__Sweet_Oven pick=1 more=2,3,11
+@@ **Aapka answer:** "Naam free hai, clear hai aur aapka apna naam isme hai. Iska number neutral hai, aur isme koi problem nahi hai. Ise lijiye, aur ek friendly phone number choose kijiye."
+%sheet hard | 1 to 36 | 60 | Test 3
+%marks Name || Date || Points out of 50
+**Question 1.** Har line ke do points milte hain.
+%drill fullnames n=5 seed=831
+**Question 2.** Har line ke do points milte hain.
+%drill dates n=5 seed=832
+====
+**Question 3.** Har line ke do points milte hain.
+%drill namesign n=5 seed=833
+**Question 4.** Har insaan ke paanch points milte hain.
+%drill choose kind=house n=2 seed=834
+====
+**Question 5.** Har line ka ek point milta hai.
+%drill condmean list=phonefit,spousename,launch n=5 seed=835 high=60
+====
+**Question 6.** Iske paanch points milte hain. Vinay delivery scooter khareedna chahte hain. **2130** par end hone wale number ko weigh kijiye.
+%drill case kind=carfit who=vinay options=KA_05_M_2130__KA_05_M_4400__KA_05_M_1610 pick=1
+@@ **Aapka answer:** "Number 2130 ka digit 6 hai, jo aapke birth number 3 ka friend hai. Helmet pehniye, aur har mahine brakes check kijiye."
+!tip 40 ya zyada points hon, to aap friends ke liye reading shuru kar sakte hain. 30 se kam points hon, to us question ki sheets repeat kijiye jisme aapke sabse zyada points kate hain.

@@ -1,0 +1,22 @@
+@ch 8 | Names for work | The register comes first, the customer second and the number third.
+%sheets
+%sheet medium | 21 | 15 | The name of a business
+%drill condmean list=bizname n=9 seed=194 high=66
+%sheet medium | 21 | 12 | A business name: add the points
+%drill points rows=bizname:2,bizname:3,bizname:5,bizname:8
+%sheet medium | 21 | 12 | A beautiful total and a big problem
+%drill points rows=bizname:1,bizname:4,bizname:7
+%sheet medium | 22 | 15 | The number and the trade: first round
+%drill condmean list=tradefit n=9 seed=197 high=66
+%sheet medium | 22 | 15 | The number and the trade: second round
+%drill condmean list=tradefit n=9 seed=877 high=66
+%sheet medium | 23 | 15 | Business partners
+%drill condmean list=partners n=9 seed=199 high=66
+%sheet medium | 23 | 12 | Partners: add the points
+%drill points rows=partners:1,partners:7,partners:8,partners:9
+%sheet medium | 23 | 15 | Products, websites and shop numbers
+%drill condmean list=bizmore n=9 seed=201 high=66
+%sheet medium | 24 | 15 | The day of the launch
+%drill condmean list=launch n=9 seed=202 high=66
+%sheet medium | 24 | 12 | A launch day: add the points
+%drill points rows=launch:1,launch:4,launch:7,launch:10

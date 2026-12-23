@@ -1,0 +1,61 @@
+@ch 28 | House, flat ya plot ka number | Door ka number sabse aakhir mein padhte hain, light, hawa, papers aur price ke baad.
+@can house, flat aur plot ka number nikaal payenge; use owner se compare kar payenge; mushkil number ke saath rehne wali family ki help kar payenge
+>> Log poochhte hain, "Kya flat 1204 hamare liye achha hai?" Yeh chapter aapko ek shaant answer deta hai.
+### Kaun sa number jodte hain?
+| Address{36} | Kya jodte hain |
+| House 48 | 4 aur 8 jodiye. Isse 12 aur phir 3 aata hai. |
+| Tower mein flat 1204 | 1, 2 aur 4 jodiye. Isse 7 aata hai. Flat pehle ginte hain, kyunki ghar wahi hai. |
+| Flat A 307 | Pehle flat 307 padhiye. Letter A ki value 1 hai, aur woh second judge hai. |
+| House 12, lane ka number 5 | Woh number jodiye jisse guests door dhoondhte hain. |
+| Plot 63 | 6 aur 3 jodiye. Ghar ban jaaye, to house number ginte hain. |
+| Sirf naam wala ghar | Ghar ka naam calculate kijiye. |
+!rule Cheiro, Book of Numbers, page 89 :: Ghar ka number birth number ya name number se agree karna chahiye. Birth number 4 ya 8 wale log 4 aur 8 wale ghar chhod dete hain. Number badal na sake, to ghar ko naam de sakte hain.
+===
+### Ghar ka number kya kehta hai
+%list homenumber | House number ka total
+!if Total 1 hai :: Ghar un logon ko suit karta hai jo apna kaam karte hain. Har insaan ko apni jagah dijiye. ^ Modern practice =+1
+!if Total 2 hai :: Ghar couples, mothers aur shaant shaam pasand karne walon ko suit karta hai. ^ Modern practice =+1
+!if Total 3 hai :: Ghar teachers, students aur pooja corner wali families ko suit karta hai. ^ Modern practice =+1
+!if Total 4 hai :: Ghar cheezein repair karne aur banane walon ko suit karta hai. Papers aur wires order mein rakhiye. ^ Modern practice =~1
+!if Total 5 hai :: Ghar guests aur baaton se bhara rehta hai. Shaant bedroom bahut khaas hai. ^ Modern practice =+1
+!if Total 6 hai :: Yeh ghar aur family ka number hai. Guests ko welcome mehsoos hota hai. ^ Modern practice =+2
+!if Total 7 hai :: Ghar writers aur meditation karne walon ko suit karta hai. Badi family ko yahan raunak kam lag sakti hai. ^ Modern practice =~1
+!if Total 8 hai :: Ghar saving karne aur lambe plans banane walon ko suit karta hai. Light colours aur music laiye. ^ Modern practice =~1
+!if Total 9 hai :: Ghar active hai. Rest ka fixed time rakhiye aur aawaaz soft rakhiye. ^ Modern practice =~1
+### House number aur owner
+%list homefit | House number aur insaan
+!if Total Mulank ya name number ke same hai, aur Mulank 4 ya 8 nahi hai :: Ghar aur insaan ka number ek hai. ^ Cheiro, Book of Numbers, page 89 =+3
+!if Total Mulank ka best number hai :: Ghar friendly hai. ^ Cheiro, Book of Numbers, page 89 =+2
+!if Mulank 4 ya 8 hai, aur ghar se 1, 3, 5 ya 6 aata hai :: Ghar halka number laata hai. ^ Cheiro, Book of Numbers, page 91 =+3
+!if Mulank 4 ya 8 hai, aur ghar se 4 ya 8 aata hai :: Agar aap abhi dhoondh rahe hain, to doosra ghar dekhiye. ^ Cheiro, Book of Numbers, page 89 =-2
+!if Ghar family ke ek adult ko suit karta hai, aur doosre ke liye neutral hai :: Itna kaafi hai. Koi ghar sabko suit nahi karta. ^ Modern practice =+1
+!if Property ke papers clear nahi hain :: Digits ginne se pehle lawyer papers padhte hain. ^ Modern practice =-5
+!if Family is ghar mein kai saalon se achhe se reh rahi hai :: Ghar ne khud ko prove kar diya hai, isliye number se koi difference nahi padta. ^ Modern practice =+4
+!if Total ka koi khaas link nahi hai :: Number neutral hai. Light, hawa aur price decide karte hain. ^ Modern practice =~1
+===
+### Jab number suit na kare
+%steps Pehle boliye ki ghar safe hai. :: Number family ka nuksan nahi karta. || Ghar ko naam dijiye. :: Cheiro khud yeh advice dete hain. Friendly total wala naam choose kijiye. || Entrance bright rakhiye. :: Saaf door, achha lamp aur ek plant har ghar mein useful hain. || Agli free choice use kijiye. :: Phone ya vehicle ka number friendly ho sakta hai.
+### Special combinations
+!combo Papers clear hain, rooms bright hain, aur total main earner ko suit karta hai :: Ghar khushi se choose kar sakte hain. ^ Modern practice =+5
+!combo Total perfect hai, lekin papers clear nahi hain :: Ghar chhod dijiye. ^ Modern practice =-5
+!combo Mulank 4 ya 8 hai, ghar se 4 ya 8 aata hai, aur ghar ke naam se 1, 3, 5 ya 6 aata hai :: Naam door ke number ko balance karta hai. ^ Cheiro, Book of Numbers, page 89 =+4
+### Ek worked choice: Kabir ke liye flat
+Kabir ka Mulank 3 aur Bhagyank 5 hai. Woh flat 1204, flat 307 aur house 48 dekhte hain. Totals 7, 1 aur 3 hain. Saare papers clear hain, aur teeno mein achhi light hai.
+%reading list=homefit rows=1
+House 48 ka number unka apna number hai, aur 3 unka name number bhi hai. {p5} ki table unke liye 3, 5 aur 6 dikhati hai. Baaki do neutral hain. House ka price unke budget mein hai, isliye woh ise choose karte hain. Price zyada hota, to flat 307 bhi theek hota.
+===
+### Ghar ke liye names
+Ghar ka naam chhota aur kind hota hai, aur street se padhna easy hota hai. Yeh calculation ke examples hain.
+%data pd_ANAND__SHANTI__AANGAN__PRAKASH__SUKH_NIVAS
+!together Papers, light aur number teeno achhe hain :: Support bahut bada hai. Family sign kar sakti hai. ^ Modern practice
+!together Papers clear nahi hain, ya price bahut zyada hai :: Pressure bahut bada hai. Yahan number ki koi baat nahi hoti. ^ Modern practice
+!together Ghar bahut achha hai, lekin total dhyan wala number hai :: Dono kareeb hain. Ghar lijiye aur use friendly naam dijiye. ^ Cheiro, Book of Numbers, page 89
+!together Number husband ko suit karta hai aur wife ko nahi, ya iska ulta hai :: Us insaan ko dekhiye jo ghar mein zyada time bitata hai, aur ho sake to aisa number choose kijiye jo dono ke liye neutral ho. ^ Modern practice
+!mistake Jo family pehle se ghar mein reh rahi hai, use darana. :: Boliye ki ghar achha hai, aur ghar ke naam wala free step dijiye.
+!mistake House number mein PIN code ke digits jodna. :: PIN code hazaaron gharon ka hai. Use chhod dijiye.
+!mistake Building ki permission ke bina number plate badalna. :: Official number rehta hai, aur naam uske saath lagta hai.
+!point Papers, light, hawa aur price number se pehle aate hain.
+!point Jis number se guests door dhoondhte hain, wahi gina jaata hai.
+!point Mushkil number ke liye ghar ka naam free help hai.
+?? Flat 1506 ka number kya hai? :: 1, 5 aur 6 se 12 aata hai, aur 1 plus 2 se 3 aata hai.
+?? Client ka Mulank 8 hai aur woh house 17 mein barah saal se khushi se reh rahe hain. Aap kya kahenge? :: Aap kahenge ki ghar ne khud ko prove kar diya hai. Kuch badalne ki zaroorat nahi hai.
