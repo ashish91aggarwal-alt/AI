@@ -8,4 +8,5 @@ pages = {}
 for n, t in enumerate(subprocess.run(["pdftotext", "-layout", pdf, "-"], capture_output=True, text=True, check=True).stdout.split("\f"), 1):
     for c in re.findall(r"^\s*(?:Full lesson|Poora lesson): Chapter (\d+)", t, re.M):
         pages.setdefault(c, n)
+    if re.search(r"complete set of remedies|remedies ka poora set", " ".join(t.split())): pages.setdefault("set", n)
 json.dump(pages, open(d + "/topics.json", "w")); print(len(pages), "topics")
