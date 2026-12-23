@@ -1,0 +1,87 @@
+@level 3 | Joining and weighing | Join the planets with each other and decide what comes first. | Find every aspect of a chart by hand; Read an aspect and a special pattern; Weigh the chart and give one clear answer
+@ch 15 | How to find the aspects | An aspect is an exact angle between two planets.
+@can find the five main aspects by counting; use orbs; fill an aspect grid; say whether an aspect is easy or hard
+
+>> In the basic course Saturn looked at the houses 3, 7 and 10 from its place. Here you measure the distance between two planets in degrees. If the distance is close to one of five numbers, the two planets work together.
+
+%aspglyphs
+
+| Aspect | Distance | In signs | Kind | It means |
+| Conjunction | 0° | They stand in the same sign. | Mixed | The two planets act as one. |
+| Sextile | 60° | They are two signs apart. | Easy | An opening comes, and the person must use it. |
+| Square | 90° | They are three signs apart. | Hard | Two wishes clash, and the pressure makes the person act. |
+| Trine | 120° | They are four signs apart. | Easy | A talent works without effort. |
+| Opposition | 180° | They are six signs apart. | Hard | Two sides stand face to face, often through other people. |
+
+An [[easy aspect|a trine or a sextile, in which two planets help each other]] brings comfort. A [[hard aspect|a square or an opposition, in which two planets put pressure on each other]] brings work.
+
+!rule C. E. O. Carter, The Astrological Aspects :: Harmonious aspects bring ease and comfort, and inharmonious ones bring strain. Inharmonious aspects do not forbid success, and a mixed chart is often the best one for achievement.
+
+===
+## Count the distance by hand
+%steps Turn both places into degrees from 0° Aries :: Rohan's Mars is at 19° 03′ Virgo. Five signs come before Virgo, so 150° plus 19° 03′ is 169° 03′. His Jupiter is at 19° 29′ Capricorn. Nine signs come before it, so 270° plus 19° 29′ is 289° 29′. || Subtract the smaller from the larger :: 289° 29′ less 169° 03′ is 120° 26′. || If the result is more than 180, take it from 360 :: 120° 26′ is less than 180°, so it stays. || Compare with 0, 60, 90, 120 and 180 :: 120° 26′ is close to 120°, so the two planets make a trine. || Write the difference :: 120° 26′ less 120° is 0° 26′. This is about 0.4°.
+
+%west chart=rohan only=Mars,Jupiter s=350 || The broken green line joins Mars in Virgo with Jupiter in Capricorn. // Both signs are earth signs. Planets in signs of one element are usually in a trine.
+
+## The orb
+Two planets rarely stand at the exact number. The distance from the exact number is the orb. A small orb means a strong aspect.
+
+| Aspect | Largest orb in this book |
+| Conjunction, square, trine and opposition | 8° |
+| Sextile | 6° |
+| Any aspect to an angle, Chiron, Lilith or a Node | 3° |
+| Transit, progression | 1° |
+| Between two charts | 5° |
+
+!rule Vivian Robson, A Student's Text-Book of Astrology :: The orb is about 8° for the main aspects and about 7° for the sextile. It is wider when the Sun or the Moon takes part. ~! Astrologers use different orbs. A wide aspect is weak in every system, so begin with the closest ones.
+
+| Orb | Strength | What you do |
+| 0° to 2° | Very strong | Read it in every reading. |
+| 2° to 5° | Clear | Read it when it fits the question. |
+| 5° to 8° | Weak | Read it only when it repeats another sign. |
+
+===
+## Coming closer or moving apart
+An [[applying|an aspect that is still becoming exact, because the faster planet moves towards it]] aspect is still becoming exact at birth. A [[separating|an aspect that has already been exact and is getting wider]] aspect has already been exact.
+
+%steps Find the faster planet :: From fast to slow the order is Moon, Mercury, Venus, Sun, Mars, Jupiter, Saturn, Uranus, Neptune, Pluto. || Imagine it moving forward :: A retrograde planet moves backwards. || Look at the distance :: If it comes closer to the exact number, the aspect is applying. If it moves away, it is separating.
+
+!rule William Lilly, Christian Astrology :: An applying aspect speaks of something that will take shape, and a separating aspect speaks of something that has passed. ~! Lilly uses this rule mainly for question charts. In a birth chart many astrologers count an applying aspect as a little stronger.
+
+## Same number, wrong sign
+Mars stands at 29° Aries and Saturn stands at 2° Virgo. The distance is 123°, so it is a trine with an orb of 3°. Yet Aries is a fire sign and Virgo is an earth sign. This is an [[aspect out of sign|an aspect within the orb whose two signs do not have the usual relation]]. Count it, and treat it as one step weaker.
+
+===
+## The aspect grid
+The grid shows every pair once. Go down from one planet and to the left from the other. The small number is the orb in degrees.
+
+%agrid chart=rohan
+
+%data as_rohan
+
+===
+## Practice: fill the grid
+Use Nisha's ten planets. Find the aspects, and then compare your list with the table under the empty grid.
+
+%data ten_nisha
+
+%agrid blank=1
+
+%data as_nisha
+
+===
+## What changes the strength of an aspect
+%list aspect-strength
+!if The orb is less than 2° :: The aspect is one of the main voices of the chart. ^ C. E. O. Carter, The Astrological Aspects =+2
+!if The aspect joins the Sun, the Moon or the chart ruler :: The whole person is involved, so it comes before other aspects. ^ Vivian Robson, A Student's Text-Book of Astrology =+2
+!if One of the planets stands on an angle :: The aspect shows openly in life. ^ Vivian Robson, A Student's Text-Book of Astrology =+2
+!if Both planets are in their own or exalted signs :: Even a hard aspect gives good results after effort. ^ C. E. O. Carter, The Astrological Aspects =+2
+!if Both planets are in detriment or in fall :: Even an easy aspect gives little help. ^ C. E. O. Carter, The Astrological Aspects =-2
+!if The aspect is out of sign :: The aspect works, but its character is mixed. ^ Modern practice =-1
+!if Two planets have an easy and a hard link through a third planet :: The easy side shows how to solve the pressure. ^ Modern practice =+1
+
+!rule Llewellyn George, A to Z Horoscope Maker and Delineator :: Two aspects of opposite kinds do not cancel each other. Each works in its own time.
+
+?? The Sun is at 5° Taurus and Mars is at 9° Leo. Which aspect is it, and what is the orb? :: The Sun is at 35° and Mars is at 129°. The distance is 94°, so it is a square with an orb of 4°.
+?? Which is stronger, a trine with an orb of 7° or a square with an orb of 1°? :: The square is stronger, because its orb is much smaller.
+?? Venus is at 28° Gemini and Saturn is at 1° Libra. What is special here? :: The distance is 93°, so it is a square with an orb of 3°. Gemini and Libra are both air signs, so the aspect is out of sign and one step weaker.

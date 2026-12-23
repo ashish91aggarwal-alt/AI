@@ -1,0 +1,91 @@
+@ch 3 | Make the round chart | An app draws the chart in one second, and you must still know what it did.
+@can set an app for a Western chart; read the round chart in the right order; place the planets into unequal houses by hand
+
+>> A round chart looks full at first. Read it in four rings and it becomes simple.
+
+## The signs used on a Western chart
+Western apps print small symbols in place of names. Learn these three sets first.
+
+%glyphs
+
+%signglyphs
+
+%aspglyphs
+
+The last four bodies are extra points, and Chapter 13 explains them: [[Chiron|a small body between Saturn and Uranus, used as a point of hurt and help]], [[Lilith|the point of the Moon's path that is furthest from the Earth]], the [[North Node|the point where the Moon's path crosses the path of the Sun going north, called Rahu in the basic course]] and the [[Part of Fortune|a point calculated from the Sun, the Moon and the rising degree]].
+
+===
+## Four rings
+%west chart=rohan s=440
+
+%steps Outer ring :: It holds the twelve signs. They run against the clock. || Second ring :: It holds the planets with their degrees. A small line leads from each planet to its exact place. The letter r after a degree means retrograde. || Third ring :: It holds the numbers of the twelve houses. || Centre :: The lines in the centre join planets that make an aspect.
+
+===
+## The four angles
+The [[Ascendant|the exact degree of the zodiac that rises in the east at birth]] is the rising sign of the basic course with its exact degree. The [[Midheaven|the degree of the zodiac at the highest point of the Sun's daily path at birth]] is new. The [[Descendant|the degree opposite the Ascendant, which sets in the west]] is always in the sign opposite the Ascendant. The IC is the degree opposite the Midheaven. The letters stand for the Latin words imum coeli, which mean the bottom of the sky. Together these four points are called the [[angles|the four strongest points of the chart: Ascendant, Midheaven, Descendant and IC]].
+
+| Angle | Short name | What it is | What it describes |
+| Ascendant | AC | It is the degree that was rising in the east. | It describes body, manner and first impression. |
+| Midheaven | MC | It is the degree at the highest point of the Sun's path. | It describes work, name and direction. |
+| Descendant | DC | It is the degree that was setting in the west. | It describes the partner and close dealings. |
+| IC | IC | It is the degree opposite the Midheaven. | It describes home, roots and private life. |
+
+!caution The Midheaven is often called the point in the south. That is true for a birth place north of the tropics. In Chennai or Mumbai the highest point of the Sun's path can lie north of a person's head in summer, so say "the highest point".
+
+## Houses with exact borders
+The starting degree of a house is its [[cusp|the degree at which a house begins]]. In the basic course every house was one whole sign. Most Western apps use the [[Placidus|the most common Western house system, in which houses have unequal sizes]] system, in which house 1 begins at the Ascendant and house 10 begins at the Midheaven. The other cusps are calculated from the time that a degree needs to rise from one angle to another.
+
+%data cu_rohan
+
+===
+## Place the planets by hand
+You need two lists: the degrees of the planets and the cusps. Rohan's cusps are printed in the table above.
+
+%steps Write the cusps in order :: House 6 begins at 11° 02′ Sagittarius. House 7 begins at 12° 45′ Capricorn. || Take one planet :: Mercury is at 2° 50′ Capricorn. || Ask between which two cusps it lies :: 2° 50′ Capricorn comes after 11° 02′ Sagittarius and before 12° 45′ Capricorn. || Write the house :: Mercury is in house 6, although house 7 begins in the same sign. || Repeat for each planet :: Jupiter at 19° 29′ Capricorn comes after 12° 45′ Capricorn, so it is in house 7.
+
+%wgrid 2 chart=rohan blank=1 s=310 :: **Step 1.** The empty wheel shows the signs and the twelve cusps. || chart=rohan only=Mercury nolines=1 s=310 mark=6 :: **Step 2.** Mercury falls before the line of house 7, so house 6 is coloured. || chart=rohan only=Mercury,Jupiter nolines=1 s=310 mark=7 :: **Step 3.** Jupiter falls after the line, so it belongs to house 7. || chart=rohan nolines=1 s=310 :: **Step 4.** All ten planets are placed.
+
+===
+## When a sign has no cusp
+Unequal houses have two effects that you never saw in the basic course.
+
+- An [[intercepted sign|a sign that lies completely inside one house, so that no house begins in it]] has no cusp of its own.
+- When this happens, another sign holds two cusps.
+
+%west chart=anita s=360 mark=2,8 || **Look at house 2 of Anita.** It begins at 29° 51′ Scorpio and ends at 0° 28′ Capricorn. // The whole sign of Sagittarius lies inside this house. // The opposite house 8 contains the whole sign of Gemini. // Scorpio holds two cusps, those of house 1 and house 2.
+
+%list house-borders
+!if A sign has no cusp :: Its themes work inside another house, and they are slower to show. ~! Read the planets in it for the house where they stand. ^ Modern practice =-1
+!if A sign has two cusps :: One ruler looks after two houses, so these two subjects are tied together. ~! Read the ruler once and apply it to both houses. ^ Modern practice =~1
+!if A house is very large :: It often holds many planets, and its subjects take more of the life. ~! Read each planet, and read close pairs together. ^ Modern practice =~1
+!if A planet is within 5° before a cusp :: It begins to work in the following house too. ~! Mention both houses, and lead with the one where it stands. ^ Vivian Robson, A Student's Text-Book of Astrology =~2
+!combo A house is very large, and it holds three or more planets :: This part of life asks for more time than all others. ^ Modern practice =~4
+
+!rule Vivian Robson, A Student's Text-Book of Astrology :: A planet that stands close to the next cusp is read also for that house, because its influence is felt there. ~! Astrologers differ about the distance. This book uses 5°, as Robson does, and never moves a planet to another house in a table.
+
+===
+## Settings of the app
+The app will ask for an [[orb|the distance in degrees from an exact aspect that is still accepted]]. Chapter 15 explains it with examples.
+
+| Setting | Choose this |
+| Zodiac | Tropical |
+| House system | Placidus |
+| Planets | Sun to Pluto, with Chiron, the mean North Node and mean Lilith |
+| Aspects | Conjunction, sextile, square, trine and opposition |
+| Orbs | 8° for all aspects, but 6° for the sextile |
+| Time zone | Indian Standard Time is used for births in India. It is 5 hours 30 minutes ahead of world time. |
+
+
+## Other house systems
+| System | How it works | When you will meet it |
+| Whole sign | Each sign is one house, as in the basic course. | Many astrologers who follow the oldest Greek texts use it. |
+| Equal house | Each house has 30° and begins from the Ascendant degree. | Some British schools use it. |
+| Koch | It is another way to divide time between the angles. | It is common in German speaking countries. |
+
+Rohan's Uranus is in house 7 in the Placidus system and in house 8 in the whole sign system. When two systems disagree, read the planet first in the Placidus house. Then ask the client a question about the second house and listen. Do not change the system to fit the story.
+
+!caution Far in the north, for example in northern Norway, Placidus houses become very unequal and can fail. Use whole signs for such a birth.
+
+?? House 4 begins at 1° 42′ Libra and house 5 begins at 6° 13′ Scorpio. In which house is a planet at 4° Scorpio? :: It is in house 4, because house 5 begins only at 6° 13′ Scorpio.
+?? The Ascendant is at 20° Leo. Where is the Descendant? :: It is at 20° Aquarius, the same degree of the opposite sign.
+?? Which sign lies completely inside house 8 of Anita? :: Gemini lies completely inside it.
