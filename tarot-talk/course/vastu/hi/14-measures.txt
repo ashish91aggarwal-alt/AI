@@ -73,12 +73,12 @@ Mayamata 26.208 expense ko lambai se nikaalti hai. Manasara 9.68-73 use chaudai 
 Pehle chhe checks nikaliye. Phir har answer yahan padhiye.
 %list measures | Chhe checks kya batate hain
 !if Income expense se zyada hai :: Ghar mein sab kuch bharpoor hota hai. ~~ star count 3, 5 ya 7 hai ^ Vishwakarma Prakash 2.69; Mayamata 9.24 =+3
-!if Expense income se zyada hai :: Paisa jitni jaldi aata hai, us se jaldi jaata hai. ~n Length ko ek hasta badaliye aur phir se hisaab kijiye. ^ Vishwakarma Prakash 2.69; Mayamata 9.24 =-3
+!if Expense income se zyada hai :: Paisa jitni jaldi aata hai, us se jaldi jaata hai. ~! Length ko ek hasta badaliye aur phir se hisaab kijiye. ^ Vishwakarma Prakash 2.69; Mayamata 9.24 =-3
 !if Home mark Dhvaja, yaani flag, hai :: Isse paisa aata hai, aur yeh har ghar ke liye achha hai. ^ Vishwakarma Prakash 2.53; Samarangana Sutradhara, chapter 26 =+2
 !if Home mark Vrisha, yaani bull, hai :: Isse paisa aur khana aata hai. ^ Samarangana Sutradhara, chapter 26 =+2
 !if Home mark Gaja, yaani elephant, hai :: Isse ghar khushhaal rehta hai. ^ Samarangana Sutradhara, chapter 26 =+2
 !if Home mark Simha, yaani lion, hai :: Yeh achha hai, aur badi buildings ke liye sahi hai. ^ Vishwakarma Prakash 2.52; Samarangana Sutradhara, chapter 26; Mayamata 9.22 =+2
-!if Home mark Dhuma, Shvana, Khara ya Kaka hai :: Aam ghar mein isse chinta aati hai. ~n Width ko ek hasta badaliye aur phir se hisaab kijiye. ^ Vishwakarma Prakash 2.52; Mayamata 9.22 =-2
+!if Home mark Dhuma, Shvana, Khara ya Kaka hai :: Aam ghar mein isse chinta aati hai. ~! Width ko ek hasta badaliye aur phir se hisaab kijiye. ^ Vishwakarma Prakash 2.52; Mayamata 9.22 =-2
 !if Home mark ki direction aur door ki direction ek hi hai :: Door aur measure ek doosre ko support karte hain. ^ Jyotish evam Vastu =+1
 !if Star count 4, 6 ya 9 hai :: Yeh owner ke liye achha hai. ^ Samarangana Sutradhara, chapter 26 =+2
 !if Star count 3, 5 ya 7 hai :: Yeh owner ke liye achha nahi hai. ^ Samarangana Sutradhara, chapter 26; Muhurta Chintamani 12.11 =-2
@@ -88,7 +88,7 @@ Pehle chhe checks nikaliye. Phir har answer yahan padhiye.
 !if Ghar ki height uski width ke barabar hai :: Ghar ki shape balanced hai. ^ Vishwakarma Prakash 2.116 =+1
 !if Star count 1, 2 ya 8 hai :: Yeh owner ke liye beech ka hai. ^ Samarangana Sutradhara, chapter 26 =~1
 !if Hisaab ka weekday Monday, Wednesday, Thursday ya Friday hai :: Yeh achha hai. ^ Manasara 9.81 =+1
-!if Hisaab ki tithi aathvi, nauvi ya New Moon hai :: Ise nahi chunte. ~n Length ya width ko ek hasta badaliye. ^ Manasara 9.81 =-1
+!if Hisaab ki tithi aathvi, nauvi ya New Moon hai :: Ise nahi chunte. ~! Length ya width ko ek hasta badaliye. ^ Manasara 9.81 =-1
 %list measures-combos | Measures ke special combinations
 !combo Size lagbhag sahi hai :: Kuch ungal badhaiye ya ghataiye, jab tak size achha na ho jaaye. ^ Vishwakarma Prakash 2.88 =~1
 !combo Ghar purana hai :: Income aur expense ka check zaroori nahi hai. ^ Vishwakarma Prakash 2.93 =+2

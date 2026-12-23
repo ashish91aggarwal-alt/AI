@@ -21,3 +21,4 @@
 | The parts of a special combination were counted again when a plan was weighed. | The parts are left out of the sum. | A combination replaces its parts. |
 | Some combined results used a sky that cannot happen, or counted one line twice. | The lines were changed and every sum was checked again. | Test a combined result like a real chart. |
 | The quick notes left out combinations, combined results, mistakes and points of many chapters. | Every topic is printed from the main book with `%guide`. | Never write the notes by hand beside the course. |
+| Nine small notes beside conditions (`~n`) were in the course but not in the quick notes. | They are now `~!`, "Please note", which both books print. | Use `~!` in a condition line, and compare the notes with the course by script. |
