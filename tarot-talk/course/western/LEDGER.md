@@ -15,3 +15,4 @@
 | The body map in Chapter 27 carried a column of habits that worked as remedies outside the fixed set. | The column was removed. | Search for "habit" |
 | "Gochar" was used in Hinglish sentences. | "Transits", with gochar only in the step title. | Style check of the kit |
 | Three client chapters opened with a nearly empty page. | A table on where to look for these questions. | Viewing the pages |
+| The Ascendant of one client (Kunal) stood 0°08′ from the edge of a sign, so one minute of birth time changed the sign. | The birth time was moved by ten minutes, and dates and tables were made again. | A list of all Ascendants and Moons from `west.json` |
