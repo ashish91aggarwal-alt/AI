@@ -95,7 +95,7 @@ const g={
   return ["",...w,...X.m.map(m=>`!mistake ${m[hi?1:0][0]} :: ${m[hi?1:0][1]}`),...X.p.map(p=>`!point ${p[hi?1:0]}`),""];},
  list(id,part){if(C.T[id]){const T=C.T[id],ord=J.order(id);return ord.filter(i=>part==="combo"?J.combo(T[i]):part==="if"?!J.combo(T[i]):true).map(i=>{const r=T[i];return line(J.combo(r)?"combo":"if",pw(r[0],J.pts(r)),r[1],Cn(r),M(r));});}
   const T=G[id];if(!T)throw Error("no list "+id);return T.filter(r=>part==="combo"?r[7]:part==="if"?!r[7]:true).map(r=>line(r[7]||"if",gw(r[0]),r[1],Cn(r),M(r)));},
- topic(id){return [`%list ${id} | ${t("The conditions one by one","Ek ek condition")}`,...g.list(id,"if"),...(C.T[id].some(J.combo)?["",`### ${t("Special combinations","Special combinations")}`,...g.list(id,"combo")]:[]),""];},
+ topic(id){return [`%list ${id} | ${id==="money"?t("Conditions for money that is due","Atke hue paise ki conditions"):id==="loan"?t("Conditions for a loan","Loan ki conditions"):t("The conditions one by one","Ek ek condition")}`,...g.list(id,"if"),...(C.T[id].some(J.combo)?["",`### ${t("Special combinations","Special combinations")}`,...g.list(id,"combo")]:[]),""];},
  inhouse(id){const T=require("./planetsin")[id],H=C.TOPIC[id].H;return [`%list ${id}-planets | ${t(`Each planet in house ${H}`,`House ${H} mein har planet`)}`,...T.map(([e,x],i)=>line("if",id==="loan"&&G.inmatter[i][0]<0?"~2":gw(G.inmatter[i][0]),"Modern practice, from Prasna Marga 14.31",t(`${The(NINE[i])} is in house ${H}.`,`${N(NINE[i])} house ${H} mein hai.`),hi?x:e)),""];},
  rows(id,part){return [...g.list(id,part),""];},
  general(id){return [`%list ${id} | ${TITLE[id][hi?1:0]}`,...g.list(id,"if"),...(G[id].some(r=>r[7])?["",`### Special combinations`,...g.list(id,"combo")]:[]),""];},
