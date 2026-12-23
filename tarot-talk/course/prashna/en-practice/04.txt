@@ -1,0 +1,250 @@
+@ch 4 | Points, time and direction | These sheets belong to Chapters 11, 15 and 16 of the course.
+%sheets
+%sheet easy | 11 | 8 | From four tests to the first answer
+
+| No.{8} | Test 1 | Test 2 | Test 3 | Test 4 | Sum | First answer |
+| 1 | ½ | 1 | ½ | 0 |  |  |
+| 2 | ½ | 1 | 1 | 1 |  |  |
+| 3 | 1 | 1 | 1 | 1 |  |  |
+| 4 | 1 | 0 | 1 | 1 |  |  |
+| 5 | 1 | 1 | 0 | 1 |  |  |
+| 6 | 1 | 0 | 0 | ½ |  |  |
+| 7 | 0 | 0 | 1 | 1 |  |  |
+| 8 | 0 | 1 | ½ | 0 |  |  |
+| 9 | 0 | 1 | 1 | 1 |  |  |
+| 10 | 1 | 1 | 1 | ½ |  |  |
+| 11 | ½ | 1 | 0 | 1 |  |  |
+| 12 | 1 | ½ | 0 | 0 |  |  |
+
+@@ 
+@@ | No.{8} | Test 1 | Test 2 | Test 3 | Test 4 | Sum | First answer |
+@@ | 1 | ½ | 1 | ½ | 0 | 2 | Medium |
+@@ | 2 | ½ | 1 | 1 | 1 | 3½ | High |
+@@ | 3 | 1 | 1 | 1 | 1 | 4 | High |
+@@ | 4 | 1 | 0 | 1 | 1 | 3 | High |
+@@ | 5 | 1 | 1 | 0 | 1 | 3 | High |
+@@ | 6 | 1 | 0 | 0 | ½ | 1½ | Low |
+@@ | 7 | 0 | 0 | 1 | 1 | 2 | Medium |
+@@ | 8 | 0 | 1 | ½ | 0 | 1½ | Low |
+@@ | 9 | 0 | 1 | 1 | 1 | 3 | High |
+@@ | 10 | 1 | 1 | 1 | ½ | 3½ | High |
+@@ | 11 | ½ | 1 | 0 | 1 | 2½ | Medium |
+@@ | 12 | 1 | ½ | 0 | 0 | 1½ | Low |
+
+%sheet easy | 11 | 10 | Does the answer move?
+
+| No.{8} | First answer | Support | Pressure | Does it move? | Final answer |
+| 1 | High | 4 | 7 |  |  |
+| 2 | Low | 5 | 6 |  |  |
+| 3 | High | 3 | 2 |  |  |
+| 4 | Medium | 9 | 11 |  |  |
+| 5 | Medium | 8 | 3 |  |  |
+| 6 | Medium | 1 | 9 |  |  |
+| 7 | Low | 11 | 11 |  |  |
+| 8 | Low | 1 | 7 |  |  |
+| 9 | High | 0 | 8 |  |  |
+| 10 | High | 7 | 4 |  |  |
+| 11 | Low | 8 | 6 |  |  |
+| 12 | High | 2 | 7 |  |  |
+
+@@ 
+@@ | No.{8} | First answer | Support | Pressure | Does it move? | Final answer |
+@@ | 1 | High | 4 | 7 | No | High |
+@@ | 2 | Low | 5 | 6 | No | Low |
+@@ | 3 | High | 3 | 2 | No | High |
+@@ | 4 | Medium | 9 | 11 | No | Medium |
+@@ | 5 | Medium | 8 | 3 | One step up | High |
+@@ | 6 | Medium | 1 | 9 | One step down | Low |
+@@ | 7 | Low | 11 | 11 | No | Low |
+@@ | 8 | Low | 1 | 7 | No | Low |
+@@ | 9 | High | 0 | 8 | One step down | Medium |
+@@ | 10 | High | 7 | 4 | No | High |
+@@ | 11 | Low | 8 | 6 | No | Low |
+@@ | 12 | High | 2 | 7 | One step down | Medium |
+
+%sheet medium | 11 | 10 | Does the answer move? Second round
+
+| No.{8} | First answer | Support | Pressure | Does it move? | Final answer |
+| 1 | Low | 0 | 3 |  |  |
+| 2 | Low | 2 | 6 |  |  |
+| 3 | Low | 6 | 8 |  |  |
+| 4 | Low | 2 | 7 |  |  |
+| 5 | Medium | 10 | 10 |  |  |
+| 6 | Medium | 4 | 0 |  |  |
+| 7 | Medium | 11 | 6 |  |  |
+| 8 | Medium | 0 | 7 |  |  |
+| 9 | Low | 10 | 5 |  |  |
+| 10 | Medium | 9 | 10 |  |  |
+| 11 | High | 4 | 2 |  |  |
+| 12 | Medium | 7 | 3 |  |  |
+
+@@ 
+@@ | No.{8} | First answer | Support | Pressure | Does it move? | Final answer |
+@@ | 1 | Low | 0 | 3 | No | Low |
+@@ | 2 | Low | 2 | 6 | No | Low |
+@@ | 3 | Low | 6 | 8 | No | Low |
+@@ | 4 | Low | 2 | 7 | No | Low |
+@@ | 5 | Medium | 10 | 10 | No | Medium |
+@@ | 6 | Medium | 4 | 0 | One step up | High |
+@@ | 7 | Medium | 11 | 6 | No | Medium |
+@@ | 8 | Medium | 0 | 7 | One step down | Low |
+@@ | 9 | Low | 10 | 5 | One step up | Medium |
+@@ | 10 | Medium | 9 | 10 | No | Medium |
+@@ | 11 | High | 4 | 2 | No | High |
+@@ | 12 | Medium | 7 | 3 | One step up | High |
+
+%sheet medium | 15 | 15 | When will it happen?
+
+| No.{8} | Matter in sign | Its lord sits in | House of the lord | Count × kind | Time |
+| 1 | Leo | Aquarius | 8 |  |  |
+| 2 | Taurus | Leo | 7 |  |  |
+| 3 | Capricorn | Scorpio | 9 |  |  |
+| 4 | Capricorn | Scorpio | 10 |  |  |
+| 5 | Capricorn | Taurus | 3 |  |  |
+| 6 | Pisces | Sagittarius | 1 |  |  |
+| 7 | Gemini | Scorpio | 2 |  |  |
+| 8 | Aries | Taurus | 11 |  |  |
+| 9 | Gemini | Taurus | 8 |  |  |
+| 10 | Capricorn | Cancer | 10 |  |  |
+| 11 | Capricorn | Sagittarius | 9 |  |  |
+| 12 | Capricorn | Cancer | 4 |  |  |
+
+@@ 
+@@ | No.{8} | Matter in sign | Its lord sits in | House of the lord | Count × kind | Time |
+@@ | 1 | Leo | Aquarius | 8 | 7 × 3 = 21 | 21 days |
+@@ | 2 | Taurus | Leo | 7 | 4 × 3 = 12 | 12 days |
+@@ | 3 | Capricorn | Scorpio | 9 | 11 × 3 = 33 | 33 days |
+@@ | 4 | Capricorn | Scorpio | 10 | 11 × 3 = 33 | 33 days |
+@@ | 5 | Capricorn | Taurus | 3 | 5 × 3 = 15 | 15 months |
+@@ | 6 | Pisces | Sagittarius | 1 | 10 × 2 = 20 | 20 months |
+@@ | 7 | Gemini | Scorpio | 2 | 6 × 3 = 18 | 18 months |
+@@ | 8 | Aries | Taurus | 11 | 2 × 3 = 6 | 6 days |
+@@ | 9 | Gemini | Taurus | 8 | 12 × 3 = 36 | 36 days |
+@@ | 10 | Capricorn | Cancer | 10 | 7 × 1 = 7 | 7 days |
+@@ | 11 | Capricorn | Sagittarius | 9 | 12 × 2 = 24 | 24 days |
+@@ | 12 | Capricorn | Cancer | 4 | 7 × 1 = 7 | 7 months |
+
+%sheet medium | 15 | 15 | When will it happen? Second round
+
+| No.{8} | Matter in sign | Its lord sits in | House of the lord | Count × kind | Time |
+| 1 | Capricorn | Aquarius | 4 |  |  |
+| 2 | Aries | Libra | 12 |  |  |
+| 3 | Taurus | Capricorn | 2 |  |  |
+| 4 | Virgo | Gemini | 1 |  |  |
+| 5 | Gemini | Aries | 10 |  |  |
+| 6 | Libra | Aquarius | 3 |  |  |
+| 7 | Libra | Capricorn | 3 |  |  |
+| 8 | Scorpio | Virgo | 3 |  |  |
+| 9 | Virgo | Aries | 7 |  |  |
+| 10 | Virgo | Libra | 11 |  |  |
+| 11 | Gemini | Aries | 9 |  |  |
+| 12 | Leo | Cancer | 8 |  |  |
+
+@@ 
+@@ | No.{8} | Matter in sign | Its lord sits in | House of the lord | Count × kind | Time |
+@@ | 1 | Capricorn | Aquarius | 4 | 2 × 3 = 6 | 6 months |
+@@ | 2 | Aries | Libra | 12 | 7 × 1 = 7 | 7 days |
+@@ | 3 | Taurus | Capricorn | 2 | 9 × 1 = 9 | 9 months |
+@@ | 4 | Virgo | Gemini | 1 | 10 × 2 = 20 | 20 months |
+@@ | 5 | Gemini | Aries | 10 | 11 × 1 = 11 | 11 days |
+@@ | 6 | Libra | Aquarius | 3 | 5 × 3 = 15 | 15 months |
+@@ | 7 | Libra | Capricorn | 3 | 4 × 1 = 4 | 4 months |
+@@ | 8 | Scorpio | Virgo | 3 | 11 × 2 = 22 | 22 months |
+@@ | 9 | Virgo | Aries | 7 | 8 × 1 = 8 | 8 days |
+@@ | 10 | Virgo | Libra | 11 | 2 × 1 = 2 | 2 days |
+@@ | 11 | Gemini | Aries | 9 | 11 × 1 = 11 | 11 days |
+@@ | 12 | Leo | Cancer | 8 | 12 × 1 = 12 | 12 days |
+
+%sheet medium | 15 | 12 | When will the traveller return?
+
+| No.{8} | House of the strongest planet | Its sign | House × kind | Time |
+| 1 | 1 | Sagittarius |  |  |
+| 2 | 3 | Capricorn |  |  |
+| 3 | 3 | Scorpio |  |  |
+| 4 | 7 | Leo |  |  |
+| 5 | 1 | Leo |  |  |
+| 6 | 9 | Virgo |  |  |
+| 7 | 11 | Capricorn |  |  |
+| 8 | 11 | Cancer |  |  |
+| 9 | 3 | Virgo |  |  |
+| 10 | 8 | Gemini |  |  |
+| 11 | 1 | Gemini |  |  |
+| 12 | 10 | Cancer |  |  |
+
+@@ 
+@@ | No.{8} | House of the strongest planet | Its sign | House × kind | Time |
+@@ | 1 | 1 | Sagittarius | 1 × 3 = 3 | 3 months |
+@@ | 2 | 3 | Capricorn | 3 × 1 = 3 | 3 months |
+@@ | 3 | 3 | Scorpio | 3 × 2 = 6 | 6 months |
+@@ | 4 | 7 | Leo | 7 × 2 = 14 | 14 months |
+@@ | 5 | 1 | Leo | 1 × 2 = 2 | 2 months |
+@@ | 6 | 9 | Virgo | 9 × 3 = 27 | 27 months |
+@@ | 7 | 11 | Capricorn | 11 × 1 = 11 | 11 months |
+@@ | 8 | 11 | Cancer | 11 × 1 = 11 | 11 months |
+@@ | 9 | 3 | Virgo | 3 × 3 = 9 | 9 months |
+@@ | 10 | 8 | Gemini | 8 × 3 = 24 | 24 months |
+@@ | 11 | 1 | Gemini | 1 × 3 = 3 | 3 months |
+@@ | 12 | 10 | Cancer | 10 × 1 = 10 | 10 months |
+
+%sheet easy | 16 | 10 | Which direction?
+
+| No.{8} | Strongest planet in an angle house | Rising sign | Direction |
+| 1 | Venus | Sagittarius |  |
+| 2 | Jupiter | Aries |  |
+| 3 | none | Aries |  |
+| 4 | none | Cancer |  |
+| 5 | none | Aquarius |  |
+| 6 | none | Scorpio |  |
+| 7 | Saturn | Libra |  |
+| 8 | Sun | Scorpio |  |
+| 9 | none | Virgo |  |
+| 10 | Saturn | Scorpio |  |
+| 11 | Venus | Aquarius |  |
+| 12 | Mercury | Sagittarius |  |
+
+@@ 
+@@ | No.{8} | Strongest planet in an angle house | Rising sign | Direction |
+@@ | 1 | Venus | Sagittarius | south-east |
+@@ | 2 | Jupiter | Aries | north-east |
+@@ | 3 | none | Aries | east |
+@@ | 4 | none | Cancer | south |
+@@ | 5 | none | Aquarius | north |
+@@ | 6 | none | Scorpio | west |
+@@ | 7 | Saturn | Libra | west |
+@@ | 8 | Sun | Scorpio | east |
+@@ | 9 | none | Virgo | south-west |
+@@ | 10 | Saturn | Scorpio | west |
+@@ | 11 | Venus | Aquarius | south-east |
+@@ | 12 | Mercury | Sagittarius | north |
+
+%sheet medium | 16 | 12 | Which part of the home?
+
+| No.{8} | Rising degree | Sign of the lord of house 4 | Part of the home | Kind of place |
+| 1 | 2° | Leo |  |  |
+| 2 | 25° | Taurus |  |  |
+| 3 | 17° | Cancer |  |  |
+| 4 | 8° | Sagittarius |  |  |
+| 5 | 5° | Gemini |  |  |
+| 6 | 21° | Aquarius |  |  |
+| 7 | 16° | Capricorn |  |  |
+| 8 | 24° | Cancer |  |  |
+| 9 | 26° | Aries |  |  |
+| 10 | 1° | Capricorn |  |  |
+| 11 | 22° | Leo |  |  |
+| 12 | 23° | Sagittarius |  |  |
+
+@@ 
+@@ | No.{8} | Rising degree | Sign of the lord of house 4 | Part of the home | Kind of place |
+@@ | 1 | 2° | Leo | front side | warm, bright place |
+@@ | 2 | 25° | Taurus | back side | floor, cupboard |
+@@ | 3 | 17° | Cancer | middle | near water |
+@@ | 4 | 8° | Sagittarius | front side | warm, bright place |
+@@ | 5 | 5° | Gemini | front side | shelf, desk |
+@@ | 6 | 21° | Aquarius | back side | shelf, desk |
+@@ | 7 | 16° | Capricorn | middle | floor, cupboard |
+@@ | 8 | 24° | Cancer | back side | near water |
+@@ | 9 | 26° | Aries | back side | warm, bright place |
+@@ | 10 | 1° | Capricorn | front side | floor, cupboard |
+@@ | 11 | 22° | Leo | back side | warm, bright place |
+@@ | 12 | 23° | Sagittarius | back side | warm, bright place |
+

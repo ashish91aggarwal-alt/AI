@@ -1,0 +1,21 @@
+@ch 2 | Rising signs and planets | These sheets belong to Chapters 3 to 7 of the course.
+%sheets
+%sheet easy | 4 | 10 | Head-first or back-first?
+%g rise 12 2
+%sheet medium | 3, 4 | 12 | Dual signs and signs at the edge
+%g dual 14 3
+%sheet medium | 3 | 12 | Check the rising sign without an app
+Count one sign for every two hours after sunrise. Write the two signs that are possible.
+%g sunup 12 4
+%sheet easy | 6 | 8 | Which side does the planet take?
+%g side 10 1
+%sheet easy | 6, 8 | 10 | The faster planet and the limit
+%g faster 14 2
+%sheet medium | 4 | 15 | Meanings: the rising sign and planets in house 1
+%drill condmean list=rising,inone n=12 seed=2
+%sheet medium | 6 | 12 | Meanings: planets in the house of the matter
+%drill condmean list=inmatter n=9 seed=3
+%sheet medium | 7 | 15 | Meanings: the Moon in the houses
+%drill condmean list=moonhouse n=12 seed=4
+%sheet medium | 7 | 12 | Meanings: the state of the Moon
+%drill condmean list=moonstate n=8 seed=5
