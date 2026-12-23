@@ -1,0 +1,89 @@
+@ch 53 | Farhan earns well and saves nothing | Income and savings are two different houses.
+@can separate income from savings in a chart; read a loan question; judge if the time suits a new business step; say no to a guarantee with a good reason
+>> People with a full shop and an empty account are often ashamed. The chart helps them to see that earning and keeping are two skills, and that the second one can be learned.
+## Before the client comes
+| Look at | Because |
+| House 11 and its lord | They show income and gains. |
+| House 2 and its lord | They show savings. |
+| House 12 | It shows expenses and losses. |
+| House 6 and Mars | They show loans and disputes. |
+| Jupiter | It shows growth, and it also shows generosity without a limit. |
+| D10 | It is the topic chart, because his money comes from his business. |
+Ask first: What came in last month, and what went out? How many loans are there? Did you sign for somebody else?
+!caution Never name a lucky number, a share or a lottery. Do not promise a profit. For big sums send the client to an accountant. For fraud with online payment the number is 1930.
+@client farhan | Farhan, 44, the owner of a furniture workshop with six workers | Where does my money go?
+%step ask
+Farhan has a workshop in Bhopal. The orders are good. Still he pays the salaries late every second month. He has two loans. His cousin asks him to sign as a guarantor for a third one. A friend offers him a second shop at a good price.
+!example "On the tenth of the month I feel like a rich man. On the twenty-fifth I borrow money for diesel. My wife asks me where it goes, and I have no answer."
+His questions are these: Why does the money not stay? Should I open the second shop? Should I sign for my cousin? When does it become easier?
+%step make
+%make chart=farhan
+### Is the birth time safe?
+%data time_farhan
+Scorpio still rose for 21 minutes, so the rising sign is safe.
+%step read | Reading the birth chart
+**House 10 and house 11, the income.** The Sun, the Moon and Mercury sit in house 10. The Sun is the lord of this house and is in its own sign. The Moon is the lord of house 9, and Mercury is the lord of house 11. Work, luck and income sit at one table. Saturn sits in house 11 and brings gains through furniture, workers and patience.
+**House 2, the savings.** Ketu sits there, and the lord Jupiter sits in house 12. Money comes to his hand and leaves it again. Jupiter gives, helps and says yes.
+**House 12, the expenses.** Mars sits there with Jupiter. Mars is the lord of house 1 and also of house 6. He himself opens the door through which the money goes. He pays quickly, he repairs quickly and he borrows quickly.
+%list cl-farhan | The lines that are true in the chart of Farhan
+!if {L11@10} :: The person earns through a profitable business or a high position. ^ B. V. Raman, How to Judge a Horoscope 2, p.371 =+3
+!if {L2@12} :: Money leaves quickly, so a part must be saved on the day of the income. ~~ {benefic>L2} ^ Brihat Parashara Hora Shastra 24.24 =-3
+!if {malefic@2} :: Savings break again and again. ~x {Sun=exalted & Sun@2 or Sun=own & Sun@2 or Mars=exalted & Mars@2 or Mars=own & Mars@2 or Saturn=exalted & Saturn@2 or Saturn=own & Saturn@2} | One of these malefics is in its own or exalted sign ^ Brihat Parashara Hora Shastra 13.1-2 =-2
+!if {L11=strong} :: The income becomes better with age. ^ B. V. Raman, How to Judge a Horoscope 2, p.374 =+1
+!if {benefic@12} :: The person spends on good things. ^ Jataka Tatva, section Q, 20 =+2
+!if {malefic@12} :: Money is spent on repairs, disputes or habits. ^ Jataka Tatva, section Q, 20 =-2
+!if {Jupiter=weak} :: The person gives more and saves less. ^ Brihat Parashara Hora Shastra 13.3 =-1
+!if {Saturn@11} :: Gains come through industry, farming, workers and patience. ^ B. V. Raman, How to Judge a Horoscope 2, p.373 =+2
+!if {Jupiter>6} :: A good advisor or an honest bank helps. ^ Common tradition =+1
+!if {Mercury@7 or Mercury@10 or Mercury@11} Mercury is in house 7, 10 or 11 :: The person has a talent for trade and for talking to customers. ^ B. V. Raman, How to Judge a Horoscope 2, p.256 =+2
+!combo {L11=strong & L2=weak} :: Money is earned easily, but saving does not happen. The person needs a fixed rule for saving. ^ Devakinandan Singh, Jyotish Ratnakar, p.329 =-4
+!combo {malefic@2 & L1@12 & L10+L11} A malefic is in house 2, the lord of house 1 is in house 12, and the lords of houses 10 and 11 are joined :: Loans become a heavy load. The person should not sign for the loan of another person. ~~ {benefic>2} ^ Jataka Tatva, section Q, 26 =-4
+!combo {L9+L10} :: Luck and work walk together, so the person rises high. ~~ {L8+L10} ^ Uttara Kalamrita 4.3 =+5
+%step depth | Strength and the chart D10
+%data str_farhan
+The Sun has 1.93 times the strength that it needs. Nobody has to teach him how to work. Jupiter has 1.22, but it sits in an enemy's sign in house 12. It has force, and the force goes outward.
+**D10.** Pisces rises in D10. Its lord Jupiter is debilitated in house 11, and Saturn sits beside it in its own sign. Gains come through order and slow growth, not through a big jump. Mars sits in house 1 of D10, so he leads with energy.
+%data hs_farhan
+House 10 has 13.58 rupas. No other house in the nine charts has so much. House 2 has 25 dots, and house 11 has 26. So the work is excellent, and the numbers for keeping money are ordinary. A habit has to do what the chart does not do alone.
+%step dasha
+%data bal_farhan
+%dashas chart=farhan
+%data pra_farhan
+**Mahadasha.** Mars is the lord of houses 1 and 6 and sits in house 12. Until July 2029 loans, repairs and disputes stay a subject. This is also the time in which he can pay the loans back, because house 6 is awake.
+**Antardasha.** Mercury, the lord of house 11, ends on 2 January 2027. Then Ketu runs until 31 May 2027. Ketu sits in house 2, so the savings are tight in these five months. Venus follows. It sits in house 9 and is the lord of houses 7 and 12, so it brings partners, investment and wiser advice.
+%step gochar
+%gochar chart=farhan
+%data dots_farhan
+%data dbl_farhan
+Saturn is in the eighth sign from his Moon until June 2027. This is Dhaiya, a time for patience. It comes back for four months from 20 October 2027 to February 2028, so he begins every new step small. Jupiter is in Leo, his house 10, until 25 January 2027, and again from the end of June to the end of November 2027. It has 7 of its own dots there, and this is the best transit in his table. Jupiter and Saturn touch house 11 together from 26 November 2027 to 23 February 2028.
+%step weigh
+%reading chart=farhan list=cl-farhan
+| Vote | What it says | Result |
+| Birth chart | Income has strong support, and savings are under pressure. | both |
+| D10 | Growth is slow and needs order. | yes, but |
+| Time | It is tight until the end of May 2027 and better after June 2027. | not now |
+Support and pressure are close, so you say both. The support belongs to earning, and the pressure belongs to keeping. This is why he feels rich and poor in the same month.
+%step answer
+!ask High | Why does the money not stay? :: You earn with house 10 and lose with house 12. Your own quick yes is the open door. You do not need more orders. You need a rule for the day on which the money comes.
+!ask Medium | Should I open the second shop? :: Not now. Wait until June 2027 at least. The time from the end of November 2027 is better. Two signs should be there first: savings for three months of salaries, and one loan less.
+!ask High | Should I sign for my cousin? :: Please do not sign. Your chart shows that loans become a heavy load, and the loan of another person is a load that you cannot control. Help him with a small sum that you can give away.
+!ask Medium | When does it become easier? :: You will feel the first ease in June 2027. The mahadasha of Mars ends in July 2029. Use this time to finish both loans.
+%step remedy
+%steps The problem :: The money leaves before he can keep it. || The cause in the chart :: Jupiter, the lord of house 2, is weak and sits in house 12. || The task :: He saves a fixed part on the day of the income. || Why it helps :: The saving happens before the quick yes. || How it was found :: The question belongs to house 2. Jupiter is a good lord and is weak, so we build and do not give its things away.
+%pick house-2 :: Ten parts of every hundred go to a second account on the same day. His wife keeps the card of this account. || own :: He has told you that he prays every day. He may ask for patience with money in this prayer. || mars-lord :: This second task begins after 30 days. Mars is the lord of house 6, so he takes no new loan in the tight months of Ketu.
+%data first_farhan_Jupiter
+**After 30 days** you ask: How much is in the second account? Did you touch it? Which expense surprised you?
+You also ask him to show both loan papers to an accountant.
+%step close
+!example "Farhan, there is nothing wrong with your work. Your house of work is the strongest one that I have seen this month. The money leaves because you say yes too quickly. From the fourteenth of January a part of every payment goes to a second account on the same day. Do not sign for your cousin. Do not open the second shop before June, and better not before the end of November 2027. Pay the smaller loan first."
+!together The support is much bigger than the pressure. :: The client may grow, one step at a time. ^ Modern practice
+!together The pressure is much bigger than the support. :: No new loan and no new shop. Make a list of all debts first. ^ Modern practice
+!together Support and pressure are close to each other. :: Say which house has the support and which one has the pressure. ^ Modern practice
+!together House 11 is strong, and house 2 is weak. :: The client earns well and needs a rule for saving on the first day. ^ Devakinandan Singh, Jyotish Ratnakar, p.329
+!together The lord of house 6 rules the dasha. :: Loans are a subject, and it is also the best time to pay them back. ^ Uttara Kalamrita 6.22-23
+!mistake You promise more income to a client who cannot save. :: Speak about house 2 first.
+!mistake You give away the things of Jupiter when Jupiter is a weak and good lord. :: Build it by saving, learning and good advice.
+!mistake You call a bad month bad luck. :: Name the dasha, the end date and one rule for these months.
+!point House 11 earns, house 2 keeps and house 12 spends.
+!point A signature for the loan of another person is a loan.
+!point A strong house of work does not make a full account.

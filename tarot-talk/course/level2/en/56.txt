@@ -1,0 +1,88 @@
+@ch 56 | Balwinder and the house of his father | A dispute has a chart, a paper and a brother. You need all three.
+@can read a property dispute; weigh a settlement against a court case; use the chart D4; find months for papers and months for talks
+>> Two brothers and one house are a very old story. The chart does not name a winner. It shows the energy, the costs and the time when a talk can succeed.
+## Before the client comes
+| Look at | Because |
+| House 4 and its lord | They show the land and the house. |
+| House 3 and its lord | They show the younger brother or sister. |
+| House 6 and its lord | They show the dispute. |
+| House 7 | It shows the other side and also a settlement. |
+| House 12 | It shows the costs. |
+| Mars and Saturn | Mars is land and fight, and Saturn is old papers and delay. |
+| D4 | It is the topic chart for property. |
+Ask first: Whose name is on the papers? Is there a will? Did you speak with a lawyer? Is there a danger of violence?
+!caution Never promise a judgement. Never advise a client to hide a paper or to use force. A lawyer checks the papers, and 15100 gives free legal help. In danger call 112.
+@client balwinder | Balwinder, 55, a transport contractor from Ludhiana | Will I get my share of the house?
+%step ask
+The father left a house with a shop on the ground floor. The younger brother lives there and collects the rent. For three years he has said, "Later." Balwinder has a notice from a lawyer in his bag. He has not sent it yet. His wife has asked him to talk to somebody first.
+!example "I do not need the money. It is my father's house. He behaves as if I had never lived there. When I see his car, my hands become hot."
+His questions are these: Will I win if I go to court? Should I settle? When should I act? Will I lose my brother?
+%step make
+%make chart=balwinder
+### Is the birth time safe?
+%data time_balwinder
+Libra is safe on both sides.
+%step read | Reading the birth chart
+**House 4, the property.** It is Capricorn. Mars is exalted there, and Rahu sits beside it. Mars is the lord of houses 2 and 7. He has great energy for this house, and Rahu makes the fight bigger than the matter. The lord of house 4 is Saturn. It sits in house 8, the house of inheritance and old papers, and it is retrograde. The house comes from the father, and the paper is old and not in order.
+**House 3 and house 6, the brother and the dispute.** Jupiter is the lord of both. It sits in house 2, the house of family and speech. So the dispute lives inside the family, and a good word can end it. Jupiter also looks at Saturn, the lord of house 4. A wise person between the brothers is worth more than a second lawyer.
+**House 1.** Venus sits there in its own sign with Mercury. He is a fair man, and he can speak well when he is calm.
+%list cl-balwinder | The lines that are true in the chart of Balwinder
+!if {L1@1,4,5,7,9,10} The lord of house 1 is in an angle or a trine :: The person can bear a long fight. ~~ {L1=debilitated or L1=combust} ^ Brihat Parashara Hora Shastra 12.1 =+3
+!if {Mars=strong} :: The person has energy for the fight. ^ Phaladeepika 15.15 =+1
+!if {Jupiter@10 or Jupiter>10} Jupiter is in house 10 or looks at it :: The person meets fair people on the path of justice. ^ Common tradition =+1
+!if {L6@2} :: The case is connected with money or family, or the person speaks well in it. ^ Brihat Parashara Hora Shastra 24.62 =~3
+!if {Mars@4} :: There are quarrels about land or a house. ~x {Mars=own or Mars=exalted} ^ B. V. Raman, How to Judge a Horoscope 1, p.174 =-2
+!if {malefic@12} :: There are hidden expenses, so the client should ask the lawyer for the full cost. ^ Jataka Tatva, section Q, 20 =-2
+!if {L7=strong} :: The other side is well prepared. ^ Phaladeepika 15.1 =-1
+!if {Jupiter>7 or Venus>7} Jupiter or Venus looks at house 7 :: There is a path for a settlement. ^ Common tradition =+1
+!if {L4@8} :: There can be a loss in land, or an inherited house with old papers. ~~ {benefic>L4 or L4=own or L4=exalted} ^ B. V. Raman, How to Judge a Horoscope 1, p.171 =-3
+!if {Jupiter>L4} :: Good advice protects the purchase. ^ Sarvartha Chintamani 4.97-100 =+1
+!combo {Mars=own & Mars@1,4,7,10 or Mars=exalted & Mars@1,4,7,10} Mars is in an angle in its own or exalted sign :: The person has great courage. ~! In a court, anger causes harm. ^ Phaladeepika 6.2 =+5
+%step depth | Strength and the chart D4
+%data str_balwinder
+Venus has 1.40 times the strength that it needs and leads the seven planets. This is the planet of agreement. Mars has 1.20 and Saturn 1.11.
+**D4.** Capricorn rises in D4. Its lord Saturn sits in house 8 of this chart, so the delay and the old papers show themselves a second time. Mars is the lord of house 4 of D4, and it sits in house 10 with Mercury. The matter can be brought to a clear end through visible and correct steps. Venus sits in house 1.
+%data hs_balwinder
+House 4 has 5.32 rupas, which is not much. House 6 has 34 dots, so he can bear a dispute. House 11 has 36 dots, and a gain at the end is possible.
+%step dasha
+%data bal_balwinder
+%dashas chart=balwinder
+%data pra_balwinder
+**Mahadasha.** Rahu sits in house 4 and runs until November 2033. The house of the father stays a subject, and it easily becomes an obsession.
+**Antardasha.** Ketu runs until 26 May 2027. It sits in house 10 and brings separation and unclear papers. Venus follows and runs until May 2030. It is the lord of house 1 and looks at house 7. This is a much better time for an agreement.
+**Pratyantardasha.** Jupiter runs until 30 January 2027, and this is good for one first calm talk. Saturn runs until 1 April 2027, and this is the time to find and repair the papers.
+%step gochar
+%gochar chart=balwinder
+%data dots_balwinder
+%data dbl_balwinder
+Saturn passes through house 6 with 34 dots and 7 of its own. This helps with patient work on papers. It is also in the eighth sign from the Moon, so he becomes tired and angry more quickly. Jupiter and Saturn touch house 4 together from 3 June to 26 June 2027, a few days after Venus begins. They touch it again in the second half of 2028.
+%step weigh
+%reading chart=balwinder list=cl-balwinder
+| Vote | What it says | Result |
+| Birth chart | He has energy and fair people, and the papers are old. | yes, but |
+| D4 | There is delay first and a clear end later. | yes, but |
+| Time | It is better after 26 May 2027 than now. | later |
+The support is double the pressure. But much of this support is energy for a fight. You ask where this energy should go.
+%step answer
+!ask Will I win if I go to court? :: I cannot tell you this, and nobody honestly can. Your chart shows energy and patience, and it also shows old papers and hidden costs. A lawyer must look at the papers first and must tell you the full cost.
+!ask Medium | Should I settle? :: Yes, try this first. Venus is your strongest planet, and Jupiter ties the dispute to the family. Ask an elder whom both of you respect to sit between you. Your lawyer can also ask for mediation.
+!ask Medium | When should I act? :: Now you may have one calm talk, before the end of January 2027. From February to May you collect the papers. In June 2027 you make the proposal for a settlement. If it fails, the second half of 2028 is the next strong time. Ask the lawyer now about the last date for each legal step, because the law does not wait for a dasha.
+!ask Low | Will I lose my brother? :: The lord of house 3 sits in the house of family in a friend's sign. So the bond can be repaired. It depends on your words more than on the walls.
+%step remedy
+%steps The problem :: The anger is quick, and the papers are slow. || The cause in the chart :: Saturn, the lord of house 4, is retrograde in house 8, and an exalted Mars sits in house 4. || The task :: He works one hour a week on the old papers. || Why it helps :: The energy of Mars gets a clear task, and Saturn gets order. || How it was found :: Saturn is the yogakaraka for Libra and is held back, so we build it. Its state is "retrograde" in {c44}.
+%pick saturn-ret :: Every Saturday he sorts one part: the will, the tax receipts, the rent and the map. || own :: He has told you that he goes to the gurdwara. He may sit there for five minutes before he meets his brother. || mars-high :: This second task begins after 30 days. Mars is very strong, so there is no shouting at home and none at the house of his father.
+%data first_balwinder_Saturn
+**After 30 days** you ask: Which papers have you found? What is missing? Did you speak with your brother, and how did it end?
+%step close
+!example "Balwinder, you have the strength for a long fight. Your chart asks if you want one. Speak with your brother once before the end of January, without the notice. Then put the papers in order until May. In June make a fair proposal, with an elder at the table. Ask your lawyer tomorrow which dates you must not miss. I cannot promise you the house. I can say that calm words bring you closer to it than hot hands."
+!together The support is much bigger than the pressure. :: The client can go through with the matter. Begin with a fair proposal. ^ Modern practice
+!together The pressure is much bigger than the support. :: Advise a settlement, even a small one, and protect health and savings. ^ Modern practice
+!together Support and pressure are close to each other. :: The papers decide. Let a lawyer judge them before the next step. ^ Modern practice
+!together Mars is exalted in house 4, and Saturn is in house 8. :: There is energy for the property and delay through old papers. Use the energy for the papers. ^ B. V. Raman, How to Judge a Horoscope 1, p.171
+!together The dasha says wait, and the law has a fixed date. :: The date of the law comes first. ^ Modern practice
+!mistake You say that the client will win. :: Speak about energy, costs and time. The judgement belongs to the court.
+!mistake You tell the client to wait for a better dasha without asking about legal dates. :: Send the client to a lawyer for the dates on the same day.
+!mistake You make the brother the enemy. :: House 3 is also a bond. Ask what could repair it.
+!point House 4 is the property, house 6 is the dispute and house 7 is the settlement.
+!point Saturn as the lord of house 4 in house 8 shows old papers.
+!point A strong Mars needs a task, or it finds a fight.

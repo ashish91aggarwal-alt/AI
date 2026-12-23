@@ -27,6 +27,42 @@ Lagna lagbhag chaar minute mein ek degree chalta hai. Planets bahut dheere chalt
 !tip Notes mein likhiye ki birth time kahan se aaya: hospital ka paper, family diary ya yaaddasht. Agar time yaaddasht se aaya hai, to sirf pehli do rows ke methods use kijiye.
 ## Apni app check kijiye
 %steps Rohan ki birth details daaliye :: 6 December 1996, 19:10, Lucknow, time zone Greenwich se 5 ghante 30 minute aage. || Lagna compare kijiye :: Lagna Gemini mein lagbhag 18° 56′ par aana chahiye. Kuch minutes of arc ka fark theek hai. || Chandra compare kijiye :: Chandra Virgo mein lagbhag 28° 40′ par aana chahiye. Agar fark lagbhag ek degree ya zyada hai, to ayanamsha Lahiri nahi hai. || Rahu compare kijiye :: Rahu Virgo mein lagbhag 10° 35′ par aana chahiye. Agar ek degree ke aas-paas fark hai, to app true node use kar rahi hai. Use mean node par kar dijiye.
+// conditions start
+===
+## Agar yeh dikhe, to iska matlab yeh hai
+Har line mein ek condition aur uska matlab hai. Points batate hain ki uska asar kitna bada hai. Uske baad special combinations ki list aur ek case ki weighing hai.
+%list l2-01-a | Degree se kya pata chalta hai
+!if Planet movable sign ke pehle 3° 20′ mein, fixed sign ke beech ke 3° 20′ mein ya dual sign ke last 3° 20′ mein hai. :: Uska sign D1 aur D9 mein ek hi hai. Woh apna promise nibhata hai. ~n Uske result ko double maaniye. ^ Hora Ratnam 1.64a, 1.64c =+2
+!if Lagna ki degree movable sign ke pehle 3° 20′ mein, fixed sign ke beech ke 3° 20′ mein ya dual sign ke last 3° 20′ mein hai. :: Insaan family ke leading logon mein gina jaata hai. ~n House 1 ka lord bhi pareshani se free hona chahiye. ^ Hora Ratnam 1.64a =+2
+!if Planet apni sabse gehri exaltation degree par hai. :: Uske paas position ki poori strength hai. ~n Us degree se door jaate hi strength barabar speed se ghatti hai. ^ Phaladeepika 4.2; Brihat Parashara Hora Shastra 73.1-2 =+3
+!if Planet apni debilitated degree se exalted degree ki taraf jaa raha hai. :: Uske results badhte hain aur poore aate hain. ~n Jab do planets baaki sab mein barabar hon, tab yeh sabse zyada kaam aata hai. ^ Brihat Parashara Hora Shastra 73.21 =+1
+!if Planet apni exalted degree se debilitated degree ki taraf jaa raha hai. :: Woh achhi cheezein deta hai, lekin apne sign se thodi kam. ~n Promise ko ek step kam kijiye. Use hataiye mat. ^ Brihat Parashara Hora Shastra 73.21 =~1
+!if Planet house ke beech ke point se ek degree ke andar hai. :: Woh us house ka poora result deta hai. ~n House ke edge wale planet se yeh strong hai, chahe doosre ka sign behtar ho. ^ Phaladeepika 15.14; Hora Ratnam 3.4b =+2
+!if Planet us point par hai jahan do houses milte hain. :: Woh dono houses ko bahut kam deta hai. ~n Exalted sign ya yoga use karne se pehle yeh check kijiye. ^ Phaladeepika 15.13 =-2
+!if Planet beech ke point aur edge ke theek aadhe raste par hai. :: Woh aadha result deta hai. ~n Seedha proportion lagaiye. ^ Phaladeepika 15.14; Hora Ratnam 3.4b =~1
+!if Mangal, Budh, Guru, Shukra ya Shani in five planets mein se kisi doosre se ek degree ke andar hai. :: Dono planets war mein hain. ~n Kisi ek ko strong ginne se pehle {c3} padhiye. ^ Brihat Parashara Hora Shastra 79.9 =~1
+!if Planet sign ki pehli ya last 6 degrees mein hai. :: Planet child ya spent hai, isliye result chhota ya late hai. ~n Exalted planet phir bhi apni nature dikhata hai. Age sirf amount batati hai. ^ Brihat Parashara Hora Shastra 45.3, 45.4 =-1
+%list l2-01-b | Special combinations
+!combo Planet exalted hai aur D9 mein bhi wahi sign hai. :: Insaan zindagi bhar is topic par trust kar sakta hai. ~n Yeh sabse strong akeli positions mein se ek hai. ^ Hora Ratnam 1.64c =+4
+!combo Planet D1 mein exalted aur D9 mein debilitated hai. :: Shuruaat bahut achhi hai, aur baad ke hisse mein effort chahiye. ~n D1 shuruaat batata hai. D9 batata hai ki cheez kitni tikti hai. ^ Sarvartha Chintamani 14.95-96, 15.135-136 =~3
+!combo Planet D1 mein debilitated aur D9 mein exalted hai. :: Shuruaat slow hai, aur baad ka hissa achha hai. ~n Client ko bataiye ki doosra half behtar hai. ^ Sarvartha Chintamani 14.95-96, 15.90-91 =~3
+!combo Planet exalted hai, lekin house ke edge par baitha hai. :: Dignity rehti hai, aur house kam deta hai. ~n Events ke liye edge ka asar dignity se bada hai. ^ Phaladeepika 15.13 =~3
+### Ek case: step by step weighing
+Ek kundli mein is table ki lines milti hain. Support jodiye, pressure jodiye aur dono totals ko compare kijiye.
+%reading list=l2-01-a,l2-01-b rows=4,6,13
+**Aap yeh kahiye:** Yeh topic slow shuru hota hai aur baad mein achha ho jaata hai, kyunki planet apne house ke beech ke paas hai aur D9 mein badhta hai.
+!together Support bahut zyada hai, aur pressure kam hai. :: Degree planet ko support karta hai. Saaf boliye ki yeh topic aata hai. ^ Modern practice
+!together Pressure bahut zyada hai, aur support kam hai. :: Degree planet ko rokta hai. Kahiye ki topic late ya kam amount mein aata hai. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain. :: Topic maujood hai aur umar ke saath badhta hai. Direction ke liye D9 dekhiye. ^ Modern practice
+!together Sign achha hai, aur degree weak hai. :: Topic ka promise hai, lekin amount chhota hai. Sign result ki kind batata hai. Degree amount batati hai. ^ Brihat Parashara Hora Shastra 45.4; Phaladeepika 15.14
+!together Sign weak hai, aur degree bahut achhi hai. :: Effort ke baad insaan ko kuch real milta hai. Aise planet ko kabhi bekaar mat kahiye. ^ Hora Ratnam 1.64c; Brihat Parashara Hora Shastra 73.21
+!mistake Aap sign ke andar ka degree hi longitude maan lete hain. :: Pehle har poore ho chuke sign ke 30 degrees jodiye. Taurus ke 10° par khade planet ki longitude 40 hai.
+!mistake Aap minus karte hain, minus number aata hai, aur aap use waise hi use karte hain. :: 360 jodiye. Doori hamesha 0 aur 360 degrees ke beech hoti hai.
+!mistake Time memory se bataya gaya hai, phir bhi aap exact time wala method use karte hain. :: Pehle dekhiye ki birth time kahan se aaya hai. Phir wahi methods chuniye jo is time ke saath chalte hain.
+!point Hamesha aage ki taraf giniye, pehle planet se doosre planet tak.
+!point Lagna lagbhag four minutes mein ek degree chalta hai.
+!point Poori reading mein ek hi app aur ek hi ayanamsha use hota hai.
+// conditions end
 ?? Meera ka Surya Cancer ke 27° 58′ par hai. Decimal mein uski longitude kya hai? :: Three signs poore ho chuke hain, isliye 3 × 30 = 90. 58 ÷ 60 = 0.97. Longitude 117.97 degrees hai.
 ?? Rohan ka Shani 336.8 par aur Chandra 178.7 par hai. Shani se aage Chandra tak kitni doori hai? :: 178.7 − 336.8 = −158.1. Isme 360 jodiye. Doori 201.9 degrees hai.
 ?? Ek app Rohan ka Chandra Virgo ke 27° 47′ par dikhati hai. Kya galat hai? :: Chandra sahi jagah se lagbhag ek degree door hai. App koi aur ayanamsha use kar rahi hai. Use Lahiri par set kijiye.

@@ -30,3 +30,23 @@ Aisa sentence likhiye jo topic aur ek task bataye. Client ko daraaiye mat.
 %drill muntha n=10 seed=36
 %sheet hard | 37 | 30 | Haan, nahi ya baad mein
 %drill ithasala n=8 seed=37
+%sheet medium | 33 | 25 | Agar yeh, to yeh: Five steps mein transit
+%drill condmean ch=33 n=10 seed=33
+%drill condboth ch=33 n=4 seed=33
+%drill condrows ch=33 rows=8,11,15
+%sheet medium | 34 | 25 | Agar yeh, to yeh: Double transit, Sade Sati, returns aur eclipses
+%drill condmean ch=34 n=10 seed=34
+%drill condboth ch=34 n=4 seed=34
+%drill condrows ch=34 rows=2,9,11
+%sheet medium | 35 | 25 | Agar yeh, to yeh: Jab planet birth planet ke upar se guzarta hai
+%drill condmean ch=35 n=10 seed=35
+%drill condboth ch=35 n=4 seed=35
+%drill condrows ch=35 rows=2,4,12
+%sheet medium | 36 | 25 | Agar yeh, to yeh: Yearly chart
+%drill condmean ch=36 n=10 seed=36
+%drill condboth ch=36 n=4 seed=36
+%drill condrows ch=36 rows=2,7,11
+%sheet medium | 37 | 25 | Agar yeh, to yeh: Tajika yogas, sahams aur months
+%drill condmean ch=37 n=10 seed=37
+%drill condboth ch=37 n=4 seed=37
+%drill condrows ch=37 rows=5,8,11

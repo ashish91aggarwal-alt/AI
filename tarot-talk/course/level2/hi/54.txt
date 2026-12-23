@@ -1,0 +1,90 @@
+@ch 54 | Yash aur stream ka choice | Question parent poochhte hain. Us answer ko jeeta bachcha hai.
+@can school aur subjects ke choice ke liye chart padhna; D24 use karna; aisa Lagna check karna jo birth se five minutes pehle shuru hua; parent aur bachche dono se baat karna
+>> Sixteen ki age mein ek choice poori life jaisa lagta hai. Aap direction dikhate hain, doors khule rakhte hain aur room se darr nikalte hain.
+## Client ke aane se pehle
+| Kya dekhiye | Kyun |
+| House 4 aur uska lord | Yeh school ki education dikhate hain. |
+| House 5 aur uska lord | Yeh samajh aur talent dikhate hain. |
+| House 9 | Yeh higher study dikhata hai. |
+| Budh aur Guru | Budh practice aur exams hai, aur Guru gehri knowledge hai. |
+| Chandra | Yeh dikhata hai ki bachcha padhte time kaisa feel karta hai. |
+| D24 | Yeh learning ka topic chart hai. |
+Pehle poochhiye: Bachcha kya kehta hai? Kaun sa subject woh bina bole padhta hai? Woh kaise sota aur khaata hai?
+!caution Kabhi mat kahiye ki bachcha weak ya lazy hai. Marks ka promise kabhi mat kijiye. Bachcha weeks se sad ho, khaana na khaye ya khud ko nuksan pahunchane ki baat kare, to usi din 14416 ya 1098 par call kijiye. Chart baad mein dekhenge.
+@client yash | Yash, 16, class 10 ka student, mother ke saath aata hai | Mere bete ko kaun si stream leni chahiye?
+%step ask
+Yash ki mother Nagpur se aayi hain. Father chahte hain ki woh science le aur phir engineering kare. Aunt kehti hain ki commerce zyada safe hai. Yash har notebook ke last pages par machines aur rooms draw karta hai. Last test mein chhoti galtiyon se uske mathematics ke marks kam hue. Aap mother se kehte hain ki pehle woh sunein, aur phir aap Yash se poochhte hain.
+!example "Mujhe achha lagta hai jab drawing real cheez ban jaati hai. Mathematics mein mujhe rasta pata hota hai, lekin main number galat likh deta hoon. Phir sab kehte hain ki main careless hoon."
+Unke questions yeh hain: Kaun si stream? Kya marks achhe aayenge? Kya phone problem hai? Kya woh dukhi hai?
+%step make
+%make chart=yash
+### Kya birth time safe hai?
+%data time_yash
+Yahan aap rukte hain. Capricorn Lagna ko shuru hue sirf five minutes hue the. Clock six minutes aage hoti, to Lagna Sagittarius hota, aur har house badal jaata. Hospital ke card par 10:10 likha hai. Nurse ne ise birth ke time likha tha, isliye aap Capricorn ke saath aage badhte hain. Lekin jo answer house par tika hai, uska confidence aap ek step kam karte hain.
+Kuch facts minute par depend nahi karte. Shukra apne sign mein hai, Mangal apne sign mein hai, aur Budh Rahu ke saath hai. Aap answer pehle inhi facts par banate hain.
+%step read | Birth chart padhna
+**House 5 aur house 10.** Shukra dono houses ka lord hai, aur woh house 10 mein, apne sign Libra mein hai. Uska talent form, design aur beauty hai, aur yeh kaam banna chahta hai. Capricorn ke liye Shukra yogakaraka hai.
+**House 4.** Yahan Aries hai, aur iska lord Mangal house 11 mein apne sign mein hai. Machines, buildings aur technical subjects use easily aate hain.
+**Budh.** Yeh house 12 mein Rahu ke saath hai. Uske ideas alag hote hain, aur use computers pasand hain. Uska dhyan jaldi idhar udhar jaata hai, aur woh chhoti galtiyan karta hai. Yeh aalas nahi hai.
+**Chandra.** Yeh house 8 mein, Leo mein hai. Woh apni chinta nahi batata. Woh joke karta hai aur door band kar leta hai.
+%list cl-yash | Yash ke chart mein sach lines
+!if {L5@10} :: Padhai se naam hota hai. ^ Jataka Tatva, section G, 54 =+3
+!if {L5=strong} :: Samajh strong hoti hai. ^ Jataka Tatva, section G, 52 =+1
+!if {Mercury=weak} :: Spelling, numbers aur dhyan ke liye roz practice chahiye. ^ Phaladeepika 15.15 =-1
+!if {Jupiter@2} :: Student ko gehri knowledge aur logon ke beech respect milti hai. ~~ {Jupiter=debilitated} ^ Bhavartha Ratnakara 2.E7 =+2
+!if {Mars>5} :: Student jaldi karta hai aur chhoti galtiyan karta hai. ^ Common tradition =-1
+!if {malefic@6} :: Student competition mein strong hota hai. ~~ {Sun@6 & Sun=debilitated or Mars@6 & Mars=combust or Saturn@6 & Saturn=combust} | Yeh malefic debilitated ya combust hai ^ Phaladeepika 15.18 =+2
+!if {Rahu+Mercury} :: Insaan ke paas naye ideas hote hain, aur use computer ya foreign language pasand hoti hai, lekin mind idhar udhar bhaagta hai. ^ Modern practice =~1
+!combo {L5=strong & L5@1,4,5,7,9,10} House 5 ka lord strong hai, aur angle ya trine mein baitha hai :: Student padha likha hota hai. ^ Jataka Tatva, section G, 52 =+5
+!combo {dasha=Mercury & Mercury=strong or dasha=Jupiter & Jupiter=strong or dasha=L5 & L5=strong} Budh, Guru ya house 5 ke lord ki dasha chal rahi hai, aur yeh planet strong hai :: Yeh padhai aur exams ke liye achha time hai. ^ B. V. Raman, How to Judge a Horoscope 1, p.176 =+5
+%step depth | Strength aur D24 chart
+%data str_yash
+Mangal ke paas zaroorat ki 1.32 guna strength hai aur Shukra ke paas 1.19. Yeh do planets uski learning ko lead karte hain. Guru ke paas 0.98 hai, isliye use aisa teacher chahiye jo samjhaye ki kyun.
+**D24.** D24 mein Leo Lagna hai. Iska lord Surya is chart ke house 9 mein, Aries mein exalted hai. Guru bhi exalted hai, house 12 mein, aur Mangal house 10 mein hai. Shukra house 5 mein hai. Learning ka chart uske last test se behtar hai.
+%data hs_yash
+House 9 ke 34 dots aur 9.24 rupas hain. Higher study ko school se zyada support hai. Aise kai students tab achhe hote hain jab woh apna subject chun sakte hain.
+### Study ka field
+{c45} house 4 aur 5 ke lords ko compare karta hai. Mangal 1.32 ke saath jeetta hai, aur Shukra 1.19 ke saath uske peeche hai. Mangal engineering aur technical kaam batata hai. Shukra design batata hai. Jahan dono milte hain, wahan architecture, product design, machines ka design aur computer programs ka design hai.
+^ Living practice
+%step dasha
+%data bal_yash
+%dashas chart=yash
+%data pra_yash
+**Mahadasha.** Shukra house 5 aur 10 ka lord hai aur 2036 tak chalta hai. Study ke saare saal aur kaam ke pehle saal uske sabse achhe planet ke hain.
+**Antardasha.** Guru 8 February 2029 tak chalta hai. Woh house 2 mein hai aur knowledge ka natural ruler hai. Stream ka choice aur school ke last do saal isi time mein aate hain.
+**Pratyantardasha.** Shani 21 March 2027 tak chalta hai. Woh house 1 ka lord hai aur house 9 mein hai. Fixed hours lambi raaton se zyada help karte hain. Phir Budh 6 August 2027 tak chalta hai. In months mein use har number do baar check karna chahiye.
+%step gochar
+%gochar chart=yash
+%data dots_yash
+%data dbl_yash
+Shani June 2027 tak uske Chandra se eighth sign mein hai, aur October 2027 se February 2028 tak phir. Yeh Dhaiya hai, aur woh jaldi akela feel karta hai. Isliye ghar par pyaar uske marks ki help control se zyada karta hai. Guru aur Shani 26 November 2027 se 23 February 2028 tak house 5 aur 9 ko saath mein touch karte hain. Design ya architecture ke entrance test ki taiyari ke liye yeh achha time hai.
+%step weigh
+%reading chart=yash list=cl-yash
+| Vote | Kya kehta hai | Result |
+| Birth chart | House 5 ka lord house 10 mein strong hai. | haan |
+| D24 | Surya exalted hai, aur Shukra house 5 mein hai. | haan |
+| Time | House 5 ka lord aur Guru saath mein chal rahe hain. | haan |
+Three votes technical design ke liye haan kehte hain. Confidence medium hai, high nahi, kyunki Lagna birth se sirf five minutes pehle shuru hua.
+%step answer
+!ask Medium | Use kaun si stream leni chahiye? :: Science with mathematics, aur saath mein drawing ya computers, uske doors khule rakhta hai. Isse architecture, design aur engineering tak ja sakte hain. Commerce kam suit karta hai. Form bharne se pehle use school ka free aptitude test dene dijiye, aur last word uska hona chahiye.
+!ask Low | Kya marks achhe aayenge? :: Main marks ka promise nahi kar sakta. Uski samajh achhi hai, aur galtiyan chhoti hain. Din mein twenty minutes apne sums check karne se kai khoye hue marks wapas aa sakte hain.
+!ask Medium | Kya phone problem hai? :: Yeh ek part hai. Rahu ke saath Budh ko screen pasand hai, aur dhyan idhar udhar jaata hai. Phone gusse mein mat lijiye. Din mein do baar, 25 minutes ke liye use doosre room mein rakhiye. Yeh saath mein kijiye, aur apna phone bhi rakhiye.
+!ask Kya woh dukhi hai? :: House 8 ka Chandra chinta chhupata hai, isliye usse pyaar se aur bina lecture ke poochhiye. Woh do hafte se zyada sad rahe, ya khud ko nuksan pahunchane ki baat kare, to turant 14416 ya 1098 par call kijiye.
+%step remedy
+%steps Problem :: Use rasta pata hai, aur woh number galat likhta hai. || Chart mein cause :: Budh weak hai aur house 12 mein Rahu ke saath hai. || Task :: Woh 25 minutes ke do parts mein bina phone ke padhta hai. || Kyun help karta hai :: Budh chhote aur shaant parts mein steady hota hai. || Kaise mila :: Question house 5 ka hai, isliye woh is house ka task leta hai. Budh ki state doosra task deti hai.
+%pick house-5 :: Woh yeh har din usi table par karta hai, aur mother bhi apna phone door rakhti hain. || mercury-prayer :: Chhoti galtiyon ke peeche Budh hai. Prayer uski apni choice hai. || mercury-mal :: Yeh doosra task 30 din ke baad shuru hota hai. Uske case mein message uski answer sheet hai: dene se pehle woh har sum phir se padhta hai.
+%data first_yash_Mercury
+**30 din ke baad** aap Yash se poochhte hain, mother se nahi: Kitne din yeh ho paaya? Kaun sa subject easy hua? Aapne kya draw kiya?
+%step close
+!example "Yash, aap careless nahi hain. Aap fast hain, aur aapke ideas pen se bhi fast hain. Aapke chart ko woh cheezein pasand hain jo pehle draw hoti hain aur phir banti hain. Science with mathematics yeh rasta khula rakhta hai. 25 minutes do baar padhiye, aur apne sums check kijiye. Aur mother se: aap kam poochhengi to woh zyada batayega. Aaj shaam uski drawings dekhiye."
+!together Support pressure se bahut bada hai. :: Ek direction batayiye, aur uske andar ke subjects bachche ko chunne dijiye. ^ Modern practice
+!together Pressure support se bahut bada hai. :: Rest, achhe teacher aur chhote steps ki baat kijiye. Bachche ke saamne chhota goal mat batayiye. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain. :: Woh stream lijiye jo sabse zyada doors khule rakhti hai. ^ Modern practice
+!together House 5 strong hai, aur Budh weak hai. :: Bachcha samajhta hai aur chhoti galtiyon se marks khota hai. Zyada hours nahi, checking ki practice karaiye. ^ Jataka Tatva, section G, 52
+!together Lagna birth se kuch minutes pehle shuru hua. :: Answer planets ke signs par banaiye, aur confidence ek step kam kijiye. ^ Modern practice
+!mistake Aap bachche ki baat aise karte hain jaise woh room mein nahi hai. :: Pehle bachche se poochhiye, aur bachche se baat kijiye.
+!mistake Aap sixteen ki age mein poori life ka profession bata dete hain. :: Direction aur agla step batayiye.
+!mistake Aap border ke paas wale Lagna ko check karna bhool jaate hain. :: Pehle time window dekhiye. Five minutes saare houses badal sakte hain.
+!point House 4 school hai, house 5 samajh hai aur house 9 higher study hai.
+!point Birth time kuch minutes galat ho, to bhi planets ke signs wahi rehte hain.
+!point Sad bachche ko study plan se pehle sunne wala insaan chahiye.

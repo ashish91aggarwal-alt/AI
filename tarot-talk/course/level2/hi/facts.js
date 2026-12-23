@@ -50,4 +50,5 @@ X.more=({D,T,row,P,R,S,P7,P9,f1})=>({
  vrep:()=>[row(["Insaan",...P7.map(p=>P[p])]),...["rohan","meera","kabir","tara","dev"].map(k=>row([k[0].toUpperCase()+k.slice(1),...P7.map(p=>D[k].vargottama[p])]))],
  d60names:()=>{const H=[1,2,7,8,9,10,11,12,15,16,30,31,32,33,34,35,36,40,41,42,43,44,48,51,52,55,59],q=i=>H.includes(i)?`**${i} ${X.d60[i-1]}**`:`${i} ${X.d60[i-1]}`;return [row(["Names 1 se 12","13 se 24","25 se 36","37 se 48","49 se 60"]),...Array.from({length:12},(_,i)=>row([0,1,2,3,4].map(c=>q(c*12+i+1))))];},
 });
-module.exports=require("../facts-core")(X);
+const core=require("../facts-core")(X),clients=require("../consult/facts")("hi");
+module.exports=M=>({...core(M),...clients(M)});

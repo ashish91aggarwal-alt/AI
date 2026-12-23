@@ -33,3 +33,23 @@ Table mein dono lords ke houses hain. Pehle woh house hai jahan lord baitha hai,
 @@ | 5 | Padhai, exam | Houses 4, 5 aur 9 touch hote hain. |
 @@ | 6 | Apna business | Houses 3, 7, 10 aur 11 touch hote hain. |
 @@ Match milne ka matlab achha time hai. Transit bhi dekhiye, aur event ka promise kabhi mat kijiye.
+%sheet medium | 29 | 25 | Agar yeh, to yeh: Vimshottari ke five levels
+%drill condmean ch=29 n=10 seed=29
+%drill condboth ch=29 n=4 seed=29
+%drill condrows ch=29 rows=4,5,8
+%sheet medium | 30 | 25 | Agar yeh, to yeh: Period ko gehraai se padhna
+%drill condmean ch=30 n=10 seed=30
+%drill condboth ch=30 n=4 seed=30
+%sheet hard | 30 | 35 | Is kundli mein kya sach hai? Period ko gehraai se padhna
+%drill condfind ch=30 chart=aditi n=8 seed=30
+%drill condweigh ch=30 chart=hitesh rows=6
+%sheet medium | 31 | 25 | Agar yeh, to yeh: Yogini aur Ashtottari dasha
+%drill condmean ch=31 n=10 seed=31
+%drill condboth ch=31 n=4 seed=31
+%drill condrows ch=31 rows=4,7,8
+%sheet hard | 31 | 35 | Is kundli mein kya sach hai? Yogini aur Ashtottari dasha
+%drill condfind ch=31 chart=gauri n=8 seed=31
+%sheet medium | 32 | 25 | Agar yeh, to yeh: Conditional dashas aur Kalachakra
+%drill condmean ch=32 n=10 seed=32
+%drill condboth ch=32 n=4 seed=32
+%drill condrows ch=32 rows=7,9

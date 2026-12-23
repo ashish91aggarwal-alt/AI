@@ -41,3 +41,19 @@ Chart, main house aur ek natural ruler likhiye.
 @@ Birth chart hamesha pehle bolta hai. Divisional chart answer ko sirf confirm karta hai ya soft banata hai.
 %sheet hard | 14 | 30 | Sab charts mein Mangal ke marks: Faisal
 %drill vimsh chart=faisal planet=Mars
+%sheet medium | 10 | 25 | Agar yeh, to yeh: Sixteen charts banana
+%drill condmean ch=10 n=10 seed=10
+%drill condboth ch=10 n=4 seed=10
+%drill condrows ch=10 rows=1,3,12
+%sheet medium | 11 | 25 | Agar yeh, to yeh: Sixteen charts padhna
+%drill condmean ch=11 n=10 seed=11
+%drill condboth ch=11 n=4 seed=11
+%drill condrows ch=11 rows=3,11,21
+%sheet medium | 12 | 25 | Agar yeh, to yeh: Aur divisional charts, ek-ek karke
+%drill condmean ch=12 n=10 seed=12
+%drill condboth ch=12 n=4 seed=12
+%drill condrows ch=12 rows=3,5,18
+%sheet medium | 13 | 25 | Agar yeh, to yeh: Sign ke sabse bareek points
+%drill condmean ch=13 n=10 seed=13
+%drill condboth ch=13 n=4 seed=13
+%drill condrows ch=13 rows=2,6,11

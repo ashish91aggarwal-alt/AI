@@ -58,6 +58,40 @@ Sunrise se sunset tak ke din ko eight barabar parts mein baantiye. Sunset se sun
 - **Mandi** Virgo mein, house 4 mein Chandra aur Rahu ke paas hai. Ghar par aaram unke liye zaroori hai. Shaam ka simple routine unki neend mein help karta hai.
 ## Roz ke kaam mein Gulika ka sabse achha use
 Inhi eight parts se woh time banta hai jise panchang Gulika Kaal, Rahu Kaal aur Yamaganda kehta hai. {c39} mein time chunte waqt aap inhe use karenge.
+// conditions start
+===
+## Agar yeh dikhe, to iska matlab yeh hai
+Har line mein ek condition aur uska matlab hai. Points batate hain ki uska asar kitna bada hai. Uske baad special combinations ki list aur ek case ki weighing hai.
+%list l2-17-a | Shadow point kaise padhein
+!if Gulika ke sign ka lord strong hai aur angle, trikona, apne ya exalted sign mein hai. :: Insaan ke paas aaram, achha naam aur influence hai. ~n Gulika ka house padhne se pehle is lord ko judge kijiye. ^ Phaladeepika 25.30 =+2
+!if Gulika ke sign ka lord weak hai. :: Gulika ke house ka topic patience maangta hai. ~n Fixed time wala kaam help karta hai, kyunki Gulika Shani jaisa hai. ^ Phaladeepika 25.30, 25.20 =-1
+!if Planet Gulika ke saath hai. :: Is planet ka topic delay ke saath aata hai. ~n Kitna delay, yeh planet ki strength decide karti hai. ^ Phaladeepika 25.18 =-1
+!if Yamaghantaka planet ke saath ya achhe house mein hai. :: Woh is topic ko protect karta hai. ~n Woh Guru jaisa hai aur sab points mein sabse helpful hai. ^ Phaladeepika 25.18, 25.19, 25.20 =+1
+!if Gulika house 3, 6, 10 ya 11 mein hai. :: Himmat, friends aur kaam mein success badhti hai. ~n Yeh uske achhe houses hain. ^ Brihat Parashara Hora Shastra 25.64, 25.67, 25.71, 25.72 =+1
+!if Dhuma ya koi doosra point strong planet wale house mein hai. :: Planet lead karta hai, aur point sirf ek colour jodta hai. ~n Doosre points ki force Gulika se aadhi hai. ^ Phaladeepika 25.19; Brihat Parashara Hora Shastra 25.86-87 =~1
+!if Benefics angles mein hain. :: Gulika ka asar chhota ho jaata hai. ~n Angle mein Guru sabse strong help hai. ^ Kalaprakasika 34 =+2
+!if Weekday ka lord apne ya exalted sign mein ya house 1 mein hai. :: Aap Gulika ko reading se bahar rakh sakte hain. ~n Books yeh chosen time ke liye likhti hain. Birth chart mein yeh weight kam karta hai. ^ Kalaprakasika 34 =+1
+!if Strong Chandra house 1 mein Gulika ke saath hai. :: Gulika ki kadi side nahi dikhti. ~n Chandra ko benefic navamsha chahiye. ^ Kalaprakasika 34 =+2
+%list l2-17-b | Special combinations
+!combo Gulika house 2 ke lord wale sign mein hai. :: Words angry lag sakte hain. ~n Answer se pehle rukna sikhaiye. ^ Jataka Tattva C.92 =-2
+!combo Rahu, Gulika aur Ketu saath mein Surya ya Chandra ko touch karte hain. :: Body aur mind thak jaate hain. ~n Aaram, dhoop aur dard ho to doctor suggest kijiye. ^ Phaladeepika 2.26 =-4
+!combo Indrachapa ya Upaketu house 9, 10 ya 11 mein hai. :: Faith, naam aur gains ko chhota support milta hai. ~n Ise sirf planets ki baat confirm karne ke liye use kijiye. ^ Brihat Parashara Hora Shastra 25.46, 25.47, 25.48, 25.59, 25.60 =+1
+### Ek case: step by step weighing
+Ek kundli mein is table ki lines milti hain. Support jodiye, pressure jodiye aur dono totals ko compare kijiye.
+%reading list=l2-17-a,l2-17-b rows=1,3,7
+**Aap yeh kahiye:** Yeh topic aapko aaram deta hai, lekin iska ek part delay ke saath aata hai.
+!together Support bahut zyada hai, aur pressure kam hai. :: Shadow points achhe houses mein hain. Woh skill aur gain jodte hain. ^ Modern practice
+!together Pressure bahut zyada hai, aur support kam hai. :: Shadow points house ko press karte hain. Delay ho sakta hai, isliye sign ka lord dekhiye. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain. :: Points kuch saaf nahi kehte. Unhe chhod dijiye aur planets padhiye. ^ Modern practice
+!together Planets haan bolte hain, aur Gulika na bolta hai. :: Result haan hai, delay ke saath. Planets pehle aate hain. Points se pehle unhe tauliye. ^ Brihat Parashara Hora Shastra 25.86-87
+!together Planets na bolte hain, aur ek point haan bolta hai. :: Result chhota rehta hai. Sirf ek point par promise kabhi mat banaiye. ^ Brihat Parashara Hora Shastra 25.86-87
+!mistake Aap Mrityu ya Kala jaise words se client ko daraate hain. :: Yeh sirf points ke names hain. Pareshaan client ke saamne inhe mat boliye.
+!mistake Aap shadow point ko sirf uske house se judge karte hain. :: Jis sign mein woh hai, uske lord ko dekhiye. Strong lord result badal deta hai.
+!mistake Aap din ko barabar clock hours mein baantte hain. :: Sunrise se sunset tak ke time ko eight parts mein baantiye. Winter mein parts chhote hote hain.
+!point Five points Surya se aate hain, aur baaki din ke parts se aate hain.
+!point Upaketu mein 30 degrees jodne par phir Surya aana chahiye.
+!point Gulika aur Mandi sabse zyada use hone wale do shadow points hain.
+// conditions end
 ## Practice
 Suresh ka birth 30 December 1980, Tuesday ko subah 8:00 baje hua. Din 7:20 se 18:05 tak tha. Shani ka part kab shuru hua?
 **Answer.** Yeh din ka birth hai. 7:20 se 18:05 tak 645 minutes hain. Ek part lagbhag 81 minutes ka hai. Tuesday ko Shani ka part 5 hai, isliye four parts khatam ho chuke hain: 4 × 80.6 = 322 minutes, yaani 5 ghante 22 minutes. Shani ka part lagbhag 12:42 par shuru hota hai.

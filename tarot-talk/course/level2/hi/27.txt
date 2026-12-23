@@ -63,6 +63,46 @@ Imran ka Sarpa hai: Mangal house 1 mein, Shani house 7 mein aur Surya house 10 m
 **Rohan.** Seven planets Scorpio, Virgo, Leo, Sagittarius, Libra aur Pisces mein hain. Yeh six signs hain. Pehle three groups ki koi shape fit nahi hoti. Unka yoga **Dama** hai: woh doosron ki help karte hain, imaandaari se kamate hain aur isi ke liye jaane jaate hain.
 %data nabtab
 !tip Nabhasa yoga ko reading ke pehle sentence ke liye use kijiye. "Aapke planets six signs mein phaile hain. Aapko bahut logon ki help karna pasand hai." Yeh friendly hai aur samajhna easy hai.
+// conditions start
+===
+## Agar yeh dikhe, to iska matlab yeh hai
+Har line mein ek condition aur uska matlab hai. Points batate hain ki uska asar kitna bada hai. Uske baad special combinations ki list aur ek case ki weighing hai.
+%list l2-27-a | Shape kab bolti hai aur kab chup rehti hai
+!if Sab planets movable signs mein hain. :: Insaan bahut travel karta hai aur khud ko doosron se compare karta hai. ~n Isi kundli mein doosri shape ho to woh iski jagah le leti hai. ^ Brihat Jataka 12.11, 12.12 =~2
+!if Sab planets fixed signs mein hain. :: Insaan respected aur wealthy hai, aur bahut projects mein busy hai. ~n Three mein yeh sabse stable hai. ^ Brihat Jataka 12.11 =+2
+!if Sab planets dual signs mein hain. :: Insaan skilled, firm aur wealthy hai. ~n Bahut saare chhote changes is life ka hissa hain. ^ Brihat Jataka 12.11 =+2
+!if Sab planets house 1, 5 aur 9 mein hain. :: Life ka baad wala hissa sabse khushi wala hai. ~n Insaan ko bataiye ki time uska friend hai. ^ Brihat Jataka 12.13 =+2
+!if Sab planets do neighbour angle houses mein hain. :: Insaan kamaane ka rasta hamesha dhoondh leta hai. ~n Religious duties bhi yahan important hain. ^ Brihat Jataka 12.13 =+2
+!if Sab planets house 4 aur 10 mein hain. :: Insaan travel karta hai, messages le jaata hai aur behes karta hai. ~n Media, transport aur sales is pattern ko suit karte hain. ^ Brihat Jataka 12.13 =~2
+!if Sab planets house 2, 5, 8 aur 11 mein, ya house 3, 6, 9 aur 12 mein hain. :: Insaan ke paas chhote lekin tikne wale aaram hain, aur woh paisa bachata hai. ~n Savings ko purpose chahiye. ^ Brihat Jataka 12.14 =+1
+!if Planets angle ke alawa kisi house se seven signs ek row mein bharte hain. :: Insaan achha dikhta hai aur group ko lead karta hai. ~n Angle se shuru ho to iska naam aur matlab alag hai. ^ Brihat Jataka 12.17, 12.8 =+2
+%list l2-27-b | Signs ki ginti
+!if Seven planets seven signs mein hain. :: Insaan skilled hai aur music aur dance se pyaar karta hai. ~n Rahu aur Ketu nahi gine jaate. ^ Brihat Jataka 12.17 =+2
+!if Seven planets six signs mein hain. :: Insaan generous aur helpful hai. ~n Yeh common pattern hai, isliye sirf ek colour jodta hai. ^ Brihat Jataka 12.18 =+2
+!if Seven planets five signs mein hain. :: Insaan family aur staff ke saath kamaata hai. ~n Family business natural hai. ^ Brihat Jataka 12.18 =+1
+!if Seven planets four signs mein hain. :: Insaan zameen ke saath kaam karta hai aur doosron ke kaam aata hai. ~n Zameen ka matlab food, property ya environment bhi ho sakta hai. ^ Brihat Jataka 12.18 =+2
+!if Seven planets three signs mein hain. :: Insaan himmat se ladta hai aur usse hurt bhi hota hai. ~n Paise ko rules se protect karna chahiye. ^ Brihat Jataka 12.18 =-1
+%list l2-27-c | Special combinations
+!combo Benefics three angle houses mein hain. :: Insaan ke paas aaram hai, aur woh life enjoy karta hai. ~n Fourth angle mein malefic na ho to yeh sabse achha hai. ^ Brihat Jataka 12.11, 12.2 =+3
+!combo Sab planets four angle houses mein hain. :: Insaan famous hai, life enjoy karta hai aur usme bahut achhi qualities hain. ~n Badi dignity ke bina bhi yeh strong pattern hai. ^ Brihat Jataka 12.14 =+4
+!combo Sab planets six even houses mein hain. :: Insaan aaram se rehta hai. ~n Six odd houses bahut influence dete hain. ^ Brihat Jataka 12.17 =+3
+### Ek case: step by step weighing
+Ek kundli mein is table ki lines milti hain. Support jodiye, pressure jodiye aur dono totals ko compare kijiye.
+%reading list=l2-27-a,l2-27-b,l2-27-c rows=14
+**Aap yeh kahiye:** Aapki life mein aaram hai, aur aap use enjoy karna jaante hain.
+!together Support bahut zyada hai, aur pressure kam hai. :: Shape life ko aasaan banata hai. Ise pehli friendly line ki tarah use kijiye. ^ Modern practice
+!together Pressure bahut zyada hai, aur support kam hai. :: Shape patience maangta hai. Bataiye ki insaan isse kya seekhta hai. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain. :: Shape mixed hai. Ek line mein gift aur task dono bataiye. ^ Modern practice
+!together Pehle three groups ka ek pattern hai, aur signs ki ginti doosra naam deti hai. :: Pehla pattern use kijiye aur ginti chhod dijiye. Ginti tabhi bolti hai jab koi doosri shape na ho. ^ Brihat Jataka 12.10; Brihat Parashara Hora Shastra 35.16-17
+!together Shape achhi hai, aur dasha kadi hai. :: Shape poori life ko colour deti hai. Dasha kuch saalon ko colour deti hai. Shape har dasha mein kaam karti hai. ^ Brihat Parashara Hora Shastra 35.50
+!together Pehle three groups ki do shapes hain. :: House wala pattern sign ki kind wale pattern se pehle padha jaata hai. Pehla group kisi bhi doosri shape ko jagah de deta hai. ^ Brihat Jataka 12.12
+!mistake Aap Rahu aur Ketu ko ginte hain. :: Yeh shapes sirf seven planets se bante hain.
+!mistake Doosra shape maujood hai, phir bhi aap signs ka number use karte hain. :: Number tabhi gina jaata hai jab pehle three groups ka koi yoga na ho.
+!mistake App Koota ya Chapa dikhati hai, jabki seven houses bhare nahi hain, aur aap maan lete hain. :: Seven houses mein se har ek mein ek planet hona chahiye.
+!point Four groups mein 32 Nabhasa yogas hain.
+!point Yeh poori life aur har dasha mein kaam karte hain.
+!point Reading ki pehli friendly line ke liye is yoga ko use kijiye.
+// conditions end
 ## Practice
 Six planets Aries, Cancer aur Libra mein hain, aur ek Capricorn mein hai. Aapko kaun se yogas dikhte hain?
 **Answer.** Chaaron signs movable hain, isliye yeh Rajju hai. Lagna in four signs mein se ek ho, to saare planets angle houses mein bhi hain, aur Kamala bhi banta hai. Tab group 4 count nahi hota.

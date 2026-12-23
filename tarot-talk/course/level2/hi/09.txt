@@ -19,6 +19,40 @@ Lagna ki degree house 1 ka sabse sensitive point hai. Chalit chart mein yeh hous
 Kuch astrologers aasmaan ke exact highest point ko house 10 ka beech maante hain. Tab houses barabar size ke nahi hote. Is method ka naam Sripati hai. Aapki app dono de sakti hai. Is course ke liye Lagna ki degree se barabar houses chuniye, aur setting apne notes mein likhiye.
 !remember Planet sirf ek house khisak sakta hai. Agar app do houses ki jump dikhaye, to settings galat hain ya birth place bahut north mein hai.
 ===
+// conditions start
+===
+## Agar yeh dikhe, to iska matlab yeh hai
+Har line mein ek condition aur uska matlab hai. Points batate hain ki uska asar kitna bada hai. Uske baad special combinations ki list aur ek case ki weighing hai.
+%list l2-09-a | Chalit chart kya badalta hai
+!if Planet Chalit chart mein bhi usi house mein rehta hai. :: Uska sign aur uske events ek hi topic batate hain. ~n Aap bina warning ke bol sakte hain. ^ Hora Ratnam 3.6 =+1
+!if Planet Chalit chart mein agle house mein jaata hai. :: Uska behaviour apne sign jaisa hai, aur events agle house ke hain. ~n Sign lord aur dignity birth chart wale hi rehte hain. ^ Hora Ratnam 3.6, 3.0 =~1
+!if Planet pichhle house mein jaata hai. :: Events pehle wale house ke hain. ~n Apne notes mein dono houses likhiye. ^ Hora Ratnam 3.6 =~1
+!if Planet theek house ke beech ke point par hai. :: Woh house ka poora result deta hai. ~n Edge ki taraf jaate hue result step by step kam kijiye. ^ Hora Ratnam 3.4b; Jataka Parijata 11.12 =+2
+!if Planet do houses ke edge par hai. :: Woh dono ko kam deta hai, aur uske yoga par trust nahi kar sakte. ~n Pehle birth time check kijiye. Kuch minutes use hila sakte hain. ^ Phaladeepika 15.13; Jataka Parijata 2.69 =-2
+!if Planet beech aur edge ke theek aadhe raste par hai. :: Woh aadha result deta hai. ~n {c1} ka proportion use kijiye. ^ Phaladeepika 15.14; Hora Ratnam 3.4b =~1
+%list l2-09-b | Special combinations
+!combo Planet Chalit chart mein house 12 se house 1 mein jaata hai. :: Uske topics khul kar saamne aate hain. ~n Uska sign birth chart ke house 12 ka hi hai, isliye quiet time phir bhi chahiye. ^ Hora Ratnam 3.6 =+3
+!combo Planet house 10 se house 9 mein jaata hai. :: Kaam teaching, travel ya mentor se badhta hai. ~n Birth chart ki jagah phir bhi ambition dikhati hai. ^ Hora Ratnam 3.6 =+3
+!combo Planet house 6 se house 7 mein jaata hai. :: Roz ki duty partnership ka matter ban jaati hai. ~n Client se poochhiye ki woh kaun si side jeete hain. Dono sach ho sakti hain. ^ Hora Ratnam 3.6 =~2
+!combo Planet house 7 se house 8 mein jaata hai. :: Agreements shared money aur gehre questions laate hain. ~n Danger ki baat mat kijiye. Papers aur trust ki baat kijiye. ^ Hora Ratnam 3.6 =~2
+!combo Do planets birth chart mein saath hain, aur Chalit chart mein alag ho jaate hain. :: Unki nature shared hai, lekin woh alag areas mein kaam karte hain. ~n Unke houses ka yoga events ke liye weak hai. ^ Hora Ratnam 3.3, 3.6 =~1
+### Ek case: step by step weighing
+Ek kundli mein is table ki lines milti hain. Support jodiye, pressure jodiye aur dono totals ko compare kijiye.
+%reading list=l2-09-a,l2-09-b rows=3,6,8
+**Aap yeh kahiye:** Aapka kaam teaching ya travel se badhta hai. Change step by step hota hai.
+!together Support bahut zyada hai, aur pressure kam hai. :: Planet behtar jagah aata hai. Uska result dekhna aasaan ho jaata hai. ^ Modern practice
+!together Pressure bahut zyada hai, aur support kam hai. :: Planet mushkil jagah aata hai. Result service, change ya kharche ke through aata hai. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain. :: Planet do houses mein kaam karta hai. Pehla uska nature dikhata hai, aur doosra result ki jagah dikhata hai. ^ Modern practice
+!together Birth chart mein achha house hai, aur Chalit chart mein house 6, 8 ya 12 hai. :: Gift real hai, aur roz ke events effort maangte hain. Nature, yogas aur dignity ke liye birth chart aage hai. Events ke liye Chalit chart aage hai. ^ Hora Ratnam 3.0, 3.3
+!together Birth chart mein house 6, 8 ya 12 hai, aur Chalit chart mein achha house hai. :: Insaan ek kade experience ke liye useful jagah dhoondh leta hai. Planet edge se kitni door hai, ise zyada weight dijiye. ^ Hora Ratnam 3.4b; Phaladeepika 15.14
+!together Birth time exact nahi hai. :: Chalit chart ke houses sure nahi hain. Edge ke paas wale planets ke liye sirf birth chart use kijiye. ^ Hora Ratnam 3.0
+!mistake Planet ne house badla, isliye aap house ka lord bhi badal dete hain. :: Lord hamesha birth chart ke sign se aata hai. Sirf result ki jagah badalti hai.
+!mistake Aap planet ko do houses aage le jaate hain. :: Planet sirf ek house badalta hai. App zyada dikhaye to uski settings check kijiye.
+!mistake Birth time sure nahi hai, phir bhi aap Chalit use karte hain. :: Border ke paas kuch minutes mein house badal jaata hai. Tab birth chart par hi rahiye.
+!point Lagna ka degree har house ka middle hai, shuruaat nahi.
+!point House apne middle se 15 degrees pehle shuru hota hai aur 15 degrees baad khatam hota hai.
+!point Sign birth chart se padhiye aur result ki jagah Chalit se.
+// conditions end
 ## Practice: Anita
 %kundli s=280 chart=anita || **Anita** ka birth 21 November 1975 ko subah 4:30 baje Kanpur mein hua. // Unke houses ke borders nikaaliye, phir house badalne wale planets ke naam likhiye.
 %data deg_anita

@@ -1,0 +1,116 @@
+@ch 52 | Aman aur Ritika shaadi karna chahte hain | Do charts saath saath rakhe hain. Aap woh jagah dhoondte hain jahan dono ek doosre ki help karte hain.
+@can ek shaadi ke liye do charts padhna; 36 mein se kam number ko samjhana; Mangal dosh aur uska cancel hona check karna; dono ke liye achhe months dhoondna
+>> Parents aksar ek number aur darr ka ek word lekar aate hain. Yeh consultation dikhata hai ki aap number ko kaise kholte hain, darr ka answer kaise dete hain aur phir do insaanon ki baat kaise karte hain.
+## Clients ke aane se pehle
+| Kya dekhiye | Kyun |
+| Har chart akela | Shaadi ke liye aise do log chahiye jo khud shaadi nibha sakein. |
+| 36 points ke eight parts | {c41} inhe dikhata hai. Zero ek question hai, final answer nahi. |
+| Dono charts mein Mangal | {c42} dosh dikhata hai, aur yeh bhi ki use kya cancel karta hai. |
+| Ek ka Chandra doosre ke chart mein | Yeh dikhata hai ki ek insaan ke saath doosra kaisa feel karta hai. |
+| Dono ka D9 | Yeh shaadi ka topic chart hai. |
+| Dono ki dasha | Agle saal dono ke liye ek hi time par bhaari nahi hone chahiye. |
+Pehle poochhiye: Kya aap dono yeh shaadi chahte hain? Kya aapne paise, kaam, bachchon aur ghar ki baat ki hai? Kya koi baat hai jo aap mein se ek bolne se darta hai?
+!caution Ek dosh ki wajah se match ko kabhi reject mat kijiye. Kabhi mat kahiye ki Mangal ki wajah se spouse ki death hogi ya woh bimaar hoga. Dono mein se kisi par haan bolne ka pressure ho, to usse akele mein baat kijiye.
+@client couple | Aman, 29, bank officer, aur Ritika, 28, teacher | Kya hum shaadi kar sakte hain, jabki hamare points kam hain?
+%step ask
+Aman aur Ritika ek friend ki shaadi mein mile the. Woh ek doosre ko do saal se jaante hain. Ek astrologer ne unhe 36 mein se 19 points diye. Usne yeh bhi kaha ki Ritika manglik hai aur Aman ke liye yeh dangerous hai. Ritika ke father pehle unki shaadi ek tree se karna chahte hain. Ritika ko isme apni insult lagti hai.
+!example "Hum ek doosre se nahi darte. Hum apne parents ke chehron se darte hain, jab koi manglik word bolta hai."
+Unke questions yeh hain: Kya 19 points kaafi hain? Kya Mangal dosh real hai? Hum kis baat par jhagda karenge? Shaadi ke liye kaun se months achhe hain?
+%step make
+Aap do charts banate hain. Pehla chart Aman ka hai.
+%make chart=aman
+%data time_aman
+Doosra chart Ritika ka hai.
+%make chart=ritika
+%data time_ritika
+Dono ke Lagna safe hain. Ten minutes ki galti dono ka navamsha badal degi, isliye aap D9 ko thoda kam weight dete hain.
+%step read | Dono charts alag alag padhna
+**Aman.** Cancer Lagna hai, aur Chandra house 4 mein hai. Unhe ghar aur shaant shaamein chahiye. Guru house 7 mein hai aur unhe dekhta hai. Woh debilitated hai, isliye Aman partner se advice aur approval chahte hain, aur kabhi kabhi teacher ki tarah bolte hain. Shani house 7 ka lord hai aur house 9 mein hai. Woh shaadi ko duty maante hain aur apni baat par tikte hain.
+%list cl-aman | Aman ke chart mein sach lines
+!if {L7@9} :: Shaadi ke baad luck khulta hai, aur achhi advice milti hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.11 =+3
+!if {Jupiter@7} :: Partner kind hota hai aur advice deta hai. Har baat lecture nahi banni chahiye. ^ B. V. Raman, How to Judge a Horoscope 2, p.17 =+2
+!if {Mars>L7} :: Partner seedha bolta hai, isliye words ka dhyan rakhna chahiye. ^ Phaladeepika 15.3 =-1
+!if {L6@7 or L8@7 or L12@7} House 6, 8 ya 12 ka lord house 7 mein hai :: Shaadi jaldi nahi hoti, aur roz ki baaton ke liye plan chahiye. ~~ {Jupiter>7} ^ B. V. Raman, How to Judge a Horoscope 2, p.26 =-2
+!if {L9@7} :: Luck aur achhe bade log shaadi ko support karte hain. ^ Nemichandra Shastri, Bharatiya Jyotish, p.295 =+2
+!if {D9:L7@2,11} :: Shaadi se family badhti hai aur gain hota hai. ^ Modern practice =+3
+!if {D9:Mars@7} :: Shaadi ke andar behas jaldi shuru hoti hai, aur use pause chahiye. ^ Modern practice =-2
+**Ritika.** Aries Lagna hai. Woh jaldi bolti hain aur jaldi decide karti hain. Unka Chandra house 2 mein exalted hai, isliye unme pyaar hai aur woh family ka khayal rakhti hain. Shukra house 7 ka lord hai aur house 10 mein hai. Partner ko unke kaam ki respect karni chahiye. Mangal house 12 mein Shani aur Budh ke saath hai. Woh gussa andar rakhti hain, aur baad mein woh raat ko bahar aata hai.
+%list cl-ritika | Ritika ke chart mein sach lines
+!if {L7@10} :: Partner kaam karta hai, aur insaan ke career mein help karta hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.11 =+3
+!if {Mars@12} :: Neend aur kharch couple ko disturb karte hain. Rest ka fixed time help karta hai. ~x {Mars@Taurus,Libra or Moon+Mars or Mars+Jupiter or Mars@Leo,Aquarius or L7@7 or Saturn@1,4,7,9,12} | Is chapter ki table ya boxes ka koi rule ise cancel karta hai ~~ {Jupiter>Mars} ^ Common tradition =-2
+!combo {Mars@1,4,7,8,12 & Saturn@1,4,7,9,12} Dosh bana hai, aur Shani house 1, 4, 7, 9 ya 12 mein hai :: Dosh cancel hai, kyunki patience heat ko control karta hai. ^ Jyotishsar p.90 =+2
+!if {Jupiter>7} :: Shaadi ko protection milta hai. ^ Phaladeepika 15.1 =+1
+!if {Mars>7} :: Dono ki baatcheet mein heat hoti hai. ^ Phaladeepika 15.1 =-1
+!if {Venus=strong} :: Insaan ko love dena aur lena aata hai. ^ Phaladeepika 15.17 =+1
+!if {D9:Ketu@7} :: Insaan ko kabhi kabhi partner se doori feel hoti hai, isliye saath ka time zaroori hai. ^ Modern practice =-2
+!if {D9:Venus@7} :: Shaadi mein love aur beauty bani rehti hai. ^ Modern practice =+2
+!combo {L7=strong & D9:L7@1,4,5,7,9,10 & !D9:L7=debilitated} Birth chart mein house 7 ka lord strong hai, aur D9 ke house 7 ka lord angle ya trine mein hai aur debilitated nahi hai :: Dono charts haan kehte hain, isliye shaadi ko pakka support hai. ^ Phaladeepika 3.3 =+5
+%step points | 36 points aur Mangal dosh
+%data match_couple
+Number 19 kam lagta hai, lekin parts dekhiye. Gana aur Bhakoot mein thirteen points kam hain, aur dono dosh ek hi wajah se cancel hote hain: dono Chandra signs ka lord Shukra hai. Nadi, jiska weight sabse zyada hai, poora hai.
+^ Prasna Marga 21.10 aur Kalaprakasika 13
+**Mangal dosh.** Ritika ke chart mein house 12 ka Mangal dosh banata hai. Shani usi house mein hai, aur yeh use cancel karta hai. Aman ka Mangal house 3 mein hai, isliye unme dosh nahi hai.
+^ Jyotishsar p.90
+### Ek chart doosre ke upar
+| Kya dikhta hai | Iska matlab |
+| Ritika ka Chandra Aman ke house 11 mein aata hai. | Woh Aman ko khushi aur friends deti hain. |
+| Aman ka Chandra Ritika ke house 7 mein aata hai. | Ritika ko Aman pehle din se partner lagte hain. |
+| Ritika ka Shukra Aman ke house 7 mein aata hai. | Aman ko Ritika mein wahi dikhta hai jo woh wife mein chahte hain. |
+| Ritika ke Mangal, Budh aur Shani Aman ke house 9 mein aate hain. | Dono beliefs, elders aur sahi-galat par jhagad sakte hain. |
+| Aman ke Surya aur Budh Ritika ke house 9 mein aate hain. | Aman Ritika ke liye learning aur travel kholte hain. |
+%step depth | Strength aur D9 chart
+Pehle Aman ki table hai.
+%data str_aman
+Agli table Ritika ki hai.
+%data str_ritika
+**D9.** Dono ke D9 mein Leo Lagna hai. Yeh ek achha sign hai ki dono andar se ek hi direction mein dekhte hain. Aman ke D9 mein Mangal house 7 mein hai, isliye shaadi ke baad behas jaldi shuru hoti hai aur break chahiye. Usi chart mein Shukra exalted hai. Ritika ke D9 mein Shukra aur Shani house 7 mein hain, aur Shani is house ka lord hai. Unki shaadi mein love hai aur tikne ki strength hai. Ketu bhi wahan hai, isliye kabhi kabhi unhe akele time chahiye.
+%step dasha
+Pehle Aman ki mahadasha aur antardasha hain.
+%dashas chart=aman n=3 back=1
+%data pra_aman
+Agli tables Ritika ki hain.
+%dashas chart=ritika n=4 back=1
+%data pra_ritika
+**Aman.** Chandra ki antardasha 13 November 2027 tak chalti hai. Chandra unke Lagna ka lord hai. Isi time mein Shani ki pratyantardasha February se April 2027 tak chalti hai. Shani house 7 ka lord hai, isliye families ke saamne ek doosre ko haan bolne ka yeh achha time hai.
+**Ritika.** Rahu ki lambi mahadasha 14 April 2027 ko khatam hoti hai, aur Guru shuru hota hai. Guru house 9 ka lord hai aur house 7 ko dekhta hai. Bechain time khatam hota hai, aur trust ka time shuru hota hai. Shaadi is change ke baad achhi hai, pehle nahi.
+%step gochar
+Pehle Aman ki table hai.
+%gochar chart=aman
+%data dbl_aman
+Agli tables Ritika ki hain.
+%gochar chart=ritika
+%data dbl_ritika
+26 November 2027 se 23 February 2028 tak Guru aur Shani ek hi time par Aman ke house 11 ko aur Ritika ke house 2 ko touch karte hain. Dono houses shaadi se jude hain. Dono ke liye yeh sabse achha window hai. Exact din aur hour {c40} se nikalte hain.
+%step weigh
+Pehle Aman ki reading hai.
+%reading chart=aman list=cl-aman
+Agli reading Ritika ki hai.
+%reading chart=ritika list=cl-ritika
+| Vote | Aman | Ritika |
+| Birth chart | Haan, lekin woh dheere shuru karte hain. | Haan. |
+| D9 | Haan, lekin behas jaldi shuru hoti hai. | Haan, aur unhe akele time chahiye. |
+| Time | Haan, yeh 2027 mein shuru hota hai. | Haan, yeh 14 April 2027 ke baad shuru hota hai. |
+Aman ke three votes hain, aur unme se do ke saath ek "lekin" hai. Ritika ke three votes hain. Dono ko milakar yeh achha match hai, aur isme ek clear topic hai: woh behas kaise karte hain.
+%step answer
+!ask High | Kya 19 points kaafi hain? :: Haan. Aam taur par 18 se zyada kaafi maana jaata hai, aur aapke dono bade zero cancel ho jaate hain. Aapke charts house 7 aur 11 mein ek doosre ki help karte hain, aur yeh number se zyada batata hai.
+!ask High | Kya Mangal dosh real aur dangerous hai? :: Dosh banta hai, aur usi house ka Shani use cancel karta hai. Aman ke liye koi danger nahi hai. Tree se shaadi ki zaroorat nahi hai. Kisi planet ki wajah se kisi ko sharam nahi aani chahiye.
+!ask Medium | Hum kis baat par jhagda karenge? :: Aap bolne ke tareeke par jhagda karenge. Aman bahut zyada samjhate hain, aur Ritika chup rehti hain aur phir zor se bolti hain. Topics hain elders, beliefs aur neend. Abhi ek ishaara tay kijiye jiska matlab ho "hum twenty minutes rukte hain".
+!ask Medium | Shaadi ke liye kaun se months achhe hain? :: Dono ke liye sabse achha time November 2027 ke end se February 2028 ke end tak hai. Engagement April ke beech se November 2027 ke beech tak bhi ho sakti hai. Families jaldi chahein, to 14 April 2027 ke baad ki date lijiye, aur din panchang se chuniye.
+%step remedy
+%steps Problem :: Ek samjhata hai, doosra chup rehta hai, aur phir dono zor se bolte hain. || Charts mein cause :: Aman ke house 7 mein Guru debilitated hai, aur Ritika ke house 12 mein Mangal chhupa hua aur combust hai. || Task :: Dono shaam ko 15 minutes baat karte hain, aur har ek aadha time bolta hai. || Kyun help karta hai :: Aman sunna seekhte hain, aur Ritika apni baat usi din bolti hain. || Kaise mila :: Dono ka question house 7 ka hai, isliye woh is house ka shared task lete hain.
+%pick house-7 :: Yeh task dono ke liye hai. Kitchen ki clock dikhati hai ki doosre ki baari kab shuru hoti hai. || own :: Baat se pehle dono chhoti prayer bolte hain ya chup baithte hain. Yeh unki apni choice hai. || mars-com :: Yeh doosra task 30 din ke baad shuru hota hai aur Ritika ka hai. Mangal combust hai, isliye woh problem usi din batati hain. || jupiter-deb :: Yeh doosra task Aman ka hai. Guru debilitated hai, isliye woh month mein ek baar khud advice dene ki jagah kisi elder se poochhte hain.
+%data first_ritika_Venus
+Shukra Ritika ke house 7 ka aur Aman ke house 11 ka lord hai, isliye iska din dono ko suit karta hai. Woh Aman ke liye bhi tara check karte hain.
+%step close
+!example "Aman aur Ritika, aapke charts mein aisa kuch nahi hai jo is shaadi ko roke. Dono zero cancel hote hain, aur Mangal dosh bhi cancel hota hai. Aapka task behas karne ka tareeka hai. Har shaam fifteen minutes baat kijiye, aur dono ko aadha time dijiye. April 2027 ke beech ke baad Ritika ka time calm hota hai. November 2027 ke end se transit aap dono ko support karta hai. Apne parents ko batayiye ki koi planet beti ko danger nahi banata."
+!together Support pressure se bahut bada hai. :: Haan boliye, aur us ek topic ki baat kijiye jis par mehnat chahiye. ^ Modern practice
+!together Pressure support se bahut bada hai. :: Na mat kahiye. Do sabse mushkil topics batayiye, aur dono se kahiye ki six months in questions par baat karein. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain. :: Dono log apne agreements se decide karte hain. Engagement se pehle chaar agreements ki list banaiye. ^ Modern practice
+!together Points kam hain, aur dono charts akele mein achhe hain. :: Charts par trust kijiye. Dekhiye ki kaun sa dosh cancel hota hai. ^ Prasna Marga 21.10
+!together Points zyada hain, aur ek chart par bhaari pressure hai. :: Is pressure ki baat khul kar kijiye. Bada number ise nahi chhupata. ^ Modern practice
+!mistake Aap sirf 36 mein se number padhte hain. :: Har part padhiye, uska cancel hona dekhiye aur dono charts padhiye.
+!mistake Aap Mangal dosh se family ko daraate hain. :: House dekhiye, phir cancel hona dekhiye, aur dono ek hi sentence mein boliye.
+!mistake Aap sirf parents se baat karte hain. :: Un do logon se baat kijiye jo shaadi karenge, aur har ek se five minutes akele mein bhi.
+!point Kisi part mein zero ek baat karne ka topic hai.
+!point Shaadi ka sabse achha time dono charts mein house 2, 7 ya 11 ko suit karta hai.
+!point Ek ka Chandra doosre ke house 7 mein ho, to yeh closeness ka achha sign hai.

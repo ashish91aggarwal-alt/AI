@@ -61,6 +61,51 @@ Six steps se main answer milta hai. In eleven checks se pata chalta hai ki us an
 | D30 | Dekhiye ki kaun si pareshaani ko care chahiye. | Illness ya khatre ka naam kabhi mat lijiye. |
 | D40 aur D45 | Mother aur father ki family se aayi habits dekhiye. | Kisi family ko blame mat kijiye. |
 !rule Brihat Parashara Hora Shastra, Chapter 7 :: D30 ke results life ki mushkil side dikhate hain, aur D60 ke results har topic ke liye padhe jaate hain.
+// conditions start
+===
+## Agar yeh dikhe, to iska matlab yeh hai
+Har line mein ek condition aur uska matlab hai. Points batate hain ki uska asar kitna bada hai. Uske baad special combinations ki list aur ek case ki weighing hai.
+%list l2-11-a | D9 aur D10 mein kaam
+!if House 10 ka lord Surya ke navamsha mein hai. :: Medicine, metals, wool ya government office ka kaam suit karta hai. ~n Fields ki poori list {c45} mein hai. ^ Phaladeepika 5.2 =+1
+!if House 10 ka lord Chandra ke navamsha mein hai. :: Farming, water products, care ya public ke saath trade suit karta hai. ~n Neeche ke baaki navamsha lords ke liye bhi yahi method hai. ^ Phaladeepika 5.3 =+1
+!if House 10 ka lord Mangal ke navamsha mein hai. :: Metals, zameen, food, defence ya adventure suit karta hai. ~n Mangal ko action wala kaam chahiye. ^ Phaladeepika 5.4 =+1
+!if House 10 ka lord Budh ke navamsha mein hai. :: Writing, accounts, astrology, teaching ya office ka kaam suit karta hai. ~n Budh trade bhi deta hai. ^ Phaladeepika 5.5 =+1
+!if House 10 ka lord Guru ke navamsha mein hai. :: Teaching, law, religion ya advice ka kaam suit karta hai. ~n Support respected logon se aata hai. ^ Phaladeepika 5.6 =+1
+!if House 10 ka lord Shukra ke navamsha mein hai. :: Art, music, vehicles, dairy ya beauty ka kaam suit karta hai. ~n Aksar women is kaam ko support karti hain. ^ Phaladeepika 5.7 =+1
+!if House 10 ka lord Shani ke navamsha mein hai. :: Labour, roots, grain, oil ya purani cheezon ka kaam suit karta hai. ~n Growth slow aur sure hai. ^ Phaladeepika 5.8 =+1
+!if House 10 ke lord ka navamsha lord strong hai. :: Paisa bina bhaari struggle ke aata hai. ~n Woh weak ho to support milne tak income chhoti rehti hai. ^ Phaladeepika 5.9 =+2
+!if House 10 ke lord wale navamsha ko uska apna lord dekhta hai. :: Insaan apne desh mein kamaata hai. ~n Yeh link na ho to abroad life ke signals dekhiye. ^ Phaladeepika 5.9 =+1
+!if D10 ke house 2, 6 aur 10 strong hain. :: Insaan ke liye job behtar suit karti hai. ~n Inhe house 3, 7 aur 11 se compare kijiye, jo own business ko support karte hain. ^ Vedic Astrology lessons of P. V. R. Narasimha Rao, Volume II p.89 =+2
+!if Shani D1 mein kadi jagah par hai, lekin D9 aur D10 mein achhi jagah par hai. :: Salary wala insaan own business mein jaa sakta hai. ~n Support karne wali dasha ka wait kijiye. ^ Astrology of Professions, A. K. Gour, p.26 =+2
+!if Birth dasha ka lord D1 aur D10 dono mein house 10 se juda hai. :: Insaan achhi position tak pahunchta hai. ~n D10 mein kharab jagah height kam karti hai. ^ Saral Jyotish, V. P. Goel, Part I, p.53 =+3
+!if House 6 ya uska lord D9 aur D10 mein house 10 se juda hai. :: Medical kaam aur service suit karte hain. ~n House 3 aur 9 aksar is pattern mein jude hote hain. ^ Astrology of Professions, A. K. Gour, p.62 =+2
+!if Mangal ya Ketu D10 ke house 10 mein strong hai. :: Defence, police ya technical kaam suit karta hai. ~n Mangal lead karta hai. Ketu field mein kaam karta hai. ^ Vedic Astrology lessons of P. V. R. Narasimha Rao, Volume II p.85 =+2
+%list l2-11-b | D9 mein shaadi
+!if House 7 ka lord benefic navamsha mein hai, aur benefic use dekhta hai. :: Partner ka dil achha hai. ~n Pehle Lagna se ginye, phir Chandra se. ^ Jataka Tattva K.107; Jataka Parijata 14.22 =+3
+!if Chandra, Shukra aur house 7 ka lord benefic signs ya navamshas mein hain. :: Partner soft aur honest hai. ~n Three mein se three strong signal hai. Three mein se one sirf hint hai. ^ Sarvartha Chintamani 6.49 =+2
+!if Shukra ka sign D1 aur D9 mein ek hi hai. :: Harmony ki wish life bhar rehti hai. ~n Surya ya Mangal ke sign mein, ya Capricorn ya Aquarius mein, Shukra kam aaram mein hota hai. ^ Saral Jyotish, V. P. Goel, Part II, p.197, p.198 =+2
+%list l2-11-c | Special combinations
+!combo House 1 ke lord ka sign D1 aur D9 mein ek hi hai, ya woh D9 mein exalted hai, aur benefics use dekhte hain. :: Khushi life ke last tak rehti hai. ~n Yeh kundli ke sabse achhe supports mein se ek hai. ^ Sarvartha Chintamani 2.95 =+4
+!combo D9 ke Lagna ka lord D1 mein exalted hai aur angle mein hai. :: Insaan bahut upar jaata hai. ~n Akele house se zyada dono charts ki dignity matter karti hai. ^ Hora Ratnam 5.473a =+4
+!combo House 5 aur 10 ke lords D9 ya D10 mein jude hue hain. :: Government service ya administration possible hai. ~n Exam ke result ka promise kabhi mat kijiye. ^ Saral Jyotish, V. P. Goel, Part V, p.123 =+4
+!combo Divisional chart ka main planet uske Lagna ya main house mein baitha hai, aur sirf malefics use dekhte hain. :: Us chart ke subject ko special care chahiye. ~n Ek benefic ki nazar is rule ko hata deti hai. ^ Saral Jyotish, V. P. Goel, Part I, p.54, p.181-182 =-4
+### Ek case: step by step weighing
+Ek kundli mein is table ki lines milti hain. Support jodiye, pressure jodiye aur dono totals ko compare kijiye.
+%reading list=l2-11-a,l2-11-b,l2-11-c rows=4,10,13
+**Aap yeh kahiye:** Writing, accounts ya teaching wali salary job aapko suit karti hai, aur service use meaning deti hai.
+!together Support bahut zyada hai, aur pressure kam hai. :: Birth chart promise karta hai, aur divisional chart agree karta hai. Subject ke baare mein saaf boliye. ^ Modern practice
+!together Pressure bahut zyada hai, aur support kam hai. :: Divisional chart promise ko support nahi karta. Shuru karna aasaan hai, use bachaye rakhna mushkil hai. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain. :: Subject step by step badhta hai. Main lord ki dasha saal dikhati hai. ^ Modern practice
+!together D1 promise karta hai, aur D10 ya D9 support nahi karta. :: Chance aata hai, aur use rakhne mein effort lagta hai. Hoga ya nahi, yeh D1 decide karta hai. Kaise badhega, yeh divisional chart decide karta hai. ^ Phaladeepika 3.3; Sarvartha Chintamani 14.95-96
+!together D1 weak hai, aur divisional chart strong hai. :: Result baad mein aur skill se aata hai. Divisional chart mein strong planet ki dasha ka wait kijiye. ^ Sarvartha Chintamani 15.90-91; Saral Jyotish, V. P. Goel, Part I, p.53
+!together Planet divisional chart ke kade house mein hai aur kisi rokne wale house ka lord hai. :: Woh us chart ke subject ko nuksan nahi de sakta. Yeh relief hai. Client ko bataiye. ^ Saral Jyotish, V. P. Goel, Part I, p.8
+!mistake Aap divisional chart ko birth chart ke bina padhte hain. :: Birth chart promise deta hai. Divisional chart batata hai ki woh kaise badhta hai.
+!mistake Aap har chart ke saare houses padhte hain. :: Question ka chart lijiye. Uska Lagna, main house aur birth chart se aaya lord dekhiye.
+!mistake Client poochhta hai ki D7 beta dikhata hai ya nahi, aur aap answer dete hain. :: Is question ka answer kabhi mat dijiye. Yeh law ke against hai, aur chart yeh dikha nahi sakta.
+!point Har chart sirf apne subject ki baat karta hai.
+!point Birth chart mein weak aur D9 mein strong ka matlab hai ki planet umar ke saath behtar hota hai.
+!point Main house ka lord birth chart se lijiye aur use divisional chart mein follow kijiye.
+// conditions end
 ## Practice: Meera ka kaam
 %kundli s=280 chart=meera_D10 || **Birth chart.** Lagna Leo hai. House 10 Taurus hai, jisme Mangal hai. Uska lord Shukra house 1 mein Guru ke saath hai. // **D10.** Lagna Libra hai. Answer padhne se pehle six steps use kijiye.
 **Answer.** Birth chart achha promise deta hai, kyunki kaam ka lord house 1 mein hai. D10 mein house 1 ka lord Shukra hai. Woh house 3 mein Surya ke saath hai, isliye Meera apna kaam bolne, likhne ya design se dikhati hain. House 10 Cancer hai, jisme Mangal, Budh aur Ketu hain. Mangal wahan debilitated hai, isliye slow office mein unki patience jaldi khatam ho sakti hai. House 10 ka lord Chandra hai. Woh house 6 mein Guru aur Shani ke saath hai. Service, care aur regular hours unhe respect dete hain. **Sentence:** "Aisa kaam chuniye jisme aap logon ki help karein aur ideas present karein. Jis din office par gussa ho, us din jaldi mein decision mat lijiye."
