@@ -1,0 +1,111 @@
+@level 1 | Signs, lords and karakas | You practise the four skills that every other step needs. | find sign aspects without a table; choose the lord of Scorpio and Aquarius; judge argala; name the seven karakas of any chart
+@ch 1 | Sign aspects | A whole sign looks at three other signs. Practise until you can answer without a table.
+%sheets
+%sheet easy | 2 | 10 | Three signs for every sign
+%drill looks12 order=1,2,3,4,5,6,7,8,9,10,11,12
+%sheet easy | 2 | 10 | The same work in a mixed order
+%drill looks12 order=8,3,10,5,12,1,7,2,9,4,11,6
+%sheet easy | 2 | 15 | Do these two signs look at each other?
+%drill lookyes n=14 seed=11
+%sheet medium | 2 | 20 | Who looks at each house of Jatin?
+%drill seen chart=jatin
+%sheet medium | 2 | 20 | Who looks at each house of Madhavi?
+%drill seen chart=madhavi
+%sheet medium | 2 | 15 | Which planets look at each other?
+%kundli s=290 chart=madhavi || Look at the signs first. // Two planets in one sign sit together. This is closer than a look.
+%drill pairlook chart=madhavi n=10 seed=5
+%sheet hard | 2 | 20 | Three questions about one chart
+%kundli s=300 chart=bharat || **1.** Which planets look at house 1 of Bharat? // **2.** Which planets look at house 7? // **3.** Does Jupiter look at Venus by sign? // **4.** Which house do Rahu and Ketu both look at?
+%blank 6
+@@ **1.** House 1 is Taurus, a fixed sign. It looks at Cancer, Libra and Capricorn. Jupiter sits in Cancer, and the Sun, the Moon and Venus sit in Libra, so these four planets look at house 1.
+@@ 
+@@ **2.** House 7 is Scorpio. It looks at Aries, Cancer and Capricorn. Only Jupiter sits in these signs, so Jupiter looks at house 7.
+@@ 
+@@ **3.** Jupiter is in Cancer and Venus is in Libra. Both signs are movable, so they do not look at each other.
+@@ 
+@@ **4.** Rahu is in Virgo and Ketu is in Pisces. Both signs look at Gemini and Sagittarius, which are houses 2 and 8. They also look at each other.
+====
+%answers
+@ch 2 | Lords, strength and argala | Two signs have two lords. Every later count depends on the right choice.
+%sheets
+%sheet easy | 3 | 20 | The two lords in four charts
+%drill twolords chart=alka,daksha,girish,komal
+%sheet medium | 3 | 20 | The two lords in four more charts
+%drill twolords chart=bharat,lalit,naveen,pallavi
+%sheet medium | 3 | 20 | Rising sign or house 7?
+%drill strongersign chart=alka,bharat,firoz,lalit
+%sheet medium | 4 | 20 | Who helps houses 1 and 10 of Heena?
+%drill argala chart=heena houses=1,10
+%sheet medium | 4 | 20 | Who helps houses 2 and 7 of Pallavi?
+%drill argala chart=pallavi houses=2,7
+%sheet hard | 4 | 25 | Who helps houses 4 and 11 of Lalit?
+%drill argala chart=lalit houses=4,11
+Write one sentence for Lalit about the help that house 11 receives.
+%blank 2
+@@ **A sentence for Lalit:** Your income is linked with other people, so keep a written record of every shared expense.
+====
+%answers
+@ch 3 | The seven karakas | The degrees decide everything here. Read them slowly.
+%sheets
+%sheet easy | 5 | 15 | Karakas of three people
+%drill order chart=alka,firoz,heena
+%sheet easy | 5 | 15 | Karakas of three more people
+%drill order chart=komal,naveen,pallavi
+%sheet medium | 5 | 15 | Planets that are very close to each other
+%drill close n=4 seed=21
+%sheet medium | 5 | 15 | Rahu among eight planets
+%drill eight chart=alka,girish,madhavi
+%sheet medium | 5, 7 | 25 | The karaka table of Daksha
+%drill karakachart chart=daksha
+%sheet medium | 5, 7 | 25 | The karaka table of Bharat
+%drill karakachart chart=bharat
+%sheet easy | 6 | 15 | Which Atmakaraka does the person have?
+Each person tells you what they care about most. Name the planet of the self.
+| No. | What the person says | Planet{24} |
+| 1 | "I cannot rest until everybody at home has eaten." | |
+| 2 | "I want people to respect my name." | |
+| 3 | "I must understand it, and then I must explain it." | |
+| 4 | "I cannot sit still when something is unfair." | |
+| 5 | "I like order, and I finish what I promise, even if it takes years." | |
+| 6 | "I want a beautiful life with people whom I love." | |
+| 7 | "I am happiest when I can guide a younger person." | |
+Now choose two of them. Write the risk and one question that you can ask.
+%blank 5
+@@ | No. | Planet | The risk to speak about |
+@@ | 1 | Moon | They may take on the pain of others and forget themselves. |
+@@ | 2 | Sun | They may need praise too often. |
+@@ | 3 | Mercury | They may think in circles at night. |
+@@ | 4 | Mars | Anger may come fast. |
+@@ | 5 | Saturn | They may carry an old sadness for too long. |
+@@ | 6 | Venus | They may stay in an unkind relationship out of love. |
+@@ | 7 | Jupiter | They may expect everyone to live by their rules. |
+@@ A good question is open and kind. You can ask the first person, "Whom do you care for, and who cares for you?"
+%sheet medium | 7 | 15 | Which karaka answers the question?
+Write the karaka and its main house.
+| No. | The client asks | Karaka{24} | House{12} |
+| 1 | "Will my business partner stay with me?" | | |
+| 2 | "Why do my cousins argue about the loan?" | | |
+| 3 | "How can I be closer to my mother?" | | |
+| 4 | "Is teaching the right work for me?" | | |
+| 5 | "My sister and I do not talk. What can I do?" | | |
+| 6 | "My son does not enjoy his studies. How can I help him?" | | |
+| 7 | "I feel lost. What is my life about?" | | |
+| 8 | "Should I buy the flat this year?" | | |
+@@ | No. | Karaka | Main house |
+@@ | 1 | Darakaraka | 7 |
+@@ | 2 | Gnatikaraka | 6 |
+@@ | 3 | Matrikaraka | 4 |
+@@ | 4 | Amatyakaraka | 10 |
+@@ | 5 | Bhratrikaraka | 3 |
+@@ | 6 | Putrakaraka | 5 |
+@@ | 7 | Atmakaraka | 1 |
+@@ | 8 | Matrikaraka | 4 |
+%sheet medium | 8 | 25 | Ten pairs in two charts of Girish
+%drill tenpairs chart=girish
+%sheet medium | 8 | 25 | Ten pairs in two charts of Pallavi
+%drill tenpairs chart=pallavi
+%sheet medium | 26 | 25 | How close are the person and the work?
+%drill amatya chart=alka,bharat,daksha,firoz,girish,heena
+@@ A place marked with effort never means failure. You can say, "The first position asks for patience, and your work becomes easier with time."
+====
+%answers

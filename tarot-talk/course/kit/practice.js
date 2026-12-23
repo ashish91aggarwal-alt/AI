@@ -11,13 +11,13 @@ module.exports=({M,W,B,BD,charts})=>{
  const lang=B.lang||"en",ctx={lang,charts,score:M.score,today:B.today},D={...require("./drills")(M,ctx),...(fs.existsSync(BD+"/drills.js")?require(BD+"/drills.js")(M,ctx):{})};
  const S=W.practice,sheets=[],wait=[];let chapter=0;
  const main=B.mainCharts?JSON.parse(fs.readFileSync(require("path").resolve(BD,B.mainCharts))):{},born=new Set(Object.values(main).map(c=>c.birth));
- for(const [k,c] of Object.entries(charts))if(born.has(c.birth))throw Error("chart "+k+" is already used in the main book");
+ for(const [k,c] of Object.entries(charts))if(c.birth&&born.has(c.birth))throw Error("chart "+k+" is already used in the main book");
  function expand(txt,file){const out=[],L=txt.split("\n"),tables=[];let cur=null;
   const answer=l=>{if(!cur)throw Error(file+" answer line outside a sheet: "+l);cur.a.push(l);};
   L.forEach((l,i)=>{const at=file+":"+(i+1);let m;
    if(m=l.match(/^@ch (\d+)/)){chapter=+m[1];cur=null;}
    if(/^@(level|sec)/.test(l))cur=null;
-   if(m=l.match(/^%sheet (easy|medium|hard|form) \| ([^|]*) \| ([^|]*) \| (.+)$/)){cur={n:sheets.length+1,level:m[1],learn:m[2].trim(),min:m[3].trim(),t:m[4].trim(),a:[],ch:chapter,at};sheets.push(cur);if(m[1]!=="form")wait.push(cur);out.push("====",`%sheethead ${cur.n} | ${cur.level} | ${cur.learn} | ${cur.min} | ${cur.t}`);return;}
+   if(m=l.match(/^%sheet (easy|medium|hard|form) \|([^|]*)\|([^|]*)\|(.+)$/)){cur={n:sheets.length+1,level:m[1],learn:m[2].trim(),min:m[3].trim(),t:m[4].trim(),a:[],ch:chapter,at};sheets.push(cur);if(m[1]!=="form")wait.push(cur);out.push("====",`%sheethead ${cur.n} | ${cur.level} | ${cur.learn} | ${cur.min} | ${cur.t}`);return;}
    if(l.startsWith("@@ "))return answer(l.slice(3));
    if(l==="@@")return answer("");
    if(m=l.match(/^%drill (\w+)\s*(.*)$/)){if(!D[m[1]])throw Error(at+" no drill "+m[1]);const o={},re=/(\w+)=(\S+)/g;let x;while(x=re.exec(m[2]))o[x[1]]=x[2];const r=D[m[1]](o);out.push(...glue(r.q),"");[...glue(r.a),""].forEach(answer);return;}

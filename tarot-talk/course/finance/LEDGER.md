@@ -10,3 +10,10 @@
 | Quick guide alone on a page. | Text and chart tightened. | "low fill" line of the build. |
 | "rupees" in a Hinglish table. | "rupaye". | Search the Hinglish pages for English leftovers. |
 | Small charts let planet names touch the number. | Chart size 280. | Do not go below 280 with a full side box. |
+| Two tables in a sheet joined into one. | A line of text between them. | Look at every sheet with two tables. |
+| Money cards, votes and loan pairs spilled a few lines to a second page. | Fixed row height, wider first column, shorter side text. | Low numbers (under 20) in the "low fill" line of the build. |
+| Three charts in one row were cut at the edge. | Two in a row and one below. | Look at chart grids. |
+| A drill sheet used "heavy" and its Hinglish answer used the English word. | The answer uses the word printed on the sheet. | Compare each answer with the words of its sheet. |
+| Large numbers had commas in the question and none in the answer. | One number format for both. | Search answers for five digits in a row. |
+| "0 to 5" and "vs" stayed in Hinglish sheets. | "0 se 5" and a > sign. | Search Hinglish pages for " to " between numbers. |
+| The word list for Hinglish changed after the first edition. | 267 words changed. | Build again when the shared word list changes. |

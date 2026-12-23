@@ -1,78 +1,53 @@
-@ch 40 | Final test | 54 sawaalon ke jawab dijiye aur dekhiye ki kaun sa part phir se padhna hai.
-@can har part ki apni knowledge check kar payenge; apna weak part dhoondh payenge; jaan payenge ki clients ke liye aap kab ready hain
->> Har sawaal ko ek minute dijiye. Har sahi jawab ka ek point hai. Har part ke points likhiye.
-## Part 1: Jaimini
-?? Sign ki nazar se Aries kaun se signs ko dekhta hai? :: Aries Leo, Scorpio aur Aquarius ko dekhta hai. Movable sign apne agle fixed sign ko chhod kar baaki fixed signs ko dekhta hai.
-?? Atma karaka kaise nikaalte hain? :: Woh planet lijiye jiski apne sign mein degree sabse zyada hai.
-?? Karakamsa kya hai? :: Yeh Atma karaka ka Navamsha sign hai.
-?? Kaun se houses argala dete hain? :: House 2, 4, 5 aur 11 dete hain.
-?? House 4 ke argala ko kaun sa house rokta hai? :: House 10 use rokta hai.
-?? Chara dasha ki direction kis sign se nikaalte hain? :: Lagna se nauve sign se nikaalte hain.
-?? Sign ka lord usi sign mein baitha hai. Chara dasha mein us sign ko kitne saal milte hain? :: Use baarah saal milte hain.
-?? Partner ke liye kaun sa karaka hai? :: Partner ke liye Dara karaka hai.
+@ch 40 | Careful tests mein kya mila | Honest numbers aapke clients ko protect karte hain, aur aapko bhi.
+@can samjha payenge ki astrology ka rule kaise test hota hai; timing ke baare mein client ko sach bata payenge; aisa record rakh payenge jisse aap seekhein
+>> Aapne kai rules seekh liye hain. Sochne wala student ab poochta hai: "Kya yeh kaam karte hain?" Yeh chapter hazaaron real birth times aur life events par kiye gaye tests ka result batata hai. Answer khush karne wala nahi hai, aur professional ko yeh pata hona chahiye.
+## Rule ko kaise test karein
+Yeh rule lijiye: "shaadi house 7 ke lord ki dasha mein aati hai". Kai married logon ki shaadi ke aas-paas aisi dasha hogi. Lekin unme se kai ki chance se bhi hogi. Isliye compare karna zaroori hai.
+%steps Real data lijiye :: Woh births lijiye jinka time likha hua ho, aur woh events lijiye jinki date likhi hui ho. || Hits giniye :: Dekhiye ki rule real event par kitni baar lagta hai. || Chance giniye :: Unhi logon ko galat birth time dijiye aur phir se giniye. || Compare kijiye :: Real charts galat charts se behtar na hon, to rule ne koi power nahi dikhayi. || Phir se kijiye :: Achha result aaye to naye logon par dobara test kijiye.
+!example 100 shaadiyon mein rule 30 baar lagta hai. Galat birth time par bhi 30 baar lagta hai. 30 hits akele achhe lagte hain, lekin unse kuch saabit nahi hota.
 ===
-## Part 2: Krishnamurti
-?? Nakshatra kitna lamba hota hai? :: Woh 13 degree 20 minutes ka hota hai.
-?? Poori sub table mein kitne numbers hain? :: Usme 249 numbers hain.
-?? Strength mein pehle kaun aata hai, sign lord ya star lord? :: Star lord pehle aata hai.
-?? Significator ka sabse strong grade kaun sa hai? :: Sabse strong woh planet hai jo house mein baithe planet ke nakshatra mein ho.
-?? Loan ke liye kaun sa cusp padhte hain? :: Cusp 6 padhte hain.
-?? Shaadi mein kaun se houses madad karte hain? :: House 2, 7 aur 11 madad karte hain.
-?? Ruling planets kya hain? :: Woh judgement ke moment par din, Chandra aur Lagna ke lords hain.
-?? Client 1 se 249 tak ka number deta hai. Usse aapko kya milta hai? :: Usse sawaal ke chart ke Lagna ki degree milti hai.
+## Data
+| Source | Kya mila |
+| Open Gauquelin Database | Isse official birth registers ke 24,540 birth times mile. |
+| Wikidata | Isse career, awards, shaadi, divorce aur bachchon ki dates mili. |
+| Match hue log | 8,211 log dono sources mein mile. |
+Inme se zyada tar log Europe mein paida hue the. Indian families par test ka result alag ho sakta hai, aur aisa bada test abhi tak kisi ne publish nahi kiya.
+## Results
+| Test | Result |
+| Kai timing rules ko jodne wala score | Real charts ko 51.9 points mile aur random charts ko 52.1 mile. Pure chance 50 hai. |
+| Paanch tarah ke events par 15 classical rules | Sirf ek weak hit mila. Luck se lagbhag teen expect the. |
+| Life ke 918,601 mahino par computer model | Insaan ki age se model ko help mili. Birth chart se model behtar nahi hua. |
+| Krishnamurti significators, Yogini dasha aur chara dasha | Yeh random charts se behtar nahi nikle. |
+| Nadi tareeke se Guru aur Shani ki movement | Yeh chance se behtar nahi nikli. |
+| Nadi rules mein Shani ka sign aur profession | 2,027 logon par rule laga, aur chance se 2,026 expect the. |
+| Ashtakavarga, vedha, Sade Sati aur Dhaiya | Yeh sab chance ke paas hi rahe. |
+^ Tests December 2026 mein open data par kiye gaye. Chance woh value hai jo galat birth times se milti hai.
 ===
-## Part 3: Nadi
-?? East group kaun se signs banate hain? :: Aries, Leo aur Sagittarius banate hain.
-?? Kaam ke liye kaun sa planet hai? :: Kaam ke liye Shani hai.
-?? Planet se doosra sign kya dikhata hai? :: Woh dikhata hai ki aage kya aata hai.
-?? Saal wale round mein Guru kitna tez chalta hai? :: Woh life ke har saal mein ek sign chalta hai.
-?? Birth time ke bina yeh school kyun kaam aata hai? :: Chandra ko chhod kar baaki planets poore din apne sign mein rehte hain.
+### Jhoothi ummeed ki do stories
+!example Shaadi tootne ke time Dhaiya 1.5 guna zyada dikhi. Test 12,982 naye events par dobara kiya gaya. Value 0.98 aa gayi, jo chance hai. Pehla result luck tha.
+!example Rahu ki ek slow movement divorce ke saath 1.73 guna zyada dikhi. Test 12,565 naye events par dobara kiya gaya. Value 0.97 aa gayi.
+Kaam pehle test par ruk jaata, to aaj do darane wale rules use ho rahe hote. Isliye client ko Dhaiya ya Rahu se kabhi mat daraiye.
+## Aapke liye iska kya matlab hai?
+%vs Yeh use honest hain :: Nature, wishes aur choices par baat karna.; Ek tradition jo logon ko pyaari hai.; Achhe listener ke saath ek shaant ghanta.; Chhoti habit jo insaan ki help kare. || Yeh use honest nahi hain :: Shaadi ya job ki pakki date dena.; Divorce ya illness ki warning dena.; Bura period hatane ke liye bada paisa lena.; "Scientifically proven" jaise words bolna.
+!remember Is book ka koi bhi timing rule bade test mein pass nahi hua hai. Isliye season batayiye, boliye ki aap kitne sure hain, aur hamesha aisa plan jodiye jo season mein kuch na ho tab bhi kaam aaye.
+### Client ke liye words
+!example "Main aapka chart traditional tareeke se padhti hoon. Yeh tradition bahut purani hai, aur logon ko isme matlab milta hai. Tests ne yeh nahi dikhaya ki isse dates predict ho sakti hain. Isliye meri baat ko mirror ki tarah lijiye, aur faisla facts dekh kar aur apne bharose ke logon ke saath lijiye."
+===
+## Apna record rakhiye
+Sabse achha teacher aapki apni notebook hai.
+| Column | Kya likhna hai |
+| Date | Reading ka din likhiye. |
+| Question | Question ek line mein likhiye, client ka naam mat likhiye. |
+| School | Likhiye ki aapne kaun se schools use kiye. |
+| Answer | High, Medium ya Low likhiye, aur season likhiye. |
+| Reason | Do sabse strong reasons likhiye. |
+| Kya hua | Ek saal baad likhiye, agar client batana chahe. |
+%steps Event se pehle likhiye :: Baad mein likha note nahi ginte. || Galat answer bhi likhiye :: Log hits yaad rakhte hain aur misses bhool jaate hain. || 50 readings ke baad giniye :: High Low se zyada baar sach nikle, to aapka method aapke kaam ka hai. || Ek time mein ek cheez badaliye :: Tab pata chalega ki kisse help mili.
+!caution Client ki birth details rakhne se pehle permission lijiye. Notebook mein naam mat likhiye, jaise aapne basic course ke Chapter 36 mein seekha tha.
 ====
-## Part 4: Lal Kitab
-?? House 1 mein kaun sa sign hota hai? :: House 1 mein hamesha Aries hota hai.
-?? Pakka ghar kya hai? :: Yeh planet ka permanent house hai, jaise Surya ke liye house 1.
-?? Planet kab soya hota hai? :: Woh tab soya hota hai jab uski nazar wale houses mein koi planet na ho aur woh pakke ghar mein bhi na ho.
-?? Aam remedy kitne din chalti hai? :: Woh 40 se 43 din chalti hai.
-?? Kaun si remedy aap kabhi nahi dete? :: Aap woh remedy nahi dete jo kisi animal ko nuksaan de, jisme bahut paisa lage ya jisse koi khatre mein aaye.
-===
-## Part 5: Vastu
-?? Paani kis corner ka hai? :: Paani North-East ka hai.
-?? Kitchen ke liye best jagah kaun si hai? :: South-East best jagah hai.
-?? Door ke liye ghar ke border ko kitne parts mein baantte hain? :: 32 parts mein baantte hain.
-?? Bhaari samaan kis corner mein hona chahiye? :: South-West mein hona chahiye.
-?? Rent par rehne wala insaan toilet nahi hata sakta. Aap kya suggest karenge? :: Use saaf aur sookha rakhiye, door band rakhiye, aur achhi light aur hawa rakhiye.
-## Part 6: Sawaal aur signs
-?? Ithasala kya hai? :: Tez planet ki degree kam hai aur woh slow planet ki taraf aa raha hai. Baat banti hai.
-?? Ishrafa kya hai? :: Tez planet slow planet se aage nikal chuka hai. Baat door ja rahi hai.
-?? Ghar mein khoya samaan kaun sa house dikhata hai? :: House 4 dikhata hai.
-?? Trisphuta kya hai? :: Yeh Lagna ki degree, Chandra aur Gulika ka total hai.
-?? Saans ki kaun si side shaant kaam se judi hai? :: Left side shaant kaam se judi hai.
-?? Pehli finger ke neeche kaun sa mount hai? :: Wahan Guru ka mount hai.
-===
-## Part 7: Expert kaam
-?? 29 tareekh ko paida hue insaan ka Mulank kya hai? :: 2 plus 9 se 11 aata hai, aur 1 plus 1 se 2 aata hai. Mulank 2 hai.
-?? Birth time theek karte time pehle kya dekhte hain? :: Pehle Lagna dekhte hain, aur use real events se test karte hain.
-?? 81 wala method kya hai? :: Lagna ki longitude ko 81 se multiply kijiye, full circles hataiye aur jo nakshatra mile use birth nakshatra se compare kijiye.
-?? Maraka houses kaun se hain? :: House 2 aur 7 hain.
-?? Kya aap client ko life span ki class bata sakte hain? :: Nahi, kabhi nahi.
-?? Do gandmool nakshatras ke naam batayiye. :: Ashwini, Ashlesha, Magha, Jyeshtha, Mula aur Revati mein se koi bhi do sahi hain.
-?? Saal ka king kaun hota hai? :: Jis din lunar year shuru hota hai, us din ka lord king hota hai.
-?? Sarvatobhadra chakra mein kitne boxes hain? :: Usme 81 boxes hain.
-?? Judgement mein numbers ka weight kitna hai? :: Numbers ko weight nahi milta.
-?? Exact dates ke baare mein tests mein kya mila? :: Bade tests mein koi timing rule chance se behtar nahi nikla.
-===
-## Part 8: client ke saath
-?? Client poochta hai ki uski wife loyal hai ya nahi. Aap kya karenge? :: Chart se iska faisla mat kijiye. Honest baat-cheet mein madad offer kijiye.
-?? Client medicine band karna chahta hai kyunki ek planet ne sign badla hai. Aap kya bolenge? :: Boliye ki doctor se pooche bina medicine band nahi karni chahiye.
-?? Client luck laane wala stone maangta hai. Aap kya bolenge? :: Boliye ki stone ki zaroorat nahi hai. Ek free aadat dijiye.
-?? Ek maa dari hui hai kyunki uska bachcha Mula mein paida hua. Aap kya bolenge? :: Boliye ki yeh common birth hai aur ek chhoti prayer kaafi hai.
-?? Client court verdict ki date poochta hai. Aap kya bolenge? :: Boliye ki case ke baare mein lawyer bata sakta hai. Aap patience aur taiyaari ki baat kar sakte hain.
-?? Do schools alag bolte hain. Aap kya bolenge? :: Yeh khul kar batayiye, apna confidence kam kijiye, aur aisa plan dijiye jo dono cases mein safe ho.
-?? Client kehta hai: "Main jeena nahi chahta." Aap kya karenge? :: Reading rok dijiye aur uske saath rahiye. 14416 ya 112 par call kijiye aur kisi bharose wale insaan ko bulaiye.
-===
-## Aapka result
-| Points | Kya karna hai |
-| 48 ya zyada | Aap yeh schools clients ke saath dheere aur notes ke saath use kar sakte hain. |
-| 36 se 47 | Do sabse weak parts phir padhiye aur do hafte baad test dijiye. |
-| 36 se kam | Practice pages phir se kijiye, har hafte ek part. |
-!remember Aakhri part mein safety ke saat sawaal hain. Client dekhne se pehle inme se har ek sahi hona chahiye.
+## Practice
+?? Rule real time par 100 mein se 40 events par lagta hai aur galat time par 100 mein se 41 par. Kya usne koi power dikhayi? :: Nahi. Real times galat times se behtar nahi hain.
+?? Aap 100 rules test karte hain aur teen achhe dikhte hain. Aap kya karenge? :: Un teeno ko naye logon par dobara test kijiye, kyunki kuch achhe results luck se aa jaate hain.
+?? Client shaadi ka exact mahina poochta hai. Aap kya bolenge? :: Boliye ki kisi method ne yeh nahi dikhaya ki woh mahina bata sakta hai. Support ka season batayiye aur logon se milne ka plan dijiye.
+?? Event se pehle answer likhna kyun kaam ka hai? :: Memory badal jaati hai. Date wala note dikhata hai ki aapne sach mein kya bola tha.
+?? Kya is chapter ka matlab hai ki reading ki koi value nahi? :: Aisa nahi hai. Kind reading insaan ko saaf sochne mein help kar sakti hai. Value baat-cheet, khud par sochne aur plan mein hai.

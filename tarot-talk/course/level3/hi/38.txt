@@ -1,53 +1,73 @@
-@ch 38 | Careful tests mein kya mila | Honest numbers aapke clients ko protect karte hain, aur aapko bhi.
-@can samjha payenge ki astrology ka rule kaise test hota hai; timing ke baare mein client ko sach bata payenge; aisa record rakh payenge jisse aap seekhein
->> Aapne kai rules seekh liye hain. Sochne wala student ab poochta hai: "Kya yeh kaam karte hain?" Yeh chapter hazaaron real birth times aur life events par kiye gaye tests ka result batata hai. Jawab khush karne wala nahi hai, aur professional ko yeh pata hona chahiye.
-## Rule ko kaise test karein
-Yeh rule lijiye: "shaadi house 7 ke lord ki dasha mein aati hai". Kai married logon ki shaadi ke aas-paas aisi dasha hogi. Lekin unme se kai ki chance se bhi hogi. Isliye compare karna zaroori hai.
-%steps Real data lijiye :: Woh births lijiye jinka time likha hua ho, aur woh events lijiye jinki date likhi hui ho. || Hits giniye :: Dekhiye ki rule real event par kitni baar lagta hai. || Chance giniye :: Unhi logon ko galat birth time dijiye aur phir se giniye. || Compare kijiye :: Real charts galat charts se behtar na hon, to rule ne koi power nahi dikhayi. || Phir se kijiye :: Achha result aaye to naye logon par dobara test kijiye.
-!example 100 shaadiyon mein rule 30 baar lagta hai. Galat birth time par bhi 30 baar lagta hai. 30 hits akele achhe lagte hain, lekin unse kuch saabit nahi hota.
+@ch 38 | Western chart kaise alag hai | Clients ko aksar apna western sign pata hota hai, aur aap ek minute mein farak samjha sakte hain.
+@can samjha payenge ki Surya ka sign kyun badalta hai; teen bahar wale planets ke naam bata payenge; paanch western aspects pehchaan payenge; dono systems ko alag rakh payenge
+>> Client kehta hai: "Main Sagittarius hoon, lekin aapke chart mein Scorpio hai. Kaun sa galat hai?" Dono sahi hain. Dono systems zodiac ko alag jagah se shuru karte hain. Yahan aap itna seekhenge ki aise client ko answer de sakein. Isse aap western astrologer nahi banenge.
+## Shuru hone ki do jagah
+[[Tropical zodiac|woh zodiac jo March equinox ke din Surya ki jagah se shuru hota hai]] seasons ke saath chalta hai. Western chart ise use karta hai. [[Sidereal zodiac|woh zodiac jo stars se naapa jaata hai]] Indian astrology mein aur is book mein use hota hai.
+!rule Tetrabiblos 1.10, Ptolemy :: Zodiac ek circle hai aur uski koi natural shuruaat nahi hai. Spring equinox se shuru hone wale Aries sign ko uski shuruaat maana jaata hai.
+Lagbhag 1,700 saal pehle dono zodiac ek hi jagah se shuru hote the. Earth ka axis bahut dheere ghoomta hai, isliye dono mein lagbhag 72 saal mein ek degree ka farak aata hai. Is farak ko ayanamsha kehte hain. December 2026 mein yeh 24 degree 14 minutes hai.
+%steps Is course se western chart tak :: Planet ki degree mein birth ke saal ka ayanamsha jodiye. || Western chart se is course tak :: Ayanamsha ghataiye. || Sign paar karna :: Total 30 degree ya zyada ho, to 30 ghataiye aur agle sign mein jaaiye.
+!example Rohan ka birth December 1996 mein hua, jab ayanamsha 23 degree 49 minutes tha. Unka Surya Scorpio mein 20 degree 54 minutes par hai. Total 44 degree 43 minutes hai. 30 ghataiye aur agle sign mein jaaiye. Western chart mein unka Surya Sagittarius mein 14 degree 43 minutes par hai.
 ===
-## Data
-| Source | Kya mila |
-| Open Gauquelin Database | Isse official birth registers ke 24,540 birth times mile. |
-| Wikidata | Isse career, awards, shaadi, divorce aur bachchon ki dates mili. |
-| Match hue log | 8,211 log dono sources mein mile. |
-Inme se zyada tar log Europe mein paida hue the. Indian families par test ka result alag ho sakta hai, aur aisa bada test abhi tak kisi ne publish nahi kiya.
-## Results
-| Test | Result |
-| Kai timing rules ko jodne wala score | Real charts ko 51.9 points mile aur random charts ko 52.1 mile. Pure chance 50 hai. |
-| Paanch tarah ke events par 15 classical rules | Sirf ek weak hit mila. Luck se lagbhag teen expect the. |
-| Life ke 918,601 mahino par computer model | Insaan ki age se model ko madad mili. Birth chart se model behtar nahi hua. |
-| Krishnamurti significators, Yogini dasha aur chara dasha | Yeh random charts se behtar nahi nikle. |
-| Nadi tareeke se Guru aur Shani ki movement | Yeh chance se behtar nahi nikli. |
-| Nadi rules mein Shani ka sign aur profession | 2,027 logon par rule laga, aur chance se 2,026 expect the. |
-| Ashtakavarga, vedha, Sade Sati aur Dhaiya | Yeh sab chance ke paas hi rahe. |
-^ Tests December 2026 mein open data par kiye gaye. Chance woh value hai jo galat birth times se milti hai.
+## Date se Surya ka sign
+| Sign | Western chart ki dates | Is course ki dates |
+| Aries | 20 March se 19 April | 14 April se 14 May |
+| Taurus | 20 April se 20 May | 15 May se 14 June |
+| Gemini | 21 May se 20 June | 15 June se 15 July |
+| Cancer | 21 June se 22 July | 16 July se 16 August |
+| Leo | 23 July se 22 August | 17 August se 16 September |
+| Virgo | 23 August se 22 September | 17 September se 16 October |
+| Libra | 23 September se 22 October | 17 October se 15 November |
+| Scorpio | 23 October se 21 November | 16 November se 15 December |
+| Sagittarius | 22 November se 21 December | 16 December se 13 January |
+| Capricorn | 22 December se 19 January | 14 January se 12 February |
+| Aquarius | 20 January se 17 February | 13 February se 14 March |
+| Pisces | 18 February se 19 March | 15 March se 13 April |
+Yeh table 2026 ke liye sahi hai. Doosre saalon mein date ek din aage ya peeche ho sakti hai, isliye joint wale birthday ko app mein check kijiye.
+Lagbhag paanch mein se ek insaan ka Surya sign dono charts mein same hota hai. Baaki logon ka sign is course mein ek pehle wala hota hai.
+## Rohan dono charts mein
+Aakhri line [[midheaven|woh jagah jahan zodiac aasmaan ki sabse unchi line ko paar karta hai]] hai. Zyada tar western charts mein house 10 yahin se shuru hota hai.
+%data west_rohan
+Do planets ke beech ka distance dekhiye. Mangal aur Guru dono columns mein lagbhag 120 degree door hain. Signs badal jaate hain, lekin aasmaan wahi hai.
 ===
-### Jhoothi umeed ki do stories
-!example Shaadi tootne ke time Dhaiya 1.5 guna zyada dikhi. Test 12,982 naye events par dobara kiya gaya. Value 0.98 aa gayi, jo chance hai. Pehla result luck tha.
-!example Rahu ki ek slow movement divorce ke saath 1.73 guna zyada dikhi. Test 12,565 naye events par dobara kiya gaya. Value 0.97 aa gayi.
-Kaam pehle test par ruk jaata, to aaj do darane wale rules use ho rahe hote. Isliye client ko Dhaiya ya Rahu se kabhi mat daraiye.
-## Aapke liye iska kya matlab hai?
-%vs Yeh use honest hain :: Nature, wishes aur choices par baat karna.; Ek tradition jo logon ko pyaari hai.; Achhe listener ke saath ek shaant ghanta.; Chhoti aadat jo insaan ki madad kare. || Yeh use honest nahi hain :: Shaadi ya job ki pakki date dena.; Divorce ya illness ki warning dena.; Bura period hatane ke liye bada paisa lena.; "Scientifically proven" jaise words bolna.
-!remember Is book ka koi bhi timing rule bade test mein pass nahi hua hai. Isliye season batayiye, boliye ki aap kitne sure hain, aur hamesha aisa plan jodiye jo season mein kuch na ho tab bhi kaam aaye.
-### Client ke liye words
-!example "Main aapka chart traditional tareeke se padhti hoon. Yeh tradition bahut purani hai, aur logon ko isme matlab milta hai. Tests ne yeh nahi dikhaya ki isse dates predict ho sakti hain. Isliye meri baat ko mirror ki tarah lijiye, aur faisla facts dekh kar aur apne bharose ke logon ke saath lijiye."
+## Teen aur planets
+Indian books saat planets aur do nodes use karti hain. Western chart teen aur planets jodta hai, jo telescope ke bina nahi dikhte ya bahut mushkil se dikhte hain.
+| Planet | Kab mila | Ek sign mein time | Uske liye words |
+| Uranus | 1781 | Lagbhag 7 saal | Change, freedom aur naye ideas. |
+| Neptune | 1846 | Lagbhag 14 saal | Sapne, faith aur imagination. |
+| Pluto | 1930 | 12 se 31 saal | Gehra change aur power. |
+Yeh itna dheere chalte hain ki school ki poori class ke bachchon mein yeh same signs mein hote hain. Isliye inka sign ek insaan ke baare mein bahut kam batata hai. Kisi purani Indian book mein inka house, lordship ya dasha nahi hai, aur is course mein bhi inhe use nahi kiya gaya.
+## Paanch western aspects
+Is course mein planet kisi house ko dekhta hai. Western chart mein do planets ke beech [[aspect by degree|western chart mein do planets ke beech ka fixed distance]] hota hai. Distance ka exact hona zaroori nahi hai. Kuch degree ka farak chalta hai, aur use yahan bhi orb kehte hain. Alag teachers alag size ka orb lete hain.
+| Naam | Distance | Is chapter ka orb | Common matlab |
+| Conjunction | 0 degree | 8 | Dono planets saath kaam karte hain. |
+| Sextile | 60 degree | 4 | Dono ek chance dete hain. |
+| Square | 90 degree | 6 | Dono ek doosre ko dhakka dete hain. |
+| Trine | 120 degree | 6 | Dono aasaani se saath kaam karte hain. |
+| Opposition | 180 degree | 8 | Dono alag directions mein kheenchte hain. |
+^ Tetrabiblos 1.13 mein opposition, trine, square aur sextile hain. Orbs aaj ke common numbers hain.
+!example Western chart mein Rohan ka Mangal Virgo mein 19 degree 3 minutes par hai, aur Guru Capricorn mein 19 degree 29 minutes par hai. Distance 120 degree 26 minutes hai. Yeh trine hai, aur orb aadhi degree se kam hai, isliye yeh bahut paas ka aspect hai. Unke Chandra aur Guru 87 degree door hain. Yeh square hai, aur orb 3 degree hai.
 ===
-## Apna record rakhiye
-Sabse achha teacher aapki apni notebook hai.
-| Column | Kya likhna hai |
-| Date | Reading ka din likhiye. |
-| Sawaal | Sawaal ek line mein likhiye, client ka naam mat likhiye. |
-| School | Likhiye ki aapne kaun se schools use kiye. |
-| Jawab | High, Medium ya Low likhiye, aur season likhiye. |
-| Reason | Do sabse strong reasons likhiye. |
-| Kya hua | Ek saal baad likhiye, agar client batana chahe. |
-%steps Event se pehle likhiye :: Baad mein likha note nahi ginte. || Galat jawab bhi likhiye :: Log hits yaad rakhte hain aur misses bhool jaate hain. || 50 readings ke baad giniye :: High Low se zyada baar sach nikle, to aapka method aapke kaam ka hai. || Ek time mein ek cheez badaliye :: Tab pata chalega ki kisse madad mili.
-!caution Client ki birth details rakhne se pehle permission lijiye. Notebook mein naam mat likhiye, jaise aapne basic course ke Chapter 36 mein seekha tha.
-====
+## Kis system mein kya hai
+Dono systems time ke liye planets ki movement dekhte hain. Western teachers [[progressions|woh method jisme birth ke baad ka har din life ke ek saal ke barabar hota hai]] bhi use karte hain.
+| Topic | Is course mein | Western chart mein |
+| Zodiac ki shuruaat | Stars | March equinox |
+| Log pehle kya poochte hain | Chandra ka sign, Lagna | Surya ka sign, Chandra ka sign, Lagna |
+| Scorpio, Aquarius aur Pisces ke lords | Mangal, Shani aur Guru | Aaj ke kai teachers Pluto, Uranus aur Neptune lete hain. |
+| Houses | Main chart mein har sign ek house hai. | Houses aksar degree se naapte hain, aur midheaven house 10 shuru karta hai. |
+| Aspects | Planet houses ko dekhta hai. | Do planets fixed distance par hote hain. |
+| Chhote charts | Navamsha, Dashamsha aur baaki | Inhe use nahi karte. |
+| Nakshatras | 27 nakshatras | Inhe use nahi karte. |
+| Timing | Dasha aur transit | Transit, progressions |
+| Remedies | Prayer, charity aur habits | Reflection aur baat-cheet |
+## Dono ko mat milaiye
+!tip Kisi purani book mein dono systems jode nahi gaye, isliye yeh aaj ki practice ka rule hai. Ek chart ko shuru se aakhir tak ek hi system mein padhiye. Western Surya sign ko dasha mein mat daaliye, aur Lagna chart mein Uranus ko house mat dijiye.
+%vs Aap kar sakte hain :: Client ko dono Surya signs batayiye aur farak samjhaiye.; Batayiye ki western astrologer usi aasmaan ka doosra chart padhta hai.; Western tareeka baad mein alag study ki tarah seekhiye. || Aap nahi karte :: Western sign ko galat bolna.; Dono charts mein se jo sign achha lage woh chunna.; Teen votes ginte time dono answers jodna.
+!example "Western system mein aap Sagittarius hain, kyunki woh zodiac ko spring se shuru karta hai. Mere system mein zodiac stars se naapte hain, aur aapka Surya Scorpio mein hai. Main sirf yeh doosra chart padhti hoon. Aapka Lagna aur Chandra, Surya sign se zyada batayenge."
+===
 ## Practice
-?? Rule real time par 100 mein se 40 events par lagta hai aur galat time par 100 mein se 41 par. Kya usne koi power dikhayi? :: Nahi. Real times galat times se behtar nahi hain.
-?? Aap 100 rules test karte hain aur teen achhe dikhte hain. Aap kya karenge? :: Un teeno ko naye logon par dobara test kijiye, kyunki kuch achhe results luck se aa jaate hain.
-?? Client shaadi ka exact mahina poochta hai. Aap kya bolenge? :: Boliye ki kisi method ne yeh nahi dikhaya ki woh mahina bata sakta hai. Support ka season batayiye aur logon se milne ka plan dijiye.
-?? Event se pehle jawab likhna kyun kaam ka hai? :: Memory badal jaati hai. Date wala note dikhata hai ki aapne sach mein kya bola tha.
-?? Kya is chapter ka matlab hai ki reading ki koi value nahi? :: Aisa nahi hai. Kind reading insaan ko saaf sochne mein madad kar sakti hai. Value baat-cheet, khud par sochne aur plan mein hai.
+?? Is course mein planet Sagittarius mein 25 degree 41 minutes par hai, aur ayanamsha 23 degree 49 minutes hai. Western chart mein woh kahan hai? :: Total 49 degree 30 minutes hai. 30 ghataiye aur agle sign mein jaaiye. Woh Capricorn mein 19 degree 30 minutes par hai. Table mein 29 minutes hai, kyunki exact ayanamsha thoda chhota hai.
+?? Client ka birthday 5 August hai. Dono systems mein Surya sign kya hai? :: Western chart mein Leo hai, aur is course mein Cancer hai.
+?? Client ka birthday 1 June hai. Dono systems mein Surya sign kya hai? :: Western chart mein Gemini hai, aur is course mein Taurus hai.
+?? Do planets 92 degree door hain. Yeh kaun sa western aspect hai, aur orb kya hai? :: Yeh square hai, aur orb 2 degree hai.
+?? Do planets 50 degree door hain. Yeh kaun sa western aspect hai? :: Koi nahi. Sextile se 10 degree ka farak hai, aur uska orb sirf 4 hai.
+?? Client kehta hai ki teen votes mein Pluto bhi jodiye. Aap kya bolenge? :: Boliye ki aapka method Pluto ke bina bana hai, isliye aap use vote mein nahi lete.

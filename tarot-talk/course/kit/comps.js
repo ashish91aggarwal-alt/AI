@@ -23,7 +23,7 @@ function aspectArrows(size,from,to){const id="m"+(++uid),c="#7A1F2B";const [x0,y
   return `<defs><marker id="${id}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="${c}"/></marker></defs>`+to.map(h=>{const [x,y]=MID[h].map(v=>v*size),dx=x-x0,dy=y-y0,L=Math.hypot(dx,dy),a=20,b=17;return `<line x1="${x0+dx/L*a}" y1="${y0+dy/L*a+4}" x2="${x-dx/L*b}" y2="${y-dy/L*b}" stroke="${c}" stroke-width="2.6" marker-end="url(#${id})"/>`;}).join("");}
 const charts={};
 function drawChart(o){const size=+o.s||250;
-  if(o.num1)return kundli(size,{fill:fills(o.hl),nums:{1:o.num1},numFont:16});   // an empty chart: only the number of the rising sign is printed
+  if(o.num1)return kundli(size,{fill:fills(o.hl),nums:{1:o.num1},numFont:16,text:chartText(o.t)});   // a chart to fill: only the number of the rising sign is printed, with some planets if t= names them
   if(o.chart){const c=charts[o.chart];if(!c)throw Error("no chart "+o.chart);const z=o.zoom&&c[o.zoom],li=SIGNS.indexOf(z?z.lagna:c.lagna.sign);const tx={};c.planets.forEach(p=>{const h=z?z.planets[p.name][1]:p.house;(tx[h]=tx[h]||[]).push(NM[p.name]);});tx[1]=[/_(moon|sun)$/.test(o.chart)?(W.house1||"House 1"):W.rising,...(tx[1]||[])].map((t,i)=>i?t:{t,c:"#8a6a14"});
     const many=Math.max(...Object.values(tx).map(v=>v.length));return kundli(size,{fill:fills(o.hl),nums:D.allNums(li),numFont:14,text:tx,font:many>3?12.2:size>=250?14:12.6});}
   if(o.houses){const tx=Object.fromEntries([...Array(12)].map((_,i)=>[i+1,{t:String(i+1),f:20,w:700}]));return kundli(size,{fill:fills(o.hl),text:tx,extra:o.arrows?aspectArrows(size,+o.arrows.split(">")[0],o.arrows.split(">")[1].split(",").map(Number)):""});}
