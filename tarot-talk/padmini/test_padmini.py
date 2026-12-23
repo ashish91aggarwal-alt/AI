@@ -97,7 +97,7 @@ def test_scaffold_places_every_finding_and_blocks_until_filled(data):
 
 def test_connected_layer_is_required_for_new_chains(data):
     """padmini-data 2 (21 Dec 2026): remedy paths, BPHS 24 lord verses and birth shanti must be covered in new reports."""
-    assert data["meta"]["tool"].startswith("padmini-data 3") and data["connected"]["remedy_paths"]
+    assert data["meta"]["tool"].startswith("padmini-data 4") and data["connected"]["remedy_paths"]
     new = B.coverage_targets(data, {"meta": {"data_version": 2}})
     old = B.coverage_targets(data, {})
     assert any(k.startswith("path:") for k in new) and any(k.startswith("lordverse:") for k in new)

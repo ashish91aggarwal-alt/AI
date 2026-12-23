@@ -194,3 +194,75 @@ def weigh(house_of, balance, faults, period, owns, today=None, place=None) -> di
     for p in NINE:
         by[p].sort(key=lambda x: (-x["weight"], x["status"], x["id"]))
     return by
+
+
+# ---- remedies that belong to a view of the whole chart, not to one planet (owner, 23 Dec 2026: "Add all") ----------------
+SAV_MONTH = {19: ("worship the family deity in the solar month of that sign", None), 20: ("worship Goddess Saraswati in the solar month of that sign", None),
+             25: ("worship Goddess Saraswati in the solar month of that sign", None), 27: ("recite the Sri Sukta in the solar month of that sign", "Venus")}   # the verse's other points name death, illness or gold gifts: private report only
+NO_REMEDY = {
+    "lagna": "The house verses give no remedy of their own. Yajnavalkya Smriti 1.307 sends it to the planet: worship the one that is adverse.",
+    "houses": "The house-lord verses (BPHS 24) give readings only, no remedy. The remedy goes to the lord or to the planet hurting it (Yajnavalkya Smriti 1.307).",
+    "combinations": "The verses for these combinations state results and give no remedy. The remedy goes to the planets that form the hard ones.",
+    "divisional": "No verse the engine holds gives a remedy for a divisional chart. It only confirms or weakens a planet; the remedy stays with the planet.",
+    "jaimini": "The karakamsha verses give no remedy for the planets you have there. Where they name a deity (BPHS 33.63-74) the 12th from it must hold planets.",
+    "birth_day": "No birth-star or birth-day shanti applies: the texts ask for one only for certain births (for example Amavasya, Krishna Chaturdashi, a sankranti, an eclipse or a gandanta star).",
+}
+
+
+def views(by, balance, sav=None, adverse=(), shanti=(), tara=None, rins=()) -> dict:
+    """{view: {"rows": [...], "none": sentence or None}}; `by` = weigh(...). Weights use the same formula as weigh; `call` is that
+    of the heaviest planet the row is for, 0.3 when it is for none."""
+    def row(view, i, ref, step, kind, fit, why, planets=(), when=None, held=None, src=1.0):
+        call = max([by[p][0]["parts"]["call"] for p in planets if by.get(p)] or [0.3])
+        return {"id": f"view:{view}:{i}", "view": view, "ref": ref, "kind": kind, "step": step, "when": when, "planets": list(planets), "tier": "A", "books": [_book(ref)],
+                "weight": round(100 * call * src * fit / 1.2), "parts": {"call": call, "source": src, "fit": fit, "agree": 1.0}, "fit_why": why,
+                "status": "held" if held else "allowed", "held_why": held}
+    out = {k: {"rows": [], "none": v} for k, v in NO_REMEDY.items()}
+    if shanti:
+        out["birth_day"]["none"] = "A birth shanti applies: " + "; ".join(shanti) + " (see connected.deep.shanti)."
+    if tara:
+        # the same verse: in the first nine stars these are wholly bad, in the second nine only for a third of the star, in the third nine good
+        nk = {r["tara_no"]: r["nakshatras"] for r in tara}
+        part = {3: "first third", 5: "middle third"}
+        bad = lambda t: f"{nk[t][0]}, and the {part[t]} of {nk[t][1]}"
+        out["birth_day"]["rows"].append(row("birth_day", "tara", "Muhurta Chintamani 4.13",
+            f"Before starting something on a bad star day, give the thing the verse names: jaggery on Vipat days ({bad(3)}), vegetables on Janma days ({', '.join(nk[1])}), salt on Pratyari days ({bad(5)})",
+            "day gift", 1.0, "the verse is for these very star days, counted from the birth star"))
+    g = {"rows": [], "none": None}
+    ok = [p for p in adverse if (balance.get(p) or {}).get("prayer_ok")]; no = [p for p in adverse if p not in ok]
+    COL = {"Sun": "red", "Mars": "red", "Moon": "white", "Venus": "white", "Saturn": "dark", "Jupiter": "yellow", "Mercury": "green"}
+    for ps, st in ((ok, None), (no, "the balance check does not allow a prayer for this planet now")):
+        for p in ps:
+            if p in COL:
+                g["rows"].append(row("gochar", f"worship:{p}", "Prasna Marga 22.27", f"Worship {p} with {COL[p]} flowers, wear {COL[p]}, and recite its mantra while its passage is adverse",
+                                     "prayer", 1.0, "the verse is for a planet in adverse transit", [p], held=st))
+    if adverse:
+        g["rows"].append(row("gochar", "hear", "Prasna Marga 22.31", "Obey elders, listen to the Vedas, Puranas and Vedic chants, and keep the mind pure: then even afflicted planets do good",
+                             "conduct", 0.8, "a general line for all adverse passages", adverse))
+        g["rows"].append(row("gochar", "bath", "Prasna Marga 22.32", "Bathe daily: it protects from harm by planets in bad transit", "conduct", 0.8, "a general line for all adverse passages", adverse))
+    else:
+        g["none"] = "No slow planet is in an adverse place from the birth Moon now, so no transit remedy is called for."
+    out["gochar"] = g
+    a = {"rows": [], "none": "The points themselves have no remedy except the solar-month ones of BPHS 72.11-28. For your point counts those verses either ask for gold, cows or other costly gifts, which are not advised here, or name no remedy."}
+    for s, n in enumerate(sav or []):
+        if n in SAV_MONTH:
+            step, p = SAV_MONTH[n]
+            held = None if not p or (balance.get(p) or {}).get("prayer_ok") else f"it is a prayer for {p}'s side of the chart, and the balance check holds those for now"
+            a["rows"].append(row("ashtakavarga", f"{SIGNS_EN[s]}", "BPHS 72.11-28", f"{SIGNS_EN[s]} has {n} points: {step}", "prayer", 1.0,
+                                 "the verse names this very number of points", [p] if p else [], held=held))
+    if a["rows"]:
+        a["none"] = "For your other point counts these verses either ask for gold, cows or other costly gifts, which are not advised here, or name no remedy."
+    out["ashtakavarga"] = a
+    lk = []
+    if any("Pitri" in x for x in rins):
+        ok = (balance.get("Jupiter") or {}).get("daan_ok")
+        lk.append(row("lal_kitab", "pitri_rin", "Lal Kitab 1952 p.135", "For pitri rin: collect one coin from every blood relative and give it at a place of worship on one day; also care for the peepal tree near the family home",
+                      "daan", 0.8, "the book's own step for this debt; the sign alone makes it possible, not certain (p.125)", ["Jupiter"], src=0.7,
+                      held=None if ok else "it is a gift on Jupiter's side, and the balance check does not allow gifts for Jupiter now"))
+    out["lal_kitab"] = {"rows": lk, "none": None}
+    for v in out.values():
+        v["rows"].sort(key=lambda x: (-x["weight"], x["id"]))
+    return out
+
+
+SIGNS_EN = ["Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces"]

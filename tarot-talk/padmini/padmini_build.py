@@ -3,6 +3,7 @@
 
   check : python padmini_build.py check  DATA.json CHAINS.json      -> exit 1 on any failure
   render: python padmini_build.py render DATA.json CHAINS.json OUT.md (runs check first; refuses on failure)
+  annex : python padmini_build.py annex DATA.json OUT.md              (every verse behind the report; needs data version 4)
   scaffold: python padmini_build.py scaffold DATA.json CHAINS.json   (the template: a skeleton with TODOs, no readings)
 
 DATA.json comes from padmini_data.py (engine output, never edited by hand).
@@ -16,7 +17,7 @@ PLANETS = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu
 CHAIN = ["notice", "cause", "rule", "solution", "helps", "chosen"]
 LABEL = {"notice": "What you notice", "cause": "Cause in your chart", "rule": "Rule", "solution": "Solution",
          "helps": "How it helps", "chosen": "How the engine chose it", "so": "So"}
-ACT_TYPES = {"vow", "conduct", "money", "care", "prayer", "daan", "gem", "puja", "lal_kitab", "vastu"}
+ACT_TYPES = {"day gift", "vow", "conduct", "money", "care", "prayer", "daan", "gem", "puja", "lal_kitab", "vastu"}
 WHEN = {"now", "next", "later", "never"}
 MIN_WORDS = 5
 # words that can only come from knowing the person (their work, platform, life), not from the chart
@@ -28,7 +29,7 @@ SOURCE = re.compile(r"(BPHS|Bhava Kutuhalam|Brihat Parashara|Saravali|Jataka Par
                     r"Hora Sara|Mansagari|Jataka Tattva|Hora Ratnam|Brihat Jataka|Lal Kitab|Padma Purana|Matsya Purana|Skanda Purana|Bhavishya Purana|Mangala Stotra|granth weigh|Vastu|balance [A-Z]\d|rule [BP]\d|\([BP]\d\)|fault rule|"
                     r"catalog|pressure check|domain model|balance check|yoga layer|wealth (layer|check)|functional roles|"
                     r"remedy path|Brihat Samhita|Deva Keralam|Garuda Purana|Agni Purana|Mantra Mahodadhi|Yajnavalkya|Muhurta Chintamani|"
-                    r"scout(ed)? (lore|ledger)|nakshatra lore|Tajika|Lo Shu)", re.I)
+                    r"scout(ed)? (lore|ledger)|Prasna Marga|Jyotish Sarva Sangrah|Kalaprakasika|Jyotishsar|Hora Ratnam|Sarvartha Chintamani|Chamatkar Chintamani|Brihat Samhita|nakshatra lore|Tajika|Lo Shu)", re.I)
 ENGINE_LAYER = re.compile(r"(balance|fault rule|catalog|wealth|Lal Kitab|yoga|book|why-not|engine|Vastu|granth weigh|remedy path|connected layer|scout|muhurta)", re.I)
 STRENGTH_NUM = re.compile(r"strength[^.()]{0,25}?\(?(\d\.\d\d)\)?", re.I)
 
@@ -51,6 +52,101 @@ def granth_index(data):
     return {x["id"]: dict(x, planet=p) for p in PLANETS for x in (data["cards"][p].get("granth_remedies") or [])}
 
 
+VIEWS = {"lagna": "Lagna (the rising sign)", "houses": "The twelve houses and their lords", "combinations": "Yogas and doshas (combinations)",
+         "birth_day": "Birth star, tithi, day, yoga and karana", "dasha": "Dasha (the period running now)", "gochar": "Gochar (where the slow planets are now)",
+         "divisional": "Divisional charts (D9, D10 and others)", "ashtakavarga": "Ashtakavarga (points per sign)", "jaimini": "Jaimini (karakamsha)", "lal_kitab": "Lal Kitab"}
+
+
+def verse_index(data):
+    """id -> printed verse row of granth_readings (data version 4)"""
+    g = data.get("granth_readings") or {}; v = g.get("views") or {}
+    rows = [r for x in (g.get("planets") or {}).values() for r in x["rows"]] + [r for k in ("lagna", "combinations", "period") for r in g.get(k) or []]
+    rows += [r for k in ("birth_day", "gochar") for r in v.get(k) or []] + [r for h in v.get("houses") or [] for r in h["verses"]]
+    return {r["id"]: r for r in rows}
+
+
+def view_rows(data):
+    return {r["id"]: r for x in ((data.get("granth_readings") or {}).get("view_remedies") or {}).values() for r in x["rows"]}
+
+
+def _items(ch):
+    """(section name, planet or None, item) for every item: planet sections first, then the other views"""
+    for s in ch.get("planets", []):
+        for it in s["items"]: yield s["planet"], s["planet"], it
+    for s in ch.get("views", []):
+        for it in s["items"]: yield f"view {s['view']}", None, it
+
+
+def check_readings(data, ch):
+    """Owner, 23 Dec 2026: "Add complete proper readings from the granths" and every side of the chart, not planets only.
+    Applies to chains written for data version 4."""
+    err, V, G = [], verse_index(data), {**granth_index(data), **view_rows(data)}
+    for s in ch.get("planets", []):
+        g = s.get("granth_says") or {}
+        if len(str(g.get("text", "")).split()) < 25:
+            err.append(f"{s['planet']}: 'granth_says' (what the books say, in plain words) is missing or under 25 words")
+        if len(g.get("verses") or []) < 3:
+            err.append(f"{s['planet']}: 'granth_says' must cite at least 3 verse ids from granth_readings")
+        for i in g.get("verses") or []:
+            if i not in V: err.append(f"{s['planet']}: verse '{i}' is not in granth_readings")
+            elif not _ref_in(V[i]["ref"], g.get("text", "")): err.append(f"{s['planet']}: 'granth_says' does not name {V[i]['ref']} ({i})")
+    have = {s["view"]: s for s in ch.get("views", [])}
+    for k in VIEWS:
+        if k not in have or not have[k].get("items"):
+            err.append(f"view '{k}' has no item: every side of the chart must be read")
+    for s in ch.get("views", []):
+        if s["view"] not in VIEWS:
+            err.append(f"unknown view '{s['view']}'"); continue
+        for n, it in enumerate(s["items"], 1):
+            tag = f"view {s['view']} item {n} ({it.get('title', '')[:40]})"
+            for f in ("notice", "cause", "rule"):
+                if len(str(it.get(f, "")).split()) < MIN_WORDS: err.append(f"{tag}: '{LABEL[f]}' missing or under {MIN_WORDS} words")
+            if it.get("kind") not in ("problem", "strength"): err.append(f"{tag}: kind must be problem or strength")
+            if it.get("rule") and not SOURCE.search(it["rule"]): err.append(f"{tag}: rule names no book or engine rule")
+            if not it.get("verses") and not it.get("refs"): err.append(f"{tag}: needs 'verses' (granth_readings ids) or 'refs' into the data")
+            for i in it.get("verses") or []:
+                if i not in V: err.append(f"{tag}: verse '{i}' is not in granth_readings")
+                elif not _ref_in(V[i]["ref"], it.get("rule", "")): err.append(f"{tag}: the rule does not name {V[i]['ref']} ({i})")
+            for r in it.get("refs") or []:
+                try: _get(data, r)
+                except Exception: err.append(f"{tag}: ref '{r}' not in data")  # noqa: BLE001
+            if it["kind"] == "problem":
+                for f in ("solution", "helps", "chosen"):
+                    if len(str(it.get(f, "")).split()) < MIN_WORDS: err.append(f"{tag}: '{LABEL[f]}' missing or under {MIN_WORDS} words")
+            err += _granth_item(tag, it, G, None)
+    return err
+
+
+def _granth_item(tag, it, G, p):
+    """the solution rules shared by planet items and view items"""
+    err = []; ids = it.get("granth") or []
+    sol = f"{it.get('solution', '')} {it.get('so', '')}"
+    if it["kind"] == "problem" and not ids and len(str(it.get("granth_none", "")).split()) < MIN_WORDS:
+        err.append(f"{tag}: a problem needs 'granth' (ids from cards.<P>.granth_remedies) or 'granth_none' (why the books give nothing usable)")
+    for i in ids:
+        if i not in G:
+            err.append(f"{tag}: granth id '{i}' is not in the data"); continue
+        if not _ref_in(G[i]["ref"], sol):
+            err.append(f"{tag}: the solution does not name the verse of {i} ({G[i]['ref']})")
+        if G[i]["status"] == "held" and not re.search(r"\b(held|holds|waits?|not now)\b", sol, re.I):
+            err.append(f"{tag}: {i} is held back by the balance, and the solution does not say so")
+    nums = {G[i]["weight"] for i in ids if i in G}
+    for m in re.finditer(r"\bweight (\d+)", f"{sol} {it.get('chosen', '')}"):
+        if int(m.group(1)) not in nums:
+            err.append(f"{tag}: weight {m.group(1)} is not the weight of a remedy cited there ({sorted(nums)})")
+    for a in it.get("acts", []):
+        if a.get("when") == "never" or a.get("type") == "vastu" or it["kind"] == "plan" and a.get("type") == "conduct":
+            continue
+        g = G.get(a.get("id"))
+        if not g:
+            err.append(f"{tag}: act '{a.get('name')}' has no granth remedy 'id'; a habit goes in 'support', never in the solution")
+        elif g["status"] == "held":
+            err.append(f"{tag}: act '{a.get('name')}' uses {a['id']}, which the balance holds back ({g['held_why']})")
+        elif a["type"] != g["kind"] or g.get("planet") and a.get("planet", p) != g["planet"]:
+            err.append(f"{tag}: act '{a.get('name')}' must be type {g['kind']}" + (f" for {g['planet']}" if g.get("planet") else ""))
+    return err
+
+
 def _ref_in(ref, text):
     """the solution names the verse: the first book + verse of the row's ref must stand in the text"""
     norm = lambda s: re.sub(r"[^a-z0-9.\-]+", " ", s.lower()).strip()  # noqa: E731
@@ -65,32 +161,8 @@ def check_granth(data, ch):
         p, used = s["planet"], set()
         for n, it in enumerate(s["items"], 1):
             tag = f"{p} item {n} ({it.get('title', '')[:40]})"
-            ids = it.get("granth") or []
-            used |= set(ids)
-            sol = f"{it.get('solution', '')} {it.get('so', '')}"
-            if it["kind"] == "problem" and not ids and len(str(it.get("granth_none", "")).split()) < MIN_WORDS:
-                err.append(f"{tag}: a problem needs 'granth' (ids from cards.<P>.granth_remedies) or 'granth_none' (why the books give nothing usable)")
-            for i in ids:
-                if i not in G:
-                    err.append(f"{tag}: granth id '{i}' is not in the data"); continue
-                if not _ref_in(G[i]["ref"], sol):
-                    err.append(f"{tag}: the solution does not name the verse of {i} ({G[i]['ref']})")
-                if G[i]["status"] == "held" and not re.search(r"\b(held|holds|waits?|not now)\b", sol, re.I):
-                    err.append(f"{tag}: {i} is held back by the balance, and the solution does not say so")
-            nums = {G[i]["weight"] for i in ids if i in G}
-            for m in re.finditer(r"\bweight (\d+)", f"{sol} {it.get('chosen', '')}"):
-                if int(m.group(1)) not in nums:
-                    err.append(f"{tag}: weight {m.group(1)} is not the weight of a remedy cited there ({sorted(nums)})")
-            for a in it.get("acts", []):
-                if a.get("when") == "never" or a.get("type") == "vastu" or it["kind"] == "plan" and a.get("type") == "conduct":
-                    continue
-                g = G.get(a.get("id"))
-                if not g:
-                    err.append(f"{tag}: act '{a.get('name')}' has no granth remedy 'id'; a habit goes in 'support', never in the solution")
-                elif g["status"] == "held":
-                    err.append(f"{tag}: act '{a.get('name')}' uses {a['id']}, which the balance holds back ({g['held_why']})")
-                elif a["type"] != g["kind"] or a.get("planet", p) != g["planet"]:
-                    err.append(f"{tag}: act '{a.get('name')}' must be type {g['kind']} for {g['planet']}")
+            used |= set(it.get("granth") or [])
+            err += _granth_item(tag, it, G, p)
         top = next((x for x in data["cards"][p]["granth_remedies"] if x["status"] == "allowed"), None)
         if top and not any(i in used for i in [x["id"] for x in data["cards"][p]["granth_remedies"] if x["status"] == "allowed" and x["weight"] == top["weight"]]):
             err.append(f"{p}: the heaviest allowed remedy ({top['id']}, weight {top['weight']}) is used in no item")
@@ -207,22 +279,35 @@ def check(data, ch):
         for m in STRENGTH_NUM.finditer(text):
             if abs(float(m.group(1)) - (card.get("S") or 0)) > 0.005:
                 err.append(f"{p}: text says strength {m.group(1)}, engine S is {card.get('S')}")
+    for s in ch.get("views", []):
+        for it in s["items"]:
+            for a in it.get("acts", []):
+                if a.get("type") not in ACT_TYPES or a.get("when") not in WHEN or a.get("type") in ("gem", "daan") and a["when"] != "never":
+                    err.append(f"view {s['view']}: bad act {a}"); continue
+                if a["type"] in ("prayer", "puja") and a["when"] == "now" and not a.get("instead_of"):
+                    row = f"{a.get('name')} ({a.get('planet')})"
+                    if row not in prayers_now:
+                        prayers_now.append(row)
     # facts about the person that are not in the chart (work, family, situation) must be declared, never slipped in
     ctx = ch.get("context", [])
     for c in ctx:
         if not c.get("fact") or not c.get("source"):
             err.append(f"context entry needs 'fact' and 'source' (where it came from): {c}")
     words = PERSONAL + [w.lower() for c in ctx for w in c.get("words", [])]
-    for s in ch.get("planets", []):
-        for n, it in enumerate(s["items"], 1):
+    for sec in dict.fromkeys(x[0] for x in _items(ch)):
+        for n, it in enumerate([x[2] for x in _items(ch) if x[0] == sec], 1):
             txt = " ".join(str(v) for v in it.values() if isinstance(v, str)).replace("Tarot Talk", "")
             hit = sorted({w for w in words if re.search(r"\b" + w + r"\b", txt, re.I)})
             if hit and not it.get("uses_context"):
-                err.append(f"{s['planet']} item {n}: mentions {hit} (not from the chart); declare it in 'context' and set uses_context")
+                err.append(f"{sec} item {n}: mentions {hit} (not from the chart); declare it in 'context' and set uses_context")
             if it.get("uses_context") and not ctx:
-                err.append(f"{s['planet']} item {n}: uses_context but the 'context' list is empty")
+                err.append(f"{sec} item {n}: uses_context but the 'context' list is empty")
     if chains_version(ch) >= 3:
         err += check_granth(data, ch)
+        if chains_version(ch) >= 4:
+            err += check_readings(data, ch)
+        elif data.get("granth_readings"):
+            warn.append("chains were written before data version 4: the granth readings and the other views of the chart are not checked")
     elif data["cards"]["Sun"].get("granth_remedies"):
         warn.append("chains were written before data version 3: their solutions are not checked against the granth remedies")
     blob = json.dumps(ch, ensure_ascii=False)
@@ -268,6 +353,97 @@ def granth_table(rows, n=6):
     return o + ([f"", f"{left} more, none heavier than the first six, {'is' if left == 1 else 'are'} not shown."] if left > 0 else []) + [""]
 
 
+def _cell(t):
+    return str(t).replace("|", "/")
+
+
+def verse_table(rows, n=None):
+    o = ["| Weight | Book and verse | Why it applies to you | What it says |", "|---|---|---|---|"]
+    o += [f"| {r['weight']} | {_cell(r['ref'])} | {_cell(r['cause'][:1].upper() + r['cause'][1:])} | {_cell(r['text'])}{' †' if r.get('cut') else ''} |" for r in rows[:n]]
+    return o + [""]
+
+
+def says(data, p, s):
+    """what the books say about one planet: the written reading, what books agree on, and the heaviest verses"""
+    g = data["granth_readings"]["planets"][p]; t = s["granth_says"]
+    o = [f"### What the granths say about your {p}", "", t["text"], ""]
+    if g["agree"]:
+        o += ["**Where two or more books say the same thing:**", ""]
+        o += [f"- {a['en']} ({len(a['books'])} books: {', '.join(a['refs'][:4])}{' and more' if len(a['refs']) > 4 else ''})" for a in g["agree"][:5]] + [""]
+    rows = g["rows"]; top = [r for r in rows if r["id"] in t["verses"]]
+    top += [r for r in rows if r not in top][:max(0, 8 - len(top))]
+    o += verse_table(sorted(top, key=lambda r: (-r["weight"], r["ref"])))
+    return o + ([f"{len(rows) - len(top)} more verses for {p} are in the list of all verses.", ""] if len(rows) > len(top) else [])
+
+
+def view_facts(data, k):
+    """the computed table of a view: never typed by hand"""
+    g = data["granth_readings"]; v = g["views"]
+    if k == "houses":
+        o = ["| House | Life area | Sign and lord | Lord sits in | Planets there | Points | Main verse for the lord |", "|---|---|---|---|---|---|---|"]
+        for h in v["houses"]:
+            r = h["verses"][0] if h["verses"] else None
+            o.append(f"| {h['house']} | {h['area']} | {h['sign']}, {h['lord']} | house {h['lord_house']} | {', '.join(h['occupants']) or 'none'} | {h['points']} ({h['points_band']}) | {_cell(r['text']) + ' (' + r['ref'] + ')' if r else 'only a sensitive verse; private report'} |")
+        return o + [""]
+    if k == "divisional" and v.get("vargas"):
+        d9, d10 = v["vargas"]["D9"], v["vargas"]["D10"]
+        f = lambda x: f"{x['sign']}, house {x['house']}" + (f" ({x['dignity']}{' sign' if x['dignity'] == 'own' else ''})" if x["dignity"] else "")  # noqa: E731
+        return [f"D9 rises in {d9['lagna']}, D10 rises in {d10['lagna']}.", "", "| Planet | D9 (marriage, inner strength) | D10 (work) |", "|---|---|---|"] + [f"| {p} | {f(d9['planets'][p])} | {f(d10['planets'][p])} |" for p in PLANETS] + [""]
+    if k == "gochar":
+        return ["| Planet | Now in | House from your birth Moon | Good places (Jyotish Sarva Sangrah p.51) | Points of that sign |", "|---|---|---|---|---|"] + [
+            f"| {x['planet']} | {x['sign']} | {x['from_moon']} ({'good' if x['good'] else 'not a good place'}) | {', '.join(map(str, x['good_places']))} | {x['points']} |" for x in v["gochar_places"]] + [""]
+    if k == "birth_day":
+        return ["| Limb | Yours | What Mansagari says |", "|---|---|---|"] + [f"| {x['limb'].replace('_', ' ')} | {x['name']} | {_cell(x['text'])}{' †' if x['cut'] else ''} |" for x in v["birth_day"]] + [""]
+    if k == "ashtakavarga":
+        return ["| House | Sign | Points | Reading (BPHS 72.6) |", "|---|---|---|---|"] + [f"| {h['house']} ({h['area']}) | {h['sign']} | {h['points']} | {h['points_band']}{', over 40' if h['over_40'] else ''} |" for h in v["houses"]] + [""]
+    rows = {"lagna": v["lagna"], "combinations": v["combinations"], "dasha": v["dasha"], "jaimini": v["jaimini"], "lal_kitab": v["lal_kitab"]}[k]
+    return verse_table(sorted(rows, key=lambda r: (-r["weight"], r["ref"])), 8) + ([f"{len(rows) - 8} more are in the list of all verses.", ""] if len(rows) > 8 else [])
+
+
+def render_views(data, ch):
+    R = data["granth_readings"]["view_remedies"]; o = ["# The same chart from ten other sides", "", ch.get("views_intro", ""), ""]
+    call = data["granth_readings"]["views"]["points_to"]
+    if call:
+        o += ["## Which planets these sides point to", "", "A planet is counted for a side when it is the lagna lord or sits in the lagna, rules a house with under 25 points, is part of a hard combination, runs the present period, or is in an adverse passage. This is the engine's tally, not a verse.", "", "| Planet | Sides that name it | Its heaviest granth remedy | Now? |", "|---|---|---|---|"]
+        for p in sorted(PLANETS, key=lambda p: (-sum(p in x for x in call.values()), PLANETS.index(p))):
+            on = [k for k, x in call.items() if p in x]
+            if on:
+                g = data["cards"][p]["granth_remedies"][0]
+                o.append(f"| {p} | {', '.join(k.replace('_', ' ') for k in VIEWS if k in on)} | {_short(re.sub(r' *[(][^)]*[)]', '', g['step']), 110)} ({g['ref'].split(';')[0]}, weight {g['weight']}) | {'Allowed' if g['status'] == 'allowed' else 'Held back'} |")
+        o.append("")
+    for s in ch["views"]:
+        k = s["view"]
+        o += [f"## {VIEWS[k]}", "", s.get("summary", ""), ""] + view_facts(data, k)
+        cnt = {"problem": 0, "strength": 0}
+        for it in s["items"]:
+            cnt[it["kind"]] += 1
+            o += [f"### {it['kind'].title()} {cnt[it['kind']]}: {it['title']}", ""] + [f"- **{LABEL[f]}:** {it[f]}" for f in CHAIN if it.get(f)]
+            if it["kind"] == "strength" and not it.get("solution"): o.append("- **Solution:** none needed. This is a strength to keep.")
+            o.append("")
+        r = R.get(k)
+        if r:
+            if r["rows"]:
+                o += ["**What the granths give for this side, heaviest first**", "", "| Weight | What the book gives | Book and verse | Now? |", "|---|---|---|---|"]
+                o += [f"| {x['weight']} | {_cell(x['step'])} | {x['ref']} | {'Allowed' if x['status'] == 'allowed' else 'Held back: ' + x['held_why']} |" for x in r["rows"]] + [""]
+            if r["none"]: o += [f"**Granth remedy:** {r['none']}", ""]
+    return o
+
+
+def annex(data):
+    """every printed verse of the chart, planet by planet and view by view"""
+    g = data["granth_readings"]; v = g["views"]; n = g["summary"]; skip = n["not_printed"]
+    say = {"modern": "from modern books", "more_conditions": "ask for a further condition the chart does not clearly meet", "sensitive": "speak only of death, illness, family harm or private matters",
+           "case_verse": "Nadi verses or worked example charts", "absence": "say only what is missing", "other_subject": "written for questions, buildings or choosing dates"}
+    tot = {k: sum(x for kk, x in skip.items() if kk in (k, "period_" + k)) for k in say}
+    o = [f"# All granth verses for {data['meta']['name']}", "",
+         f"{n['total']} verses, heaviest first. Each line is a short English meaning, not the Sanskrit. A † means part of the verse is left out here because it speaks of illness, death, family harm or another private matter.", "",
+         "Not listed: " + "; ".join(f"{x} {say[k]}" for k, x in tot.items() if x) + ".", "",
+         "The weight (0 to 100) = how old and trusted the book is × how directly the verse names your placement × how far the planet's strength supports it × how many books agree. It is the engine's own scale, not a verse, and not a chance that it comes true.", ""]
+    for p in PLANETS: o += [f"## {p}", ""] + verse_table(g["planets"][p]["rows"])
+    for t, k in (("Lagna", "lagna"), ("Combinations (yogas, two planets together, aspects)", "combinations"), ("Period running now", "period")): o += [f"## {t}", ""] + verse_table(g[k])
+    return "\n".join(o + ["## Passages now (gochar)", ""] + verse_table(v["gochar"])) + "\n"
+
+
 def render(data, ch):
     cards = data["cards"]; m = data["meta"]
     o = [f"# {ch.get('title') or m['name'] + ': every planet, good and bad side, from the engine'}", ""]
@@ -301,6 +477,8 @@ def render(data, ch):
         o += ["## How the remedies are weighed", "", ch["weights_note"], ""]
     for s in ch["planets"]:
         o += [f"## {s['planet']}: {s['title']}", "", s.get("summary", ""), ""]
+        if chains_version(ch) >= 4:
+            o += says(data, s["planet"], s)
         if chains_version(ch) >= 3:
             o += [f"**What the granths give for {s['planet']}, heaviest first**", ""] + granth_table(cards[s["planet"]]["granth_remedies"])
         cnt = {"problem": 0, "strength": 0}
@@ -317,6 +495,8 @@ def render(data, ch):
                 o += [f"### {it['title']}", ""]
                 o += [f"- **{LABEL[f]}:** {it[f]}" for f in ("cause", "rule", "so") if it.get(f)]
             o.append("")
+    if chains_version(ch) >= 4:
+        o += render_views(data, ch)
     if ch.get("yogas"):
         o += ["## Combinations (yogas) and where their steps are", "", ch.get("yoga_intro", ""), "",
               "| Yoga | Cause in your chart | Rule | What it promises | Steps that activate it |", "|---|---|---|---|---|"]
@@ -382,7 +562,12 @@ def scaffold(data):
         secs.append({"planet": p, "title": "TODO short title", "_facts": {k: c.get(k) for k in ("sign", "house", "dignity", "owns", "joined", "S", "E", "role")} | {
                      "action": b.get("action"), "dose": b.get("dose"), "prayer_ok": b.get("prayer_ok"), "daan_ok": b.get("daan_ok"), "borderline": b.get("borderline")},
                      "summary": "TODO where it sits, what it rules, strength, for/against, in plain words", "items": items})
-    return {"meta": {"data_version": 3 if cards["Sun"].get("granth_remedies") else 2 if data.get("connected") else 1},
+    if data.get("granth_readings"):
+        for x in secs:
+            x["granth_says"] = {"text": "TODO what the books say about this planet here, in plain words: what they agree on, what they dispute; name each verse cited", "verses": ["TODO ids from granth_readings.planets.<P>.rows"]}
+    views = [{"view": k, "summary": "TODO what this side of the chart looks at, one or two sentences", "items": [dict(kind="TODO problem or strength", title="TODO", **T, verses=["TODO granth_readings ids named in the rule"],
+              granth=["TODO ids from cards.<P>.granth_remedies or granth_readings.view_remedies, or remove and give granth_none"], acts=[], refs=["granth_readings.views"])]} for k in VIEWS] if data.get("granth_readings") else []
+    return {"views_intro": "TODO", "views": views, "meta": {"data_version": 4 if views else 3 if cards["Sun"].get("granth_remedies") else 2 if data.get("connected") else 1},
             "title": f"{data['meta']['name']}: every planet, good and bad side, from the engine",
             "intro": "TODO birth line, lagna, Moon sign, current period, and the start plan (start_with) in one paragraph",
             "weights_note": "TODO the four parts of the weight in plain words (engine/granth_remedies.py), and that it ranks remedies, it is not a chance of success",
@@ -395,13 +580,16 @@ def main(a):
         json.dump(scaffold(json.load(open(a[1]))), open(a[2], "w"), indent=1, ensure_ascii=False)
         print("wrote", a[2], "- fill every TODO, move each _place_me finding into an item, yogas or dropped, then delete _place_me and _facts")
         return 0
+    if len(a) == 3 and a[0] == "annex":
+        open(a[2], "w").write(annex(json.load(open(a[1])))); print("wrote", a[2])
+        return 0
     if len(a) < 3 or a[0] not in ("check", "render", "scaffold"):
         sys.exit(__doc__)
     data = json.load(open(a[1])); ch = json.load(open(a[2]))
     err, warn, pn = check(data, ch)
     for w in warn: print("warn:", w)
     for e in err: print("FAIL:", e)
-    n = sum(len(s["items"]) for s in ch.get("planets", []))
+    n = len(list(_items(ch)))
     print(f"{'FAILED' if err else 'PASSED'}: {len(err)} failures, {len(warn)} warnings, {n} items, prayers now: {pn}")
     if err:
         return 1

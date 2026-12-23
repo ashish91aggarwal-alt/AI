@@ -20,6 +20,9 @@ What this report knew about you besides your chart       (only if `context` is n
 ## <Planet>: <short title>                                (order: protect, strengthen, channel, calm; higher S first)
 <summary: sign, house, lordships, strength, for/against, in plain words>
 
+### What the granths say about your <Planet>              (`granth_says`: good and hard verses, then a fair reading)
+| Weight | Book and verse | Cause | What it says |          (generated from granth_readings.planets.<P>.rows)
+
 | Weight | What the book gives | Book and verse | Now? |    (generated from cards.<P>.granth_remedies)
 
 ### Problem n / Strength n: <plain-words name>  [*(uses what we know about you)*]
@@ -33,6 +36,12 @@ What this report knew about you besides your chart       (only if `context` is n
 
 ### Why no <gem / daan / puja> for <Planet>              (one per planet that people commonly give these for)
 - Cause in your chart · Rule (balance rule) · So: now / next / later / not at all
+
+# The same chart from ten other sides                     (`views`: lagna, houses, combinations, birth day, dasha,
+                                                           gochar, divisional, ashtakavarga, jaimini, lal kitab)
+## <Side>
+<summary> · <facts table, generated> · the same Problem / Strength chains
+What the granths give for this side, or a line saying that they give no remedy   (generated from view_remedies)
 
 ## Combinations (yogas) and where their steps are
 | Yoga | Cause in your chart | Rule | What it promises | Steps that activate it |

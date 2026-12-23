@@ -89,6 +89,25 @@ with its `parts` (the chart's call x the book x the fit x agreement), and `statu
 - List the held remedies in a "For you to decide" section (`left_out_title`), so the person sees where the balance and the books differ.
 - Remedy paths, home corners and other habit findings can be `dropped` with that reason.
 
+## Granth readings and the ten other sides (data version 4, 23 Dec 2026)
+
+Owner: "Add complete proper readings from the granths", then "Is only by planets complete path?" and "Add all". `padmini_data.py` now writes `granth_readings` (from `astro-engine/engine/granth_readings.py`):
+- `planets.<P>.rows[]`: every old-book verse that fires for the planet: `ref`, `cause`, `text` (English meaning), `weight` (its parts in `parts`), `cut` (a private clause was left out). `lagna`, `combinations` and `period` hold the rest. `summary` counts what is printed and what is not, with the reason.
+- `views`: ten sides: `lagna`, `houses`, `combinations`, `birth_day`, `dasha`, `gochar`, `divisional`, `ashtakavarga`, `jaimini`, `lal_kitab`.
+- `view_remedies.<view>`: `rows` (granth remedies for that side, ids `view:<view>:<x>`) and `none` (a sentence for a side where the books give no remedy).
+
+The gate, for `data_version` 4:
+- Every planet section has `granth_says`: `{"text": prose of 25 words or more that names at least 3 verses, "verses": [row ids]}`. Quote good and hard verses, say where books disagree, and end with a fair reading.
+- `views` covers all ten sides, each with a `summary` and at least one item. Items follow the same chain rules as planet items. A problem takes `granth` ids from the planets or from `view_remedies`, or `granth_none`.
+- Prayers in the sides count toward the same two-prayer cap.
+
+Rules the gate cannot check:
+- Say only what the row's `text` says. If a verse is for another condition than your cause (D9 against D10, 12th from the Sun against the 12th house), name that condition.
+- Do not say "all books agree" without counting the rows.
+- `views.points_to` is the engine's tally, not a verse. Say so.
+- By the panchang, a birth before sunrise belongs to the day before.
+- `padmini_build.py annex DATA OUT.md` writes every verse. Put it in its own tab or doc beside the report.
+
 ## The connected layer (data version 2, 21 Dec 2026)
 
 Owner: "connect everything with kundli, padmini and the 50-year report". `padmini_data.py` now also writes `connected`
@@ -126,6 +145,7 @@ balance rules as every other prayer or daan (prayer_ok, daan_ok, two-prayer cap)
  "intro": "Birth line + one sentence on what the doc is",
  "planets": [
   {"planet": "Saturn", "title": "your strongest helper", "summary": "where it sits, what it rules, S, for/against",
+   "granth_says": {"text": "what the granths say about this planet here, with verses", "verses": ["row ids"]},
    "items": [
     {"kind": "problem|strength",
      "title": "plain-words name of the problem or strength",
@@ -145,6 +165,8 @@ balance rules as every other prayer or daan (prayer_ok, daan_ok, two-prayer cap)
     {"kind": "plan", "title": "Why no <gem>, daan or puja for <planet>", "cause": "...", "rule": "...", "so": "...", "acts": [], "refs": []}
    ]}
  ],
+ "views_intro": "...",
+ "views": [{"view": "lagna", "summary": "what this side is", "items": ["same shape as planet items"]}],
  "yogas": [{"name": "...", "cause": "...", "rule": "...", "promise": "...", "steps": "which items activate it", "covers": ["yoga:..."]}],
  "yoga_intro": "...", "yoga_note": "...",
  "dropped": [{"covers": ["yoga:Paasha|"], "why": "the reason the engine cannot complete a chain for it"}],
@@ -182,6 +204,6 @@ balance rules as every other prayer or daan (prayer_ok, daan_ok, two-prayer cap)
 | File | What it does |
 |---|---|
 | `padmini_data.py` | Engine to one deterministic JSON |
-| `padmini_build.py` | `scaffold` (the template as a TODO skeleton), `check` (the gate) and `render` (Markdown in a fixed layout) |
+| `padmini_build.py` | `scaffold` (the template as a TODO skeleton), `check` (the gate), `render` (Markdown in a fixed layout) and `annex` (every granth verse as Markdown) |
 | `TEMPLATE.md` | The report's fixed shape and the rules for filling it (no readings or verses in it) |
 | `test_padmini.py` | Gate tests. They need the private example, and skip without it: `PADMINI_EXAMPLE=... python -m pytest tarot-talk/padmini/test_padmini.py` |
