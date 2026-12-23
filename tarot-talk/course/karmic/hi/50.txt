@@ -1,20 +1,107 @@
-@ch 50 | Books aur words | Yahan aapko rules ke peeche ki books aur har special word ka matlab milta hai.
-@can rule ko uski book mein dhoondh payenge; client ko har special word samjha payenge
-## Rules ke peeche ki books
-"Modern practice" har us line ke paas likha hai jo aaj ke teachers ke experience se aati hai, purane text se nahi. "Extended" word ka matlab hai ki purana rule chhota hai aur uska matlab modern life ke words mein likha gaya hai.
-| Book | Is course ko kya deti hai |
-| Brihat Parashara Hora Shastra | Yeh soul planet, Karakamsha, house lords, dashas aur ascetics deti hai. |
-| Jaimini Upadesa Sutras | Yeh soul planet aur chosen deity deti hai. |
-| Phaladeepika, Saravali and Jataka Parijata | Yeh houses mein planets, family aur D60 deti hain. |
-| Jataka Tattva and Hora Ratnam | Yeh D60, vargottama aur khaas states deti hain. |
-| Horasara and Hora Sara | Yeh dashas aur D9 deti hain. |
-| Brihat Jataka and Brihat Samhita | Yeh nakshatras aur ascetics deti hain. |
-| Bhrigu Sutras and Chamatkar Chintamani | Yeh houses mein planets deti hain. |
-| Bhrigu Nandi Nadi | Yeh Shani ko kaam ki tarah aur uske paas ke signs deti hai. |
-| Lal Kitab, 1941 and 1952 | Yeh family debts aur planets ki ages deti hai. |
-| H. N. Katwe, Adhyatma Jyotish Vichar | Yeh seekers aur deities deti hai. |
-| Manusmriti and Yajnavalkya Smriti | Yeh free aur simple practices deti hain. |
-| P. V. R. Narasimha Rao, Lessons on Vedic Astrology | Yeh D60 ki limits deti hai. |
+@ch 50 | Two clients: shaadi aur in-laws | Ek woman apni mother-in-law ki wajah se pareshan hain, aur ek man do engagements tootne ke baad shaadi ka wait kar rahe hain. Aap bond ko bina blame aur bina promise ke padhte hain.
+@can partner ki family ke houses padh payenge; shaadi ke question ka answer bina promise ke de payenge; safety se shuru kar payenge; present insaan ke baare mein hi bol payenge
+| House | Insaan | Kaise milta hai |
+| 7 | Yeh partner ko dikhata hai. | Yeh house 1 ke opposite hai. |
+| 8 | Yeh partner ki family aur unka paisa dikhata hai. | Yeh house 7 se second house hai. |
+| 10 | Yeh partner ki mother ko dikhata hai. | Yeh house 7 se fourth house hai. |
+| 3 | Yeh partner ke father ko dikhata hai. | Yeh house 7 se ninth house hai. |
+!caution Aap client ka apna chart aur client ka apna part hi padhte hain. Jo mother-in-law room mein nahi hain, unka character aap kabhi describe nahi karte.
+@client rekha | Rekha, 37, Lucknow mein do bachchon ki mother | Meri mother-in-law mujhe accept kyun nahi karti?
+%step ask
+Rekha ki shaadi ko twelve saal hue hain. Woh husband, do bachchon aur husband ke parents ke saath rehti hain. Roz unhe sunna padta hai ki woh achha khaana nahi banati, zyada kharch karti hain aur bachchon ko galat tareeke se bada kar rahi hain. Woh poochhti hain ki kya unhone pehli life mein mother-in-law ke saath kuch kiya tha. Chart se pehle aap three questions poochhte hain: "Kya koi aapko maarta ya threat deta hai? Kya koi aapka paisa leta hai ya aapke parents se aur maangta hai? Kya aap free hokar ghar se nikal aur phone kar sakti hain?" Woh kehti hain ki bas words hain, aur woh bahar jaane ke liye free hain. Isliye aap padh sakte hain.
+!caution Agar ek bhi answer se aapko chinta ho, to chart band kijiye. 181 ya 112 dijiye, aur 15100 par free legal help ke baare mein batayiye.
+%step make
+%make chart=rekha
+%step read
+### Leader
+%reading list=soul-venus,soul-house,soul-state,soul-combinations rows=2,17,19,30,32
+Shukra Atmakaraka hai aur house 10 ka lord bhi, jo partner ki mother ka house hai. Woh house 12 mein weak hai. Rekha chup rehkar bahut deti hain, aur ummeed karti hain ki koi notice karega.
+### Bond
+%reading chart=rekha list=axis-1-7,axis-combinations-1,with-rahu
 ===
-## Glossary
-%glossary
+Husband asli support hain, kyunki house 7 ka lord strong hai. Answer ke liye yeh important hai. Rasta unhi se hokar jaata hai.
+### Woh kya uthati hain
+%reading chart=rekha list=lord-1,lord-12,saturn-state,saturn-1-6-combinations,pair-combinations
+===
+### Family
+%reading chart=rekha list=family-debts,mother-line
+Lal Kitab yahan four debts dikhati hai. House 12 mein Surya aur Mangal hain, isliye rule unki baat karne deta hai. Aap unhe yeh debts gin kar nahi batate. Remedy ke liye aap ek rakhte hain: family ki women ko thank you.
+%step dasha
+%dashas chart=rekha
+%reading list=dasha-lord,dasha-pair rows=1,3,10,16
+House 7 mein Rahu partnership aur anjaan customs ka subject laata hai. Ketu March 2027 tak kuch close karta hai. Uske baad Shukra ki antardasha shuru hoti hai aur three saal chalti hai. Shukra soul planet aur house 10 ka lord hai. Subject khatam nahi hoga, aur Rekha usmein apni voice paayengi.
+===
+%step gochar
+%gochar chart=rekha
+%reading list=gochar-saturn,gochar-jupiter,gochar-nodes,gochar-combinations,other-returns,return-combinations rows=4,21,30,40,42,50,54
+Rahu September 2026 mein apni birth wali jagah par wapas aaya, aur Ketu in dinon Shukra ke upar se guzarta hai. Yeh loud month hai. Bade jhagde ke liye yeh bura month hai, aur plan ke liye achha. Guru unke house 1 ke sign mein hai, isliye achhi salah paas hai.
+%step weigh
+| Theme | Lines | Points | Decision |
+| Chup rehkar dena | Weak Shukra house 12 se lead karta hai, aur house 1 ka lord bhi wahan hai. | −3 aur −3 | Yeh main theme hai. |
+| Partner jo unke saath khada ho sakta hai | Rahu house 7 mein hai, aur uska lord strong hai. | +4 | Yeh support hai. |
+| Matlab ke saath patience | Strong Shani house 5 mein hai, aur Guru use dekhta hai. | +4 aur +4 | Yeh gift hai, aur bachche ise feel karte hain. |
+Support husband se, unki patience se aur bachchon se aata hai. Pressure unke chup rehne se aata hai. Isliye pehla step ek clear sentence hai, jo husband ke saath milkar bola jaaye.
+===
+%step answer
+!ask Woh mujhe accept kyun nahi karti? :: Unka chart yahan nahi padha ja sakta, kyunki woh yahan nahi hain. Aapke chart mein aisa insaan dikhta hai jo bahut karta hai aur bolta nahi. Jab koi nahi sunta ki aapko kya chahiye, to log sochte hain ki aapko kuch nahi chahiye.
+!ask Kya maine pehli life mein unke saath kuch kiya tha? :: Koi past life prove nahi kar sakta, aur koi chart guilt nahi dikhata. Bond aapko purana aur heavy lagta hai. Important question yeh hai ki aap is month kya badalna chahti hain.
+!ask Kya hum apne alag ghar mein rehne jaayein? :: Chart dikhata hai ki apna ghar aapko shaanti dega, kyunki house 4 ka lord door house 12 mein hai. Decision aap dono ka hai, aur aapki savings ka bhi. March 2027 ke baad iski baat numbers ke saath kijiye.
+!ask Yeh kab aasan hoga? :: Sabse loud time March 2027 mein khatam hota hai. Uske baad aapke paas three saal hain jinmein apni baat bolna aasan hai. Aapke words ke bina yeh nahi hoga.
+%step remedy
+Question practice husband ke support par fit hoti hai, aur Rekha ki chuppi ko kholti hai.
+%pick ask-inlaws :: Is chart mein husband support hain. Woh ek chhoti wish se shuru karti hain, jaise yeh ki bachchon ke saamne koi unhe correct na kare. || pray-mars-odd :: Woh har shaam pray karti hain. Mangal Aquarius mein hai, jo unke Karakamsha se pehle wala sign hai.
+%step close
+!example "Rekha, aapne twelve saal is ghar ko uthaya hai, aur yeh bahut badi baat hai. Ek sentence chuniye jo aap bolna chahti hain. Use shaant time par boliye, husband ko saath mein lekar. Agar words kabhi maar ya threat ban jaayein, to 181 par call kijiye. 40 din baad hum dekhenge ki kya badla."
+%vs Aap kya keh sakte hain :: Aapko wish rakhne ki permission hai.; Aapke husband aapke saath bol sakte hain.; Respect dono directions mein jaati hai. || Aap kya nahi kehte :: Aap yeh nahi kehte ki mother-in-law karmic enemy hain.; Aap sehte rehne ko duty ki tarah nahi batate.; Aap yeh nahi kehte ki ritual se doosra insaan badal jaayega.
+@client arvind | Arvind, 30, Nagpur mein engineer | Do engagements toot gayi hain. Kya mere chart mein shaadi likhi hai?
+%step ask
+Arvind ki do baar engagement hui. Pehli baar family ne ise khatam kiya, aur doosri baar unhone khud. Ek astrologer ne unse kaha ki unhe Mangal dosha hai aur ritual ke liye paisa dena hoga. Woh poochhte hain ki kya shaadi possible hai, rishta kyun tootta hai, kya dosha sach hai, aur logon se phir kab milna chahiye.
+%step make
+%make chart=arvind
+%step read
+### Leader
+%reading list=soul-mars,soul-house,soul-state rows=2,16,22
+Mangal Atmakaraka hai. Woh birth chart mein debilitated hai aur D9 mein exalted. Arvind gussa andar rakhte hain aur phir achanak chale jaate hain. Age ke saath yeh shaant himmat ban jaata hai.
+### Bond
+%reading chart=arvind list=axis-1-7,axis-combinations-1,saturn-7-12-combinations,node-pair-combinations
+===
+Shani aur Ketu house 7 mein hain, aur Shukra house 12 mein weak hai. Woh love ka wait karte hain, chup rehkar doosre insaan ka test lete hain aur apni wish chhupate hain. House 7 ka lord Guru hai. Woh house 4 mein apne sign mein strong hai, aur is question ke liye yeh chart ki sabse achhi line hai.
+### Pakna
+%reading chart=arvind list=d9-planets,d9-combinations
+%step dasha
+%dashas chart=arvind
+%reading list=dasha-lord,dasha-pair rows=1,3,7,10,17
+House 7 ka lord Guru 30 January 2027 tak antardasha chala raha hai. Phir October 2029 tak Shani aata hai, aur woh house 7 mein hai. Dono periods shaadi ki baat karte hain. Guru door kholta hai, aur Shani serious aur slow step chahta hai.
+===
+%step gochar
+%gochar chart=arvind
+%reading chart=arvind list=saturn-return
+%reading list=gochar-saturn,gochar-jupiter,gochar-nodes,gochar-combinations rows=9,14,29,37
+Shani March 2026 mein apni birth wali jagah par wapas aaya, aur June 2027 tak house 7 se guzarta hai. Is time mein rishta serious hota hai ya use honest form milti hai.
+%step weigh
+| Theme | Lines | Points | Decision |
+| Shaadi ke liye asli support hai | House 7 ka lord Guru strong hai, aur uski dasha chal rahi hai. | +4 aur +4 | Pehle question ka answer haan hai, support hai. |
+| Wait aur test | Shani aur Ketu house 7 mein hain, aur Shukra weak hai. | −4 aur ±2 | Isse tooti hui engagements samajh aati hain. |
+| Gussa jo late aata hai | Weak Mangal chart ko lead karta hai. | −3 | Yeh kaam ka unka apna part hai. |
+Support aur pressure ek doosre ke paas hain. Isliye dono sach hain: shaadi ko support hai, aur use time aur khule words chahiye. Aap kisi saal ka promise nahi karte.
+===
+%step answer
+!ask Kya mere chart mein shaadi likhi hai? :: Aapka chart shaadi ko support karta hai, aur uska promise nahi karta. Koi honest reader iska promise nahi kar sakta. Chart slow shuruaat dikhata hai, aur aisa bond jo age ke saath strong hota hai.
+!ask Rishta do baar kyun toota? :: Chart mein aisa insaan dikhta hai jo chup rehkar test karta hai. Aapko hurt hota hai, aap kuch nahi bolte, aur ek din aap chale jaate hain ya doosra insaan chala jaata hai. Ise badalna seekha ja sakta hai, aur aapka D9 chart dikhata hai ki saalon ke saath yeh better hota hai.
+!ask Kya mujhe Mangal dosha hai, aur kya ritual ke liye paisa dena zaroori hai? :: Lagna se Mangal house 11 mein hai, aur yeh house list mein nahi hai. Asli dosha bhi kabhi kisi insaan ko mana karne ya darr se paisa dene ka reason nahi hota. Apna paisa apne paas rakhiye.
+!ask Mujhe logon se phir kab milna chahiye? :: Aap abhi shuru kar sakte hain. February 2027 se October 2029 tak ka time serious aur slow meetings ko pasand karta hai. Judge karne se pehle three meetings lijiye, aur ek honest wish jaldi boliye.
+%step remedy
+Wait wali question practice aur baar baar rishta tootne wali practice dono fit hoti hain. Pattern do baar dikh chuka hai, isliye aap wahin se shuru karte hain.
+%pick ask-repeat :: Unhone wahi end do baar dekha hai. Paper par unhe dikhta hai ki woh kahan chup ho gaye. || mars :: Woh gussa andar rakhte hain. Movement aur slow answer Mangal ko achhi job dete hain. Yeh woh pehle 40 din ke baad shuru karte hain.
+%step close
+!example "Arvind, aapke chart mein kuch bhi love ko mana nahi karta. Dono kahaniyan likhiye, aur us din par mark lagaiye jab aapne bolna band kiya. Agle insaan ke saath doosri meeting mein ek chhoti wish boliye. 40 din baad wapas aaiye, aur bas woh page saath laaiye."
+!mistake Woman ghar ki problem batati hain, aur aap chart se shuru karte hain. :: Pehle poochhiye ki woh safe hain ya nahi. Safety har line se pehle aati hai.
+!mistake Aap shaadi ka saal batate hain. :: Aisa time batayiye jo serious meetings ko support karta hai, aur kahiye ki yeh promise nahi hai.
+!mistake Aap Mangal dosha se insaan ko darate hain. :: House check kijiye, rule samjhaiye, aur ek dosha ki wajah se kabhi match reject mat kijiye.
+!point In-laws ki problem ka rasta partner aur clear words se hokar jaata hai.
+!point Aap usi insaan ko padhte hain jo aapke saamne baitha hai.
+!point House 7 ka strong lord us house ke ek hard planet se zyada weight rakhta hai, lekin use time chahiye.
+?? Kaun sa house partner ki mother ko dikhata hai, aur kyun? :: House 10, kyunki yeh house 7 se fourth house hai.
+?? Chart se pehle aap Rekha se kaun se three questions poochhte hain? :: Aap maar aur threats ke baare mein, paise ke baare mein, aur bahar jaane aur phone karne ki freedom ke baare mein poochhte hain.
+?? Arvind ke chart mein shaadi ki sabse achhi line kaun si hai? :: House 7 ka lord Guru house 4 mein apne sign mein strong hai.
+?? Client se Mangal dosha ke against ritual ke liye paisa maanga gaya. Aap kya kehte hain? :: Aap kehte hain ki dosha kabhi darr se paisa dene ka reason nahi hota, aur insaan apna paisa apne paas rakhe.
