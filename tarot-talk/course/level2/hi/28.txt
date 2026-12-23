@@ -32,6 +32,30 @@ Saal ke andar bhi isi tarah har house ek month ka lord hai. Pehla month house 7 
 !rule Brihat Parashara Hora Shastra 74.27-28 :: Result ko Ashtakavarga se compare kijiye. Dono agree karein, to result poora hai. Alag hon, to dono ko toliye.
 Rohan ke house 7 mein sirf 21 dots hain. Planets haan kehte hain aur dots kehte hain, "mehnat ke saath". Saal real mauka laata hai, aur unhe uske liye kaam karna hai.
 ===
+// conditions start
+===
+## Agar yeh dikhe, to iska matlab yeh hai
+Har line mein ek condition aur uska matlab hai. Points batate hain ki uska asar kitna bada hai. Uske baad special combinations ki list aur ek case ki weighing hai.
+%list l2-28-a | Three circles saath mein kya bolte hain
+!if House mein three ke three circles mein benefics hain. :: Topic body mein, mind mein aur bahar ki duniya mein achha chalta hai. ~n Is method ka yeh sabse saaf achha signal hai. ^ Brihat Parashara Hora Shastra 74.4-6 =+4
+!if House mein do circles mein benefics hain. :: Topic achha chalta hai, aur life ki ek side patience maangti hai. ~n Us side ka naam uske circle se bataiye. ^ Brihat Parashara Hora Shastra 74.4-6 =+3
+!if House mein two ya three circles mein malefics hain. :: Topic us saal mein care maangta hai. ~n Exalted ya apne sign wala planet ise steady kaam mein badal deta hai. ^ Brihat Parashara Hora Shastra 74.4-6 =-3
+!if Sirf Lagna ka circle achha hai. :: Events theek hain, lekin dil aur andar ka purpose abhi satisfied nahi hai. ~n Poochhiye ki insaan sach mein kya chahta hai. ^ Brihat Parashara Hora Shastra 74.4-6 =+1
+!if Sirf Chandra ka circle achha hai. :: Insaan achha feel karta hai, chahe bahar ke events normal hon. ~n Is insaan ko title se zyada peace chahiye. ^ Brihat Parashara Hora Shastra 74.4-6 =+1
+!if Sirf Surya ka circle achha hai. :: Kaam mein matlab aur respect hai, chahe aaram kam ho. ~n Insaan kahega ki mehnat worth it thi. ^ Brihat Parashara Hora Shastra 74.4-6 =+1
+!if Three signs mein se do same hain. :: Yeh method use nahi hota. ~n Sirf birth chart se judge kijiye. ^ Brihat Parashara Hora Shastra 74.18-20 =~1
+%list l2-28-b | Special combinations
+!combo Saal ka house three ke three circles mein achha hai, aur dasha lord uska lord hai. :: Is house ka topic isi saal saamne aata hai. ~n Do alag methods ek hi house ki baat karte hain. ^ Brihat Parashara Hora Shastra 74.4-6, 74.18-20 =+4
+!combo Saal ka house kada hai, aur dasha lord strong hai. :: Dasha insaan ko saal ke paar le jaati hai. ~n Saal mein sirf ek topic ko care chahiye. ^ Modern practice =~2
+### Jab circles alag baat bolein
+| Dono saath mein hain{29} | Answer{32} | Reason |
+| Do circles achhe hain aur ek kada hai. | Answer achha hai. | Bataiye ki third circle kya maangta hai (Brihat Parashara Hora Shastra 74.4-6). |
+| Circles achhe hain, aur dasha kadi hai. | Time dasha decide karti hai. | Circles dikhate hain ki usme phir bhi kya achha chal sakta hai. |
+### Ek case: step by step weighing
+Ek kundli mein is table ki lines milti hain. Support jodiye, pressure jodiye aur dono totals ko compare kijiye.
+%reading list=l2-28-a,l2-28-b rows=2,9
+**Aap yeh kahiye:** Yeh topic is saal achha chalta hai. Iski ek side patience maangti hai, aur aapki dasha aapko paar le jaati hai.
+// conditions end
 ## Practice: Meera ka kaam
 %kundli s=230 chart=meera hl=10b || **Lagna se.**
 %kundli s=230 chart=meera_moon hl=10b || **Chandra se.**

@@ -69,6 +69,40 @@ Rohan ke chart mein zyada planets mushkil side ki taraf hain, kyunki kai planets
 %data rays_rohan
 ^ Brihat Parashara Hora Shastra 73.1-7
 Rohan ka total lagbhag 11 rays hai. Purani verses 14 rays se upar rewards batati hain: 14 se 17 par padhai aur family ka support, 18 se 23 par naam aur bada parivaar, aur usse upar badi position. Verse 73.19 yeh bhi kehti hai ki result ko insaan ke apne background ke hisaab se padhna chahiye. Kam total ka matlab gareeb life nahi hai. Iska matlab hai ki yeh insaan steady kaam aur logon ki help se aage badhta hai.
+// conditions start
+===
+## Agar yeh dikhe, to iska matlab yeh hai
+Har line mein ek condition aur uska matlab hai. Points batate hain ki uska asar kitna bada hai. Uske baad special combinations ki list aur ek case ki weighing hai.
+%list l2-07-a | Total kya batata hai
+!if Planet zaruri rupas tak pahunchta hai. :: Woh apne houses sambhal sakta hai. ~n Har planet ka zaruri number alag hai. Har planet ko uske apne number se compare kijiye. ^ Phaladeepika 4.22-23; Sarvartha Chintamani 1.108-110 =+2
+!if Planet apne zaruri number se neeche hai. :: Uske topics ko logon, time aur habits se help chahiye. ~n Yeh bolne se pehle six ki six strengths tauliye. ^ Phaladeepika 4.22-23 =-2
+!if Achhi Shadbala wale do friend planets dasha aur antardasha ke lords hain. :: Period growth laata hai. ~n Shadbala ka yeh sabse achha use hai. ^ Jataka Parijata 18.16 =+3
+!if Do weak planets jo enemies hain, dasha aur antardasha ke lords hain. :: Period mein patience aur paise ka reserve chahiye. ~n Ek strong planet mushkil kam karta hai. ^ Jataka Parijata 18.16 =-3
+!if Planet retrograde hai aur benefic hai. :: Woh strong hai aur insaan ko upar uthaa sakta hai. ~n Strength par books agree karti hain, aaram par nahi. ^ Saravali 5.39; Brihat Jataka 2.20 =+2
+!if Planet retrograde hai aur malefic hai. :: Strength chinta aur bina aim ke travel mein jaati hai. ~n Use ek lamba project dijiye. ^ Saravali 5.39 =-1
+!if Planet exalted aur retrograde hai. :: Kuch teachers ke hisaab se exaltation help nahi karti. ~n Past dasha se test kijiye. Tab tak mixed results bataiye. ^ Saravali 5.14; Hora Ratnam 9i.1 =~2
+!if Planet ke paas motion ki strength hai. :: Kabhi kabhi woh position, respect ya paisa deta hai. ~n Result waves mein aata hai, roz nahi. ^ Saravali 5.36-38 =~1
+!if Retrograde Guru ke paas motion ki strength hai. :: Family badhti hai, jhagde achhe se khatam hote hain, aur officials friendly rehte hain. ~n Yeh Guru ki dasha ke liye likha hai. ^ Sarvartha Chintamani 15.40-41 =+2
+!if Retrograde Budh ke paas motion ki strength hai. :: Paisa aur family ki khushi badhti hai. ~n Yeh Budh ki dasha ke liye likha hai. ^ Sarvartha Chintamani 14.89-90 =+2
+!if Retrograde Shukra ke paas motion ki strength hai. :: Vehicle, achhe clothes aur authority wali post aati hai. ~n Yeh Shukra ki dasha ke liye likha hai. ^ Sarvartha Chintamani 15.84-85 =+2
+!if Benefics ke paas poori strength hai. :: Insaan sach bolta hai, skilled hai aur logon ke saath achha hai. ~n Strong malefics himmat aur drive dete hain. ^ Saravali 5.45 =+2
+!if Achha result (Ishta) kade result (Kashta) se bada hai. :: Dasha apne effort ke laayak lagti hai. ~n Topic ke liye houses padhiye, aur taste ke liye yeh numbers. ^ Brihat Parashara Hora Shastra 45.19-23 =+2
+!if Planet ke paas bahut saari rays hain. :: Uski position ke results insaan tak poore pahunchte hain. ~n Purane writers rays ko family aur insaan ke status ke saath padhte hain. ^ Brihat Parashara Hora Shastra 73.22-23, 73.19 =+1
+%list l2-07-b | Special combinations
+!combo Guru kundli ka sabse strong planet hai. :: Woh kisi bhi doosre planet se zyada problems hataata hai. ~n Budh aur Shukra is kaam ka chhota hissa karte hain. ^ Phaladeepika 4.11 =+4
+!combo Chandra strong hai. :: Baaki sab planets behtar kaam karte hain. ~n Strengths ki list poori karne se pehle Chandra check kijiye. ^ Phaladeepika 4.11 =+3
+!combo House 1 ka lord strong hai aur house 3, 6, 10 ya 11 mein baitha hai. :: Lagna bahut strong hai. ~n Lord, Guru ya Budh ki nazar ise aur badhati hai. ^ Phaladeepika 4.6 =+4
+!combo Do planets har point mein barabar hain. :: Zyada natural strength wala planet aage rehta hai. ~n Kam se zyada tak order hai Shani, Mangal, Budh, Guru, Shukra, Chandra, Surya. ^ Saravali 5.19-20; Phaladeepika 4.3 =~1
+### Jab numbers aur picture alag baat bolein
+| Dono saath mein hain{29} | Answer{32} | Reason |
+| Shadbala high hai, aur planet house 6, 8 ya 12 ka lord hai. | Planet apne house ke results zor se de sakta hai. | Strength volume hai. Houses gaana hain (Brihat Parashara Hora Shastra 45.38-39; Phaladeepika 15.27). |
+| Shadbala low hai, aur planet apne sign mein hai. | Topic safe hai lekin quiet hai. | Fame ka promise mat kijiye. Tikne ka promise kijiye (Phaladeepika 4.7). |
+| Natural friendship ek baat batati hai, aur temporary friendship doosri. | Natural friendship zyada count hoti hai. | Temporary part har kundli mein badalta hai (Phaladeepika 4.10). |
+### Ek case: step by step weighing
+Ek kundli mein is table ki lines milti hain. Support jodiye, pressure jodiye aur dono totals ko compare kijiye.
+%reading list=l2-07-a,l2-07-b rows=1,8,16
+**Aap yeh kahiye:** Aap yeh kaam sambhal sakte hain. Results waves mein aate hain, aur steady mind quiet weeks mein aapki help karta hai.
+// conditions end
 ## Practice: Suresh
 %kundli s=280 chart=suresh || Suresh ke chart mein Surya aur Budh house 1 mein, Mangal aur Ketu house 2 mein, Chandra, Guru aur Shani house 10 mein, Shukra house 12 mein aur Rahu house 8 mein hai. // Unki table padhiye. Sabse strong planet aur sabse weak planet ka naam bataiye, aur unke kaam ke liye iska matlab likhiye.
 %data need_suresh

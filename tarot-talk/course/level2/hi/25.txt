@@ -85,6 +85,48 @@ Surya se second aur twelfth sign dekhiye. Chandra, Rahu aur Ketu count nahi hote
 | Dasha | Guru ka apna period 2019 se 2035 tak chalta hai. |
 **Client se sentence:** "Aapke paas achhi judgement ka gift hai, aur aapko achhi advice bhi milti hai. Yeh sabse zyada tab kaam karta hai jab aap ek time par ek insaan ke saath baithte hain. In saalon mein ise use karne ka sahi time hai."
 ===
+// conditions start
+===
+## Agar yeh dikhe, to iska matlab yeh hai
+Har line mein ek condition aur uska matlab hai. Points batate hain ki uska asar kitna bada hai. Uske baad special combinations ki list aur ek case ki weighing hai.
+%list l2-25-a | Chandra ke yogas: zyada ya kam
+!if {Moon@Jupiter1,4,7,10 & moon=growing} Badhta hua Chandra Guru se house 1, 4, 7 ya 10 mein hai. :: Gajakesari strong hai. Insaan respected hai, aur uski baat mein weight hai. ~n Chandra ya Guru ke saath malefics ise kam karte hain. ^ Phaladeepika 6.16; Saral Jyotish, V. P. Goel, Part I, p.81 =+2
+!if {Moon@Jupiter1,4,7,10 & Jupiter=combust} :: Gajakesari hai, lekin uska result chhota hai. ~n Combust ya debilitated Guru poora promise nahi nibha sakta. ^ Jataka Parijata 7.116 =~1
+!if {Moon@Jupiter1,4,7,10 & Jupiter=retrograde} :: Gajakesari ka ek hissa imagination mein reh jaata hai. ~n Ek idea ko roz ki life mein laaiye. ^ Saral Jyotish, V. P. Goel, Part I, p.82 =~1
+!if {Moon@Jupiter6,8,12 & !Moon@angle} :: Shakata hai. Luck girta hai aur phir uthta hai. ~n Achhe saalon ki savings baaki saalon ko sambhalti hain. ~x {Mars>Moon or Moon+Venus} ^ Phaladeepika 6.17 =-2
+!if {Moon@Jupiter6,8,12 & Moon@angle} :: Shakata cancel ho gaya hai. ~n Angle house ka Chandra insaan ko protect karta hai. ^ Phaladeepika 6.14 =+1
+!if {Moon@Jupiter6,8,12 & Mars>Moon} :: Mangal ki himmat se Shakata cancel hota hai. ~n Kuch astrologers yeh rule use karte hain, isliye ise support maaniye. ^ Saral Jyotish, V. P. Goel, Part III, p.162 =+1
+!if {Moon@Jupiter6,8,12 & Moon+Venus} :: Shukra se Shakata cancel hota hai. ~n Guru ke saath Rahu ya Ketu bhi count hota hai. ^ Saral Jyotish, V. P. Goel, Part III, p.162 =+1
+!if {Moon@Jupiter6,8,12 & Jupiter=exalted or Moon@Jupiter6,8,12 & Moon=exalted} Chandra Guru se house 6, 8 ya 12 mein hai, aur dono mein se ek exalted hai. :: Kada pattern bahut areas mein rise ban jaata hai. ~n Apna sign bhi yahi result deta hai. ^ Saral Jyotish, V. P. Goel, Part III, p.162 =+3
+!if Kemadruma hai, aur koi cancellation nahi milta. :: Insaan akela feel karta hai, aur isi se independent banta hai. ~n Yeh mostly mind ki state hai. Akele yeh kisi ko poor nahi banata. ^ Saral Jyotish, V. P. Goel, Part II, p.128; Phaladeepika 6.5 =-2
+!if Kemadruma hai, aur uske do ya zyada cancellations hain. :: Insaan mehnat se upar jaata hai. ~n Jitne zyada cancellations, utna achha. ^ Saral Jyotish, V. P. Goel, Part II, p.140-141; Brihat Jataka 13.3 =+2
+!if Sab benefics Lagna se house 3, 6, 10 aur 11 mein hain. :: Insaan bahut wealthy banta hai. ~n Chandra se ginne par result medium size ka hai. Do benefics iska aadha dete hain. ^ Brihat Jataka 13.9; Phaladeepika 6.19 =+3
+!if {Mars@Moon2 or Mars@Moon12} Mangal Chandra se house 2 ya 12 mein hai. :: Insaan action se kamaata hai aur use fight pasand hai. ~n Yeh Mangal se bana Sunapha ya Anapha hai. ^ Brihat Jataka 13.7 =~1
+!if {Mercury@Moon2 or Mercury@Moon12} Budh Chandra se house 2 ya 12 mein hai. :: Insaan skilled hai, achha bolta hai aur art se pyaar karta hai. ~n Budh combust nahi hona chahiye. ^ Brihat Jataka 13.7 =+1
+!if {Jupiter@Moon2 or Jupiter@Moon12} Guru Chandra se house 2 ya 12 mein hai. :: Insaan achhe character wala, aaram mein aur respected hai. ~n In patterns mein yeh sabse achha hai. ^ Brihat Jataka 13.7 =+2
+!if {Saturn@Moon2 or Saturn@Moon12} Shani Chandra se house 2 ya 12 mein hai. :: Insaan bahut saare tasks karta hai aur groups ko lead karta hai. ~n Paisa aksar doosre log lagate hain. ^ Brihat Jataka 13.8 =+1
+!if {Moon=vargottama & Jupiter>Moon} :: Chandra har yoga ko behtar sambhalta hai. ~n Bright Chandra ise complete karta hai. ^ Hora Ratnam 5.365; Phaladeepika 7.13 =+2
+%list l2-25-b | Surya ke yogas
+!if Surya se second mein benefic hai. :: Insaan khush, brave aur achha hai. ~n Malefic ho to insaan ko words care se chunne chahiye. ^ Phaladeepika 6.9 =+1
+!if Surya se twelfth mein benefic hai. :: Insaan famous aur generous hai, aur log use pasand karte hain. ~n Is rule mein Chandra count nahi hota. ^ Phaladeepika 6.9 =+1
+!if Surya ke dono taraf benefics hain. :: Insaan pleasant bolta hai, aur bahut log use pyaar karte hain. ~n Dono taraf malefics naam ki chinta laate hain. ^ Phaladeepika 6.9, 6.10 =+2
+%list l2-25-c | Five great planets
+!if {Mars@angle & Mars=own or Mars@angle & Mars=exalted} Mangal angle mein, apne ya exalted sign mein hai. :: Ruchaka hai. Insaan daring kaam se kamaata hai. ~n Trikona ke lord se link ise rank bana deta hai. ^ Phaladeepika 6.2; Saral Jyotish, V. P. Goel, Part IV, p.128 =+3
+!if {Mercury@angle & Mercury=own or Mercury@angle & Mercury=exalted} Budh angle mein, apne ya exalted sign mein hai. :: Bhadra hai. Insaan ka mind sharp hai, aur woh lead karta hai. ~n Combustion ise chhupa deta hai. ^ Phaladeepika 6.2 =+3
+!if {Jupiter@angle & Jupiter=own or Jupiter@angle & Jupiter=exalted} Guru angle mein, apne ya exalted sign mein hai. :: Hamsa hai. Achhe log insaan ki respect karte hain. ~n Trikona ke lord se link high post jodta hai. ^ Phaladeepika 6.3; Saral Jyotish, V. P. Goel, Part IV, p.150 =+3
+!if {Venus@angle & Venus=own or Venus@angle & Venus=exalted} Shukra angle mein, apne ya exalted sign mein hai. :: Malavya hai. Insaan ke paas aaram, family aur luck hai. ~n Trikona ke lord se link fame aur paisa jodta hai. ^ Phaladeepika 6.3; Saral Jyotish, V. P. Goel, Part IV, p.152 =+3
+!if {Saturn@angle & Saturn=own or Saturn@angle & Saturn=exalted} Shani angle mein, apne ya exalted sign mein hai. :: Shasha hai. Insaan ki tareef hoti hai, aur uske helpers achhe hain. ~n House 3 ya 11 ke lord se link ise weak karta hai. ^ Phaladeepika 6.4; Saral Jyotish, V. P. Goel, Part IV, p.135 =+3
+!if Ruchaka, Bhadra, Hamsa, Malavya aur Shasha mein se do ya zyada yogas hain. :: Har ek insaan ko ek step upar uthata hai. ~n Ek luck deta hai, aur do high position dete hain. ^ Phaladeepika 6.4 =+4
+### Jab yoga aur baaki kundli alag baat bolein
+| Dono saath mein hain{29} | Answer{32} | Reason |
+| Yoga exact hai, aur uska planet combust hai ya war haar gaya hai. | Yoga sirf wish hai. | Strength yoga ke naam se pehle aati hai (Brihat Parashara Hora Shastra 41.17; Saravali 39.13). |
+| Yoga sirf Chandra se gina gaya hai. | Woh body aur ghar se zyada mind aur public life mein dikhta hai. | Lagna se woh zyada strong hai (Phaladeepika 6.4). |
+| Achha yoga aur kada yoga dono hain. | Har ek apne planets ki dasha mein bolta hai. | Unhe jod kar zero mat banaiye. Har ek ko uske saal dijiye (Brihat Parashara Hora Shastra 41.17; Brihat Jataka 11.19). |
+### Ek case: step by step weighing
+%kundli s=250 chart=kavita || **Yeh Kavita ki kundli hai.** // Neeche ki table mein lists ki har woh line hai jo yahan sach hai. Points padhne se pehle har line ko kundli mein dhoondhiye.
+%reading chart=kavita list=l2-25-a,l2-25-b,l2-25-c
+**Aap yeh kahiye:** Aap skilled hain aur aapka mind sharp hai. Aapki kundli mein upar neeche ka ek pattern hai, aur do planets use cancel karte hain.
+// conditions end
 ## Practice
 %kundli s=270 chart=geeta || **Geeta** ka Lagna Capricorn hai. Mangal Surya ke saath Aries mein, house 4 mein hai. Shani Chandra ke saath Libra mein, house 10 mein hai. // Do Mahapurusha yogas dhoondiye aur unhe grade kijiye.
 **Answer.** House 4 mein apne sign ka Mangal Ruchaka deta hai. House 10 mein exalted Shani Shasha deta hai. Surya Mangal ke saath hai, isliye combustion ke liye doori dekhiye. Unka Mangal Surya se lagbhag 10 degrees door hai, aur Mangal ki limit 17 degrees hai, isliye woh combust hai. Ruchaka character rakhta hai, lekin naam ka kuch hissa kho deta hai. Mangal aur Shani chart ke aar-paar ek doosre ko dekhte bhi hain. Woh ghar par brave aur kaam par patient hain. Pressure dono taraf se aata hai, isliye aaram aur clear working hours zaroori hain.

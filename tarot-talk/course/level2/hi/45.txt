@@ -105,6 +105,41 @@ Tradition har nakshatra ko ek tree deti hai. Use lagana ya paani dena safe aur k
 | 9 Ashlesha | Nagkesar | 18 Jyeshtha | Semal | 27 Revati | Mahua |
 ^ Living tradition. Lists alag hain, aur do poisonous plants ki jagah safe trees diye gaye hain.
 ===
+// conditions start
+===
+## Agar yeh dikhe, to iska matlab yeh hai
+Har line mein ek condition aur uska matlab hai. Points batate hain ki uska asar kitna bada hai. Uske baad special combinations ki list aur ek case ki weighing hai.
+%list l2-45-a | Main element aur guna
+!if {Mars=strong} :: Insaan quick, sharp aur proud hai. ~n Yeh tab sach hai jab five planets mein Mangal sabse strong ho. ^ Brihat Parashara Hora Shastra 76.6, 76.3-4 =+1
+!if {Mercury=strong} :: Insaan patient aur maaf karne wala hai, aur use aaram pasand hai. ~n Fresh look bhi iska hissa hai. ^ Brihat Parashara Hora Shastra 76.7, 76.12 =+1
+!if {Jupiter=strong} :: Insaan achha bolta hai aur padhai se pyaar karta hai. ~n Baat cheet aur music khushi dete hain. ^ Brihat Parashara Hora Shastra 76.8, 76.13 =+1
+!if {Venus=strong} :: Insaan soft aur friendly hai, aur doosron ko sambhalta hai. ~n Achha khaana aur friends khushi dete hain. ^ Brihat Parashara Hora Shastra 76.9, 76.14 =+1
+!if {Saturn=strong} :: Insaan khul kar deta hai, bahut move karta hai aur jaldi gussa hota hai. ~n Yeh air ka element hai. ^ Brihat Parashara Hora Shastra 76.10 =~1
+!if Surya, Chandra aur Guru sabse strong hain. :: Insaan honest aur calm hai. ~n Aise logon ko duty se aaram bhi chahiye. ^ Brihat Parashara Hora Shastra 77.1-4, 77.5 =+2
+!if Budh aur Shukra sabse strong hain. :: Insaan active aur clever hai, aur uski bahut wishes hain. ~n Himmat aur patience bhi iska hissa hain. ^ Brihat Parashara Hora Shastra 77.1-4, 77.6 =+2
+!if Mangal aur Shani sabse strong hain. :: Insaan firm hai aur dheere badalta hai. ~n Exercise aur saaf habits ise uthate hain. ^ Brihat Parashara Hora Shastra 77.1-4 =~2
+!if Do logon ka guna ek hi hai. :: Dono ghar aur kaam par aasaani se saath rehte hain. ~n Neighbour guna bhi achha hai. ^ Brihat Parashara Hora Shastra 77.11-12 =+2
+%list l2-45-b | Kaam, padhai aur inner path
+!if {Sun@10 or Sun@Moon10} Surya Lagna ya Chandra se house 10 mein hai. :: Father ya office kaam ka rasta kholte hain. ~n Field ke liye Surya ka sign padhiye. ^ Brihat Jataka 10.1 =+2
+!if {Moon@10} :: Mother ya public rasta kholti hai. ~n Food, care aur travel fit hote hain. ^ Brihat Jataka 10.1 =+2
+!if {Mercury@10 or Mercury@Moon10} Budh Lagna ya Chandra se house 10 mein hai. :: Friend rasta kholta hai. ~n Trade, writing aur software fit hote hain. ^ Brihat Jataka 10.1 =+2
+!if {Jupiter@10 or Jupiter@Moon10} Guru Lagna ya Chandra se house 10 mein hai. :: Bhai ya teacher rasta kholta hai. ~n Teaching, law aur finance fit hote hain. ^ Brihat Jataka 10.1 =+2
+!if {Venus@10 or Venus@Moon10} Shukra Lagna ya Chandra se house 10 mein hai. :: Partner ya koi woman rasta kholti hai. ~n Design, beauty aur hotels fit hote hain. ^ Brihat Jataka 10.1 =+2
+!if {Saturn@10 or Saturn@Moon10} Shani Lagna ya Chandra se house 10 mein hai. :: Workers aur lambi service rasta kholte hain. ~n Industry aur property fit hote hain. ^ Brihat Jataka 10.1 =+2
+%list l2-45-c | Special combinations
+!combo Four ya zyada strong planets ek house mein hain. :: Insaan simple ya religious life chahta hai. ~n Path ki kind sabse strong planet batata hai. ^ Brihat Jataka 15.1 =+4
+!combo Four ya zyada planets ek house mein hain, aur woh combust hain. :: Insaan teachers ki respect karta hai, lekin family life mein rehta hai. ~n Yeh devotion hai, ghar chhodna nahi. ^ Brihat Jataka 15.2 =~4
+!combo {Saturn>Jupiter & Saturn>Moon & Saturn>1 & Jupiter@9} :: Insaan thought ka apna school bana sakta hai. ~n Saath mein Raja yoga bhi hona chahiye. ^ Brihat Jataka 15.4 =+5
+### Jab element, guna aur kundli alag baat bolein
+| Dono saath mein hain{29} | Answer{32} | Reason |
+| Element fire bolta hai, aur Chandra watery sign mein hai. | Insaan jaldi act karta hai aur gehra feel karta hai. | Us se kaise baat karni hai, yeh Chandra batata hai (Brihat Parashara Hora Shastra 76.16; Brihat Jataka 2.1). |
+| Do elements barabar hain. | Insaan mein dono manners hain. | Bataiye ki kaun sa kahan dikhta hai (Brihat Parashara Hora Shastra 76.3-4). |
+| Element ka planet weak hai. | Woh manner sirf wish hai. | Is planet ki dasha use visible banati hai (Brihat Parashara Hora Shastra 76.17, 76.18). |
+### Ek case: step by step weighing
+%kundli s=250 chart=suresh || **Yeh Suresh ki kundli hai.** // Neeche ki table mein lists ki har woh line hai jo yahan sach hai. Points padhne se pehle har line ko kundli mein dhoondhiye.
+%reading chart=suresh list=l2-45-a,l2-45-b,l2-45-c
+**Aap yeh kahiye:** Aap quick aur proud hain, aur khul kar dete hain. Public, teacher aur lambi service, teeno aapke kaam ke liye darwaze kholte hain.
+// conditions end
 ## Practice
 Lakshmi ka Lagna Aries hai. Unke Shadbala numbers: Surya 1.42, Chandra 1.36, Mangal 1.22. Surya Aries mein hai. Shani D9 mein Pisces mein hai.
 1. Kaam ke field ke liye aap kaun sa base use karenge?

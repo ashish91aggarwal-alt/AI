@@ -21,6 +21,9 @@
 | Layout (practice) | Calendars were wider than the page, and wide yoga tables could not be read. | Columns have fixed widths, and six small charts replace one table. | Every page was looked at. |
 | Two spellings (Hinglish) | Mangal dosh and Mangal dosha both stood in the new books. | Mangal dosha is used, as in the volumes. | The words of each new book are compared with the words of the volumes. |
 | Numbers (Hinglish) | Numbers could change in the practice book and the quick notes. | Every line was compared with its English line by script. No wrong value was found. | Run the comparison again after an edit. |
+| Condition lists | Some conditions pointed to the line above ("has them", "from it", "in those houses") and could not be understood alone in the practice book. | They now name the house, the point or the number in full, in both languages. | Every condition is read alone once. |
+| Condition lists | Verse numbers and book names were missing or wrong in some new lines. | They were compared with the rule files of the engine and corrected. | The build stops at a line without a source or points. |
+| Condition lists (Hinglish) | Numbers, planets and signs could change in translation. | All lines were compared with English by script. No wrong value was found. | `conditions/place.py` needs the same number of lines in both languages. |
 
 ## Engine faults found
 - `engine/rare_more.py`, `tajika_balas`: exaltation strength is counted from the start of the sign and not from the exact degree. This is not changed yet. The course uses the exact degree.

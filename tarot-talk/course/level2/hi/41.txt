@@ -125,6 +125,38 @@ South India mein log ten agreements use karte hain, jinhe porutham kehte hain. B
 | **36 points** | **17** | **30½** |
 Rohan aur Meera north mein 17 ke saath fail hote hain aur south mein 7½ ke saath pass. Wahi do Chandra do answers dete hain. Isse pata chalta hai ki akela number life decide nahi kar sakta.
 !example "Aapka score 17 hai. Do parts use neeche laate hain. Unme se ek ko purani book cancel karti hai. Doosra, Nadi, khula rehta hai. Aapke temperaments ek jaise hain aur mann friendly hain. Ab main aapke do poore charts dekhungi, kyunki unka weight zyada hai."
+// conditions start
+===
+## Agar yeh dikhe, to iska matlab yeh hai
+Har line mein ek condition aur uska matlab hai. Points batate hain ki uska asar kitna bada hai. Uske baad special combinations ki list aur ek case ki weighing hai.
+%list l2-41-a | Score ke parts ka matlab
+!if Dono Moon signs ka lord ek hi hai, ya lords friends hain. :: Dono ke mind ek doosre ko samajhte hain. ~n Isse Bhakoot dosh bhi hat jaata hai. ^ Prasna Marga 21.19; Agni Purana 121.3 =+2
+!if Dono Moon signs ek doosre ke opposite hain. :: Dono ek doosre ki taraf attract hote hain aur ek doosre ko complete karte hain. ~n Books ise bahut achha kehti hain. ^ Prasna Marga 21.9 =+2
+!if Moon signs ek doosre se 6 aur 8 par hain. :: Roz ka rhythm alag hai, aur paise ki habits par baat chahiye. ~n Friend lords ya vasya signs ise hata dete hain. ^ Prasna Marga 21.8; Agni Purana 121.4 =-2
+!if Moon signs ek doosre se 2 aur 12 par hain. :: Ek bachata hai, aur doosra kharch karta hai. ~n Friend lords ise hata dete hain. ^ Agni Purana 121.2, 121.3 =-1
+!if Dono ka gana ek hi hai. :: Temper aur speed ek jaise hain. ~n Roz ki life mein yeh badi help hai. ^ Prasna Marga 21.33 =+2
+!if Ek ka gana deva hai, aur doosre ka rakshasa. :: Ek soft hai, aur doosra direct. ~n Opposite signs ya friend lords ise hata dete hain. ^ Kalaprakasika 13 (Ganam), 13 (exception) =-1
+!if Dono ki yoni ek hi hai. :: Dono saath mein relax karte hain. ~n Alag animals neutral hain. ^ Kalaprakasika 13 (Yoni) =+1
+!if Dono animals enemies hain. :: Aaram aur closeness mein patience chahiye. ~n Yeh bahut saare parts mein se sirf ek hai. ^ Prasna Marga 21.41; Kalaprakasika 13 (Yoni) =-1
+!if Dono ki nadi ek hi hai. :: Kaha jaata hai ki dono ki body ek jaisi hai. ~n Alag quarter ya sign ise soft karte hain. Bachchon ke baare mein isse kuch sure nahi hota. ^ Prasna Marga 21.50 =-1
+!if Ek sign doosre ka vasya hai. :: Ek doosre ki baat pyaar se sunta hai. ~n Dono taraf se ho to yeh sabse achha hai. ^ Prasna Marga 21.18 =+1
+!if Dono ka birth star ek hi hai. :: Rohini, Ardra, Magha, Hasta, Vishakha, Shravana, Uttara Bhadrapada aur Revati ke liye yeh achha hai. ~n Doosre stars mein pehle poori kundli padhiye. ^ Kalaprakasika 13 (common janma nakshatra) =~1
+%list l2-41-b | Dono kundli ke beech dots
+!if Ek ke Moon sign ko doosre ke Chandra wale Ashtakavarga mein bahut dots mile hain. :: Dono ek doosre ke paas behtar feel karte hain. ~n Ise dono directions mein test kijiye. ^ Prasna Marga 21.52 =+2
+%list l2-41-c | Special combinations
+!combo Dono ek doosre se pyaar karte hain. :: Books pyaar ko baaki sab agreements se upar rakhti hain. ~n Unki choice ki respect kijiye aur help ke tareeke dhoondhiye. ^ Prasna Marga 21.54, 21.55 =+5
+!combo Sign, lord, vasya, Mahendra aur yoni, yeh five main agreements hain. :: Match achha hai, chahe total medium ho. ~n Southern method mein yeh five aage hain. ^ Prasna Marga 21.67 =+4
+!combo Ten southern agreements mein se five ya zyada hain. :: Match accept hota hai. ~n Five se kam hon to poori kundli zyada care se padhi jaati hai. ^ Kalaprakasika 13 (agreement) =+2
+### Jab score aur kundli alag baat bolein
+| Dono saath mein hain{29} | Answer{32} | Reason |
+| Score low hai, aur exceptions lagte hain. | Exceptions ke baad score phir se ginye. | Family ko dono numbers bataiye (Kalaprakasika 13 (exception)). |
+| Score high hai, aur poori kundli pressure mein hai. | Pehle poori kundli padhiye. | Score sirf do Chandra compare karta hai (Prasna Marga 17.2). |
+| North aur south ke methods agree nahi karte. | Family ka method follow kijiye aur doosra samjhaiye. | Do methods ko kabhi jodiye mat (Prasna Marga 21.64). |
+### Ek case: step by step weighing
+Ek kundli mein is table ki lines milti hain. Support jodiye, pressure jodiye aur dono totals ko compare kijiye.
+%reading list=l2-41-a,l2-41-b,l2-41-c rows=1,3,5,12
+**Aap yeh kahiye:** Aap dono ke mind ek doosre ko samajhte hain. Paise ki habits alag hain, isliye shaadi se pehle is par baat kijiye.
+// conditions end
 ## Practice
 Kabir ka Purva Phalguni Leo mein hai aur Kavita ka Pushya Cancer mein. Varna, Gana, Bhakoot, Nadi aur Rajju nikaaliye. Kya koi exception hai?
 **Answer.** Varna: Leo ka 3 hai aur Cancer ka 4. Groom ka number chhota hai: 0. Gana: Manushya aur Deva: 5. Bhakoot: Cancer se Leo 2 hai: 0. Nadi: dono middle: 0. Rajju: dono doosre group mein hain, isliye agree nahi karta. List mein Surya ka friend sirf Guru hai, isliye lords wali exception fit nahi hoti. Bhakoot ke liye vasya list dekhiye: Cancer ko Scorpio aur Sagittarius follow karte hain, aur Leo ko Libra. Koi exception fit nahi hoti. Is couple ke poore charts dhyan se dekhiye aur unse khul kar baat kijiye. Match reject karne ka yeh reason nahi hai.

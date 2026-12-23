@@ -95,6 +95,32 @@ Har client ke liye yeh sheet copy kijiye. Jitna chahiye, sirf utna bhariye.
 | Task aur date | |
 | Maine kya chhoda aur kyun | |
 !tip Last line aapko behtar banati hai. Ek aisa method likhiye jo aapne use nahi kiya. Ten clients ke baad aapko pata hoga ki kaun se methods aapki help karte hain aur kaun se sirf time lete hain.
+// conditions start
+===
+## Agar yeh dikhe, to iska matlab yeh hai
+Har line mein ek condition aur uska matlab hai. Points batate hain ki uska asar kitna bada hai. Uske baad special combinations ki list aur ek case ki weighing hai.
+%list l2-46-a | Jo aap dekhte hain uska weight
+!if Three alag signals ek hi baat bolte hain. :: Ise saaf voice mein boliye. ~n Lagna, Chandra aur divisional chart three alag signals hain. ^ Modern practice =+4
+!if Two signals haan bolte hain, aur one na bolta hai. :: Boliye ki yeh likely hai, aur condition bataiye. ~n Condition wahi signal deta hai jo na bolta hai. ^ Modern practice =+2
+!if Sirf one signal haan bolta hai. :: Ise possibility ki tarah bataiye ya chhod dijiye. ~n Akela signal kabhi prediction nahi hota. ^ Modern practice =~1
+!if Birth chart promise karta hai, dasha support karti hai aur transit kholta hai. :: Months ki window dijiye. ~n Date ke liye teeno zaruri hain. ^ Modern practice =+5
+!if Birth chart promise karta hai, aur dasha abhi door hai. :: Insaan ko bataiye ki yeh kab aata hai aur kya ready karna hai. ~n Na mat boliye. ^ Modern practice =+2
+!if Birth chart iska promise nahi karta. :: Bataiye ki kundli kis cheez ko support karti hai. ~n Jo nahi hai, use koi dasha jod nahi sakti. ^ Modern practice =-3
+!if House ka lord strong hai, aur house mein malefic hai. :: Kaam effort ke baad banta hai. ~n Lord ka weight guest se zyada hai. ^ Modern practice =+2
+!if House ka lord weak hai, aur house mein benefic hai. :: Shuruaat achhi hai, aur baad mein care chahiye. ~n Guest help karta hai, lekin owner decide karta hai. ^ Modern practice =-1
+%list l2-46-b | Special combinations
+!combo {L1=strong & L9=strong} :: Insaan har mushkil period ko paar kar leta hai. ~n Mushkil time ki baat karne se pehle yeh bataiye. ^ Modern practice =+4
+!combo {L1=weak & moon=shrinking} :: Insaan ko log aur routine chahiye. ~n Reading aaram aur support se shuru kijiye. ^ Modern practice =-4
+### Jab poori kundli alag baat bole
+| Dono saath mein hain{29} | Answer{32} | Reason |
+| Lagna haan bolta hai, aur Chandra na. | Event aata hai, lekin feeling mixed hai. | Dono ki baat kijiye. |
+| Birth chart haan bolta hai, aur divisional chart na. | Woh mehnat se ya alag form mein aata hai. | Dono charts ka sabse strong planet dekhiye. |
+| Purana rule aur client ki life agree nahi karte. | Life par trust kijiye. | Birth time aur apna calculation check kijiye. |
+### Ek case: step by step weighing
+Ek kundli mein is table ki lines milti hain. Support jodiye, pressure jodiye aur dono totals ko compare kijiye.
+%reading list=l2-46-a,l2-46-b rows=2,5,7,8
+**Aap yeh kahiye:** Yeh likely hai, aur baad ki dasha mein aata hai. Abhi se preparation kijiye, kyunki house ka lord strong hai.
+// conditions end
 ?? Five signs shaadi ko support karte hain. Kya aap phir bhi Kalachakra dasha nikaalenge? :: Nahi. Woh answer ko zyada nahi badal sakti, aur time leti hai.
 ?? House ke dots kam hain aur lord strong hai. Aap kya kahenge? :: Matter aata hai, lekin mehnat ke saath.
 ?? Client kehta hai ki test question ka answer nahi hai. Aap kya karenge? :: Do aur test question poochhiye, aur D9 ya chhoti dasha use karne se pehle birth time check kijiye.

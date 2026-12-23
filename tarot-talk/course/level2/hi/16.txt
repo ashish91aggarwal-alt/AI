@@ -42,6 +42,35 @@ Sabke liye ek chhota method use kijiye.
 !rule Brihat Parashara Hora Shastra 39.15 aur 39.24 :: Lagna, Hora Lagna aur Ghati Lagna par exalted ya apne sign ke planets badi position dete hain. Exalted planets inme se do ya teeno ko dekhein, tab bhi yahi kaha gaya hai. ~~ Verse kings ki baat karti hai. Client ke liye iska matlab apne field mein dikhne wali success hai.
 **Rohan.** Hora Lagna Sagittarius, house 7 hai, jahan Guru apne sign mein hai. Paisa partnership aur teaching se badhta hai. Ghati Lagna Gemini hai, yaani Lagna, jise house 7 se Guru aur Budh dekhte hain. Unka apna naam unhe position dilata hai. Sri Lagna Scorpio, house 6 hai, jahan Surya hai. Roz ki service luck laati hai.
 %kundli s=300 lagna=3 t=7:Hora;1:Ghati;6:Sri;4:Indu;10:Varnada;12:Bhava || **Rohan ke saare special points** ek chart mein hain. // Apne main clients ke liye aisa ek page banaiye. Doosri consultation mein time bachta hai.
+// conditions start
+===
+## Agar yeh dikhe, to iska matlab yeh hai
+Har line mein ek condition aur uska matlab hai. Points batate hain ki uska asar kitna bada hai. Uske baad special combinations ki list aur ek case ki weighing hai.
+%list l2-16-a | Special lagnas par planets
+!if Lagna, Hora Lagna aur Ghati Lagna par exalted ya apne sign wala planet hai. :: Insaan high position tak jaata hai. ~n Three alag planets ho sakte hain. Har point ko ek chahiye. ^ Brihat Parashara Hora Shastra 39.15 =+5
+!if Exalted planet Lagna, Hora Lagna aur Ghati Lagna mein se do ya teeno ko dekhta hai. :: Rank aur paisa ek doosre ko support karte hain. ~n Do points kaafi hain. ^ Brihat Parashara Hora Shastra 39.24 =+4
+!if Ek planet Lagna, Hora Lagna aur Ghati Lagna teeno ko dekhta hai. :: Position aur income yahi planet decide karta hai. ~n Bade steps ke liye uski dasha use kijiye. ^ Brihat Parashara Hora Shastra 39.25 =+2
+!if D1, D3 aur D9 mein Lagna par exalted planet hai. :: Insaan ke paas success ka rare support hai. ~n Iske liye exact birth time chahiye. ^ Brihat Parashara Hora Shastra 39.15 =+4
+!if D2 mein sign ke rise hone wale half ka lord strong hai. :: Paise ka uska promise poora hota hai. ~n Uske apne lord ki nazar result ko bahut achha banati hai. ^ Hora Ratnam 2.668 =+2
+%list l2-16-b | Houses mein Pranapada
+!if Pranapada house 2 mein hai. :: Khaana, paisa, helpers aur family kaafi hain. ~n Text house 6 ko bhi achhi jagah ginta hai. ^ Brihat Parashara Hora Shastra 25.75, 25.79 =+1
+!if Pranapada house 4 ya 5 mein hai. :: Insaan khush, kind aur sach bolne wala hai. ~n House 4 elders aur friends ki baat hai. House 5 achhe kaamon ki baat hai. ^ Brihat Parashara Hora Shastra 25.77, 25.78 =+1
+!if Pranapada house 9 mein hai. :: Insaan lucky, pleasant aur seva ke liye ready hai. ~n Yeh uske sabse achhe houses mein se ek hai. ^ Brihat Parashara Hora Shastra 25.82 =+1
+!if Pranapada house 10 mein hai. :: Insaan brave, intelligent aur mushkil kaamon mein achha hai. ~n House 11 achha naam aur mother se closeness jodta hai. ^ Brihat Parashara Hora Shastra 25.83, 25.84 =+1
+!if Pranapada ya Chandra angle, trikona, house 3 ya house 11 mein hai. :: Birth time shayad sahi note hua hai. ~n Dono house 2, 6, 8 ya 12 mein hon to time dobara check kijiye. ^ Jyotish Navneet p.48 =~1
+%list l2-16-c | Indu Lagna
+!if Indu Lagna par ya usse eleventh mein benefic hai. :: Paise ko support hai. ~n Growth ka time is planet ki dasha hai. ^ Uttara Kalamrita 4 =+2
+!if Indu Lagna par exalted malefic hai. :: Paisa tab bhi aata hai. ~n Bina dignity wala malefic kharche mein care maangta hai. ^ Uttara Kalamrita 4 =+1
+### Jab points alag baat bolein
+| Dono saath mein hain{29} | Answer{32} | Reason |
+| Hora Lagna strong hai, aur Ghati Lagna weak hai. | Insaan achha kamaata hai, lekin title nahi chahta ya nahi milta. | Paisa aur rank do questions hain. Dono ka alag answer dijiye (Brihat Parashara Hora Shastra 39.24). |
+| Ghati Lagna strong hai, aur Hora Lagna weak hai. | Insaan ke paas rank hai, aur income bas regular hai. | Income ka doosra source suggest kijiye (Brihat Parashara Hora Shastra 39.24). |
+| Sab special points weak hain, aur house 1 aur uska lord strong hain. | Insaan apne haathon se achhi life banata hai. | Lagna ka weight hamesha special point se zyada hai (Brihat Parashara Hora Shastra 39.3-5; Phaladeepika 15.10). |
+### Ek case: step by step weighing
+Ek kundli mein is table ki lines milti hain. Support jodiye, pressure jodiye aur dono totals ko compare kijiye.
+%reading list=l2-16-a,l2-16-b,l2-16-c rows=2,5,12
+**Aap yeh kahiye:** Aapki life mein paisa aur position ek doosre ko support karte hain.
+// conditions end
 ## Practice: Meera
 Unka Lagna Leo ke 7.2 degrees par hai, aur Chandra Aquarius ke 4.4 degrees par, Dhanishta mein hai. Dhanishta 293.33 degrees se shuru hota hai. Sri Lagna, Indu Lagna aur Varnada Lagna nikaaliye. Unka Hora Lagna Leo mein hai.
 **Answer.** Chandra 304.4 par hai. 304.4 − 293.3 = 11.1 degrees. 11.1 ÷ 13.33 = 0.835, aur 0.835 × 360 = 300.5. 127.2 jodiye aur 360 ghataiye. 67.7 aata hai, jo **Gemini** mein hai. Indu Lagna ke liye house 9 Aries hai aur Mangal 6 deta hai. Chandra se ninth sign Libra hai aur Shukra 12 deta hai. Total 18 mein se 6 bachta hai. Aquarius se sixth sign **Cancer** hai. Varnada Lagna ke liye 5 + 5 = 10, aur Aries se tenth sign **Capricorn** hai.
