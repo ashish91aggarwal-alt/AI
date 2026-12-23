@@ -4,7 +4,7 @@ Independent course for students who finished the basic course. Theme "western", 
 | Folder | Book | Pages |
 | --- | --- | --- |
 | `en/`, `hi/` | Main course, English and Hinglish, 637 condition lines, and at the end of every topic combined results, common mistakes and points to remember | 360, 378 |
-| `en-quick/`, `hi-quick/` | Quick notes (the guide): all 37 topics in short tables | 151, 162 |
+| `en-quick/`, `hi-quick/` | Quick notes (the guide): all 37 topics in short tables | 152, 162 |
 | `en-practice/`, `hi-practice/` | Practice sheet book: 122 sheets, three tests, full answers, blank forms | 281, 284 |
 
 - `west.py` calculates everything with the tropical zodiac and Placidus houses: charts, aspects, transits, progressions, solar returns, eclipses. It is separate from the Vedic engine and shares no scores with it. Results are in `data/` (main course) and `data-practice/` (24 made-up practice people).

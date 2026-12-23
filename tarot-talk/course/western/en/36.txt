@@ -39,7 +39,7 @@
 !if Both methods say yes, and the times overlap :: You may speak with high confidence. ^ Modern practice =+4
 !if Both methods say yes, and the times are different :: The direction is clear, and the date is uncertain. ^ Modern practice =+2
 !if One method says yes, and the other says little :: Use the clear answer, and lower the confidence by one step. ^ Modern practice =+1
-!if One method says yes, and the other says no :: The subject has two sides. ~n Name both, and give medium or low confidence. ^ Modern practice =~3
+!if One method says yes, and the other says no :: The subject has two sides. ~! Name both, and give medium or low confidence. ^ Modern practice =~3
 !if Both methods say no :: Look for another way to reach the aim behind the question. ^ Modern practice =-4
 !if The birth time is uncertain :: Compare only the Sun, the Moon and the planets in signs, because the houses can be wrong in both methods. ^ Modern practice =-2
 !combo Both methods name the same obstacle :: This obstacle is the best place for the advice. ^ Modern practice =+4
