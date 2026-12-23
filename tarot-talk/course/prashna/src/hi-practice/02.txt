@@ -1,0 +1,21 @@
+@ch 2 | Lagna aur planets | Yeh sheets course ke Chapters 3 se 7 ki hain.
+%sheets
+%sheet easy | 4 | 10 | Head-first ya back-first?
+%g rise 12 2
+%sheet medium | 3, 4 | 12 | Dual signs aur border wale signs
+%g dual 14 3
+%sheet medium | 3 | 12 | Bina app ke Lagna check kijiye
+Sunrise ke baad har do hours ke liye ek sign count kijiye. Jo do signs ho sakte hain, woh dono likhiye.
+%g sunup 12 4
+%sheet easy | 6 | 8 | Planet kis side mein hai?
+%g side 10 1
+%sheet easy | 6, 8 | 10 | Faster planet aur limit
+%g faster 14 2
+%sheet medium | 4 | 15 | Matlab: Lagna aur house 1 ke planets
+%drill condmean list=rising,inone n=12 seed=2
+%sheet medium | 6 | 12 | Matlab: baat ke house ke planets
+%drill condmean list=inmatter n=9 seed=3
+%sheet medium | 7 | 15 | Matlab: Chandra har house mein
+%drill condmean list=moonhouse n=12 seed=4
+%sheet medium | 7 | 12 | Matlab: Chandra ki condition
+%drill condmean list=moonstate n=8 seed=5

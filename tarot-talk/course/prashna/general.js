@@ -61,8 +61,8 @@ G.state=[
 ];
 const kind=(c,H,k)=>{const l=c.link(L(c,1),L(c,H));return !!(l&&l.app&&l.kind===k);},M=(t,H,c)=>c.meet(L(c,1),L(c,H)).t===t;
 G.meeting=[
-[3,"prashna_tantra_4_36","The two lords come together in a friendly way: the count is 3, 5, 9 or 11.","The matter happens with ease.","Dono lords friendly way mein paas aa rahe hain: ginti 3, 5, 9 ya 11 hai.","Kaam aasaani se hota hai.",(c,H)=>kind(c,H,"friendly")],
-[2,"prashna_tantra_4_37","The two lords come together in a tense way: the count is 1, 4, 7 or 10.","The matter happens with argument, pressure or hard work.","Dono lords tense way mein paas aa rahe hain: ginti 1, 4, 7 ya 10 hai.","Kaam behas, pressure ya kadi mehnat ke saath hota hai.",(c,H)=>kind(c,H,"tense")],
+[3,"prashna_tantra_4_36","The two lords come together in a friendly way: the count is 3, 5, 9 or 11.","The matter happens with ease.","Dono lords friendly way mein paas aa rahe hain: count 3, 5, 9 ya 11 hai.","Kaam aasaani se hota hai.",(c,H)=>kind(c,H,"friendly")],
+[2,"prashna_tantra_4_37","The two lords come together in a tense way: the count is 1, 4, 7 or 10.","The matter happens with argument, pressure or hard work.","Dono lords tense way mein paas aa rahe hain: count 1, 4, 7 ya 10 hai.","Kaam behas, pressure ya kadi mehnat ke saath hota hai.",(c,H)=>kind(c,H,"tense")],
 [-3,"prashna_tantra_4_40","The faster lord has already passed the slower lord.","The best moment is over, so this chance is going away.","Faster lord slower lord se aage nikal chuka hai.","Sabse achha time nikal gaya hai, isliye yeh chance door ja raha hai.",(c,H)=>M("apart",H,c)],
 [-2,"prashna_tantra_2_7","The two lords do not see each other, and no planet joins them.","The two sides are not in contact.","Dono lords ek doosre ko nahi dekhte, aur koi planet unhe nahi milata.","Dono sides contact mein nahi hain.",(c,H)=>M("none",H,c)],
 [3,"prashna_tantra_2_98","The two lords sit in each other's signs.","Both sides want the same thing, so it comes without much effort.","Dono lords ek doosre ke sign mein hain.","Dono sides wahi cheez chahte hain, isliye kaam bina zyada mehnat ke hota hai.",(c,H)=>L(c,1)!==L(c,H)&&c.swap(L(c,1),L(c,H))],
