@@ -50,7 +50,19 @@ check("dual aspects 3 duals", rashi_aspects(2) == {5, 8, 11})
 j = jaimini(v, b.utc(), "2026-12-02")
 check("7 karakas", len({k["planet"] for k in j["chara_karakas"]}) == 7)
 for p in j["chara_dasha"]:
-    check("chara years 0..13", 0 <= p["years"] <= 13, p)
+    check("chara years 1..12", 1 <= p["years"] <= 12, p)
+# Chara dasha order comes from the 9th sign (BPHS 46.167, K.N. Rao), years from the sign to its lord with no exaltation change
+_SIGN = {"Sun": 0, "Moon": 1, "Mars": 3, "Mercury": 11, "Jupiter": 3, "Venus": 11, "Saturn": 6, "Rahu": 2, "Ketu": 8}
+_DIR = {"Aries": 1, "Taurus": -1, "Gemini": -1, "Cancer": -1, "Leo": 1, "Virgo": 1, "Libra": 1, "Scorpio": -1,
+        "Sagittarius": -1, "Capricorn": -1, "Aquarius": 1, "Pisces": 1}
+_YEARS = {"Aries": 3, "Taurus": 10, "Gemini": 9, "Cancer": 2, "Leo": 4, "Virgo": 6, "Libra": 5, "Scorpio": 8,
+          "Sagittarius": 7, "Capricorn": 3, "Aquarius": 8, "Pisces": 8}
+for i, sg in enumerate(SIGNS):
+    ch = {"lagna": {"sign": sg}, "planets": [{"name": n, "longitude": x * 30 + 5.0 + k, "navamsa": "Aries"}
+                                             for k, (n, x) in enumerate(_SIGN.items())]}
+    cd = jaimini(ch, datetime(2000, 1, 1), "2026-12-02")["chara_dasha"]
+    check(f"chara order {sg}", [p["sign"] for p in cd] == [SIGNS[(i + _DIR[sg] * k) % 12] for k in range(12)], cd)
+    check(f"chara years {sg}", {p["sign"]: p["years"] for p in cd} == _YEARS, cd)
 # Yogini
 yd = yogini_dasha(lons["Moon"], b.utc(), "2026-12-02")
 yrs = [p["years"] for p in yd["periods"][:8]]
@@ -65,6 +77,13 @@ check("mudda 360 days", sum(m["days"] for m in yv["mudda_dasha"]) == 360)
 # matching tables complete & sane
 check("27 nadi/gana/yoni", len(NADI) == len(GANA) == len(YONI) == 27)
 same = ashtakoota(lons["Moon"], lons["Moon"])
+# Yoni: the five friendly pairs of the common table, both ways round
+def yoni(a, b):
+    star = lambda y: (next(n for n, x in YONI.items() if x == y) + 0.5) * 360 / 27
+    return ashtakoota(star(a), star(b))["kootas"]["yoni"]
+for a, c in (("Cow", "Buffalo"), ("Cow", "Deer"), ("Cat", "Deer"), ("Cat", "Monkey"), ("Monkey", "Mongoose")):
+    check(f"yoni {a}-{c} = 3", yoni(a, c) == yoni(c, a) == 3, (yoni(a, c), yoni(c, a)))
+check("yoni same/enemy/unfriendly", (yoni("Cow", "Cow"), yoni("Cow", "Tiger"), yoni("Cow", "Lion")) == (4, 0, 1))
 check("same moon = 28 (nadi 0)", same["total_of_36"] == 28, same["kootas"])
 for _ in range(200):
     a, c = random.uniform(0, 360), random.uniform(0, 360)
