@@ -82,5 +82,30 @@ Write what is true, what people see and one useful step.
 @@ | 2 | The person is able, and people do not see it yet. | They can show finished work and ask for credit. |
 @@ | 3 | The person looks successful and feels unsure inside. | They can build one skill quietly and keep savings. |
 @@ | 4 | The person has to build skill first and name later. | They can begin with one small and steady effort. |
+%% new sheets
+%sheet easy | 14, 15 | 15 | What do people see?
+%drill condmean list=al-planet,al-house n=10 seed=21
+%sheet easy | 15 | 15 | Where does the money come from, and where does it go?
+%drill condmean list=al-income,al-combo n=8 seed=22
+%sheet medium | 16 | 15 | What does the distance of an Arudha mean?
+%drill condmean list=arudha-distance,arudha-pairs n=10 seed=23
+%sheet medium | 17 | 15 | What does this say about the bond?
+%drill condmean list=ul-planet,ul-around,ul-couple,ul-combo n=10 seed=24
+%sheet medium | 15 | 25 | Find the image of Naveen
+%drill find chart=naveen set=image n=8 seed=25
+%sheet medium | 16 | 25 | Find the distances in the chart of Komal
+%drill find chart=komal set=names n=8 seed=26
+%sheet medium | 17 | 25 | Find the conditions of the bond: Yamini
+%drill find chart=yamini set=bond n=8 seed=27
+%sheet hard | 2, 15 | 30 | Weigh the image of Kunal
+%drill weigh chart=kunal set=image
+@@ !example People see charm, humour and authority in Kunal, and wealth is supported. He may settle away from his birthplace.
+%sheet hard | 2, 15 | 30 | Weigh the visible money of Urmila
+%drill weigh chart=urmila set=moneyimage
+@@ !example Urmila earns by fair means, and her gains can grow well. Taxes and disputes take a large part, so she should keep her papers clean.
+%sheet hard | 2, 17 | 30 | Weigh the bond of Alka
+%drill weigh chart=alka set=bond
+@@ !example The bond needs work on money, on speech and on arguments. A benefic protects it, so clear rules and patient talks can carry it.
+%% end of new sheets
 ====
 %answers

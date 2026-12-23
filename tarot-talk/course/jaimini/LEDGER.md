@@ -24,3 +24,20 @@
 | Practice (Hinglish) | Words | barah, aath, antardasha, house 9 ka sign | twelve, eight, sub-period, ninth sign, as in the main course |
 
 New books beside the course: quick notes (`en-quick`, `hi-quick`) and the practice sheet book (`en-practice`, `hi-practice`, charts in `practice`).
+
+## Third round, 23 December 2026: from a condition to its meaning
+
+| Chapter | Type | Before | After |
+|---|---|---|---|
+| 1 to 34 and 38 (both) | Added | Meanings were spread over tables and examples | 714 conditions in lists of the shared kit, each with its meaning, source and points, the special combinations of the topic, and rules for weighing |
+| 2 (both) | Added | No shared method for weighing | Five steps and the ladder of points, as in every course |
+| 2 to 30, 32 and 33 (both) | Added | Examples without a sum | 38 worked weighings, calculated by `data/conditions.js` from the charts |
+| 2 (both) | Weighing | A special combination and its single parts were both counted | The combination replaces its single parts |
+| 12 (both) | Safety | Hard words of the verses about the spouse for Mars, Rahu and Ketu | The nature of the planet in fair words, marked as modern practice |
+| 13 (both) | Order | The Varnada Lagna was named before its chapter | The line is only in Chapter 25 |
+| 16 (both) | Wording | "It is in the sixth" after another line | Every condition names its own subject, so that it can be read alone |
+| 22 (both) | Added | Eight checks only | 45 conditions of the period sign, and the present transits compared with birth |
+| Quick notes (both) | Added | 16 pages | 23 more pages: the five steps and the heaviest conditions of each topic, printed from the main book |
+| Practice book (both) | Added | 107 sheets | 51 more sheets: write the meaning, find the conditions in a chart, and weigh them with a full answer |
+
+Meanings about death, illness, the length of life, the character of a wife and the sex of a child were left out of the lists. `data/conditions.js` tests the conditions of karakas, Karakamsha, Arudhas and sign periods, because the kit has no code for them. The practice drills `find` and `weigh` use the same tests.

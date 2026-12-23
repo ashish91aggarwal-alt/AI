@@ -49,5 +49,25 @@ Har answer ek poore sentence mein likhiye jo Komal samajh sake.
 @@ **3. Ghar.** House 4 Aquarius hai. Yeh khaali hai, aur Surya aur Chandra ise dekhte hain. Care aur order se ghar behtar hota hai. Chart ghar khareedne ka promise nahi karta.
 @@ 
 @@ **4. Kaam.** House 10 Leo hai. Yeh khaali hai, aur Surya aur Budh ise dekhte hain. Woh kisi famous profession se kama sakti hai, aur writing ya public office ka kaam use suit karta hai.
+%% new sheets
+%sheet easy | 10 | 15 | Is Karakamsha sign ka kya matlab hai?
+%drill condmean list=kl-sign,kl-sign-combo n=10 seed=17
+%sheet easy | 11 | 15 | Is condition mein kaun sa kaam suit karta hai?
+%drill condmean list=kl-planet,kl-look,kl-planet-combo n=10 seed=18
+%sheet medium | 12 | 20 | Karakamsha se life ke seven parts
+%drill condmean list=kl-learning,kl-hands,kl-courage,kl-home,kl-spouse,kl-faith-work,kl-money n=10 seed=19
+%sheet medium | 13 | 15 | Faith aur mann ki shanti
+%drill condmean list=ishta,ishta-combo,spiritual n=10 seed=20
+%sheet medium | 11 | 25 | Preeti ka gift dhoondhiye
+%drill find chart=preeti set=gift n=8 seed=23
+%sheet medium | 12 | 25 | Preeti ka life partner aur ghar dhoondhiye
+%drill find chart=preeti set=partnerkl n=8 seed=24
+%sheet hard | 2, 11 | 30 | Zubin ke gift ka weight
+%drill weigh chart=zubin set=gift
+@@ !example Zubin ke paas kai gifts hain: medicines, writing aur religious service. Use ek ko apna kaam banana chahiye aur baaki ko hobby rakhna chahiye.
+%sheet hard | 2, 12 | 30 | Tarun ki padhai ka weight
+%drill weigh chart=tarun set=learning
+@@ !example Clear reasoning, philosophy aur machines Tarun ko suit karte hain. Guru uski padhai complete karta hai, isliye achhe teacher ke saath lamba course uske liye sahi hai.
+%% end of new sheets
 ====
 %answers

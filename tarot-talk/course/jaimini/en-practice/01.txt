@@ -43,6 +43,17 @@
 Write one sentence for Lalit about the help that house 11 receives.
 %blank 2
 @@ **A sentence for Lalit:** Your income is linked with other people, so keep a written record of every shared expense.
+%% new sheets
+%sheet easy | 2 | 15 | What does this aspect mean?
+%drill condmean list=aspects-planet,aspects-group,aspects-combo n=10 seed=11
+%sheet easy | 4 | 15 | What does this argala mean?
+%drill condmean list=argala-planet,argala-size,argala-combo n=10 seed=12
+%sheet medium | 4 | 25 | Which kinds of argala does house 10 of Lalit have?
+%drill find chart=lalit set=help10 n=8 seed=21
+%sheet hard | 2, 4 | 30 | Weigh the argala on house 7 of Yamini
+%drill weigh chart=yamini set=help7
+@@ !example The marriage of Yamini has support from several sides, and nothing blocks it. She can accept help from family and friends.
+%% end of new sheets
 ====
 %answers
 @ch 3 | The seven karakas | The degrees decide everything here. Read them slowly.
@@ -107,5 +118,26 @@ Write the karaka and its main house.
 %sheet medium | 26 | 25 | How close are the person and the work?
 %drill amatya chart=alka,bharat,daksha,firoz,girish,heena
 @@ A place marked with effort never means failure. You can say, "The first position asks for patience, and your work becomes easier with time."
+%% new sheets
+%sheet easy | 6 | 15 | What does this say about the self?
+%drill condmean list=ak-company,ak-combo n=10 seed=13
+%sheet easy | 7 | 15 | Work and spouse in twelve houses
+%drill condmean list=amk-house,dk-house n=10 seed=14
+%sheet medium | 7 | 15 | What do the other karakas say?
+%drill condmean list=family-karaka,gk,karaka-combo n=10 seed=15
+%sheet medium | 8 | 15 | What does this link mean?
+%drill condmean list=karaka-links,lord-links,links-combo n=10 seed=16
+%sheet medium | 7 | 25 | Find the conditions of the karakas: Firoz
+%drill find chart=firoz set=karakas n=8 seed=22
+%sheet hard | 2, 6 | 30 | Weigh the Atmakaraka of Heena
+%drill weigh chart=heena set=self
+@@ !example Love, art and good teachers help Heena to grow. She also wants new things and can become angry, so one clear aim helps her.
+%sheet hard | 2, 7 | 30 | Weigh the karakas of Tejas
+%drill weigh chart=tejas set=karakas
+@@ !example Work is the strong side of Tejas, and people in authority notice him. He should keep money matters with brothers and sisters in writing and choose fewer fights.
+%sheet hard | 2, 8 | 30 | Weigh the links in the chart of Lalit
+%drill weigh chart=lalit set=links
+@@ !example Lalit grows through his partner, his teachers and his home. Work becomes satisfying after some effort, and he has to learn to rest.
+%% end of new sheets
 ====
 %answers

@@ -3,16 +3,29 @@
 %flow Degrees::They give the seven karakas. > Navamsha::It gives the Karakamsha. > Lords::They give the Arudhas. > Signs::They give the Chara dasha.
 | Tool | The question it answers | Where to read more |
 | Sign aspects | Who looks at this place? | Chapter 2, page 11 |
-| Argala | Who helps this house? | Chapter 4, page 23 |
-| Atmakaraka | What does the heart care about most? | Chapter 6, page 38 |
-| Amatyakaraka | How does the person like to work? | Chapter 7, page 47 |
-| Karakamsha | Which gift does the person bring? | Chapter 11, page 80 |
-| Arudha Lagna | How do people see the person? | Chapter 15, page 109 |
-| Upapada | What keeps the marriage strong? | Chapter 17, page 126 |
-| Chara dasha | What is the topic of these years? | Chapter 22, page 156 |
-| Hora Lagna | How does money come? | Chapter 25, page 180 |
+| Argala | Who helps this house? | Chapter 4, page 30 |
+| Atmakaraka | What does the heart care about most? | Chapter 6, page 50 |
+| Amatyakaraka | How does the person like to work? | Chapter 7, page 63 |
+| Karakamsha | Which gift does the person bring? | Chapter 11, page 115 |
+| Arudha Lagna | How do people see the person? | Chapter 15, page 162 |
+| Upapada | What keeps the marriage strong? | Chapter 17, page 189 |
+| Chara dasha | What is the topic of these years? | Chapter 22, page 234 |
+| Hora Lagna | How does money come? | Chapter 25, page 272 |
 !remember Count the first sign as 1 in every step of this method.
 !caution Astrology is a traditional belief system. It carries no guarantee, and it never replaces a doctor, a lawyer or a financial adviser.
+%% conditions
+@sec Weighing in five steps
+>> The conditions on the next pages carry points. Add them in the same way every time.
+%steps Write what is present. :: Leave out what you cannot see in the chart. || Use the special combination. :: Do not count its single parts again. || Correct the points by 1. :: A strong planet gives more support or less pressure. A weak planet does the opposite. || Add each side. :: When one planet gives both, keep only the difference. || Say the answer. :: One side must be double the other. Otherwise both are true, and the dasha tells you when.
+| Points | What earns them |
+| 3 | The main factor of the question earns 3 points. |
+| 2 | A planet that sits in the place earns 2 points. |
+| 1 | A planet that only looks at the place earns 1 point. |
+| 4 or 5 | A special combination earns 4 or 5 points. |
+%cards 3 || {g}+ :: The line gives support. || {r}− :: The line gives pressure. || {y}± :: The line counts on both sides.
+!tip The pages show the lines with the most points. The full course has every line with its book.
+Read more in Chapter 2, page 11.
+%% end of conditions
 @sec Sign aspects
 >> A whole sign looks at three other signs, and the planets inside it look at them too.
 %cards 3 || {r}Movable :: Aries, Cancer, Libra and Capricorn look at the fixed signs. They leave out the next sign. || {b}Fixed :: Taurus, Leo, Scorpio and Aquarius look at the movable signs. They leave out the sign before them. || {g}Dual :: Gemini, Virgo, Sagittarius and Pisces look at each other.
@@ -20,6 +33,12 @@
 !tip The aspect works in both directions. If Aries looks at Leo, Leo also looks at Aries.
 ^ Brihat Parashara Hora Shastra 8.1-3; Jaimini Upadesa Sutras 1.1.2-4
 Read more in Chapter 2, page 11.
+%% conditions
+@sec Conditions: sign aspects
+>> Read them for the sign of your topic.
+%listtop ch=2 n=14
+Read more in Chapter 2, page 11.
+%% end of conditions
 @sec Two lords and the stronger sign
 >> Scorpio belongs to Mars and Ketu. Aquarius belongs to Saturn and Rahu.
 %steps Does one lord sit in the sign itself? :: It steps aside. Use the other lord. || Do both sit there? :: The lord is at home. || Is neither of them there? :: Use the lord with more planets beside it. || Is the company equal? :: Use the lord that has gone more degrees.
@@ -31,7 +50,7 @@ Read more in Chapter 2, page 11.
 | 3 | Dual is stronger than fixed, and fixed is stronger than movable. |
 | 4 | The sign is stronger when its lord has gone more degrees. |
 ^ Brihat Parashara Hora Shastra 46.157-166; Jaimini Upadesa Sutras 2.3.6-11; K. N. Rao for the degrees
-Read more in Chapter 3, page 18.
+Read more in Chapter 3, page 23.
 @sec Argala
 >> Planets in some places help a house, and planets in other places block that help.
 | Help comes from | It is blocked from | What this help is like |
@@ -45,7 +64,13 @@ Read more in Chapter 3, page 18.
 - For Rahu and Ketu, count the places backwards.
 !example Rohan's house 7 is Sagittarius. Venus sits in place 11 in its own sign, and place 3 is empty. Romance, art and shared interests support his marriage.
 ^ Brihat Parashara Hora Shastra 31.3-7; Jaimini Upadesa Sutras 1.1.5-9
-Read more in Chapter 4, page 23.
+Read more in Chapter 4, page 30.
+%% conditions
+@sec Conditions: argala
+>> Check them for the house of your question.
+%listtop ch=4 n=14
+Read more in Chapter 4, page 30.
+%% end of conditions
 @sec The seven karakas
 >> Put the seven planets in order by the degrees they have gone in their signs.
 **Rohan's order:**
@@ -61,7 +86,21 @@ Read more in Chapter 4, page 23.
 - If the degrees are equal, compare the minutes and then the seconds.
 - Rahu and Ketu are not in this list. In the school of eight, subtract the degrees of Rahu from 30.
 ^ Brihat Parashara Hora Shastra 32.1-17; Jaimini Upadesa Sutras 1.1.10-19
-Read more in Chapter 5, page 30, and in Chapter 7, page 47.
+Read more in Chapter 5, page 40, and in Chapter 7, page 63.
+%% conditions
+@sec Conditions: the Amatyakaraka in the houses
+>> This is the karaka of work.
+%listtop list=amk-house n=12
+Read more in Chapter 7, page 63.
+@sec Conditions: the Darakaraka in the houses
+>> This is the karaka of the spouse and of partners.
+%listtop list=dk-house n=12
+Read more in Chapter 7, page 63.
+@sec Conditions: the other karakas
+>> Read the strong planet first.
+%listtop list=family-karaka,gk,karaka-combo n=13
+Read more in Chapter 7, page 63.
+%% end of conditions
 @sec The Atmakaraka
 >> The planet with the most degrees shows what the person cares about most.
 | Planet | The gift | The lesson | A question you can ask |
@@ -74,7 +113,13 @@ Read more in Chapter 5, page 30, and in Chapter 7, page 47.
 | Saturn | The person does not give up. | They learn patience and service. | Which small task can you finish today? |
 %steps Name the planet. || Look at its house. || Judge its strength. || See who sits with it or looks at it by sign. || Note its Navamsha sign.
 !tip When Rahu or Saturn is with it, speak gently, and suggest a fixed routine and one trusted adviser.
-Read more in Chapter 6, page 38.
+Read more in Chapter 6, page 50.
+%% conditions
+@sec Conditions: the Atmakaraka
+>> Look at its strength first and at its company next.
+%listtop ch=6 n=12
+Read more in Chapter 6, page 50.
+%% end of conditions
 @sec The ten pairs and the work count
 >> A link between two karakas joins two parts of life. A strong link can become a raja yoga.
 | Pair | What it joins |
@@ -90,7 +135,13 @@ Read more in Chapter 6, page 38.
 %cards 3 || {g}1, 4, 5, 7, 9, 10 or 11 :: The person and the work support each other. || {y}2 or 3 :: Work grows step by step. || {r}6, 8 or 12 :: Position comes after effort or change.
 !remember Check every pair in the birth chart and again in the Navamsha.
 ^ Brihat Parashara Hora Shastra 39.3-7; the count of the Amatyakaraka is modern practice
-Read more in Chapter 8, page 59, and in Chapter 26, page 185.
+Read more in Chapter 8, page 82, and in Chapter 26, page 281.
+%% conditions
+@sec Conditions: links of karakas and lords
+>> A link means one sign or an aspect by sign in both directions.
+%listtop ch=8 n=10
+Read more in Chapter 8, page 82.
+%% end of conditions
 @sec The Karakamsha
 >> The Navamsha sign of the Atmakaraka is the Karakamsha. Make it house 1 of a new chart.
 | Part | Degrees gone | Aries, Leo, Sagittarius | Taurus, Virgo, Capricorn | Gemini, Libra, Aquarius | Cancer, Scorpio, Pisces |
@@ -105,7 +156,7 @@ Read more in Chapter 8, page 59, and in Chapter 26, page 185.
 | 9 | 26°40' to 30°00' | Sagittarius | Virgo | Gemini | Pisces |
 %two chart=rohan_nav :: This is Rohan's Navamsha from its own rising sign. | chart=rohan_kl :: This is the same chart from the Karakamsha, Virgo.
 ^ Brihat Parashara Hora Shastra 33.1
-Read more in Chapter 9, page 69.
+Read more in Chapter 9, page 97.
 @sec Reading the Karakamsha
 >> Look at the planets in the sign first, and then at the planets that look at it.
 | Planet | In house 1: the gift | In house 5: learning | In house 7: the spouse | In house 12: form of God |
@@ -126,7 +177,21 @@ Read more in Chapter 9, page 69.
 | Where does my money go? | Look at house 12. |
 !tip Is the place empty? Read the planets that look at it, and then the lord of the sign.
 ^ Jaimini Upadesa Sutras 1.2; Brihat Parashara Hora Shastra 33
-Read more in Chapter 11, page 80, and in Chapter 12, page 86.
+Read more in Chapter 11, page 115, and in Chapter 12, page 125.
+%% conditions
+@sec Conditions: planets in the Karakamsha
+>> A special combination comes before the single lines.
+%listtop ch=11 n=12
+Read more in Chapter 11, page 115.
+@sec Conditions: houses from the Karakamsha
+>> Count every house from the Karakamsha.
+%listtop ch=12 n=9
+Read more in Chapter 12, page 125.
+@sec Conditions: faith and inner peace
+>> Look at the twelfth from the Karakamsha.
+%listtop ch=13 n=11
+Read more in Chapter 13, page 142.
+%% end of conditions
 @sec The Arudha in four steps
 >> The house shows the truth. Its Arudha shows what people see.
 %steps Count from the house to its lord. :: Count the house as 1. || Count the same number again from the lord. :: Count the sign of the lord as 1. || Do you reach the same house? :: Take the tenth sign from the house. || Do you reach the seventh from the house? :: Take the fourth sign from the house.
@@ -139,7 +204,7 @@ Read more in Chapter 11, page 80, and in Chapter 12, page 86.
 | 12 | Upapada | They see the bond of marriage. |
 !tip There is a shortcut. If the lord sits in the fourth sign from its house, that sign is the Arudha. If the lord sits in the seventh, the tenth sign is the Arudha.
 ^ Brihat Parashara Hora Shastra 29.2-5; Jaimini Upadesa Sutras 1.1.29-31
-Read more in Chapter 14, page 102.
+Read more in Chapter 14, page 153.
 @sec Reading the Arudhas
 >> Begin the chart again from the Arudha Lagna for money and name, and from the Upapada for the bond.
 | Place from the Arudha Lagna | What it shows |
@@ -158,7 +223,21 @@ Read more in Chapter 14, page 102.
 | The seventh from it | It shows how the partner responds. |
 !caution Never say that a marriage will end. Say what the couple can do this week.
 ^ Brihat Parashara Hora Shastra 29.8-37 and 30.1-22; P. V. R. Narasimha Rao, Lessons on Vedic Astrology, Volume 2, page 87
-Read more in Chapter 15, page 109, and in Chapter 17, page 126.
+Read more in Chapter 15, page 162, and in Chapter 17, page 189.
+%% conditions
+@sec Conditions: the Arudha Lagna
+>> Count every house from the Arudha Lagna.
+%listtop ch=15 n=9
+Read more in Chapter 15, page 162.
+@sec Conditions: the other Arudhas
+>> See how far each Arudha is from the Arudha Lagna.
+%listtop ch=16 n=13
+Read more in Chapter 16, page 177.
+@sec Conditions: the Upapada and marriage
+>> One benefic that looks at the Upapada changes a hard line.
+%listtop ch=17 n=14
+Read more in Chapter 17, page 189.
+%% end of conditions
 @sec Chara dasha: order and years
 >> The first period belongs to the rising sign. The ninth sign from it decides the order.
 %cards 2 || {g}Forward signs :: Aries, Taurus, Gemini, Libra, Scorpio and Sagittarius. || {r}Backward signs :: Cancer, Leo, Virgo, Capricorn, Aquarius and Pisces.
@@ -175,7 +254,7 @@ Read more in Chapter 15, page 109, and in Chapter 17, page 126.
 Divide the period into twelve equal parts. The ninth sign from the period sign gives the direction. The first part belongs to the next sign, and the last part belongs to the period sign.
 !example Rohan's Capricorn period: Saturn is in Pisces. Capricorn counts backward, and Pisces is 11 in that count. So the period lasts 10 years, and one sub-period lasts 10 months.
 ^ Brihat Parashara Hora Shastra 46.155-167; K. N. Rao for the sub-periods
-Read more in Chapter 19, page 142, in Chapter 20, page 146, and in Chapter 21, page 152.
+Read more in Chapter 19, page 212, in Chapter 20, page 218, and in Chapter 21, page 227.
 @sec Judging a period
 >> Make the period sign house 1, and read the birth chart again.
 | Check | Good sign | Hard sign |
@@ -191,7 +270,45 @@ Read more in Chapter 19, page 142, in Chapter 20, page 146, and in Chapter 21, p
 ### Which topic comes up?
 Look at the karakas and the Arudhas in the period sign, and at the karakas that look at it. A karaka in place 6, 8 or 12 from the period sign asks for extra care.
 ^ Brihat Parashara Hora Shastra 50.1-66. The count of good signs is a teaching tool.
-Read more in Chapter 22, page 156.
+Read more in Chapter 22, page 234.
+%% conditions
+@sec Conditions: the sub-period
+>> Count the sub-period sign from the period sign.
+%listtop ch=21 n=12
+Read more in Chapter 21, page 227.
+@sec Conditions: the period sign
+>> Put the period sign in house 1.
+%listtop ch=22 n=11
+Read more in Chapter 22, page 234.
+@sec Conditions: yogas
+>> Read the last lines before you promise anything.
+%listtop ch=24 n=10
+Read more in Chapter 24, page 260.
+@sec Conditions: Hora Lagna and Ghati Lagna
+>> Use them only when the birth time is exact.
+%listtop ch=25 n=12
+Read more in Chapter 25, page 272.
+@sec Conditions: work
+>> House 10 comes first, and the Amatyakaraka comes second.
+%listtop ch=26 n=10
+Read more in Chapter 26, page 281.
+@sec Conditions: marriage and its time
+>> One weak point never decides a match.
+%listtop ch=27 n=14
+Read more in Chapter 27, page 294.
+@sec Conditions: money
+>> Compare the eleventh with the twelfth from the Arudha Lagna.
+%listtop ch=28 n=9
+Read more in Chapter 28, page 303.
+@sec Conditions: family
+>> Speak only about the bond.
+%listtop ch=29 n=14
+Read more in Chapter 29, page 314.
+@sec Conditions: energy and rest
+>> These lines never name an illness.
+%listtop ch=30 n=13
+Read more in Chapter 30, page 323.
+%% end of conditions
 @sec A reading in ten steps
 >> Use the same order for every client.
 | Step | What you do | Chapter of the full course |
@@ -211,7 +328,7 @@ Read more in Chapter 22, page 156.
 | Two good votes | "This area is good, and one point needs care." |
 | One good vote | "This area needs work. Here is where you can begin." |
 | No good vote | "This area is difficult. Let us find support and a plan." |
-Read more in Chapter 31, page 216.
+Read more in Chapter 31, page 332.
 @sec Words for the client
 >> Give the answer first, then the reason in plain words, and then one free step.
 | Tool | How you say it |
@@ -231,4 +348,4 @@ Read more in Chapter 31, page 216.
 | Free legal aid | 15100 |
 | Online money fraud | 1930 |
 | Help for older people | 14567 |
-Read more in Chapter 30, page 210, and in Chapter 38, page 253.
+Read more in Chapter 30, page 323, and in Chapter 38, page 377.
