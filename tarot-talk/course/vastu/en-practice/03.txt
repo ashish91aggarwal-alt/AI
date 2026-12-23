@@ -1,0 +1,43 @@
+@ch 3 | The main door | You find the square first, and only then you speak about the door.
+%sheets
+%sheet easy | 7 | 10 | Starting corners and four names
+Write the starting corner and the direction of the count. Then write the name of the fourth square.
+| Side | The count starts at | It goes towards | Name of square 4 |
+| East |  |  |  |
+| South |  |  |  |
+| West |  |  |  |
+| North |  |  |  |
+You stand at the centre of a home and look at any wall. Which hand is near square 1?
+%blank 1
+@@ | Side | Start | Towards | Square 4 |
+@@ | East | North-east | South | Mahendra |
+@@ | South | South-east | West | Grihakshata |
+@@ | West | South-west | North | Pushpadanta |
+@@ | North | North-west | East | Bhallata |
+@@ Your left hand is near square 1 on every wall.
+%sheet easy | 7, 8 | 15 | Read the door from the picture
+%drill doorpics n=9 seed=3
+%sheet easy | 7, 8 | 15 | Nine more doors
+%drill doorpics n=9 seed=14
+%sheet medium | 8 | 20 | From feet to a square
+%drill door n=10 seed=5
+%sheet medium | 8 | 20 | Ten more doors in feet
+%drill door n=10 seed=21
+%sheet hard | 8 | 25 | The builder used the wrong corner
+%drill door n=8 seed=8 wrong=1
+%sheet medium | 8 | 15 | What do you say about the door?
+Write one honest sentence for each client.
+| Client | Your sentence{55} |
+| "My door is in S4. My aunt calls it a bad south door." |  |
+| "My door is in N5, the exact middle. Must I break the wall?" |  |
+| "My door is in E8. Which other entrance can I use?" |  |
+| "The hinge makes a loud noise. Is it a serious fault?" |  |
+| "My flat door faces west, but the building faces east." |  |
+@@ | Client | One good sentence |
+@@ | S4 | "Three old books accept this square, so your door is in a good place." |
+@@ | N5 | "No. Keep this door bright and clean, and use a side entrance on a better square only if it is safe and legal." |
+@@ | E8 | "Let us see whether a second door or gate stands in E3 or E4. The main door still stays in use." |
+@@ | Hinge | "Put a drop of oil on it. This is a small repair." |
+@@ | Two facings | "We read the flat as west-facing, because the flat door is your main door." |
+====
+%answers

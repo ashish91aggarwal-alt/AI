@@ -1,0 +1,57 @@
+@ch 2 | Zameen aur aas paas | Sabse pehle shape, level, mitti aur road check hoti hai.
+%sheets
+%sheet easy | 4 | 10 | Lambai aur chaudai
+%drill ratio n=8 seed=2
+%sheet easy | 4 | 10 | Corners check kijiye
+%drill cornertest n=7 seed=6
+%sheet easy | 5 | 15 | Paani kis taraf jaata hai?
+%drill slope seed=7
+%sheet medium | 5 | 15 | Teen pits
+Teen families ne 18 inch ke ek jaise pit se mitti check ki. Har test ka result likhiye, aur family ke liye ek sentence likhiye.
+| Family | Wapas bharne ke baad | Suraj nikalne par paani | Mera result{40} |
+| Family 1 | Do tokri mitti bach gayi hai. | Thoda paani abhi bhi hai. |  |
+| Family 2 | Pit bas poora bhara hai. | Thoda paani abhi bhi hai. |  |
+| Family 3 | Pit poora nahi bhara hai. | Pit sookha hai. |  |
+Family 3 agle hafte construction ke liye loan lena chahti hai. Aap kya kahenge?
+%blank 2
+@@ | Family | Result |
+@@ | Family 1 | Zameen sabse achhi kind ki hai, aur paani ka test bhi pass hai. |
+@@ | Family 2 | Zameen beech ki kind ki hai, aur paani ka test pass hai. |
+@@ | Family 3 | Zameen dono tests mein weak hai. |
+@@ **Family 3 ke liye:** "Loan lene se pehle engineer ki soil report ka wait kijiye. Pit ka test ek purana tareeka hai. Zameen kitna weight utha sakti hai, yeh engineer bata sakte hain."
+%sheet medium | 6 | 15 | Kya yeh obstruction hai?
+%drill vedha n=9 seed=11
+%sheet medium | 6 | 15 | Plot par seedhi aane wali road
+Har road ke liye achhi ya fault likhiye. Phir har fault ke liye ek free step likhiye.
+| Number | Road kahan khatam hoti hai | Achhi ya fault? | Free step{40} |
+| 1 | East side par, north-east ke paas khatam hoti hai. |  |  |
+| 2 | South-west corner ke paas khatam hoti hai. |  |  |
+| 3 | North side par, north-east ke paas khatam hoti hai. |  |  |
+| 4 | Seedhi main door par aati hai. |  |  |
+| 5 | South side par, south-east ke paas khatam hoti hai. |  |  |
+@@ | Number | Reading | Aap kya kahenge |
+@@ | 1 | Achhi | Ek modern book is road ko achha maanti hai. |
+@@ | 2 | Fault | Strong wall aur ghane plants se dhool aur shor kam hota hai. |
+@@ | 3 | Achhi | Ek modern book is road ko achha maanti hai. |
+@@ | 4 | Fault | Band gate ya raste mein chhota sa mod light aur dhool ko rokta hai. |
+@@ | 5 | Achhi | Ek modern book ise helpful maanti hai. |
+%sheet hard | 4, 5, 6 | 30 | Teen mein se ek plot chuniye
+Ek family inme se ek plot khareed sakti hai. Teeno ka price ek jaisa hai aur papers saaf hain. Blue arrow dikhata hai ki paani kis taraf jaata hai.
+%plans 3 || road=N,E flow=SW>NE :: Plot A :: Yeh 60 feet lamba aur 40 feet chauda hai. || road=W flow=NE>SW :: Plot B :: Yeh 45 feet lamba aur 40 feet chauda hai. || road=E flow=W>E shape=0,0:9,0:9,6:6,6:6,9:0,9 ghost :: Plot C :: Yeh 50 feet lamba aur 40 feet chauda hai.
+| Point | Plot A | Plot B | Plot C |
+| Lambai divided by chaudai |  |  |  |
+| Shape |  |  |  |
+| Slope |  |  |  |
+| Roads |  |  |  |
+| First, second ya third |  |  |  |
+**Family ke liye mera sentence:**
+%blank 2
+@@ | Point | Plot A | Plot B | Plot C |
+@@ | Lambai divided by chaudai | 1.5 | 1.13 | 1.25 |
+@@ | Shape | Poora rectangle | Poora rectangle | South-east cut |
+@@ | Slope | North-east, sabse achhi | South-west, mana hai | East, achhi |
+@@ | Roads | Do, achhi | Ek, theek | Ek, theek |
+@@ | Choice | First | Third | Second |
+@@ **Ek achha answer:** "Plot A ki slope sabse achhi hai aur shape poora hai. Plot C bhi chalega, agar ghar uske andar ek rectangle mein bane. Plot B mein pehle level badalna padega, isliye engineer se kharcha poochiye." Family jo bhi plot chune, uski mitti ka test engineer se zaroor hona chahiye.
+====
+%answers

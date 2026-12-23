@@ -1,7 +1,7 @@
 // Drawings used only by the Vastu course. North is at the top of every picture. A plan is measured in the 9 by 9 squares of the plot.
 module.exports=(TH,W,K)=>{
 const T={r:"#f8d5c6",b:"#dde3f7",g:"#d8ebdd",y:"#f8e8c2",p:"#eadcf1",n:"#efe9dc",w:"#fffdf7"},I={r:"#a5331b",b:"#22379a",g:"#2f6b4f",y:"#7d5f10",p:"#6b3f86",n:"#5b4a3a",w:"#2B2118"};
-const hi=W.code==="hi",P=W.planets;let uid=0;
+const hi=W.code==="hi",P=W.planets,chartGrid=K.C.grid;let uid=0;   // "%grid 2 s=..." is the chart grid of the kit, "%grid s=.. mode=.." is the 81 squares
 const D8=["N","NE","E","SE","S","SW","W","NW"],NAME={N:"North",NE:"North-east",E:"East",SE:"South-east",S:"South",SW:"South-west",W:"West",NW:"North-west"};
 const PL={N:"Mercury",NE:"Jupiter",E:"Sun",SE:"Venus",S:"Mars",SW:"Rahu",W:"Saturn",NW:"Moon"},GOD={N:"Kubera",NE:"Ishana",E:"Indra",SE:"Agni",S:"Yama",SW:"Nirriti",W:"Varuna",NW:"Vayu"},EL={NE:hi?"Paani":"Water",SE:hi?"Aag":"Fire",SW:hi?"Mitti":"Earth",NW:hi?"Hawa":"Air"};
 const ZN=["N","NNE","NE","ENE","E","ESE","SE","SSE","S","SSW","SW","WSW","W","WNW","NW","NNW"];
@@ -34,7 +34,8 @@ function plan(o,min=14){const s=+o.s||300,m=+o.m||(o.road||o.low||o.high||o.lab?
   if(o.lab)o.lab.split(";").forEach(q=>{const [d,t]=q.split(":");g+=tx(...edge[d],un(t),14,I.n);});
   if(o.door)o.door.split(",").forEach(d=>{const c=d[2]?d.slice(3):"g",[cx,cy]=cell(d[0],+d[1]),v={E:[1,0],S:[0,1],W:[-1,0],N:[0,-1]}[d[0]],x=X(cx+.5+v[0]*.5),y=X(cy+.5+v[1]*.5),h=u*.46;g+=`<line x1="${x-(v[1]?h:0)}" y1="${y-(v[0]?h:0)}" x2="${x+(v[1]?h:0)}" y2="${y+(v[0]?h:0)}" stroke="${I[c]||I.g}" stroke-width="8"/><path d="M${x+v[0]*17} ${y+v[1]*17}L${x+v[0]*5} ${y+v[1]*5}" stroke="${I[c]||I.g}" stroke-width="3" marker-end="url(#${id})"/>`;});
   const mk=(n,c)=>`<marker id="${n}" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto"><path d="M0 0L10 5L0 10z" fill="${c}"/></marker>`;
-  const rot=+o.rot||0,nx=o.nonorth?"":north(s-17,o.road?-6:17+(rot?4:12),rot,.8);
+  const left=!o.road&&(/E1|N8|N9/.test(o.door||"")||/NE/.test((o.low||"")+","+(o.high||"")));   // the arrow moves to the left when a door or a label needs its corner
+  const rot=+o.rot||0,nx=o.nonorth?"":north(left?17:s-17,o.road?-6:17+(rot?4:12),rot,.8);
   return `<svg viewBox="0 -${o.road?34:14} ${s} ${s+(o.road?34:14)}" width="${s}" height="${s+(o.road?34:14)}"><defs>${mk(id,I.g)}${mk(id+"b",I.b)}</defs>${g}${nx}</svg>`;}
 const polar=(c,r,d)=>[c+r*Math.sin(d*Math.PI/180),c-r*Math.cos(d*Math.PI/180)];
 const wedge=(c,r0,r1,a,b,fill,sw=1.4)=>{const q=(r,d)=>polar(c,r,d).map(v=>v.toFixed(1)).join(" ");return `<path d="M${q(r0,a)}L${q(r1,a)}A${r1} ${r1} 0 0 1 ${q(r1,b)}L${q(r0,b)}A${r0} ${r0} 0 0 0 ${q(r0,a)}Z" fill="${fill}" stroke="${TH.gold}" stroke-width="${sw}"/>`;};
@@ -43,16 +44,16 @@ return {
  plan(a,f){const [k,side]=split(a);return wrap(plan(opts(k)),side,f);},
  // a row of small plans with a title and a caption under each
  plans(a,f){const p=a.split("||").map(x=>x.trim()),n=+p.shift(),out=[];for(let i=0;i<p.length;i+=n)out.push(`<div class="pln" style="grid-template-columns:repeat(${n},1fr)">${p.slice(i,i+n).map(x=>{const [k,t,b=""]=x.split("::").map(y=>y.trim());return `<div>${plan({s:n>3?150:n>2?200:250,...opts(k)})}<h4>${f(t)}</h4>${b?`<p>${f(b)}</p>`:""}</div>`;}).join("")}</div>`);return out;},
- // the eight directions. show=planet,god,element,degree
+ // the eight directions. show=planet,god,element,degree  blank = no names
  rose(a,f){const [k,side]=split(a),o=opts(k),s=+o.s||380,c=s/2,R=c-4,h=hls(o.hl),sh=(o.show||"").split(",");let g="";
-  D8.forEach((d,i)=>{const m=i*45,main=i%2===0;g+=wedge(c,R*.27,R,m-22.5,m+22.5,h[d]?T[h[d]]:o.hl?T.w:main?T.y:T.g);const L=[[NAME[d],Math.min(15,s/25),TH.main]];if(sh.includes("degree"))L.push([m+"°",14,I.n]);if(sh.includes("planet"))L.push([P[PL[d]],14.5,I.b]);if(sh.includes("god"))L.push([GOD[d],14,I.g]);if(sh.includes("element")&&EL[d])L.push([EL[d],14,I.r]);
+  D8.forEach((d,i)=>{const m=i*45,main=i%2===0;g+=wedge(c,R*.27,R,m-22.5,m+22.5,h[d]?T[h[d]]:o.hl?T.w:main?T.y:T.g);if(o.blank)return;const L=[[NAME[d],Math.min(15,s/25),TH.main]];if(sh.includes("degree"))L.push([m+"°",14,I.n]);if(sh.includes("planet"))L.push([P[PL[d]],14.5,I.b]);if(sh.includes("god"))L.push([GOD[d],14,I.g]);if(sh.includes("element")&&EL[d])L.push([EL[d],14,I.r]);
    const [x,y]=polar(c,R*.67,m);L.forEach((l,j)=>{g+=tx(x,y+5+(j-(L.length-1)/2)*18,l[0],l[1],l[2]);});});
   g+=`<circle cx="${c}" cy="${c}" r="${R*.27}" fill="${T.p}" stroke="${TH.gold}" stroke-width="1.6"/>`+lines(c,c,sh.includes("element")?(hi?"Centre/Space":"Centre/Space"):sh.includes("god")?"Brahma":"Centre",14,I.p);
   return wrap(`<svg viewBox="0 0 ${s} ${s}" width="${s}" height="${s}">${g}</svg>`,side,f);},
- zones(a,f){const [k,side]=split(a),o=opts(k),s=+o.s||440,c=s/2,R=c-32,h=hls(o.hl);let g="";ZN.forEach((z,i)=>{const m=i*22.5,main=z.length<3;g+=wedge(c,R*.3,R,m-11.25,m+11.25,h[z]?T[h[z]]:o.hl?T.w:z.length===1?T.y:main?T.g:T.n);const [x,y]=polar(c,R*.76,m);g+=tx(x,y+6,z,z.length>2?14.5:18,TH.main);const [u,v]=polar(c,R+16,m+11.25);if(!o.nodeg)g+=tx(u,v+4,String(Math.round((m+11.25)*4)/4),11.5,I.n);});
+ zones(a,f){const [k,side]=split(a),o=opts(k),s=+o.s||440,c=s/2,R=c-32,h=hls(o.hl);let g="";ZN.forEach((z,i)=>{const m=i*22.5,main=z.length<3;g+=wedge(c,R*.3,R,m-11.25,m+11.25,h[z]?T[h[z]]:o.hl?T.w:z.length===1?T.y:main?T.g:T.n);const [x,y]=polar(c,R*.76,m);if(!o.blank)g+=tx(x,y+6,z,z.length>2?14.5:18,TH.main);const [u,v]=polar(c,R+16,m+11.25);if(!o.nodeg)g+=tx(u,v+4,String(Math.round((m+11.25)*4)/4),11.5,I.n);});
   g+=`<circle cx="${c}" cy="${c}" r="${R*.3}" fill="${T.p}" stroke="${TH.gold}"/>`+lines(c,c,"Centre",15,I.p);return wrap(`<svg viewBox="0 0 ${s} ${s}" width="${s}" height="${s}">${g}</svg>`,side,f);},
  // the 81 squares. mode=empty, centre, inner, outer, door, number
- grid(a,f){const [k,side]=split(a),o=opts(k),s=+o.s||560,n=9,u=s/n,md=o.mode||"outer",h=hls(o.hl);let g=`<rect x="0" y="0" width="${s}" height="${s}" fill="${T.w}"/>`;const box=(x,y,w,q,c)=>`<rect x="${x*u}" y="${y*u}" width="${w*u}" height="${q*u}" fill="${T[c]}"/>`;const big=[];
+ grid(a,f){if(/^\s*\d /.test(a))return chartGrid(a,f);const [k,side]=split(a),o=opts(k),s=+o.s||560,n=9,u=s/n,md=o.mode||"outer",h=hls(o.hl);let g=`<rect x="0" y="0" width="${s}" height="${s}" fill="${T.w}"/>`;const box=(x,y,w,q,c)=>`<rect x="${x*u}" y="${y*u}" width="${w*u}" height="${q*u}" fill="${T[c]}"/>`;const big=[];
   if(md!=="empty"&&md!=="number"&&!o.noin){g+=box(3,3,3,3,"p");big.push([3,3,3,3,"Brahma","p"]);if(md!=="centre"){[[6,3,2,3,"Aryama","y"],[3,6,3,2,"Vivasvan","y"],[1,3,2,3,"Mitra","y"],[3,1,3,2,"Prithvidhara","y"]].forEach(q=>big.push(q));
    [["Apa",7,1],["Apavatsa",6,2],["Savitra",7,7],["Savita",6,6],["Indra",1,7],["Indrajaya",2,6],["Rudra",1,1],["Rajayakshma",2,2]].forEach(q=>big.push([q[1],q[2],1,1,q[0],"b",1]));[[6,1],[7,2],[6,7],[7,6],[1,6],[2,7],[1,2],[2,1]].forEach(q=>big.push([...q,1,1,"","b"]));}big.forEach(b=>g+=box(b[0],b[1],b[2],b[3],b[5]));}
   if(["outer","door"].includes(md))for(const d in OUT)OUT[d].forEach((nm,i)=>{const [x,y]=cell(d,i+1),q=h[d+(i+1)]||(md==="door"?DOOR[d+(i+1)]||"n":"g");g+=box(x,y,1,1,q);});
