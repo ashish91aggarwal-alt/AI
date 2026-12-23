@@ -1,0 +1,79 @@
+@ch 34 | Combinations of Deva Keralam and the count of the dashas | You look for strong patterns in the houses, and you count the dashas from birth.
+@can find the most useful combinations; count the dashas with nine names; judge the lord of a dasha
+>> Deva Keralam brings the houses back into your reading. It names combinations that lift a whole life. It also gives a simple count that shows which dashas are open and which ones ask for care.
+## Before you begin
+!rule D2.2-4+D2.3038-3039 :: The astrologer should be calm, truthful and free of jealousy. The place should be clean and quiet. The planets are calculated first, and only then does the reading begin.
+You need the rising sign now. So you need a birth time that is correct to a few minutes.
+===
+## Conditions and their meaning
+%list dk | Combinations in the houses
+!if {Ju@Mo1,4,7,10} :: Jupiter and the Moon support a good name and a good mind. ^ D1.2468 =+3
+!if {benefic@10} :: The person earns a clean name through work. ^ D2.2888-2892 =+3
+!if {Ju@Mo10 or Ve@Mo10} :: The good name lasts for a long time. ^ D2.83-85+D3.2977 =+2
+!if {L9@11} :: Luck turns into income and helpful friends. ^ D3.5661-5667 =+3
+!if {L10@5} :: Work uses knowledge and creative ideas. ^ D3.5661-5667 =+3
+!if {Ju@2} :: Family money is protected by good advice. ^ D1.507-510 =+2
+!if {Ve@11} :: Income and pleasant contacts grow. ^ D1.509-510 =+2
+!if {Ju@7,9} :: Partners, teachers and journeys bring support. ^ D2.530-531 =+2
+!if {Su@3,6,10} :: The person has energy to solve problems. ^ D2.530-531 =+2
+!if {Me@4,6} :: The person solves problems with a clear head. ^ D2.530-531 =+1
+!if {Mo@10,11} :: Contact with the public helps the person. ^ D2.530-531 =+2
+!if {L1=debilitated or L1=enemy} :: Large plans need more time and good health habits. ^ D2.25 =-2
+!if {L9=strong} :: Luck and teachers come at the right time. ^ D2.324-326 =+2
+!if {L10=weak} :: The career needs a patient plan. ^ D2.328-330 =-2
+%list dk-combo | Special combinations
+!combo {Ve@1,4,7,10 & Ve=own or Ve@1,4,7,10 & Ve=exalted} :: The person enjoys vehicles, a pleasant home and a good partner. ^ D2.26 =+5
+!combo {Ju@2 & Ve@11} :: Money and honour recover also after difficult times. ^ D1.509-510 =+5
+!combo {Ju@6,7,8 & Ve@6,7,8 & Me@6,7,8} :: The person can reach a leading position with support from many sides. ^ D1.2428+D2.37 =+5
+!combo {Ju@Mo6,7,8 & Ve@Mo6,7,8 & Me@Mo6,7,8} :: The mind is strong, and many people help the person to rise. ^ D2.37+D3.3565-3567 =+5
+!combo {L9+L10} :: Good conduct and good work come together, and this brings luck. ^ D3.4490-4500 =+5
+!combo {L9<>L10} :: Luck and work support each other in every important step. ^ D3.4490-4500+MP =+5
+!combo {L9@11 & L10@5} :: Income, ideas and honour support each other. ^ D3.5661-5667 =+5
+!combo {Ve@11 & Me@11 & Sa@11} :: Income and comfort are strong, and the person can give a lot to others. ^ D3.4719-4721 =+5
+!combo {Mo@Leo,Sagittarius & Ve=exalted} :: The person is generous, brave and close to the family. ^ D3.2826-2829 =+5
+!combo {Ma@Capricorn & Ju@Capricorn} :: An exalted planet lifts a debilitated one, so the later life is stronger than the beginning. ^ D1.1994 =+4
+!rule D1.1988-1992 :: A debilitated planet recovers when the lord of its sign stands in house 1, 4, 7 or 10 or joins it. In its dasha the person can rise through own effort.
+===
+## The dashas counted from birth
+The first mahadasha after birth is number 1. Then count every following mahadasha. The nine names are the same nine names that are used for the nakshatras.
+| Count{10} | Name{24} | How you use it |
+| 1 | Janma | It is the beginning, with comfort and change. |
+| 2 | Sampat | It brings growth of means. |
+| 3 | Vipat | It asks for care and a reserve. |
+| 4 | Kshema | It brings well-being. |
+| 5 | Pratyak | It brings obstacles that ask for patience. |
+| 6 | Sadhaka | It brings success through effort. |
+| 7 | Vadha | It is a time of tests, so loans and risks stay small. |
+| 8 | Maitra | It brings help and honour. |
+| 9 | Parama Maitra | It brings good friends, learning and respected people. |
+^ D1.17-18+D2.3035-3037
+!remember The name of the count is only one small vote. A third or fifth mahadasha of a strong planet can be a good time. Never frighten a client with the words Vipat or Vadha.
+%data count_nirmala
+%list dk-dasha | The lord of the dasha in Deva Keralam
+!if The running mahadasha has the count 2, 4, 6, 8 or 9 :: The time supports growth. ^ D1.17-18+D2.3035-3037 =+1
+!if The running mahadasha has the count 3, 5 or 7 :: The time asks for care and a reserve. ^ D1.17-18 =-1
+!if The dasha lord passed its birth sign in gochar when the dasha began :: The whole dasha has a good beginning. ^ D3.2512 =+2
+!if The lord of the sign of the dasha lord is debilitated :: The dasha gives less than expected, so plans stay modest. ^ D3.2802 =-2
+!if The antardasha lord is a friend of the lord of the rising sign :: New efforts are supported. ^ D3.4853-4863 =+2
+!if The antardasha lord is an enemy of the lord of the rising sign :: New efforts meet more questions. ^ D3.4853-4863 =-2
+!if The dasha lord stands in the nakshatra of the lord of house 9 :: Money and luck come in this dasha. ^ D1.1953 =+2
+!if The antardasha lord is the lord of house 6 or 8 counted from the house of the question :: The question rests or needs repair in this antardasha. ^ D2.1818+D3.3141 =-2
+===
+## Weighing the combinations of Harbir
+%kundli s=240 chart=harbir || Harbir has Pisces rising. // Count the houses of the Sun, Jupiter and Venus. Look at the Moon too.
+%reading chart=harbir list=dk,dk-combo
+!together {Ju@Mo1,4,7,10 & L10=weak} :: The name is good, and the career still needs a patient plan. ^ D1.2468+D2.328-330
+!together {Ve@11 & L1=debilitated} :: Income comes through contacts, and the person must keep an eye on health habits and pace. ^ D1.509+D2.25
+!together The support is much bigger than the pressure :: Name one combination and the dasha in which it becomes active. ^ MP
+!together The pressure is much bigger than the support :: Look for a debilitated planet that recovers, and advise a modest plan. ^ MP
+!together Support and pressure are close to each other :: The combination needs its dasha. Without it the result stays small. ^ MP
+!mistake You promise a kingdom because a verse speaks of a king. :: The verses are old. Say "a leading position" or "good support".
+!mistake You name a combination and forget the dasha. :: A combination speaks mainly in the dashas of its planets.
+!mistake You frighten a client with the third or seventh dasha. :: Say which reserve is useful, and look at the planet itself.
+!point A combination needs strength and its dasha.
+!point The nine names of the count give only a small vote.
+!point Good planets in house 10 from the rising sign or from the Moon protect the name.
+## Practice
+?? Jupiter is in house 2 and Venus is in house 11. What do you say? :: You say that money and honour can recover also after difficult times. The best time is the dasha of one of these planets.
+?? Which count does the sixth mahadasha have, and what does it mean? :: It is called Sadhaka, and it brings success through effort.
+?? A client is in the seventh mahadasha, and it belongs to an exalted planet. What do you say? :: You say that the planet is strong and helpful. You only advise to keep loans and risks small.

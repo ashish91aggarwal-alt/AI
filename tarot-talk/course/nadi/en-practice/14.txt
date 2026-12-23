@@ -1,0 +1,12 @@
+@ch 14 | Money, saving and debt | Conditions, combinations, and two new charts.
+%sheets
+%sheet easy | 18 | 15 | Money, saving and debt: the conditions
+%drill condmean list=money n=9 seed=1067 high=62
+%sheet easy | 18 | 15 | Money, saving and debt: the conditions once more
+%drill condmean list=money n=9 seed=1068 high=62
+%sheet medium | 18 | 12 | Money, saving and debt: the special combinations
+%drill condmean list=money-combo n=5 seed=1069 high=92
+%sheet medium | 18 | 15 | Money, saving and debt: search in the chart of Kusum
+%drill condfind chart=kusum list=money,money-combo n=9 seed=1070
+%sheet hard | 18 | 20 | Money, saving and debt: weigh the chart of Naresh
+%drill condweigh chart=naresh list=money,money-combo rows=7

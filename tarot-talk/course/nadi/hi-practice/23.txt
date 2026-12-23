@@ -1,0 +1,25 @@
+@level 4 | Time aur chhote parts | Aap saal ginenge, slow planets ko follow karenge, dashas padhenge aur sign ke chhote parts nikalenge. | saal ka sign nikalna; dekhna ki kaun se planets touch hote hain; teen clocks se vote lena; nadiamsha calculate karna
+@ch 23 | Planets ke rounds | Har birthday ginti ko ek sign aage le jaata hai.
+%sheets
+%sheet easy | 27 | 10 | Saal ka sign: pehla round
+%drill yearsign n=10 seed=1104
+%sheet easy | 27 | 10 | Saal ka sign: doosra round
+%drill yearsign n=10 seed=1105
+%sheet easy | 27 | 10 | Saal ka sign: teesra round
+%drill yearsign n=10 seed=1106
+%sheet medium | 27 | 15 | Kusum ke chaar saal
+%drill round chart=kusum
+%sheet medium | 27 | 15 | Sohail ke chaar saal
+%drill round chart=sohail
+%sheet medium | 27 | 15 | Lopa ke chaar saal
+%drill round chart=lopa
+%sheet medium | 27 | 15 | Bhupesh ke chaar saal
+%drill round chart=bhupesh
+%sheet medium | 27 | 15 | Shani aur Rahu ke slow rounds: pehla round
+%drill slowround n=8 seed=1107
+%sheet medium | 27 | 15 | Shani aur Rahu ke slow rounds: doosra round
+%drill slowround n=8 seed=1108
+%sheet easy | 27 | 15 | Yearly round ka matlab
+%drill condmean list=round-jup n=9 seed=1109 high=62
+%sheet easy | 27 | 15 | Slow rounds ka matlab
+%drill condmean list=round-sat,round-combo n=9 seed=1110 high=62

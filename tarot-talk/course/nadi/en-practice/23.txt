@@ -1,0 +1,25 @@
+@level 4 | Time and small parts | You count years, follow the slow planets, read the dashas and find the small parts of a sign. | find the sign of a year; see which planets are touched; let three clocks vote; calculate a nadiamsha
+@ch 23 | The rounds of the planets | Every birthday moves the count one sign forward.
+%sheets
+%sheet easy | 27 | 10 | The sign of the year: first round
+%drill yearsign n=10 seed=1104
+%sheet easy | 27 | 10 | The sign of the year: second round
+%drill yearsign n=10 seed=1105
+%sheet easy | 27 | 10 | The sign of the year: third round
+%drill yearsign n=10 seed=1106
+%sheet medium | 27 | 15 | Four years of Kusum
+%drill round chart=kusum
+%sheet medium | 27 | 15 | Four years of Sohail
+%drill round chart=sohail
+%sheet medium | 27 | 15 | Four years of Lopa
+%drill round chart=lopa
+%sheet medium | 27 | 15 | Four years of Bhupesh
+%drill round chart=bhupesh
+%sheet medium | 27 | 15 | The slow rounds of Saturn and Rahu: first round
+%drill slowround n=8 seed=1107
+%sheet medium | 27 | 15 | The slow rounds of Saturn and Rahu: second round
+%drill slowround n=8 seed=1108
+%sheet easy | 27 | 15 | The meaning of the yearly round
+%drill condmean list=round-jup n=9 seed=1109 high=62
+%sheet easy | 27 | 15 | The meaning of the slow rounds
+%drill condmean list=round-sat,round-combo n=9 seed=1110 high=62

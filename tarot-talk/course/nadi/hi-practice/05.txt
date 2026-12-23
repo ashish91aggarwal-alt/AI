@@ -1,0 +1,12 @@
+@ch 5 | Shani | Shani ke contacts, haalat aur combinations.
+%sheets
+%sheet easy | 8 | 15 | Shani: uski direction ke aur aage ke planets
+%drill condmean list=sat-group,sat-next n=9 seed=1029 high=62
+%sheet easy | 8 | 15 | Shani: saamne ki side, sign aur haalat
+%drill condmean list=sat-side,sat-state n=9 seed=1030 high=62
+%sheet medium | 8 | 15 | Shani: exchanges aur special combinations
+%drill condmean list=sat-combo n=6 seed=1031 high=84
+%sheet medium | 8 | 15 | Lopa ke chart mein Shani dhoondhiye
+%drill condfind chart=lopa list=sat-group,sat-next,sat-side,sat-state,sat-combo n=9 seed=1032
+%sheet hard | 8 | 20 | Bhupesh ke chart mein Shani ki weighing kijiye
+%drill condweigh chart=bhupesh list=sat-group,sat-next,sat-side,sat-state,sat-combo rows=7

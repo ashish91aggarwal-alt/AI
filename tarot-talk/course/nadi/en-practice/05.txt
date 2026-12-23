@@ -1,0 +1,12 @@
+@ch 5 | Saturn | The contacts, the state and the combinations of Saturn.
+%sheets
+%sheet easy | 8 | 15 | Saturn: planets in its direction and ahead of it
+%drill condmean list=sat-group,sat-next n=9 seed=1029 high=62
+%sheet easy | 8 | 15 | Saturn: the other side, sign and state
+%drill condmean list=sat-side,sat-state n=9 seed=1030 high=62
+%sheet medium | 8 | 15 | Saturn: exchanges and special combinations
+%drill condmean list=sat-combo n=6 seed=1031 high=84
+%sheet medium | 8 | 15 | Search Saturn in the chart of Lopa
+%drill condfind chart=lopa list=sat-group,sat-next,sat-side,sat-state,sat-combo n=9 seed=1032
+%sheet hard | 8 | 20 | Weigh Saturn in the chart of Bhupesh
+%drill condweigh chart=bhupesh list=sat-group,sat-next,sat-side,sat-state,sat-combo rows=7

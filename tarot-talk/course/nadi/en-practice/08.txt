@@ -1,0 +1,12 @@
+@ch 8 | Mars | The contacts, the state and the combinations of Mars.
+%sheets
+%sheet easy | 11 | 15 | Mars: planets in its direction and ahead of it
+%drill condmean list=mars-group,mars-next n=9 seed=1041 high=62
+%sheet easy | 11 | 15 | Mars: the other side, sign and state
+%drill condmean list=mars-side,mars-state n=9 seed=1042 high=62
+%sheet medium | 11 | 15 | Mars: exchanges and special combinations
+%drill condmean list=mars-combo n=6 seed=1043 high=84
+%sheet medium | 11 | 15 | Search Mars in the chart of Sharmila
+%drill condfind chart=sharmila list=mars-group,mars-next,mars-side,mars-state,mars-combo n=9 seed=1044
+%sheet hard | 11 | 20 | Weigh Mars in the chart of Sangeeta
+%drill condweigh chart=sangeeta list=mars-group,mars-next,mars-side,mars-state,mars-combo rows=7

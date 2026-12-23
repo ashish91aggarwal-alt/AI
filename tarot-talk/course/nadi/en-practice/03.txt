@@ -1,0 +1,30 @@
+@ch 3 | Strength, exchange and points | Four quick checks and the sum at the end.
+%sheets
+%sheet medium | 5 | 12 | Is it an exchange? First round
+%drill swap n=10 seed=1011
+%sheet medium | 5 | 12 | Is it an exchange? Second round
+%drill swap n=10 seed=1012
+%sheet medium | 5 | 12 | Is it an exchange? Third round
+%drill swap n=10 seed=1013
+%sheet easy | 5 | 8 | The second place of a retrograde planet
+%drill retro n=10 seed=1014
+%sheet easy | 4 | 15 | The planets around a planet: first round
+%drill condmean list=contact n=8 seed=1015 high=66
+%sheet easy | 4 | 15 | The planets around a planet: second round
+%drill condmean list=contact n=8 seed=1016 high=66
+%sheet easy | 5 | 15 | The strength of a planet: first round
+%drill condmean list=strength n=8 seed=1017 high=66
+%sheet easy | 5 | 15 | The strength of a planet: second round
+%drill condmean list=strength n=8 seed=1018 high=66
+%sheet easy | 6 | 10 | Support, pressure and answer: first round
+%drill verdict n=10 seed=1019
+%sheet easy | 6 | 10 | Support, pressure and answer: second round
+%drill verdict n=10 seed=1020
+%sheet easy | 6 | 10 | Support, pressure and answer: third round
+%drill verdict n=10 seed=1021
+%sheet medium | 1 to 6 | 15 | Find the mistake in Part 1: first round
+%drill wrong ch=1,2,3,4,5,6 n=7 seed=1022
+%sheet medium | 1 to 6 | 15 | Find the mistake in Part 1: second round
+%drill wrong ch=1,2,3,4,5,6 n=7 seed=1023
+%sheet medium | 4, 5, 6 | 15 | What do these things say together?
+%drill together ch=4,5,6 n=7 seed=1024

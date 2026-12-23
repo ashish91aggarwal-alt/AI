@@ -1,0 +1,12 @@
+@ch 15 | Home, land and vehicles | Conditions, combinations, and two new charts.
+%sheets
+%sheet easy | 19 | 15 | Home, land and vehicles: the conditions
+%drill condmean list=home n=9 seed=1071 high=62
+%sheet easy | 19 | 15 | Home, land and vehicles: the conditions once more
+%drill condmean list=home n=9 seed=1072 high=62
+%sheet medium | 19 | 12 | Home, land and vehicles: the special combinations
+%drill condmean list=home-combo n=5 seed=1073 high=92
+%sheet medium | 19 | 15 | Home, land and vehicles: search in the chart of Lopa
+%drill condfind chart=lopa list=home,home-combo n=9 seed=1074
+%sheet hard | 19 | 20 | Home, land and vehicles: weigh the chart of Bhupesh
+%drill condweigh chart=bhupesh list=home,home-combo rows=7

@@ -1,0 +1,12 @@
+@ch 9 | Mercury | The contacts, the state and the combinations of Mercury.
+%sheets
+%sheet easy | 12 | 15 | Mercury: planets in its direction and ahead of it
+%drill condmean list=merc-group,merc-next n=9 seed=1045 high=62
+%sheet easy | 12 | 15 | Mercury: the other side, sign and state
+%drill condmean list=merc-side,merc-state n=9 seed=1046 high=62
+%sheet medium | 12 | 15 | Mercury: exchanges and special combinations
+%drill condmean list=merc-combo n=6 seed=1047 high=84
+%sheet medium | 12 | 15 | Search Mercury in the chart of Naresh
+%drill condfind chart=naresh list=merc-group,merc-next,merc-side,merc-state,merc-combo n=9 seed=1048
+%sheet hard | 12 | 20 | Weigh Mercury in the chart of Dinkar
+%drill condweigh chart=dinkar list=merc-group,merc-next,merc-side,merc-state,merc-combo rows=7

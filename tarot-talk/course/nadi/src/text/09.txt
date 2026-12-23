@@ -1,0 +1,87 @@
+@ch 9 | The Sun, father and honour | The Sun shows the father, the name of a person and the contact with authority.
+@can read the father and the family name; read honour and government; weigh the Sun in a chart
+>> A client may speak about a father, a superior or a public office. In all three cases you go to the Sun. It moves one sign in a month, so its next sign shows quickly what the person meets.
+## What you read from the Sun
+| Place{26} | What it tells you |
+| The sign of the Sun | It shows the position of the father and the self-respect of the person. |
+| The same direction | It shows the work and the friends of the father. |
+| The next sign | It shows what the family name leads to. |
+| The sign behind | It shows the older generation. |
+^ BI+R52
+%kundli s=250 chart=anirudh || Anirudh has the Sun in Capricorn with Mercury. // Jupiter and Saturn in Taurus and the Moon in Virgo share the south. // Venus stands in the next sign, Aquarius.
+%path Sun chart=anirudh
+!example The Sun of Anirudh works with learning (Mercury), wisdom (Jupiter) and duty (Saturn). His father probably values study and a safe post. The next planet is Venus, so the family means improve with time.
+===
+## Conditions and their meaning
+### In the same direction as the Sun
+%list sun-group
+!if {Mo g Su} :: The parents work together, and the family name is known to many people. ^ MP =+2
+!if {Ma g Su} :: The family has courage, land or a technical field, and tempers are quick. ^ B152,190,196,326 =~2
+!if {Me g Su} :: The father is learned or has a sense for trade, and the person is intelligent. ^ B17,41,174,378,380,398 =+2
+!if {Ju g Su} :: The father is respected, and the person has good values. ^ B31,78,208,390 =+2
+!if {Ve g Su} :: The father builds wealth and spends generously. ^ B1,6,344 =+2
+!if {Sa g Su} :: The father had a hard beginning and rose through work. ^ B13,114,178,368,432 =~2
+!if {Ra g Su} :: The father or his work is connected with another place, and his path has sudden turns. ^ B32,44,73,353 =~2
+!if {Ke g Su} :: The father is religious, learned or withdrawn. ^ B67,76,90,108,194,335 =~2
+### In the next sign from the Sun
+%list sun-next
+!if {Mo n Su} :: The father or the family moves to another place. ^ MP =~2
+!if {Ma n Su} :: The family gains land, or the father has a dispute that needs a clear end. ^ B152,170 =~2
+!if {Me n Su} :: The family values study and trade, and the person profits from it. ^ B378,380 =+2
+!if {Ju n Su} :: The respect of the family grows. ^ B31,208 =+2
+!if {Ve n Su} :: The wealth of the family grows, and a vehicle or a better home is possible. ^ B1,344 =+2
+!if {Sa n Su} :: The father carries more duty with the years, and patience between both of you is needed. ^ B114,432 =-2
+!if {Ra n Su} :: The person or the father takes a sudden new direction away from the family line. ^ B44,353 =~2
+!if {Ke n Su} :: Honour comes through faith, study or service and less through money. ^ B76,194,335 =~2
+### Opposite the Sun and behind it
+%list sun-side
+!if {Mo o Su} :: The parents have different opinions, and the person stands between them. ^ B460+MP =~1
+!if {Ju o Su} :: Teachers and advisers support the honour of the person. ^ MP =+1
+!if {Sa o Su} :: Authority and the own wishes disagree, so a clear written agreement helps. ^ B432,453 =-1
+!if {Ma o Su} :: Open competition is a part of public life. ^ MP =-1
+!if {Me b Su} :: The person learned early from the family. ^ P6+MP =+1
+!if {Ve b Su} :: The mother or the women of the family gave a comfortable start. ^ P6+MP =+1
+!if {Sa b Su} :: Hard years of the father are already past. ^ P6+B178 =~1
+!if {Ma b Su} :: A family quarrel lies in the past, or the family had land. ^ P6+B196 =~1
+### The sign and the state of the Sun
+%list sun-state
+!if {Su=exalted} :: The father or the person holds a position of honour. ^ B182,328,405 =+3
+!if {Su=own} :: Self-respect is strong, and the family name helps. ^ B390 =+3
+!if {Su=debilitated} :: Confidence before authority grows slowly. ~x {Su<>Ve} ^ R50 =-3
+!if {Su@Capricorn,Aquarius} :: The person respects work more than titles. ^ MP =~1
+!if {Su@Gemini,Virgo} :: Honour comes through knowledge and clear words. ^ MP =+1
+!if {Su@Taurus} :: Honour comes through steady money or property. ^ MP =+1
+!if {Su@Cancer,Pisces} :: Honour comes through care for others. ^ MP =+1
+!if {Su@Sagittarius} :: Honour comes through teachers, faith or law. ^ B31+MP =+1
+!if {Su@Scorpio} :: Honour comes after a test of courage. ^ MP =~1
+### Exchanges and special combinations
+%list sun-combo
+!combo {Su<>Ma} :: The person has authority with courage and suits a leading, technical or public role. ^ B451,478 =+4
+!combo {Su<>Ju} :: The person gains a respected place through knowledge. ^ B31,208 =+4
+!combo {Su<>Me} :: The person gains through study, trade or writing connected with authority. ^ B17,174 =+4
+!combo {Su<>Sa} :: The person first struggles with authority and later carries responsibility. ^ B13,178,368 =~4
+!combo {Su<>Ve} :: Family wealth and honour change places, and the second half of life is easier. ^ B6,344+MP =+4
+!combo {Me g Su & Ju g Su} :: The person is intelligent, well mannered and fit for a learned profession. ^ B17,31,378 =+5
+!combo {Sa g Su & Ju g Su} :: The person can hold an office with trust. ^ B27,244,477 =+5
+!combo {Ra g Su & Sa g Su} :: The relationship with the father or with superiors needs patience for many years. ^ B32,432 =-4
+!combo {Ma g Su & Ju g Su} :: The person can lead with good values. ^ B31,162 =+5
+===
+## Weighing the Sun of Harbir
+%kundli s=250 chart=harbir || Harbir has the Sun in Cancer. No planet shares the north with it. // Four planets stand in the next sign, Leo.
+%reading chart=harbir list=sun-group,sun-next,sun-side,sun-state,sun-combo
+!together {Su=debilitated & Ju g Su} :: Confidence is low at first, and good teachers build it up. ^ R50+B31
+!together {Me g Su & Sa g Su} :: Learning is good, and recognition comes late. ^ B17,114
+!together {Ve n Su & Sa g Su} :: The hard early years of the family lead to better means later. ^ B114,344
+!together The support is much bigger than the pressure :: The person can use the family name and may speak openly to authority. ^ MP
+!together The pressure is much bigger than the support :: The person should build a name through own results and keep a calm tone with superiors. ^ MP
+!together Support and pressure are close to each other :: The relationship with the father has warm and difficult sides. Speak about both with respect. ^ MP
+!mistake "Your Sun is debilitated, so your father is a bad man." :: Never judge a parent. Say that closeness or confidence needed time.
+!mistake You promise a government post because the Sun is with Saturn. :: Say that public work fits, and that the exam decides.
+!mistake You forget that the Sun is an enemy of Saturn and Venus. :: Read the exact line of the pair, because the books also give good results.
+!point The Sun shows the father, honour and authority.
+!point Mercury or Jupiter in the direction of the Sun is a sign of learning and respect.
+!point Saturn in the direction of the Sun shows a slow rise.
+## Practice
+?? Venus is in the next sign from the Sun. What do you say about the family? :: You say that the means of the family grow with time. A better home or a vehicle is possible.
+?? A client has the Sun in Libra and asks why she is shy with her superior. What do you see? :: The Sun is debilitated in Libra, so confidence before authority grows slowly. You look for planets that help the Sun, and you suggest one prepared sentence before each meeting.
+?? Which two planets in the direction of the Sun point to a learned profession? :: They are Mercury and Jupiter.

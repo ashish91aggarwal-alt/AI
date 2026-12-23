@@ -1,0 +1,12 @@
+@ch 6 | Surya | Surya ke contacts, haalat aur combinations.
+%sheets
+%sheet easy | 9 | 15 | Surya: uski direction ke aur aage ke planets
+%drill condmean list=sun-group,sun-next n=9 seed=1033 high=62
+%sheet easy | 9 | 15 | Surya: saamne ki side, sign aur haalat
+%drill condmean list=sun-side,sun-state n=9 seed=1034 high=62
+%sheet medium | 9 | 15 | Surya: exchanges aur special combinations
+%drill condmean list=sun-combo n=6 seed=1035 high=84
+%sheet medium | 9 | 15 | Sangeeta ke chart mein Surya dhoondhiye
+%drill condfind chart=sangeeta list=sun-group,sun-next,sun-side,sun-state,sun-combo n=9 seed=1036
+%sheet hard | 9 | 20 | Kusum ke chart mein Surya ki weighing kijiye
+%drill condweigh chart=kusum list=sun-group,sun-next,sun-side,sun-state,sun-combo rows=7

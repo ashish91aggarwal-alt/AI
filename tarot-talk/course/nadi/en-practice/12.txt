@@ -1,0 +1,13 @@
+@level 3 | The questions of life | You practise one subject at a time, first the meaning, then the search and then the weighing. | say what a condition means for a client; find the lines of a subject; give an answer in two sentences
+@ch 12 | Work and profession | Conditions, combinations, and two new charts.
+%sheets
+%sheet easy | 16 | 15 | Work and profession: the conditions
+%drill condmean list=work n=9 seed=1059 high=62
+%sheet easy | 16 | 15 | Work and profession: the conditions once more
+%drill condmean list=work n=9 seed=1060 high=62
+%sheet medium | 16 | 12 | Work and profession: the special combinations
+%drill condmean list=work-combo n=5 seed=1061 high=92
+%sheet medium | 16 | 15 | Work and profession: search in the chart of Sohail
+%drill condfind chart=sohail list=work,work-combo n=9 seed=1062
+%sheet hard | 16 | 20 | Work and profession: weigh the chart of Urvashi
+%drill condweigh chart=urvashi list=work,work-combo rows=7

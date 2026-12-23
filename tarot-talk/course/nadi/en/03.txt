@@ -1,0 +1,45 @@
+@ch 3 | The four directions and the Nadi chart | You sort the planets into four groups and see which planets work together.
+@can name the direction of every sign; make a Nadi chart by hand; count from one planet to another
+>> Take four boxes and write East, South, West and North on them. Every planet of the chart goes into one of these boxes. When you have done this, you see at once who works with whom.
+## One direction, three signs
+Each direction has three signs of one element. They are a [[direction group|the three signs of one element, which work together in a Nadi reading]]. Planets in one group act on each other as if they sat close together.
+%cards 4 || {r}East, fire :: Its signs are Aries, Leo and Sagittarius. || {y}South, earth :: Its signs are Taurus, Virgo and Capricorn. || {b}West, air :: Its signs are Gemini, Libra and Aquarius. || {g}North, water :: Its signs are Cancer, Scorpio and Pisces.
+^ S. Ravi, Secrets of Nadi Astrology, page 50; Bhrigu Nandi Nadi, Introduction
+!remember In a birth chart the houses 1, 5 and 9 belong together. The same count works from every planet. From Saturn in Taurus, the first sign is Taurus, the fifth is Virgo and the ninth is Capricorn. All three are earth signs.
+## Making the Nadi chart by hand
+You need only the sign and the degree of each planet. The example is Akshay, who was born on 5 October 2004 at 9:03 in the evening in Vadodara.
+%data place_akshay
+%steps Draw :: Draw four boxes with three lines in each box. || Write :: Write the names of the signs on the lines. || Place :: Put every planet on the line of its sign. || Order :: When two planets share a sign, write the lower degree first.
+%four blank
+===
+### The finished Nadi chart of Akshay
+%four chart=akshay
+%data group_akshay
+Look at the south box. Four planets stand together in Virgo, so the south is the strongest part of his chart. Venus and Rahu share the east. The Moon and Ketu share the west. Saturn is alone in the north.
+%kundli s=250 chart=akshay || Compare the Nadi chart with the birth chart. The planets have the same signs in both of them. // The birth chart also shows houses. The Nadi chart shows directions, and this makes the partners of a planet easy to see.
+## Counting from one planet to another
+The count always includes the sign where you start. Go forward in the order of the zodiac.
+!example You want to count from Venus to the Sun in the chart of Akshay. Venus is in Leo, so Leo is number 1. Virgo is number 2, and the Sun is there. The Sun is in the second sign from Venus. Now count from the Sun to Venus. Virgo is 1, Libra is 2, and you go on until Leo, which is 12.
+%path Venus chart=akshay
+The drawing puts the sign of Venus first. Number 2 shows what Venus meets next. Number 12 shows what is behind it.
+===
+## The numbers of the signs
+| Direction{16} | Signs with their numbers{40} | Count between them |
+| East | Aries 1, Leo 5, Sagittarius 9 | They are always 5 or 9 apart. |
+| South | Taurus 2, Virgo 6, Capricorn 10 | They are always 5 or 9 apart. |
+| West | Gemini 3, Libra 7, Aquarius 11 | They are always 5 or 9 apart. |
+| North | Cancer 4, Scorpio 8, Pisces 12 | They are always 5 or 9 apart. |
+!tip Divide the number of a sign by 4 and look at the rest. A rest of 1 is the east, 2 is the south, 3 is the west and no rest is the north. For example, Sagittarius is 9. Nine divided by four is two with a rest of 1, so it belongs to the east.
+The words for the directions have a second use. Some readers use the direction of the strongest group for the place of work or for the seat at a desk. This is a small hint, and you find it in {p16}.
+!mistake You write a planet in the box of its house instead of its sign. :: Read the name of the sign only. The house does not matter here.
+!mistake You begin to count with the next sign. :: The sign where the planet stands is always number 1.
+!mistake You forget Rahu and Ketu in the boxes. :: Write all nine planets. Rahu and Ketu belong to the group of their sign.
+!point Fire is east, earth is south, air is west and water is north.
+!point Planets in one direction act together.
+!point The count includes the first sign and goes forward.
+## Practice
+%kundli s=250 chart=mukul || This is the chart of Mukul. Draw four boxes and place his nine planets. // Then answer the questions.
+?? Which planets are in the south box of Mukul? :: Saturn is in Taurus, Mercury and Venus are in Virgo, and the Moon and Mars are in Capricorn. Five planets share the south.
+?? Which box of Mukul is empty? :: The north is empty, because no planet is in Cancer, Scorpio or Pisces.
+?? Count from Saturn to Jupiter in this chart. :: Saturn is in Taurus, which is 1. Gemini is 2, and Jupiter is there. Jupiter is in the second sign from Saturn.
+?? Which planets share the west with Jupiter? :: Rahu is with Jupiter in Gemini, and the Sun is in Libra.
