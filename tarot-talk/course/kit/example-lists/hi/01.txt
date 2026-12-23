@@ -1,0 +1,39 @@
+@ch 1 | Condition se matlab tak | Is chapter mein condition ki list, special combinations ki list, aur inhe weigh karne ka tarika dikhaya gaya hai.
+@can condition ki list padhna; special combinations dhoondhna; alag alag baat kehne wali conditions ko weigh karna
+Condition woh cheez hai jo aap chart mein dekh sakte hain, jaise "Shani house 7 ko dekhta hai". Har condition ka ek matlab hai, aur uske points batate hain ki woh kitni important hai.
+## Marriage: house 7 ka lord
+%list marriage-lord
+!if {L7@1} :: Partner client ke kareeb rehta hai, aur dono milkar decisions lete hain. Client rishte ke baare mein bahut sochta hai. ~~ {malefic>L7} ^ Brihat Parashara Hora Shastra 24.73 =+3
+!if {L7@4} :: Ghar marriage ka centre ban jaata hai. Partner ke liye sach, padhai aur faith important hain. ~+ {benefic>L7} ^ Brihat Parashara Hora Shastra 24.76 =+3
+!if {L7@6} :: Behas aur roz ki chinta marriage mein jaldi aa jaati hai, isliye kaam aur paise ke clear rules banaiye. ~~ {Jupiter>L7} ^ Brihat Parashara Hora Shastra 24.78 =-3
+!if {L7@7} :: Client ko partner se khushi milti hai. Marriage apni strength par tikti hai. ~~ {L7=combust} ^ Brihat Parashara Hora Shastra 24.79 =+3
+!if {L7@8} :: Achanak aane wale badlaav marriage ka test lete hain, aur trust patience se banta hai. ~~ {Jupiter>L7} ~x {L7=own} ^ Brihat Parashara Hora Shastra 24.80 =-3
+!if {L7@9} :: Client partner ke saath achha rehta hai, aur marriage se growth aur naya kaam aata hai. ~~ {malefic>L7} ^ Brihat Parashara Hora Shastra 24.81 =+3
+!if {L7@12} :: Marriage mein doori ya kharch bada role leta hai. Kuch couples kaam ki wajah se alag shehar mein rehte hain. ~~ {L7=exalted or L7=own} ^ Brihat Parashara Hora Shastra 24.84 =-3
+## Marriage: house 7 ke planets aur unki nazar
+%list marriage-planets
+!if {Jupiter@7} :: Partner samajhdar hai, respect karta hai aur help karta hai. ~~ {Saturn>7} ^ Phaladeepika 8.12 =+2
+!if {Mars@7} :: Dono partners jaldi react karte hain, isliye chhoti baat bhi jhagda ban jaati hai. ~~ {benefic>7} ~x {Mars=own or Mars=exalted} ^ Phaladeepika 8.8 =-2
+!if {Mercury@7} :: Partner intelligent hai aur use baat karna pasand hai. ^ Phaladeepika 8.10 =+2
+!if {Saturn>7} :: Marriage mein patience aur responsibility aati hai, aur rishta dheere dheere strong hota hai. ^ Phaladeepika 8.21 =-1
+!if {Jupiter>7} :: Marriage ko protection milta hai, aur couple phir se ek saath aane ka rasta dhoondh leta hai. ^ Phaladeepika 8.21 =+1
+## Marriage ke special combinations
+%list marriage-combinations
+!combo {L7@7 & Jupiter@7 & Mercury@7} :: Partner friend bhi hai aur advisor bhi. Achhi baatcheet is marriage ki sabse badi strength hai. ~~ {Saturn>7} ^ Brihat Parashara Hora Shastra 18.1 =+4
+!combo {Mars@7 & Saturn>7} :: Ek partner jaldi mein hai aur doosra der karta hai. Jab dono ke decisions ka area alag hota hai, tab couple achha chalta hai. ~~ {Jupiter>7} ^ Modern practice =-3
+!combo {L7@6,8,12 & Venus=weak} :: Marriage ke lord aur love ke natural ruler, dono ko support chahiye, isliye jaldi mein liya gaya decision galat hoga. ~x {Jupiter>L7} ^ Brihat Parashara Hora Shastra 18.2 =-4
+## Apne words mein likhi condition
+%list free-words
+!if Partner ki jagah par Ace of Cups seedha aata hai :: Ek nayi feeling shuru hoti hai, aur woh sachchi hai. ~~ agla card Five hai ^ Modern practice =+2
+!if Kitchen south-east mein hai :: Fire apni direction mein hai, isliye matlab achha hai. ^ Common tradition =+3
+====
+## Weigh kaise karein: ek chart, step by step
+%steps Jo present hai use likhiye :: Sirf wahi conditions likhiye jo aapko chart mein dikhti hain. || Combination use kijiye :: Jab special combination present ho, to uske alag alag hisse dobara count nahi hote. || Points theek kijiye :: Strong planet support ka 1 point badhata hai, ya pressure ka 1 point ghatata hai. Weak planet iska ulta karta hai. "Zyada asar" aur "Kam asar" wali lines bhi aise hi kaam karti hain. Badlaav kabhi 1 se zyada nahi hota. || Dono sides jodiye :: Support alag jodiye, aur pressure alag jodiye. || Answer boliye :: Jab ek side doosri se double ya usse zyada ho, to wahi answer hai. Warna dono baatein sach hain.
+%kundli s=280 chart=meera || **Yeh Meera ka chart hai.** // House 7 aur uske lord ko dekhiye. Phir apni list ko table se milaiye.
+%reading chart=meera list=marriage-lord,marriage-planets,marriage-combinations
+%kundli s=280 chart=rohan || **Yeh Rohan ka chart hai.** // Yahan bhi wahi lists use hui hain.
+%reading chart=rohan list=marriage-lord,marriage-planets,marriage-combinations
+**Free words mein ek case.** Dono lines present hain, aur agla card Five hai.
+%reading list=free-words rows=1,2 down=1
+## Quick guide ke liye chhoti table
+%listtop list=marriage-lord n=5
