@@ -1,5 +1,6 @@
 // Condition lists: "if this is in the chart, it means this". The same format and the same weighing in every course.
 //   %list marriage-lord | Title             starts a list and gives it a name (the title is optional and is printed as a small heading)
+//   %list marriage-lord || Title            the same, but the title is printed only in the quick guide
 //   !if {L7@6,8,12} :: Meaning in full sentences. ~+ when it is stronger ~~ when it is weaker ~x when it is cancelled ^ Phaladeepika 15.3 =-3
 //   !combo {Mars@7 & Saturn>7} :: ...       a special combination of two or more conditions
 //   %reading chart=meera list=a,b           every line of these lists that is true for this chart, with points, sum and answer
@@ -96,7 +97,7 @@ module.exports=({W,B,charts,score,main=[]})=>{
   const H=k==="mistake"?[t("Mistake","Mistake"),t("The right way","Sahi tareeka")]:[t("When these come together","Jab yeh saath mein ho"),t("Combined result","Combined result")];
   return `<table class="gt nte ${k}"><thead><tr><th>${H[0]}</th><th>${H[1]}</th></tr></thead><tbody>${a.map(x=>`<tr><th>${fmt(x.a)}</th><td><p>${fmt(x.b)}${x.src?` <cite>${fmt(x.src)}</cite>`:""}</p></td></tr>`).join("")}</tbody></table>`;}
  // every list of the main book, by name and by chapter
- const lists=[],ends={},titles={};{let ch=0,cur=null,head="";const F=[...main];for(const [f,src] of F)src.split("\n").forEach((l,i)=>{let m;if(m=l.match(/^@ch (\d+) \| ([^|]+)/)){ch=+m[1];cur=null;head="";titles[ch]=m[2].trim();}else if(m=l.match(/^###? (.+)$/))head=m[1];else if(/^!(together|mistake|point) /.test(l)){note(l,f+":"+(i+1));((ends[ch]=ends[ch]||{})[l.slice(1,l.indexOf(" "))]=ends[ch][l.slice(1,l.indexOf(" "))]||[]).push(l);}else if(m=l.match(/^%list ([\w-]+)(?: \| (.+))?/)){cur={id:m[1],ch,title:m[2]||head,rows:[]};if(lists.some(x=>x.id===cur.id))throw Error(`${f}:${i+1} list ${cur.id} is used twice`);lists.push(cur);}
+ const lists=[],ends={},titles={};{let ch=0,cur=null,head="";const F=[...main];for(const [f,src] of F)src.split("\n").forEach((l,i)=>{let m;if(m=l.match(/^@ch (\d+) \| ([^|]+)/)){ch=+m[1];cur=null;head="";titles[ch]=m[2].trim();}else if(m=l.match(/^###? (.+)$/))head=m[1];else if(/^!(together|mistake|point) /.test(l)){note(l,f+":"+(i+1));((ends[ch]=ends[ch]||{})[l.slice(1,l.indexOf(" "))]=ends[ch][l.slice(1,l.indexOf(" "))]||[]).push(l);}else if(m=l.match(/^%list ([\w-]+)(?: \|\|? (.+))?/)){cur={id:m[1],ch,title:m[2]||head.replace(/^Condition list: (.)/,(_,c)=>c.toUpperCase()),rows:[]};if(lists.some(x=>x.id===cur.id))throw Error(`${f}:${i+1} list ${cur.id} is used twice`);lists.push(cur);}
    else if(/^!(if|combo) /.test(l)){if(!cur)lists.push(cur={id:"ch"+ch+"-"+(lists.length+1),ch,title:head,rows:[]});const x=parse(l,f+":"+(i+1));x.list=cur.id;if(x.c&&cur.rows.some(y=>y.c&&y.c.say===x.c.say&&y.say===x.say))throw Error(`${x.where} this condition is in the list twice: ${x.say}`);cur.rows.push(x);}});}
  const pick=o=>{const ids=(o.list||"").split(",").filter(Boolean),chs=(o.ch||"").split(",").filter(Boolean).map(Number);ids.forEach(i=>{if(!lists.some(l=>l.id===i))throw Error("no list "+i);});return lists.filter(l=>ids.includes(l.id)||chs.includes(l.ch)).flatMap(l=>l.rows);};
  const short=s=>(s.match(/^.*?[.!?]["”]?(?= [A-Z"“]|$)/)||[s])[0];
@@ -108,7 +109,7 @@ module.exports=({W,B,charts,score,main=[]})=>{
   const rows=hit.filter(x=>x.kind==="combo"||!x.c||!covered.some(cs=>x.c.codes.length&&x.c.codes.every(q=>cs.includes(q)))).map(x=>{const by={"+":o.up,"~":o.down,x:o.off},mk=m=>c?x.marks.find(y=>y[0]===m&&y[2]&&cond(y[2]).test(c)):nos(by[m]).includes(L.indexOf(x)+1)?x.marks.find(y=>y[0]===m):null,off=mk("x"),up=mk("+"),dn=mk("~");
     const stated=x.c&&x.c.codes.some(q=>/=(?!empty)/.test(q)),dv=x.c&&(x.c.atoms[0].code.match(/^!?(D\d+):/)||[])[1],who=x.c&&x.c.who,
      // the lord of a house in a zoom chart is counted from the rising sign of that chart, and the strength of the birth chart does not apply there
-     name=!who?"":dv&&/^L\d+$/.test(who)?LORD[(varga(c,dv).r+ +who.slice(1)-1)%12]:c&&!["benefic","malefic"].includes(who)?real(c,who.replace(/^birth/,"")):"",p=c&&x.kind!=="combo"&&name?pl(c,name):null,r=p&&!dv&&!stated&&x.tone!=="~"?res(c,p):"";
+     name=!who?"":dv&&/^L\d+$/.test(who)?!c?"":LORD[(varga(c,dv).r+ +who.slice(1)-1)%12]:c&&!["benefic","malefic"].includes(who)?real(c,who.replace(/^birth/,"")):"",p=c&&x.kind!=="combo"&&name?pl(c,name):null,r=p&&!dv&&!stated&&x.tone!=="~"?res(c,p):"";
     // a strong planet gives more support and less pressure, a weak planet gives less support and more pressure
     const s=r==="strong"?1:r==="weak"?-1:0,own=x.tone==="+"?s:-s,say=s>0?t(`${the(p&&p.p)} is strong.`,`${P[p&&p.p]} strong hai.`):s?t(`${the(p&&p.p)} is weak.`,`${P[p&&p.p]} weak hai.`):"";
     let d=Math.sign((up?1:0)-(dn?1:0)+own),why=d>0?[up&&up[1],own>0&&cap(say)]:d<0?[dn&&dn[1],own<0&&cap(say)]:[];why=why.filter(Boolean).join(" ");
@@ -124,22 +125,25 @@ module.exports=({W,B,charts,score,main=[]})=>{
   return [`| ${o.chart?t("The chart has this","Chart mein yeh hai"):t("This is present","Yeh present hai")}{33} | ${t("It means","Iska matlab")} | ${t("Points","Points")}{19} |`,...w.rows.map(x=>`| ${x.say} | ${short(x.mean)}${x.why?` **${x.why}**`:""} | ${pointCell(x)} |`),"",...w.notes.map(n=>"- "+n),`**${t("Support","Support")}: ${sum(w.sp,w.S)}. ${t("Pressure","Pressure")}: ${sum(w.qp,w.Q)}.** ${w.verdict[1]}`];}
  function top(o){const n=+(o.n||99),a=pick(o).map((x,i)=>[x,i]).sort((x,y)=>y[0].pts-x[0].pts||x[1]-y[1]).slice(0,n).sort((x,y)=>x[1]-y[1]).map(x=>x[0]);return [`| ${t("If","Agar")}{36} | ${t("Then","To")} | ${t("Points","Points")}{12} |`,...a.map(x=>`| ${x.say} | ${short(x.mean)} | ${badge(x)} |`)];}
  // everything of one chapter for the quick guide. Rows that differ only in the house, the sign or the planet get one short table with that word in front
- const guided=new Set(),PLACE=/^(\w+)@([\d,]+|[A-Z][\w ]*(?:,[A-Z][\w ]*)*)$/;
- const guideRow=(x,first)=>`| ${first} | ${short(x.mean)}${x.marks.filter(m=>"+~x".includes(m[0])).map(m=>` **${MARK[m[0]][0]}:** ${m[1]}`).join("")} | ${badge(x)} |`;
- function rowsOf(L){const T=[],key=(x,k)=>{const m=x.c&&!x.own&&x.c.atoms.length===1&&x.c.atoms[0].code.match(PLACE);return m&&!(k===2&&!PL.includes(m[1]))?[m[1],m[2]][k-1]:null;};
+ const guided=new Set(),PLACE=/^(\w+)([@>])([\d,]+|[A-Z][\w ]*(?:,[A-Z][\w ]*)*)$/,FROM=/^([A-Z][a-z]+)([\d,]+)$/;
+ const spot=v=>{const m=v.match(FROM);return /^\d/.test(v)?"house "+or(v.split(",")):m?t(`house ${or(m[2].split(","))} from ${the(m[1])}`,`${P[m[1]]} se house ${or(m[2].split(","))}`):or(v.split(","));};
+ const lead=x=>{const m=x.c&&!x.own&&x.c.atoms.length===1&&x.c.atoms[0].code.match(PLACE);return m&&!(m[2]===">"&&!/^\d+$/.test(m[3]))?m:null;};
+ const guideRow=(x,first)=>`| ${first} | ${x.mean}${x.marks.filter(m=>"+~x!".includes(m[0])).map(m=>` **${MARK[m[0]][0]}:** ${m[1]}`).join("")} | ${badge(x)} |`;
+ function rowsOf(L){const T=[],key=(x,k)=>{const m=lead(x);return !m?null:k===1?m[1]+m[2]:m[2]==="@"&&PL.includes(m[1])&&!FROM.test(m[3])?m[3]:null;};
   for(let i=0;i<L.length;){let best=[0,0];for(const k of [1,2]){const v=key(L[i],k);let j=i;while(v&&j<L.length&&key(L[j],k)===v)j++;if(j-i>best[1])best=[k,j-i];}
-   if(best[1]>3){const [k,n]=best,m=L[i].c.atoms[0].code.match(PLACE),place=v=>/^\d/.test(v)?t("house ","house ")+or(v.split(",")):or(v.split(",")),h=k===1?cap(who(m[1]))+t(" is in"," yahan hai"):t("Planet in ","")+place(m[2])+t(""," mein planet");
-    T.push([`| ${cap(h)}{24} | ${t("It means","To iska matlab")} | ${t("Points","Points")}{11} |`,...L.slice(i,i+n).map(x=>{const q=x.c.atoms[0].code.match(PLACE);return guideRow(x,k===1?cap(place(q[2])):cap(the(q[1])===q[1]?P[q[1]]:t(the(q[1]),P[q[1]])));})]);i+=n;}
+   if(best[1]>3){const [k,n]=best,m=lead(L[i]),h=k===2?t("Planet in ","")+spot(m[3])+t(""," mein planet"):cap(who(m[1]))+(m[2]==="@"?t(" is in"," yahan hai"):t(" looks at"," yahan dekhta hai"));
+    T.push([`| ${cap(h)}{24} | ${t("It means","To iska matlab")} | ${t("Points","Points")}{11} |`,...L.slice(i,i+n).map(x=>{const q=lead(x);return guideRow(x,cap(k===1?spot(q[3]):t(the(q[1]),P[q[1]])));})]);i+=n;}
    else{const g=T[T.length-1],row=guideRow(L[i],L[i].say);if(g&&g.plain)g.push(row);else{const n=[`| ${t("If this is present","Agar yeh ho")}{34} | ${t("It means","To iska matlab")} | ${t("Points","Points")}{11} |`,row];n.plain=true;T.push(n);}i++;}}
   return T;}
  function guide(o){const out=[],chs=(o.ch||"").split(",").filter(Boolean).map(Number);if(!chs.length)throw Error("%guide needs ch=24");
-  const E=k=>chs.flatMap(c=>(ends[c]||{})[k]||[]),L=lists.filter(l=>chs.includes(l.ch)&&!(o.skip||"").split(",").includes(l.id));
+  const E=k=>chs.flatMap(c=>(ends[c]||{})[k]||[]),seen=new Set(),L=lists.filter(l=>chs.includes(l.ch)&&!(o.skip||"").split(",").includes(l.id)).reverse().map(l=>({...l,rows:l.rows.slice().reverse().filter(x=>{const k=x.say+x.mean;return !seen.has(k)&&seen.add(k);}).reverse()})).reverse();
   chs.forEach(c=>{if(!titles[c])throw Error("the main book has no chapter "+c);guided.add(c);const e=ends[c]||{};for(const k of lists.some(l=>l.ch===c)?["together","mistake","point"]:["mistake","point"])if(!e[k])throw Error(`chapter ${c} of the main book has no !${k} line, and the quick guide needs it`);});
   const pg=c=>{const x=(o.pages||{})[c];return `${W.chapter} ${c}${x?", "+(x[0]?W.volpage.replace("{p}",x[1]).replace("{v}",x[0]):W.page+" "+x[1]):""}`;};out.push(`%lesson ${chs.map(pg).join("; ")}`);
   let last="",head=false;for(const l of L){const R=l.rows.filter(x=>x.kind==="if");if(!R.length)continue;if(!head){out.push("### "+t("Conditions and their meaning","Conditions aur unka matlab"));head=true;}
    if(l.title&&l.title!==last)out.push("#### "+l.title);last=l.title;rowsOf(R).forEach(x=>out.push(...x,""));}
   const C=L.flatMap(l=>l.rows.filter(x=>x.kind==="combo"));if(C.length)out.push("### "+t("Special combinations","Special combinations"),`| ${t("If all of this is present","Agar yeh sab saath mein ho")}{34} | ${t("It means","To iska matlab")} | ${t("Points","Points")}{11} |`,...C.map(x=>guideRow(x,x.say)),"");
-  return [...out,...E("together"),...E("mistake"),...E("point")];}
+  const all=[...out,...E("together"),...E("mistake"),...E("point")],ref=all.find(l=>/\{[psa]\d+\}/.test(l));if(ref)throw Error("the quick guide cannot print a page reference of the main book. Write the name of the chapter in this line: "+ref.slice(0,120));
+  return all;}
  const left=()=>guided.size?Object.keys(titles).map(Number).filter(c=>c&&!guided.has(c)&&!(B.guideSkip||[]).includes(c)):[];
  const opts=s=>{const o={},re=/(\w+)=(\S+)/g;let x;while(x=re.exec(s))o[x[1]]=x[2];return o;};
  // all twelve houses of one chart: the sums of the lists house1, lord1 and so on
@@ -148,6 +152,6 @@ module.exports=({W,B,charts,score,main=[]})=>{
  const expand=txt=>txt.replace(/^%(reading|listtop|housesum|guide) (.+)$/gm,(_,k,s)=>"\n"+MAKE[k](opts(s)).join("\n")+"\n");
  // the line as the reader sees it, without codes, source and points: this is what the word checks read
  // the words that are printed: own words after a code take the place of the code
- const words=l=>/^!(together|mistake|point) /.test(l)?text(l.replace(/^!\w+ (?:\{[^{}]+\} (?!:: ))?/,"").replace(/ \^ [^^]*$/,"").replace(" :: ",". ")):/^!(if|combo) /.test(l)?text(l.replace(/^!\w+ (?:\{[^{}]+\} (?!:: ))?/,"").replace(/ (~[+~xn!]) \{[^{}]+\} \| /g," $1 ").replace(/\s=[+\-~][1-5]$/,"").replace(/ \^ [^^]*$/,"")).replace(/ ~[+~xn!] /g," "):l.replace(/^%list [\w-]+/,"");
+ const words=l=>/^!(together|mistake|point) /.test(l)?text(l.replace(/^!\w+ (?:\{[^{}]+\} (?!:: ))?/,"").replace(/ \^ [^^]*$/,"").replace(" :: ",". ")):/^!(if|combo) /.test(l)?text(l.replace(/^!\w+ (?:\{[^{}]+\} (?!:: ))?/,"").replace(/ (~[+~xn!]) \{[^{}]+\} \| /g," $1 ").replace(/\s=[+\-~][1-5]$/,"").replace(/ \^ [^^]*$/,"")).replace(/ ~[+~xn!] /g," "):l.replace(/^%list [\w-]+(?: \|\|?)?/,"");
  const count=()=>lists.reduce((s,l)=>{s[l.ch]=(s[l.ch]||0)+l.rows.length;return s;},{});
  return {cond,parse,table,lists,pick,weigh,reading,top,expand,words,text,count,short,verdict,badge,chart,notes,left,NOTE};};

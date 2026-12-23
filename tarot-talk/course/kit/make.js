@@ -67,7 +67,7 @@ function parse(txt,file){txt=expand(txt);if(!NOLINT)lint(txt,file);const L=txt.s
     else if(l.startsWith("## "))push(`<h2>${fmt(l.slice(3))}</h2>`,{keep:true});
     else if(l.startsWith(">> "))push(`<p class="lead">${fmt(l.slice(3))}</p>`);
     else if(l.startsWith("^ "))push(`<p class="src">${W.source}: ${fmt(l.slice(2))}</p>`);
-    else if(m=l.match(/^%list [\w-]+(?: \| (.+))?$/)){if(m[1])push(`<h3>${fmt(m[1])}</h3>`,{keep:true});}
+    else if(m=l.match(/^%list [\w-]+(?: (\|\|?) (.+))?$/)){if(m[1]==="|")push(`<h3>${fmt(m[2])}</h3>`,{keep:true});}
     else if(m=l.match(/^!(if|combo) /)){const g=[[l,where]];while(i<L.length&&L[i].startsWith(`!${m[1]} `)){g.push([L[i].trimEnd(),file+":"+(i+1)]);i++;}
       const pb=blocks[blocks.length-1];if(pb&&/^<p>/.test(pb.html)&&pb.html.length<260)pb.keep=true;push(CO.table(g,fmt),{table:true});}
     else if(m=l.match(/^!(together|mistake|point) /)){const g=[[l,where]];while(i<L.length&&L[i].startsWith(`!${m[1]} `)){g.push([L[i].trimEnd(),file+":"+(i+1)]);i++;}

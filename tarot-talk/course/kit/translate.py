@@ -7,7 +7,7 @@ import sys,re,json,os,glob,subprocess
 cmd,en,hi=sys.argv[1:4];W=hi+"/words.json";mem=json.load(open(W)) if os.path.exists(W) else {}
 IF=re.compile(r"^(!(?:if|combo|together) (?:\{[^{}]+\} :: )?)(.*?)((?: ~[+~x] \{[^{}]+\})* \^ [^^]*?(?: =[+\-~]\d)?)$") # a condition line: the code, the words, and what is the same in every language (conditions in braces, source, points)
 CODES=lambda s:sorted(re.findall(r"\{(?![psa]\d)[^{}]*[@>=+][^{}]*\}",s))
-PRE=re.compile(r"^(%(?:kundli|aspect) [^|]*?(?:\|\| ?|$)|!rule .*? :: |%(?:cards \d \|\| |steps |flow |vs |facts )|%list [\w-]+ \| |%sheet \w+ \| [^|]* \| [^|]* \| |!\w+ |@can |@ch \d+ \| |@level \d+ \| |@volume \d \| |@sec |##+ |>> |\?\? |- |\d+\. |\| )")
+PRE=re.compile(r"^(%(?:kundli|aspect) [^|]*?(?:\|\| ?|$)|!rule .*? :: |%(?:cards \d \|\| |steps |flow |vs |facts )|%list [\w-]+ \|\|? |%sheet \w+ \| [^|]* \| [^|]* \| |!\w+ |@can |@ch \d+ \| |@level \d+ \| |@volume \d \| |@sec |##+ |>> |\?\? |- |\d+\. |\| )")
 BOOK=r"Brihat Parashara Hora Shastra|Brihat Jataka|Brihat Samhita|Saravali|Phaladeepika|Uttara Kalamrita|Hora Ratnam|Jataka Parijata|Jataka Tatva|Bhavartha Ratnakara|Chamatkar Chintamani|Laghu Parashari|Deva Keralam|Prasna Marga|Kalaprakasika|Muhurta Chintamani|Matsya Purana|Jyotishsar|B\. V\. Raman, How to Judge a Horoscope|P\. V\. R\. Narasimha Rao, Lessons 2|A\. K\. Gour, Astrology of Professions|Phalit Rajendra|KP Reader|Saral Jyotish|Sarvartha Chintamani"
 def src(s): # a reference with only book names, numbers and "and"
     s2=re.sub(BOOK,"",s);s2=re.sub(r"\b(and|to|Chapter|section [A-Z]|Common tradition|softened summary|p\.)","",s2)

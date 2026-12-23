@@ -62,10 +62,10 @@ One line is one condition. Lines that follow each other become one table. The or
 
 | Part | What to write |
 | --- | --- |
-| `%list name \| Title` | starts a list. The name is used by the lines below and is never used twice. The title is optional |
+| `%list name \| Title` | starts a list. The name is used by the lines below and is never used twice. The title is optional. With two lines (`%list name \|\| Title`) it is printed only in the quick guide. Without a title the quick guide uses the heading above the list |
 | `{code}` | the condition as a code. The builder prints it as a sentence in English or Hinglish and can test it in a chart, so one condition always has the same words. Add your own words after the brace if you want other words: `{Mars@7} Mars sits in the house of marriage ::` |
 | no braces | a condition in your own words, for tarot, Vastu, Lal Kitab, western orbs and everything that has no code |
-| meaning | one or two complete sentences. The first sentence must be enough alone, because the quick guide, the worked readings and the practice book print only that one |
+| meaning | one or two complete sentences. The first sentence must be enough alone, because the worked readings, `%listtop` and the practice book print only that one. `%guide` prints the whole meaning |
 | `~+` stronger, `~~` weaker, `~x` cancelled, `~!` please note, `~n` note | what changes the meaning, as a code in braces or in words. When the code is long, write `~x {code} \| own words`: the builder tests the code and prints the words. **Do not write that the planet itself is strong or weak**, because that rule counts for every line |
 | `^ source` | the outside book with verse or page, or `Modern practice`, or `Common tradition` |
 | `=+3`, `=-2`, `=~1` | the points: support, pressure, or mixed (counts on both sides) |
@@ -148,7 +148,9 @@ The quick guide has every topic of the main book, always in this order: conditio
 
 - `ch=24,25` puts two chapters under one heading. `skip=name,name` leaves out lists, for example worked lists of one person.
 - The first line names the lesson and its page: "Full lesson: Chapter 24, page 26 of Volume 2". A complete build of the main book without mistakes writes the pages into its `pages.json`, so **build the main book first** and commit that file.
-- Lines that differ only in the house, the sign or the planet become one short table. "Stronger", "Weaker" and "Cancelled" are printed too.
+- Four or more lines that differ only in the house, the sign or the planet become one short table ("The lord of house 7 is in", "Jupiter looks at"). The whole meaning is printed, and "Stronger", "Weaker", "Cancelled" and "Please note" too.
+- A line that stands in two lists of the chapter is printed once.
+- A page reference such as `{p13}` cannot be used in these lines, because the page belongs to the main book. The build stops and shows the line.
 - You can put short tables of your own ("Look at", "Ask", "Send to", "Never") between `@sec` and `%guide`.
 - The build stops when a chapter has no `!together`, `!mistake` or `!point`, and it writes only a draft when a chapter of the main book is missing in the guide. Chapters that do not belong there (final test, glossary) are named in `book.json`: `"guideSkip": [39, 41]`.
 - `example-lists/en-guide` and `example-lists/hi-guide` show it.
