@@ -2,7 +2,7 @@
 @can separate a fixed result from a doubtful one; name the planet whose remedy can help; explain honestly why some remedies do nothing
 >> The 1940 book compares the two results to a king and his minister. The king has decided and does not change his order. The minister can still be spoken to.
 ## The two kinds of result
-A [[fixed result|a result that a remedy does not change]] is not always bad. An exalted planet also gives a fixed result, and it is a good one. A [[doubtful result|a result that is still open, so a remedy can help]] is the place where your work as an adviser begins.
+A [[fixed result|a result that a remedy does not change]] is not always bad. An exalted planet also gives a fixed result, and it is a good one. A doubtful result is still open, so a remedy can help. This is the place where your work as an adviser begins.
 %cards 2 || {b}Fixed result :: The planet sits in its own, fixed, exalted or debilitated house. Its result is settled, and a remedy does not change it. The old name is grahphal. || {p}Doubtful result :: The planet sits in any other house, or it has exchanged houses with another planet. Its result can go either way, and a remedy can help. The old name is rashiphal.
 ^ Lal Kitab ke Arman (1940), section 6. Lal Kitab 1952, page 38
 !remember Fixed does not mean hopeless. The person can still choose how to live with a hard fact. A fixed weak Mars needs a calm daily routine for life, while a doubtful Mars may settle after one remedy.
@@ -27,8 +27,33 @@ Look at Rohan again with this rule. Mars sits in house 3, its fixed house, so it
 ## The full list for one chart
 %data teva_rohan
 !remember Mark every fixed planet with a circle and every doubtful planet with a question mark. The question marks are your list for remedies.
+%% cond
+## If this is present, it means this
+%list fixed-or-doubtful
+!if A planet is in its own, fixed, exalted or debilitated house :: The result is fixed, and a remedy does not change it. ~n Use the named helper planet. ^ Lal Kitab 1952, page 38, and Lal Kitab ke Arman (1940), sections 6 and 18 =-2
+!if A planet is in any other house :: The result is doubtful, and a remedy can help. ~n A planet that has exchanged houses with another one counts as doubtful too. ^ Lal Kitab 1952, page 38, and Lal Kitab ke Arman (1940), sections 6 and 18 =+2
+!if The Moon needs help :: The Moon is always open to a remedy. ~n It is most helpful in houses 3, 7 and 8. ^ Lal Kitab 1952, page 38, and Lal Kitab ke Arman (1940), sections 6 and 18 =+2
+!if The Sun needs help :: The Sun itself is never doubtful. The owner of its house receives the remedy. ~n In houses 1 and 5 the Sun needs nothing. ^ Lal Kitab 1952, page 38, and Lal Kitab ke Arman (1940), sections 6 and 18 =~2
+!if {Jupiter@6} Jupiter is in house 6 :: Do the act of Ketu. ~n For Jupiter in house 7 do the act of the Moon. ^ Lal Kitab 1952, page 38, and Lal Kitab ke Arman (1940), sections 6 and 18 =+2
+!if {Mars@6} Mars is in house 6 :: Do the act of Saturn. ~n For Mars in house 4 do the act of the Moon. ^ Lal Kitab 1952, page 38, and Lal Kitab ke Arman (1940), sections 6 and 18 =+2
+!if {Mercury@10} Mercury is in house 10 :: Do the act of Saturn. ~n For Mercury in house 12 do the act of Ketu. ^ Lal Kitab 1952, page 38, and Lal Kitab ke Arman (1940), sections 6 and 18 =+2
+!if {Saturn@6} Saturn is in house 6 :: Do the act of Rahu. ~n For Saturn in house 9 do the act of Jupiter. ^ Lal Kitab 1952, page 38, and Lal Kitab ke Arman (1940), sections 6 and 18 =+2
+!if {Rahu@1} Rahu is in house 1 :: Do the act of the Sun. ~n For Rahu in house 7 do the act of Saturn. ^ Lal Kitab 1952, page 38, and Lal Kitab ke Arman (1940), sections 6 and 18 =+2
+!if {Ketu@4} Ketu is in house 4 :: Do the act of Jupiter. ~n For Ketu in house 10 do the act of Mars. ^ Lal Kitab 1952, page 38, and Lal Kitab ke Arman (1940), sections 6 and 18 =+2
+%% end cond
 ?? Mars sits in house 10. Is its result fixed or doubtful? :: It is fixed, because Mars is exalted in house 10. The result is a good one.
 ?? Saturn sits in house 9. Whose remedy helps? :: The remedy of Jupiter helps.
 ?? Which planet is always doubtful, and which one never is? :: The Moon is always doubtful, and the Sun never is.
 ?? The Moon is troubled and Mercury sits in house 6. Can Mercury help? :: No. Mercury is fixed in house 6, so use Jupiter.
 ?? A client did a remedy for a debilitated Venus in house 6 and saw no change. What can you say? :: You can say that the result is fixed, so a remedy cannot change it. The helpful step is good care of money and of the marriage.
+%% recap
+!together A planet is in its own, fixed, exalted or debilitated house. Mars is in house 6 :: Mars cannot be moved here, so all the work goes to its helper Saturn. ^ Modern practice
+!together The Moon needs help. A planet is in any other house :: Both can be changed. Begin with the Moon, because it always accepts a remedy. ^ Modern practice
+!together Jupiter is in house 6. Ketu is in house 4 :: Jupiter and Ketu are helpers of each other here. Do the act of Ketu for Jupiter and the act of Jupiter for Ketu, one after the other. ^ Modern practice
+!mistake You give a remedy before you ask if the result can change. :: Mark every planet as fixed or doubtful first.
+!mistake You choose a helper that is fixed itself. :: A fixed helper gives no strength. Take the next helper from the table.
+!mistake You remedy the Sun itself. :: Work with the owner of its house. In houses 1 and 5 the Sun needs nothing.
+!point Fixed does not mean hopeless. A good result can be fixed too.
+!point The Moon is always doubtful, and the Sun never is.
+!point The doubtful planets are your list for remedies.
+%% end recap

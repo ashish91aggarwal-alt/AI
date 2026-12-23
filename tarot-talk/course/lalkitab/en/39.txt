@@ -22,10 +22,11 @@ The old books contain rules about the number of children, their sex, their survi
 In Chapter 13 you learned that a minor chart reads each of the first twelve years from one house. For every small child, whatever the type of chart, the books say the same thing.
 !rule Lal Kitab 1952, page 225 :: Do not trust predictions about a child before the age of 12.
 So if parents ask about a baby's future, answer with care, sleep, play and kindness. Do not read the chart of a small child for career or marriage.
-## Three family acts for children
-!remedy Lal Kitab 1952, page 152 :: Set aside a small piece of your roti for a dog. The 1952 book connects this with the welfare of children. Let the child do it with you.
-!remedy Lal Kitab 1952, page 156 :: Worship Ganesha for Ketu, or pray in your own faith, together with the child before school.
-!remedy Lal Kitab, third part (1941), the chapter on Jupiter :: Serve a teacher. Send a note of thanks to the school once in a term.
+## Family acts for children
+!rem child-dog | The parents want to do something good for a child :: Set aside a small piece of plain roti for a dog, together with the child. ~w The 1952 book connects this act with the welfare of children, and the dog belongs to Ketu. ~d Do it for 43 days. ~! An adult gives the roti. ^ Lal Kitab 1952, page 152
+!rem child-prayer | A child is nervous before school :: Pray for one minute to Ganesha or in your own faith, together with the child. ~w Ganesha is the deity of Ketu, and Ketu stands for children. ~d Do it on every school day for 43 days. ^ Lal Kitab 1952, page 156
+!rem child-teacher | A child has no good bond with the teacher :: Write a short note of thanks to the teacher once in a term. ~w Jupiter stands for the teacher, and service to the teacher helps it. ^ Lal Kitab, third part (1941), the chapter on Jupiter
+!rem child-hour | A child cannot sit still with a book :: Let the child study for twenty minutes, move for ten minutes and study again for twenty minutes, at the same hour every day. ~w Saturn learns through a fixed hour, and Mars needs movement. ~d Do it for 43 days. ^ Modern practice
 ## Health habits
 Lal Kitab names parts of the body for the planets. This course uses them only for good habits.
 | Planet | Area in the book | Habit |
@@ -45,9 +46,36 @@ Lal Kitab names parts of the body for the planets. This course uses them only fo
 | Someone does not want to live. | Stay with the person, call 14416, and call 112 if there is danger. |
 | An older parent is neglected. | Give 14567. |
 | Someone stopped a medicine because of a remedy. | Ask the person to call the doctor today. |
+%% cond
+## If this is present, it means this
+%list study-and-a-child-s-nature
+!if {Jupiter@1,5,9} Jupiter is in house 1, 5 or 9 :: Study and good teachers support the child. ~n Respect for the teacher keeps it. ^ Lal Kitab, third part (1941), the chapters on the planets and pages 424 to 427 =+2
+!if {Sun+Mercury} The Sun and Mercury are together :: The pen and education help. ~+ Daily writing makes it stronger. ^ Lal Kitab, third part (1941), the chapters on the planets and pages 424 to 427 =+3
+!if {Mercury@6} Mercury is in house 6 :: The mind copies good examples and does well with books and print. ~n Choose good company. ^ Lal Kitab, third part (1941), the chapters on the planets and pages 424 to 427 =+3
+!if {Mars@5} Mars is in house 5 :: The child learns by doing and makes the family proud. ~n Sleep needs a fixed hour. ^ Lal Kitab, third part (1941), the chapters on the planets and pages 424 to 427 =+2
+!if {Jupiter@10} Jupiter is in house 10 :: Study can stop early without support. ~n A steady teacher and a small daily goal help. ^ Lal Kitab, third part (1941), the chapters on the planets and pages 424 to 427 =~3
+!if {Mercury@7} Mercury is in house 7 :: Results are slow at first and good later. ~n Do not compare the child with others. ^ Lal Kitab, third part (1941), the chapters on the planets and pages 424 to 427 =~3
+!if {Saturn@5,1} Saturn is in house 5 or 1 :: The child learns slowly and remembers for a long time. ~n Repetition at the same hour helps. ^ Lal Kitab, third part (1941), the chapters on the planets and pages 424 to 427 =~2
+!if {Rahu@5} Rahu is in house 5 :: The mind jumps, and curiosity is strong. ~n Short periods and a quiet room help. ^ Lal Kitab, third part (1941), the chapters on the planets and pages 424 to 427 =~2
+!if House 3, 4 or 9 is weak :: House 5 needs support as well. ~n Look at the peace at home first. ^ Lal Kitab, third part (1941), the chapters on the planets and pages 424 to 427 =-2
+%% end cond
 ## Practice
 ?? A couple asks if their baby will be a boy. What do you say? :: You say that a chart cannot show it and that asking for it is against the law.
 ?? Which planet and which house do you read for study? :: You read Jupiter and house 5.
 ?? Parents ask about the career of a child who is four years old. What do you say? :: You say that the 1952 book does not trust predictions before 12, and you talk about play, sleep and kindness.
 ?? A client says that he stopped his heart medicine because of a remedy. What do you do? :: You ask him to call his doctor today, and you end the remedy.
 ?? A child learns best by doing. Which planet shows this? :: Mars shows this.
+%% recap
+!together Mercury is in house 6. Jupiter is in house 1, 5 or 9 :: The child has a quick mind and good teachers. Good company is the only thing to watch. ^ Modern practice
+!together Rahu is in house 5. Saturn is in house 5 or 1 :: The mind jumps, and it also remembers for a long time. Short lessons at a fixed hour suit this child. ^ Modern practice
+!together Jupiter is in house 10. House 3, 4 or 9 is weak :: Study needs a steady teacher, and the home needs peace first. ^ Modern practice
+!together The support for study is much bigger :: The child learns well. Respect for the teacher and good company keep it so. ^ Modern practice
+!together The pressure on study is much bigger :: The child needs help, a fixed hour and peace at home. Never call a child weak. ^ Modern practice
+!together Both sides are close in the matter of study :: The child does well on some days and badly on others. Short lessons at the same hour make the results steady. ^ Modern practice
+!mistake You speak about the sex of an unborn child. :: It is a crime in India by any method.
+!mistake You offer a remedy to a couple that waits for a child. :: Both partners see a doctor after one year of waiting.
+!mistake You name an illness from the table of the body. :: The table shows habits. If something hurts or does not heal, the person sees a doctor.
+!point House 5 and Jupiter show study, and Mercury shows how a child learns.
+!point Do not compare the child with others.
+!point A yearly chart of a child below 12 is read for care and routine only.
+%% end recap

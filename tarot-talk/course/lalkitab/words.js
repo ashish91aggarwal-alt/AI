@@ -31,7 +31,7 @@ const facts=(lang,M)=>{const X=words[lang],N=M.P,h=X.h,row=a=>"| "+a.join(" | ")
  const who=(tab,n)=>pl(L.P9.filter(p=>tab[p].includes(n)))||X.none,own=p=>H12.filter(n=>L.OWNER[n]===p||(p==="Rahu"&&n===12)||(p==="Ketu"&&n===6));
  const owner=n=>n===6?pl("Mercury Ketu"):n===12?pl("Jupiter Rahu"):N[L.OWNER[n]];
  const status=(p,n)=>{const m=L.marks(p,n);return m.length?cap(lst(m.map(k=>X.st[k]))):cap(X.st[L.rel(p,L.OWNER[n])](N[L.OWNER[n]]));};
- const C=JSON.parse(fs.readFileSync(path.join(__dirname,"../basic/charts.json")));
+ const K=require("./consult/facts"),C={...JSON.parse(fs.readFileSync(path.join(__dirname,"../basic/charts.json"))),...K.charts};
  const D={
   lk_houses:()=>[row([h.house,h.owner,h.mean]),...H12.map(n=>row([n,owner(n),X.house[n-1]]))],
   lk_homes:()=>[row([h.planet,h.own,h.fixin,h.bestin,h.lowin]),...L.P9.map(p=>row([N[p],lst(own(p)),lst(L.FIXED[p]),lst(L.BEST[p]),lst(L.LOW[p])]))],
@@ -56,5 +56,5 @@ const facts=(lang,M)=>{const X=words[lang],N=M.P,h=X.h,row=a=>"| "+a.join(" | ")
   D["teva_"+n]=()=>[row([h.planet,h.house,h.status,h.result,h.awake]),...L.P9.map(p=>row([N[p],T[p],X.sent(status(p,T[p])),p==="Sun"||L.marks(p,T[p]).length&&p!=="Moon"?X.res.fix:X.res.doubt,X.sent(X.aw[L.awake(T,p)||"asleep"])]))];
   D["debts_"+n]=()=>[row([h.debt,h.suffer,h.found]),...L.debts(T).map(d=>row([X.debt[d.k],N[d.o],d.hit.map(([p,x])=>`${N[p]} (${x})`).join(", ")]))];}
  for(const [n,c] of Object.entries(C)){const T=L.teva(c);for(let y=1;y<=100;y++)D[`year_${n}_${y}`]=()=>{const Y=L.yearly(T,y);return [row([h.planet,h.birth,h.yearly,h.status]),...L.P9.map(p=>row([N[p],T[p],Y[p],X.sent(status(p,Y[p]))]))];};}
- return D;};
+ return Object.assign(D,K.facts(lang,N,require("../kit/lang")[lang].signs,X));};
 module.exports={words,facts};

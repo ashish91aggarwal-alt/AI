@@ -11,6 +11,18 @@ So never read a yearly chart alone. Ask every time: what did this planet promise
 | It is weak. | It is weak. | Keep this area small and simple. Do one remedy. |
 ## Seven steps for a year
 %steps Write the running year and its dates || Name the ruler of the 35 year cycle || Draw the yearly chart || Read house 1, then houses 7, 8 and 11 || Mark the planets in strong and weak houses || Find the month from the house of the Sun || Choose one habit and one remedy
+%% cond
+## If this is present, it means this
+%list a-planet-at-birth-and-in-the-year | A planet at birth and in the year
+!if A planet comes to house 1 in the year :: It works first on the house in which it sits at birth. ~n Look at both houses. ^ Lal Kitab 1952, pages 147 to 170 =~2
+!if The ruler of the 35 year cycle comes to a strong house :: Two clocks agree, and you can speak clearly. ~n One clock alone is only a hint. ^ Lal Kitab 1952, pages 147 to 170 =+2
+%list a-planet-at-birth-and-in-the-year-combinations | Special combinations
+!combo A planet is strong at birth, and it is strong in the year :: Its promise shows in this year. ~n Tell the client to use the year for this matter. ^ Lal Kitab 1952, pages 147 to 170 =+3
+!combo A planet is strong at birth, and it is weak in the year :: Its promise rests in this year. ~n Protect what is there and start nothing large. ^ Lal Kitab 1952, pages 147 to 170 =~3
+!combo A planet is weak at birth, and it is strong in the year :: This is a good year to repair its matter. ~n A remedy has its best chance now. ^ Lal Kitab 1952, pages 147 to 170 =+3
+!combo A planet is weak at birth, and it is weak in the year :: Its matter needs care in this year. ~n Keep the matter small and choose one remedy. ^ Lal Kitab 1952, pages 147 to 170 =-3
+!combo The ruler is strong, and the planet in house 1 of the year is weak :: The long period is good, and this year is slow. ~n Speak about patience for one year. ^ Lal Kitab 1952, pages 147 to 170 =~3
+%% end cond
 ## Example: Meera's year 35
 Meera was born on 14 August 1992. Year 35 runs from 14 August 2026 to 13 August 2027. Mercury rules the running years 34 and 35.
 %pair who=meera c1=Meera_at_birth y2=35 c2=Meera_in_year_35
@@ -19,7 +31,7 @@ Meera was born on 14 August 1992. Year 35 runs from 14 August 2026 to 13 August 
 %steps The throne :: The Sun and Mercury sit in house 1. The Sun is exalted and in its fixed house there. At birth both sit in house 12. Work that was hidden becomes visible. || The partner of the king :: Rahu sits in house 7. It does not agree with the Sun, so partnerships and marriage need clear words. || Eyes and feet :: Jupiter and Venus sit in house 8, and Ketu sits in house 11. Jupiter is a friend of the Sun. Venus is not. || Planets at home :: The Moon is in house 4, its own and fixed house. Mars is in house 3, its fixed house. || The month :: The Sun sits in house 1, so the main result shows in the first month, from 14 August to 13 September 2026.
 ### Write it for the client
 %vs What to use this year :: Show your work and put your name on it.; Spend time with your mother and take care of the house.; Act with courage, and ask brothers or close friends for help. || Where to be careful :: Read every contract twice before you sign it.; Speak openly with your partner about money and time.; Do not lend money on a rumour.
-!remedy Lal Kitab, third part (1941), the chapter on Rahu, house 7 :: Rahu in house 7 asks for the act of Saturn. Put every agreement in writing and pay workers on time. This costs nothing and is safe.
+!remedy Lal Kitab, third part (1941), the chapter on Rahu, house 7 :: Rahu in house 7 asks for the act of Saturn. Put every agreement in writing and pay workers on time. This costs nothing and is safe. This is remedy {r:rahu-7} of the set.
 !example The page for Meera ends with one sentence: "This is a year to be seen. Do your work under your own name, keep your agreements in writing, and keep the evenings for your home."
 ## What you leave out
 Some lines of the old books speak about danger, illness or loss in a year. A yearly chart cannot prove any of this. Leave such lines out. If the client reports a health problem, the first step is a doctor.
@@ -41,3 +53,14 @@ Copy this form for your clients.
 ?? Which planet is exalted this year? :: Jupiter is exalted in house 4. Mercury also reaches house 6, which is its own and an exalted house.
 ?? In which month does the result show? :: The Sun sits in house 10, so it shows in the tenth month, from 8 April to 7 May 2027.
 ?? Mercury and Venus sit together in house 6. Are both strong? :: Mercury is strong there, and Venus is debilitated. Trade and writing do well, while comfort and romance need care.
+%% recap
+!together A planet is strong at birth, and it is strong in the year. The ruler of the 35 year cycle comes to a strong house :: Birth, year and cycle agree. This is the time to use the promise. ^ Modern practice
+!together A planet is strong at birth, and it is weak in the year. The ruler is strong, and the planet in house 1 of the year is weak :: The promise is real, and this year is slow. Protect what is there. ^ Modern practice
+!together A planet is weak at birth, and it is weak in the year. A planet comes to house 1 in the year :: Work first on the house in which this planet sits at birth, and choose one remedy. ^ Modern practice
+!mistake You sell a new remedy every month. :: One habit and one remedy are enough for a year.
+!mistake You read lines about illness or danger to the client. :: A yearly chart cannot prove them. A health problem goes to a doctor.
+!mistake You trust one clock alone. :: Speak clearly only when two clocks agree.
+!point The birth chart is the land, and the yearly chart is the weather.
+!point Write the year on one page: dates, ruler, throne, strong places, care, month, habit and remedy.
+!point A planet weak at birth and strong in the year gives the best chance for a remedy.
+%% end recap

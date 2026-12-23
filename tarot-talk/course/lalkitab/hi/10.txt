@@ -2,7 +2,7 @@
 @can fixed result ko doubtful result se alag karna; batana ki kis planet ka remedy help karega; sach samjhana ki kuch remedies kaam kyun nahi karte
 >> 1940 ki book mein do results ki tulna king aur uske minister se ki gayi hai. King ne faisla kar diya hai aur woh apna order nahi badalta. Minister se ab bhi baat ho sakti hai.
 ## Do tarah ke results
-[[Fixed result|woh result jise remedy nahi badalta]] hamesha bura nahi hota. Exalted planet bhi fixed result deta hai, aur woh achha hota hai. [[Doubtful result|woh result jo ab bhi khula hai, isliye remedy help kar sakta hai]] se adviser ke roop mein aapka kaam shuru hota hai.
+[[Fixed result|woh result jise remedy nahi badalta]] hamesha bura nahi hota. Exalted planet bhi fixed result deta hai, aur woh achha hota hai. Doubtful result ab bhi khula hai, isliye remedy help kar sakta hai. Adviser ke roop mein aapka kaam yahin se shuru hota hai.
 %cards 2 || {b}Fixed result :: Planet own, fixed, exalted ya debilitated house mein baitha hai. Uska result tay hai, aur remedy use nahi badalta. Iska purana naam grahphal hai. || {p}Doubtful result :: Planet kisi aur house mein baitha hai, ya usne doosre planet se house exchange kiya hai. Result kisi bhi taraf ja sakta hai, aur remedy help kar sakta hai. Iska purana naam rashiphal hai.
 ^ Lal Kitab ke Arman (1940), section 6. Lal Kitab 1952, page 38
 !remember Fixed ka matlab hopeless nahi hai. Hard fact ke saath kaise jeena hai, yeh insaan ab bhi chun sakta hai. Fixed weak Mangal ko life bhar shant routine chahiye. Doubtful Mangal ek remedy ke baad theek ho sakta hai.
@@ -27,8 +27,33 @@ Rohan ko is rule se dobara dekhiye. Mangal house 3 mein hai, jo uska fixed house
 ## Ek chart ki poori list
 %data teva_rohan
 !remember Har fixed planet par circle banaiye aur har doubtful planet par question mark lagaiye. Question mark wale planets aapki remedy list hain.
+%% cond
+## Agar yeh ho, to yeh matlab
+%list fixed-or-doubtful
+!if Planet apne, fixed, exalted ya debilitated house mein hai :: Result fixed hai, aur remedy use nahi badalti. ~n Table wale helper planet ko use kijiye. ^ Lal Kitab 1952, page 38, and Lal Kitab ke Arman (1940), sections 6 and 18 =-2
+!if Planet kisi aur house mein hai :: Result doubtful hai, aur remedy help kar sakti hai. ~n Jis planet ne kisi se house badla ho, uska result bhi doubtful maana jaata hai. ^ Lal Kitab 1952, page 38, and Lal Kitab ke Arman (1940), sections 6 and 18 =+2
+!if Chandra ko help chahiye :: Chandra par remedy hamesha kaam kar sakti hai. ~n House 3, 7 aur 8 mein yeh sabse zyada help karta hai. ^ Lal Kitab 1952, page 38, and Lal Kitab ke Arman (1940), sections 6 and 18 =+2
+!if Surya ko help chahiye :: Surya khud kabhi doubtful nahi hota. Remedy uske house ke owner ki hoti hai. ~n House 1 aur 5 mein Surya ko kuch nahi chahiye. ^ Lal Kitab 1952, page 38, and Lal Kitab ke Arman (1940), sections 6 and 18 =~2
+!if {Jupiter@6} Guru house 6 mein hai :: Ketu ka kaam kijiye. ~n House 7 ke Guru ke liye Chandra ka kaam kijiye. ^ Lal Kitab 1952, page 38, and Lal Kitab ke Arman (1940), sections 6 and 18 =+2
+!if {Mars@6} Mangal house 6 mein hai :: Shani ka kaam kijiye. ~n House 4 ke Mangal ke liye Chandra ka kaam kijiye. ^ Lal Kitab 1952, page 38, and Lal Kitab ke Arman (1940), sections 6 and 18 =+2
+!if {Mercury@10} Budh house 10 mein hai :: Shani ka kaam kijiye. ~n House 12 ke Budh ke liye Ketu ka kaam kijiye. ^ Lal Kitab 1952, page 38, and Lal Kitab ke Arman (1940), sections 6 and 18 =+2
+!if {Saturn@6} Shani house 6 mein hai :: Rahu ka kaam kijiye. ~n House 9 ke Shani ke liye Guru ka kaam kijiye. ^ Lal Kitab 1952, page 38, and Lal Kitab ke Arman (1940), sections 6 and 18 =+2
+!if {Rahu@1} Rahu house 1 mein hai :: Surya ka kaam kijiye. ~n House 7 ke Rahu ke liye Shani ka kaam kijiye. ^ Lal Kitab 1952, page 38, and Lal Kitab ke Arman (1940), sections 6 and 18 =+2
+!if {Ketu@4} Ketu house 4 mein hai :: Guru ka kaam kijiye. ~n House 10 ke Ketu ke liye Mangal ka kaam kijiye. ^ Lal Kitab 1952, page 38, and Lal Kitab ke Arman (1940), sections 6 and 18 =+2
+%% end cond
 ?? Mangal house 10 mein hai. Uska result fixed hai ya doubtful? :: Fixed hai, kyunki Mangal house 10 mein exalted hai. Yeh result achha hai.
 ?? Shani house 9 mein hai. Kiska remedy help karega? :: Guru ka remedy help karega.
 ?? Kaun sa planet hamesha doubtful hai, aur kaun sa kabhi nahi? :: Chandra hamesha doubtful hai, aur Surya kabhi doubtful nahi hota.
 ?? Chandra pareshan hai aur Budh house 6 mein hai. Kya Budh help kar sakta hai? :: Nahi. Budh house 6 mein fixed hai, isliye Guru lijiye.
 ?? Client ne house 6 ke debilitated Shukra ka remedy kiya aur koi change nahi dekha. Aap kya kahenge? :: Aap kahenge ki result fixed hai, isliye remedy use nahi badal sakta. Paise aur shaadi ki achhi care se help milegi.
+%% recap
+!together Planet apne, fixed, exalted ya debilitated house mein hai. Mangal house 6 mein hai :: Mangal ko yahan badal nahi sakte, isliye saara kaam uske helper Shani par hota hai. ^ Modern practice
+!together Chandra ko help chahiye. Planet kisi aur house mein hai :: Dono badal sakte hain. Chandra se shuru kijiye, kyunki us par remedy hamesha kaam kar sakti hai. ^ Modern practice
+!together Guru house 6 mein hai. Ketu house 4 mein hai :: Guru aur Ketu yahan ek doosre ke helper hain. Guru ke liye Ketu ka kaam kijiye aur Ketu ke liye Guru ka kaam, ek ke baad ek. ^ Modern practice
+!mistake Result badal sakta hai ya nahi, yeh pooche bina aap remedy de dete hain. :: Pehle har planet par fixed ya doubtful likhiye.
+!mistake Aap aisa helper chunte hain jo khud fixed hai. :: Fixed helper strength nahi deta. Table se agla helper lijiye.
+!mistake Aap Surya ki hi remedy karte hain. :: Uske house ke owner par kaam kijiye. House 1 aur 5 mein Surya ko kuch nahi chahiye.
+!point Fixed ka matlab yeh nahi ki ummeed khatam hai. Achha result bhi fixed ho sakta hai.
+!point Chandra hamesha doubtful hota hai, aur Surya kabhi nahi.
+!point Doubtful planets hi aapki remedy list hain.
+%% end recap

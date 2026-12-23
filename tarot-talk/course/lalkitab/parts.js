@@ -1,6 +1,6 @@
 // Page parts that only this course needs: the Lal Kitab chart, the strip for a planet in a house, the map of a planet's best and weak houses.
 const L=require("./lk"),WORDS=require("./words");
-module.exports=(K,M,W)=>{W.level="Part";W.after=W.code==="hi"?"Is part ke baad aap yeh kar payenge":"After this part you will be able to";
+module.exports=(K,M,W)=>{Object.assign(K.charts,require("./consult/facts").charts);W.level="Part";W.after=W.code==="hi"?"Is part ke baad aap yeh kar payenge":"After this part you will be able to";
  const X=WORDS.words[W.code],N=W.planets,PUR="#eadcf1",BRN="#efe9dc",GRP=n=>({g:"#d8ebdd",b:"#dde3f7",r:"#f8d5c6",y:"#f8e8c2"})[M.COL(n)];
  const args=a=>{const [k,...r]=a.split("||"),o={};k.trim().split(/\s+/).forEach(t=>{const m=t.match(/^(\w+)=(.*)$/);if(m)o[m[1]]=m[2];});return [o,r.join("||").trim()];};
  const num=Object.fromEntries([...Array(12)].map((_,i)=>[i+1,i+1]));
@@ -25,9 +25,9 @@ module.exports=(K,M,W)=>{W.level="Part";W.after=W.code==="hi"?"Is part ke baad a
    for(let h=1;h<=12;h++){const m=L.marks(p,h),w=m.map(k=>X.mark[k]);tx[h]=[{t:String(h),f:15,c:"#8a6a14",w:700},...(m.length?[{t:w.slice(-1)[0],f:m.includes("low")?10:12.5,w:700,c:m.includes("low")?"#a5331b":m.includes("best")?"#2f6b4f":"#22379a"}]:[])];if(m.length)fl[h]=m.includes("low")?BRN:PUR;}
    return side(K.kundli(280,{fill:fl,text:tx,font:15}),X.homesCap,t,f);},
   // one planet in one house: %in Sun 1 || good || care || do
-  in(a,f){const [k,g,c,d]=a.split("||").map(x=>x.trim()),[p,hh]=k.split(/\s+/),h=+hh,m=L.marks(p,h);if(!g||!c||!d)throw Error("in "+k);
+  in(a,f){const [k,g,c,d]=a.split("||").map(x=>x.trim()),[p,hh]=k.split(/\s+/),h=+hh,m=L.marks(p,h);if(!g||!c)throw Error("in "+k);
    const chips=m.map(x=>`<i class="${x}">${X.mark[x]}</i>`).join(""),o=L.OWNER[h],r=L.rel(p,o);
-   return `<div class="in8"><div class="top"><b>${X.inHouse(N[p],h)}</b><span>${X.houseOf(N[o],r)}${chips}</span></div><p><b class="gg">${X.good}</b> ${f(g)}</p><p><b class="rr">${X.care}</b> ${f(c)}</p><p><b class="dd">${X.doit}</b> ${f(d)}</p></div>`;},
+   return `<div class="in8"><div class="top"><b>${X.inHouse(N[p],h)}</b><span>${X.houseOf(N[o],r)}${chips}</span></div><p><b class="gg">${X.good}</b> ${f(g)}</p><p><b class="rr">${X.care}</b> ${f(c)}</p>${d?`<p><b class="dd">${X.doit}</b> ${f(d)}</p>`:""}</div>`;},
    // chapters and pages of the full book, for the quick notes and the practice book: %full 8, 11
   full(a){const P=JSON.parse(require("fs").readFileSync(__dirname+"/"+W.code+"/pages.json"));return `<p class="full">${W.code==="hi"?"Full book mein":"In the full book"}: ${a.split(",").map(x=>{const n=+x;if(!P[n])throw Error("chapter "+x);return `Chapter ${n}, page ${P[n]}`;}).join("; ")}.</p>`;},
   // the seven or eight looks of Lal Kitab drawn on one chart

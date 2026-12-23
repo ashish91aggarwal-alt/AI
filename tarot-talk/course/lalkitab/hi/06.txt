@@ -36,7 +36,32 @@
 | Shani | 10 | Yeh apne own aur fixed house mein hai. |
 | Rahu | 4 | Yeh Chandra ke house mein hai. |
 | Ketu | 10 | Yeh Shani ke house mein hai. |
+%% cond
+## Agar yeh ho, to yeh matlab
+%list the-home-of-a-planet
+!if Planet exalted house mein hai :: Yeh apna sabse achha result deta hai. ~~ Usi house mein enemy ho, to disturb hota hai. ^ Lal Kitab 1952, pages 47, 52, 56 and 233 =+2
+!if Planet fixed house mein hai :: Yeh hamesha jaga rehta hai, aur iska result steady hai. ~n Remedy use nahi badalti. ^ Lal Kitab 1952, pages 47, 52, 56 and 233 =+2
+!if Planet apne house mein hai :: Result average se achha hai. ~n Saath mein friend ho, to aur behtar hota hai. ^ Lal Kitab 1952, pages 47, 52, 56 and 233 =+2
+!if Planet debilitated house mein hai :: Yeh apna sabse weak result deta hai. ~n Wahan se saatve house mein yeh exalted hai, isliye us saal par dhyan dijiye jab yeh wahan aata hai. ^ Lal Kitab 1952, pages 47, 52, 56 and 233 =-2
+!if Planet friend ke house mein hai :: Result doubtful hai aur achhe side ki taraf jhukta hai. ~n Yahan remedy achha kaam karti hai. ^ Lal Kitab 1952, pages 47, 52, 56 and 233 =~2
+!if Planet enemy ke house mein hai :: Result doubtful hai aur weak side ki taraf jhukta hai. ~n Owner ka kaam help karta hai. ^ Lal Kitab 1952, pages 47, 52, 56 and 233 =~2
+!if {Rahu@12} Rahu house 12 mein hai :: Rahu yahan Budh ke peeche chalta hai. ~n Bolne se pehle Budh ko dekhiye. ^ Lal Kitab 1952, pages 47, 52, 56 and 233 =~3
+!if {Ketu@6} Ketu house 6 mein hai :: Ketu yahan Guru ke peeche chalta hai. ~n Bolne se pehle Guru ko dekhiye. ^ Lal Kitab 1952, pages 47, 52, 56 and 233 =~3
+!if {Sun@1} Surya house 1 mein hai :: Yeh ek saath apne fixed aur exalted house mein hai. ~n Surya ki sabse strong jagah yahi hai. ^ Lal Kitab 1952, pages 47, 52, 56 and 233 =+3
+!if {Jupiter@2,5,9,11} Guru house 2, 5, 9 ya 11 mein hai :: Yeh apne chaar fixed houses mein se ek mein hai. ~n Kisi aur planet ke itne fixed houses nahi hain. ^ Lal Kitab 1952, pages 47, 52, 56 and 233 =+3
+%% end cond
 ?? Mangal kis house mein exalted hai aur kis mein debilitated? :: Mangal house 10 mein exalted hai aur house 4 mein debilitated hai.
 ?? House 4 kis planet ka fixed house hai? :: House 4 Chandra ka fixed house hai.
 ?? Meera ka Mangal house 10 mein aur Budh house 12 mein hai. Unki condition kya hai? :: Mangal house 10 mein exalted hai. Budh house 12 mein debilitated hai.
 ?? Kin houses mein na koi planet exalted hota hai, na debilitated? :: Yeh house 5 aur 11 hain.
+%% recap
+!together Guru house 2, 5, 9 ya 11 mein hai. Planet fixed house mein hai :: Guru jaga aur steady hai, isliye uski baat baaki planets se zyada saaf boli ja sakti hai. ^ Modern practice
+!together Ketu house 6 mein hai. Planet debilitated house mein hai :: Pehle Guru ko dekhiye, kyunki Ketu yahan Guru ke peeche chalta hai. Achha Guru is weak jagah ko halka kar deta hai. ^ Modern practice
+!together Planet exalted house mein hai. Planet enemy ke house mein hai :: Do planets alag baat kehte hain. Exalted planet ka weight zyada hai, aur doosre planet ko remedy chahiye. ^ Modern practice
+!mistake Aap exaltation signs mein dhoondhte hain. :: Lal Kitab mein house planet ko exalted ya debilitated banata hai.
+!mistake Aap fixed house aur own house ko ek samajh lete hain. :: Owner us house ka maalik hai. Fixed planet ki wahan permanent seat hai, aur woh alag planet ho sakta hai.
+!mistake Aap house 12 ke Rahu ya house 6 ke Ketu ko akela judge karte hain. :: Wahan Rahu Budh ke peeche chalta hai, aur Ketu Guru ke peeche.
+!point House 2 mein koi planet debilitated nahi hota, aur house 8 mein koi planet exalted nahi hota.
+!point House 5 aur 11 mein na koi planet exalted hota hai, na debilitated.
+!point Debilitated house exalted house se saatva hota hai.
+%% end recap

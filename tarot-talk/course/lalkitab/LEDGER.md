@@ -51,3 +51,36 @@ The answers of the drills are worked out by `drills.js` from `lk.js`, so they fo
 | Practice, Set 5 | Moon chart was called Chandra chart | Moon chart, as in Ch 29 |
 | Practice, drills | Month and mahina were both used | Mahina everywhere |
 | Practice, Sets 5 and 8 | Two planet names touched in the head of a narrow table | Smaller head in both editions |
+
+### Hinglish condition lists
+
+| Place | Mistake or gap | Fix |
+| --- | --- | --- |
+| Ch 4 to 40, Hinglish | The condition lists, special combinations and weighing were only in English | The same 611 conditions in the same order, with the same sources and points |
+| Ch 9 and 10, Hinglish | Soya planet and doubtful result were explained here, although Ch 4 now uses them first | Explained in Ch 4, repeated as plain sentences here |
+| Ch 25, Hinglish | Two old tables repeated the new list | Replaced by the list |
+| Ch 11, 17, 18, 24, 32, both editions, and Ch 22 Hinglish | A list title stood alone at the end of a page | The title moves to the page of its list |
+
+### Combined results, mistakes and points to remember
+
+| Place | Mistake or gap | Fix |
+| --- | --- | --- |
+| Ch 4 to 34 and 36 to 40, both editions | The meaning of several conditions together was shown only in Ch 25 and in the full readings | A table of combined results at the end of each chapter, checked against the condition lines |
+| Ch 1 to 40 and 43, both editions | Only Ch 3 had a table of common mistakes, and no chapter had points to remember | Common mistakes and points to remember at the end of each chapter. The old table of Ch 3 is replaced |
+| Quick notes, both editions | The notes were grouped by table, and combined results, mistakes and points were missing | One place for each chapter, always in the order of the book, printed from the book itself |
+| Quick notes, both editions | The page of the lesson was typed by hand | The build of the main book writes it |
+| Quick notes, both editions | The extra notes beside 564 conditions stood only in the main book | They are printed as "Note" in both books |
+
+## 23 December 2026: remedies and client consultations
+| Place | Before | Now |
+| --- | --- | --- |
+| Whole course, both editions | Remedies stood in strips, tables and boxes without a common list | 187 numbered remedies (`!rem`) form one closed set. The quick notes print all of them, and every remedy box names its number |
+| Ch 15 to 23, both editions | The act for each house was the last line of each strip and had no reason | One table of remedies after the strips, with the reason for each |
+| Ch 36 to 40, both editions | Home and work had no remedies, the other topics had a few | Remedies for home, marriage, in-laws, work, money, children and fear |
+| Ch 44, both editions | The course had two full readings and no transits or dasha beside them | Eight complete consultations. All tables come from `consult/facts.js`, the text from `consult/en.txt` and `consult/hi.txt` (`node consult/build.js en`) |
+| Old Ch 44 to 47 | Practice charts, test, reference, books | They are now Ch 45 to 48 |
+| Weighing (`cond/lists.js`) | A line that already says that the planet sleeps lost one more point for sleep | It is counted once |
+| Weighing (`cond/lists.js`) | "The support is at least double" was printed when one side was 0 | "There is only support" or "There is only pressure" |
+| Ch 44, table of transits | Sign changes were read at noon, so some stood one day late | They are read at the end of the day, as in the shared table of transits |
+| Ch 44, Neel | Born on 14 March 2004, with the Sun at 0 degrees of Pisces | Born on 15 March 2004. The houses stay the same, and the basic dasha is now the Moon with Saturn |
+| Ch 44, Rajesh | Born at 21:30, with the Moon in the last minutes of Capricorn | Born at 20:30. The houses stay the same, and the inner dasha is now Mars until 25 March 2027 |
