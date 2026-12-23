@@ -1,0 +1,72 @@
+@ch 7 | Lagna ek task ki tarah: Aries se Virgo | Lagna, yaani rising sign, dikhata hai ki insaan life mein kaise enter karta hai. Yahan aap use ek task ki tarah padhte hain jismein insaan grow kar sakta hai.
+@can six rising signs ka task bata payenge; house 1 ke lord se dekh payenge ki task kaise poora hota hai; usko badalne wale pointers jod payenge
+>> Jab koi kamre mein aata hai, to aap ek word sunne se pehle uski chaal dekhte hain. Rising sign wahi chaal hai.
+!rule Brihat Jataka 1.15 :: House 1 body hai, yaani poora insaan. Chart mein sab kuch isi se gina jaata hai.
+Purani books har rising sign ki body aur nature batati hain. "Task" ka idea naya hai. Woh sign ki nature leta hai aur poochhta hai: yeh nature kis kaam ki hai, aur kahan zyada ho jaati hai?
+## Har rising sign ke liye three steps
+%steps Sign ka task padhiye :: Is chapter ki lists mein woh diya hai. || House 1 ka lord dekhiye :: Uska house dikhata hai ki task kahan saamne aata hai. Uski strength dikhati hai ki woh kitna aasan hai. || House 1 ke planets jodiye :: Woh insaan ki chaal badal dete hain.
+===
+## Aries rising
+%sign 1 | Pehla kadam
+>> Task hai shuru karna, aur jab baat sahi ho to akele khade rehna.
+%list rising-aries
+!if {rising=Aries} :: Insaan courage se kaam karna aur shuru kiya hua kaam khatam karna seekhta hai. ^ Modern practice =~1
+!if {rising=Aries & Mars=strong} :: Woh pehle hard step mein doosron ko safely le jaata hai. ^ Modern practice =+2
+!if {rising=Aries & Mars=weak} :: Gussa andar chala jaata hai. Use time par nahi bolna seekhna hai. ^ Modern practice =-2
+!if {rising=Aries & Saturn@1} :: Woh der se shuru karta hai, aur seekhta hai ki slow ka matlab weak nahi hota. ^ Modern practice =~2
+**Jab gift zyada ho jaata hai:** Woh tab bhi ladta hai jab kisi ne attack nahi kiya.
+## Taurus rising
+%sign 2 | Tikne wala comfort
+>> Task hai kuch steady banana aur uska aaram share karna.
+%list rising-taurus
+!if {rising=Taurus} :: Insaan seekhta hai ki sach mein kitna kaafi hai, aur doosron ko aaram deta hai. ^ Modern practice =~1
+!if {rising=Taurus & Venus=strong} :: Woh beauty aur food banata hai, aur log uske saath ghar jaisa feel karte hain. ^ Modern practice =+2
+!if {rising=Taurus & Venus=weak} :: Woh darr ke maare cheezon ya logon ko pakad kar rakhta hai. ^ Modern practice =-2
+!if {rising=Taurus & Ketu@1} :: Bahar bahut kuch hone par bhi andar use kam lagta hai. ^ Modern practice =~2
+**Jab gift zyada ho jaata hai:** Woh har change ko mana kar deta hai.
+===
+## Gemini rising
+%sign 3 | Baat aur jodi
+>> Task hai logon aur ideas ko sach ke saath jodna.
+%list rising-gemini
+!if {rising=Gemini} :: Insaan dono sides dekhna, aur phir bhi ek ko chunna seekhta hai. ^ Modern practice =~1
+!if {rising=Gemini & Mercury=strong} :: Woh mushkil cheezein simple tareeke se samjhata hai. ^ Modern practice =+2
+!if {rising=Gemini & Mercury=weak} :: Woh information jama karta hai aur decision se bachta hai. ^ Modern practice =-2
+!if {rising=Gemini & Jupiter@1} :: Knowledge teaching ban jaati hai. ^ Modern practice =+2
+**Jab gift zyada ho jaata hai:** Woh har insaan ko wahi bolta hai jo woh sunna chahta hai.
+## Cancer rising
+%sign 4 | Ghar aur care
+>> Task hai khud ko bhoole bina doosron ki care karna.
+%list rising-cancer
+!if {rising=Cancer} :: Insaan care dena aur care lena, dono seekhta hai. ^ Modern practice =~1
+!if {rising=Cancer & Moon=strong} :: Woh kisi bhi jagah ko ghar jaisa bana deta hai. ^ Modern practice =+2
+!if {rising=Cancer & Moon=weak} :: Woh poori family ke moods uthata hai. ^ Modern practice =-2
+!if {rising=Cancer & Saturn>1} :: Woh chhoti umar se sabke liye responsible feel karta hai. ^ Modern practice =-1
+**Jab gift zyada ho jaata hai:** Woh itni help karta hai ki doosre grow nahi kar paate.
+===
+## Leo rising
+%sign 5 | Stage aur pride
+>> Task hai aise chamakna ki doosron ko garmi mile.
+%list rising-leo
+!if {rising=Leo} :: Insaan taaliyan maange bina apni respect karna seekhta hai. ^ Modern practice =~1
+!if {rising=Leo & Sun=strong} :: Woh khule dil se lead karta hai, aur log uspar trust karte hain. ^ Modern practice =+2
+!if {rising=Leo & Sun=weak} :: Use tareef chahiye, ya woh apna gift chhupa leta hai. ^ Modern practice =-2
+!if {rising=Leo & Rahu@1} :: Woh chahta hai ki sab use dekhein, aur use poochhna hai ki woh kis baat ke liye jaana jaana chahta hai. ^ Modern practice =~2
+**Jab gift zyada ho jaata hai:** Woh criticism ko attack samajhta hai.
+## Virgo rising
+%sign 6 | Sudhaar aur service
+>> Task hai service karna aur harsh judgement ke bina cheezein better banana.
+%list rising-virgo
+!if {rising=Virgo} :: Insaan seekhta hai ki useful hona perfect hone se achha hai. ^ Modern practice =~1
+!if {rising=Virgo & Mercury=strong} :: Woh wahi ek galti dhoondhta hai jo matter karti hai, aur use theek karta hai. ^ Modern practice =+2
+!if {rising=Virgo & Mercury=weak} :: Woh chhoti galtiyon ki chinta karta hai, zyada tar apni. ^ Modern practice =-2
+!if {rising=Virgo & Jupiter>1} :: Woh aasani se maaf karta hai aur patience se sikhata hai. ^ Modern practice =+1
+**Jab gift zyada ho jaata hai:** Woh un logon ko bhi correct karta hai jo sirf apni baat sunana chahte the.
+===
+## Poora example: Rehan
+%kundli s=280 chart=rehan hl=1g || Lagna Leo hai, aur Mangal house 1 mein hai. // Surya house 1 ka lord hai. Woh house 9 mein Shukra aur Budh ke saath exalted hai. // House 1 par Shani ki nazar nahi hai.
+%steps Task :: Leo ka task hai aise chamakna ki doosron ko garmi mile. || Lord :: Surya house 9 mein strong hai, isliye task teachers, faith aur logon ko guide karne se poora hota hai. || Andar ka planet :: House 1 ka Mangal courage aur garam temper deta hai. || Sentence :: Rehan logon ko kisi achhi cheez ki taraf lead kar sakte hain, agar woh answer dene se pehle sunein.
+?? Lagna Taurus hai aur Shukra weak hai. Insaan kya kar sakta hai? :: Woh darr ke maare cheezon ya logon ko pakad kar rakh sakta hai.
+?? Gemini rising sign ke liye aap sabse pehle kaun sa planet check karte hain? :: Aap Budh check karte hain, kyunki woh house 1 ka lord hai.
+?? Lagna Cancer hai aur client kehta hai, "Sab mujh par hi tike hain." Kaun si line match karti hai? :: Kai lines ho sakti hain: Chandra Surya ke paas hai, ya house 1 par Shani ki nazar hai. Aap chart mein check karte hain ki kaun si maujood hai.
+?? Kya rising sign ka "task" purana rule hai? :: Nahi. Yeh Modern practice hai, jo sign ki purani nature par bana hai.
