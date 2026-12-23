@@ -25,3 +25,7 @@
 | The word "to" in an English book title became "se" in the Hinglish sources. | Only numbers are changed. | Search the Hinglish sources for English titles. |
 | The quick notes had only the strongest lines and no mistakes or combined results. | Every topic is printed from the main book in five parts. | The build stops when a chapter or a part is missing. |
 | A combined result can join two conditions that cannot both be true. | Each pair was read against the chart rules, and its points were added. | Ask for each pair: in which chart are both true? |
+| The examples gave remedies in free words outside the set. | Each box names the numbers of its remedies. | The build lists every remedy box without a number. |
+| The Indian and English names of the periods were mixed in the sessions. | Mahadasha and antardasha in the sessions, tied once to main period and sub-period. | Read the opening tip of Chapter 32. |
+| "Janm", "dost" and "papa" stood in the Hinglish sessions. | "Birth", "friend" and "father". | Style list of the build. |
+| A translated session could lose a line or a number. | Codes, dates and numbers of both languages were compared line by line. | Compare the line types and numbers of `en` and `hi`. |

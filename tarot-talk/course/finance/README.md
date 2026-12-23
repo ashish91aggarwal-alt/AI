@@ -1,10 +1,10 @@
 # Finance astrology course
-Independent course for students who finished the basic course. Theme "finance", 35 chapters in 6 levels, with quick notes and a practice sheet book.
+Independent course for students who finished the basic course. Theme "finance", 37 chapters in 7 levels, with quick notes and a practice sheet book.
 
 | Folder | Book | Pages |
 | --- | --- | --- |
-| `en/`, `hi/` | Main course, English and Hinglish | 342, 363 |
-| `en-quick/`, `hi-quick/` | Quick notes | 115, 121 |
+| `en/`, `hi/` | Main course, English and Hinglish | 446, 474 |
+| `en-quick/`, `hi-quick/` | Quick notes | 136, 144 |
 | `en-practice/`, `hi-practice/` | Practice sheet book: 136 sheets in 15 sets, three tests, full answers, 7 blank forms | 279, 282 |
 
 - Both languages of a book use the same charts, the same facts and the same sheet numbers.
@@ -20,4 +20,7 @@ Independent course for students who finished the basic course. Theme "finance", 
 - Verse numbers come from the engine's rule files. They were not compared with printed books.
 - Condition lists: every chapter from 2 to 27 has lists of the form "if this is present, it means this", 585 lines in each language, with special combinations, points and one worked chart. Chapter 1 teaches the weighing. The chapter is the only place to change a line. The quick notes (`%guide`) and Set 12 of the practice book read the lines from the main book, so build them again after a change. The two languages have the same lines in the same order. The format is in the kit README.
 - The first sentence of a meaning must be complete alone, because the short tables print only that sentence. Lines about the sub lord belong to Chapter 27, where the word is explained.
+- Remedies: 27 `!rem` lines, in Chapters 13 to 23 and Chapter 30 ("the fixed set of this course"). `%remedyset` prints all of them in the quick notes, and nothing outside the set is advised anywhere. A remedy box names its numbers with `{r:name}`.
+- Client sessions (Level 6): Chapters 32 and 33 hold eight complete consultations with made-up people from `en/people.json`: birth details, chart, reading, dashas, transits, weighing, answers, remedies and a closing sentence. `%clientguide` prints their questions, answers and remedies in the quick notes. The numbers in the text come from the computed tables, so check them again if the date of the book changes.
+- The remedies and consultations need the course kit with `!rem`, `@client` and `{r:name}` (newest copy in `/mnt/project-files/astro-course/course-kit/kit/`).
 - `LEDGER.md` lists the mistakes found and the check for each.
