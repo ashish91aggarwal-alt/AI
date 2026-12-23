@@ -31,6 +31,8 @@ module.exports=M=>{const hi=M.P.Sun!=="Sun",T=hi?HI:EN,P=M.P,R=M.R,SG="Aries Tau
  }
  const sky=p=>X._ingress.filter(x=>x[0]===p&&x[2]!=="start"&&x[2]>="2026-10").map(([_,g,d])=>row([day(d),R[SG.indexOf(g)]]));
  D.jupiter_sky=()=>[row(T.skyHead(P.Jupiter)),...sky("Jupiter")];D.saturn_sky=()=>[row(T.skyHead(P.Saturn)),...sky("Saturn")];
+ // Both planets side by side, for the quick notes.
+ D.sky_quick=()=>{const g=p=>X._ingress.filter(x=>x[0]===p&&x[2]!=="start"&&x[2]>="2026-10"&&x[2]<"2032-07").map(([_,s,d])=>[day(d),R[SG.indexOf(s)]]),j=g("Jupiter"),s=g("Saturn");return [row([...T.skyHead(P.Jupiter),...T.skyHead(P.Saturn)]),...j.map((x,i)=>row([...x,...(s[i]||["",""])]))];};
  D.moneylords=()=>[row(T.riseHead),...R.map((r,i)=>row([`${i+1} ${r}`,...[2,11,5,9,6,8,12].map(h=>P[LORD[(i+h-1)%12]])]))];
  // Hora by two methods. Planets of the Sun's hora in the second method: Jupiter, Sun, Mars. Of the Moon's hora: Moon, Venus, Saturn. Mercury works in both.
  for(const n in X){if(n[0]==="_")continue;const m=X[n];
