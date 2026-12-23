@@ -8,3 +8,5 @@ A complete topic course for students who finished the basic course. English is i
 - `en-practice/`, `hi-practice/`: practice sheet book. `en-quick/`, `hi-quick/`: quick notes. Build them like the course.
 - After the course is built again, run `quick-pages.py`, so that the quick notes point to the right pages.
 - `LEDGER.md`: what the second edition added, corrected or left out.
+
+After `translate.py apply` on the practice book, translate the `%tick` line in `hi-practice/12.txt` by hand again, because that line is copied as it is.

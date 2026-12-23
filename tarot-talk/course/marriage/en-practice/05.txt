@@ -15,7 +15,7 @@ Madhav's rising degree is Aries 5.6. Find the part of each planet, then its sign
 | Saturn |  |  |  |  |
 | Rahu |  |  |  |  |
 | Ketu |  |  |  |  |
-%emptychart
+%grid 1 s=210 ::
 @@ The rising degree lies in part 2. The rising sign of the Navamsha is **Taurus**.
 @@ %data nav_madhav
 @@ %kundli s=250 chart=madhav_d9 hl=7b || **Madhav's Navamsha.** // House 7 is Scorpio, and its lord is Mars. // Venus, the lord of house 7 at birth, falls in Sagittarius.
@@ -33,7 +33,7 @@ Qasim's rising degree is Leo 11.5. Find the part of each planet, then its sign, 
 | Saturn |  |  |  |  |
 | Rahu |  |  |  |  |
 | Ketu |  |  |  |  |
-%emptychart
+%grid 1 s=210 ::
 @@ The rising degree lies in part 4. The rising sign of the Navamsha is **Cancer**.
 @@ %data nav_qasim
 @@ %kundli s=250 chart=qasim_d9 hl=7b || **Qasim's Navamsha.** // House 7 is Capricorn, and its lord is Saturn. // Saturn, the lord of house 7 at birth, falls in Aquarius.
@@ -51,14 +51,14 @@ Varun's rising degree is Capricorn 25.3. Find the part of each planet, then its 
 | Saturn |  |  |  |  |
 | Rahu |  |  |  |  |
 | Ketu |  |  |  |  |
-%emptychart
+%grid 1 s=210 ::
 @@ The rising degree lies in part 8. The rising sign of the Navamsha is **Leo**.
 @@ %data nav_varun
-@@ %kundli s=250 chart=varun_d9 hl=7b || **Varun's Navamsha.** // House 7 is Aquarius, and its lord is Saturn. // Moon, the lord of house 7 at birth, falls in Leo.
+@@ %kundli s=250 chart=varun_d9 hl=7b || **Varun's Navamsha.** // House 7 is Aquarius, and its lord is Saturn. // The Moon, the lord of house 7 at birth, falls in Leo.
 %sheet medium | 9, 10 | 25 | All the special points: Nandini
-%drill person chart=nandini size=280
+%drill person chart=nandini size=215
 %drill degrees chart=nandini
-| Point | My count | Result |
+| Point{34} | My count{42} | Result |
 | Upapada |  |  |
 | House 2 from the Upapada |  |  |
 | Arudha Lagna |  |  |
@@ -77,9 +77,9 @@ Varun's rising degree is Capricorn 25.3. Find the part of each planet, then its 
 @@ | Darakaraka | It has 5.7 degrees, which is the lowest. | Moon |
 @@ **Together:** The partner has a caring side, because the Darakaraka is the Moon. Others may talk, so private matters should stay private.
 %sheet medium | 9, 10 | 25 | All the special points: Sameer
-%drill person chart=sameer size=280
+%drill person chart=sameer size=215
 %drill degrees chart=sameer
-| Point | My count | Result |
+| Point{34} | My count{42} | Result |
 | Upapada |  |  |
 | House 2 from the Upapada |  |  |
 | Arudha Lagna |  |  |
