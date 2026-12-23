@@ -1,5 +1,5 @@
 @ch 26 | Kaam: job, business aur naam | "Main kya karun?" Log yeh question 18 ki age mein poochte hain, aur 50 mein phir se poochte hain. Is chapter mein aap teen cheezon ka answer denge. Yeh kaam ka type, job ya business ka choice, aur time hain.
-@can kaam ka tareeka aur field batana; dekhna ki jhukaav job ki taraf hai ya business ki taraf; badlaav ka window dhoondhna
+@can kaam ka tarika aur field batana; job ya business ka jhukaav dekhna; badlaav ki window dhoondhna; exact condition list se house 10 ke signals weigh karna, aur job ko business se compare karna
 ## Client kya poochta hai
 %cards 3 || {b}"Mere liye kaun sa kaam achha hai?" :: House 10 aur sabse strong planet dekhiye. || {g}"Job ya apna business?" :: Houses 6 aur 7, aur D10 dekhiye. || {y}"Badlaav kab hoga?" :: Dasha aur transit dekhiye.
 !caution Job chhodne ka decision kabhi aapki taraf se nahi aata. Pehle client ke paas nayi job ka letter ho, ya chhah mahine ki savings ho. Uske baad hi woh step lena chahiye.
@@ -26,20 +26,19 @@
 !remember Client ko do ya teen tarah ka kaam bataiye, sirf ek kabhi nahi. Kahiye, "Budh aur Guru teaching, salah aur writing dikhate hain. Jo aapke dil ko pasand ho, woh chuniye."
 ====
 ## House 10 ka lord kahan baitha hai: kaam ka rasta
-| House | Kaam ka rasta |
-| 1 | Insaan apni pehchaan se kaam karta hai aur cheezein akele shuru karta hai. |
-| 2 | Yeh family business, food ya paise se juda kaam hai. |
-| 3 | Yeh writing, bolna, chhote trips ya media hai. |
-| 4 | Yeh education, zameen ya ghar se kaam hai. |
-| 5 | Yeh salah, broking, art ya bachchon ke saath kaam hai. |
-| 6 | Yeh law, hospital, service ya job hai. |
-| 7 | Yeh partnership, clients ya negotiation hai. |
-| 8 | Yeh research ya insurance hai, aur kaam mein kai turns aate hain. |
-| 9 | Yeh teaching, religion, healing ya father ka kaam hai. |
-| 10 | Insaan ki respect hoti hai aur woh apni strength se success paata hai. |
-| 11 | Bade network ya badi company se kamai hoti hai. |
-| 12 | Kaam ghar se door, foreign mein ya parde ke peeche hota hai. |
-^ B. V. Raman, How to Judge a Horoscope 2, p.246-249; house 11 ke liye Brihat Parashara Hora Shastra 24
+%list work-lord | Har house mein house 10 ka lord
+!if {L10@1} :: Insaan apni pehchaan se kaam karta hai, aur cheezein akele shuru karta hai. Apna kaam use suit karta hai. ^ A. K. Gour, Astrology of Professions, p.16 =+3
+!if {L10@2} :: Kaam family business, food ya paise ka hota hai, aur usse family achhi chalti hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.246 =+3
+!if {L10@3} :: Kaam writing, speaking, chhote trips ya media ka hota hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.246 =+3
+!if {L10@4} :: Kaam education, zameen, farming ya ghar se kaam ka hota hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.246 =+3
+!if {L10@5} :: Kaam advice, broking, art ya bachchon ke saath hota hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.247 =+3
+!if {L10@6} :: Kaam law, hospital, service ya job ka hota hai. Competition hota hai, aur shuru mein income mehnat se kam hoti hai. ~~ {benefic>L10} ^ B. V. Raman, How to Judge a Horoscope 2, p.247 =-3
+!if {L10@7} :: Kaam partnership, clients ya negotiation ka hota hai, aur partner usmein help kar sakta hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.247 =+3
+!if {L10@8} :: Kaam mein bahut mod ya break aate hain. Research, insurance aur repair ka kaam insaan ko suit karta hai. ~~ {benefic>L10} ^ B. V. Raman, How to Judge a Horoscope 2, p.247 =-3
+!if {L10@9} :: Kaam teaching, religion, healing ya father ka kaam hota hai, aur luck use support karta hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.248 =+3
+!if {L10@10} :: Insaan ki respect hoti hai, aur woh apni strength se success paata hai. ^ Brihat Parashara Hora Shastra 24.118 =+3
+!if {L10@11} :: Bade network ya badi company se kaam badi kamai laata hai. Insaan doosron ko bhi kaam de sakta hai. ^ A. K. Gour, Astrology of Professions, p.17 =+3
+!if {L10@12} :: Kaam ghar se door, foreign mein ya parde ke peeche hota hai, aur shuru mein comfort kam hota hai. ~~ {benefic>L10} ^ B. V. Raman, How to Judge a Horoscope 2, p.248 =-3
 !example Rohan ke house 10 ka lord Guru house 7 mein hai. Isliye rasta partnership, clients aur negotiation hai. Uske sabse strong planets Guru, Mangal aur Shukra hain. House 7 se milne wale pehle do fields salah aur design hain. **Answer yeh hai:** "Design ya education mein aisa kaam aapke liye achha hai jisme aap clients ko sambhalte hain."
 ====
 ## Har Lagna ke liye: house 10 ka lord
@@ -55,19 +54,83 @@ Client ka Lagna dhoondhiye aur wahi line lijiye. Phir us planet ko chart mein de
 !rule Brihat Jataka 2.19 :: **4.** House 10 mein Surya ya Mangal ko direction ki strength milti hai, isliye woh leadership deta hai. ~~ Woh debilitated ho, to gussa position ko nuksan pahuncha sakta hai.
 !rule Uttara Kalamrita 4.3 :: **5.** Houses 9 aur 10 ke lords jude hon, to luck kaam ke saath chalta hai. ~~ Wahi planet house 8 ya 11 ka bhi owner ho, to yeh poora nahi hota.
 !rule B. V. Raman, How to Judge a Horoscope 2, p.253 :: **6.** House 10 mein bahut planets hon, to sabse strong planet profession dikhata hai. Do barabar hon, to do tarah ka kaam ho sakta hai. ~! Dono ko ek saath poora mat kijiye. Ek ko main kaam rakhiye aur doosre ko chhota.
+===
+## Condition list: kaam ka type aur uski strength
+%list work-planet | House 10 mein planet: kaam ka type
+!if {Sun@10} :: Insaan lead karta hai, ya government ke saath kaam karta hai. Success aur achha naam responsibility se aata hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.255 =+2
+!if {Moon@10} :: Kaam public, food, care ya travel ka hota hai, aur time time par badal sakta hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.255 =+2
+!if {Mars@10} :: Kaam mein himmat, machines, zameen ya jaldi decisions chahiye, aur paisa achha milta hai. ~! Gussa position ko nuksan pahuncha sakta hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.256 =+2
+!if {Mercury@10} :: Kaam words, accounts, maths ya trade ka hota hai, aur insaan ke paas bahut skills hote hain. ^ B. V. Raman, How to Judge a Horoscope 2, p.256 =+2
+!if {Jupiter@10} :: Insaan advice deta hai, sikhata hai ya oonche office mein hota hai, aur honest rules se kaam karta hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.256 =+2
+!if {Venus@10} :: Kaam beauty, art, houses ya logon ka hota hai, aur kaam par sab insaan ko pasand karte hain. ^ B. V. Raman, How to Judge a Horoscope 2, p.257 =+2
+!if {Saturn@10} :: Insaan mehnat se upar jaata hai aur aam logon ke liye kaam karta hai. ~! Career achanak upar neeche ho sakta hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.257 =+2
+!if {Rahu@10} :: Insaan travel karta hai, likhta hai, ya bold aur modern business karta hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.257 =+2
+!if {Ketu@10} :: Insaan clever hota hai aur akele kaam karta hai, lekin kaam ka koi matlab na ho, to rukawat aati hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.257 =~1
+%list work-signals | Signals jo kaam ko strong ya weak karte hain
+!if {L10=strong} :: Insaan ka naam achha hota hai, aur kaam pakka rehta hai. ^ Brihat Parashara Hora Shastra 21.2 =+1
+!if {L10=weak} :: Kaam mein rukawatein aati hain. ~~ {benefic>L10} ^ Brihat Parashara Hora Shastra 21.3 =-1
+!if {L10=combust} :: Insaan ka kaam dikhta nahi hai, isliye use apne results likhkar dikhane chahiye. ^ Common tradition =-1
+!if {L10+Jupiter or Jupiter>L10} House 10 ka lord Guru ke saath hai, ya Guru use dekhta hai :: Insaan achha kaam karta hai, aur seniors help karte hain. ^ Bhavartha Ratnakara 10.1 =+1
+!if {L10+Venus or L10+Mercury} House 10 ka lord Shukra ya Budh ke saath hai :: Skill aur pleasant kaam ke tarike se insaan ka naam hota hai. ^ Jataka Tatva, section N, 24 =+1
+!if {L10+Saturn} :: Insaan strict logon ke neeche kaam karta hai ya bhaari duty uthata hai. ~~ {Saturn=exalted or Saturn=own} ^ Jataka Parijata 15.61 =-1
+!if {L10+Rahu} :: Progress slow hoti hai, lekin insaan ka naam ho sakta hai, aur phir woh stable rehta hai. ^ H. N. Katwe, Graha Vichaar, p.523 =~1
+!if {benefic>10} :: Kaam ki income comfortable hoti hai. ^ Hora Ratnam 7zw.1 =+1
+!if {malefic>10} :: Kaam ki income bahut mehnat se aati hai. ^ Hora Ratnam 7zw.1 =-1
+!if {Sun=strong} :: Insaan authority ke saath comfortable hota hai. ^ Phaladeepika 15.15 =+1
+!if {Saturn=strong} :: Insaan patience khoye bina lambe time tak kaam kar sakta hai. ^ Phaladeepika 15.16 =+1
+!if {L9@10} :: Luck kaam ke saath chalta hai. ^ Bhavartha Ratnakara 9.17 =+3
+!if {L6@10} :: Insaan ghar se door job mein achha karta hai, aur achha bolta hai. ^ Brihat Parashara Hora Shastra 24.70 =~3
+!if {dasha=L10} House 10 ke lord ki dasha chal rahi hai :: Is time ka main topic kaam ban jaata hai. ^ Common tradition =+3
 ====
 ## Reading rules: obstacles, job aur business
 !rule Brihat Parashara Hora Shastra 21.3 :: **7.** House 10 ka lord weak ho, to kaam mein obstacles aate hain. ~+ Benefic ki nazar ya cancelled debilitation ho, to sirf delay hota hai.
 !rule B. V. Raman, How to Judge a Horoscope 2, p.247 :: **8.** House 10 ka lord house 8 mein ho, to career mein kai turns aate hain. ~+ Woh strong ho, to badi position milti hai, lekin kam time ke liye. Yahi planet research aur insurance ke liye achha hai.
 !rule P. V. R. Narasimha Rao, Lessons 2, p.89 :: **9.** D10 mein houses 2, 6 aur 10 strong hon, to jhukaav **job** ki taraf hota hai. Houses 3, 7 aur 11 strong hon, to jhukaav **apne business** ki taraf hota hai. ~~ Birth time mein 5 minute ki bhi galti ho sakti ho, to yeh rule use mat kijiye.
 !rule Brihat Parashara Hora Shastra 11.7-8, houses ke subjects se :: **10.** Birth chart mein strong house 6 job mein success deta hai. Strong house 7 aur strong Budh business mein success dete hain. ~! Dono barabar hon, to job se shuru kijiye aur saath mein chhota business rakhiye.
-### Job ya business: points wali table
+### Job ya business: points wali chhoti table
 | Question | Job ke liye 1 point | Business ke liye 1 point |
 | Kaun sa house zyada strong hai? | House 6 | House 7 |
 | Kaun sa planet zyada strong hai? | Shani | Budh |
 | D10 mein kaun se houses strong hain? | 2, 6, 10 | 3, 7, 11 |
 | Kya client ke paas chhah mahine ki savings hain? | Nahi | Haan |
 ^ Aakhri question chart se bhi zyada important hai
+===
+## Condition list: ek taraf job, doosri taraf business
+Dono lists ko alag alag weigh kijiye. Jis list ke points zyada hain, woh rasta insaan ke liye aasaan hai. Difference sirf 1 ya 2 points ka ho, to insaan dono kar sakta hai, ek main kaam aur ek chhota.
+%list job-signals | Job ke signals
+!if {L10@6 or L6@10} House 10 ka lord house 6 mein hai, ya house 6 ka lord house 10 mein hai :: Service aur kaam jude hain, isliye job insaan ko suit karti hai. ^ Common tradition =+3
+!if {L6=strong} :: Insaan competition mein achha karta hai, jaise exams aur interviews. ^ Jataka Tatva, section H, 35 =+1
+!if {Sun@10} :: Authority wali ya government ki position insaan ko suit karti hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.255 =+2
+!if {Saturn@10 or Saturn@6} Shani house 10 ya house 6 mein hai :: Insaan ek organisation mein lambe time tak reh sakta hai. ^ Common tradition =+2
+!if {Saturn=strong} :: Rules aur fixed hours insaan ko disturb nahi karte. ^ Phaladeepika 15.16 =+1
+!if {malefic@6} :: Insaan colleagues aur rivals ka pressure sambhal leta hai. ^ Phaladeepika 15.18 =+2
+!combo D10 mein house 2, 6 aur 10, house 3, 7 aur 11 se zyada strong hain :: Insaan ke liye job behtar hai. ^ P. V. R. Narasimha Rao, Lessons 2, p.89 =+4
+%list business-signals | Business ke signals
+!if {L10@7 or L7@10} House 10 ka lord house 7 mein hai, ya house 7 ka lord house 10 mein hai :: Clients aur partners kaam ka hissa hain, isliye business insaan ko suit karta hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.247 =+3
+!if {L10@1 or L1@10} House 10 ka lord house 1 mein hai, ya house 1 ka lord house 10 mein hai :: Insaan apni mehnat se upar jaata hai aur independent kaam chahta hai. ^ A. K. Gour, Astrology of Professions, p.16 =+3
+!if {L10@11 or L11@10} House 10 ka lord house 11 mein hai, ya house 11 ka lord house 10 mein hai :: Kaam network se badhta hai aur gain laata hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.371 =+3
+!if {Mercury@7 or Mercury@10 or Mercury@11} Budh house 7, 10 ya 11 mein hai :: Insaan mein trade ka aur customers se baat karne ka talent hota hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.256 =+2
+!if {L7=strong} :: Partnership aur clients par trust kar sakte hain. ^ Brihat Parashara Hora Shastra 11.8 =+1
+!if {Mercury=strong} :: Insaan prices, accounts aur logon ko samajhta hai. ^ Phaladeepika 15.15 =+1
+!combo {L10+L1} :: Insaan trader banta hai. ^ Jataka Tatva, section N, 3 =+4
+!combo D10 mein house 3, 7 aur 11, house 2, 6 aur 10 se zyada strong hain :: Apna business insaan ko suit karta hai. ^ P. V. R. Narasimha Rao, Lessons 2, p.89 =+4
+!caution Dono lists sirf **aasaan raste** ko compare karti hain. Job chhodne ka **time** chhe mahine ki savings decide karti hain.
+===
+## Kaam ke special combinations
+%list work-combinations | Kaam ke combinations
+!combo {L9+L10} :: Luck aur kaam saath chalte hain, isliye insaan bahut upar jaata hai. ~~ {L8+L10} ^ Uttara Kalamrita 4.3 =+5
+!combo {L9<>L10} :: Insaan apni field mein famous aur successful hota hai. ^ Laghu Parashari 4.42 =+5
+!combo {L10+L11 & L10@1,4,7,10} House 10 aur house 11 ke lords angle mein saath hain :: Kaam se khushi aur achhi income milti hai. ^ Brihat Parashara Hora Shastra 21.8-10 =+5
+!combo {L10=strong & L10@1,4,7,10} House 10 ka lord strong hai aur angle mein baitha hai :: Insaan kaam par doosron ko lead karta hai. ^ Jataka Tatva, section N, 33 =+5
+!combo {L10@10 & L5@5} House 10 ka lord house 10 mein hai, aur house 5 ka lord house 5 mein hai :: Insaan ko apne ideas se power aur achha naam milta hai. ^ Bhavartha Ratnakara 9.19 =+5
+!combo {Mars@10 & Mercury@10} :: Technical kaam, engineering ya science insaan ko bahut suit karta hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.256 =+4
+!combo {Venus@10 & Saturn@10} :: Insaan beauty products, fashion ya design ke trade mein skill rakhta hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.257 =+4
+!combo {Venus@10 & Mars@10} :: Insaan foreign countries ke saath trade kar sakta hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.256 =+4
+!combo {Jupiter@10 & Mars>10} :: Insaan school, college ya research team ko lead kar sakta hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.257 =+5
+!combo {L10=strong & L10@8} :: Insaan badi position tak pahunchta hai, lekin thode time ke liye. Us time mein use save karna aur seekhna chahiye. ^ B. V. Raman, How to Judge a Horoscope 2, p.247 =~4
+!combo {L10=weak & Jupiter>L10} :: Sirf delay hota hai, aur achha guide rasta kholta hai. ^ Brihat Parashara Hora Shastra 21.3 =+4
+!combo {L10=weak & malefic@10 & malefic>10} House 10 ka lord weak hai, aur malefics house 10 mein baithe hain aur use dekhte hain :: Naam banane mein bahut time lagta hai. Insaan ko kaam ka har promise nibhana chahiye aur use likh lena chahiye. ~~ {benefic>10} ^ Jataka Parijata 15.64 =-4
+!combo {L10=strong & dasha=L10} House 10 ka lord strong hai, aur uski dasha chal rahi hai :: Yeh promotion ya nayi shuruaat ka time hai. ^ B. V. Raman, How to Judge a Horoscope 1, p.53 =+5
 ===
 ## Time
 %steps **Dasha** :: Yeh house 10 ke lord ki, house 10 mein baithe planet ki, ya house 6 ya 11 ke lord ki hai. || **Shani ka transit** :: Shani house 10 ya uske lord ke upar hai. Woh responsibility aur badlaav laata hai. || **Guru ka transit** :: Guru house 10, 6, 2 ya 11 mein hai ya use dekhta hai. Woh mauka laata hai. || **Dhaiya ya Sade Sati** :: Naya risk chhota rakhiye.
@@ -92,6 +155,15 @@ Client ka Lagna dhoondhiye aur wahi line lijiye. Phir us planet ko chart mein de
 | Dasha | Surya house 10 mein hai. House 10 ka lord Budh July 2027 se aata hai. | Good |
 | Transit | January se June 2027 tak Guru Cancer mein hai. Yeh house 11 hai, Budh ke upar. | Good |
 | **Vote 3** | Time | **Haan** |
+====
+### Imran ka kaam taraazu par
+%reading chart=imran list=work-lord,work-planet,work-signals,work-combinations
+Ab dono raston ko ek doosre ke saamne weigh kijiye.
+**Yeh table job ki hai.**
+%reading chart=imran list=job-signals
+**Yeh table business ki hai.**
+%reading chart=imran list=business-signals
+Imran ke D10 mein house 7 aur 11 bhare hue hain. Business ki list ki yeh aakhri line hai, aur usse 4 points judte hain. Isliye business ke 9 points hain, aur job ke 4 points. Uske liye business aasaan rasta hai, lekin job weak nahi hai. Isi wajah se answer use kehta hai ki chhota shuru kare aur kuch time tak job rakhe.
 ====
 ### Imran ke liye answer
 **2 votes hain, isliye confidence Medium hai.** Ek aur cheez ka dhyan rakhna hai. Imran ka Chandra Leo mein hai. December 2026 mein Shani Pisces mein hai, jo Chandra se aathva house hai. Yeh **Dhaiya** hai. Yeh 3 June 2027 ko khatam hoti hai, aur 20 October 2027 se 23 February 2028 tak wapas aati hai.

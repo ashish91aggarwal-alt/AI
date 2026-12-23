@@ -1,5 +1,5 @@
 @ch 21 | Jab birth time exact na ho | Har teesra client kahega, "Mujhe time yaad nahi hai." Aap us din bhi help kar sakte hain, aur honest bhi reh sakte hain.
-@can check karna ki time kitna exact hai; saaf jaanna ki aap kya keh sakte hain aur kya nahi; Chandra se ek poori reading karna
+@can check karna ki time kitna exact hai; saaf jaanna ki aap kya bol sakte hain aur kya nahi; Chandra se poori reading karna; aisi condition list use karna jismein Lagna nahi chahiye
 ## Isse kitna difference padta hai
 %dasha Shani, Guru, Rahu, Ketu:4:din bhar same:#2f6b4f;Surya, Budh, Shukra, Mangal:3:din bhar same:#22379a;Chandra:2:badal sakta hai:#a07a14;Lagna:1:2 ghante:#a5331b
 !remember Time galat ho, to sabse pehle **Lagna** aur saare **houses** badalte hain. Planets ke signs aam taur par wahi rehte hain.
@@ -32,6 +32,29 @@
 | Zoom charts ke houses | Inhe use mat kijiye. | Kuch nahi |
 !example **Client se kya kehna hai:** "Aapka time pakka nahi hai, isliye aaj hum houses mein deep nahi jaayenge. Hum sirf wahi baat karenge jo aapke Chandra aur planets saaf dikhate hain."
 !caution Chandra bhi lagbhag sawa do din mein sign badalta hai. Agar birth ke din hi woh badla ho, aur time na pata ho, to do Moon signs ho sakte hain. App mein 12:05 AM aur 11:55 PM dono se check kijiye.
+===
+## Condition list: birth time ke bina reading
+Is list ki har line sirf planets ke signs aur Chandra se houses use karti hai. Client ko time pata na ho, tab aap ise use kar sakte hain.
+%list from-the-moon
+!if {Jupiter@Moon2,5,7,9,11} :: Insaan ko paise, padhai ya rishton mein help milti hai. ^ Phaladeepika 10.1 aur 6.4 =+2
+!if {Venus@Moon4,5,7} :: Insaan ko ghar aur love mein pyaar milta hai. ^ Phaladeepika 10.1 aur 6.4 =+2
+!if {Saturn@Moon7} :: Shaadi duty ke saath aati hai, aur umar ke saath steady hoti hai. ^ Phaladeepika 10.1 aur 6.4 =~2
+!if {Mars@Moon7} :: Rishte mein behas jaldi shuru hoti hai, isliye insaan ko pause chahiye. ~~ {Jupiter>Mars} ^ Phaladeepika 10.1 aur 6.4 =-2
+!if {Rahu@Moon7 or Ketu@Moon7} Rahu ya Ketu Chandra se house 7 mein hai :: Partner insaan se bahut alag ho sakta hai, isliye dono ko ek doosre ko samajhne ka time chahiye. ^ Phaladeepika 10.1 aur 6.4 =~2
+!if {Saturn@Moon4} :: Mind ghar ki chinta uthata hai. Rest ka fixed time help karta hai. ^ Phaladeepika 10.1 aur 6.4 =-2
+!if {Sun@Moon10} :: Insaan jo kaam shuru karta hai, usmein success milti hai. ^ Jataka Parijata 15.55 =+2
+!if {Mars@Moon10} :: Insaan tez kaam karta hai, lekin bade step se pehle sochna chahiye. ^ Jataka Parijata 15.55 =~2
+!if {Mercury@Moon10} :: Insaan padhai aur skill se kamata hai. ^ Jataka Parijata 15.55 =+2
+!if {Jupiter@Moon10} :: Insaan ko respect wali position milti hai. ^ Jataka Parijata 15.55 =+2
+!if {Venus@Moon10} :: Kaam se comfort aur khushi milti hai. ^ Jataka Parijata 15.55 =+2
+!if {Saturn@Moon10} :: Kaam bhaari lagta hai, aur position patience ke baad milti hai. ^ Jataka Parijata 15.55 =-2
+!if {Moon=strong} :: Mind support deta hai, isliye insaan jaldi recover karta hai. ^ Saravali 5.25 =+1
+!if {Moon=weak} :: Mood aasaani se badalta hai, isliye insaan ko rest aur achhi company chahiye. ^ Saravali 5.27 =-1
+!combo {Jupiter@Moon3,6,10,11 & Venus@Moon3,6,10,11 & Mercury@Moon3,6,10,11} Guru, Shukra aur Budh, teeno Chandra se house 3, 6, 10 ya 11 mein hain :: Insaan time ke saath bahut paisa jodta hai. ^ Saravali 13.32 =+5
+!combo Do benefics Chandra se house 3, 6, 10 ya 11 mein hain :: Insaan ki income achhi aur steady hoti hai. ^ Saravali 13.32 =+4
+!combo {Saturn@Moon1,4,7,10 & Moon=weak} Shani Chandra se house 1, 4, 7 ya 10 mein hai, aur Chandra weak hai :: Mind bahut kuch uthata hai. Insaan ko bojh share karna chahiye, aur raat ko decide nahi karna chahiye. ~~ {Jupiter>Moon} ^ Phaladeepika 10.1 aur 6.4 =-4
+### Chandra se Rohan, points ke saath
+%reading chart=rohan list=from-the-moon
 ===
 ## Ab aapki baari
 Ek client kehta hai, "Mera birth 6 December 1996 ko Lucknow mein, shaam ko lagbhag 7 baje hua tha."

@@ -1,5 +1,5 @@
 @ch 5 | Nau planets | Har planet ka apna character hota hai. Character samajh aa jaaye, to lambi lists yaad nahi karni padti.
-@can har planet ko apne words mein samjhana; har planet ka achha aur mushkil side batana; kisi bhi subject ke liye sahi planet chunna
+@can har planet ko apne words mein samjhana; har planet ka achha side aur mushkil side batana; kisi bhi subject ke liye sahi planet chunna; condition ki list padhna
 ## Ek raja ka darbar
 Purani books planets ko raja ke darbar ke logon se compare karti hain. Isse har planet ka kaam yaad rakhna aasaan ho jaata hai.
 %cards 3 || {y}Surya: raja :: Surya command, respect aur soul dikhata hai. Woh sabke saamne khada hota hai. || {b}Chandra: rani :: Chandra mind, pyaar aur maa dikhata hai. Woh sabka khayal rakhta hai. || {r}Mangal: commander :: Mangal himmat, strength aur ladai dikhata hai. || {g}Budh: prince :: Budh dimaag, bolna, seekhna aur accounts dikhata hai. || {y}Guru: wise minister :: Guru samajh, salah, faith aur bachche dikhata hai. || {p}Shukra: arts minister :: Shukra pyaar, beauty, comfort aur shaadi dikhata hai. || {b}Shani: servant :: Shani mehnat, time aur discipline dikhata hai. || {n}Rahu: foreign guest :: Rahu nayi cheezein, hunger aur confusion dikhata hai. || {n}Ketu: monk :: Ketu chhodna, andar dekhna aur baareek detail dikhata hai.
@@ -28,6 +28,22 @@ Har planet ke saath Rohan ke chart ka ek example bhi hai. Houses aap Chapter 7 m
 | 3 | Himmat | 7 | Life partner | 11 | Kamai |
 | 4 | Ghar aur maa | 8 | Badlaav | 12 | Kharch |
 ====
+## Condition ki list kaise padhein
+Yahan se is book ke lagbhag har topic mein condition ki ek list hai. Woh ek line mein batati hai: **jab aap yeh dekhein, to iska matlab woh hai.** Is page ki list sirf ek sample hai.
+!if {Jupiter=exalted} :: Insaan ka naam hota hai, uske paas knowledge hoti hai, aur log uski respect karte hain. ^ Saravali 45.1-4 =+1
+!if {Moon+Saturn} :: Insaan serious aur responsible hota hai, aur kabhi kabhi udaas bhi rehta hai. ~~ {Jupiter>Moon} ^ Hora Sara 23.15 =-2
+%steps Pehla column :: Yeh **condition** hai. Chart ko dekhiye. Condition ya to present hai, ya present nahi hai. Andaza mat lagaiye. || Doosra column :: Yeh **matlab** hai. Jaldi ho, to pehla sentence kaafi hai. || Chhoti lines :: "Aur strong" aur "Thoda weak" ek doosra signal batate hain, jo matlab ko badal deta hai. "Cancelled" ka matlab hai ki yeh condition count nahi hoti. || Aakhri column :: Yeh **points** hain. Yeh batate hain ki signal kitna bhaari hai. Chhote grey text mein purani book ka naam hai.
+| Points | Kaun si side |
+| **+** aur ek number | Yeh support hai. Yeh baat achhi chalti hai. |
+| **−** aur ek number | Yeh pressure hai. Is baat ko mehnat, time ya dhyan chahiye. |
+| **±** aur ek number | Yeh mixed hai. Dono sides ek saath sach hain. |
+| Number kitna bada hai | Signal kaisa hai |
+| 1 | Yeh chhota signal hai, jaise planet ka sign. |
+| 2 | Yeh beech ka signal hai, jaise kisi house mein baitha planet. |
+| 3 | Yeh bada signal hai, jaise kisi house ka lord. |
+| 4 ya 5 | Yeh special combination hai, jismein kai signals ek hi baat kehte hain. |
+!caution Ek line kabhi poori reading nahi hoti. Chapter 16 se aap aise charts dekhenge jinmein sab conditions ke points jode gaye hain, aur Chapter 20 poora method sikhata hai. Tab tak sirf condition dhoondhiye aur uska matlab boliye.
+====
 %planet Sun | Surya (Sun) | Raja: respect, confidence aur father
 Suraj ugte hi poori gali jaag jaati hai. Kisi ko use bulana nahi padta. Surya planet bhi aisa hi hai. Woh jahan jaata hai, log use notice karte hain.
 %facts Day: Sunday; Colour: Copper red; Direction: East; Own sign: Leo (5); Exalted in: Aries (1); Debilitated in: Libra (7)
@@ -40,16 +56,18 @@ Suraj ugte hi poori gali jaag jaati hai. Kisi ko use bulana nahi padta. Surya pl
 ===
 ## Roz ki life mein Surya ko pehchaaniye
 !picture Har shaadi mein ek uncle hote hain jo bina kahe charge le lete hain. Woh batate hain ki paani kahan rakhna hai aur vehicle kahan park karna hai. Yeh strong Surya hai. Agar wahi uncle kisi ki na sunein aur cook ko daantein, to aap Surya ka mushkil side dekh rahe hain.
-| Chart mein Surya | Aam taur par kya dikhta hai |
-| Akela, comfortable sign mein | Insaan apna naam khud banata hai. |
-| Mushkil sign mein | Insaan doosron ki raay par depend karta hai, aur confidence dheere aata hai. |
-| Shani ke saath | Respect mehnat ke baad milti hai. Father ya boss se doori lag sakti hai. |
-| Rahu ya Ketu ke saath | Insaan confused rehta hai ki woh kaun hai, aur phir ek alag rasta dhoondh leta hai. |
-^ Phaladeepika 2.1, 2.21-22 aur 2.26 se liya gaya
+%list sun-signals
+!if {Sun=exalted} :: Insaan important banta hai aur achha kamata hai. ^ Saravali 45.1-4 =+1
+!if {Sun=own} :: Insaan bade kaam karta hai aur apna naam khud banata hai. ^ Saravali 45.8-11 =+1
+!if {Sun=debilitated} :: Insaan doosron ki ray par depend karta hai, aur uska confidence dheere dheere banta hai. ^ Saravali 45.15-18 =-1
+!if {Sun=enemy} :: Insaan respect chahta hai, aur uske liye use zyada time tak mehnat karni padti hai. ^ Saravali 45.19-21 =-1
+!if {Sun+Jupiter} :: Insaan honest hota hai, aur bade log use support karte hain. ^ Saravali 15.5 =+2
+!if {Sun+Saturn} :: Respect mehnat ke baad milti hai, aur insaan ko father ya boss se doori feel hoti hai. ^ Saravali 15.7 =-2
+!if {Rahu+Sun} :: Insaan confuse rehta hai ki woh kaun hai, aur phir use ek alag rasta milta hai. ^ Modern practice =-1
 !example Rohan ka Surya house 6 mein, Scorpio mein hai. Scorpio ka lord Mangal hai, aur Mangal Surya ka friend hai. Isliye Surya yahan comfortable hai. House 6 mehnat ka house hai. Hamara pehla guess hai ki Rohan **mehnat aur competition** se respect kamata hai.
 !remedy Subject Phaladeepika 2.1 se, method tradition se :: Roz subah kuch minute dhoop mein baithiye. Apne father ya kisi bade insaan ka haal poochiye. **Kyon:** Surya light aur father ka ruler hai, isliye in steps se dono roz ki life mein badhte hain.
 ====
-%planet Moon | Chandra (Moon) | Rani: mind, maa aur peace
+%planet Moon | Chandra (Moon) | Rani: mind, maa aur shaanti
 Chaand har raat thoda alag dikhta hai. Kabhi poora, kabhi aadha, aur kabhi dikhta hi nahi. Hamara mind bhi aise hi badalta hai, isliye Chandra mind ka planet bana.
 %facts Day: Monday; Colour: White; Direction: North-west; Own sign: Cancer (4); Exalted in: Taurus (2); Debilitated in: Scorpio (8)
 %vs Achha side :: Insaan doosron se pyaar karta hai aur unka khayal rakhta hai.;Woh doosre ka dard samajhta hai.;Uski memory achhi hoti hai.;Woh jaldi friends banata hai. || Mushkil side :: Mood baar baar badalta hai.;Woh bahut zyada sochta hai.;Use jaldi bura lag jaata hai.;Woh purani baatein pakad kar rakhta hai.
@@ -62,13 +80,16 @@ Chaand har raat thoda alag dikhta hai. Kabhi poora, kabhi aadha, aur kabhi dikht
 %cards 3 || Log :: Maa aur maa jaisi koi bhi lady. || Kaam :: Isse khana, paani, milk, farming, care aur public ke saath kaam dekhte hain. || Body :: Isse blood, body ka paani, neend aur mind dekhte hain.
 ^ Phaladeepika 2.2, 2.9 aur 2.25; Saravali 4.1-2
 !rule Saravali 4.1-2 :: Strong Chandra ho, to mind steady rehta hai aur insaan problem se jaldi recover karta hai. Weak Chandra ho, to mind jaldi upset hota hai. ~+ Agar Guru Chandra ke saath baitha ho ya use dekh raha ho, to mind ko support milta hai.
-| Chart mein Chandra | Aam taur par kya dikhta hai |
-| Badhta hua, benefic ke saath | Mind ko support milta hai, aur log help karte hain. |
-| Ghatta hua | Akele time bitane se insaan ki energy wapas aati hai. |
-| Shani ke saath | Insaan serious aur responsible hota hai, aur kabhi kabhi udaas. |
-| Mangal ke saath | Insaan ko gussa jaldi aata hai, aur woh kaam bhi jaldi karta hai. |
-| Rahu ke saath | Insaan ki imagination strong hoti hai, aur woh bahut sochta hai. |
-^ Phaladeepika 2.2, 2.3 aur 2.7 se liya gaya
+%list moon-signals
+!if {Moon=exalted} :: Insaan ko achha khana, achhe clothes aur shaant mind milta hai. ^ Saravali 45.1-4 =+1
+!if {Moon=own} :: Insaan kind, intelligent aur pleasant hota hai. ^ Saravali 45.8-11 =+1
+!if {Moon=debilitated} :: Insaan ko chhoti baat bhi gehri lagti hai, aur use ek fixed routine chahiye. ^ Saravali 45.15-18 =-1
+!if {moon=growing} :: Mind ko support milta hai, aur log help karte hain. ^ Phaladeepika 2.27 =+1
+!if {moon=shrinking} :: Insaan ko akele time bitaane se energy milti hai, lekin bheed mein woh thak jaata hai. ^ Phaladeepika 2.27 =~1
+!if {Moon+Jupiter} :: Log insaan ki respect karte hain, aur woh friends ke saath loyal rehta hai. ^ Saravali 15.10 =+2
+!if {Moon+Saturn} :: Insaan serious aur responsible hota hai, aur kabhi kabhi udaas bhi rehta hai. ^ Hora Sara 23.15 =-2
+!if {Moon+Mars} :: Insaan tez kaam karta hai aur achha kamata hai, lekin gussa bhi jaldi aata hai. ^ Jataka Tatva section D 9 =+2
+!if {Rahu+Moon} :: Insaan ki imagination strong hoti hai, aur woh zyada sochta hai. ^ Modern practice =-1
 ===
 !picture Ghar mein sab lad rahe hain. Maa kuch nahi bolti aur sabke saamne ek ek cup chai rakh deti hai. Poore ghar ka mood badal jaata hai. Yeh Chandra hai. Usne jeetne ki koshish nahi ki. Usne sabka khayal rakha.
 !example Rohan ka Chandra house 4 mein, Virgo mein, Rahu ke saath hai. House 4 ghar aur maa ka hai, isliye uska mind family ke paas rehta hai. Rahu Chandra ke saath hai, isliye woh raat mein bahut sochta hai. Chandra ghat bhi raha hai. Hamara pehla guess hai ki use apni neend aur daily routine ka dhyan rakhna chahiye.
@@ -86,13 +107,14 @@ Gali mein koi ek chhote bachche ko upset kar raha hai. Sab dekh rahe hain. Ek la
 !rule Saravali 4.1-2, Phaladeepika 2.3 :: Strong Mangal himmat, strength aur jaldi decide karne ki ability deta hai. Jab Mangal bahut hot ho, jaise Surya ya Rahu ke saath, to insaan ko gusse aur chot se bachna chahiye. ~+ Agar Guru Mangal ko dekhe, to wahi heat achhe kaam mein lagti hai.
 ===
 !picture Knife se sabzi kat sakti hai, aur finger bhi kat sakti hai. Knife kharab nahi hai. Mangal isi knife jaisa hai. Use kaam dijiye, to woh protect karta hai. Khaali chhod dijiye, to jhagda shuru karta hai.
-| Chart mein Mangal | Aam taur par kya dikhta hai |
-| Comfortable sign mein | Insaan ki strength disciplined hoti hai, aur woh ek goal par tika rehta hai. |
-| Mushkil sign mein | Gussa andar rehta hai aur achanak bahar aata hai. |
-| Budh ke saath | Insaan tez bolta hai aur achhi bahas karta hai. |
-| Shani ke saath | Yeh accelerator aur brake ek saath dabane jaisa lagta hai. Kaam rukta hai aur phir chalta hai. |
-| Shukra ke saath | Love mein bahut energy hoti hai, aur attraction jaldi hota hai. |
-^ Phaladeepika 2.3 se 2.7 se liya gaya
+%list mars-signals
+!if {Mars=exalted} :: Insaan himmat wala hota hai, aur birth place se door achha karta hai. ^ Saravali 45.1-4 =+1
+!if {Mars=own} :: Insaan ki strength mein discipline hota hai, aur woh ek goal par tika rehta hai. ^ Saravali 45.8-11 =+1
+!if {Mars=debilitated} :: Gussa andar rehta hai aur achanak bahar aata hai. ^ Saravali 45.15-18 =-1
+!if {Jupiter>Mars} :: Energy useful kaam mein lagti hai, aur gussa kam hota hai. ^ Uttara Kalamrita 4.11 =+1
+!if {Mars+Mercury} :: Insaan achhi behas karta hai, lekin tez bolta hai. ^ Jataka Parijata 8.3 =~2
+!if {Mars+Saturn} :: Aisa lagta hai jaise accelerator aur brake ek saath dabaye hon, isliye kaam rukta aur chalta rehta hai. ^ Hora Sara 23.19 =-2
+!if {Mars+Venus} :: Love mein bahut energy hoti hai, lekin decisions bahut jaldi hote hain. ^ Saravali 15.15 =~2
 !example Rohan ka Mangal house 3 mein, Leo mein hai. Leo ka lord Surya hai, jo Mangal ka friend hai. House 3 himmat ka house hai. Hamara pehla guess hai ki Rohan pehla kadam leta hai aur mehnat se apna rasta banata hai.
 !remedy Subject Phaladeepika 2.3 se, method tradition se :: Roz bees minute walk kijiye ya kheliye, jab tak paseena na aaye. Gussa aaye, to answer dene se pehle das tak count kijiye. **Kyon:** Mangal energy ka ruler hai. Jab energy ko kaam milta hai, to woh jhagda nahi banti.
 !caution Bahut log yeh sunkar darr jaate hain, "Mangal shaadi tod dega." Yeh sach nahi hai. Chapter 17 mein yeh baat poori samjhayi gayi hai.
@@ -106,16 +128,18 @@ Class mein ek bachcha teacher ka question poora hone se pehle hi answer de deta 
 !rule Phaladeepika 2.27 :: Budh jis planet ke saath baithta hai, uske jaisa ho jaata hai. Akela ho ya benefic ke saath ho, to benefic hota hai. Malefic ke saath ho, to malefic jaisa behave karta hai. ~+ Jab Budh own sign mein hota hai, to woh apna nature bacha kar rakhta hai.
 ===
 !picture Paani jis glass mein daaliye, usi ka shape le leta hai. Budh paani jaisa hai. Budh ko kabhi akela mat padhiye. Hamesha dekhiye ki uske saath kaun sa planet baitha hai.
-| Budh kiske saath hai | Insaan kaise bolta hai |
-| Surya | Woh saaf aur confidence se bolta hai, aur use padhna pasand hai. |
-| Chandra | Woh feeling ke saath bolta hai aur achhi stories sunata hai. |
-| Mangal | Woh seedha aur jaldi bolta hai, aur kabhi kabhi teekha. |
-| Guru | Woh advisor ki tarah bolta hai. |
-| Shukra | Woh meetha bolta hai aur sundar likhta hai. |
-| Shani | Woh kam bolta hai aur har word sochkar chunta hai. |
-| Rahu | Uske paas naye ideas hote hain, aur use computers ya foreign languages pasand hoti hain. |
-| Ketu | Woh gehri research karta hai aur kam bolta hai. |
-^ Phaladeepika 2.27 par based, doosre planet ke nature ke saath jodkar
+%list mercury-signals
+!if {Mercury=exalted} :: Insaan intelligent hota hai, skill se bolta hai aur family ko lead karta hai. ^ Saravali 45.1-4 =+1
+!if {Mercury=own} :: Insaan meetha bolta hai aur bahut kuch seekh chuka hota hai. ^ Saravali 45.8-11 =+1
+!if {Mercury=debilitated} :: Insaan ke paas bahut ideas hote hain, aur use facts aur numbers do baar check karne chahiye. ^ Saravali 45.15-18 =-1
+!if {Sun+Mercury} :: Insaan saaf aur confidence se bolta hai, aur use padhna pasand hai. ^ Saravali 15.4 =+2
+!if {Moon+Mercury} :: Insaan feeling ke saath bolta hai aur achhi stories sunata hai. ^ Saravali 15.9 =+2
+!if {Mars+Mercury} :: Insaan seedha aur tez bolta hai, lekin kabhi kabhi baat chubh jaati hai. ^ Jataka Parijata 8.3 =~2
+!if {Mercury+Jupiter} :: Insaan ek advisor ki tarah bolta hai. ^ Saravali 15.17 =+2
+!if {Mercury+Venus} :: Insaan meetha bolta hai aur sundar likhta hai. ^ Saravali 15.18 =+2
+!if {Mercury+Saturn} :: Insaan kam bolta hai aur har word soch kar chunta hai, lekin chhoti baaton ki chinta karta hai. ^ Saravali 15.19 =~2
+!if {Rahu+Mercury} :: Insaan ke paas naye ideas hote hain, aur use computer ya foreign language pasand hoti hai, lekin mind idhar udhar bhaagta hai. ^ Modern practice =~1
+!if {Ketu+Mercury} :: Insaan gehri research karta hai, lekin kam bolta hai. ^ Modern practice =~1
 !example Rohan ka Budh house 7 mein Guru ke saath hai. Dono Sagittarius mein hain. Hamara pehla guess hai ki Rohan samajh ke saath bolta hai, aur log usse salah lete hain. House 7 partnership ka hai, isliye yeh skill tab dikhega jab woh doosron ke saath kaam karega.
 !remedy Subject Phaladeepika 2.4 se, method tradition se :: Roz das minute kuch naya likhiye. Kam promises kijiye, aur jo karein use poora kijiye. **Kyon:** Budh likhne aur bolne ka ruler hai.
 ====
@@ -128,13 +152,14 @@ Mohalle mein ek purane teacher hain. Aap unke paas problem lekar jaate hain, to 
 !rule Phaladeepika 2.27, Uttara Kalamrita 4.11 :: Guru jis house ko dekhta hai, use support karta hai. Mushkil chart mein sabse pehle Guru ko dhoondhiye. ~~ Guru mushkil sign mein ho ya Surya ke bahut paas ho, to support kam ho jaata hai.
 ===
 !picture Ghar mein guest aata hai aur mithai laata hai. Guru jahan baithta hai, wahan cheezon ko **badhata** hai. Badhna hamesha achha nahi hota. Knowledge badh sakti hai, aur weight aur kharch bhi.
-| Chart mein Guru | Aam taur par kya dikhta hai |
-| Comfortable sign mein | Insaan ko achhe advisors milte hain, aur woh khud bhi achhi salah deta hai. |
-| Mushkil sign mein | Uska faith books se kam aur experience se zyada badhta hai. |
-| Chandra ke saath | Dil aur dimaag saath kaam karte hain, aur log respect karte hain. |
-| Shani ke saath | Growth dheemi lekin tikau hoti hai. |
-| Rahu ke saath | Insaan purane ideas par question karta hai aur naya rasta dhoondhta hai. |
-^ Phaladeepika 2.5 se liya gaya
+%list jupiter-signals
+!if {Jupiter=exalted} :: Insaan ka naam hota hai, uske paas knowledge hoti hai, aur log uski respect karte hain. ^ Saravali 45.1-4 =+1
+!if {Jupiter=own} :: Insaan ko achhe advisors milte hain, aur woh khud bhi achhi advice deta hai. ^ Saravali 45.8-11 =+1
+!if {Jupiter=debilitated} :: Faith books se kam aur experience se zyada badhta hai. ^ Saravali 45.15-18 =-1
+!if {Moon+Jupiter} :: Dil aur dimaag saath kaam karte hain, aur log insaan ki respect karte hain. ^ Saravali 15.10 =+2
+!if {Jupiter+Saturn} :: Growth dheere hoti hai, lekin pakki hoti hai. ^ Saravali 15.21 =+2
+!if {Rahu+Jupiter} :: Insaan purane ideas par question karta hai aur naya rasta dhoondhta hai, lekin kabhi kabhi galat advisor par trust kar leta hai. ^ Modern practice =~1
+!if {Jupiter=combust} Guru Surya ke bahut paas hai :: Insaan sirf apni samajh par trust karta hai, isliye achhi advice der se pahunchti hai. ^ V. P. Goel, Saral Jyotish 1, p.38 =-1
 !example Rohan ka Guru house 7 mein, Sagittarius mein hai. Sagittarius Guru ka **own sign** hai. Yeh Rohan ke chart ka sabse strong support hai. Hamara pehla guess hai ki use partnership, shaadi aur advisory kaam mein achhi help milegi.
 !remedy Subject Phaladeepika 2.5 se, method tradition se :: Hafte mein ek baar kisi ko kuch free mein sikhaiye, aur apne kisi teacher ko yaad kijiye. **Kyon:** Guru knowledge ka ruler hai, aur knowledge baantne se badhti hai.
 ====
@@ -147,13 +172,14 @@ Kuch log khaali room mein jaate hain, do phool aur ek saaf chadar rakhte hain, a
 !rule Phaladeepika 2.6 :: Strong Shukra rishton mein mithaas, sundar cheezon ka shauk aur comforts ka chance deta hai. Weak Shukra mein insaan ko rishte mein apni value samajhne mein time lagta hai. ~+ Shukra ke saath benefic baitha ho, to weakness kam hoti hai.
 ===
 !picture Do log same shop se kapda kharidte hain. Ek sirf sabse kam price dekhta hai. Doosra clothes ko chhookar colours compare karta hai. Doosre insaan mein Shukra strong hai.
-| Chart mein Shukra | Aam taur par kya dikhta hai |
-| Comfortable sign mein | Art, comfort aur rishte aasaani se aate hain. |
-| Mushkil sign mein | Insaan love mein galtiyan dhoondhta hai. |
-| Surya ke bahut paas | Insaan apni asli wish chhupata hai. |
-| Shani ke saath | Love der se aata hai aur lamba chalta hai. |
-| Mangal ke saath | Love passionate hota hai, aur decisions jaldi hote hain. |
-^ Phaladeepika 2.6 se liya gaya
+%list venus-signals
+!if {Venus=exalted} :: Insaan ko music, beauty aur achhi company pasand hoti hai. ^ Saravali 45.1-4 =+1
+!if {Venus=own} :: Insaan achha kamata hai, aur art aur rishte aasaani se aate hain. ^ Saravali 45.8-11 =+1
+!if {Venus=debilitated} :: Insaan love mein kami dhoondhta hai, aur khud ki value dheere dheere samajhta hai. ^ Saravali 45.15-18 =-1
+!if {Venus=combust} Shukra Surya ke bahut paas hai :: Insaan apni asli wish chhupa leta hai. ^ Saravali 5.12 =-1
+!if {Venus+Saturn} :: Love lamba chalta hai, lekin der se aata hai. ^ Saravali 15.22 =~2
+!if {Mars+Venus} :: Love mein passion hota hai, lekin decisions jaldi hote hain. ^ Saravali 15.15 =~2
+!if {Jupiter+Venus} :: Insaan ko comfort, padhai aur achha partner milta hai. ^ Saravali 15.20 =+2
 !example Rohan ka Shukra house 5 mein, Libra mein hai. Libra Shukra ka **own sign** hai. House 5 creative kaam aur love ka hai. Hamara pehla guess hai ki Rohan mein design, music ya kisi sundar cheez ka talent hai.
 !remedy Subject Phaladeepika 2.6 se, method tradition se :: Apne clothes aur room saaf rakhiye, aur ghar ki ladies se respect se baat kijiye. **Kyon:** Shukra beauty aur ladies ka ruler hai.
 ====
@@ -166,13 +192,15 @@ Ek strict teacher har galti par red pen se mark karta hai. Us time hume achha na
 !rule Saravali 4.1-2 :: Shani dukh aur bojh ka natural ruler hai. Shani **strong** ho, to bojh **kam** hota hai aur mehnat ka tikau reward milta hai. Shani weak ho, to kaam atakta hai aur insaan thaka hua mehsoos karta hai. ~+ Guru Shani ke saath baitha ho ya use dekh raha ho, to Shani gentle ho jaata hai.
 ===
 !picture Kisaan beej lagata hai, aur use roz khodkar check nahi karta. Shani yahi kisaan hai. Jaldi karenge, to fasal kharab hogi. Patience rakhenge, to poori fasal milegi.
-| Chart mein Shani | Aam taur par kya dikhta hai |
-| Comfortable sign mein | Insaan ko badi responsibility milti hai, aur woh dheere lekin tikau tareeke se aage badhta hai. |
-| Mushkil sign mein | Insaan jaldi aur der ke beech khincha rehta hai. |
-| Surya ke saath | Boss ya father se doori lagti hai, aur apni pehchaan der se milti hai. |
-| Chandra ke saath | Mind serious hota hai, aur responsibility jaldi aa jaati hai. |
-| Rahu ke saath | Kaam achanak badalta hai. |
-^ Phaladeepika 2.7 aur 2.21-22 se liya gaya
+%list saturn-signals
+!if {Saturn=exalted} :: Insaan bahut logon ko lead karta hai, aur use trust wali post milti hai. ^ Saravali 45.1-4 =+1
+!if {Saturn=own} :: Log insaan ki respect karte hain, woh santusht rehta hai, aur dheere lekin pakka upar jaata hai. ^ Saravali 45.8-11 =+1
+!if {Saturn=debilitated} :: Insaan jaldi aur delay ke beech khincha rehta hai. ^ Saravali 45.15-18 =-1
+!if {Saturn=enemy} :: Insaan thak jaata hai, aur use do kaamon ke beech rest chahiye. ^ Saravali 45.19-21 =-1
+!if {Jupiter>Saturn} :: Mehnat par logon ka dhyan jaata hai, aur bojh halka hota hai. ^ Uttara Kalamrita 4.11 =+1
+!if {Sun+Saturn} :: Insaan ko boss ya father se doori feel hoti hai, aur apni pehchaan der se milti hai. ^ Saravali 15.7 =-2
+!if {Moon+Saturn} :: Mind serious rehta hai, aur responsibility jaldi aati hai. ^ Hora Sara 23.15 =-2
+!if {Rahu+Saturn} :: Kaam achanak badalta hai. ^ Modern practice =-1
 !example Rohan ka Shani house 10 mein, Pisces mein hai. House 10 kaam ka house hai. Hamara pehla guess hai ki uska career dheere badhega aur usme responsibility hogi. Use sab kuch jaldi milne ki ummeed nahi rakhni chahiye.
 !remedy Subject Phaladeepika 2.7 se, method tradition se :: Roz same time par ek chhota kaam kijiye. Workers ko time par paise dijiye, aur unse respect se baat kijiye. **Kyon:** Shani time aur mehnat karne wale logon ka ruler hai.
 !caution Logon ko Shani se darana bahut purana business hai. Yeh kehna galat hai, "Shani aa gaya hai, isliye puja ke paise dijiye." Shani ko respect dene ka sabse achha tareeka discipline hai.
@@ -186,13 +214,15 @@ Ek aadmi pehli baar bade sheher aata hai. Sab kuch chamak raha hai. Use sab chah
 ^ Phaladeepika 2.20 aur 2.26. Relatives tradition se liye gaye hain, aur aaj ke kaam ki list modern writers se.
 !rule Uttara Kalamrita 4.9 aur 4.16 :: Houses 3, 6, 10 aur 11 mein Rahu mehnat ka bada result deta hai. Yeh houses time ke saath badhte hain, jaisa aap Chapter 7 mein padhenge. Kaam aur kamai ke houses mein Rahu insaan ko duniya mein aage badhata hai. ~~ Agar us house ka lord weak ho, to result ke saath confusion bhi aata hai.
 ===
-| Chart mein Rahu | Aam taur par kya dikhta hai |
-| Chandra ke saath | Insaan ki imagination strong hoti hai, aur woh bahut sochta hai. |
-| Surya ke saath | Insaan confused rehta hai ki woh kaun hai, aur phir ek alag rasta dhoondh leta hai. |
-| Budh ke saath | Uske paas naye ideas hote hain, aur use computers ya foreign languages pasand hoti hain. |
-| Guru ke saath | Insaan purane ideas par question karta hai aur naya rasta dhoondhta hai. |
-| Shani ke saath | Kaam achanak badalta hai. |
-^ Phaladeepika 2.16, doosre planet ke nature ke saath jodkar
+%list rahu-signals
+!if {Rahu@3,6,10,11} :: Insaan ko mehnat ka bada result milta hai. ^ Uttara Kalamrita 4.16 =+1
+!if {Rahu+Moon} :: Insaan ki imagination strong hoti hai, aur woh zyada sochta hai. ^ Modern practice =-1
+!if {Rahu+Sun} :: Insaan confuse rehta hai ki woh kaun hai, aur phir use ek alag rasta milta hai. ^ Modern practice =-1
+!if {Rahu+Mercury} :: Insaan ke paas naye ideas hote hain, aur use computer ya foreign language pasand hoti hai, lekin mind idhar udhar bhaagta hai. ^ Modern practice =~1
+!if {Rahu+Jupiter} :: Insaan purane ideas par question karta hai aur naya rasta dhoondhta hai, lekin kabhi kabhi galat advisor par trust kar leta hai. ^ Modern practice =~1
+!if {Rahu+Venus} :: Insaan glamour ki taraf khincha jaata hai, lekin promise se pehle facts check karne chahiye. ^ Modern practice =~1
+!if {Rahu+Mars} :: Insaan bahut himmat wala hota hai, lekin bina plan ke risk leta hai. ^ Modern practice =~1
+!if {Rahu+Saturn} :: Kaam achanak badalta hai. ^ Modern practice =-1
 !example Rohan ka Rahu house 4 mein Chandra ke saath hai. Hamara pehla guess hai ki use ghar aur shaanti ki bahut chahat hai, aur raat mein uska mind tez bhaagta hai.
 !remedy Rahu ke nature par based, method tradition se :: Raat ko phone aur news band karne ka ek time fix kijiye. Alcohol aur drugs se door rahiye. **Kyon:** Rahu confusion aur hunger badhata hai, isliye use kam khilana help karta hai.
 !caution Rahu ko dekhkar kabhi mat kahiye, "Kisi ne aap par kuch kiya hai." Rahu chart ka ek calculated point hai. Yeh kisi insaan ke khilaaf proof nahi hai.
@@ -205,11 +235,13 @@ Ek purana karigar hai jiske haath bina dekhe kaam kar lete hain. Aap poochiye ki
 %cards 3 || Log :: Monks. Kuch traditions mein yeh nana ka bhi ruler hai. || Kaam :: Isse programming, medicine, research, spiritual kaam aur baareek machines dekhte hain. || Body :: Pairon ka dhyan rakhiye aur chot se bachiye. Illness ka guess kabhi mat lagaiye. Client ko doctor ke paas bhejiye.
 ^ Phaladeepika 2.20 aur 2.26. Relatives tradition se liye gaye hain, aur aaj ke kaam ki list modern writers se.
 ===
-| Chart mein Ketu | Aam taur par kya dikhta hai |
-| Surya ke saath | Insaan confused rehta hai ki woh kaun hai, aur phir ek alag rasta dhoondh leta hai. |
-| Budh ke saath | Woh gehri research karta hai aur kam bolta hai. |
-| Shani ke saath | Woh detail wala kaam karta hai, aur uska interest jaldi khatam bhi hota hai. |
-^ Phaladeepika 2.16, doosre planet ke nature ke saath jodkar
+%list ketu-signals
+!if {Ketu@3} :: Insaan mein himmat hoti hai, aur haath ka kaam ekdum sahi hota hai. ^ Uttara Kalamrita 4.9 =+2
+!if {Ketu+Sun} :: Insaan credit maange bina achha kaam karta hai, aur use lagta hai ki koi use dekhta nahi. ^ Modern practice =-1
+!if {Ketu+Moon} :: Insaan meditation mein achha hota hai, lekin interest jaldi kho deta hai. ^ Modern practice =~1
+!if {Ketu+Mercury} :: Insaan gehri research karta hai, lekin kam bolta hai. ^ Modern practice =~1
+!if {Ketu+Jupiter} :: Insaan ka vyavhaar soft hota hai, aur faith sachcha hota hai. ^ Modern practice =+1
+!if {Ketu+Saturn} :: Insaan bareeki ka kaam karta hai, lekin interest bhi jaldi kho deta hai. ^ Modern practice =~1
 !example Rohan ka Ketu house 10 mein Shani ke saath hai. Ketu ki wajah se woh poochta hai, "Aur kya hai?" Hamara pehla guess hai ki Rohan ko aisa kaam chahiye jiska koi meaning ho. Sirf bade job title se woh satisfied nahi hoga.
 !remedy Ketu ke nature par based, method tradition se :: Roz das minute chup baithiye, aur ek adhoora kaam poora kijiye. **Kyon:** Ketu meditation aur chhodne ka planet hai. Poora kiya hua kaam chhodne se shaanti milti hai, aur adhoora chhodne se nahi milti.
 !picture Rahu kehta hai, "Mujhe aur chahiye." Ketu kehta hai, "Mera ho gaya." Zyada tar log poori life in do feelings ke beech chalte hain.
@@ -237,7 +269,7 @@ Shiva ke maathe se paseene ki ek boond zameen par giri. Woh chaar haathon wala e
 ### Budh, smart bachcha
 Chandra, Guru ki wife Tara ko apne ghar le gaye. Is wajah se devtaon mein war shuru ho gayi. Duniya banane wale Brahma ne war rukwayi, aur Tara ko ghar bheja. Baad mein Tara ka ek beta hua, jiske father Chandra the. Bachcha itna smart tha ki Brahma ne uska naam Budha rakha, yaani samajhdar.
 **Yeh yaad rakhiye:** Chandra, Budh ko friend maanta hai, lekin Budh, Chandra ko enemy maanta hai. Yeh aapko in kahaniyon ke baad friends wali table mein dikhega.
-**Vishnu ka avatar:** Buddha, jinhone logon ko shaant mann se sochna sikhaya.
+**Vishnu ka avatar:** Buddha, jinhone logon ko shaant mind se sochna sikhaya.
 ^ Bhagavata Purana 9.14.4-14
 ===
 ### Guru, devtaon ke teacher
@@ -267,7 +299,7 @@ Devtaon aur asuras ne milkar samundar ko matha, taaki amrit mile. Amrit woh drin
 | Surya | Ram | Woh apni baat par rehte hain. |
 | Chandra | Krishna | Woh pyaar aur khushi dete hain. |
 | Mangal | Narasimha | Woh strength se bachate hain. |
-| Budh | Buddha | Woh shaant mann se sochte hain. |
+| Budh | Buddha | Woh shaant mind se sochte hain. |
 | Guru | Vamana | Woh chhote se shuru karke bade hote hain. |
 | Shukra | Parashurama | Woh discipline se practice karte hain. |
 | Shani | Kurma | Woh patience se bojh uthate hain. |
@@ -275,6 +307,18 @@ Devtaon aur asuras ne milkar samundar ko matha, taaki amrit mile. Amrit woh drin
 | Ketu | Matsya | Jo zaroori hai use bachate hain, aur baaki chhod dete hain. |
 ^ Brihat Parashara Hora Shastra 2.5-7. Qualities har avatar ko yaad rakhne ka ek simple tareeka hain.
 !tip Client aksar Shani ya Rahu se darta hai. Use kachhue ya boar ki kahani do lines mein sunaiye. Patience ya bachane ki kahani se insaan reading shuru hone se pehle shaant ho jaata hai.
+===
+## Special combinations: kai planets ek hi condition mein
+Surya se Shani tak saat planets mein se ginein ki kitne planets ek hi condition mein hain. Us number ka apna matlab hota hai.
+%list planet-counts
+!combo Do planets apne exalted sign mein hain :: Insaan achha kamata hai aur uska naam hota hai. ^ Saravali 45.23-26 =+4
+!combo Teen ya zyada planets apne exalted sign mein hain :: Insaan bahut logon ko lead karta hai. ^ Saravali 45.23-26 =+5
+!combo Do planets apne own sign mein hain :: Insaan family mein important hota hai, aur relatives uski respect karte hain. ^ Saravali 45.32-34 =+4
+!combo Teen ya zyada planets apne own sign mein hain :: Insaan ko position, paisa aur achha naam milta hai. ^ Saravali 45.32-34 =+5
+!combo Do ya teen planets friend ke sign mein hain :: Insaan ke friends achhe hote hain, aur vyavhaar bhi achha hota hai. ^ Saravali 45.35-37 =+4
+!combo Do planets apne debilitated sign mein hain :: Insaan jaldi irritate hota hai, aur use khud ke saath patience chahiye. ~x debilitation cancel hai, jaisa Chapter 11 samjhata hai ^ Saravali 45.38-41 =-4
+!combo Do planets enemy ke sign mein hain :: Insaan ko lagta hai ki log uski value nahi karte, isliye behas aasaani se ho jaati hai. ^ Saravali 45.42-45 =-4
+!example Rohan ke chart mein Guru aur Shukra own sign mein hain. Isliye woh family mein important hai, aur relatives uski respect karte hain.
 ====
 ## Planets ke friends aur enemies
 Office mein kuch logon ki aapas mein banti hai aur kuch ki nahi. Purani books planets ke baare mein bhi yahi kehti hain. Yeh table aap bahut baar use karenge. Planet friend ke sign mein comfortable hota hai aur enemy ke sign mein uneasy.

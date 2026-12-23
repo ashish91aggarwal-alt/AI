@@ -18,7 +18,7 @@ Inme se kuch bhi kachcha lage, to Volume 1 phir se kholiye aur us chapter ki qui
 %toc
 @level 5 | Consultation | Yeh asli kaam hai. Is level mein woh subjects hain jo clients aapke paas laate hain. Har chapter ka structure same hai, isliye client se baat karte time bhi aap page jaldi dhoondh lenge. | life ke har main subject par baat karna; har subject par sahi questions poochna; safe remedies dena; jaanna ki client ko doctor, lawyer ya counsellor ke paas kab bhejna hai
 @ch 23 | Health | Aap doctor nahi hain, aur banne ki koshish bhi mat kijiye. Aapka kaam client ko care yaad dilana hai, aur time par doctor ke paas bhejna hai.
-@can chart mein body ki general strength dekhna; client ko soft words mein batana ki kahan dhyan rakhna hai; kisi illness ka naam kabhi na lena
+@can chart mein body ki general strength dekhna; client ko soft words mein batana ki kahan careful rehna hai; kabhi kisi illness ka naam na lena; exact condition list se strength aur care ko weigh karna
 !caution **Teen cheezein kabhi nahi karni hain.** 1. Illness ka naam mat lijiye aur test ka result guess mat kijiye. // 2. "Apni medicine band kar dijiye" mat kahiye. // 3. Death ya life kitni lambi hai, is par baat mat kijiye, chahe client pooche. // Phaladeepika 14.11 ke translator ne bhi likha hai ki health par bolne se pehle bahut care aur samajh chahiye.
 ## Client kya poochta hai
 %cards 3 || {b}"Main hamesha thaka rehta hoon." :: House 1, Surya aur daily routine dekhiye. || {p}"Mujhe neend nahi aati." :: Chandra, house 4 aur house 12 dekhiye. || {r}"Kya mujhe koi serious illness hai?" :: **Chart iska answer nahi de sakta.** Client ko doctor ke paas bhejiye.
@@ -66,6 +66,56 @@ Houses ka order bhi yahi hai. House 1 head hai, aur house 12 feet.
 !rule Phaladeepika 15.18 aur Uttara Kalamrita 4.16 :: **9.** House 6 mein malefic takleef se **ladne ki achhi power** deta hai. ~~ Woh planet debilitated ya combust ho, to yeh power kam hoti hai.
 !rule Phaladeepika 15.10 :: **10.** House 1 ka lord malefic ho, tab bhi insaan ko protect karta hai. ~! Isliye Shani ya Mangal house 1 ka lord ho, to dariye mat.
 ===
+## Condition list: strength aur care
+Har line strength, rest aur habits ke baare mein hai. Koi line kisi illness ke baare mein nahi hai, aur aapko use illness mein kabhi nahi badalna chahiye.
+%list health
+!if {L1@1} :: Body strong hoti hai, aur insaan jaldi recover karta hai. ^ Brihat Parashara Hora Shastra 24.1 =+3
+!if {L1@4,5,7,9,10} :: Body ko support milta hai, aur comfort aasaani se aata hai. ^ Brihat Parashara Hora Shastra 12.1 =+3
+!if {L1@2,3,11} :: Energy kaam, family aur gains mein jaati hai, isliye insaan ko exercise ke liye bhi time rakhna chahiye. ^ Phaladeepika 15.1 =~3
+!if {L1@6} :: Insaan ladne mein strong hota hai, lekin bahut energy kharch karta hai. Fixed routine zaroori hai. ~~ {benefic>L1} ^ Brihat Parashara Hora Shastra 12.1 =-3
+!if {L1@8} :: Energy upar neeche hoti hai. Regular check-up se shaanti milti hai. ~~ {benefic>L1} ^ Brihat Parashara Hora Shastra 12.1 =-3
+!if {L1@12} :: Insaan doosron ko bahut energy deta hai, aur khud bahut kam rest karta hai. ~~ {benefic>L1} ^ Brihat Parashara Hora Shastra 12.1 =-3
+!if {L6@1} :: Insaan bahut mehnat karta hai, aur use pata nahi chalta ki woh kab thak gaya. ~~ {Jupiter>1} ^ Brihat Parashara Hora Shastra 24.61 =-2
+!if {L6@6} :: Pareshani se ladne ki power achhi hoti hai. ^ Phaladeepika 15.18 =+2
+!if {L8@1} :: Body ko regular care chahiye, aur insaan ko chhote signs ko ignore nahi karna chahiye. ~~ {Jupiter>1} ^ Brihat Parashara Hora Shastra 24.85 =-2
+!if {L12@1} :: Neend aur energy ke kharch par dhyan dena chahiye. ^ Brihat Parashara Hora Shastra 24.133 =-2
+!if {Jupiter@1} :: Bahut si mushkilein halki ho jaati hain. ~x {Jupiter=debilitated or Jupiter=combust} ^ Phaladeepika 13.22 =+2
+!if {Venus@1 or Mercury@1} Shukra ya Budh house 1 mein hai :: Body aur chehra fresh dikhta hai. ^ Brihat Parashara Hora Shastra 12.4 =+2
+!if {Sun@1} :: Energy zyada hoti hai, lekin heat aur gussa insaan ko thakate hain. ^ Jataka Parijata 8.56 =~2
+!if {Mars@1} :: Insaan active hota hai aur jaldi karta hai, isliye chhoti chot lag sakti hai. Use slow hona chahiye. ^ Phaladeepika 8.8 =~2
+!if {Saturn@1} :: Body jaldi thakti hai, isliye neend, garmahat aur stretching help karte hain. ~x {Saturn=own or Saturn=exalted} ^ Hora Sara 21.39-40 =-2
+!if {Rahu@1 or Ketu@1} Rahu ya Ketu house 1 mein hai :: Insaan body ke baare mein zyada sochta hai. Kam screen aur zyada taazi hawa help karti hai. ~~ {Jupiter>1} ^ Modern practice =-2
+!if {Sun@6} :: Insaan discipline se recover karta hai aur pareshani se jeetta hai. ^ Hora Ratnam 3.18 =+2
+!if {Mars@6} :: Ladne ki power strong hoti hai. ~~ {Mars=debilitated} ^ Bhrigu Sutras 3.46-53 =+2
+!if {Saturn@6} :: Insaan routine se strong banta hai. ^ Hora Ratnam 3.90 =+2
+!if {Rahu@6} :: Insaan pareshani se nikalne ka naya rasta dhoondh leta hai. ^ Mansagari 2.Ra6 =+2
+!if {Moon@6} :: Khana aur digestion mood ke saath chalte hain, isliye khane ka time fixed hona chahiye. ~~ {Jupiter>Moon} ^ Brihat Jataka 20.4 =-2
+!if {Moon@8} :: Insaan chinta chhupata hai. Kisi se jaldi baat karna help karta hai. ~~ {Jupiter>Moon} ^ Brihat Jataka 20.5 =-2
+!if {Moon@12} :: Neend halki hoti hai, aur mind ko raat mein shaant time chahiye. ~~ {Jupiter>Moon} ^ Phaladeepika 15.15 =-2
+!if {Moon+Saturn} :: Insaan ka mind bhaari rehta hai, isliye rest aur friends zaroori hain. ~~ {Jupiter>Moon} ^ Phaladeepika 15.15 =-2
+!if {Moon+Rahu} :: Raat ko thoughts nahi rukte. Sone se pehle ek shaant ghanta help karta hai. ~~ {Jupiter>Moon} ^ Phaladeepika 15.15 =-2
+!if {Jupiter>1} :: Body ko protection milta hai, aur sahi time par achhi advice aati hai. ^ Saravali 34.1-7 =+1
+!if {Venus>1} :: Insaan achha khana aur rest enjoy karta hai. ^ Brihat Parashara Hora Shastra 12.4 =+1
+!if {Saturn>1} :: Bhaari kaam aur kam rest insaan ko thaka dete hain. ^ Saravali 34.1-7 =-1
+!if {Mars>1} :: Insaan bahut tez chalta hai, isliye use warm up karna chahiye aur dhyan se drive karna chahiye. ^ Hora Ratnam 7.8 =-1
+!if {Sun=strong} :: Subah ki energy achhi hoti hai. ^ Phaladeepika 15.15 =+1
+!if {Sun=weak} :: Energy din mein jaldi girti hai, isliye dhoop aur neend help karte hain. ^ Phaladeepika 15.15 =-1
+!if {Moon=strong} :: Neend aur mood jaldi theek ho jaate hain. ^ Phaladeepika 15.15 =+1
+!if {Moon=weak} :: Neend aur mood ka zyada dhyan rakhna chahiye. ^ Phaladeepika 15.15 =-1
+!if {L1=vargottama} :: Health ko root se support milta hai. ^ Brihat Parashara Hora Shastra 36.38 =+1
+!if {D9:birthL1=strong} :: Andar ki strength achhi hoti hai. ^ Saravali 5.31-33 =+1
+### Special combinations
+%list health-combinations
+!combo {L1=strong & benefic@1} :: Insaan mein achhi strength hoti hai, aur woh jaldi theek hota hai. ^ Brihat Parashara Hora Shastra 12.4 =+5
+!combo {L1=strong & Sun=strong & Moon=strong} :: Body, energy aur mind saath kaam karte hain. ^ Phaladeepika 15.6 =+5
+!combo {L1=weak & Sun=weak} :: Insaan ko energy dhyan se kharch karni chahiye aur routine rakhna chahiye. ~~ {Jupiter>1} ~~ {Jupiter>L1} ^ Phaladeepika 15.6 =-4
+!combo {L1@6,8,12 & Saturn>L1} House 1 ka lord house 6, 8 ya 12 mein hai, aur Shani use dekhta hai :: Recovery mein time lagta hai, isliye insaan ko treatment beech mein nahi rokna chahiye. ~~ {Jupiter>L1} ^ Brihat Parashara Hora Shastra 12.1 =-4
+!combo {L1@6,8,12 & Jupiter>L1} House 1 ka lord house 6, 8 ya 12 mein hai, aur Guru use dekhta hai :: Insaan thak jaata hai, aur sahi help aa jaati hai. ^ Phaladeepika 15.5 =~4
+!combo {Moon@6,8,12 & Moon+Saturn or Moon@6,8,12 & Moon+Rahu} Chandra house 6, 8 ya 12 mein hai, aur Shani ya Rahu uske saath hai :: Neend aur chinta par sach mein dhyan dena chahiye. Do hafte tak aisa rahe, to insaan ko doctor ya counsellor se milna chahiye. ~~ {Jupiter>Moon} ^ Phaladeepika 15.15 =-4
+!combo {L1+Jupiter & L1@1,4,5,7,9,10} House 1 ka lord aur Guru angle ya trine mein saath baithe hain :: Insaan khush rehta hai, sabse zyada life ke beech ke hisse mein. ^ Hora Sara 16.14 =+5
+!combo {malefic@6 & L1=strong} :: Pareshani aati hai, aur insaan usse jeetta hai. ^ Phaladeepika 15.18 =+4
+!combo {dasha=L6 & L1=weak or dasha=L8 & L1=weak} House 6 ya 8 ke lord ki dasha chal rahi hai, aur house 1 ka lord weak hai :: Yeh check-up aur jaldi sone ka time hai. ^ Brihat Parashara Hora Shastra 47.2 =-4
+===
 ## Kab zyada care chahiye
 | Time | Kya kehna hai |
 | House 6, 8 ya 12 ke lord ki dasha hai. | "Apna routine check-up time par karwaiye." |
@@ -89,6 +139,10 @@ Houses ka order bhi yahi hai. House 1 head hai, aur house 12 feet.
 | 6. Dasha | Shani Libra Lagna ka star planet hai, aur house 10 mein hai. Woh house 12 mein Shukra ko dekhta hai. | Good |
 | 6. Transit | Shani Pisces mein hai. Yeh Chandra se house 11 hai aur Lagna se house 6. | Good |
 | **Vote 3** | Time | **Haan** |
+===
+### Anita ki strength taraazu par
+%reading chart=anita list=health,health-combinations
+Total ko aur teen votes ko saath dekhiye. Total batata hai ki kya bolna hai, aur votes batate hain ki aap kitne sure hain.
 ===
 ### Anita ke liye answer
 **1 vote hai, isliye confidence Low hai.** Dhyan dijiye ki yahan "Low" ka matlab kharab health **nahi** hai. Iska matlab hai ki chart koi pakki baat nahi keh sakta. Isiliye Anita ko doctor ki zaroorat hai.

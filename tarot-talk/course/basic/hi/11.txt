@@ -1,6 +1,6 @@
 @level 3 | Weight kijiye | Aapne seekh liya hai ki chart kya dikhata hai. Is level mein aap seekhenge ki har signal kitna strong hai, kiske liye kaam karta hai aur kab kaam karta hai. | chhah checks se batana ki planet strong hai ya weak; har Lagna ke supportive planets pehchaanna; dasha aur transit se time ka andaza lagana; yoga aur dosh ko bina darr ke padhna
 @ch 11 | Planet ki strength | Ek hi planet do logon ko alag results deta hai, kyunki har chart mein uski strength alag hoti hai.
-@can chhah simple checks se planet ka weight karna; us planet ko pehchaanna jo Surya ke paas chhup jaata hai ya ulta chalta hai; saaf batana ki planet strong, middle ya weak hai
+@can chhe simple checks se planet ko weigh karna; Surya se chhupe hue ya ulta chalte planet ko pehchaanna; saaf batana ki planet strong hai, middle hai ya weak; planet ki strength se condition ke points theek karna
 ## Strength important kyon hai
 !picture Do gharon mein same bulb hai. Ek ghar mein poori bijli aati hai, aur doosre mein kam. Bulb kharab nahi hai, lekin light alag hai. Planet bulb hai, aur uski strength bijli ki supply hai.
 Purani books strength ko chhah tareekon se measure karti hain, aur unki calculations lambi hain. App woh calculations kar sakta hai. Shuru mein hum chhah aise checks use karenge jo aap aankhon se kar sakte hain.
@@ -82,6 +82,28 @@ Rahu aur Ketu ka score card nahi banta, kyunki unke own signs fixed nahi hain. *
 !example Rohan ke teen planets strong hain. Yeh Guru (salah aur bachche), Shukra (art aur love) aur Mangal (himmat) hain. Uske questions ka answer dete time pehle in teen ke through rasta dhoondhiye.
 !caution Strong hone ka matlab achha hona nahi hai. Strong planet apna kaam **zor se** karta hai. Woh kaam aasaan hoga ya mushkil, yeh house aur Lagna decide karte hain. Yeh aap Chapter 12 mein seekhenge.
 ===
+## Strength se points badalte hain
+Har condition list ki lines ke points hote hain. Line ka planet strong ya weak ho, to points 1 se badal dijiye. Yeh rule book ki har list ke liye hai, isliye ise baar baar nahi likha gaya.
+| Line | Planet strong hai | Planet middle hai | Planet weak hai |
+| Support | 1 point jodiye. | Kuch mat badliye. | 1 point ghataiye. |
+| Pressure | 1 point ghataiye. | Kuch mat badliye. | 1 point jodiye. |
+| Mixed | Kuch mat badliye. | Kuch mat badliye. | Kuch mat badliye. |
+Do chhoti limits total ko honest rakhti hain. Badlaav kabhi 1 se zyada nahi hota, chahe "Aur strong" wali line bhi present ho. Jo condition present hai, uske points kabhi 1 se kam nahi hote.
+!example Rohan ka Guru house 7 ka lord hai, aur house 7 mein hi hai. Is line ke +3 points hain. Score card par Guru strong hai, isliye yeh **+4** ho jaata hai. Kisi chart mein yahi Guru weak ho, to line se +2 milega.
+## Planet ki apni condition
+%list strength-signals
+!if Planet score card par strong hai :: Uske achhe results saaf dikhte hain, aur mushkil results sehna aasaan hota hai. ^ Saravali 5.25 =+1
+!if Planet score card par weak hai :: Uske achhe results chhote hote hain, aur mushkil results par zyada dhyan dena padta hai. ^ Saravali 5.27 =-1
+!if Planet combust hai :: Uska topic kisi aur ke saaye mein kaam karta hai, aur credit der se milta hai. ~~ planet own ya exalted sign mein hai ^ Saravali 5.12 =-1
+!if Benefic retrograde hai :: Planet mein strength hai, aur uska achha result aksar doosri koshish mein aata hai. ^ Saravali 5.39 =+1
+!if Malefic retrograde hai :: Result aane se pehle planet insaan se kaam dobara karata hai aur use ghumata hai. ^ Saravali 5.39 =-1
+!if Planet apne direction wale house mein hai :: Planet mein thoda zyada confidence hota hai, aur log uske kaam ko notice karte hain. ^ Saravali 5.36-38 =+1
+!combo Planet exalted hai, aur angle ya trine mein bhi hai :: Uska topic life ke sabse achhe hisson mein se ek ban jaata hai. ^ Saravali 5.5 =+5
+!combo Planet debilitated hai, combust hai, aur house 6, 8 ya 12 mein hai :: Poore chart mein uske topic ko sabse zyada patience chahiye. ~~ Guru is planet ko dekhta hai ^ Saravali 5.27 =-5
+!combo Planet debilitated hai, aur support ke chaar tarikon mein se ek present hai :: Shuruaat mushkil hoti hai, aur insaan baad mein isi topic se upar jaata hai. ^ Phaladeepika 7.26 =+4
+!combo House 1 ka lord, Surya aur Chandra, teeno strong hain :: Poora chart strong pairon par khada hai, isliye baaki har support aur achha kaam karta hai. ^ Saravali 5.18 =+5
+!combo House 1 ka lord, Surya aur Chandra, teeno weak hain :: Bade steps se pehle insaan ko achhi company, routine aur time chahiye. ~~ Guru angle mein hai ^ Uttara Kalamrita 4.11 =-4
+===
 ## Jab debilitated planet ko support milta hai
 Debilitated planet dekhkar log darr jaate hain. Purani books yeh bhi samjhati hain ki uski weakness kab hatti hai. Ise [[cancelled debilitation|woh rule jo debilitated planet ki weakness hata deta hai; ise neech bhang bhi kehte hain]] kehte hain.
 Iske chaar main tareeke hain. Har tareeke mein koi planet weak planet ki help karta hai. Yahan **angle** ka matlab hai house 1, 4, 7 ya 10.
@@ -97,6 +119,15 @@ Is table se aapko dhoondhna nahi padta. Sirf weak planet ki row dekhiye.
 | Guru | Capricorn | Shani | Chandra | Mangal |
 | Shukra | Virgo | Budh | Guru | Budh |
 | Shani | Aries | Mangal | Shukra | Surya |
+### Pehla tarika, har planet ke liye
+%list cancelled-debilitation
+!combo {Sun=debilitated & Venus@1,4,7,10} :: Insaan jab tareef ka wait karna chhod deta hai, tab confidence aata hai. ^ Phaladeepika 7.26 =+4
+!combo {Moon=debilitated & Mars@1,4,7,10} :: Mushkil shuruaat ke baad insaan emotionally strong hota hai. ^ Phaladeepika 7.26 =+4
+!combo {Mars=debilitated & Moon@1,4,7,10} :: Insaan gusse ko kaam ki energy banana seekhta hai. ^ Phaladeepika 7.26 =+4
+!combo {Mercury=debilitated & Jupiter@1,4,7,10} :: Shuru ki galtiyon ke baad insaan achha speaker ya writer banta hai. ^ Phaladeepika 7.26 =+4
+!combo {Jupiter=debilitated & Saturn@1,4,7,10} :: Disappointment ke baad insaan ko sachcha faith aur achhe advisors milte hain. ^ Phaladeepika 7.26 =+4
+!combo {Venus=debilitated & Mercury@1,4,7,10} :: Insaan khud ko value dena seekhta hai, aur love aur art aasaan ho jaate hain. ^ Phaladeepika 7.26 =+4
+!combo {Saturn=debilitated & Mars@1,4,7,10} :: Jaldi aur delay ke time ke baad insaan mein discipline aata hai. ^ Phaladeepika 7.26 =+4
 ====
 ### Chaaron tareeke ek chart mein
 %kundli s=250 chart=riya || Yeh **Riya** hai, ek imaginary insaan. Lagna Virgo hai. // Uska Shukra Virgo mein hai, isliye **debilitated** hai. // Table mein Shukra ki row kehti hai ki Budh, Guru aur phir Budh ko dekhiye.

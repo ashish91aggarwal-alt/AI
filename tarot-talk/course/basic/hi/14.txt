@@ -1,5 +1,5 @@
 @ch 14 | Dasha | Chart dikhata hai ki zameen mein kaun sa beej hai. Dasha dikhati hai ki woh kis season mein ugega. "Kab" ka answer yahin se aata hai.
-@can app mein chal rahi dasha dhoondhna; chaar questions se dasha ke planet ko padhna; bina guarantee diye "kab" ka answer dena
+@can app mein chal rahi dasha dhoondhna; dasha ke planet ko chaar questions se padhna; "kab" ka answer bina guarantee ke dena; kisi bhi house ke lord ki dasha padhna
 ## Life ki relay race
 !picture Nau friends ek lambi relay race daud rahe hain. Baton ek time par sirf ek ke haath mein hota hai. Jis friend ke haath mein baton hai, wahi lead karta hai. Baaki bhi track par hain, lekin baton unke haath mein nahi hai.
 Is race ke baton ko [[dasha|life ka woh time jisme kisi ek planet ka asar sabse strong hota hai]] kehte hain. Dasha kai tarah ki hoti hain. Sabse common [[Vimshottari|120 saal ki dasha, jisme nau planets ek ke baad ek aate hain]] hai.
@@ -41,19 +41,58 @@ Aapko lambe season ko bhi dekhna hai aur chhote hafte ko bhi.
 !example **Rohan ki Shukra ki antardasha, 30 December 2026 se 30 August 2029 tak.** Shukra house 5 mein, own sign mein hai, aur Gemini Lagna ko support karta hai. Mahadasha ka planet Guru strong hai lekin testing hai. Isliye rasta achha hai, aur saath mein test bhi hai. **Ek line:** "In dhai saalon mein art, padhai aur love ko time dijiye." Shukra house 12 ka bhi owner hai, isliye kharch bhi badhega.
 ====
 ## Nau planets ki dasha, har ek ke liye ek line
-Yeh table pehla guess hai. Asli answer chaar questions se aata hai.
-| Dasha | Planet strong ho | Planet weak ho |
-| Surya, 6 saal | Respect, position, government se help | Father ke saath tension, thakan |
-| Chandra, 10 saal | Comfort, family, public ka pyaar | Badalta mood, kharch |
-| Mangal, 7 saal | Zameen, himmat, jeet | Jhagde, chot, jaldi |
-| Rahu, 18 saal | Naya rasta, foreign, jaldi growth | Confusion, galat company |
-| Guru, 16 saal | Samajh, bachche, respect, comfort | Chinta, zyada trust, baad mein sudhaar |
-| Shani, 19 saal | Tikau position, zameen, achha naam | Der, akelapan, thakan |
-| Budh, 17 saal | Trade, padhai, good news | Papers mein galti, nerves aur skin |
-| Ketu, 7 saal | Spirituality, research, achanak position | Restless mind, jagah ka badalna |
-| Shukra, 20 saal | Vehicle, ghar, shaadi, comfort | Rishton mein friction, kharch |
-^ Brihat Parashara Hora Shastra 47.7-47.84 ki soft words mein summary
+Yeh list pehla andaza hai. Planet middle ho, to dono lines thodi thodi sach hain. Asli answer chaar questions se aata hai.
+%list dasha-planets
+!if {dasha=Sun & Sun=strong} :: Respect aur position badhti hai, aur power wale log help karte hain. ^ Brihat Parashara Hora Shastra 47 =+3
+!if {dasha=Sun & Sun=weak} :: Father ya boss se tension hoti hai, aur insaan thak jaata hai. ^ Brihat Parashara Hora Shastra 47 =-3
+!if {dasha=Moon & Moon=strong} :: Comfort, family aur public ka pyaar badhta hai. ^ Brihat Parashara Hora Shastra 47 =+3
+!if {dasha=Moon & Moon=weak} :: Mood aksar badalta hai, aur kharch badhta hai. ^ Brihat Parashara Hora Shastra 47 =-3
+!if {dasha=Mars & Mars=strong} :: Zameen, himmat aur jeet ke achhe signals hain. ^ Brihat Parashara Hora Shastra 47 =+3
+!if {dasha=Mars & Mars=weak} :: Jhagde, jaldi aur chhoti chot se bachna chahiye. ^ Brihat Parashara Hora Shastra 47 =-3
+!if Rahu ki dasha chal rahi hai, aur uske sign ka lord strong hai :: Naya rasta, foreign land aur tezi se upar jaana ho sakta hai. ^ Brihat Parashara Hora Shastra 47 =+3
+!if Rahu ki dasha chal rahi hai, aur uske sign ka lord weak hai :: Insaan confuse hota hai ya galat company milti hai. ^ Brihat Parashara Hora Shastra 47 =-3
+!if {dasha=Jupiter & Jupiter=strong} :: Samajh, bachche, respect aur comfort badhta hai. ^ Brihat Parashara Hora Shastra 47 =+3
+!if {dasha=Jupiter & Jupiter=weak} :: Shuru mein chinta aur zaroorat se zyada trust hota hai, aur baad ki life behtar hoti hai. ^ Brihat Parashara Hora Shastra 47 =-3
+!if {dasha=Saturn & Saturn=strong} :: Kaam se pakki position, zameen aur achha naam milta hai. ^ Brihat Parashara Hora Shastra 47 =+3
+!if {dasha=Saturn & Saturn=weak} :: Delay, akelapan aur thakan ke liye routine chahiye. ^ Brihat Parashara Hora Shastra 47 =-3
+!if {dasha=Mercury & Mercury=strong} :: Trade, padhai aur achhi news badhti hai. ^ Brihat Parashara Hora Shastra 47 =+3
+!if {dasha=Mercury & Mercury=weak} :: Papers mein galtiyan hoti hain, aur nerves aur skin ka dhyan rakhna chahiye. ^ Brihat Parashara Hora Shastra 47 =-3
+!if Ketu ki dasha chal rahi hai, aur uske sign ka lord strong hai :: Research, spiritual life aur achanak position mil sakti hai. ^ Brihat Parashara Hora Shastra 47 =+3
+!if Ketu ki dasha chal rahi hai, aur uske sign ka lord weak hai :: Mind bechain hota hai, aur rehne ki jagah badalti hai. ^ Brihat Parashara Hora Shastra 47 =-3
+!if {dasha=Venus & Venus=strong} :: Vehicle, ghar, shaadi aur comfort ke achhe signals hain. ^ Brihat Parashara Hora Shastra 47 =+3
+!if {dasha=Venus & Venus=weak} :: Rishton mein khinchav hota hai, aur kharch badhta hai. ^ Brihat Parashara Hora Shastra 47 =-3
 !caution Kisi bhi dasha ko kabhi "death ki dasha" ya "barbaadi ki dasha" mat kahiye. Purani book mein aisi lines hain, aur humne unhe jaan boojhkar chhod diya hai.
+===
+## Har house ke lord ki dasha
+Dekhiye ki dasha ka planet kin houses ka lord hai. Un houses ke topics jaag jaate hain. Points general side dikhate hain, aur planet ki strength unhe theek karti hai.
+%list dasha-lords
+!if {dasha=L1} :: Insaan khud ke baare mein, health aur nayi shuruaat ke baare mein sochta hai. ^ Uttara Kalamrita 6.22-23 =+3
+!if {dasha=L2} :: Paisa, family aur khana main topics ban jaate hain. ^ Uttara Kalamrita 6.22-23 =~3
+!if {dasha=L3} :: Insaan mehnat karta hai, travel karta hai, aur bhai-behen ke saath kaam karta hai. ^ Uttara Kalamrita 6.22-23 =~3
+!if {dasha=L4} :: Ghar, vehicle, padhai ya maa ki baat saamne aati hai. ^ Uttara Kalamrita 6.22-23 =+3
+!if {dasha=L5} :: Padhai, bachche, love ya creative kaam badhta hai. ^ Uttara Kalamrita 6.22-23 =+3
+!if {dasha=L6} :: Kaam competition ban jaata hai, aur health habits aur loan ko order chahiye. ^ Uttara Kalamrita 6.22-23 =-3
+!if {dasha=L7} :: Shaadi, partnership ya customers ki baat saamne aati hai. ^ Uttara Kalamrita 6.22-23 =~3
+!if {dasha=L8} :: Life badalti hai, isliye savings, patience aur check-up important hain. ^ Uttara Kalamrita 6.22-23 =-3
+!if {dasha=L9} :: Teacher, father ya kisi safar se luck khulta hai. ^ Uttara Kalamrita 6.22-23 =+3
+!if {dasha=L10} :: Career aage badhta hai, aur zyada log kaam ko dekhte hain. ^ Uttara Kalamrita 6.22-23 =+3
+!if {dasha=L11} :: Income, friends aur wishes badhti hain. ^ Uttara Kalamrita 6.22-23 =~3
+!if {dasha=L12} :: Kharch, rest aur door ki jagahein dhyan le jaati hain. ^ Uttara Kalamrita 6.22-23 =-3
+===
+## Dasha ke special combinations
+%list dasha-combinations
+!combo {dasha=L9 & L9@1,4,7,10} :: Yeh upar jaane ke sabse achhe periods mein se ek hai, kyunki luck ka lord ek pillar mein baitha hai. ^ Brihat Parashara Hora Shastra 48.9-13 =+5
+!combo {dasha=L10 & L10@1,5,9} :: Career upar jaata hai, kyunki kaam ka lord luck wale house mein baitha hai. ^ Brihat Parashara Hora Shastra 48.9-13 =+5
+!combo {dasha=L5 & L5@1,4,7,10} :: Padhai, bachche ya creative skill ek saaf step aage le jaate hain. ^ Brihat Parashara Hora Shastra 48.9-13 =+4
+!combo {dasha=L4 & L4@1,5,9} :: Ghar, vehicle ya mind ki shaanti ab aasaani se mil sakti hai. ^ Brihat Parashara Hora Shastra 48.9-13 =+4
+!combo {dasha=L7 & L7@1,5,9} :: Is time mein shaadi ya partnership achhi chalti hai. ^ Brihat Parashara Hora Shastra 48.9-13 =+4
+!combo {dasha=L11 & L2@11} :: Is time mein income savings ban jaati hai. ^ Brihat Parashara Hora Shastra 13.4 =+4
+!combo {dasha=L6 & L6@8,12} :: Is time mein loan ya opponent ki power kam hoti hai. ^ Uttara Kalamrita 4.22 =+4
+!combo {dasha=L8 & L8@6,8,12} :: Mushkil time ek useful badlaav par khatam hota hai. ^ Uttara Kalamrita 4.22 =+4
+!combo {dasha=L12 & L12@7} :: Insaan partner par kharch karta hai ya door rehta hai, isliye couple ko plan chahiye. ^ Brihat Parashara Hora Shastra 24.139 =-4
+!combo Mahadasha aur antardasha ke planets ek angle aur ek trine ke lords hain :: Dono planets team ki tarah kaam karte hain, aur insaan aage badhta hai. ^ Brihat Parashara Hora Shastra 48.9-13 =+5
+!combo Antardasha ka planet mahadasha ke planet se house 6, 8 ya 12 mein hai :: Dono planets alag direction mein kheenchte hain, isliye bade steps mein zyada time lagta hai. ~~ dono planets mein se ek Guru hai ^ Uttara Kalamrita 6.23-24 =-4
+!combo Antardasha ka planet mahadasha ke planet se house 2, 3, 4, 5, 9, 10 ya 11 mein hai :: Dono planets ek doosre ki help karte hain, isliye chhota period achha chalta hai. ^ Uttara Kalamrita 6.23-24 =+4
 ===
 ## "Yeh kab hoga?" ka sahi answer
 Client hamesha date maangega. Aap ek **window** denge, yaani time ka ek period. Aap date nahi denge.

@@ -1,5 +1,5 @@
 @ch 10 | Nazar aur conjunction | Planets apne house ke saath doosre houses par bhi asar karte hain. Kabhi kabhi do planets ek hi house mein baithte hain. In dono se reading badal jaati hai.
-@can batana ki kaun sa planet kis house ko dekh raha hai; saath baithe do planets ko padhna; un do planets ko pehchaanna jinhone signs exchange kiye hain
+@can yeh batana ki kaun sa planet kis house ko dekhta hai; saath baithe do planets ko padhna; sign exchange karne wale do planets ko pehchaanna; do lords ke special combinations dhoondhna
 ## Planet ki nazar
 Aap sofa par baithe hain, aur aapki aankhein saamne wale darwaze par hain. Aap darwaze par nahi baithe, lekin aapka dhyan wahan hai. Nazar aise hi kaam karti hai. English mein ise aspect kehte hain. Is book mein hum kehte hain ki planet kisi house ko **dekhta hai**, ya us par uski **nazar** hai.
 !rule Phaladeepika 2.23, Brihat Jataka 2.13 :: Surya se Shani tak **har planet** apne se saatve house ko poori tarah dekhta hai, jo bilkul saamne hota hai. ~~ Dekhne wala planet weak ho, to uski nazar bhi halki hoti hai.
@@ -50,6 +50,52 @@ Aap hamesha fingers par count kar sakte hain, lekin yeh table zyada fast hai. Le
 | Shani | House mein der, discipline aur tikau results aate hain. |
 ^ Uttara Kalamrita 4.11, Phaladeepika 2.23 aur 2.27
 ===
+## Guru ki nazar har house par kya karti hai
+Nazar ka sirf 1 point hota hai, kyunki planet us house mein baitha nahi hai. Lekin jab woh kisi doosre signal se milti hai, tab important ho jaati hai.
+%list jupiter-aspects
+!if {Jupiter>1} :: Insaan ka naam aur respect hoti hai, aur company achhi hoti hai. ^ Saravali 34.1-7 =+1
+!if {Jupiter>2} :: Savings aur speech ko protection milta hai, aur insaan paisa achhe kaam mein lagata hai. ^ Phaladeepika 15.1 =+1
+!if {Jupiter>3} :: Himmat ke saath samajh aati hai, aur mehnat success deti hai. Bhai-behen insaan ko support karte hain. ^ Bhavartha Ratnakara 3.4 =+1
+!if {Jupiter>4} :: Insaan ghar mein khush rehta hai. Shaant ghar aur pooja ki jagah ke achhe signals hain. ^ Bhavartha Ratnakara 4.2 =+1
+!if {Jupiter>5} :: Padhai, bachche aur faith ko support milta hai. ^ Phaladeepika 15.1 =+1
+!if {Jupiter>6} :: Loan aur behas kam hoti hai, kyunki sahi time par achhi advice milti hai. ^ Uttara Kalamrita 4.11 =+1
+!if {Jupiter>7} :: Shaadi ko protection milta hai, aur couple phir se agree karne ka rasta dhoondh leta hai. ^ Phaladeepika 15.1 =+1
+!if {Jupiter>8} :: Mushkil ke beech mein help aati hai, aur insaan usse seekhta hai. ^ Uttara Kalamrita 4.11 =+1
+!if {Jupiter>9} :: Insaan lucky hota hai, usmein faith hota hai, aur teachers support karte hain. ^ Jataka Tatva section M 81 =+1
+!if {Jupiter>10} :: Kaam mein naam achha hota hai, aur seniors help karte hain. ^ Phaladeepika 15.1 =+1
+!if {Jupiter>11} :: Insaan ko respect wale logon aur achhe kaam se gain hota hai. ^ Saravali 34.58-64 =+1
+!if {Jupiter>12} :: Paisa achhe kaam mein jaata hai, aur insaan saaf mind se sota hai. ^ Uttara Kalamrita 4.11 =+1
+===
+## Shani ki nazar har house par kya karti hai
+%list saturn-aspects
+!if {Saturn>1} :: Insaan serious aur patience wala hota hai, lekin life mein jaldi bojh feel karta hai. ^ Modern practice =~1
+!if {Saturn>2} :: Savings dheere badhti hain, aur family mein words dhyan se bolne chahiye. ^ Modern practice =-1
+!if {Saturn>3} :: Insaan practice se himmat seekhta hai, lekin bhai-behen ke rishte mein mehnat lagti hai. ^ Modern practice =~1
+!if {Saturn>4} :: Ghar der se milta hai, lekin zameen aur purana ghar insaan ko suit karta hai. ^ J. N. Bhasin, Hora Shatak, p.93 =~1
+!if {Saturn>5} :: Padhai mein repeat karna padta hai, aur bachchon ki baat mein patience chahiye. ^ Modern practice =-1
+!if {Saturn>6} :: Insaan regular kaam karta hai, aur rivals aur loan time ke saath kam hote hain. ^ Bhavartha Ratnakara 8.5 =+1
+!if {Saturn>7} :: Shaadi der se hoti hai ya responsibility ke saath aati hai. Patience se woh tikti hai. ^ Modern practice =-1
+!if {Saturn>8} :: Insaan discipline se mushkil time nikaal leta hai, lekin badlaav mein bahut time lagta hai. ^ Modern practice =~1
+!if {Saturn>9} :: Insaan mehnati aur honest hota hai, aur khud par depend karta hai, lekin luck der se aata hai. ^ Phalit Rajendra, p.144 =~1
+!if {Saturn>10} :: Kaam bahut logon ki responsibility deta hai, lekin pehchaan dheere milti hai. ^ Devakinandan Singh, Jyotish Ratnakar, p.377 =~1
+!if {Saturn>11} :: Gain lambe chalne wale kaam, zameen aur bade logon se aata hai. ^ Saravali 34.58-64 =+1
+!if {Saturn>12} :: Insaan kharch par control seekhta hai, lekin rest kam milta hai. ^ Modern practice =~1
+===
+## Mangal ki nazar har house par kya karti hai
+%list mars-aspects
+!if {Mars>1} :: Insaan bold hota hai aur seedha bolta hai, lekin gussa jaldi aata hai. ^ Hora Ratnam 7.8 =~1
+!if {Mars>2} :: Words tez ho jaate hain, aur paisa jaldi mein kharch hota hai. ^ Modern practice =-1
+!if {Mars>3} :: Insaan mein himmat hoti hai, aur woh pehla step leta hai. ^ Brihat Parashara Hora Shastra 14.2 =+1
+!if {Mars>4} :: Insaan ko apna strong ghar milta hai, lekin ghar ki shaanti ka dhyan rakhna chahiye. ^ Nemichandra Shastri, Bharatiya Jyotish, p.304 =~1
+!if {Mars>5} :: Dimaag tez aur logical hota hai, lekin padhai aur bachchon ke saath patience kam hota hai. ^ J. N. Bhasin, Commentary on Sapta Rishi Nadi, p.106 =~1
+!if {Mars>6} :: Insaan rivals aur loan se achha ladta hai. ^ Bhavartha Ratnakara 8.5 =+1
+!if {Mars>7} :: Dono partners jaldi react karte hain, isliye chhoti baat behas ban jaati hai. ^ Modern practice =-1
+!if {Mars>8} :: Badlaav achanak aate hain, isliye insaan ko dhyan se drive karna chahiye aur jaldi nahi karni chahiye. ^ Modern practice =-1
+!if {Mars>9} :: Insaan apne beliefs ke liye khada hota hai, lekin father ya teacher se behas ho sakti hai. ^ Modern practice =~1
+!if {Mars>10} :: Insaan energy se kaam karta hai aur lead karna chahta hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.260 =+1
+!if {Mars>11} :: Gain himmat, travel, zameen aur machines se aata hai. ^ Saravali 34.58-64 =+1
+!if {Mars>12} :: Jaldi karne se paisa aur energy nikal jaate hain. ^ Modern practice =-1
+===
 ## Mangal ki teen nazar, ek ek karke
 Mangal, Guru aur Shani ki teen teen nazar hoti hain. Planet ka nature wahi rehta hai, lekin **ginti** se uska kaam badalta hai.
 | Mangal se ginti | Us house mein kya laata hai | Rohan ke chart mein Mangal house 3 mein hai |
@@ -78,36 +124,78 @@ Mangal, Guru aur Shani ki teen teen nazar hoti hain. Planet ka nature wahi rehta
 !rule Uttara Kalamrita 4.32 :: Do planets jitne **paas** hote hain, ek doosre par asar utna gehra hota hai. 12 degrees ke andar asar dikhta hai, aur bahut paas hone par poora hota hai. ~~ Do planets same house mein hon lekin 12 degrees se zyada door hon, to asar halka maaniye.
 !example Rohan ka Budh Sagittarius mein 9 degrees par hai, aur Guru 26 degrees par. Gap 17 degrees hai. Dono ek hi house mein hain, lekin paas nahi hain. Isliye usme samajh ke saath bolne ka gift hai, lekin **halka** hai. Har reading mein is baare mein honest rahiye.
 ===
-## Do planets saath: kaam ki table
-| Jodi | Do words | Ek simple line |
-| Surya aur Chandra | Soul aur mind | Insaan determined hota hai aur jo decide karta hai, woh karta hai. |
-| Surya aur Mangal | Respect aur himmat | Insaan mein bahut energy hoti hai, aur use gusse par control rakhna chahiye. |
-| Surya aur Budh | Respect aur dimaag | Insaan padhai aur kaam achhe se samajhta hai. |
-| Surya aur Guru | Respect aur samajh | Bade log support karte hain, aur insaan sikha bhi sakta hai. |
-| Surya aur Shukra | Respect aur love | Insaan ko art pasand hai, aur ego rishte ko disturb kar sakta hai. |
-| Surya aur Shani | Respect aur mehnat | Father ya boss ke saath tension hoti hai, aur success der se aati hai. |
-| Chandra aur Mangal | Mind aur himmat | Insaan turant action leta hai aur use kamane ka shauk hota hai. |
-| Chandra aur Budh | Mind aur bolna | Insaan meetha bolta hai aur achhi stories sunata hai. |
-| Chandra aur Guru | Mind aur samajh | Insaan kind hota hai, aur log us par trust karte hain aur respect dete hain. |
-| Chandra aur Shukra | Mind aur comfort | Insaan ko art, clothes aur comfort pasand hai. |
-| Chandra aur Shani | Mind aur bojh | Insaan serious aur responsible hota hai, aur use udaasi par dhyan dena chahiye. |
-| Mangal aur Budh | Himmat aur bolna | Insaan tez bolta hai, achhi bahas karta hai aur sell kar sakta hai. |
-| Mangal aur Guru | Himmat aur samajh | Insaan sahi baat ke liye ladta hai. |
-| Mangal aur Shukra | Himmat aur love | Insaan ko strong attraction hota hai. |
-| Mangal aur Shani | Speed aur der | Insaan machines ke saath achha hota hai, aur kaam rukta aur chalta hai. |
-| Budh aur Guru | Bolna aur samajh | Insaan achha speaker aur advisor hota hai. |
-| Budh aur Shukra | Bolna aur art | Insaan writing, design aur meetha bolne mein achha hota hai. |
-| Budh aur Shani | Bolna aur time | Insaan details aur accounts mein careful hota hai. |
-| Guru aur Shukra | Samajh aur comfort | Insaan ke paas knowledge aur comfort hota hai. Dono advisors do alag raay de sakte hain. |
-| Guru aur Shani | Samajh aur mehnat | Insaan badi responsibility leta hai aur dheere aage badhta hai. |
-| Shukra aur Shani | Love aur time | Insaan art mein mehnat karta hai, aur love der se aata hai. |
-^ Dono planets ke natural rulers jodkar banaya gaya (Phaladeepika, Chapter 2 aur Saravali 4.1-2)
+## Do planets saath: kaam ki list
+%list pairs
+!if {Sun+Moon} :: Insaan ka iraada pakka hota hai aur kaam mein skill hota hai, lekin mind apne hi pressure se thak jaata hai. ^ Jataka Parijata 8.1 =~2
+!if {Sun+Mars} :: Insaan mein bahut energy aur himmat hoti hai, lekin gusse par control chahiye. ^ Saravali 15.3 =~2
+!if {Sun+Mercury} :: Insaan padhai aur kaam achhe se samajhta hai, meetha bolta hai aur achha naam paata hai. ^ Saravali 15.4 =+2
+!if {Sun+Jupiter} :: Bade log aur power wale log insaan ko support karte hain, aur woh sikha bhi sakta hai. ^ Saravali 15.5 =+2
+!if {Sun+Venus} :: Insaan ko art pasand hai aur woh usse kamata hai, lekin ego rishte ko disturb kar sakta hai. ^ Saravali 15.6 =~2
+!if {Sun+Saturn} :: Father ya boss se tension hoti hai, aur success der se milti hai. Insaan technical kaam mein skill rakhta hai. ^ Saravali 15.7 =-2
+!if {Moon+Mars} :: Insaan turant kaam karta hai, himmat wala hota hai aur achha kamata hai. ^ Jataka Tatva section D 9 =+2
+!if {Moon+Mercury} :: Insaan meetha bolta hai, achhi stories sunata hai aur khush rehta hai. ^ Saravali 15.9 =+2
+!if {Moon+Jupiter} :: Log insaan ki respect aur us par trust karte hain, woh simple rehta hai aur relatives ki help karta hai. ^ Saravali 15.10 =+2
+!if {Moon+Venus} :: Insaan ko art, clothes aur comfort pasand hai, aur woh trade mein achha hota hai. ^ Saravali 15.11 =+2
+!if {Moon+Saturn} :: Mind par bojh rehta hai, aur woh jaldi udaas hota hai. Insaan serious aur responsible hota hai, aur achhi company help karti hai. ~~ {Jupiter>Moon} ^ Hora Sara 23.15 =-2
+!if {Mars+Mercury} :: Insaan achhi behas karta hai aur bech sakta hai, lekin words tez hote hain. ^ Jataka Tatva section K 167 =~2
+!if {Mars+Jupiter} :: Insaan intelligent hota hai, achha bolta hai aur sahi baat ke liye ladta hai. ^ Saravali 15.14 =+2
+!if {Mars+Venus} :: Insaan ko strong attraction feel hota hai aur usmein skill hota hai, lekin love mein woh jaldi decide karta hai. ^ Saravali 15.15 =~2
+!if {Mars+Saturn} :: Kaam rukta aur chalta rehta hai, aur gussa andar rehta hai. Insaan machines ke saath achha hota hai. ~~ {Mars@3,6,10,11} ^ Hora Sara 23.19 =-2
+!if {Mercury+Jupiter} :: Insaan samajhdar, khush aur achha speaker hota hai, aur use music pasand ho sakta hai. ^ Saravali 15.17 =+2
+!if {Mercury+Venus} :: Insaan bahut sundar bolta hai, aur writing, design aur business mein achha hota hai. ^ Saravali 15.18 =+2
+!if {Mercury+Saturn} :: Insaan skill wala hota hai aur bareeki ka dhyan rakhta hai, lekin loan aur chinta par dhyan dena chahiye. ^ Saravali 15.19 =~2
+!if {Jupiter+Venus} :: Insaan ke paas padhai, comfort aur achha partner hota hai. ~! Do advisors do alag ray de sakte hain. ^ Saravali 15.20 =+2
+!if {Jupiter+Saturn} :: Insaan dheere dheere responsibility wali position tak jaata hai, aur uska naam hota hai. ^ Saravali 15.21 =+2
+!if {Venus+Saturn} :: Insaan art ya craft mein mehnat karta hai, lekin love der se aata hai. ^ Saravali 15.22 =~2
+!remember Do planets paas hon, to pair ke 2 points hain. Unke beech 12 degree se zyada distance ho, to 1 point ghata dijiye.
 ===
 ## Teen special cases
 %cards 1 || {p}Planet ke saath Rahu ya Ketu :: Rahu planet ko **badhata aur confuse karta hai**. Ketu use **kaatta hai aur gehra banata hai**. Rahu Chandra ke saath ho, to insaan bahut sochta hai. Ketu Chandra ke saath ho, to interest jaldi khatam hota hai, aur insaan meditation mein achha hota hai. || {r}Surya ke bahut paas ka planet :: Suraj ke paas wala star hume dikhta nahi. Usi tarah us planet ka apna rang chhup jaata hai. Poora rule Chapter 11 mein hai. || {g}Ek doosre ke signs mein do planets :: Sochiye ki Mangal Shukra ke sign mein hai, aur Shukra Mangal ke sign mein hai. Dono ne apni keys exchange kar li hain. Ise [[exchange|do planets ka ek doosre ke signs mein baithna; ise parivartan bhi kehte hain]] kehte hain. Isse dono houses jud jaate hain, aur woh aam taur par ek doosre ki help karte hain.
 ^ Exchange: Brihat Parashara Hora Shastra 13.4 aur 22.9-22.10 ke examples par based
 !example Rohan ke house 4 mein Chandra aur Rahu hain. Chandra 29 degrees par hai aur Rahu 11 degrees par. Gap 18 degrees hai, isliye asar halka hai. Woh raat mein thoda zyada sochta hai. Yeh koi illness nahi hai.
 !caution Kabhi mat kahiye, "Rahu aapke Chandra ke saath hai, isliye aapke mind mein kuch gadbad hai." Yeh sach nahi hai, aur isse log hurt hote hain.
+===
+## Kisi planet ke saath Rahu ya Ketu
+%list node-pairs
+!if {Rahu+Sun} :: Insaan bada naam chahta hai, aur father ya boss ko lekar questions hote hain. ^ Modern practice =-1
+!if {Rahu+Moon} :: Insaan zyada sochta hai, aur neend halki hoti hai. Sone se pehle ek shaant ghanta help karta hai. ~~ {Jupiter>Moon} ^ Modern practice =-1
+!if {Rahu+Mars} :: Insaan bahut himmat wala hota hai, lekin bina plan ke risk leta hai. ^ Modern practice =~1
+!if {Rahu+Mercury} :: Insaan technology aur nayi languages mein clever hota hai, lekin mind idhar udhar bhaagta hai. ^ Modern practice =~1
+!if {Rahu+Jupiter} :: Insaan purane beliefs par question karta hai aur bahut teachers se seekhta hai, lekin kabhi kabhi galat advisor par trust kar leta hai. ^ Modern practice =~1
+!if {Rahu+Venus} :: Insaan glamour aur alag tarah ke love ki taraf khincha jaata hai, lekin promise se pehle facts check karne chahiye. ^ Modern practice =~1
+!if {Rahu+Saturn} :: Kaam mein pressure aur achanak badlaav aate hain. Patience aur saaf papers insaan ko bachate hain. ^ Modern practice =-1
+!if {Ketu+Sun} :: Insaan ko lagta hai ki use koi dekhta nahi, aur woh credit maange bina achha kaam karta hai. ^ Modern practice =-1
+!if {Ketu+Moon} :: Insaan meditation mein achha hota hai, lekin interest jaldi kho deta hai. ^ Modern practice =~1
+!if {Ketu+Mars} :: Insaan ka skill bareek aur ekdum sahi hota hai, lekin gussa bina warning ke aata hai. ^ Modern practice =~1
+!if {Ketu+Mercury} :: Insaan ek subject mein bahut gehra jaata hai, lekin use samjhana mushkil lagta hai. ^ Modern practice =~1
+!if {Ketu+Jupiter} :: Insaan ka vyavhaar soft hota hai, aur faith sachcha hota hai. ^ Modern practice =+1
+!if {Ketu+Venus} :: Insaan chup chaap love karta hai, lekin partner ko door lag sakta hai. ^ Modern practice =~1
+!if {Ketu+Saturn} :: Life ki shuruaat dheemi hoti hai, lekin insaan steady aur simple ban jaata hai. ^ Modern practice =~1
+====
+## Special combinations: do lords saath
+Jab do houses ke lords saath baithte hain ya sign exchange karte hain, to do baatein ek story ban jaati hain. Yeh combinations aapke sabse zyada kaam aayenge.
+%list lord-pairs
+!combo {L1<>L2} :: Insaan apne naam aur apni mehnat se kamata hai. ^ Phaladeepika 6.34 =+4
+!combo {L1<>L4} :: Insaan ko apne decisions se ghar, vehicle aur shaanti milti hai. ^ Phaladeepika 6.34 =+4
+!combo {L1<>L5} :: Dimaag aur insaan ek hokar kaam karte hain, isliye padhai aur creative kaam mein success milti hai. ^ Phaladeepika 6.34 =+4
+!combo {L1<>L7} :: Insaan aur partner ek doosre ke liye jeete hain. Public ka kaam bhi insaan ko suit karta hai. ^ Phaladeepika 6.34 =+4
+!combo {L1<>L9} :: Luck insaan ke saath chalta hai, aur teachers darwaze kholte hain. ^ Phaladeepika 6.34 =+5
+!combo {L1<>L10} :: Insaan aur kaam ek ho jaate hain, aur log use usi kaam se jaante hain. ^ Phaladeepika 6.34 =+5
+!combo {L2<>L11} :: Income savings ban jaati hai, aur savings nayi income laati hain. ^ Brihat Parashara Hora Shastra 13.4 =+5
+!combo {L4<>L10} :: Ghar aur kaam ek doosre ko support karte hain. Property ka kaam ya ghar se kaam ho sakta hai. ^ Phaladeepika 6.34 =+4
+!combo {L9<>L10} :: Luck aur kaam haath milate hain, isliye insaan ko naam aur power milti hai. ^ Bhavartha Ratnakara 9.17 =+5
+!combo {L3<>L10} :: Insaan mehnat, writing ya selling se upar jaata hai, aur mehnat rukne par neeche aata hai. ^ Phaladeepika 6.33 =~4
+!combo {L1<>L6} :: Insaan hamesha kisi competition mein hota hai, aur body ko routine chahiye. ~~ {Jupiter>1} ^ Phaladeepika 6.33 =-4
+!combo {L7<>L12} :: Shaadi mein doori ya bhaari kharch hota hai, isliye clear plans zaroori hain. ~~ {Jupiter>7} ^ Phaladeepika 6.33 =-4
+!combo {L2<>L12} :: Paisa aata hai aur phir chala jaata hai. Mahine ke pehle din fixed saving karna zaroori hai. ~~ {Jupiter>2} ^ Phaladeepika 6.33 =-4
+!combo {L2+L11} :: Income aur savings milte hain, isliye paisa kai jagah se aa sakta hai. ^ Sarvartha Chintamani 3.69 =+4
+!combo {L1+L4} :: Insaan ko ghar ka comfort milta hai. ^ Sarvartha Chintamani 4.55 =+4
+!combo {L4+L10} :: Insaan kaam se achha ghar le sakta hai. ^ Sarvartha Chintamani 4.62 =+4
+!combo {L1+L7} :: Insaan ki shaadi mature partner se hoti hai, aur dono team ki tarah rehte hain. ^ Jataka Parijata 14.19 =+4
+!combo {L7+L9} :: Luck shaadi se ya partner ki family se badhta hai. ^ Nemichandra Shastri, Bharatiya Jyotish, p.295 =+4
+!combo {L9+L10} :: Insaan kaam mein upar jaata hai, aur faith aur kaam saath chalte hain. ^ Phaladeepika 6.37 =+5
+!combo {L5+L9} :: Knowledge aur luck judte hain, isliye paisa time ke saath badhta hai. ^ Uttara Kalamrita 4.28 =+4
+!remember House 6, 8 ya 12 ke lord ke saath exchange bojh laata hai. House 3 ke lord ke saath exchange upar neeche laata hai. Baaki sab exchange dono houses ki help karte hain (Phaladeepika 6.32-6.34).
 ===
 ## Lord, guest aur nazar ko saath use kijiye
 Ab aapke paas teen tools hain. Kisi bhi house ko padhne ke liye teeno use kijiye.
@@ -119,6 +207,7 @@ Ab aapke paas teen tools hain. Kisi bhi house ko padhne ke liye teeno use kijiye
 | Counting | Planet ka apna house 1 hai. |
 | Conjunction | Planets paas hon to asar gehra hota hai, aur 12 degrees ke baad halka. |
 | Exchange | Do planets signs exchange karte hain, to unke houses jud jaate hain. |
+| Points | Pair ke 2 points hain, nazar ka 1 point hai, aur do lords saath hon, to 4 ya 5 points hain. |
 ?? Shani house 2 mein hai. Woh kin houses ko dekhta hai? :: Houses 4, 8 aur 11 ko.
 ?? Guru house 12 mein hai. Woh kin houses ko dekhta hai? :: Houses 4, 6 aur 8 ko.
 ?? Shukra house 3 mein hai. Woh kis house ko dekhta hai? :: Sirf house 9 ko.

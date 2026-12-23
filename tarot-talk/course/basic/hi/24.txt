@@ -1,11 +1,11 @@
 @ch 24 | Pyaar, match making aur shaadi | Clients sabse zyada isi subject par poochte hain. Do dil hain, do families hain aur do charts hain. Isliye is subject ko sabse zyada pyaar aur care chahiye.
-@can shaadi mein khushi, delay aur time padhna; match making ke 36 points samajhna; do charts ko chhah tareekon se compare karna; ek dosh ki wajah se match ko kabhi mana na karna
+@can shaadi mein khushi, delay aur time padhna; match making ke 36 points samajhna; do charts ko chhe tarikon se compare karna; ek dosh ki wajah se match kabhi mana na karna; exact condition list se khushi aur delay ko weigh karna
 ## Client kya poochta hai
 %cards 3 || {p}"Meri shaadi kab hogi?" :: Time ka ek window dijiye. || {b}"Yeh match kaisa hai?" :: Match making kijiye. || {r}"Kya woh wapas aayenge?" :: Yeh doosre insaan ka decision hai. Apne client ki strength ki baat kijiye.
 !caution Teen rules hain. 1. **Ek dosh** ki wajah se kisi match ko mana mat kijiye. // 2. "Divorce ho jaayega" ya "Aapke life partner ko khatra hai" kabhi mat kahiye. // 3. Rishte mein violence ya darr ho, to remedy mat dijiye. Help dijiye. Family, police 112 aur women's helpline 181 ke baare mein bataiye.
 ===
 ## Kahan dekhna hai
-%kundli s=235 houses hl=7b,5p,2y,4b,8n f=14 || **House 7 (blue)** life partner aur shaadi hai. // **House 5** pyaar hai, aur **house 2** nayi family. // **House 4** ghar ki shaanti hai. **House 8** deep closeness aur sasural hai. // **Natural ruler** Shukra hai. Guru ko bhi dekhiye. // **Zoom chart** D9 hai, aur uska house 7.
+%kundli s=235 houses hl=7b,5p,2y,4b,8n f=14 || **House 7 (blue)** life partner aur shaadi hai. // **House 5** pyaar hai, aur **house 2** nayi family. // **House 4** ghar ki shaanti hai. **House 8** deep closeness aur in-laws hai. // **Natural ruler** Shukra hai. Guru ko bhi dekhiye. // **Zoom chart** D9 hai, aur uska house 7.
 !rule Phaladeepika 15.17 aur 15.16 :: House 7 ka natural ruler Shukra hai. Woh life partner, pyaar aur comfort dikhata hai. ~n Common tradition mein woman ke chart mein Guru ko bhi husband ka natural ruler maante hain. Isliye har client ke liye dono planets dekhiye.
 ### Pyaar se shaadi tak
 %flow House 5 :: Yeh pyaar hai. > House 7 :: Yeh shaadi hai. > House 2 :: Yeh nayi family hai. > House 4 :: Yeh shaant ghar hai.
@@ -26,34 +26,77 @@
 !remember Pehle ke time mein 25 ki age mein shaadi ko late kehte the. Aaj yeh late nahi hai. B. V. Raman bhi likhte hain (volume 2, p.32) ki "early" ya "late" kehne se pehle aaj ka time dekhna chahiye.
 ====
 ## House 7 ka lord kahan baitha hai
-| House | Lord strong ho to kya dikhta hai |
-| 1 | Life partner wise hota hai, aur ho sakta hai insaan use pehle se jaanta ho. |
-| 2 | Shaadi family aur paise ko saath laati hai. |
-| 3 | Match bhai-behen ya neighbours ke through aata hai, aur baat karne ki himmat chahiye. |
-| 4 | Ghar khush rehta hai, aur padhai, vehicle aur comfort milta hai. |
-| 5 | Match pyaar se aata hai, aur life partner achhi family se hota hai. |
-| 6 | Roz ke kaam par friction ho sakta hai, isliye kaam baant lijiye. |
-| 7 | Life partner ki respect hoti hai, aur rishta apne pairon par khada rehta hai. |
-| 8 | Match relatives ke through aata hai. Paise ki baat saaf rakhiye. |
-| 9 | Shaadi ke baad luck khulta hai, aur achhi salah milti hai. |
-| 10 | Life partner kaam karta hai, aur career mein help karta hai. |
-| 11 | Life partner achhi family se hota hai, aur friend jaisa hota hai. |
-| 12 | Life partner door ki jagah se hota hai. Ek doosre ko time dijiye. |
-^ Houses 1, 4, 5, 7, 8, 9, 10 aur 11 ke liye B. V. Raman, How to Judge a Horoscope 2, p.9-11. Baaki Brihat Parashara Hora Shastra 24 aur houses ke subjects se, soft words mein.
-!caution B. V. Raman likhte hain (volume 2, p.12) ki is table ko seedhe apply mat kijiye, aur pehle poore chart ka weight kijiye. Purani books houses 6 aur 12 ke baare mein bahut harsh hain. Woh words client tak mat le jaaiye.
+%list spouse-lord
+!if {L7@1} :: Partner samajhdar hota hai, aur ho sakta hai ki insaan use pehle se jaanta ho. ^ B. V. Raman, How to Judge a Horoscope 2, p.9 =+3
+!if {L7@2} :: Shaadi family aur paise ko saath laati hai. ^ Brihat Parashara Hora Shastra 24.74 =+3
+!if {L7@3} :: Match bhai-behen ya padosiyon ke through aata hai, aur baat karne ke liye himmat chahiye. ^ Brihat Parashara Hora Shastra 24.75 =~3
+!if {L7@4} :: Ghar khush hota hai, aur padhai, vehicle aur comfort milta hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.9 =+3
+!if {L7@5} :: Match love se aata hai, aur partner achhi family se hota hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.10 =+3
+!if {L7@6} :: Roz ke kaam par khinchav ho sakta hai, isliye couple ko kaam baant lena chahiye. ~~ {benefic>L7} ^ Brihat Parashara Hora Shastra 24.78 =-3
+!if {L7@7} :: Partner ki respect hoti hai, aur rishta apne pairon par khada hota hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.10 =+3
+!if {L7@8} :: Match relatives ke through aata hai. Paise ki baat saaf rehni chahiye. ~~ {benefic>L7} ^ B. V. Raman, How to Judge a Horoscope 2, p.10 =-3
+!if {L7@9} :: Shaadi ke baad luck khulta hai, aur achhi advice milti hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.11 =+3
+!if {L7@10} :: Partner kaam karta hai, aur insaan ke career mein help karta hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.11 =+3
+!if {L7@11} :: Partner achhi family se hota hai, aur friend jaisa hota hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.11 =+3
+!if {L7@12} :: Partner door ki jagah se hota hai. Couple ko ek doosre ke liye time plan karna chahiye. ~~ {benefic>L7} ^ Brihat Parashara Hora Shastra 24.84 =-3
+!caution B. V. Raman likhte hain (volume 2, p.12) ki in lines ko seedha apply nahi karna chahiye, pehle poora chart weigh karna chahiye. Purani books house 6 aur 12 ke baare mein bahut harsh hain. Woh words client tak mat le jaaiye.
 ====
 ## House 7 mein baitha planet aur life partner ka nature
-| Planet | Life partner kaisa hota hai | Rishte ke liye salah |
-| Surya | Life partner ki respect hoti hai aur use travel pasand hota hai. | Apna ego ghar ke bahar chhodiye. |
-| Chandra | Life partner friendly aur emotional hota hai. | Har mood ko dil par mat lijiye. |
-| Mangal | Life partner energetic hota hai aur seedhi baat karta hai. | Bahas mein ek break lijiye. |
-| Budh | Life partner bahut baat karta hai aur business mein tez hota hai. | Joke se kisi ka dil mat dukhaiye. |
-| Guru | Life partner kind hota hai aur salah deta hai. | Har baat ko lecture mat banaiye. |
-| Shukra | Life partner ko beauty pasand hoti hai aur woh pyaar dikhata hai. | Kharch par nazar rakhiye. |
-| Shani | Life partner responsible aur thoda serious hota hai. | Hasne ke liye time nikaliye. |
-| Rahu | Life partner alag sochta hai ya uska background alag hota hai. | Family ko dheere dheere samjhaiye. |
-| Ketu | Life partner shaant aur spiritual hota hai. | Pyaar se poochiye, aur use bolne dijiye. |
-^ Surya, Chandra, Budh aur Guru ke liye B. V. Raman, How to Judge a Horoscope 2, p.16-17. Baaki planet ke nature se (Chapter 5).
+%list spouse-planet
+!if {Sun@7} :: Partner ki respect hoti hai, aur use travel pasand hai. Dono ko ego ghar ke bahar chhodna chahiye. ^ B. V. Raman, How to Judge a Horoscope 2, p.16 =~2
+!if {Moon@7} :: Partner friendly aur emotional hota hai. Insaan ko har mood dil par nahi lena chahiye. ^ B. V. Raman, How to Judge a Horoscope 2, p.16 =+2
+!if {Mars@7} :: Partner mein energy hoti hai, aur woh seedha bolta hai. Couple ko behas mein break chahiye. ~~ {Jupiter>7} ^ Phaladeepika 8.8 =-2
+!if {Mercury@7} :: Partner bahut baat karta hai, aur business mein tez hota hai. Mazaak se dil nahi dukhna chahiye. ^ B. V. Raman, How to Judge a Horoscope 2, p.17 =+2
+!if {Jupiter@7} :: Partner kind hota hai aur advice deta hai. Har baat lecture nahi banni chahiye. ^ B. V. Raman, How to Judge a Horoscope 2, p.17 =+2
+!if {Venus@7} :: Partner ko beauty pasand hai, aur woh love dikhata hai. Couple ko kharch par dhyan dena chahiye. ^ Phaladeepika 10.6 =+2
+!if {Saturn@7} :: Partner responsible aur thoda serious hota hai. Couple ko hansne ka time nikaalna chahiye. ~~ {Jupiter>7} ^ P. N. Oak, Jyotish Swayam Shikshak, p.182 =-2
+!if {Rahu@7} :: Partner alag sochta hai ya uska background alag hai. Insaan ko family ko yeh dheere dheere samjhana chahiye. ~~ {Jupiter>7} ^ Modern practice =-2
+!if {Ketu@7} :: Partner shaant aur spiritual hota hai. Insaan ko pyaar se poochna chahiye, aur use bolne dena chahiye. ~~ {Jupiter>7} ^ Modern practice =-2
+===
+## Condition list: khushi, delay aur love
+%list marriage-signals
+!if {L7=exalted or L7=own} House 7 ka lord own ya exalted sign mein hai :: Shaadi se poori khushi milti hai. ~~ {L7=combust} ~~ {L7@6,8,12} ^ Brihat Parashara Hora Shastra 18.1 =+3
+!if {L7=debilitated} :: Shuru mein rishte ke liye zyada mehnat lagti hai. ~~ {Jupiter>L7} ^ Phaladeepika 15.3 =-3
+!if {L7=combust} :: Partner ki wishes chhupi rehti hain, isliye dono ko ek doosre se khulkar poochna chahiye. ~~ {Jupiter>L7} ^ Phaladeepika 15.3 =-1
+!if {Jupiter>L7} :: Partner respect wala hota hai, aur achhi advice shaadi ko bachati hai. ^ Brihat Parashara Hora Shastra 18.4-5 =+1
+!if {Venus>L7} :: Rishte mein love aur respect bani rehti hai. ^ Brihat Parashara Hora Shastra 18.4-5 =+1
+!if {Saturn>L7} :: Shaadi der se hoti hai, aur delay ke baad tikti hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.26 =~1
+!if {Mars>L7} :: Partner seedha bolta hai, isliye words ka dhyan rakhna chahiye. ^ Phaladeepika 15.3 =-1
+!if {Jupiter>7} :: Shaadi ko protection milta hai. ^ Phaladeepika 15.1 =+1
+!if {Venus>7} :: Attraction aur care zinda rehte hain. ^ Phaladeepika 15.1 =+1
+!if {Saturn>7} :: Shaadi der se hoti hai, lekin der ka matlab "kabhi nahi" nahi hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.26 =-1
+!if {Mars>7} :: Dono ki baatcheet mein heat hoti hai. ^ Phaladeepika 15.1 =-1
+!if {Saturn>Venus or Venus+Saturn} Shani Shukra ko dekhta hai ya uske saath baitha hai :: Love dheere dikhta hai aur lambe time tak rehta hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.26 =~1
+!if {L6@7 or L8@7 or L12@7} House 6, 8 ya 12 ka lord house 7 mein hai :: Shaadi jaldi nahi hoti, aur roz ki baaton ke liye plan chahiye. ~~ {Jupiter>7} ^ B. V. Raman, How to Judge a Horoscope 2, p.26 =-2
+!if {L5@7} :: Love shaadi ban sakta hai, aur bachche khushi dete hain. ^ Brihat Parashara Hora Shastra 24.55 =+2
+!if {L1@7} :: Insaan partner ko bahut importance deta hai, aur partner ka nature achha hota hai. ^ Mansagari 3.L1.7 =+2
+!if {L2@7} :: Partner paisa save karne mein help karta hai. ^ Hora Ratnam 7e.7 =+2
+!if {L9@7} :: Luck aur achhe bade log shaadi ko support karte hain. ^ Nemichandra Shastri, Bharatiya Jyotish, p.295 =+2
+!if {Venus=strong} :: Insaan ko love dena aur lena aata hai. ^ Phaladeepika 15.17 =+1
+!if {Venus=weak} :: Insaan love mein zyada expect karta hai ya kam bolta hai. ~~ {Jupiter>Venus} ^ Phaladeepika 15.17 =-1
+### Special combinations
+%list marriage-combinations
+!combo {L5+L7} :: Yeh love marriage ka saaf signal hai. ^ Phalit Rajendra p.143 =+4
+!combo {L1+L7} :: Dono team ban jaate hain, aur shaadi jaldi ho sakti hai. ^ Jataka Tatva section K 125 =+4
+!combo {L1<>L7} :: Dono partners ek doosre ke liye jeete hain. Dono ko apni life bhi rakhni chahiye. ^ Phaladeepika 6.34 =+4
+!combo {L5<>L7} :: Love aur shaadi ek hi rasta ban jaate hain. ^ Phaladeepika 6.34 =+4
+!combo {L7+Jupiter & L7@1,4,5,7,9,10} House 7 ka lord Guru ke saath angle ya trine mein baitha hai :: Partner samajhdar aur caring hota hai, aur family khushi se badhti hai. ^ Brihat Parashara Hora Shastra 18.4-5 =+5
+!combo {L7+Venus & !malefic>L7} House 7 ka lord Shukra ke saath baitha hai, aur koi malefic unhe nahi dekhta :: Insaan ka ek gehra rishta hota hai. ^ Bhavartha Ratnakara 6.1 =+5
+!combo {Moon@7 & Jupiter>7 or Moon@7 & Jupiter@7} Chandra house 7 mein hai, aur Guru wahan baitha hai ya use dekhta hai :: Shaadi mein shaanti hoti hai. ~~ {Jupiter=weak} ^ B. V. Raman, How to Judge a Horoscope 2, p.18 =+4
+!combo {Venus+Jupiter} :: Insaan ko achha partner milta hai, aur love respect ke saath aata hai. ^ Saravali 15.20 =+4
+!combo {Venus+Mars & !Jupiter>Venus} Shukra aur Mangal saath baithe hain, aur Guru unhe nahi dekhta :: Attraction strong aur tez hota hai. Insaan ko pehle kuch hafton mein decide nahi karna chahiye. ^ Jataka Tatva section R 40 =~4
+!combo {Venus+Rahu} :: Insaan ko alag background wala koi pasand aata hai. Sach aur patience zaroori hain. ~~ {Jupiter>Venus} ^ Modern practice =~4
+!combo {Mars@7 & Saturn>7 or Mars@7 & Saturn@7} Mangal house 7 mein hai, aur Shani wahan baitha hai ya use dekhta hai :: Heat aur delay saath aate hain, isliye couple ko guide karne ke liye koi calm bada insaan chahiye. ~~ {Jupiter>7} ^ Phaladeepika 15.3 =-4
+!combo {L7@6,8,12 & !benefic>L7} House 7 ka lord house 6, 8 ya 12 mein hai, aur koi benefic use nahi dekhta :: Rishte ko saaf duties, time aur paise par honest baat chahiye. ^ Phaladeepika 15.3 =-4
+!combo {L7=strong & Venus=strong & Jupiter=strong} House 7 ka lord, Shukra aur Guru, teeno strong hain :: Shaadi ko teen taraf se pakka support hai. ^ Phaladeepika 15.25 =+5
+!combo {dasha=L7 & dasha=Venus} House 7 ke lord ki dasha aur Shukra ki dasha saath chal rahi hai :: Yeh shaadi ke liye strong window hai. ^ Phaladeepika 10.12-10.14 =+5
+===
+### Dev aur Tara taraazu par
+**Yeh table Dev ke chart ki hai.**
+%reading chart=dev list=spouse-lord,spouse-planet,marriage-signals,marriage-combinations
+**Yeh table Tara ke chart ki hai.**
+%reading chart=tara list=spouse-lord,spouse-planet,marriage-signals,marriage-combinations
+Is match ka weak point Dev ke chart mein hai, kyunki uske house 7 ka lord house 6 mein hai. Tara ke chart mein bahut support hai. Is chapter ke example mein aap dono charts poore padhenge.
 ===
 ## Shaadi kab hogi? Chaar clocks
 %steps **Mahadasha ya antardasha** :: Yeh us planet ki hoti hai jo house 7 mein baitha ho, use dekhta ho ya uska owner ho. Yeh Shukra ya Chandra ki bhi ho sakti hai. || **Guru ka transit** :: Birth chart mein house 7 ke lord ka sign lijiye. Guru usse house 1, 5 ya 9 mein aata hai, ya house 7 ko dekhta hai. || **House 1 ke lord ka transit** :: Woh house 7 ke sign mein aata hai, aur isse ek chhota window khulta hai. || **Age aur situation** :: Dekhiye ki client ready hai ya nahi, aur family mein baat chal rahi hai ya nahi.
@@ -101,6 +144,27 @@ Sirf 36 points dekhna aisa hai jaise ghar ka sirf darwaza dekhkar use khareed le
 | 0 se 2 | "Is match ko zyada mehnat chahiye. Pehle in cheezon par khulkar baat kijiye." |
 !rule Prasna Marga 21.54-55 :: Jab do log ek doosre se sachcha pyaar karte hain, to yahi sabse bada match hai, chahe doosre matches na milein. ~! Book sachche pyaar ki baat karti hai. Woh darr ya pressure wale rishte ki baat nahi karti.
 ===
+## Condition list: do charts saath mein
+%list match-signals | Gun milan aur dono Chandra
+!if Total 36 mein se 28 ya zyada hai :: Mind aur habits achhe se milte hain. ^ Jyotishsar p.100 =+3
+!if Total 36 mein se 18 se 27 hai :: Match theek hai. ^ Jyotishsar p.100 =+2
+!if Total 36 mein se 18 se kam hai :: Match ke liye dono poore charts dhyan se dekhne chahiye. ~~ Dono Chandra signs ke lords friends hain. ^ Jyotishsar p.100 =-3
+!if Bhakoot 0 points deta hai :: Couple ko ghar aur paise ka plan chahiye. ~x Dono Chandra signs ka lord ek hi hai, ya unke lords friends hain. ^ Common tradition =-2
+!if Nadi 0 points deta hai :: Couple ko shaadi se pehle normal health check-up karana chahiye. ~x Nakshatra ek hi hai lekin pada alag hain, ya sign ek hi hai lekin nakshatra alag hain. ^ Common tradition =-2
+!if Dono Chandra signs ek doosre se house 1 aur 7 mein hain :: Dono ek doosre ko attract karte hain aur ek doosre ko poora karte hain. ^ Common tradition =+2
+!if Dono Chandra signs ek hi hain :: Dono ek doosre ko bina bole samajhte hain. ~~ Dono ek hi time par udaas ya gusse mein hote hain. ^ Common tradition =+2
+!if Dono Lagna ke lords friends hain :: Dono team ki tarah achha kaam karte hain. ^ Common tradition =+1
+!if Ek ka Shukra doosre ke Lagna ya Chandra sign mein hai :: Pyaar aur attraction hota hai. ^ Modern practice =+1
+!if Ek ka Shani doosre ke Chandra sign mein hai :: Ek partner ko lagta hai ki use judge kiya ja raha hai, isliye kind words zaroori hain. ^ Modern practice =-1
+!if Sirf ek insaan manglik hai, aur kisi rule se cancel nahi hota :: Ek mein doosre se zyada heat hai, isliye dono ko pause lena seekhna chahiye. ^ Jyotishsar p.90 =-2
+!if Dono manglik hain, ya dosh cancel hai :: Dono ki energy barabar hai. ^ Jyotishsar p.90 =+2
+%list match-combinations | Match ke special combinations
+!combo Total 18 ya zyada hai, aur dono charts mein house 7 achha hai :: Match achha hai, aur chhote dosh ise decide nahi karte. ^ B. V. Raman, How to Judge a Horoscope 2, p.66 =+5
+!combo Total 18 se kam hai, lekin dono charts mein house 7 achha hai :: Charts number se zyada important hain, isliye match phir bhi chal sakta hai. ^ B. V. Raman, How to Judge a Horoscope 2, p.66 =+4
+!combo Total zyada hai, lekin dono charts mein house 7 weak hai :: Shuruaat meethi hoti hai, aur roz ki life mein mehnat lagti hai. Couple ko pehle paise, kaam aur parents par baat karni chahiye. ^ B. V. Raman, How to Judge a Horoscope 2, p.66 =-4
+!combo Dono ek doosre se sachcha love karte hain, aur baaki matches nahi milte :: Unka love hi sabse bada match hai. ~x Rishte mein darr ya pressure hai. ^ Prasna Marga 21.54-55 =+5
+!combo Shaadi ke time dono house 6, 8 ya 12 ke lord ki dasha mein hain :: Pehle kuch saal bhaari hote hain, isliye couple ko chhota budget aur achhe friends rakhne chahiye. ^ Common tradition =-4
+===
 ## Example: Dev aur Tara
 Dono families ne poocha, "Kisi ne hume Nadi dosh aur Mangal dosh bataya hai. Hum kya karein?"
 %kundli s=230 chart=dev hl=7b f=13 || **Dev** 33 saal ka hai, aur Lagna Sagittarius hai. // Uska nakshatra Revati, pada 1 hai. // House 7 khaali hai. Uska lord Budh house 6 mein combust hai. // Uski mahadasha Shukra ki hai.
@@ -141,6 +205,9 @@ Dono ka Chandra Pisces mein, Revati mein hai. Dono log kind aur emotional hain. 
 | June 2027 se | Shukra aur Shani ka time hai, jo responsibility laata hai. | February 2028 tak Surya aur Rahu ka time hai. |
 | February se December 2028 | Shani ka time chalta rehta hai. | Surya aur Guru ka time hai, jo calm hai. |
 June se November 2027 tak Guru ka transit Leo mein hai. Wahan se woh Tara ke chart ka house 7 dekhta hai.
+### Match taraazu par
+%reading list=match-signals,match-combinations rows=1,5,7,8,12,13 off=5
+Nadi wali line 5 ko 0 points milte hain, kyunki dosh cancel hai.
 ====
 ### Dono families ke liye answer
 | Step | Result |

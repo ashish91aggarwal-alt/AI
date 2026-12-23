@@ -1,6 +1,6 @@
 @level 4 | Chart padhiye | Aapke paas saare pieces hain. Is level mein aap unhe jodna aur ek poori story batana seekhenge. | har question ko saat fixed steps mein padhna; jab signals agree na karein tab decide karna; birth time exact na ho tab bhi honestly kaam karna; ek poora chart shuru se end tak padhna
 @ch 19 | Saat steps | Har question aur har client ke liye yahi saat steps use kijiye. Inke saath aap kabhi atkenge nahi.
-@can kisi bhi question ko saat steps mein todna; teen votes count karna aur batana ki aap kitne sure hain; do minute mein ek saaf answer taiyar karna
+@can kisi bhi question ko saat steps mein baantna; teen votes count karna aur batana ki aap kitne sure hain; do minute mein ek clear answer taiyar karna; ek chhoti condition list use karna jo har question ke liye kaam karti hai
 ## Doctor bhi aise hi kaam karta hai
 !picture Achha doctor aapke andar aate hi medicine nahi likhta. Pehle woh sunta hai, phir pulse check karta hai, phir reports padhta hai, aur tab bolta hai. Order fixed hota hai, isliye galtiyan kam hoti hain. Hamare order mein saat steps hain.
 %steps **House** :: Question kis house ka hai? || **House ka lord** :: Woh kahan baitha hai, aur kitna strong hai? || **House mein planets** :: Wahan kaun se planets baithe hain, aur kaun se use dekhte hain? || **Natural ruler** :: Is subject ka ruler planet kaisa hai? || **Zoom chart** :: Kya D9, D10 ya D7 haan kehta hai? || **Dasha aur transit** :: Kya time support kar raha hai? || **Answer aur confidence** :: Ek line boliye, aur bataiye ki aap kitne sure hain.
@@ -53,6 +53,40 @@ Chapter 18 yaad kijiye. Shaadi ke liye D9, kaam ke liye D10 aur bachchon ke liye
 | 0 ya 1 | Low | "Abhi yeh pakka nahi dikhta. Pehle yeh kaam kijiye." |
 ^ Half "haan" ko "haan" count mat kijiye
 ===
+## Condition list: har question ke liye
+Houses aur lords ki lists ek topic ke baare mein batati hain. Yeh list **kisi bhi** topic ke liye kaam karti hai. "House" ki jagah apne question ka house rakhiye.
+%list seven-steps | Step 2 se 5: wahan kya hai
+!if House ka lord score card par strong hai :: Owner kaam kar sakta hai, isliye baat aage badhti hai. ^ Phaladeepika 15.1 =+3
+!if House ka lord score card par weak hai :: Baat ko time, help aur plan chahiye. ~~ Guru is lord ko dekhta hai. ^ Phaladeepika 15.3 =-3
+!if House ka lord house 2 ya 11 mein hai :: Is baat se paisa ya gain aata hai. ^ Brihat Parashara Hora Shastra 11.14-16 =+3
+!if House ka lord house 3 mein hai :: Insaan mehnat karta hai, tab result aata hai. ^ Brihat Parashara Hora Shastra 11.14-16 =~3
+!if House mein benefic hai :: Baat aasaan lagti hai, aur log help karte hain. ~~ Benefic score card par weak hai. ^ Phaladeepika 15.1 =+2
+!if House mein malefic hai, aur house 3, 6, 10 ya 11 hai :: Is baat mein insaan ladta hai aur jeetta hai. ^ Uttara Kalamrita 4.16 =+2
+!if Kisi doosre house mein malefic hai :: Baat mein mehnat aur patience lagta hai. ~~ Guru house ko dekhta hai. ^ Phaladeepika 15.5 =-2
+!if Benefic house ko dekhta hai :: Baat ko protection milta hai. ^ Phaladeepika 15.1 =+1
+!if Malefic house ko dekhta hai :: Baat par bahar se pressure aata hai. ^ Phaladeepika 15.1 =-1
+!if House mein baitha planet is Lagna ke liye supportive hai :: Is baat mein help sachchi hai, aur insaan us par trust kar sakta hai. ^ Brihat Parashara Hora Shastra 34.2-7 =+1
+!if House mein baitha planet is Lagna ke liye testing hai :: Planet help karta hai, lekin badle mein kuch maangta hai. ^ Brihat Parashara Hora Shastra 34.2-7 =-1
+!if Topic ka natural ruler strong hai :: Insaan life ke is hisse ko enjoy kar sakta hai. ^ Phaladeepika 15.25 =+1
+!if Topic ka natural ruler weak hai :: Cheez milti hai, lekin uski khushi chhoti hoti hai. ^ Phaladeepika 15.25 =-1
+!if Zoom chart mein house ka lord own ya exalted sign mein hai :: Support lambe time tak rehta hai. ^ Phaladeepika 3.3 =+1
+!if Zoom chart mein house ka lord debilitated hai :: Baat bahar se jitni strong dikhti hai, andar utni nahi hai. ^ Deva Keralam II, 29 =-1
+%list seven-steps-time | Step 6: kya time aa gaya hai?
+!if Mahadasha house ke lord ki hai :: Life mein is baat ka yeh main time hai. ^ Brihat Parashara Hora Shastra 47 =+3
+!if Antardasha house ke lord ki hai :: In mahinon mein baat active hoti hai. ^ Brihat Parashara Hora Shastra 47 =+3
+!if Dasha us planet ki hai jo is house mein baitha hai :: Insaan ko ab is baat mein kaam karna padta hai. ^ Brihat Parashara Hora Shastra 47 =+2
+!if Dasha topic ke natural ruler ki hai :: Topic mind mein rehta hai, aur events usi se aate hain. ^ Phaladeepika 15.25 =+1
+!if Dasha ka house se koi connection nahi hai :: Abhi is baat mein kuch bada nahi hota. ^ Common tradition =-2
+!if Guru ka transit house mein hai ya use dekhta hai :: Is baat mein ek darwaza khulta hai. ^ Phaladeepika 26 =+1
+!if Shani ka transit house mein hai ya use dekhta hai :: Baat serious ho jaati hai aur discipline maangti hai. ^ Phaladeepika 26 =~1
+%list seven-steps-combinations | Har question ke special combinations
+!combo House, uska lord aur uska natural ruler, teeno strong hain :: Is baat mein insaan ko khushi milti hai. ^ Phaladeepika 15.25 =+5
+!combo House, uska lord aur uska natural ruler, teeno weak hain :: Baat mushkil hai, aur doosra plan zaroori hai. ~~ Guru house ko ya uske lord ko dekhta hai. ^ Phaladeepika 15.6 =-5
+!combo House ka lord strong hai, aur uski dasha chal rahi hai :: Baat ab poori ho sakti hai. ^ Brihat Parashara Hora Shastra 47 =+5
+!combo House ka lord weak hai, aur uski dasha chal rahi hai :: Baat saamne aati hai aur patience sikhati hai. Insaan ko step by step chalna chahiye. ^ Brihat Parashara Hora Shastra 47 =-4
+!combo Dasha ka connection hai, aur Guru aur Shani dono ka transit house ko ya uske lord ko touch karta hai :: Kai saalon mein is baat ke liye yeh sabse achhi window hai. ^ Common tradition =+5
+!combo Birth chart haan kehta hai, aur dasha ka connection nahi hai :: Baat ho sakti hai, lekin baad mein. Agli connected antardasha dhoondhiye. ^ Common tradition =~4
+===
 ## Ek poora example: "Kya Rohan apni job change karega?"
 %kundli s=245 chart=rohan hl=10b,7b f=13 || Question **kaam** ka hai. // Main house **10** hai, jo blue hai. // Uska lord Guru house **7** mein hai, jo bhi blue hai. // Ab saat steps par chaliye.
 | Step | Kya mila | Kya yeh achha hai? |
@@ -84,7 +118,7 @@ Dekhiye ki is answer mein kya kya hai.
 | 5. Zoom chart | | |
 | 6. Dasha, transit | | |
 | 7. Votes aur ek line | | |
-===
+====
 ## Quick guide: Chapter 19
 %flow 1 House > 2 Lord > 3 Wahan ke planets > 4 Natural ruler
 %flow 5 Zoom chart > 6 Dasha, transit > 7 Answer, confidence
@@ -98,4 +132,4 @@ Dekhiye ki is answer mein kya kya hai.
 ?? House khaali ho, to kya dekhenge? :: Uska lord dekhenge.
 ?? Do votes haan kehte hain. Confidence kya hai? :: Confidence Medium hai.
 ?? Half "haan" ko kaise count karte hain? :: Use "haan" count nahi karte.
-?? Sasural ka main house kaun sa hai? :: House 8 hai.
+?? In-laws ka main house kaun sa hai? :: House 8 hai.
