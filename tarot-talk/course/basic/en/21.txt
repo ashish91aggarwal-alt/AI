@@ -1,5 +1,5 @@
 @ch 21 | When the time of birth is not exact | Every third client will say, "I do not remember the time." You can still help on that day, and you can be honest.
-@can test how exact a time is; know clearly what you can say and what you cannot; do a full reading from the Moon
+@can test how exact a time is; know clearly what you can say and what you cannot; do a full reading from the Moon; use a condition list that does not need a rising sign
 ## How much difference it makes
 %dasha Saturn, Jupiter, Rahu, Ketu:4:same all day:#2f6b4f;Sun, Mercury, Venus, Mars:3:same all day:#22379a;Moon:2:can change:#a07a14;Rising sign:1:2 hours:#a5331b
 !remember When the time is wrong, the **rising sign** and all the **houses** change first. The signs of the planets usually stay the same.
@@ -32,6 +32,29 @@
 | Houses of zoom charts | Do not use them. | None |
 !example **What to tell the client:** "Your time is not certain, so today we will not go deep into the houses. We will only talk about what your Moon and planets show clearly."
 !caution The Moon also changes its sign in about two and a quarter days. If it changed on the day of birth, and the time is not known, there can be two possible Moon signs. Check the app with 12:05 AM and also with 11:55 PM.
+===
+## Condition list: a reading without the time of birth
+Every line of this list uses only the signs of the planets and the houses from the Moon. You can use it when the client does not know the time.
+%list from-the-moon
+!if {Jupiter@Moon2,5,7,9,11} :: The person gets help in money, study or relationships. ^ Phaladeepika 10.1 and 6.4 =+2
+!if {Venus@Moon4,5,7} :: The person has warmth in the home and in love. ^ Phaladeepika 10.1 and 6.4 =+2
+!if {Saturn@Moon7} :: Marriage comes with duty, and it grows steady with age. ^ Phaladeepika 10.1 and 6.4 =~2
+!if {Mars@Moon7} :: Arguments start quickly in a relationship, so the person needs a pause. ~~ {Jupiter>Mars} ^ Phaladeepika 10.1 and 6.4 =-2
+!if {Rahu@Moon7 or Ketu@Moon7} Rahu or Ketu is in house 7 from the Moon :: The partner can be very different from the person, so both need time to understand each other. ^ Phaladeepika 10.1 and 6.4 =~2
+!if {Saturn@Moon4} :: The mind carries the worries of the home. A fixed time for rest helps. ^ Phaladeepika 10.1 and 6.4 =-2
+!if {Sun@Moon10} :: The person succeeds in the work that they begin. ^ Jataka Parijata 15.55 =+2
+!if {Mars@Moon10} :: The person works fast, but should think before a big step. ^ Jataka Parijata 15.55 =~2
+!if {Mercury@Moon10} :: The person earns through learning and skill. ^ Jataka Parijata 15.55 =+2
+!if {Jupiter@Moon10} :: The person gets a respected position. ^ Jataka Parijata 15.55 =+2
+!if {Venus@Moon10} :: The work brings comfort and pleasure. ^ Jataka Parijata 15.55 =+2
+!if {Saturn@Moon10} :: The work feels heavy, and the position comes after patience. ^ Jataka Parijata 15.55 =-2
+!if {Moon=strong} :: The mind is a support, so the person recovers quickly. ^ Saravali 5.25 =+1
+!if {Moon=weak} :: The mood changes easily, so the person needs rest and good company. ^ Saravali 5.27 =-1
+!combo {Jupiter@Moon3,6,10,11 & Venus@Moon3,6,10,11 & Mercury@Moon3,6,10,11} Jupiter, Venus and Mercury are all in houses 3, 6, 10 or 11 from the Moon :: The person collects a lot of money with time. ^ Saravali 13.32 =+5
+!combo Two benefics are in houses 3, 6, 10 or 11 from the Moon :: The person has a good and steady income. ^ Saravali 13.32 =+4
+!combo {Saturn@Moon1,4,7,10 & Moon=weak} Saturn is in house 1, 4, 7 or 10 from the Moon, and the Moon is weak :: The mind carries too much. The person should share the load and not decide at night. ~~ {Jupiter>Moon} ^ Phaladeepika 10.1 and 6.4 =-4
+### Rohan from the Moon, weighed
+%reading chart=rohan list=from-the-moon
 ===
 ## Your turn
 A client says, "I was born on 6 December 1996 in Lucknow, in the evening, at about 7 o'clock."

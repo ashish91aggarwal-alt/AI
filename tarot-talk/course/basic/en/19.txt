@@ -1,6 +1,6 @@
 @level 4 | Read a chart | You have all the pieces. In this level you will learn to join them and tell one complete story. | read every question in seven fixed steps; decide when the signals do not agree; work honestly even when the time of birth is not exact; read one whole chart from start to end
 @ch 19 | The seven steps | Use these same seven steps for every question and every client. With them you will never be stuck.
-@can break any question into seven steps; count three votes and say how sure you are; prepare one clear answer in two minutes
+@can break any question into seven steps; count three votes and say how sure you are; prepare one clear answer in two minutes; use one short condition list that works for every question
 ## A doctor works like this too
 !picture A good doctor does not write a medicine as soon as you walk in. First they listen, then they check your pulse, then they read the reports, and only then they speak. The order is fixed, so there are fewer mistakes. Our order has seven steps.
 %steps **House** :: Which house does the question belong to? || **Lord of the house** :: Where does it sit, and how strong is it? || **Planets in the house** :: Which planets sit there, and which planets look at it? || **Natural ruler** :: How is the planet that rules this topic? || **Zoom chart** :: Does D9, D10 or D7 say yes? || **Dasha and transit** :: Is the time supportive? || **Answer and confidence** :: Give one line, and say how sure you are.
@@ -53,6 +53,40 @@ Remember Chapter 18. Use D9 for marriage, D10 for work and D7 for children. For 
 | 0 or 1 | Low | "It does not look firm yet. Do this first." |
 ^ Do not count half a "yes" as a "yes"
 ===
+## Condition list: it works for every question
+The lists of the houses and the lords tell you about one topic. This list works for **any** topic. Put the house of the question in place of the words "the house".
+%list seven-steps | Steps 2 to 5: what is there
+!if The lord of the house is strong on the score card :: The owner can do the work, so the matter goes ahead. ^ Phaladeepika 15.1 =+3
+!if The lord of the house is weak on the score card :: The matter needs time, help and a plan. ~~ Jupiter looks at this lord. ^ Phaladeepika 15.3 =-3
+!if The lord of the house is in house 2 or 11 :: The matter brings money or gains. ^ Brihat Parashara Hora Shastra 11.14-16 =+3
+!if The lord of the house is in house 3 :: The result comes when the person makes an effort. ^ Brihat Parashara Hora Shastra 11.14-16 =~3
+!if A benefic is in the house :: The matter feels easy, and people help. ~~ The benefic is weak on the score card. ^ Phaladeepika 15.1 =+2
+!if A malefic is in the house, and the house is 3, 6, 10 or 11 :: The person fights and wins in this matter. ^ Uttara Kalamrita 4.16 =+2
+!if A malefic is in any other house :: The matter asks for effort and patience. ~~ Jupiter looks at the house. ^ Phaladeepika 15.5 =-2
+!if A benefic looks at the house :: The matter is protected. ^ Phaladeepika 15.1 =+1
+!if A malefic looks at the house :: The matter meets pressure from outside. ^ Phaladeepika 15.1 =-1
+!if The planet in the house is supportive for the rising sign :: The help in this matter is real, and the person can trust it. ^ Brihat Parashara Hora Shastra 34.2-7 =+1
+!if The planet in the house is testing for the rising sign :: The planet helps, but it asks for something in return. ^ Brihat Parashara Hora Shastra 34.2-7 =-1
+!if The natural ruler of the topic is strong :: The person can enjoy this part of life. ^ Phaladeepika 15.25 =+1
+!if The natural ruler of the topic is weak :: The thing comes, but the joy in it is small. ^ Phaladeepika 15.25 =-1
+!if In the zoom chart, the lord of the house is in its own or exalted sign :: The support stays for a long time. ^ Phaladeepika 3.3 =+1
+!if In the zoom chart, the lord of the house is debilitated :: The matter is weaker inside than it looks outside. ^ Deva Keralam II, 29 =-1
+%list seven-steps-time | Step 6: is it the time?
+!if The mahadasha belongs to the lord of the house :: This is the main time of this matter in life. ^ Brihat Parashara Hora Shastra 47 =+3
+!if The antardasha belongs to the lord of the house :: The matter becomes active in these months. ^ Brihat Parashara Hora Shastra 47 =+3
+!if The dasha belongs to a planet that sits in the house :: The person has to act in this matter now. ^ Brihat Parashara Hora Shastra 47 =+2
+!if The dasha belongs to the natural ruler of the topic :: The topic stays in the mind, and events come through it. ^ Phaladeepika 15.25 =+1
+!if The dasha has no connection with the house :: Nothing big moves in this matter for now. ^ Common tradition =-2
+!if Jupiter's transit is in the house or looks at it :: A door opens in this matter. ^ Phaladeepika 26 =+1
+!if Saturn's transit is in the house or looks at it :: The matter becomes serious and asks for discipline. ^ Phaladeepika 26 =~1
+%list seven-steps-combinations | Special combinations for every question
+!combo The house, its lord and its natural ruler are all strong :: The person has happiness in this matter. ^ Phaladeepika 15.25 =+5
+!combo The house, its lord and its natural ruler are all weak :: The matter is difficult, and a second plan is necessary. ~~ Jupiter looks at the house or at its lord. ^ Phaladeepika 15.6 =-5
+!combo The lord of the house is strong, and its dasha is running :: The matter can be completed now. ^ Brihat Parashara Hora Shastra 47 =+5
+!combo The lord of the house is weak, and its dasha is running :: The matter comes to the front, and it teaches patience. The person should go step by step. ^ Brihat Parashara Hora Shastra 47 =-4
+!combo The dasha is connected, and the transits of Jupiter and Saturn both touch the house or its lord :: This is the best window for the matter in many years. ^ Common tradition =+5
+!combo The birth chart says yes, and the dasha has no connection :: The matter is possible, but later. Look for the next antardasha that is connected. ^ Common tradition =~4
+===
 ## A full example: "Will Rohan change his job?"
 %kundli s=245 chart=rohan hl=10b,7b f=13 || The question is about **work**. // The main house is house **10**, which is blue. // Its lord, Jupiter, is in house **7**, which is also blue. // Now go through the seven steps.
 | Step | What we found | Is it good? |
@@ -84,7 +118,7 @@ Look at what this answer contains.
 | 5. Zoom chart | | |
 | 6. Dasha, transit | | |
 | 7. Votes and one line | | |
-===
+====
 ## Quick guide: Chapter 19
 %flow 1 House > 2 Lord > 3 Planets there > 4 Natural ruler
 %flow 5 Zoom chart > 6 Dasha, transit > 7 Answer, confidence
