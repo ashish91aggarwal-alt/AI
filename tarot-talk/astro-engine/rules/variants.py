@@ -182,6 +182,19 @@ VARIANTS = [
     {"id": "ayadi_star_base", "topic": "vastu", "client": False,
      "primary": {"rule": "House star (nakshatra) from the length", "src": "engine/vastu_layout.py ayadi (Mayamata 26.207, Pandey)"},
      "fallbacks": [{"rule": "House star from the width", "ref": "Mayamata 26.207b (Dagens; rules/corpus/mayamata_b.json)"}]},
+    # ---------------- ashtakavarga (23 Dec 2026, BPHS 66 and 68 read against the engine)
+    {"id": "bav_moon_venus", "topic": "ashtakavarga", "client": False,
+     "primary": {"rule": "Moon's points: from the Moon 1,3,6,7,10,11; Mars 2,3,5,6,9,10,11; Jupiter 1,4,7,8,10,11,12. Venus's points from Mars 3,5,6,9,11,12",
+                 "src": "engine/strength.py AV (Brihat Jataka 9; rules/corpus/brihat_jataka_a.json)"},
+     "fallbacks": [{"rule": "Moon's points: from the Moon also the 9th; from Mars not the 9th; from Jupiter the 2nd, not the 12th. Venus's points from Mars: the 4th, not the 5th",
+                    "ref": "BPHS 66.20-22, 46-48, 35-38, 56-58 (rules/corpus/bphs_66_72.json)", "how": "av_reduced.ashtakavarga_bphs(sign_of)"}],
+     "wired": "av_reduced.ashtakavarga_bphs"},
+    {"id": "ekadhipatya_smaller_occupied", "topic": "ashtakavarga", "client": False,
+     "primary": {"rule": "Occupied sign has fewer points: the empty sign is set equal to it",
+                 "src": "engine/classical.py ekadhipatya_shodhana (Phaladeepika 24.17, Jataka Parijata 10.42, Hora Ratnam 8)"},
+     "fallbacks": [{"rule": "Occupied sign has fewer points: subtract them from the empty sign (3 and 1 leave 2)",
+                    "ref": "BPHS 68.1-5 (Santhanam; rules/corpus/bphs_66_72.json)", "how": "av_reduced.ekadhipatya_bphs(row, occupied)"}],
+     "wired": "av_reduced.ekadhipatya_bphs"},
 ]
 
 BY_ID = {v["id"]: v for v in VARIANTS}

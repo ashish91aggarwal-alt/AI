@@ -1,6 +1,6 @@
 {
  "note": "Teachers are rotated one per day (next_teacher). Add handles freely. 'until' = cursor for older reels; empty = start from newest.",
- "next_teacher": 0,
+ "next_teacher": 1,
  "teachers": [
   {
    "handle": "officiallovegautam",
@@ -37,12 +37,12 @@
     "DcvLpK4TsFM",
     "DY8-IfGT66K",
     "DZdLDgLze-4",
-    "DY1n_IsT3mb"
-   ],
-   "to_watch": [
+    "DY1n_IsT3mb",
     "DZmYdkDTPQW",
     "DYkEo5gTKdl",
-    "DWzED2UkyWp",
+    "DWzED2UkyWp"
+   ],
+   "to_watch": [
     "DWQMVOaS7SX",
     "Df_Xwaszy6O",
     "De3qFV8zEsu",
@@ -88,7 +88,7 @@
  ],
  "topic_queue": [
   {
-   "topic": "BPHS audit: chapters 5-8, 26-28, 43-44 (longevity, maraka: hold back), 45.40 onwards (results of the 12 shayanadi states per planet) and 66-72 marked read but have no verse rules in rules/corpus; read the textual ones into bphs_*.json (25, 29-31 done 20 Dec; 32, 34, 39, 40 done 21 Dec; 11, 41, 42, 45.1-39 done 22 Dec; 33 was already in bphs_karakamsa.json)",
+   "topic": "BPHS audit: chapters 5-8, 26-28, 43-44 (longevity, maraka: hold back) marked read but have no verse rules in rules/corpus; read the textual ones into bphs_*.json (24, 25, 29-34, 39-42 done; 45.40-155 and 66-72 done 23 Dec)",
    "kind": "read"
   },
   {
@@ -122,11 +122,6 @@
    "kind": "learn"
   },
   {
-   "topic": "Ashtakavarga: kakshya (sub-division) timing and Shodhya pinda",
-   "source": "BPHS 66-72",
-   "kind": "learn"
-  },
-  {
    "topic": "Panch mahapurusha cancellation conditions and results by sign",
    "source": "BPHS 75, Phaladeepika 6",
    "kind": "check"
@@ -137,16 +132,6 @@
    "kind": "check"
   },
   {
-   "topic": "Lagna lord in each house: results",
-   "source": "BPHS 24",
-   "kind": "check"
-  },
-  {
-   "topic": "9th lord in each house: results (bhagya)",
-   "source": "BPHS 24",
-   "kind": "check"
-  },
-  {
    "topic": "Trik (6/8/12) lords' dashas: results",
    "source": "BPHS 47-56, Phaladeepika 20",
    "kind": "check"
@@ -154,6 +139,16 @@
   {
    "topic": "Samarangana vol. I: three-wing house musha tables (ch 21-23) into vastu_layout as a house-type lookup",
    "source": "rules/corpus/samarangana_f.json",
+   "kind": "build"
+  },
+  {
+   "topic": "Switch on the 164 BPHS 45.40-155 state rules (rules/coded/bphs_45b.json is live: false): rebuild coded_base_rate.json with coded_weigh.build_base and build_planet_base and the paths base, compare reports before and after",
+   "source": "BPHS 45; engine/bk_avastha.py attach already fills shayanadi_bphs",
+   "kind": "build"
+  },
+  {
+   "topic": "Total-points (SAV) of the transited sign as a transit condition in coded_eval, so BPHS 72.3-31 month and day rules can be evaluated",
+   "source": "BPHS 72; rules/coded/bphs_66_72.json needs fields",
    "kind": "build"
   }
  ]
