@@ -1,0 +1,46 @@
+@ch 24 | Guru aur Shani saath mein | Guru kholta hai aur Shani pakadta hai. Jab aap dono padhte hain, to dikhta hai ki ek life mein grace aur duty saath kaise kaam karte hain.
+@can do planets ko compare kar payenge; unke six relations padh payenge; client ko bata payenge ki kahan trust karna hai aur kahan kaam karna hai
+Ghar ko chhat bhi chahiye aur window bhi. Shani chhat hai, jo bachati hai aur limit lagati hai. Guru window hai, jisse light andar aati hai. Jiske paas sirf ek hai, woh andhere kamre mein ya baarish mein rehta hai.
+%vs Guru :: Woh dikhata hai ki bina bulaye help kahan se aati hai.; Woh trust, gratitude aur matlab sikhata hai.; Jab woh zyada ho jaata hai, to insaan jitna kar sakta hai usse zyada promise karta hai. || Shani :: Woh dikhata hai ki kahan kaam ke bina kuch nahi aata.; Woh patience, limits aur responsibility sikhata hai.; Jab woh zyada ho jaata hai, to insaan ko sirf refusal ki ummeed hoti hai.
+## Four steps
+%steps Strength compare kijiye :: Jo zyada strong hai, woh life ka tone set karta hai. || Unke houses dhoondhiye :: Guru ka house trust ki jagah hai, aur Shani ka house kaam ki jagah hai. || Unka relation dhoondhiye :: Shani se Guru tak giniye. || Unhe ek sentence mein jodiye :: "Is subject mein trust kijiye, aur us subject mein kaam kijiye."
+===
+## Condition list: kaun lead karta hai?
+%list jupiter-saturn-lead
+!if {Jupiter=strong & Saturn=weak} :: Insaan ke paas faith aur achhi luck hai, aur use chhoti duties khatam karna seekhna hai. ^ Modern practice =+2
+!if {Jupiter=weak & Saturn=strong} :: Insaan reliable hai aur mehnat karta hai, aur use ummeed karna seekhna hai. ^ Modern practice =~2
+!if {Jupiter=strong & Saturn=strong} :: Insaan power sambhal sakta hai aur fair reh sakta hai. ^ Modern practice =+3
+!if {Jupiter=weak & Saturn=weak} :: Ummeed aur patience dono ko roz ki practice chahiye, aur achhi company sabse achhi remedy hai. ^ Modern practice =-3
+!if {Jupiter=middle & Saturn=middle} :: Dono half strength par kaam karte hain, aur har success ko trust aur kaam dono chahiye. ^ Modern practice =~2
+!if {Jupiter>1} :: Apne baare mein ek achhi belief insaan ko bachati hai. ^ Modern practice =+1
+!if {Saturn>1} :: Insaan khud se bahut expect karta hai. ^ Modern practice =-1
+## Condition list: unka relation
+%list jupiter-saturn-relation
+!if {Jupiter+Saturn} :: Faith aur duty ek jagah milte hain. Insaan bade decisions dheere leta hai aur unpar khada rehta hai. ^ Bhrigu Nandi Nadi, chart 71, extended =+3
+!if {Jupiter@Saturn7} :: Ummeed aur darr ek doosre ko dekhte hain, aur insaan dono ko sunna seekhta hai. Shuru ki mushkilon ke baad paisa aata hai. ^ Bhrigu Nandi Nadi, chart 20 =~3
+!if {Jupiter@Saturn5,9} :: Duty aur luck ek doosre ko chup-chaap support karte hain. ^ Modern practice =+2
+!if {Jupiter@Saturn4,10} :: Growth aur limits mein competition hai, isliye five saal ka plan help karta hai. ^ Modern practice =~2
+!if {Jupiter@Saturn3,11} :: Effort ko achhe helpers milte hain. ^ Modern practice =+2
+!if {Jupiter@Saturn2} :: Kaam respected result tak le jaata hai. ^ Bhrigu Nandi Nadi, chart 36 =+2
+!if {Jupiter@Saturn12} :: Insaan pehle deta hai aur baad mein kamata hai. ^ Modern practice =~2
+!if {Jupiter@Saturn6,8} :: Ummeed aur duty ek doosre ko nahi dekhte, isliye insaan kuch time ke liye inmein se ek ko bhool jaata hai. ^ Modern practice =-2
+!if {Jupiter<>Saturn} :: Har ek doosre ke house mein kaam karta hai, isliye teacher worker banta hai aur worker teacher banta hai. ^ Bhrigu Nandi Nadi, chart 14-15, extended =+4
+===
+## Khaas combinations
+%list jupiter-saturn-combinations
+!combo {Jupiter>Saturn & Saturn=weak} :: Shani ki bhaari side halki ho jaati hai, aur help sahi time par aati hai. ^ Modern practice =+4
+!combo {Jupiter@9 & Saturn>9} :: Faith ka test hota hai aur woh asli ban jaata hai. ^ Modern practice =+4
+!combo {Jupiter@10 & Saturn>10} :: Insaan ko trust ki position milti hai. ^ Modern practice =+4
+!combo {Jupiter+Saturn & Rahu+Saturn} :: Insaan law aur religion dono par question karta hai, aur use pehle apne liye ek rule dhoondhna hai. ^ Modern practice =-4
+!combo {Jupiter+Saturn & Ketu+Saturn} :: Insaan serious inner search ke liye paida hua hai, aur position mein uska interest kam ho sakta hai. ^ Secrets of Nadi, page 89, extended =~4
+!combo {Saturn>5 & Jupiter=weak} :: Insaan apne talent par trust nahi karta. Achha teacher ek aur certificate se zyada kaam ka hai. ^ Modern practice =-3
+**Aap kitne sure ho sakte hain?** Guru aur Shani 100 mein se lagbhag 10 charts mein ek hi sign mein hote hain. Aur lagbhag 10 charts mein woh ek doosre ke saamne hote hain. Ek hi saal mein paida hone wale logon ka yeh relation aksar same hota hai, isliye ise personal banane ke liye aap houses jodte hain.
+## Poora example: Advait
+%kundli s=280 chart=advait hl=5g,11y || Guru house 5 mein hai aur Shani house 11 mein hai. // Woh ek doosre ke saamne hain. // Dono ki strength middle hai.
+%reading chart=advait list=jupiter-saturn-lead,jupiter-saturn-relation,jupiter-saturn-combinations
+%steps Trust ki jagah :: House 5 ka Guru dikhata hai ki woh apne ideas aur apni salah par trust kar sakte hain. || Kaam ki jagah :: House 11 ka Shani dikhata hai ki friendship aur income ko steady kaam chahiye. || Relation :: Dono ek doosre ko dekhte hain. Jab unhe idea aata hai, to turant ek voice sunayi deti hai, "Yeh kaafi nahi hoga." || Sentence :: "Apne ideas par trust kijiye, aur apne friends ke circle par dheere-dheere kaam kijiye."
+!example "Aapke ideas achhe hain, aur har idea ke theek peeche ek doubt aata hai. Idea ko Monday ko bolne dijiye aur doubt ko Friday ko. Aapko dono chahiye, lekin ek hi ghante mein nahi."
+?? Shani ke agle sign mein Guru kya dikhata hai? :: Kaam respected result tak le jaata hai.
+?? Shani strong hai aur Guru weak hai. Insaan ko kya seekhna hai? :: Use ummeed karna seekhna hai.
+?? Yeh relation padhte waqt aap houses kyun jodte hain? :: Ek hi saal mein paida hone wale logon ka relation aksar same hota hai, aur houses use personal banate hain.
+?? Guru Shani se house 8 mein hai. Aap kya salah dete hain? :: Aap insaan ko ummeed aur duty ke liye alag plan banane ko kehte hain, kyunki woh kuch time ke liye inmein se ek ko bhool jaata hai.

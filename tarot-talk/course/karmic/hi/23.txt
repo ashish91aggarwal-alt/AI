@@ -1,0 +1,51 @@
+@ch 23 | Shani ka sign aur uske neighbours | Sign duty ka style dikhata hai. Shani ke paas wale aur agle sign ke planets kaam ka type aur raste ke saathi dikhate hain.
+@can signs ke four groups mein Shani padh payenge; Nadi teachers ki tarah Shani ke neighbours use kar payenge; Katwe ka past chart method try karke uski limits bata payenge
+Shani ek sign mein lagbhag dhai saal rehta hai. Isliye unhi do saalon mein paida hone wale sab logon ka Shani ka sign ek hi hota hai. Sign ek generation ko dikhata hai, aur house ek insaan ko.
+## Condition list: signs mein Shani
+%list saturn-sign
+!if {Saturn@Aries} :: Duty kaam se pehle patience maangti hai. ^ Modern practice =-1
+!if {Saturn@Taurus} :: Duty property, food aur steady habits se seekhi jaati hai. ^ Modern practice =~1
+!if {Saturn@Gemini} :: Duty words, papers aur padhai se seekhi jaati hai. ^ Modern practice =~1
+!if {Saturn@Cancer} :: Duty family ki feelings se seekhi jaati hai, aur insaan ko apni bhi care karni hai. ^ Modern practice =-1
+!if {Saturn@Leo} :: Duty leadership aur pride se seekhi jaati hai. ^ Modern practice =-1
+!if {Saturn@Virgo} :: Duty service aur exact kaam se seekhi jaati hai. ^ Modern practice =+1
+!if {Saturn@Libra} :: Duty fairness se seekhi jaati hai, aur insaan natural judge hai. ^ Modern practice =+1
+!if {Saturn@Scorpio} :: Duty loss, secrets aur gehre trust se seekhi jaati hai. ^ Modern practice =-1
+!if {Saturn@Sagittarius} :: Duty faith, law aur teaching se seekhi jaati hai. ^ Modern practice =~1
+!if {Saturn@Capricorn} :: Duty position aur lambe kaam se seekhi jaati hai. ^ Modern practice =+1
+!if {Saturn@Aquarius} :: Duty bahut logon ki service se seekhi jaati hai. ^ Modern practice =+1
+!if {Saturn@Pisces} :: Duty compassion aur akelepan se seekhi jaati hai. ^ Modern practice =~1
+!if {Saturn@Cancer,Scorpio,Pisces} :: Ek author ke hisaab se insaan pehle se seeker tha, aur inner life mein interest jaldi aata hai. ^ H. N. Katwe, Adhyatma Jyotish Vichar, page 285 =+1
+!if {Saturn@Aries,Gemini,Leo,Libra,Sagittarius,Aquarius} :: Usi author ke hisaab se insaan is life mein seeker banta hai. ^ H. N. Katwe, Adhyatma Jyotish Vichar, page 285 =+1
+===
+## Nadi ka tareeka: Shani ke paas kaun hai?
+Bhrigu Nandi Nadi paas-paas ke signs compare karti hai aur rising sign use nahi karti. Woh Shani ko insaan ke kaam ki tarah dekhti hai. Usi sign ke aur agle sign ke planets dikhate hain ki kaam kis cheez se juda hai.
+%steps Shani dhoondhiye :: Uska sign likhiye. || Wahi sign dekhiye :: Yeh planets kaam mein mile hue hain. || Agla sign dekhiye :: Kaam in planets ki taraf le jaata hai. || Seventh sign dekhiye :: Yeh planet kaam ke saamne hai aur use answer deta hai.
+%list saturn-neighbours
+!if {Mercury+Saturn or Mercury@Saturn2} Budh Shani ke saath ya agle sign mein hai :: Kaam trade, writing ya accounts se juda hai. ^ Bhrigu Nandi Nadi, charts 48 aur 56 =+2
+!if {Sun+Saturn or Sun@Saturn2} Surya Shani ke saath ya agle sign mein hai :: Kaam government ya badi institution se juda hai. ^ Bhrigu Nandi Nadi, charts 16 aur 27 =+2
+!if {Venus+Saturn or Venus@Saturn2} Shukra Shani ke saath ya agle sign mein hai :: Kaam paise, art ya comfort se juda hai. ^ Bhrigu Nandi Nadi, charts 2 aur 16 =+2
+!if {Mars+Saturn or Mars@Saturn2} Mangal Shani ke saath ya agle sign mein hai :: Insaan jhagde settle karta hai, aur khud bhi unmein phasta hai. ^ Bhrigu Nandi Nadi, chart 2 =~2
+!if {Jupiter+Saturn or Jupiter@Saturn2} Guru Shani ke saath ya agle sign mein hai :: Kaam achha aur respected hai. ^ Bhrigu Nandi Nadi, chart 36 =+2
+!if {Moon+Saturn or Moon@Saturn2} Chandra Shani ke saath ya agle sign mein hai :: Kaam travel aur change laata hai. ^ Bhrigu Nandi Nadi, chart 43, extended =~2
+!if {Ketu+Saturn or Ketu@Saturn2} Ketu Shani ke saath ya agle sign mein hai :: Kaam ki ek serious ya spiritual side hai, aur shuruaat slow hai. ^ Bhrigu Nandi Nadi, charts 46 aur 50, extended =~2
+!if {Rahu+Saturn or Rahu@Saturn2} Rahu Shani ke saath ya agle sign mein hai :: Kaam alag type ka hai ya foreign cheezon se juda hai. ^ Modern practice =~2
+!if {Jupiter@Saturn7} :: Shuru ki mushkilon ke baad paisa aata hai. Insaan sahi action aur kaam, dono se ek saath juda hai. ^ Bhrigu Nandi Nadi, chart 20 =+3
+!combo {Jupiter@Saturn3 & Ketu@Saturn4} :: Insaan teacher ya religious group ka head banta hai. ^ Bhrigu Nandi Nadi, chart 40 =+4
+!combo {Jupiter+Saturn & Ketu@Saturn2} :: Yeh refined insaan hai jise lagta hai ki upar se use guidance milti hai. ^ Bhrigu Nandi Nadi, chart 71 =+4
+!combo {Moon@Saturn2 & Ketu@Saturn3} :: Insaan ghoomkar wisdom seekhta hai, aur simple life ki taraf jaata hai. ^ Bhrigu Nandi Nadi, chart 43 =~4
+===
+## Ek author ka experiment: past chart
+H. N. Katwe un logon ke liye ek method suggest karte hain jo pichhle birth ke baare mein curious hain. Woh Shani ke sign ko pichhle birth ka rising sign maante hain, aur wahi planets wahan se padhte hain.
+!rule H. N. Katwe, Adhyatma Jyotish Vichar, page 285 :: Shani jis sign mein hai, use pichhle birth ka rising sign maana jaata hai.
+%steps Shani ke sign ko house 1 maaniye :: Advait ka Shani Sagittarius mein hai. || Baaki houses wahan se giniye :: Capricorn house 2 hai, Aquarius house 3 hai, aur aise hi aage. || Planets rakhiye :: Mangal aur Shukra bhi house 1 mein hain. Surya, Budh aur Rahu house 2 mein hain. Guru house 7 mein hai. Chandra house 9 mein hai. Ketu house 8 mein hai. || Ek theme boliye :: Houses 1 aur 9 mein strong planets courage aur faith suggest karte hain. House 7 ka Guru wise saathi suggest karta hai.
+!caution Yeh ek modern author ka idea hai. Lagbhag dhai saal ke andar paida hone wale sab logon ko same rising sign milega. Isliye aap result ko kabhi client ki history ki tarah nahi batate. Aap ek theme ko question ki tarah use kar sakte hain: "Yahan courage aur faith dikhte hain. Kya aap inhe apni life se jaante hain?"
+===
+## Poora example: Devika
+%kundli s=280 chart=devika hl=9g || Shani Aquarius mein house 9 mein Chandra ke saath hai. // Agla sign Pisces hai, aur woh khaali hai. // Shani se seventh sign Leo hai, aur woh khaali hai.
+%reading chart=devika list=saturn-sign,saturn-neighbours
+!example "Jab kaam mein log aur movement hote hain, to aapka kaam badhta hai. Sirf desk aapko sad kar degi. Aap yeh bhi chahti hain ki aapka kaam bahut logon ke kaam aaye."
+?? Shani ka sign ek insaan ke baare mein kam kyun batata hai? :: Shani ek sign mein lagbhag dhai saal rehta hai, isliye us time mein paida hone wale sab logon ka sign ek hi hota hai.
+?? Budh Shani ke agle sign mein hai. Nadi method mein iska kya matlab hai? :: Kaam trade, writing ya accounts ki taraf le jaata hai.
+?? Katwe ke past chart method mein kya problem hai? :: Lagbhag dhai saal ke andar paida hone wale sab logon ko woh same past rising sign deta hai, aur koi use check nahi kar sakta.
+?? Libra mein Shani kya sikhata hai? :: Woh fairness se duty sikhata hai, aur insaan natural judge hai.
