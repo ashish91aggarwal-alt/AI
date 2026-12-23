@@ -16,5 +16,9 @@
 | 17 | New D9 lines used the code `{D9:L1...}`. | They are plain words, and the weighed example is Harish with row numbers. | In the kit, `D9:L1` is the lord of the rising sign of D9. The second vote needs the lord of house 1 of the birth chart, placed in D9. |
 | 1 to 36 | Mistakes and points to remember stood in some chapters only. | Every chapter ends with combined results, common mistakes and points to remember. | Asked for on 23 December 2026, for the quick guide. The combined results are modern practice, unless a book is named. |
 | Quick notes | 27 pages with the lines of the most points. | A guide with every topic of the book. | The guide should have all that the main course has. |
+| 34 | Two tables of remedies with different words. | One fixed and numbered set of 56 remedies, which also stands in the guide. | Asked for on 23 December 2026: a student must not go beyond the set. |
+| 38 | Four charts to do alone. | Eight complete consultations, from the birth details to the remedy. The old chapters 38 to 41 are now 39 to 42, and the rows above use the old numbers. | Asked for on 23 December 2026. |
+| 37 | Geeta got music as a remedy. | She sits in silence for five minutes. | Music was not in the fixed set. |
+| 26 | "The person lasts long." | "Endurance is good." | It could be read as a promise about length of life. |
 
 Left out on purpose: names of illnesses per planet, length of life or of an illness, time of death, sex of a child, gemstones.

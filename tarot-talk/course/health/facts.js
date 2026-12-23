@@ -21,7 +21,8 @@ const T = {
     st: { strong: "Strong", middle: "Middle", weak: "Weak" }, is: (p, r) => `${p} is ${r}.`, gentle: "Gentle", harsh: "Harsh", none: "nobody", h1: (g, h) => `Gentle: ${g}. Harsh: ${h}.`,
     d9: (p, r, w) => `${p} is in ${r}, ${w}.`, dig: { ex: "its exalted sign", own: "its own sign", fr: "a friend's sign", neu: "a neutral sign", en: "an enemy's sign", de: "its debilitated sign" },
     per: (p, r, o) => `${p} is ${r} and rules ${o}.`, node: (n, r, p) => `${n} is in ${r}, so ${p} is read. `, hs: a => (a.length > 1 ? "houses " : "house ") + (a.length > 1 ? a.slice(0, -1).join(", ") + " and " + a[a.length - 1] : a[0]), tr: (r, h, n) => `Saturn is in ${r}, house ${h}, with ${n} ${n === 1 ? "bindu" : "bindus"}.`,
-    y: { muntha_lord: "The lord of the Muntha sign holds this office.", janma_lagna_lord: "The lord of the birth rising sign holds this office.", varsha_lagna_lord: "The lord of the year's rising sign holds this office.", din_ratri_pati: "The lord of the Moon's sign holds it, because the year began at night.", tri_rashi_pati: "A fixed table gives this lord from the year's rising sign." }, lvl: ["Low", "Medium", "High"], self: "House 1 (rising sign)"
+    y: { muntha_lord: "The lord of the Muntha sign holds this office.", janma_lagna_lord: "The lord of the birth rising sign holds this office.", varsha_lagna_lord: "The lord of the year's rising sign holds this office.", din_ratri_pati: "The lord of the Moon's sign holds it, because the year began at night.", tri_rashi_pati: "A fixed table gives this lord from the year's rising sign." }, lvl: ["Low", "Medium", "High"], self: "House 1 (rising sign)",
+    cl: { now: "Now", bal: ["Step", "Result"], balr: (at, nk, a, b, w, l, p, y, r, d, q) => [["Place of the Moon", at + " degrees"], ["Nakshatra", `${nk} goes from ${a} to ${b} degrees.`], ["Way already gone", `${w} of 13.3 degrees`], ["Way that is left", `${l} per cent`], ["First main period", `${p}, which has ${y} years`], ["Years left at birth", `${l} per cent of ${y} is ${r} years`], ["Next main period", `${q}, from ${d}`]], go: ["Planet", "Sign", "From", "Until", "House", "Bindus"] }
   },
   hi: {
     months: "January February March April May June July August September October November December".split(" "),
@@ -39,7 +40,8 @@ const T = {
     st: { strong: "Strong", middle: "Middle", weak: "Weak" }, is: (p, r) => `${p} ${r} hai.`, gentle: "Gentle", harsh: "Harsh", none: "koi nahi", h1: (g, h) => `Gentle: ${g}. Harsh: ${h}.`,
     d9: (p, r, w) => `${p} ${r} mein hai, yaani ${w} mein.`, dig: { ex: "exalted sign", own: "apne sign", fr: "friend ke sign", neu: "neutral sign", en: "enemy ke sign", de: "debilitated sign" },
     per: (p, r, o) => `${p} ${r} hai aur ${o} ka lord hai.`, node: (n, r, p) => `${n} ${r} mein hai, isliye ${p} ko dekha. `, hs: a => "house " + (a.length > 1 ? a.slice(0, -1).join(", ") + " aur " + a[a.length - 1] : a[0]), tr: (r, h, n) => `Shani ${r} mein hai, yaani house ${h}, jahan ${n} bindu hain.`,
-    y: { muntha_lord: "Yeh Muntha ke sign ka lord hai.", janma_lagna_lord: "Yeh birth Lagna ka lord hai.", varsha_lagna_lord: "Yeh saal ke Lagna ka lord hai.", din_ratri_pati: "Yeh Chandra ke sign ka lord hai, kyunki saal raat ko shuru hua.", tri_rashi_pati: "Yeh lord saal ke Lagna se ek fixed table mein milta hai." }, lvl: ["Low", "Medium", "High"], self: "House 1 (Lagna)"
+    y: { muntha_lord: "Yeh Muntha ke sign ka lord hai.", janma_lagna_lord: "Yeh birth Lagna ka lord hai.", varsha_lagna_lord: "Yeh saal ke Lagna ka lord hai.", din_ratri_pati: "Yeh Chandra ke sign ka lord hai, kyunki saal raat ko shuru hua.", tri_rashi_pati: "Yeh lord saal ke Lagna se ek fixed table mein milta hai." }, lvl: ["Low", "Medium", "High"], self: "House 1 (Lagna)",
+    cl: { now: "Abhi", bal: ["Step", "Result"], balr: (at, nk, a, b, w, l, p, y, r, d, q) => [["Chandra ki jagah", at + " degree"], ["Nakshatra", `${nk} ${a} se ${b} degree tak hai.`], ["Kitna rasta ho chuka", `13.3 mein se ${w} degree`], ["Kitna rasta baaki", `${l} percent`], ["Pehla main period", `${p}, ${y} saal`], ["Birth par bache saal", `${y} ka ${l} percent, yaani ${r} saal`], ["Agla main period", `${q}, ${d} se`]], go: ["Planet", "Sign", "Kab se", "Kab tak", "House", "Bindu"] }
   }
 };
 // The fifteen areas of Chapter 20: houses, signs, natural rulers, and the cells of the table of thirds that belong to each. One planet counts once for an area.
@@ -52,6 +54,7 @@ const AN = {
   hi: { head: "Sir", eyes: "Aankhein", ears: "Kaan", throat: "Naak, gala, daant", arms: "Arms aur shoulders", chest: "Chest aur saans", heart: "Heart area", digest: "Digestion", water: "Lower back, water system", private: "Private health", thighs: "Hips aur thighs", joints: "Knees, joints, bones", legs: "Lower legs", feet: "Feet", skin: "Skin aur nerves", h: ["Area", "Houses", "Signs", "Natural rulers"], p: ["Area", "Kaun se planets ishara karte hain", "Count"], none: ["Koi nahi", "Kisi area mein teen planets nahi hain.", "0"] }
 };
 // facts("en") is for the main book. facts("en", folder) reads the health.json and charts.json of another folder, such as practice/.
+const SGN = "Aries Taurus Gemini Cancer Leo Virgo Libra Scorpio Sagittarius Capricorn Aquarius Pisces".split(" ");
 const make = (lang, DIR = __dirname) => M => {
   const H = JSON.parse(fs.readFileSync(DIR + "/health.json")), CH = JSON.parse(fs.readFileSync(DIR + "/charts.json")), INFO = {};
   const t = T[lang], P = M.P, R = M.R, row = M.row, SW = M.SW, D = {}, A = M.score, and = lang === "hi" ? " aur " : " and ";
@@ -72,6 +75,11 @@ const make = (lang, DIR = __dirname) => M => {
     D["bindu_" + n] = () => [row([t.h.house, t.h.sign, t.h.b1, t.h.res]), ...k.bav.Saturn.map((v, i) => row([i + 1, R[(L + i) % 12], v, t.bin(v)]))];
     D["binduwork_" + n] = () => [row([t.h.from, t.h.stands, t.h.places, t.h.gets]), ...Object.entries(H.AV.Saturn).map(([p, a]) => { const h0 = hs(k.sign_of[p]); return row([p === "Lagna" ? t.self : P[p], `${lang === "hi" ? "House" : "House"} ${h0}`, a.join(", "), a.map(x => (h0 + x - 2) % 12 + 1).sort((x, y) => x - y).join(", ")]); })];
     D["shad_" + n] = () => [row([t.h.pl, t.h.str, t.h.need, t.h.ratio]), ...SEVEN.map(p => row([P[p], k.shad[p][0].toFixed(1), k.shad[p][1].toFixed(1), k.shad[p][2].toFixed(2)]))];
+    // for the client consultations: the balance of the first dasha by hand, and the bindus of Saturn and Jupiter
+    const C = CH[n], cl = t.cl;
+    D["gochar_" + n] = () => { const line = (p, i) => { const [z, from] = H.sky[p][i]; return row([P[p], R[z], from > DATE ? day(from) : cl.now, day(H.sky[p][i + 1][1]), hs(z), k.bav[p][hs(z) - 1]]); }; return [row(cl.go), ...["Saturn", "Jupiter"].flatMap(p => { const i = H.sky[p].map(x => x[1] <= DATE).lastIndexOf(true); return [line(p, i), line(p, i + 1)]; })]; };
+    // how much of the first dasha was left at birth: the Moon's way through its nakshatra
+    D["balance_" + n] = () => { const x = k.sign_of.Moon * 30 + k.lon.Moon, N = 40 / 3, i = Math.floor(x / N), at = v => `${R[Math.floor(v / 30 + 1e-9) % 12]} ${(v % 30).toFixed(1)}`, went = x - i * N, lord = C.mds[0][0], yrs = { Ketu: 7, Venus: 20, Sun: 6, Moon: 10, Mars: 7, Rahu: 18, Jupiter: 16, Saturn: 19, Mercury: 17 }[lord]; return [row(cl.bal), ...cl.balr(`${at(x)}`, C.nak, at(i * N), at(i * N + N), went.toFixed(1), Math.round(100 - went / N * 100), P[lord], yrs, (yrs * (1 - went / N)).toFixed(1), day(C.mds[1][1]), P[C.mds[1][0]]).map(row)]; };
     D["ages_" + n] = () => [row([t.h.pl, t.h.sign, t.h.deg, t.h.age, t.h.gives]), ...SEVEN.map(p => row([P[p], R[k.sign_of[p]], k.lon[p].toFixed(1), ...t.ages[k.ages[p]]]))];
     D["periods_" + n] = () => [row([t.h.main, t.h.sub, t.h.start, t.h.end]), ...k.ads.map(a => row([P[a[0]], P[a[1]], day(a[2]), day(a[3])]))];
     D["d30_" + n] = () => [row([t.h.pl, t.h.d30, t.h.dh]), row([t.self, R[k.d30.L], 1]), ...Object.keys(P).map(p => row([P[p], R[k.d30.p[p][0]], k.d30.p[p][1]]))];

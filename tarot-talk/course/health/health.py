@@ -1,7 +1,8 @@
 """Works out the extra facts the health course prints: Ashtakavarga, Shadbala, planetary ages, Gulika, D3, D30, sub-periods, slow transits,
 one yearly chart and one question chart. Reads ../basic/people.json, writes health.json and adds the two extra charts to charts.json.
 Run with a Python that has pyswisseph:   python health.py            the main book
-                                         python health.py practice   the practice sheet book, from practice/people.json"""
+                                         python health.py practice   the practice sheet book, from practice/people.json
+The clients of the consultations chapter are in clients.json."""
 import sys, os, json
 from datetime import datetime, timedelta
 H = os.path.dirname(os.path.abspath(__file__)); E = os.path.join(H, "../../astro-engine")
@@ -19,7 +20,9 @@ CASES = "harish kavita geeta dev suresh anita om nisha meera arjun".split()
 AGES = ["infant", "youth", "adult", "old", "worn"]
 people = {k: v for k, v in json.load(open(SRC + "/people.json")).items() if k != "_today"}
 if PRACTICE: CASES = list(people)
-charts = {k: kitcharts.build(tuple(people[k])) for k in CASES} if PRACTICE else json.load(open(SRC + "/charts.json"))
+else:  # the eight clients of the consultations chapter have their own birth details
+    CLIENTS = {k: v for k, v in json.load(open(H + "/clients.json")).items() if k != "_today"}; people |= CLIENTS; CASES += list(CLIENTS)
+charts = {k: kitcharts.build(tuple(people[k])) for k in CASES} if PRACTICE else json.load(open(SRC + "/charts.json")) | {k: kitcharts.build(tuple(v)) for k, v in CLIENTS.items()}
 bd = lambda t: BirthData(t[0], t[1], t[2], t[3], t[4], 5.5, t[5], t[6], place=t[7])
 out = {}
 for n in CASES:
@@ -65,9 +68,10 @@ if PRACTICE:
     json.dump(dict(cases=out, sky=sky, AV=AV, days=days), open(OUT + "/health.json", "w"), indent=0); print(len(out), "practice people"); sys.exit()
 year, charts["harishyear"] = yearly(people["harish"], 2026)
 charts["question"] = kitcharts.build((2026, 12, 21, 11, 10, 28.6139, 77.209, "Delhi"))
+charts["hospital"] = kitcharts.build((2026, 12, 22, 16, 20, 25.5941, 85.1376, "Patna"))  # the question of Savitri's daughter
 kp = kp_chart(bd(people["harish"]))
-json.dump({k: charts[k] for k in CASES + ["harishyear", "question"]}, open(H + "/charts.json", "w"), indent=0)
-json.dump({k: kitscore.chart(charts[k]) for k in CASES + ["harishyear", "question"]}, open(H + "/score.json", "w"))
+json.dump({k: charts[k] for k in CASES + ["harishyear", "question", "hospital"]}, open(H + "/charts.json", "w"), indent=0)
+json.dump({k: kitscore.chart(charts[k]) for k in CASES + ["harishyear", "question", "hospital"]}, open(H + "/score.json", "w"))
 json.dump(dict(cases=out, sky=sky, year=year, AV=AV), open(H + "/health.json", "w"), indent=0)
 S = [s[:3] for s in SIGNS]
 for n, o in out.items():
