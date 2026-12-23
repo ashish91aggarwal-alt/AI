@@ -13,7 +13,6 @@
 | Hora Lagna | How does money come? | Chapter 25, page 272 |
 !remember Count the first sign as 1 in every step of this method.
 !caution Astrology is a traditional belief system. It carries no guarantee, and it never replaces a doctor, a lawyer or a financial adviser.
-%% conditions
 @sec Weighing in five steps
 >> The conditions on the next pages carry points. Add them in the same way every time.
 %steps Write what is present. :: Leave out what you cannot see in the chart. || Use the special combination. :: Do not count its single parts again. || Correct the points by 1. :: A strong planet gives more support or less pressure. A weak planet does the opposite. || Add each side. :: When one planet gives both, keep only the difference. || Say the answer. :: One side must be double the other. Otherwise both are true, and the dasha tells you when.
@@ -23,24 +22,42 @@
 | 1 | A planet that only looks at the place earns 1 point. |
 | 4 or 5 | A special combination earns 4 or 5 points. |
 %cards 3 || {g}+ :: The line gives support. || {r}− :: The line gives pressure. || {y}± :: The line counts on both sides.
-!tip The pages show the lines with the most points. The full course has every line with its book.
-Read more in Chapter 2, page 11.
-%% end of conditions
-@sec Sign aspects
->> A whole sign looks at three other signs, and the planets inside it look at them too.
+@sec Contents
+%toc
+## How to use these notes
+Every chapter has the number of the same chapter in the full course and always keeps the same order.
+%steps Conditions and their meaning. :: Find the lines that are present in the chart, and write their points. || Special combinations. :: Use a combination in place of its single parts. || Combined results. :: Add both sides, and see what they mean together. || Common mistakes. :: Check your work before you speak. || Points to remember. :: Read them again before the next client.
+!tip These notes print every condition of the full course. The full course also tells you the book of each line and shows worked examples.
+@ch 1 | What Jaimini astrology is | It is a second way of reading the same birth chart. The planets and signs stay where they are, and the questions we ask them change.
+## How to weigh the two methods
+- The house gives the base. An Arudha or a karaka cannot create something that the house refuses completely.
+- A result that both methods give is firm. A result from one method alone is a possibility.
+- When the methods disagree, ask whether one describes the fact and the other describes the image. Then both can be right.
+### Which method leads for which question
+| If{40} | Then |
+| The client asks what is really there, such as money in the bank. | The house, its lord and the natural ruler lead the answer. |
+| The client asks how other people see something. | The Arudha of that house leads the answer. |
+| The client asks what the heart really wants. | The planet of the self and its house lead the answer. |
+| The client asks about a gift, a skill or a field of study. | The Karakamsha and the planets around it lead the answer. |
+| The client asks about one relative. | The house leads, and the karaka of that relative gives the second vote. |
+| The client asks when something can happen. | Vimshottari dasha and Chara dasha give one vote each, and the transit gives the third. |
+%guide ch=1
+@ch 2 | Sign aspects | In this method a whole sign looks at three other signs. The planets inside a sign look wherever their sign looks.
+## Sign aspects
+A whole sign looks at three other signs, and the planets inside it look at them too.
 %cards 3 || {r}Movable :: Aries, Cancer, Libra and Capricorn look at the fixed signs. They leave out the next sign. || {b}Fixed :: Taurus, Leo, Scorpio and Aquarius look at the movable signs. They leave out the sign before them. || {g}Dual :: Gemini, Virgo, Sagittarius and Pisces look at each other.
 %data looks
 !tip The aspect works in both directions. If Aries looks at Leo, Leo also looks at Aries.
 ^ Brihat Parashara Hora Shastra 8.1-3; Jaimini Upadesa Sutras 1.1.2-4
-Read more in Chapter 2, page 11.
-%% conditions
-@sec Conditions: sign aspects
->> Read them for the sign of your topic.
-%listtop ch=2 n=14
-Read more in Chapter 2, page 11.
-%% end of conditions
-@sec Two lords and the stronger sign
->> Scorpio belongs to Mars and Ketu. Aquarius belongs to Saturn and Rahu.
+## How to weigh sign aspects
+- A planet inside the sign weighs more than a planet that only looks at it.
+- The lord of the sign weighs more than any other planet that looks at it.
+- Next count the benefics and the malefics. The larger group sets the direction.
+- When the numbers are equal, the stronger planets on the score card decide.
+%guide ch=2
+@ch 3 | The stronger sign and the two lords | Two questions come up again and again in this course. Which of two signs is stronger? Which lord do we use for Scorpio and Aquarius?
+## Two lords and the stronger sign
+Scorpio belongs to Mars and Ketu. Aquarius belongs to Saturn and Rahu.
 %steps Does one lord sit in the sign itself? :: It steps aside. Use the other lord. || Do both sit there? :: The lord is at home. || Is neither of them there? :: Use the lord with more planets beside it. || Is the company equal? :: Use the lord that has gone more degrees.
 %kundli s=270 chart=rohan hl=9g,10b,4b || **Rohan's Aquarius.** Saturn sits with Ketu, and Rahu sits with the Moon. // The company is equal. Saturn has gone 6 degrees, and Rahu has gone 10 degrees. // **Use Rahu.**
 ### Which of two signs is stronger?
@@ -50,9 +67,31 @@ Read more in Chapter 2, page 11.
 | 3 | Dual is stronger than fixed, and fixed is stronger than movable. |
 | 4 | The sign is stronger when its lord has gone more degrees. |
 ^ Brihat Parashara Hora Shastra 46.157-166; Jaimini Upadesa Sutras 2.3.6-11; K. N. Rao for the degrees
-Read more in Chapter 3, page 23.
-@sec Argala
->> Planets in some places help a house, and planets in other places block that help.
+## How to weigh the strength of two signs
+- Go through the steps in order and stop at the first difference. A later step can never overrule an earlier one.
+- A planet is only as strong as the sign that holds it. Use this to compare two planets when the score card gives them the same total.
+- If you had to go as far as the last step, call the two signs almost equal and read both.
+### Conditions that make a sign strong
+| If{40} | Then |
+| More planets sit in this sign than in the other one. | This sign is stronger, and you can stop here. |
+| An exalted planet or a planet in its own sign sits in it. | This sign is stronger when the number of planets is equal. |
+| The lord of the sign sits in it. | The sign gains strength. |
+| The lord of the sign, Jupiter or Mercury looks at it. | The sign gains strength. |
+| Benefics sit in the sign. | The sign counts as strong. |
+| Benefics look at the fifth and ninth from the sign. | The sign has three quarters of full strength. |
+| The sign is dual, and the other sign is fixed or movable. | The dual sign is stronger when the planets do not decide. |
+| The sign is fixed, and the other sign is movable. | The fixed sign is stronger when the planets do not decide. |
+| The sign is odd, and everything else is equal. | The odd sign is a little stronger than the even one. |
+### Conditions that choose the lord of Scorpio or Aquarius
+| If{40} | Then |
+| One of the two lords sits in the sign itself. | The other lord does the work. |
+| Both lords sit in the sign. | The lord is at home, so you may write either one. |
+| Both lords are outside, and one has more company. | The lord with more company does the work. |
+| Both lords are outside, and their company is equal. | The lord with more degrees does the work. |
+%guide ch=3
+@ch 4 | Argala: how one house helps another | Planets near a house can support it. Other planets can block that support. This chapter teaches you to count both.
+## Argala
+Planets in some places help a house, and planets in other places block that help.
 | Help comes from | It is blocked from | What this help is like |
 | Place 2 | Place 12 | Money, food and family support the house. |
 | Place 4 | Place 10 | Comfort, property and peace support the house. |
@@ -64,15 +103,16 @@ Read more in Chapter 3, page 23.
 - For Rahu and Ketu, count the places backwards.
 !example Rohan's house 7 is Sagittarius. Venus sits in place 11 in its own sign, and place 3 is empty. Romance, art and shared interests support his marriage.
 ^ Brihat Parashara Hora Shastra 31.3-7; Jaimini Upadesa Sutras 1.1.5-9
-Read more in Chapter 4, page 30.
-%% conditions
-@sec Conditions: argala
->> Check them for the house of your question.
-%listtop ch=4 n=14
-Read more in Chapter 4, page 30.
-%% end of conditions
-@sec The seven karakas
->> Put the seven planets in order by the degrees they have gone in their signs.
+## How to weigh argala
+- First ask whether the house itself is strong. Argala supports a house and does not replace its lord.
+- The places 2, 4 and 11 are the main helpers. Place 5 is a second helper, so count it for less.
+- Compare numbers first and strength second.
+- Benefic help weighs more than malefic help of the same size.
+- The result appears in the dasha of the sign or the planet that gives the help.
+%guide ch=4
+@ch 5 | Finding the seven karakas | Look only at the degrees. The planet that has gone the furthest in its sign becomes the most important planet of the chart.
+## The seven karakas
+Put the seven planets in order by the degrees they have gone in their signs.
 **Rohan's order:**
 %rank Moon:28.7:Atmakaraka;Jupiter:25.7:Amatyakaraka;Mars:25.2:Bhratrikaraka;Venus:22.9:Matrikaraka;Sun:20.9:Putrakaraka;Mercury:9.0:Gnatikaraka;Saturn:6.8:Darakaraka
 | Place | Karaka | Main topic | Other topics |
@@ -86,23 +126,25 @@ Read more in Chapter 4, page 30.
 - If the degrees are equal, compare the minutes and then the seconds.
 - Rahu and Ketu are not in this list. In the school of eight, subtract the degrees of Rahu from 30.
 ^ Brihat Parashara Hora Shastra 32.1-17; Jaimini Upadesa Sutras 1.1.10-19
-Read more in Chapter 5, page 40, and in Chapter 7, page 63.
-%% conditions
-@sec Conditions: the Amatyakaraka in the houses
->> This is the karaka of work.
-%listtop list=amk-house n=12
-Read more in Chapter 7, page 63.
-@sec Conditions: the Darakaraka in the houses
->> This is the karaka of the spouse and of partners.
-%listtop list=dk-house n=12
-Read more in Chapter 7, page 63.
-@sec Conditions: the other karakas
->> Read the strong planet first.
-%listtop list=family-karaka,gk,karaka-combo n=13
-Read more in Chapter 7, page 63.
-%% end of conditions
-@sec The Atmakaraka
->> The planet with the most degrees shows what the person cares about most.
+## How to weigh the karakas
+- The Atmakaraka comes first. The other six work well only when it does not work against them.
+- A karaka that is also the natural ruler or the house lord weighs double.
+- In a race of less than one minute of arc, give both planets half of the role.
+- A chart with an uncertain birth time still gives firm karakas, so begin there.
+### What the order of the degrees tells you
+| If{40} | Then |
+| A planet has the most degrees. | It is the Atmakaraka, and its nature leads the whole chart. |
+| The Atmakaraka is a benefic. | The person usually learns through kindness, study and good company. |
+| The Atmakaraka is a malefic. | The person usually learns through effort, duty and contest. |
+| The first two planets are less than one degree apart. | The self and the work share both natures, so read the two planets together. |
+| Two planets have exactly the same degrees. | One karaka is missing, so use the natural ruler for that relative. |
+| The Atmakaraka has gone more than 26 degrees and 40 minutes. | The Karakamsha falls in a dual sign. |
+| The same planet is the karaka and the natural ruler of a topic. | That topic carries double weight in the chart. |
+| The karaka of a topic also rules the house of that topic. | One planet decides the topic, so its strength matters even more. |
+%guide ch=5
+@ch 6 | The Atmakaraka: the planet of the self | One planet leads all the others. Its nature, its house and its company show the main lesson of a person's life.
+## The Atmakaraka
+The planet with the most degrees shows what the person cares about most.
 | Planet | The gift | The lesson | A question you can ask |
 | Sun | The person leads. | They learn to lead without pride. | Who in your team can now work without you? |
 | Moon | The person comforts others. | They learn to care without fear. | Who cares for you? |
@@ -113,15 +155,23 @@ Read more in Chapter 7, page 63.
 | Saturn | The person does not give up. | They learn patience and service. | Which small task can you finish today? |
 %steps Name the planet. || Look at its house. || Judge its strength. || See who sits with it or looks at it by sign. || Note its Navamsha sign.
 !tip When Rahu or Saturn is with it, speak gently, and suggest a fixed routine and one trusted adviser.
-Read more in Chapter 6, page 50.
-%% conditions
-@sec Conditions: the Atmakaraka
->> Look at its strength first and at its company next.
-%listtop ch=6 n=12
-Read more in Chapter 6, page 50.
-%% end of conditions
-@sec The ten pairs and the work count
->> A link between two karakas joins two parts of life. A strong link can become a raja yoga.
+## How to weigh the Atmakaraka
+- Strength comes first, house comes second and company comes third.
+- A strong Atmakaraka in house 6, 8 or 12 still gives a good life, but the person earns it through change and service.
+- A weak Atmakaraka with a benefic beside it improves after good advice. A weak one with only malefics needs a steady routine first.
+- When the Atmakaraka and the lord of the rising sign disagree, the lord shows what the person does, and the Atmakaraka shows what satisfies them.
+%guide ch=6
+@ch 7 | The other six karakas | Each of the other planets now has a person to look after. You read them all with the same four checks.
+## How to weigh the witnesses of one topic
+- The house and its lord have the first vote. The natural ruler has the second vote and the karaka has the third.
+- Two votes against one decide the direction. The weak vote names the place that needs care.
+- A strong karaka in a weak house means that the relative or the topic is good, and the situation around it is hard.
+- A weak karaka in a strong house means that the situation is good, and the relative needs help.
+- For a missing or doubtful karaka, use the fixed karaka and count from it.
+%guide ch=7
+@ch 8 | Links between the karakas | When the planet of the self is joined to the planet of work, the person and the work move in one direction. This chapter teaches you to find such links.
+## The ten pairs and the work count
+A link between two karakas joins two parts of life. A strong link can become a raja yoga.
 | Pair | What it joins |
 | Atmakaraka and Amatyakaraka | The self and the work go in one direction. |
 | Atmakaraka and Putrakaraka | The self is joined with children, students or creative work. |
@@ -135,15 +185,16 @@ Read more in Chapter 6, page 50.
 %cards 3 || {g}1, 4, 5, 7, 9, 10 or 11 :: The person and the work support each other. || {y}2 or 3 :: Work grows step by step. || {r}6, 8 or 12 :: Position comes after effort or change.
 !remember Check every pair in the birth chart and again in the Navamsha.
 ^ Brihat Parashara Hora Shastra 39.3-7; the count of the Amatyakaraka is modern practice
-Read more in Chapter 8, page 82, and in Chapter 26, page 281.
-%% conditions
-@sec Conditions: links of karakas and lords
->> A link means one sign or an aspect by sign in both directions.
-%listtop ch=8 n=10
-Read more in Chapter 8, page 82.
-%% end of conditions
-@sec The Karakamsha
->> The Navamsha sign of the Atmakaraka is the Karakamsha. Make it house 1 of a new chart.
+## How to weigh a link
+- Together weighs the most, looking at each other weighs less, and angles or trines weigh the least.
+- A link in the birth chart and in the Navamsha is firm. A link in one of them is a promise that needs work.
+- Then look at strength. Full strength gives the full result, middle strength gives half and weak planets give a quarter.
+- Malefics on the pair reduce a raja yoga even when both planets are exalted.
+- The result comes in the periods of the two planets and of the signs that hold them.
+%guide ch=8
+@ch 9 | Finding the Karakamsha | Take the planet of the self, look up its Navamsha sign, and begin counting from there.
+## The Karakamsha
+The Navamsha sign of the Atmakaraka is the Karakamsha. Make it house 1 of a new chart.
 | Part | Degrees gone | Aries, Leo, Sagittarius | Taurus, Virgo, Capricorn | Gemini, Libra, Aquarius | Cancer, Scorpio, Pisces |
 | 1 | 0°00' to 3°20' | Aries | Capricorn | Libra | Cancer |
 | 2 | 3°20' to 6°40' | Taurus | Aquarius | Scorpio | Leo |
@@ -156,9 +207,21 @@ Read more in Chapter 8, page 82.
 | 9 | 26°40' to 30°00' | Sagittarius | Virgo | Gemini | Pisces |
 %two chart=rohan_nav :: This is Rohan's Navamsha from its own rising sign. | chart=rohan_kl :: This is the same chart from the Karakamsha, Virgo.
 ^ Brihat Parashara Hora Shastra 33.1
-Read more in Chapter 9, page 97.
-@sec Reading the Karakamsha
->> Look at the planets in the sign first, and then at the planets that look at it.
+## How to weigh the Navamsha and the birth chart
+- The Navamsha from the Karakamsha leads. The birth chart from the same sign is the check.
+- When both agree, use the result in your answer. When only the Navamsha shows it, call it a talent that needs training.
+- When only the birth chart shows it, call it a skill that life has taught the person.
+%guide ch=9
+@ch 10 | The Karakamsha in the twelve signs | The sign of the Karakamsha gives the background colour of a person's inner life.
+## How to weigh the sign
+- The sign is only the background. A planet that sits in the Karakamsha weighs more.
+- A benefic that looks at the sign removes the hard half of the line. A malefic strengthens it.
+- When both look at the sign, say both halves, and let the stronger planet come first.
+- Use the sign for nature and habits, and never for a prediction of an event.
+%guide ch=10
+@ch 11 | Planets in the Karakamsha | A planet that shares the Navamsha sign of the self leaves a clear mark on the person's work and gifts.
+## Reading the Karakamsha
+Look at the planets in the sign first, and then at the planets that look at it.
 | Planet | In house 1: the gift | In house 5: learning | In house 7: the spouse | In house 12: form of God |
 | Sun | Authority | Philosophy, music | Firm | Shiva |
 | Moon | Care | Poetry, singing | Pleasant | Gauri |
@@ -177,23 +240,31 @@ Read more in Chapter 9, page 97.
 | Where does my money go? | Look at house 12. |
 !tip Is the place empty? Read the planets that look at it, and then the lord of the sign.
 ^ Jaimini Upadesa Sutras 1.2; Brihat Parashara Hora Shastra 33
-Read more in Chapter 11, page 115, and in Chapter 12, page 125.
-%% conditions
-@sec Conditions: planets in the Karakamsha
->> A special combination comes before the single lines.
-%listtop ch=11 n=12
-Read more in Chapter 11, page 115.
-@sec Conditions: houses from the Karakamsha
->> Count every house from the Karakamsha.
-%listtop ch=12 n=9
-Read more in Chapter 12, page 125.
-@sec Conditions: faith and inner peace
->> Look at the twelfth from the Karakamsha.
-%listtop ch=13 n=11
-Read more in Chapter 13, page 142.
-%% end of conditions
-@sec The Arudha in four steps
->> The house shows the truth. Its Arudha shows what people see.
+## How to weigh the planets in the Karakamsha
+- A planet inside the sign shows the main work. A planet that looks at the sign shows the method or the field.
+- A pair from the list weighs more than two single lines. Use the pair and leave out the two lines.
+- A strong planet gives the skilled form of the work, and a weak planet gives a hobby or a helping role.
+- If three or more planets are there, name the strongest one as work and the others as tools.
+- Check the result with house 10 and with the Amatyakaraka before you say it.
+%guide ch=11
+@ch 12 | The houses counted from the Karakamsha | The second, third and every other house from the Karakamsha has its own meaning. Together they describe a complete life.
+## How to weigh the houses from the Karakamsha
+- A planet in the house comes first, a planet that looks at the house comes second and the lord of the house comes third.
+- For learning, the Karakamsha and the fifth are the main places. The second and third are only a support.
+- When a house has two different lines, say both in the order of strength. Mars and Venus in the fifth give logic first when Mars is stronger, and poetry first when Venus is stronger.
+- For the spouse, compare with the Darakaraka. For work, compare with the Amatyakaraka. A line that repeats there is firm.
+- An empty house that no planet looks at gives no special result, so use the lord of the sign.
+%guide ch=12
+@ch 13 | Faith and the chosen form of God | The twelfth house from the Karakamsha shows what a person can let go of and which form of God brings them peace.
+## How to weigh the answer
+- One planet in the twelfth decides the form. With two planets, the stronger one decides, unless Ketu is one of them. Then use the list of pairs.
+- When the twelfth is empty, use the lord of the sign first and the strongest planet that looks at it second.
+- The twelfth from the Karakamsha gives peace. The sixth from the Amatyakaraka's Navamsha sign gives help for work. The two answers can differ, and both are right.
+- The family tradition and the client's own faith always weigh more than the chart.
+%guide ch=13
+@ch 14 | Finding an Arudha | The house tells you the truth. The Arudha tells you what the world sees.
+## The Arudha in four steps
+The house shows the truth. Its Arudha shows what people see.
 %steps Count from the house to its lord. :: Count the house as 1. || Count the same number again from the lord. :: Count the sign of the lord as 1. || Do you reach the same house? :: Take the tenth sign from the house. || Do you reach the seventh from the house? :: Take the fourth sign from the house.
 %kundli s=270 chart=rohan hl=1g,7b,10b || **Rohan's rising sign.** Gemini belongs to Mercury, and Mercury is in Sagittarius. // You count 7. Seven signs from Sagittarius bring you back to Gemini. // It is the same house, so take the tenth sign. // **His Arudha Lagna is Pisces.**
 | Arudha of house | Name | What people see |
@@ -204,9 +275,28 @@ Read more in Chapter 13, page 142.
 | 12 | Upapada | They see the bond of marriage. |
 !tip There is a shortcut. If the lord sits in the fourth sign from its house, that sign is the Arudha. If the lord sits in the seventh, the tenth sign is the Arudha.
 ^ Brihat Parashara Hora Shastra 29.2-5; Jaimini Upadesa Sutras 1.1.29-31
-Read more in Chapter 14, page 153.
-@sec Reading the Arudhas
->> Begin the chart again from the Arudha Lagna for money and name, and from the Upapada for the bond.
+## How to weigh an Arudha
+- Do the count before you read anything. One wrong step changes the whole answer.
+- Planets in the Arudha weigh more than planets that look at it.
+- The house tells you what is true. The Arudha never overrules it, but it explains how others behave.
+### Where the lord sits and where the Arudha falls
+| If{40} | Then |
+| The lord is in the house itself. | The Arudha is the tenth from the house, after the correction. |
+| The lord is in the second from the house. | The Arudha is the third from the house. |
+| The lord is in the third. | The Arudha is the fifth from the house. |
+| The lord is in the fourth. | The Arudha is the fourth from the house, after the correction. |
+| The lord is in the fifth. | The Arudha is the ninth from the house. |
+| The lord is in the sixth. | The Arudha is the eleventh from the house. |
+| The lord is in the seventh. | The Arudha is the tenth from the house, after the correction. |
+| The lord is in the eighth. | The Arudha is the third from the house. |
+| The lord is in the ninth. | The Arudha is the fifth from the house. |
+| The lord is in the tenth. | The Arudha is the fourth from the house, after the correction. |
+| The lord is in the eleventh. | The Arudha is the ninth from the house. |
+| The lord is in the twelfth. | The Arudha is the eleventh from the house. |
+%guide ch=14
+@ch 15 | The Arudha Lagna: how the world sees you | Two people can have the same skill and very different names in the world. The Arudha Lagna explains the difference.
+## Reading the Arudhas
+Begin the chart again from the Arudha Lagna for money and name, and from the Upapada for the bond.
 | Place from the Arudha Lagna | What it shows |
 | 2 and 7 | They show visible wealth and support. |
 | 3 and 6 | They show fighting spirit. |
@@ -223,23 +313,38 @@ Read more in Chapter 14, page 153.
 | The seventh from it | It shows how the partner responds. |
 !caution Never say that a marriage will end. Say what the couple can do this week.
 ^ Brihat Parashara Hora Shastra 29.8-37 and 30.1-22; P. V. R. Narasimha Rao, Lessons on Vedic Astrology, Volume 2, page 87
-Read more in Chapter 15, page 162, and in Chapter 17, page 189.
-%% conditions
-@sec Conditions: the Arudha Lagna
->> Count every house from the Arudha Lagna.
-%listtop ch=15 n=9
-Read more in Chapter 15, page 162.
-@sec Conditions: the other Arudhas
->> See how far each Arudha is from the Arudha Lagna.
-%listtop ch=16 n=13
-Read more in Chapter 16, page 177.
-@sec Conditions: the Upapada and marriage
->> One benefic that looks at the Upapada changes a hard line.
-%listtop ch=17 n=14
-Read more in Chapter 17, page 189.
-%% end of conditions
-@sec Chara dasha: order and years
->> The first period belongs to the rising sign. The ninth sign from it decides the order.
+## How to weigh the money and the name
+- First compare the eleventh with the twelfth. More planets linked with the eleventh mean that money stays.
+- Strong planets in the eleventh weigh more than many weak ones.
+- The second and the seventh are read together. If only one of them is good, the wealth is real, but it is less visible.
+- A fall shown by the eighth becomes small when a benefic looks at the Arudha Lagna or its lord is strong.
+- Compare with house 2 and house 11 of the birth chart. The Arudha shows the visible part, and the houses show the bank account.
+%guide ch=15
+@ch 16 | The Arudhas of the other houses | Work, money, home and children all have a public image. Their distance from the Arudha Lagna shows how easily they come.
+## How to weigh an image against the house
+- When the house is strong and its Arudha is in a bad place, the matter is real, and other people do not see it.
+- When the house is weak and its Arudha is in a good place, people see success before it is real, so savings come first.
+- Planets in the Arudha can improve a bad distance. A strong benefic there turns friction into slow growth.
+- Two Arudhas in one sign weigh more than two Arudhas that only look at each other.
+%guide ch=16
+@ch 17 | The Upapada and marriage | House 7 shows the partner. The Upapada shows the bond between two people and what keeps it alive.
+## How to weigh a marriage
+- The Upapada shows the bond, the second from it shows what feeds it, and house 7 shows daily life. The second weighs more than the first for a marriage that already exists.
+- One benefic that looks at the Upapada is enough to remove the hard half of a line.
+- The Sun counts as a malefic only when it is debilitated or in the sign of an enemy.
+- Four witnesses decide together: the Upapada, house 7, the Darakaraka and the Navamsha. Three good votes give a clear yes to the bond.
+- A weak vote is a reason to talk and never a reason to refuse a match.
+%guide ch=17
+@ch 18 | Reading with Arudhas: complete practice | You now join the house, its lord, its Arudha and the karaka in one short answer.
+## How to weigh the five lines
+- Truth weighs the most, because a client lives in the facts and not in the image.
+- The karaka weighs more when the question is about a person. The Arudha weighs more when the question is about a name, a title or money that others can see.
+- Argala is the last vote. It decides only when the other lines are equal.
+- One planet that appears in three of the lines is the centre of the answer.
+%guide ch=18
+@ch 19 | Chara dasha: the order of the signs | In Vimshottari dasha planets rule the years. In Chara dasha the twelve signs take turns.
+## Chara dasha: order and years
+The first period belongs to the rising sign. The ninth sign from it decides the order.
 %cards 2 || {g}Forward signs :: Aries, Taurus, Gemini, Libra, Scorpio and Sagittarius. || {r}Backward signs :: Cancer, Leo, Virgo, Capricorn, Aquarius and Pisces.
 | Rising sign | Ninth sign | Order | Rising sign | Ninth sign | Order |
 | Aries | Sagittarius | Forward | Libra | Gemini | Forward |
@@ -254,9 +359,43 @@ Read more in Chapter 17, page 189.
 Divide the period into twelve equal parts. The ninth sign from the period sign gives the direction. The first part belongs to the next sign, and the last part belongs to the period sign.
 !example Rohan's Capricorn period: Saturn is in Pisces. Capricorn counts backward, and Pisces is 11 in that count. So the period lasts 10 years, and one sub-period lasts 10 months.
 ^ Brihat Parashara Hora Shastra 46.155-167; K. N. Rao for the sub-periods
-Read more in Chapter 19, page 212, in Chapter 20, page 218, and in Chapter 21, page 227.
-@sec Judging a period
->> Make the period sign house 1, and read the birth chart again.
+## How to weigh the topic of a period
+- The birth house of the sign names the topic. The planets linked with the sign show how it goes.
+- A house that repeats in Vimshottari dasha weighs double.
+- The order of the periods gives no good or bad result by itself. It only tells you when each topic comes.
+### Conditions that decide the order of the periods
+| If{40} | Then |
+| The ninth sign from the rising sign is Aries, Taurus, Gemini, Libra, Scorpio or Sagittarius. | The periods go forward through the signs. |
+| The ninth sign is Cancer, Leo, Virgo, Capricorn, Aquarius or Pisces. | The periods go backward through the signs. |
+| The order goes forward. | The second period belongs to house 2, and the last one belongs to house 12. |
+| The order goes backward. | The second period belongs to house 12, and the last one belongs to house 2. |
+| The rising sign has less than 3 degrees or more than 27 degrees. | The order is doubtful, so test both rising signs with past events. |
+%guide ch=19
+@ch 20 | The years of each sign | Count from the sign to its lord. The number tells you how many years the period lasts.
+## How to weigh the years
+- The number of years shows how long a topic stays. It does not show how good it is.
+- Strength shows how good it is. A strong lord gives the full result, a middle one gives half and a weak one gives little.
+- Before you give a date, check it with Vimshottari dasha.
+### Distance of the lord and length of the period
+| If{40} | Then |
+| The lord is in the period sign itself. | The period lasts 12 years. |
+| The lord is in the next sign in the direction of the count. | The period lasts 1 year. |
+| The lord is in the seventh sign from it. | The period lasts 6 years. |
+| The lord is in the twelfth sign in the direction of the count. | The period lasts 11 years. |
+| Both lords of Scorpio or Aquarius are in the sign. | The period lasts 12 years. |
+| Only one of the two lords is in the sign. | Count the years to the other lord. |
+| Both lords are outside the sign. | Count the years to the stronger lord. |
+| The table of an app differs by one year for an exalted or debilitated lord. | The app uses the other school, so do not mix the two tables. |
+%guide ch=20
+@ch 21 | The twelve sub-periods | Every period is divided into twelve equal parts. Each part belongs to one sign.
+## How to weigh a sub-period
+- The period weighs more than the sub-period. The sub-period can only bring what the period allows.
+- Read the sub-period from three places: its own planets, its place from the period sign and its birth house. Two of three decide.
+- In a period of one or two years the sub-periods are too short, so use the period and the transits.
+%guide ch=21
+@ch 22 | Reading a period sign | Put the period sign in house 1 and read the birth chart again. That chart shows the years that the sign rules.
+## Judging a period
+Make the period sign house 1, and read the birth chart again.
 | Check | Good sign | Hard sign |
 | 1. The lord of the period sign | It is strong. | It is weak or debilitated. |
 | 2. Planets in the period sign | A benefic or the lord sits there. | A malefic sits there alone. |
@@ -270,47 +409,88 @@ Read more in Chapter 19, page 212, in Chapter 20, page 218, and in Chapter 21, p
 ### Which topic comes up?
 Look at the karakas and the Arudhas in the period sign, and at the karakas that look at it. A karaka in place 6, 8 or 12 from the period sign asks for extra care.
 ^ Brihat Parashara Hora Shastra 50.1-66. The count of good signs is a teaching tool.
-Read more in Chapter 22, page 234.
-%% conditions
-@sec Conditions: the sub-period
->> Count the sub-period sign from the period sign.
-%listtop ch=21 n=12
-Read more in Chapter 21, page 227.
-@sec Conditions: the period sign
->> Put the period sign in house 1.
-%listtop ch=22 n=11
-Read more in Chapter 22, page 234.
-@sec Conditions: yogas
->> Read the last lines before you promise anything.
-%listtop ch=24 n=10
-Read more in Chapter 24, page 260.
-@sec Conditions: Hora Lagna and Ghati Lagna
->> Use them only when the birth time is exact.
-%listtop ch=25 n=12
-Read more in Chapter 25, page 272.
-@sec Conditions: work
->> House 10 comes first, and the Amatyakaraka comes second.
-%listtop ch=26 n=10
-Read more in Chapter 26, page 281.
-@sec Conditions: marriage and its time
->> One weak point never decides a match.
-%listtop ch=27 n=14
-Read more in Chapter 27, page 294.
-@sec Conditions: money
->> Compare the eleventh with the twelfth from the Arudha Lagna.
-%listtop ch=28 n=9
-Read more in Chapter 28, page 303.
-@sec Conditions: family
->> Speak only about the bond.
-%listtop ch=29 n=14
-Read more in Chapter 29, page 314.
-@sec Conditions: energy and rest
->> These lines never name an illness.
-%listtop ch=30 n=13
-Read more in Chapter 30, page 323.
-%% end of conditions
-@sec A reading in ten steps
->> Use the same order for every client.
+## How to weigh a period
+- The strength of the lord comes first, the planets in the sign come second and the planets counted from the sign come third.
+- Good planets from both the rising sign and the Arudha Lagna weigh double.
+- When good and hard signs are equal in number, look at the order. A benefic sign with mixed planets gives the hard part first.
+- Planets in Gemini, Leo, Virgo, Libra, Scorpio and Aquarius give results early in the period. Planets in Aries, Taurus, Cancer, Sagittarius and Capricorn give them late, and planets in Pisces give them in the middle.
+- The sub-period then decides in which months the result appears.
+%guide ch=22
+@ch 23 | Joining the clocks | Chara dasha, Vimshottari dasha and transits become one answer. You also meet the other sign periods by name.
+## How to weigh the clocks
+- The two dashas weigh more than the transit. A transit only chooses the months.
+- Use the clock that needs the least exact birth time when the time is doubtful. The Moon's place is safer than a rising sign near its edge.
+- Look at past events. The clock that explained them better gets the first vote for this client.
+- Never add more clocks until one of them says yes. Choose your clocks before you look.
+### What the votes mean together
+| If{40} | Then |
+| Chara dasha, Vimshottari dasha and the transit all support the topic. | Give a time window and one practical step. |
+| The two dashas support it, and the transit does not. | The right years are here, and the exact months are later. |
+| One dasha and the transit support it. | The chance is fair, and preparation decides. |
+| Only the transit supports it. | A short chance comes, but it may not last. |
+| Only one dasha supports it. | The topic is active, and the result is not yet clear. |
+| None of them supports it. | Say that this is not the time, and give a date for the next look. |
+%guide ch=23
+@ch 24 | Yogas of status, wealth and lack | A yoga is a pattern of planets. This chapter collects the patterns that the Jaimini method uses most.
+## How to weigh several yogas
+- Count the starting points. A yoga from three points weighs more than three small yogas from one point.
+- Full strength gives the full result, half strength gives half and a weak yoga gives a quarter.
+- A yoga that contains the Atmakaraka or the lord of the rising sign comes before all the others.
+- When a raja yoga and Kemadruma are both present, the person has status and still has to protect the money.
+- The dasha decides the time. Without its dasha a yoga stays a talent.
+%guide ch=24
+@ch 25 | The special rising signs | The usual rising sign moves with the place of birth. Four more rising signs are counted from the sunrise.
+## How to weigh the special points
+- The rising sign weighs the most, then the Arudha Lagna, then the Hora Lagna and then the Ghati Lagna.
+- When the birth time can be wrong by more than ten minutes, leave out the Ghati Lagna. When it can be wrong by half an hour, leave out the Hora Lagna too.
+- The Hora Lagna only confirms money that houses 2 and 11 already show.
+%guide ch=25
+@ch 26 | Work and career | The Amatyakaraka, the Karakamsha and the Arudha of house 10 answer most questions about work.
+## How to weigh the career answer
+- House 10 and its lord come first, the Amatyakaraka comes second, the Karakamsha comes third and the Arudha of house 10 comes last.
+- A field that appears in three of the five places is the main field. A field that appears once is a hobby or a side skill.
+- For job or business, the Dashamsha has the first vote and the house of the Amatyakaraka has the second.
+- A weak Amatyakaraka in a strong Karakamsha means a real gift that needs training and a good boss.
+- The present dasha decides only the time. It never changes the field.
+%guide ch=26
+@ch 27 | Marriage | Four signals tell the story of a marriage: the spouse, the couple in public, the bond and the time.
+## How to weigh the witnesses of a marriage
+- For the nature of the partner, the Darakaraka and house 7 weigh more than the Upapada.
+- For the life of the bond, the Upapada and the second from it weigh more than the Darakaraka.
+- For time, two active points in Chara dasha and one in Vimshottari dasha are the least you need.
+- One benefic that looks at a hard place changes the answer from no to yes with care.
+- One weak point never decides a match. Count all the points of both charts.
+%guide ch=27
+@ch 28 | Money | The house shows what a person has. The Arudha shows what the world sees. The Hora Lagna shows how money moves.
+## How to weigh the money answer
+- Houses 2 and 11 of the birth chart weigh the most. The places from the Arudha Lagna come second and the Hora Lagna comes third.
+- Compare the eleventh and the twelfth before you talk about wealth. Income without savings is not wealth.
+- A strong eleventh and a weak second mean that the person needs a savings plan and not a new job.
+- The dasha of the sign with the Arudha of house 2 or 11 is the time for a money plan. It is never a reason to take a risk.
+%guide ch=28
+@ch 29 | Children, parents, brothers and sisters | Every family member has a house, a natural ruler, a moving karaka and a place from the Arudha Lagna.
+## How to weigh a family answer
+- The house shows the relationship, the natural ruler shows the relative and the karaka shows how the client feels about them.
+- Two strong witnesses are enough to say that the bond is good.
+- A weak karaka describes a need of the relative. It is never a judgement of their character.
+- Speak only about the bond. A line about the life or the health of a relative stays out of the answer.
+%guide ch=29
+@ch 30 | Health, and what never to say | You can speak about energy, rest and habits. A disease and the length of life are not topics for an astrologer.
+## How to weigh signals about health
+- A doctor's word always weighs more than any line in this list.
+- The lord of the rising sign comes first, the Moon comes second and the Atmakaraka comes third.
+- Two weak signals mean more rest. They never mean an illness.
+- Do not give a date for a weak time. Give a habit that helps at any time.
+### Conditions for the parts of the body
+| If{40} | Then |
+| A house and its sign are strong. | The part of the body that belongs to it is well formed. |
+| The house is strong, and benefics look at it. | That part is a special strength. |
+| The sign counted from the Moon is stronger than the one from the rising sign. | Use the one from the Moon. |
+| A house is weak. | Say nothing about the part, and suggest only general care. |
+%guide ch=30
+@ch 31 | A complete reading in ten steps | A fixed order saves time and keeps you honest. You use the same ten steps for every client.
+## A reading in ten steps
+Use the same order for every client.
 | Step | What you do | Chapter of the full course |
 | 1 | Read the rising sign and its lord. | Basic course |
 | 2 | Read the Atmakaraka. | 6 |
@@ -328,9 +508,44 @@ Read more in Chapter 30, page 323.
 | Two good votes | "This area is good, and one point needs care." |
 | One good vote | "This area needs work. Here is where you can begin." |
 | No good vote | "This area is difficult. Let us find support and a plan." |
-Read more in Chapter 31, page 332.
-@sec Words for the client
->> Give the answer first, then the reason in plain words, and then one free step.
+## The order of weight for the whole course
+- Strength comes first. A strong planet can do what the rule says, and a weak planet can do only a part of it.
+- Repetition comes second. A result that appears from the rising sign, the Arudha Lagna and the Karakamsha is firm.
+- Closeness comes third. A planet in the sign weighs more than a planet that looks at it, and that weighs more than argala.
+- The special combination comes before the single line. When a combination is present, leave out its separate parts.
+- Cancellation comes next. Ask whether a benefic, a strong lord or clear argala removes the hard half.
+- Time comes last. The dasha decides when the result appears and never creates a new result.
+### Which tool decides when the votes are equal
+| If{40} | Then |
+| The question is about a fact, such as savings or work. | The house decides. |
+| The question is about a person. | The karaka decides. |
+| The question is about a name, a title or what people think. | The Arudha decides. |
+| The question is about talent or study. | The Karakamsha decides. |
+| The question is about the life of a marriage. | The Upapada decides. |
+| The question is about time. | The two dashas decide together. |
+| The question is about peace of mind. | The Atmakaraka and the Moon decide. |
+%guide ch=31
+@ch 34 | When answers disagree and when the time is uncertain | A good astrologer knows how sure an answer is. This chapter gives you clear tests.
+## Five questions that settle a disagreement
+- Is the count correct? A counting mistake causes most disagreements.
+- Do both rules answer the same question? If they do not, both can be right.
+- Which planet is stronger? The stronger one leads the answer.
+- Which result repeats from another starting point? The repeated one leads.
+- Is it still equal? Then say that it is mixed, and give a date for a second look.
+### What a disagreement usually means
+| If{40} | Then |
+| The house is good, and the Arudha is weak. | The fact is good, and the image needs work. |
+| The house is weak, and the Arudha is good. | The image is good, and the base needs work. |
+| The house is good, and the karaka is weak. | The situation is good, and one person needs help. |
+| The birth chart is good, and the Navamsha is weak. | The result comes early and needs care to last. |
+| The birth chart is weak, and the Navamsha is good. | The result comes later and lasts. |
+| The two dashas disagree. | The topic is active, and the result is mixed. |
+| One rule comes from a book, and the other comes from modern practice. | Give the rule of the book more weight. |
+| A rule works from one starting point only. | Call it a possibility. |
+%guide ch=34
+@ch 38 | Remedies | A remedy is a small, regular and free action. It gives the client something good to do while time does its work.
+## Words for the client
+Give the answer first, then the reason in plain words, and then one free step.
 | Tool | How you say it |
 | Atmakaraka | "This is what your heart cares about most." |
 | Karakamsha | "This is the gift that you bring to your work." |
@@ -348,4 +563,23 @@ Read more in Chapter 31, page 332.
 | Free legal aid | 15100 |
 | Online money fraud | 1930 |
 | Help for older people | 14567 |
-Read more in Chapter 30, page 323, and in Chapter 38, page 377.
+## How to choose one remedy from many
+- Choose the planet that appears most often in the weak points of the question.
+- When two planets are equal, choose the one that rules the running period.
+- One remedy for forty days is better than five remedies for one week.
+- A practical step always goes with the remedy. A budget, a doctor or a talk weighs more than any ritual.
+### Which remedy fits which condition
+| If{40} | Then |
+| The Atmakaraka is weak or under pressure. | Give the daily habit of that planet for forty days. |
+| The Moon is with Rahu or Saturn. | Give a fixed bedtime and a quiet evening. |
+| The lord of the second from the Upapada is weak. | Give a prayer or a kind act on the weekday of that planet. |
+| The lord of the Arudha of house 10 is weak. | Give a prayer or a light fast on the weekday of that planet, if health allows it. |
+| A planet is in the sixth from the Amatyakaraka's Navamsha sign. | Use its form of God for help at work. |
+| A planet is in the twelfth from the Karakamsha. | Use its form of God for inner peace. |
+| Malefics are in the twelfth from the Karakamsha. | Add a written budget to the prayer. |
+| Mars looks at the Upapada. | Give the couple a rule for arguments. |
+| Saturn looks at the topic of the question. | Give an act of service on Saturday. |
+| Rahu is with the karaka of the topic. | Ask the client to check facts and to take advice before a decision. |
+| Ketu is with the karaka of the topic. | Ask the client to finish one open task each week. |
+| The client does not believe in God. | Give silence, a walk or an act of kindness. |
+%guide ch=38

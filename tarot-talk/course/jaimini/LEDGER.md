@@ -41,3 +41,12 @@ New books beside the course: quick notes (`en-quick`, `hi-quick`) and the practi
 | Practice book (both) | Added | 107 sheets | 51 more sheets: write the meaning, find the conditions in a chart, and weigh them with a full answer |
 
 Meanings about death, illness, the length of life, the character of a wife and the sex of a child were left out of the lists. `data/conditions.js` tests the conditions of karakas, Karakamsha, Arudhas and sign periods, because the kit has no code for them. The practice drills `find` and `weigh` use the same tests.
+
+## Fourth round, 23 December 2026: the quick notes hold the whole course
+
+| Chapter | Type | Before | After |
+|---|---|---|---|
+| 1 to 31, 34 and 38 (both) | Added | Combined results, common mistakes and points to remember were scattered or missing | Every chapter ends with these three parts, in the shared kit format |
+| Quick notes (both) | Rebuilt | 39 pages with the heaviest conditions | 141 pages: all 714 conditions with points, special combinations, rules for weighing, combined results, common mistakes and points to remember, printed from the main book in one fixed order |
+
+The combined results, mistakes and points are modern practice. They repeat rules that the chapter already teaches. The quick notes need the kit with `%guide` (PR 63).
