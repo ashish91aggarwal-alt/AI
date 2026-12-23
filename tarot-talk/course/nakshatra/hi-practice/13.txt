@@ -1,0 +1,23 @@
+@level 4 | Chain aur days | Aap star lord ko uske house tak follow karte hain, aur insaan ke liye day chunte hain. | house lord ka star padhna; topic ka result kahan se aata hai yeh batana; do checks se day chunna; lists se chhote questions ka answer dena
+@ch 13 | Star lord ko follow kijiye | Planet apna result apne star lord ke house mein deta hai.
+%sheets
+%sheet medium | 37 | 30 | Brinda ke chart mein chain
+%drill chain chart=brinda houses=10,2,7,4
+%sheet medium | 37 | 30 | Jahnvi ke chart mein chain
+%drill chain chart=jahnvi houses=7,2,4,11
+%sheet medium | 37 | 30 | Medha ke chart mein chain
+%drill chain chart=medha houses=10,6,2,11
+%sheet hard | 37 | 30 | Palak ke chart mein chain
+%drill chain chart=palak houses=5,9,10,3
+%sheet hard | 37 | 30 | Riddhi ke chart mein chain
+%drill chain chart=riddhi houses=4,7,9,11
+%sheet hard | 37 | 30 | Sumedh ke chart mein chain
+%drill chain chart=sumedh houses=10,2,5,7
+%sheet hard | 36 | 25 | Birth star ka lord kis house mein hai
+%drill condmean list=star-lord-house,star-lord-strength,star-lord-meets n=11 seed=131
+%sheet hard | 37 | 25 | Chain ka kya matlab hai?
+%drill condmean list=chain-work,chain-money,chain-marriage,chain-study n=11 seed=132
+%sheet hard | 36, 37 | 25 | Eshani ke liye sahi hai ya nahi?
+%drill condfind chart=eshani list=star-lord-house,star-lord-meets,chain-work,chain-money,chain-marriage n=10 seed=133
+%sheet hard | 36, 37 | 25 | Udit ke liye sahi hai ya nahi?
+%drill condfind chart=udit list=star-lord-house,star-lord-meets,chain-work,chain-money,chain-marriage n=10 seed=134

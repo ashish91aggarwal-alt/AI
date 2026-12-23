@@ -1,0 +1,24 @@
+@ch 5 | Slow planets, dasha aur Gandanta | Ab stars ke saath dates aati hain.
+!tip Guru, Shani aur Rahu ke liye Chapter 40 ki date tables use kijiye.
+%sheets
+%sheet medium | 38, 39, 40 | 25 | Date par slow planets: pehla round
+%drill slow n=10 seed=51
+%sheet medium | 38, 39, 40 | 25 | Date par slow planets: doosra round
+%drill slow n=10 seed=52
+%sheet medium | 40 | 25 | Slow planet kya laata hai?
+%drill condmean list=transit-saturn,transit-jupiter,transit-rahu n=11 seed=53
+%sheet medium | 41 | 25 | Pehli dasha ka balance: 8 Chandra
+%drill balancesmall n=8 seed=54
+%sheet hard | 41 | 35 | Atharv aur Garima ki pehli dasha
+%drill balanceof chart=atharv
+%drill balanceof chart=garima
+%sheet hard | 41 | 35 | Nimisha aur Tulsi ki pehli dasha
+%drill balanceof chart=nimisha
+%drill balanceof chart=tulsi
+%sheet medium | 42 | 25 | Dasha lord ke star ka kya matlab hai?
+%drill condmean list=dasha-number,dasha-star,dasha-lords n=11 seed=55
+%sheet medium | 43 | 15 | Kya Chandra joint par hai?
+Water sign ka last pada aur agle fire sign ka pehla pada joint ke paas hote hain.
+%drill joint n=12 seed=56
+%sheet medium | 43 | 20 | Gandanta ke liye kind words
+%drill condmean list=gandanta-moon,gandanta-planets n=6 seed=57

@@ -1,0 +1,26 @@
+@level 1 | Small drills | You repeat one small step many times. Speed comes later. | find a star and its pada from any degree; name the lord, kind and animal of a star; count the tara and the special stars; work out the balance of the first dasha
+@ch 1 | Star and pada | Fifty-four places are waiting for you. After them your hand knows the way.
+!tip Hide the table of starting degrees in the first round. Use it only to check your result.
+%sheets
+## One line worked out
+%steps Change to degrees :: The Moon is at Cancer 9°30′. Three full signs are 90 degrees, so the sum is 99.5. || Divide :: 99.5 ÷ 13.333 = 7.46. Seven stars are complete, so this is star 8, Pushya. || Find the pada :: 0.46 × 4 = 1.84. One pada is complete, so this is pada 2.
+%sheet easy | 2 | 30 | Finds 1 to 18
+Count the full signs, multiply by 30 and add the degrees. Then divide by 13.333 and read the star and the pada.
+%drill finds part=0 seed=11
+%sheet easy | 2 | 25 | Finds 19 to 36
+Count the full signs, multiply by 30 and add the degrees. Then divide by 13.333 and read the star and the pada.
+%drill finds part=1 seed=12
+%sheet medium | 2 | 20 | Finds 37 to 54
+Now work without a calculator for the first look. Guess the star, and then check your guess with the calculation.
+%drill finds part=2 seed=13
+%sheet medium | 2, 3 | 20 | Stars in two signs
+Nine stars begin in one sign and end in the next. The star lord stays the same, but the sign lord changes.
+%drill border seed=14
+%sheet medium | 4 | 20 | From pada to Navamsha: first round
+Count the padas from Ashwini. The first pada belongs to Aries, the second to Taurus, and the thirteenth to Aries again.
+%drill navpada n=14 seed=15
+%sheet medium | 4 | 15 | From pada to Navamsha: second round
+A planet is vargottama when the birth sign and the Navamsha sign are the same.
+%drill navpada n=14 seed=16
+%sheet medium | 4 | 20 | What does the pada lord add?
+%drill condmean list=pada-combos n=5 seed=17
