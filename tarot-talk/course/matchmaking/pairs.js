@@ -6,8 +6,8 @@
 const fs=require("fs"),path=require("path"),LORD="Mars Venus Mercury Moon Sun Mercury Venus Mars Jupiter Saturn Saturn Jupiter".split(" ");
 const VS={1:[5,8],2:[4,5],3:[6],4:[8,9],5:[7],6:[3,12],7:[10],8:[6,4],9:[12],10:[11,1],11:[1],12:[10]},EX={Sun:0,Moon:1,Mars:9,Mercury:5,Jupiter:3,Venus:11,Saturn:6};
 const SAME={good:[4,6,10,13,16,22,26,27],weak:[2,9,15,18,19,23,24,25]};   // Kalaprakasika, Chapter 13, both people with one star
-const mod=(a,n)=>((a%n)+n)%n;
-function facts(dir){const J=f=>JSON.parse(fs.readFileSync(path.join(dir,f))),MA=J("match.json").couples,SC=J("score.json");
+const JG=[2,5,7,9,11],mod=(a,n)=>((a%n)+n)%n;
+function facts(dir){const J=f=>JSON.parse(fs.readFileSync(path.join(dir,f))),ALL=J("match.json"),MA=ALL.couples,SC=J("score.json");
  return Object.fromEntries(Object.entries(MA).map(([id,c])=>{const k=c.kuta,x=c.cross,m=c.more,pt=k.points,S=[SC[c.groom],SC[c.bride]],[s1,s2]=k.sign,[n1,n2]=k.nak;
   const D=d=>d>7?14-d:d,pl=(i,p)=>S[i].planets.find(q=>q.p===p),st=(i,p)=>pl(i,p).res||pl(i,pl(i,p).lord).res,h=(i,p)=>pl(i,p).house,lord=(i,n)=>S[i].houses[n-1].lord;
   const o=(i,p)=>x.over[i?"groom_in_bride":"bride_in_groom"][p],mp=i=>c.moon_pts[1-i],row=i=>c.moonav[i].row,has=mg=>mg.status==="present",one=has(c.mangal[0])!==has(c.mangal[1]),u=c.mangal.map(q=>q.units);
@@ -17,7 +17,10 @@ function facts(dir){const J=f=>JSON.parse(fs.readFileSync(path.join(dir,f))),MA=
    h,st,lord,lst:(i,n)=>st(i,lord(i,n)),o,mp,mbest:i=>mp(i)===Math.max(...row(i)),mworst:i=>mp(i)===Math.min(...row(i)),l7in:i=>x.l7_in_partner[1-i],soft:(i,p)=>[1,5,7,9,11].includes(o(i,p)),hard:(i,p)=>[1,7,8].includes(o(i,p)),
    pm:w=>x.pm.some(q=>q[1]===w),EL:(a,b)=>m.element.includes(a)&&m.element.includes(b),EP:(z,a,b)=>x.el[z].includes(a)&&x.el[z].includes(b),one,oth:has(c.mangal[0])?1:0,un:!u[0]||!u[1]?"":u[0]>=u[1]&&u[0]<=u[1]*1.25?"ok":"no",
    ch2:(a,b)=>c.side.map(q=>q.check).sort().join()===[a,b].sort().join(),debl7:[0,1].some(i=>k.sign[1-i]===mod(EX[lord(i,7)]+6,12)),vmj:[0,1].some(i=>x.venus_mars[i]&&[0,1].some(j=>pl(j,"Jupiter").sign===pl(i,"Venus").sign)),
-   mdc:c.years[0].some((y,q)=>q&&y.md!==c.years[0][q-1].md&&c.years[1][q].md!==c.years[1][q-1].md)};return [id,v];}));}
+   now:[c.groom,c.bride].map(q=>(ALL.time||{})[q]?.[0]),sky:ALL.sky,tr:(p,i,z)=>mod(ALL.sky.now[p].sign-(z?S[i].rising:k.sign[i]),12)+1,   // the sub dasha of today, and the place of a transit from the Moon or, with z, from the rising sign
+   mdc:c.years[0].some((y,q)=>q&&y.md!==c.years[0][q-1].md&&c.years[1][q].md!==c.years[1][q-1].md)};
+  v.pl=pl;v.at=(i,p,hs)=>hs.some(h=>pl(i,p).house===h||lord(i,h)===p);v.seven=(i,p)=>p==="Venus"||v.at(i,p,[7]);
+  v.jt=i=>[7,3,11,1].includes(v.tr("Jupiter",i,1));v.st7=i=>[7,5,1,10].includes(v.tr("Saturn",i,1));return [id,v];}));}
 const T={
  "moon-place": [
   {is:()=>false},   // 1. The Moon is less than 1 degree from the edge of a nakshatra
@@ -354,6 +357,36 @@ const T={
   {is:(v,i)=>v.yr[0][0].res[1]==="weak"&&v.yr[1][0].res[1]==="weak",instead:"two-dashas.2"},   // 1. The first year after the wedding is a shared weak year
   {is:(v,i)=>v.yr[0].some((y,q)=>y.res[1]==="weak"&&v.yr[1][q].res[1]==="weak"&&[y,v.yr[1][q]].every((z,w)=>[6,8,12].some(h=>v.lord(w,h)===z.ad))),instead:"two-dashas.2"},   // 2. A shared weak year falls in the antardasha of the lord of house 6, 8 or 12 of both charts
   {is:(v,i)=>v.yr[0].some((y,q)=>[y,v.yr[1][q]].every((z,w)=>z.ad==="Venus"||z.ad===v.sd[w].l7)),instead:"two-dashas.6"},   // 3. Both have the antardasha of Venus or of the lord of house 7 in the same year
+ ],
+ "main-sub": [
+  {is:(v,i)=>[2,3,4,5,9,10,11].includes(v.now[i].place)},   // 1. The sub lord is in place 2, 3, 4, 5, 9, 10 or 11 from the main lord
+  {is:(v,i)=>v.now[i].place===7||v.now[i].place===1&&v.now[i].md!==v.now[i].ad},   // 2. The sub lord sits with the main lord or opposite to it
+  {is:(v,i)=>[6,8,12].includes(v.now[i].place)},   // 3. The sub lord is in place 6, 8 or 12 from the main lord
+  {is:(v,i)=>v.now[i].md===v.now[i].ad},   // 4. The main dasha and the sub dasha have the same lord
+  {is:(v,i)=>v.seven(i,v.now[i].ad)},   // 5. The sub lord is Venus, rules house 7 or sits in it
+  {is:(v,i)=>v.at(i,v.now[i].ad,[2,4])},   // 6. The sub lord rules house 2 or 4 or sits there
+  {is:(v,i)=>v.at(i,v.now[i].ad,[10])},   // 7. The sub lord rules house 10 or sits there
+  {is:(v,i)=>v.at(i,v.now[i].ad,[6,8,12])},   // 8. The sub lord rules house 6, 8 or 12 or sits there
+ ],
+ "main-sub-special": [
+  {is:(v,i)=>v.now[i].md!==v.now[i].ad&&v.seven(i,v.now[i].md)&&v.seven(i,v.now[i].ad),instead:"main-sub.5"},   // 1. The main lord and the sub lord are both linked with house 7 or are Venus
+  {is:(v,i)=>[6,8,12].includes(v.now[i].place)&&v.now[i].res==="weak",instead:"main-sub.3"},   // 2. The sub lord is in place 6, 8 or 12 from the main lord, and it is Weak
+ ],
+ "transit-pair": [
+  {is:(v,i)=>!i&&[0,1].every(q=>JG.includes(v.tr("Jupiter",q)))},   // 1. Jupiter is in place 2, 5, 7, 9 or 11 from the Moon of both people
+  {is:(v,i)=>!i&&[0,1].filter(q=>JG.includes(v.tr("Jupiter",q))).length===1},   // 2. Jupiter is in one of these places for one person only
+  {is:(v,i)=>v.jt(i)},   // 3. Jupiter is in house 7 of a chart or looks at it
+  {is:(v,i)=>[1,5,9].includes(mod(v.sky.now.Jupiter.sign-v.pl(i,v.sd[i].l7).sign,12)+1)},   // 4. Jupiter is in the sign of the lord of house 7, or in the fifth or ninth sign from it
+  {is:(v,i)=>[3,6,11].includes(v.tr("Saturn",i))},   // 5. Saturn is in place 3, 6 or 11 from the Moon of a person
+  {is:(v,i)=>!i&&[0,1].filter(q=>[12,1,2].includes(v.tr("Saturn",q))).length===1},   // 6. Saturn is in place 12, 1 or 2 from the Moon of one person
+  {is:(v,i)=>!i&&[0,1].every(q=>[12,1,2].includes(v.tr("Saturn",q)))},   // 7. Saturn is in place 12, 1 or 2 from the Moon of both people
+  {is:(v,i)=>[4,8].includes(v.tr("Saturn",i))},   // 8. Saturn is in place 4 or 8 from the Moon of a person
+  {is:(v,i)=>v.st7(i)},   // 9. Saturn is in house 7 of a chart or looks at it
+ ],
+ "transit-pair-special": [
+  {is:(v,i)=>!i&&v.jt(0)&&v.jt(1),instead:"transit-pair.3"},   // 1. Jupiter touches house 7 in both charts
+  {is:(v,i)=>v.jt(i)&&v.st7(i),instead:"transit-pair.3,transit-pair.9"},   // 2. Jupiter and Saturn both touch house 7 of one chart
+  {is:(v,i)=>JG.includes(v.tr("Jupiter",i))&&v.now[i].res==="strong",instead:"transit-pair.1,transit-pair.2"},   // 3. Jupiter is in a good place from the Moon of a person, and the lord of the running sub dasha is Strong
  ],
  "sheet": [
   {is:(v,i)=>v.v.every(Boolean)},   // 1. Stars, Charts and Time say yes

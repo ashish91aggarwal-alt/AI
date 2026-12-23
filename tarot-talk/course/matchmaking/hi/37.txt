@@ -1,64 +1,124 @@
-@ch 37 | Ready reference | Yeh woh tables hain jo aapko reading ke time chahiye.
-@can koi bhi number jaldi dhoondh payenge; chapters phir se padhe bina in pages ko use kar payenge
-## Matching ke liye 27 nakshatras
-%data naks
-## Har nakshatra kahan se shuru hota hai
-%data nakstart
-## Aath kuta
-%data kutas
-| Kuta | Chhota rule |
-| **Varna** | Groom ka rank bride ke barabar ya zyada ho to 1 point milta hai. |
-| **Vashya** | Same group 2 deta hai, Human aur Lion 0 dete hain, aur baaki sab 1 dete hain. |
-| **Tara** | Dono taraf giniye aur nine se divide kijiye. 3, 5 ya 7 bache to 0 milta hai. Baaki par 1½ milta hai. |
-| **Yoni** | Animals ka table use kijiye. |
-| **Graha Maitri** | Dono lords ko dono taraf se dekhiye. |
-| **Gana** | Same group 6 deta hai. Deva aur Manushya 5, Deva aur Rakshasa 1, aur Manushya aur Rakshasa 0 dete hain. |
-| **Bhakoot** | Doori 2 aur 12, 5 aur 9, ya 6 aur 8 ho to 0 milta hai. Baaki par 7 milte hain. |
-| **Nadi** | Alag groups 8 dete hain aur same group 0 deta hai. |
+@ch 37 | Paanch practice couples | Answer padhne se pehle sheet khud bhariye.
+@can bina help ke paanch match poore kar payenge; apna kaam line by line compare kar payenge; answer ko haan, lekin, isliye ke form mein likh payenge
+>> Har couple ke do charts hain aur ek list hai ki aapko kya dhoondhna hai. Answer charts ke turant baad aate hain. Unhe ek paper se dhak dijiye.
+!tip Is order mein kaam kijiye. Pehle points, cancellation, Rajju aur Vedha, aur Mangal dekhiye. Phir marriage sides, Moon points, ek chart doosre par, aur D9 dekhiye. Aakhir mein time aur sheet kijiye. Pehle couple mein ek ghanta lag sakta hai. Paanchve mein lagbhag bees minute lagenge.
 ====
-## Yoni ke points
-%data yonigrid
-## Graha Maitri ke points
-%data maitri
-## Cancellation ek nazar mein
-| Dosha | Kab cancel hota hai |
-| **Bhakoot** | Moon signs ka lord ek ho, ya lords dono taraf se friends hon. |
-| **Nadi** | Star same ho aur pada alag hon, ya Moon sign same ho aur stars alag hon. |
-| **Gana, Rajju aur Vedha** | Lord ek ho ya lords friends hon, ya Moon signs aamne saamne hon. |
-| **Mangal dosha, sign se** | Mangal Aries, Scorpio, Capricorn, Leo ya Aquarius mein ho. |
-| **Mangal dosha, planet se** | Guru Mangal ke saath ho ya use dekhe, ya Chandra Mangal ke saath ho. |
-## Kaun se signs house mein Mangal dosha cancel karte hain
-%data marshouse
-## Rajju ke groups
-%data rajjus
-## Vedha ke opposed stars
-%data vedhas
-Mrigashira, Chitra aur Dhanishta bhi ek doosre ke opposed hain.
-## India ki helplines
-| Number | Kis ke liye |
-| 112 | Yeh kisi bhi emergency ke liye hai. |
-| 181 | Yeh violence jhelne wali women ke liye hai. |
-| 1098 | Yeh bachchon ke liye hai. |
-| 14416 | Yeh mental stress ke liye hai. |
-| 15100 | Yeh free legal aid ke liye hai. |
-| 1930 | Yeh internet fraud ke liye hai. |
-## Moon points ki jagahen
-%data moonav
-## Stars ke chhote checks
-%data starelements
-Same element milta hai. Air fire ke saath milta hai, aur earth water, fire aur air ke saath. Water aur fire nahi milte. Baaki saare pairs beech ke hain.
-%data starbirds
-Same bird achha sign hai.
-%data starfamilies
-Alag star families milti hain.
-## Doori ka table
-| Doori | Bhakoot | D9 ke saath D9 | Shukra, Mangal aur Guru |
-| 1 aur 1 | 7 | Haan | Achhi |
-| 2 aur 12 | 0 | Nahi | List mein nahi |
-| 3 aur 11 | 7 | Haan | Achhi |
-| 4 aur 10 | 7 | Aadha | List mein nahi |
-| 5 aur 9 | 0 | Haan | Achhi |
-| 6 aur 8 | 0 | Nahi | List mein nahi |
-| 7 aur 7 | 7 | Haan | List mein nahi |
-## Final ginti
-%flow Stars::Check 1 se 3 ko 2 points chahiye. > Charts::Check 4 se 9 ko 4 points chahiye. > Time::Check 10 poora haan hona chahiye. > Support::3 votes High, 2 Medium, aur 1 ya 0 Low hai.
+## Couple 1: Farhan aur Zoya
+%data p1_people
+Unki families ne unhe milwaya. Dono ne haan kaha hai. Woh poochte hain ki kya unhe aage badhna chahiye.
+%kundli s=250 chart=farhan || Yeh **Farhan** ka chart hai. // Yahan likhiye ki house 7 ka lord kaun hai, Shukra ka result kya hai aur Mangal kis house mein hai.
+%kundli s=250 chart=zoya || Yeh **Zoya** ka chart hai. // Yahan likhiye ki house 7 ka lord kaun hai, Shukra ka result kya hai aur Mangal kis house mein hai.
+%blank 3
+====
+### Farhan aur Zoya ke answer
+%data p1_points
+%data p1_mangal
+%data p1_side
+%data p1_links
+%data p1_d9
+%data p1_years
+%data p1_sheet
+%data p1_result
+%reading couple=p1 list=maitri,maitri-special,gana,gana-special,bhakoot,bhakoot-special,nadi,nadi-special,rajju-vedha,total-special rows=12,31,43,46,49,50,56
+%reading couple=p1 list=moon-points-special,two-sides,mars-pair,mars-pair-special,across,pairs-special,rising-pair,rising-special,d9-pair,d9-special,dasha-special,disagree rows=1,5,18,43,49,65,69,75
+Moon signs Virgo aur Pisces aamne saamne hain. Moon signs ke lords ki dosti nahi hai, isliye dono ko dhyan se sunna chahiye. Dono ka Lagna Cancer hai, isliye woh duniya se ek jaise tareeke se milte hain. Dono ke house 7 ka lord Shani hai.
+!example "Haan, lagbhag har check aapko support karta hai. Aap dono ka nature same hai aur aap dono ek jaisa ghar chahte hain. Lekin aap mein se ek facts mein sochta hai aur doosra feelings mein. Ho sakta hai ki ek hi sentence se aap dono alag baat samjhein. Isliye answer dene se pehle suni hui baat dohraiye."
+%quizfrom 1
+?? Graha Maitri ½ hi kyun hai? :: Lords Budh aur Guru hain. Budh Guru ko neutral maanta hai, aur Guru Budh ko enemy maanta hai.
+?? Kya Zoya ko Mangal dosha hai? :: Mangal Lagna se house 5 mein aur Chandra se house 9 mein hai, isliye use dosha nahi hai. Shukra se ginne par house 2 aata hai, lekin woh extra information hi hai.
+====
+## Couple 2: Joseph aur Maria
+%data p2_people
+Woh friends ke through mile the. Maria ki family ko darr hai, kyunki kisi ne unhe Rajju ke baare mein bataya hai.
+%kundli s=250 chart=joseph || Yeh **Joseph** ka chart hai. // Yahan likhiye ki house 7 ka lord kaun hai, Shukra ka result kya hai aur Mangal kis house mein hai.
+%kundli s=250 chart=maria || Yeh **Maria** ka chart hai. // Yahan likhiye ki house 7 ka lord kaun hai, Shukra ka result kya hai aur Mangal kis house mein hai.
+%blank 3
+====
+### Joseph aur Maria ke answer
+%data p2_points
+%data p2_mangal
+%data p2_side
+%data p2_links
+%data p2_d9
+%data p2_years
+%data p2_sheet
+%data p2_result
+%reading couple=p2 list=maitri,maitri-special,gana,gana-special,bhakoot,bhakoot-special,nadi,nadi-special,rajju-vedha,total-special rows=3,16,32,34,37,47,54
+%reading couple=p2 list=moon-points-special,two-sides,mars-pair,mars-pair-special,across,pairs-special,rising-pair,rising-special,d9-pair,d9-special,dasha-special,disagree rows=7,14,22,33,37,46,53,61,62 down=61
+Points 18 se zyada hain, lekin Bhakoot dosha cancel nahi hai. Dono stars ek hi Rajju mein hain aur opposed pair bhi hain. Exception help nahi karta. Poore charts mein dono ka marriage side strong nahi hai, aur 2028 dono ke liye weak hai.
+!example "Haan, aap dono ek doosre se achhi tarah baat kar sakte hain. Lekin baaki checks mein charts kam support dete hain. Sabse mushkil topics paisa aur thakan hain. Isliye jaldi mat kijiye. Zyada baar miliye, paise ke baare mein baat kijiye, aur decision tabhi lijiye jab dono shaant hon. Rajju se kisi ko nuksan nahi hota."
+%quizfrom 3
+?? Kya dono ko Mangal dosha hai? :: Joseph ko Lagna aur Chandra se dosha hai. Maria ko Lagna se dosha hai. Guru ki nazar dono ko cancel karti hai, isliye pair balanced hai.
+?? Kya yeh kehna sahi hai ki yeh match khatam hona chahiye? :: Nahi. Aap kahenge ki charts kam support dete hain aur decision unka hai.
+====
+## Couple 3: Gagan aur Simran
+%data p3_people
+Dono Chandigarh mein rehte hain. Simran ki aunty kehti hain ki same Nadi wale logon ko shaadi nahi karni chahiye.
+%kundli s=250 chart=gagan || Yeh **Gagan** ka chart hai. // Yahan likhiye ki house 7 ka lord kaun hai, Shukra ka result kya hai aur Mangal kis house mein hai.
+%kundli s=250 chart=simran || Yeh **Simran** ka chart hai. // Yahan likhiye ki house 7 ka lord kaun hai, Shukra ka result kya hai aur Mangal kis house mein hai.
+%blank 3
+====
+### Gagan aur Simran ke answer
+%data p3_points
+%data p3_mangal
+%data p3_side
+%data p3_links
+%data p3_d9
+%data p3_years
+%data p3_sheet
+%data p3_result
+%reading couple=p3 list=maitri,maitri-special,gana,gana-special,bhakoot,bhakoot-special,nadi,nadi-special,rajju-vedha,total-special rows=15,36,40,50,56 off=40
+%reading couple=p3 list=moon-points-special,two-sides,mars-pair,mars-pair-special,across,pairs-special,rising-pair,rising-special,d9-pair,d9-special,dasha-special,disagree rows=1,7,19,26,27,34,37,47,55,60,62,69
+Dono ka Chandra Capricorn mein hai, lekin stars alag hain. Isliye Nadi dosha cancel hai. Ek chart doosre par wale teeno chhote checks haan kehte hain. Simran ka marriage side aadha hai, kyunki uske house 7 ka lord Weak hai.
+!example "Haan, charts is match ko achhi tarah support karte hain. Aap ek doosre ke saath ghar jaisa feel karte hain. Lekin aap dono duty ko pehle rakhte hain aur ho sakta hai ki life enjoy karna bhool jaayein. Isliye har mahine ek free din rakhiye jab aap koi kaam nahi karenge." Aunty ke liye aap yeh bhi keh sakte hain. "Nadi same hai, aur books ise chhod deti hain, kyunki Moon sign same hai aur stars alag hain."
+%quizfrom 5
+?? Kaun sa rule unka Nadi dosha cancel karta hai? :: Prasna Marga 21.16 mein likha hai ki same Moon sign aur alag stars se achha match banta hai.
+?? Simran ka Mangal uske against kyun nahi gina jaata? :: Mangal apne sign Aries mein hai, isliye uska dosha cancel hai.
+====
+## Couple 4: Rahul aur Lata
+%data p4_people
+Rahul Manglik hai, aur Lata nahi hai. Isi wajah se families ne baat rok di hai.
+%kundli s=250 chart=rahul || Yeh **Rahul** ka chart hai. // Yahan likhiye ki house 7 ka lord kaun hai, Shukra ka result kya hai aur Mangal kis house mein hai.
+%kundli s=250 chart=lata || Yeh **Lata** ka chart hai. // Yahan likhiye ki house 7 ka lord kaun hai, Shukra ka result kya hai aur Mangal kis house mein hai.
+%blank 3
+====
+### Rahul aur Lata ke answer
+%data p4_points
+%data p4_mangal
+%data p4_side
+%data p4_links
+%data p4_d9
+%data p4_years
+%data p4_sheet
+%data p4_result
+%reading couple=p4 list=maitri,maitri-special,gana,gana-special,bhakoot,bhakoot-special,nadi,nadi-special,rajju-vedha,total-special rows=5,12,32,35,42,50,56
+%reading couple=p4 list=moon-points-special,two-sides,mars-pair,mars-pair-special,across,pairs-special,rising-pair,rising-special,d9-pair,d9-special,dasha-special,disagree rows=1,8,10,17,19,29,44,54,64,66,73
+Points kam hain, aur Bhakoot aur Nadi dono zero rehte hain. Rahul ka dosha cancel nahi hai, lekin Lata ke chart mein house 4 ka Shani support deta hai. Charts vote 3½ tak pahunchta hai aur use 4 chahiye, isliye woh bahut paas hai.
+!example "Haan, aap ek doosre ko shaant karte hain, aur aane wale saal aap dono ke liye zyada tar steady hain. Lekin aap dono ki soch alag tareeke se chalti hai, aur ghar aur paise ke liye saaf rules chahiye. Isliye kuchh mahine do topics par lagaiye. Pehla topic paise ka plan hai. Doosra topic gusse mein baat karne ka tareeka hai. Mangal akela rukne ka reason nahi hai."
+%quizfrom 7
+?? Dono ko ek doosre se kitne Moon points milte hain? :: Dono ko 5 milte hain, isliye check 7 haan hai.
+?? Kya Charts vote haan hai? :: Nahi. Woh 3½ tak pahunchta hai aur use 4 chahiye.
+====
+## Couple 5: Aditya aur Neha
+%data p5_people
+Woh chhe saal se saath hain. Ek app 4 points dikhata hai, aur woh darr gaye hain.
+%kundli s=250 chart=aditya || Yeh **Aditya** ka chart hai. // Yahan likhiye ki house 7 ka lord kaun hai, Shukra ka result kya hai aur Mangal kis house mein hai.
+%kundli s=250 chart=neha || Yeh **Neha** ka chart hai. // Yahan likhiye ki house 7 ka lord kaun hai, Shukra ka result kya hai aur Mangal kis house mein hai.
+%blank 3
+====
+### Aditya aur Neha ke answer
+%data p5_points
+%data p5_mangal
+%data p5_side
+%data p5_links
+%data p5_d9
+%data p5_years
+%data p5_sheet
+%data p5_result
+%reading couple=p5 list=maitri,maitri-special,gana,gana-special,bhakoot,bhakoot-special,nadi,nadi-special,rajju-vedha,total-special rows=9,17,32,42,50,56 down=17
+%reading couple=p5 list=moon-points-special,two-sides,mars-pair,mars-pair-special,across,pairs-special,rising-pair,rising-special,d9-pair,d9-special,dasha-special,disagree rows=7,20,31,46,51,62,66,69
+Points lagbhag sabse kam level par hain. Yoni, Gana, Bhakoot aur Nadi sab zero hain, aur kuchh unhe cancel nahi karta. Rajju aur Vedha milte hain. Poore charts beech ke hain. Dono Lagna opposite hain, jo {p22} ki list mein ek Moon link hai.
+!example "Haan, aapne chhe saal ek doosre ko chuna hai, aur Prasna Marga sachche pyaar ko baaki agreements se upar rakhta hai. Lekin charts do topics dikhate hain jinka dhyan rakhna hai. Akele rest na mile to aap ek doosre se thak jaate hain, aur hurt hone par aap dono peeche hat jaate hain. Isliye din mein ek shaant ghanta rakhiye, aur kisi jhagde ko ek raat se zyada mat kheenchiye."
+%quizfrom 9
+?? Aap 4 points ke baare mein kya kahenge? :: Aap kahenge ki ginti sahi hai aur woh do Chandra ke baare mein hi batati hai. Saath mein bitaye chhe saal aapko zyada batate hain.
+?? Kaun sa saal dono ke liye weak hai? :: 2031 dono ke liye weak hai.

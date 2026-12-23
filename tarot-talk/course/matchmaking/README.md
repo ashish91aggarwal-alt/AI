@@ -4,18 +4,25 @@ Two charts compared, for students who have done the basic course. Theme `matchma
 
 | Book | Folders | Pages (English, Hinglish) |
 |---|---|---|
-| Course, 38 chapters in 7 parts | `en/`, `hi/` | 345, 353 |
-| Quick notes | `en-quick/`, `hi-quick/` | 104, 110 |
+| Course, 40 chapters in 7 parts | `en/`, `hi/` | 472, 483 |
+| Quick notes | `en-quick/`, `hi-quick/` | 125, 131 |
 | Practice sheets, 24 sets, 142 sheets, all answers | `en-practice/`, `hi-practice/` | 327, 332 |
 
 ## Conditions and weighing
-Chapters 1 to 31 hold 432 lines of the form "if this is present, it means this", in 68 lists, with the source and a weight of 1 to 5 on each line (marks: see "Condition lists" in the kit's README). All of them have special combinations, and chapters 5 to 31 have examples weighed for the couples; chapter 4 teaches the method and chapters 32 to 35 use it on complete matches.
+Chapters 1 to 31 hold 454 lines of the form "if this is present, it means this", in 72 lists, with the source and a weight of 1 to 5 on each line (marks: see "Condition lists" in the kit's README). All of them have special combinations, and chapters 5 to 31 have examples weighed for the couples; chapter 4 teaches the method and chapters 32 to 37 use it on complete matches.
 
 - `pairs.js` works out which lines are true for each couple and writes the row numbers into the `%reading couple=…` lines: `node pairs.js en`, `node pairs.js hi`. Run it after a line is added, moved or removed. The tests are listed by list name and line order, which must be the same in both languages.
 - Every chapter from 1 to 31 ends with combined results (`!together`), common mistakes (`!mistake`) and points to remember (`!point`).
-- The quick notes have one section for every one of these chapters. `%guide ch=N` prints all of it from the course, always in the same order: conditions, special combinations, combined results, common mistakes, points to remember. This needs the course kit with `%guide` (pull request 63). The practice book asks about the same lines, so a meaning is written once, in the course.
+- The quick notes have one section for every one of these chapters. `%guide ch=N` prints all of it from the course, always in the same order: conditions, special combinations, combined results, common mistakes, points to remember. This needs the newest course kit (with `clients.js`). The practice book asks about the same lines, so a meaning is written once, in the course.
+
+## Remedies and consultations
+- Chapter 29 holds the fixed set: 25 remedies, 29.1 to 29.25, one `!rem` line each. The builder refuses a consultation that uses anything else. The order of the lines gives the numbers, so it must be the same in both languages. `remedies.js` makes the table "what the client says" and the lists of what is never given.
+- Chapter 32 is one complete consultation. Chapters 35 and 36 hold eight more client visits (`@client`): a job in another city, parents who refuse, fear of Mangal dosha, a missing birth time, in-laws, constant quarrels, a second marriage, the choice of a date. Each has the same parts: question, chart making, chart reading, dasha, gochar, weighing, answers, remedies, last words.
+- The guide prints the whole set with `%remedyset` and all nine consultations with `%clientguide`.
+- `book.json` has `"today": "2026-12-23"`. The dashas and transits are read for this day, so the words in these three chapters belong to it too.
 
 ## Files
+- `unknown.json`: the person whose birth time is not known; `match.py` follows the Moon through that day.
 - `people.json`, `couples.json`: the made-up people and couples of the course. `match.py` works out `match.json`; `facts.js` turns it into every printed table in both languages, so a number is never typed twice. `node dump.js table_name` prints a table.
 - `practice/`: the 40 people, 20 couples and 24 proposal pairs of the practice book, in the same format. After a change: `../kit/charts.py practice`, `../kit/score.py practice`, `match.py practice` (needs pyswisseph and numpy).
 - `drills.js`: the drills of the practice book in both languages. Small drills make questions from a seed; the rest print the tables of `facts.js`. When it loads it compares its own rules with `match.json` and stops if they differ.

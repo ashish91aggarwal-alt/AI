@@ -45,8 +45,19 @@
 | Chapter 17 | The quick notes printed "Moon1" for house 1 from the Moon | The place is written out |
 | Six chapters | A line pointed to "a later page" when it was printed in the quick notes | The chapter is named |
 
+## Fifth round, 23 December 2026: remedies and client consultations
+| Where | What was found | What was done |
+|---|---|---|
+| Chapter 29 | Remedies were spread over a table and a few tips, with no limit | One fixed set of 25 with numbers, reason, length and caution; both guides print it |
+| Chapter 25 | It compared years only; the mahadasha with its antardasha and the transits were missing | 22 new condition lines with sources, so there are now 454 |
+| Chapter 32 | The complete match had no chart making, transits, questions or remedies | It is now a complete consultation |
+| Course | No clients with a question from daily life | Eight client visits in the new chapters 35 and 36; the old chapters 35 to 38 are now 37 to 40 |
+| First draft of chapters 32, 35 and 36 | The D9 rising signs were named wrongly, and Shalini received more agreements than the course allows | Corrected from the calculated charts; the limit is two agreements for a couple and one planet habit for each person |
+| `match.py` | Transit dates were one day late | Dates are taken by the Indian day, the same as in the course kit |
+
 ## How it was checked
 - The checkers of the course kit give no messages for any of the six books.
 - The condition lines have the same sources, weights and couple readings in both languages. The drills are compared with the worked-out matches of all 44 practice pairs each time the book is built.
 - Second edition: every page was looked at as a picture. Third round: every page of the two courses, the Hinglish practice book and the quick notes, and the new sheets of the English practice book.
 - Fourth round: every page of both quick notes and every changed chapter end in both courses were looked at as pictures.
+- Fifth round: the new and changed chapters and the new guide pages were looked at as pictures in both languages. The signs, houses, dates and strengths in the texts were compared with the calculated tables.
