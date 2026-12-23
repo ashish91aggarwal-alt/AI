@@ -22,7 +22,7 @@ def pada_grid(f,n,N,hi):
 SAY={"Jupiter@Ashwini":("Jupiter is in Ashwini.","Guru Ashwini mein hai."),"Moon@Bharani pada 1,2,3":("The Moon is in pada 1, 2 or 3 of Bharani.","Chandra Bharani ke pada 1, 2 ya 3 mein hai.")}
 def build(hi):
     f="hi" if hi else "en";title={}
-    for n in range(1,54): title[n]=re.search(r"^@ch \d+ \| ([^|]+) \|",open(f"{ROOT}/{f}/{n:02d}.txt",encoding="utf8").read(),re.M)[1].strip()
+    for n in range(1,59): title[n]=re.search(r"^@ch \d+ \| ([^|]+) \|",open(f"{ROOT}/{f}/{n:02d}.txt",encoding="utf8").read(),re.M)[1].strip()
     P=dict(re.findall(r"^#(\w+)\n(.*?)(?=^#\w|\Z)",open(f"{H}/quick/{f}.txt",encoding="utf8").read(),re.M|re.S))
     out=[P["front"].rstrip(),"====","@sec Contents","%toc"]
     for n in range(1,49):
@@ -35,7 +35,10 @@ def build(hi):
         else:
             if f"t{n}" in P: out.append(P[f"t{n}"].rstrip())
             out.append(f"%guide ch={n}")
-    out+=["====","@sec "+("49 se 53. 5 poori readings" if hi else "49 to 53. The five full readings"),"%guide ch=49,50,51,52,53","====",P["cards"].rstrip()]
+    out+=["====","@sec "+("49 se 53. 5 poori readings" if hi else "49 to 53. The five full readings"),"%guide ch=49,50,51,52,53"]
+    out+=["====",f"@sec 54. {title[54]}","%guide ch=54","====","@sec "+("Is course ki remedies" if hi else "The remedies of this course"),"%remedyset"]
+    out+=["====",f"@sec 55. {title[55]}","%guide ch=55","====","@sec "+("Is course ke clients" if hi else "Clients of the course"),"%clientguide"]
+    out+=["====","@sec "+("56 se 58. Clients se kya seekha" if hi else "56 to 58. What the clients teach"),"%guide ch=56,57,58","====",P["cards"].rstrip()]
     open(f"{ROOT}/{f}-quick/00.txt","w",encoding="utf8").write("\n".join(out)+"\n")
 if __name__=="__main__":
     for hi in(0,1): build(hi)

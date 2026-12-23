@@ -60,13 +60,32 @@ def macro(m):
             if any(x in (f"*+{l}",f"{l}>*") for x in c): continue
             o.append(" & ".join(["rising=movable,fixed,dual","Moon@"+",".join(NAK[LORDS.index(l)+k] for k in(0,9,18))]+[x.replace("*",l) for x in c]))
     return "{"+" or ".join(o)+"}"
+# A line "English ¦ Hinglish" holds both languages (all of src/clients, single lines of src/general). The Hinglish goes to hi/words.json as a whole line.
+# "%%LIST home" brings a list of src/clients/lists.txt. The Hinglish of !if, !combo, !together and !rem holds only the words: code, name and source are added here.
+def split_line(l,w):
+    e,_,h=l.partition(" ¦ ")
+    if h:
+        m=re.match(r"(!(?:if|combo|together) )(\{[^}]*\} )?.*?((?: ~[+~x] \{[^{}]+\})* \^ .*)$",e);r=re.match(r"(!rem [\w-]+ \| ).*( \^ .*)$",e)
+        w["="+e]=h if h.startswith("!") else r[1]+h+r[2] if r else m[1]+(m[2] or "")+("" if " :: " in h else ":: ")+h+m[3] if m else h
+    return e
+def clients():
+    C=H+"/clients/";L={};k=""
+    for l in open(C+"lists.txt",encoding="utf8").read().split("\n"):
+        if l.startswith("#"): k=l[1:];L[k]=[]
+        elif l: L[k].append(l)
+    w={}
+    for f in sorted(glob.glob(C+"[0-9][0-9].txt")):
+        o=[split_line(x,w) for l in open(f,encoding="utf8").read().rstrip("\n").split("\n") for x in (L[l[7:]] if l.startswith("%%LIST ") else [l])]
+        open(os.path.join(ROOT,"en",os.path.basename(f)),"w",encoding="utf8").write("\n".join(o)+"\n")
+    return w
 if __name__=="__main__":
+    BI={}
     for f in sorted(glob.glob(H+"/general/*.txt")):
-        t=open(f,encoding="utf8").read()
+        t="\n".join(split_line(l,BI) for l in open(f,encoding="utf8").read().split("\n"))
         t=t.replace("%%GRID%%",grid_lines()).replace("list=pada-grid,","list="+",".join("pada-grid-"+p.lower() for p in LORDSORT)+",")
         t=re.sub(r"\{([^{}]*[*#][^{}]*)\}",lambda m:macro(m) if re.match(r"[!*A-Z]",m.group(1)) and re.search(r"(^|[ &>])\*|#\d",m.group(1)) else m.group(0),t)
         open(os.path.join(ROOT,"en",os.path.basename(f)),"w",encoding="utf8").write(with_end(int(os.path.basename(f)[:2]),t))
-    w=json.load(open(ROOT+"/hi/words.json",encoding="utf8"));w.update(HEAD_HI)
+    w=json.load(open(ROOT+"/hi/words.json",encoding="utf8"));w.update(HEAD_HI);w.update(BI);w.update(clients())
     for rows in ENDS.values():
         for k,e,h in rows: w[e]=h
     json.dump(w,open(ROOT+"/hi/words.json","w",encoding="utf8"),ensure_ascii=False,indent=0)

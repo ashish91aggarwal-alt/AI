@@ -1,31 +1,97 @@
-@ch 55 | Ready reference | These are the tables that you will need during a session.
-@can find any fact of a nakshatra in a few seconds
-## The 27 stars at a glance
-%data facts
+@ch 55 | How to lead a complete consultation | Every client gets the same nine parts. You always know what comes next, and nothing important is forgotten.
+@can lead a client through nine parts; choose the houses, the stars and the lists for a question; read the in-laws, the home and a move abroad through a star lord; say a clear answer when the birth chart, the dasha and the transit differ
+>> A person comes with a question, and not with a chart. Hear the question first, and read only what belongs to it.
+## The nine parts
+| Part{30} | What you do in a nakshatra reading |
+| 1. What the client asks | You listen, write down the exact words and ask about the daily life. |
+| 2. Making the chart | You draw the chart, count the houses, and find the birth star and the first dasha. |
+| 3. Reading the chart | You go from the house to its lord, from the lord to its star and from the star to the star lord. |
+| 4. Mahadasha and antardasha | You read the houses, the stars and the taras of both lords. |
+| 5. Gochar | You read Saturn, Jupiter and Rahu by sign and by star. |
+| 6. Weighing | You add the points of the birth chart, the dasha and the transit. |
+| 7. Answers | You answer every question in two sentences, with a time and a reason. |
+| 8. Remedies | You take the cause with the most pressure and choose from the numbered set. |
+| 9. What the client takes home | You repeat one answer, one date and one small step. |
 ===
-## Symbols, deities and powers
-%data symbols
-^ Brihat Samhita 98.4-5 for the deities. Bhatta Bhaskara on Taittiriya Brahmana 1.5 for the powers.
+## Which houses and stars answer the question?
+| The question{22} | Houses{16} | Star for the prayer | Where the lines are |
+| Work | 10 | The 10th star | {p36}, {p38} and {p39} |
+| Money and loans | 2, 11 and 6 | The star of the lord of house 2 | {p36} and {p39} |
+| Study | 5 | The star of the lord of house 5 | {p36} |
+| Marriage | 7 | The star of the lord of house 7 | {p36}, {p38} and {p44} |
+| In-laws | 8 and 4 | The 25th star | This chapter |
+| Home and property | 4 | The star of the lord of house 4 | This chapter |
+| A move abroad | 12 and 10 | The birth star | This chapter and {p46} |
+| Worry and loneliness | 1, 4 and the Moon | The 25th star | {p39} and {p47} |
+House 7 is the partner. House 8 is the second house from there, so it shows the family of the partner.
+!remember **Safety comes first.** For every question about the home, ask quietly, "Does anyone hurt you or frighten you?" If the answer is yes, stop the reading and give the number 181 or 112.
 ===
-## The nine taras for every birth star
-Find the birth star in the first column. The numbers at the top are the taras. The table shows the number of the star in the first round. Add 9 for the second round and 18 for the third round. When the result is bigger than 27, take away 27.
-%data tarafull
-**Names of the taras:** 1 Birth, 2 Wealth, 3 Trouble, 4 Comfort, 5 Obstacle, 6 Success, 7 Harm, 8 Friend, 9 Best friend.
+## Conditions for the in-laws
+%list chain-inlaws | The lord of house 8 and its star: the family of the partner
+!if {L8@Ashwini,Magha,Mula} The lord of house 8 is in a star of Ketu :: The family of the partner says little, and the person has to ask openly what is expected. ^ Modern practice =-2
+!if {L8@Bharani,Purva Phalguni,Purva Ashadha} The lord of house 8 is in a star of Venus :: Affection, gifts and shared festivals make the bond with the in-laws easy. ^ Modern practice =+2
+!if {L8@Krittika,Uttara Phalguni,Uttara Ashadha} The lord of house 8 is in a star of the Sun :: The in-laws are proud of their name, so respect in public matters most. ^ Modern practice =~2
+!if {L8@Rohini,Hasta,Shravana} The lord of house 8 is in a star of the Moon :: The in-laws react with feeling, and care is answered with care. ^ Modern practice =+2
+!if {L8@Mrigashira,Chitra,Dhanishta} The lord of house 8 is in a star of Mars :: Sharp words pass between the person and the in-laws, so important talks need the partner in the room. ^ Modern practice =-2
+!if {L8@Ardra,Swati,Shatabhisha} The lord of house 8 is in a star of Rahu :: The two families live by different customs, and wrong stories travel between them. ^ Modern practice =-2
+!if {L8@Punarvasu,Vishakha,Purva Bhadrapada} The lord of house 8 is in a star of Jupiter :: At least one elder of the partner's family is fair and gives support. ^ Modern practice =+2
+!if {L8@Pushya,Anuradha,Uttara Bhadrapada} The lord of house 8 is in a star of Saturn :: Trust with the in-laws grows slowly, and it grows through duty that is seen. ^ Modern practice =~2
+!if {L8@Ashlesha,Jyeshtha,Revati} The lord of house 8 is in a star of Mercury :: Clear words and a little humour settle most matters with the in-laws. ^ Modern practice =+2
+## Conditions for the home
+%list chain-home | The lord of house 4 and its star: home and peace
+!if {L4@Ashwini,Magha,Mula} The lord of house 4 is in a star of Ketu :: The person feels like a guest at home and needs one quiet corner. ^ Modern practice =-2
+!if {L4@Bharani,Purva Phalguni,Purva Ashadha} The lord of house 4 is in a star of Venus :: The home is comfortable, and beauty and good food bring people together. ^ Modern practice =+2
+!if {L4@Krittika,Uttara Phalguni,Uttara Ashadha} The lord of house 4 is in a star of the Sun :: One elder decides at home, so respect and clear limits are both needed. ^ Modern practice =~2
+!if {L4@Rohini,Hasta,Shravana} The lord of house 4 is in a star of the Moon :: The home gives warmth, and the mother or a motherly person is a support. ^ Modern practice =+2
+!if {L4@Mrigashira,Chitra,Dhanishta} The lord of house 4 is in a star of Mars :: Small matters at home become quarrels quickly, so talks need a calm hour. ^ Modern practice =-2
+!if {L4@Ardra,Swati,Shatabhisha} The lord of house 4 is in a star of Rahu :: The home changes often, or the person lives in a different way from the family. ^ Modern practice =~2
+!if {L4@Punarvasu,Vishakha,Purva Bhadrapada} The lord of house 4 is in a star of Jupiter :: Elders give good advice, and faith keeps the home together. ^ Modern practice =+2
+!if {L4@Pushya,Anuradha,Uttara Bhadrapada} The lord of house 4 is in a star of Saturn :: Duties at home are heavy, and peace comes when the work is shared. ^ Modern practice =-2
+!if {L4@Ashlesha,Jyeshtha,Revati} The lord of house 4 is in a star of Mercury :: Talking solves most problems at home, and silence makes them bigger. ^ Modern practice =+2
+### Special combinations for the family
+%list family-combos
+!combo {L8@4 & Mars=weak} :: The matters of the in-laws are decided inside the home, and anger is used where words are missing. ^ Modern practice =-4
+!combo {L8=strong & L4=strong} :: The two families support each other, and the home gains from both. ^ Modern practice =+4
+!combo {Jupiter>L4 & L4=strong} :: An elder with a kind heart protects the peace of the home. ^ Modern practice =+4
+!combo {Saturn>4 & Mars>4} :: Duty and anger meet at home, so work must be shared in writing. ^ Modern practice =-4
 ===
-## Starting degrees
-%data starts
+## Conditions for a move abroad
+%list chain-abroad | The lord of house 12 and its star: a life far from home
+!if {L12@Ashwini,Magha,Mula} The lord of house 12 is in a star of Ketu :: A stay far from home is quiet and lonely at first, and it teaches independence. ^ Modern practice =~2
+!if {L12@Bharani,Purva Phalguni,Purva Ashadha} The lord of house 12 is in a star of Venus :: Comfort and friends abroad are likely, and spending needs a limit. ^ Modern practice =+2
+!if {L12@Krittika,Uttara Phalguni,Uttara Ashadha} The lord of house 12 is in a star of the Sun :: Distance from home brings a position, and official papers are the main task. ^ Modern practice =+2
+!if {L12@Rohini,Hasta,Shravana} The lord of house 12 is in a star of the Moon :: The person goes far and misses the family, so regular calls keep the heart steady. ^ Modern practice =~2
+!if {L12@Mrigashira,Chitra,Dhanishta} The lord of house 12 is in a star of Mars :: The move happens through technical skill and hard work. ^ Modern practice =+2
+!if {L12@Ardra,Swati,Shatabhisha} The lord of house 12 is in a star of Rahu :: Foreign places attract strongly, so every agent and every paper must be checked. ^ Modern practice =~2
+!if {L12@Punarvasu,Vishakha,Purva Bhadrapada} The lord of house 12 is in a star of Jupiter :: Study or teaching abroad is supported, and good people help in the new place. ^ Modern practice =+2
+!if {L12@Pushya,Anuradha,Uttara Bhadrapada} The lord of house 12 is in a star of Saturn :: The move takes longer than planned, and it lasts once it is done. ^ Modern practice =~2
+!if {L12@Ashlesha,Jyeshtha,Revati} The lord of house 12 is in a star of Mercury :: Languages, writing or trade open the way to other countries. ^ Modern practice =+2
+### Special combinations for a move abroad
+%list abroad-combos
+!combo {L12=strong & Rahu@9,11,12} :: A life far from home is supported by contacts from other places. ^ Modern practice =+4
+!combo {L12=weak & Rahu@8,12} :: A quick offer from far away can cost money, so nothing is paid before the papers are checked. ^ Modern practice =-4
 ===
-## The nine lords
-%data lords
-## Pada and Navamsha
-| Group of stars | Pada 1 | Pada 2 | Pada 3 | Pada 4 |
-| Stars 1, 4, 7, 10, 13, 16, 19, 22, 25 | Aries | Taurus | Gemini | Cancer |
-| Stars 2, 5, 8, 11, 14, 17, 20, 23, 26 | Leo | Virgo | Libra | Scorpio |
-| Stars 3, 6, 9, 12, 15, 18, 21, 24, 27 | Sagittarius | Capricorn | Aquarius | Pisces |
-===
-## The points of a weighing
-| Points | What gets these points |
-| 1 | One planet in one pada or a passing planet gets 1 point. |
-| 2 | The birth star, a house lord in a star and an aspect on a planet in a star get 2 points. |
-| 3 | The strength of the star lord and a planet with the Moon in the birth star get 3 points. |
-| 4 or 5 | A special combination gets 4 or 5 points. |
+## When the parts of the reading differ
+| You see this{38} | You say this |
+| The birth chart supports, and the dasha presses. | "This is possible for you, and it needs more time now." |
+| The birth chart presses, and the dasha supports. | "The next months are a good time to work on an old difficulty." |
+| The dasha supports, and the transit presses. | "The door is open. Go through it slowly and check every paper." |
+| By sign a planet asks for patience, and by tara it supports. | "Helpful people are there, and the result comes step by step." |
+| Everything presses. | "This is a time to protect what you have. Take one small step, and do not decide anything big." |
+^ Modern practice
+## The eight clients of this course
+All eight people are made up. Their charts are calculated, and the day of every consultation is 22 December 2026.
+%clientlist
+!together The birth chart, the dasha and the transit all support the question :: The answer is a clear yes, with the date of the best time. Add one practical step. ^ Modern practice
+!together Two parts support, and one presses :: The answer is yes with a condition. Name the condition, such as patience, a written paper or a later month. ^ Modern practice
+!together Two parts press, and one supports :: The answer is "not yet". Say what the person can prepare in this time. ^ Modern practice
+!mistake Someone reads the whole chart before hearing the question. :: Hear the question first. Read the birth star, the houses of the question and the time.
+!mistake Someone blames a person who is not in the room. :: The chart belongs to the client. Speak about the client and the next step.
+!mistake Someone answers with a chart word, such as "tara 7". :: Say what it means in the daily life of the client: "Your energy is low until June, so share your duties."
+!point A consultation has nine parts, and the order never changes.
+!point The dasha gives the subject, and the transit gives the time.
+!point House 8 is the family of the partner, house 4 is the home and house 12 is a life far from home.
+!point Every answer holds a time, a reason and a practical step.
+?? Why is house 8 the family of the partner? :: House 7 is the partner, and house 8 is the second house from there, the house of the family.
+?? The dasha supports a new job, and Saturn passes through tara 3. What do you say? :: You say that the job is supported, that small delays are normal, and that the contract has to be read carefully.
+?? A client says, "My husband scares me when he drinks." What do you do? :: You stop the reading, listen, and give the numbers 181 and 112.

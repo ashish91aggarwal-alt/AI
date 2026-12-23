@@ -1,30 +1,163 @@
-@ch 56 | Glossary and books | Every special word of this course is listed here with the page where it is explained.
-@can look up a word; find the book behind a rule
-## Glossary
-%glossary
-====
-## Books used
-The rules are given in simple words. The verse or page numbers let you check them.
-| Book | Used for |
-| Atharvana Jyotisha, Chapter 9 | It gives the groups of stars around the birth star. |
-| Brihat Jataka, Chapters 8 and 16 | They give the nature of the birth star and the rule for opposite results. |
-| Brihat Parashara Hora Shastra, Chapters 46 and 92 | They give the star lords and Gandanta. |
-| Brihat Samhita, Chapters 98 and 100 | They give the number of stars, deities, kinds of stars and marriage stars. |
-| Deva Keralam, Volume 3 | It gives the results of slow planets by groups of nine stars. |
-| Hora Ratnam, Chapter 2 | It gives the calming day and the noon rule. |
-| Horasara, Chapter 31 | It gives the balance of the first dasha. |
-| Jataka Parijata, Chapter 9 | It gives results of the birth star. |
-| Jyotish Kaumudi, Part 1, by Pandit Durgaprasad Shukla (Megh Prakashan, 2004) | It gives the planets in the padas of the 27 stars. |
-| Jyotish Sarva Sangrah | It gives Gana and Nadi. |
-| Jyotishsar | It gives Tara, Yoni and lost things. |
-| Kalaprakasika, Chapters 7, 8, 13, 33 and 34 | They give taras, days, matching and the end of Gandanta. |
-| KP Reader 1 and KP Reader 3 by K. S. Krishnamurti | They give the rule of the star lord. |
-| Muhurta Chintamani, Chapters 2, 4, 5, 11 and 13 | They give kinds of stars, taras, travel and moving into a home. |
-| Phaladeepika, Chapter 26 | It gives the special stars for passing planets. |
-| Prasna Marga, Chapter 21 | It gives Nadi and the same Moon sign. |
-| Sarvartha Chintamani, Chapter 10 | It gives the number of the dasha. |
-| Surya Siddhanta with notes by E. Burgess | It gives the bright stars. |
-| Taittiriya Brahmana 1.5 with the notes of Bhatta Bhaskara | It gives the power of each star. |
-## A last word
-Learn one star well, and you will understand a whole group of people with more kindness.
-!caution Astrology is a traditional belief system and carries no guarantee. For health, law, money and safety, always send people to a doctor, a lawyer, a qualified adviser or a helpline.
+@ch 56 | Three clients: work, money and study | A young man chooses an occupation, a shopkeeper has a loan and a partner, and a mother comes with her son.
+@can lead a full consultation about work, about money and about study; compare several offers with one star lord; give a date without a promise; choose the remedy from the numbered set
+>> The first client is worked out in every small step. You can use the same path for all others.
+## The three clients at a glance
+| Client | The house of the question | The star that answers | Best time |
+| Nishant, work | House 10. Its lord is the Moon. | Ashlesha, a star of Mercury | 25 January to 26 June 2027 |
+| Pramod, money | House 2. Its lord is Venus. | Purva Phalguni, a star of Venus | 8 February to 3 June 2027 |
+| Samarth, study | House 5. Its lord is Venus. | Revati, a star of Mercury | From 26 June 2027 |
+!tip Cover the table, read each consultation yourself, and then compare your answer with the book.
+@client nishant | Nishant, 22, has finished a degree in commerce | I have three offers. Which work is mine?
+%step ask
+Nishant says, "My father wants me in his cement business. My uncle says that I should prepare for a bank exam. A small company has offered me work with accounts and online writing. I am afraid to choose the wrong one."
+| You ask first | Nishant answers | What you learn |
+| "Which work makes you forget the time?" | "I like writing and keeping lists. I dislike the noise of the site." | Words and numbers are already a habit. |
+| "Until when must you answer the company?" | "Until the end of January 2027." | The answer needs a date. |
+%step make
+%make chart=nishant
+### The birth star and the first dasha by hand
+%data balance_nishant
+The first dasha of Mercury ended in July 2013, about 9.4 years after birth. Ketu followed for 7 years, and then Venus began on 3 July 2020.
+%step read
+%data stars_nishant
+The birth star is Ashlesha. Its symbol is the coiled serpent, and it looks deeply before it moves. So you begin like this: "You notice what others miss, and you think before you speak. You are not slow. You want to be sure."
+%flow House 10::Cancer is in house 10. > Lord::The Moon is the lord and sits there. > Star::The Moon is in Ashlesha. > Star lord::Mercury is in house 5.
+%reading chart=nishant list=chain-work,tara-work,special-10,star-lord-house,star-lord-meets
+Now the three offers are easy to compare. Accounts and writing belong to Mercury. A bank also belongs to Mercury, but it begins with a long exam. Cement is work for Saturn and Mars.
+%step dasha
+%dashas chart=nishant
+### The antardashas of Venus by hand
+The mahadasha of Venus has 20 years. Multiply the years of the mahadasha by the years of the antardasha and divide by 10. The result is in months.
+%data antar_nishant
+### The stars of the dasha lords
+%data time_nishant
+%reading chart=nishant list=dasha-lords
+Venus rules the rising sign, so the whole period is about his own path. It is in Ashwini, the star of beginnings, and in tara 2, Wealth. Mars is in tara 3, Trouble, until 2 September 2027. So a beginning is supported, and every paper needs a check. Then Rahu runs for three years, and the online part of the work can grow.
+%step gochar
+%gochar chart=nishant
+### The slow planets by star
+%data gochar_nishant
+%reading list=transit-saturn,transit-jupiter,transit-rahu rows=9,11,24
+From 25 January to 26 June 2027, Jupiter passes through his house 10 and through his birth star Ashlesha. This is the best time for the first job. From 8 February to 3 June, Saturn is in tara 1, so he needs regular sleep while he learns.
+%step weigh
+%data sum_nishant
+The work itself has clear support. The pressure comes from the time, because Venus is in a star of Ketu and Mars is in tara 3. So the choice is good, and the start needs care.
+%step answer
+!ask High | Which offer should I take? :: The work with accounts and writing fits you best, and you can decide calmly before the end of January. The lord of house 10 is in a star of Mercury, and Mercury is in house 5.
+!ask Medium | Is the bank exam wrong for me? :: It is possible later, and nobody can promise the result of an exam. Work first, and decide again after September 2027. Until then Mars is in tara 3, so a long competition costs much energy.
+!ask Medium | How do I tell my father? :: Show him a plan for one year, and offer to keep the accounts of his business for two hours a week. The Sun and Mercury sit together in house 5, so a written plan is heard.
+!ask Medium | When will I earn well? :: The first year is for learning. From September 2027 the income can grow step by step with online work, because Rahu begins then in a star of Venus.
+!ask High | What if they criticise my work? :: It will hurt for a day, because the lord of house 10 is in tara 1 and work feels personal. Write down the one useful point, and leave the rest.
+%step remedy
+| Step | For Nishant |
+| The problem | He is afraid to choose, and criticism stays in his mind. |
+| The cause in the chart | The lord of house 10 is the birth Moon in tara 1. The mahadasha lord Venus is in a star of Ketu. |
+| How you find the star | The question is about work, so you take the 10th star. 9 + 10 − 1 = 18, which is Jyeshtha. |
+| Practical step | He asks the company for a written offer and reads it with a person who knows contracts. |
+%pick prayer-jyeshtha :: It is his 10th star, and it gives the work a calm start. || day-venus :: Venus is the lord of the mahadasha. The gift moves his attention from fear to another person. || habit-moon :: The Moon is the lord of house 10. Good sleep keeps him steady when his work is criticised.
+%step close
+!example "Nishant, choose the work with accounts and writing. Ask for the offer in writing, and give your answer before the end of January. Sleep at the same hour for 27 days. In September 2027 we look at the next step."
+@client pramod | Pramod, 46, owns a kitchen goods shop with a friend | The shop sells well, so why does my loan grow?
+%step ask
+Pramod has run the shop with his friend Mahesh for nine years. The sales are good. Mahesh keeps the accounts and says, "Trust me." Pramod has taken two loans for new stock, and he wants to know whether he should leave the partnership and open a second shop.
+| You ask first | Pramod answers | What you learn |
+| "When did you last see the full accounts?" | "Two years ago." | The numbers are missing, and this is a practical problem. |
+| "Do you pay the loans on time?" | "Yes, but I sleep badly." | He is reliable, and the worry is big. |
+%step make
+%make chart=pramod
+### The birth star by hand
+%data balance_pramod
+%step read
+%data stars_pramod
+| Where we look | What we see | What it means |
+| House 2, saving | Venus rules it. Venus is weak in house 12 and in its own star Purva Phalguni. | Money comes easily through people and good things, and it leaves for the same reason. |
+| House 7, the partner | Jupiter rules it. Jupiter is weak and in tara 5, Obstacle. | Trust is given too early, and clear talk is missing. |
+| House 10, work | Mercury rules it. Mercury is strong in house 2 and in tara 9. | His own skill in trade is good. |
+| House 6, loans | Saturn rules it. Saturn is strong in house 1. | He can pay a loan back with discipline. |
+%reading chart=pramod list=chain-money,chain-work,special-23,tara-combos
+%step dasha
+%dashas chart=pramod
+### The stars of the dasha lords
+%data time_pramod
+%reading chart=pramod list=dasha-combos
+The mahadasha lord rules the savings, and the antardasha lord rules the partner. So both questions of Pramod are the real subjects of this time. On 11 May 2029 the antardasha of Saturn begins. Saturn is strong and rules house 6, so the loans can come to an order.
+%step gochar
+%gochar chart=pramod
+### The slow planets by star
+%data gochar_pramod
+%reading list=transit-saturn,transit-jupiter,transit-rahu rows=1,12,25
+From 8 February to 3 June 2027, Saturn and Jupiter are both in tara 2, Wealth, and Jupiter passes through house 11. This is the time to open the accounts and make a new agreement. After 26 June, Jupiter is in house 12, so a second shop is too early.
+%step weigh
+%data sum_pramod
+The pressure is bigger, and it has two causes: the weak lord of house 7 and the weak lord of house 2. His own work is not the problem. So you do not advise him to close the shop. You advise him to see the numbers.
+%step answer
+!ask High | Why does my loan grow when the shop sells well? :: The money leaves without a plan, because the lord of savings is weak in the house of expenses. Ask for the full accounts of the last two years before you buy new stock.
+!ask Low | Is Mahesh cheating me? :: The chart cannot answer this, and it is not fair to say it about a person who is not here. It shows that the talk between you is unclear. An accountant can give you the facts.
+!ask Medium | Should I leave the partnership? :: Do not decide in anger. Make a written agreement between 8 February and 3 June 2027, and look at the result for six months.
+!ask High | Can I open a second shop now? :: Please wait. Both lords of the running dasha are weak, and Jupiter goes to house 12 in June 2027. First bring the two loans down.
+!ask Medium | When will the loans end? :: The chart gives no exact day. With a fixed plan the load becomes lighter from May 2029, when strong Saturn runs. A bank adviser can write the plan with you now.
+%step remedy
+| Step | For Pramod |
+| The problem | Money comes in and leaves without a plan. |
+| The cause in the chart | Venus is weak. It is the lord of house 2 and also the lord of the mahadasha. |
+| How you find the star | Venus sits in Purva Phalguni, star 11, so the prayer belongs to this star. |
+| Practical step | An accountant checks the books, and both partners sign one agreement. |
+%pick prayer-purva-phalguni :: Venus, the lord of his savings, sits in this star. || day-venus :: One gift serves both causes, because Venus rules house 2 and the mahadasha. || expenses :: House 2 is weak. The list shows him in 27 days where the money goes.
+%step close
+!example "Pramod, your trade is good, and your numbers are missing. Ask for the accounts this week. Make the new agreement between February and June 2027, and take no new loan before that. Bring me your list of expenses after 27 days."
+@client samarth | Samarth, 17, comes with his mother | Engineering or design: which stream is right for me?
+%step ask
+Samarth is in class 12. His mother wants him to join a coaching class for engineering. He draws every day and has built two small computer games. His marks have fallen since the summer, and he sleeps at two in the morning.
+!tip Speak with a young client alone for five minutes while the parent waits outside with the door open. If the young person feels hopeless, give the number 14416 or 1098 and tell the parent in a kind way.
+%step make
+%make chart=samarth
+### The birth star by hand
+%data balance_samarth
+%step read
+%data stars_samarth
+| Where we look | What we see | What it means |
+| House 5, study | Venus rules it. Venus is exalted in house 3 and in Revati, a star of Mercury. | He learns through pictures, design, words and numbers. |
+| House 1 | Mars is exalted there, in its own star Dhanishta. | Technical work also suits him. |
+| Birth star lord | The Sun rules Krittika. The Sun is weak in house 2. | He doubts himself, and he needs finished tasks more than advice. |
+%reading chart=samarth list=chain-study,special-25,star-lord-strength
+%step dasha
+%dashas chart=samarth
+### The stars of the dasha lords
+%data time_samarth
+%reading chart=samarth list=dasha-lords
+Mars runs until April 2030 and is exalted, so he has the energy for a technical field. The antardasha of Venus runs from 15 March 2028 to 15 May 2029. Venus rules house 5 and house 10, so design becomes important in these months.
+%step gochar
+%gochar chart=samarth
+### The slow planets by star
+%data gochar_samarth
+%reading list=transit-saturn,transit-jupiter,transit-rahu rows=6,17,21
+From 8 February to 3 June 2027, Saturn and Jupiter are both in tara 7, and the board exams fall in this time. His energy is lower, so he needs a small plan and enough sleep. From 26 June both planets are in tara 8, Friend, and good teachers appear.
+%step weigh
+%data sum_samarth
+The talent is clear. The pressure comes from his confidence and from the tired months around the exams. So the answer joins both streams, and the remedy works on sleep and confidence.
+%step answer
+!ask High | Engineering or design? :: Look at a field that has both, such as product design, game design or computer science with design. Venus gives the design, and exalted Mars gives the technical side.
+!ask Low | Will I pass the entrance exam? :: Nobody can promise the result of an exam. Your chart supports learning with pictures and numbers. A fixed hour every day helps you more than a long night.
+!ask Medium | Why have my marks fallen? :: You sleep too little, and you compare yourself with others. The lord of your birth star is weak, so your confidence grows only through small finished tasks.
+!ask Medium | His mother asks: Should I stop the drawing until the exams? :: Please do not stop it. Give it 30 minutes a day after study, because Venus in the star of his mind calms him.
+!ask Medium | When should we decide? :: Collect three colleges in January, and decide in July 2027. By then the exams are over, and both slow planets are in the tara of friends.
+%step remedy
+| Step | For Samarth |
+| The problem | He has talent and doubts himself. |
+| The cause in the chart | The Sun is weak, and it is the lord of his birth star. |
+| How you find the star | The question is about study. Venus, the lord of house 5, sits in Revati. Revati is also his 25th star: 3 + 25 − 1 = 27. |
+| Practical step | He goes to bed at eleven and studies for one fixed hour before school. |
+%pick prayer-revati :: It is the star of his study and also the star of his mind. || service-krittika :: He is born in Krittika, and its lord is weak. Cooking for someone shows him that he is useful. || habit-sun :: The Sun is the cause. One finished duty a day builds confidence.
+%step close
+!example "Samarth, you can draw and you can build. Look for a course that needs both. Until June, sleep early and keep a small plan. In July we look at the three colleges together, and your mother comes too."
+===
+## What these three clients teach
+!mistake Someone chooses the occupation from the birth star alone. :: The lord of house 10 and its star answer the question about work. The birth star shows how the person works.
+!mistake Someone tells a client to leave a partner or to refuse a father. :: Give a plan that respects both sides, and let the client decide.
+!mistake Someone promises an exam result or the end of a loan. :: Say what the chart supports, and name the person who can help, such as a teacher or a bank adviser.
+!point Compare offers and streams with the star lord of the house in question.
+!point When the mahadasha lord and the lord of the house in question are the same planet, one remedy serves both.
+!point With a young client, protect sleep and confidence first.
+?? Why does the prayer of Jyeshtha belong to Nishant's question? :: The question is about work, and Jyeshtha is the 10th star from Ashlesha.
+?? Why does Pramod not hear, "Close the shop"? :: The lord of house 10 is strong. The weak points are the savings and the partnership, so the numbers and the agreement come first.
+?? Which star is the 25th from Krittika, and why is it useful for Samarth? :: It is Revati, because 3 + 25 − 1 = 27. It is the star of his mind, and the lord of his study sits there.

@@ -23,6 +23,17 @@
 
 Compared by program: all 3,178 texts of the course lists and chapter ends are in the quick notes, in both languages.
 
+## Third edition, 23 December 2026: remedies and consultations
+| Where | What was wrong | Fix |
+|---|---|---|
+| Whole course | Remedies stood in boxes, and nobody could say which ones belong to the course | 135 numbered remedies, and the quick notes hold the complete set |
+| Five readings, Gandanta, prayers | Remedies such as "spend an hour with friends" were outside any set | Each one is chosen from the numbered set |
+| Course | No consultation from the first question to the remedy | Eight clients: occupation, shop and loan, study, in-laws, two proposals, a distant marriage, a move abroad, a lonely home |
+| Chapter 47 | The prayer was said 11 times there and 9 times in the star chapters | 9 times everywhere |
+| Trees | Two usual star trees have poisonous parts | Safe trees |
+
+The gifts of the 27 stars were read in the English Mahabharata of K. M. Ganguli (Anushasana Parva 64). Meat, gold, cows and carts became small gifts of today.
+
 ## Left out on purpose
 - Lines of the old books about death, illness, childlessness, the character of women, caste and crime. Softer lines stand in their place where the subject is useful.
 - Nadi as a matter of blood or illness, and the loss lines of Rajju.

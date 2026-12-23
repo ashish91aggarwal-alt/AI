@@ -46,6 +46,7 @@ def code(i,en):
     if "first three padas" in en: return f"Moon@{N} pada 1,2,3"
     return None
 def deg(m): return f"{m//60}°{m%60:02d}′"      # minutes of arc
+RS=[l.split("|") for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"star_remedies.txt"),encoding="utf8").read().strip().split("\n")]   # gift of the old text, gift of today, both again in Hinglish, tree
 def chapter(i,hi):
     N=NAK[i];d=load(i);o=[];w=o.append;g=lambda k:d[k][hi];ch=FIRST+i;slug=N.lower().replace(" ","-");L=LORD[i%9];P=HI if hi else {p:p for p in PL}
     pl=lambda p:P[p] if hi else the(p)
@@ -122,7 +123,17 @@ def chapter(i,hi):
     # ---- use in life
     w(T(hi,f"## Using {N} in life",f"## Life mein {N} ka use"))
     w(T(hi,f"%cards 2 || {{b}}Work that fits :: These fields fit the star: {g('W')}. || {{g}}Good use of this day :: When the Moon passes through {N}, these are suitable: {g('D')}.",f"%cards 2 || {{b}}Kaun sa kaam fit hai :: Yeh fields is star ke liye achhe hain: {g('W')}. || {{g}}Is din ka achha use :: Jab Chandra {N} mein ho, tab yeh kaam achhe hain: {g('D')}."))
-    w("!remedy "+T(hi,f"**Prayer:** Say \"{MANTRA[i]}\" 9 or 27 times in the morning. Any prayer of your own faith is just as good. // **Service:** {g('A')}",f"**Prayer:** Subah \"{MANTRA[i]}\" 9 ya 27 baar boliye. Aapke apne faith ki koi bhi prayer utni hi achhi hai. // **Service:** {g('A')}"))
+    w(T(hi,f"## The four remedies of {N}",f"## {N} ki 4 remedies"))
+    low=lambda s:s[0].lower()+s[1:]
+    dn=DEITY[i][1 if hi else 0].split(", ")[0]
+    w(f"!rem prayer-{slug} | "+T(hi,f"{N} is the birth star, the 10th star for work or the 25th star for the mind, or it holds the lord of the house in question :: Say \"{MANTRA[i]}\" 9 times in the morning. ~w This is the prayer of {dn}, and it gives the day one quiet point. ~d Say it for 27 days. ~! Any prayer of your own faith is just as good. ^ Hora Ratnam 2.187",
+        f"{N} birth star hai, kaam ka 10th star ya mind ka 25th star hai, ya question ke house ka lord isme baitha hai :: Subah \"{MANTRA[i]}\" 9 baar boliye. ~w Yeh {dn} ki prayer hai, aur yeh din ko ek shaant point deti hai. ~d 27 days tak boliye. ~! Aapke apne faith ki koi bhi prayer utni hi achhi hai. ^ Hora Ratnam 2.187"))
+    w(f"!rem gift-{slug} | "+T(hi,f"The lord of the house in question sits in {N} and is weak, or it needs support :: {RS[i][1]} ~w The old text names this gift for {N}: {low(RS[i][0])}. ~d Give it once, on the day when the Moon is in {N}. ^ Mahabharata 13.64",
+        f"Question ke house ka lord {N} mein hai aur weak hai, ya use support chahiye :: {RS[i][3]} ~w Purane text mein {N} ka gift yeh hai: {low(RS[i][2])}. ~d Jis din Chandra {N} mein ho, us din ek baar dijiye. ^ Mahabharata 13.64"))
+    w(f"!rem service-{slug} | "+T(hi,f"{N} is the birth star, and {the(L)} is weak or the person feels alone :: {g('A')} ~w The service uses the good side of {N} for another person. ^ Modern practice",
+        f"{N} birth star hai, aur {P[L]} weak hai ya insaan akela feel karta hai :: {g('A')} ~w Yeh service {N} ki achhi side ko doosre insaan ke liye use karti hai. ^ Modern practice"))
+    w(f"!rem tree-{slug} | "+T(hi,f"{N} is the birth star, and nothing in the chart needs repair :: Plant {RS[i][4]}, or water a tree that is already there. ~w It is a thank you to the birth star. ~! Any healthy tree of your region is just as good. ^ Common tradition",
+        f"{N} birth star hai, aur chart mein kuch repair nahi karna hai :: Ek {RS[i][5]} ka ped lagaiye, ya jo ped pehle se hai use paani dijiye. ~w Yeh birth star ko thank you hai. ~! Aapke region ka koi bhi healthy ped utna hi achha hai. ^ Common tradition"))
     # ---- quiz: one question from the story, three from the facts
     qa=[g("Q").split(" :: ")]
     q=(i%4);nav=(i*4+q)%12
@@ -193,7 +204,7 @@ if __name__=="__main__":
             t=chapter(i,hi);open(f"{ROOT}/{f}/{FIRST+i:02d}.txt","w",encoding="utf8").write(t)
             if not hi:
                 for m in re.finditer(r"=([+\-~])\d$",t,re.M): tn[m[1]]+=1;n+=1
-    json.dump(dict(nak=NAK,lord=LORD,count=COUNT,kind=[kind(i) for i in range(27)],gana=GANA,yoni=YONI,nadi=[NADI[i%6] for i in range(27)],face=[face(i) for i in range(27)],letter=LETTER,bright=BRIGHT,deity=DEITY,symbol=SYMBOL,power=POWER,mantra=MANTRA),open(ROOT+"/stars.json","w"),ensure_ascii=False)
+    json.dump(dict(nak=NAK,lord=LORD,count=COUNT,kind=[kind(i) for i in range(27)],gana=GANA,yoni=YONI,nadi=[NADI[i%6] for i in range(27)],face=[face(i) for i in range(27)],letter=LETTER,bright=BRIGHT,deity=DEITY,symbol=SYMBOL,power=POWER,mantra=MANTRA,service=[load(i)["A"] for i in range(27)]),open(ROOT+"/stars.json","w"),ensure_ascii=False)
     print(n,"condition lines in each language",tn)
 # cards of the quick notes, printed by %qcards
 def cards(hi):
