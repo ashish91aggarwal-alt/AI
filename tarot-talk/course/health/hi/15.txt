@@ -44,7 +44,7 @@ In teen totals se hi ek kaam ki line ban jati hai.
 !if Transit wale planet ke paas is sign mein 7 bindu hain :: Energy zyada hai. Isse koi purani habit theek kijiye. ^ Jataka Parijata 10.4 se 10.8 =+2
 !if Transit wale planet ke paas is sign mein 8 bindu hain :: Is method mein isse achha support nahi hota. ^ Jataka Parijata 10.4 se 10.8 =+2
 
-%list bindus-low
+%list bindus-low || Transit mein planet ke 0 se 3 bindu hon to
 !if Surya aise sign se guzarta hai jahan uske 0 se 3 bindu hain :: Energy, aankhon aur travel ki thakan ka dhyan rakhiye. ^ Saravali 54.3 =-1
 !if Chandra aise sign se guzarta hai jahan uske 0 se 3 bindu hain :: Neend, mood aur khane ka dhyan rakhiye. ^ Saravali 54.4 =-1
 !if Mangal aise sign se guzarta hai jahan uske 0 se 3 bindu hain :: Garmi, pet aur chhoti chot ka dhyan rakhiye. ^ Saravali 54.5 =-1
@@ -53,7 +53,7 @@ In teen totals se hi ek kaam ki line ban jati hai.
 !if Shukra aise sign se guzarta hai jahan uske 0 se 3 bindu hain :: Phlegm, sugar aur paani ka dhyan rakhiye. ^ Saravali 54.8 =-1
 !if Shani aise sign se guzarta hai jahan uske 0 se 3 bindu hain :: Thakan, joints aur chinta ka dhyan rakhiye. ^ Saravali 54.9 =-1
 
-%list bindus-house
+%list bindus-house || House ka total yeh ho to
 !if House 1 mein 30 se zyada bindu hain. :: Body ko kai taraf se support milta hai. ^ Jataka Parijata 10.53 se 10.59 =+1
 !if House 1 mein 25 ya usse kam bindu hain. :: Body ko planned rest chahiye. ^ Jataka Parijata 10.53 se 10.59 =-1
 !if House 6 mein 30 se zyada bindu hain. :: Insaan takleef se lad sakta hai. ^ Jataka Parijata 10.53 se 10.59 =+1

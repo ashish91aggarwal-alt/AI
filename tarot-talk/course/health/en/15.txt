@@ -44,7 +44,7 @@ These three totals already give a useful sentence.
 !if The passing planet has 7 bindus in this sign :: Energy is high. Use it to fix an old habit. ^ Jataka Parijata 10.4 to 10.8 =+2
 !if The passing planet has 8 bindus in this sign :: This is the best support that the method knows. ^ Jataka Parijata 10.4 to 10.8 =+2
 
-%list bindus-low
+%list bindus-low || If a planet has 0 to 3 bindus in its transit
 !if The Sun passes a sign where it has 0 to 3 bindus :: Take care of energy, eyes and tiredness from travel. ^ Saravali 54.3 =-1
 !if The Moon passes a sign where it has 0 to 3 bindus :: Take care of sleep, mood and food. ^ Saravali 54.4 =-1
 !if Mars passes a sign where it has 0 to 3 bindus :: Take care of heat, the stomach and small injuries. ^ Saravali 54.5 =-1
@@ -53,7 +53,7 @@ These three totals already give a useful sentence.
 !if Venus passes a sign where it has 0 to 3 bindus :: Take care of phlegm, sugar and water. ^ Saravali 54.8 =-1
 !if Saturn passes a sign where it has 0 to 3 bindus :: Take care of tiredness, joints and worry. ^ Saravali 54.9 =-1
 
-%list bindus-house
+%list bindus-house || If the total of a house is this
 !if House 1 has more than 30. :: The body receives support from many sides. ^ Jataka Parijata 10.53 to 10.59 =+1
 !if House 1 has 25 or less. :: The body needs planned rest. ^ Jataka Parijata 10.53 to 10.59 =-1
 !if House 6 has more than 30. :: The person can fight trouble. ^ Jataka Parijata 10.53 to 10.59 =+1
