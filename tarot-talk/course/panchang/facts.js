@@ -47,7 +47,7 @@ module.exports=(lang,file="calc")=>{const hi=lang==="hi",t=(e,h)=>hi?h:e,pn=p=>h
  F.naknums=()=>[row(["1 "+t("to","se")+" 9","10 "+t("to","se")+" 18","19 "+t("to","se")+" 27"]),...[...Array(9).keys()].map(i=>row([i+1,i+10,i+19].map(n=>`${n} ${NK[n-1]}`)))];
  const EV=[[t("Wedding","Wedding"),[4,5,10,12,13,15,17,19,21,26,27],[]],[t("Home","Ghar"),[4,5,12,14,17,21,26,27],[7,8,13,22,24]],[t("Travel","Travel"),[1,5,7,8,13,17,22,23,27],[4,12,14,19,21,24]],
   [t("Shop","Dukaan"),[1,4,5,8,12,13,14,17,21,26,27],[]],["Job",[1,4,8,12,13,21,22,26,27],[5,7,17]],[t("Study","Study"),[5,6,7,8,13,14,15,22,23,24],[1,4,12,21,26,27]],[t("Land","Zameen"),[1,4,5,7,8,12,13,15,17,21,22,23,24,26],[]],
-  [t("Vehicle","Gaadi"),[1,4,5,7,12,13,14,15,17,21,22,26,27],[]],[t("Care","Care"),[1,4,5,7,8,12,13,14,15,17,21,22,23,24,26,27],[]]];
+  ["Vehicle",[1,4,5,7,12,13,14,15,17,21,22,26,27],[]],[t("Care","Care"),[1,4,5,7,8,12,13,14,15,17,21,22,23,24,26,27],[]]];
  F.eventstar=()=>[row(["Nakshatra{24}",...EV.map(e=>e[0]+"{8}")]),...NK.map((n,i)=>row([(i+1)+" "+n,...EV.map(e=>e[1].includes(i+1)?"**"+t("yes","haan")+"**":e[2].includes(i+1)?"fair":"")]))];
  const dg=x=>SG[Math.floor(x/30+1e-9)%12]+" "+Math.floor(x%30+1e-9)+"°"+String(Math.round((x%30%1)*60)%60).padStart(2,"0")+"′";
  F.stardeg=()=>[row([t("Nakshatra","Nakshatra"),t("Begins at","Shuru"),t("Ends at","Khatam"),t("End in degrees","Khatam, degree mein")]),...NK.map((n,i)=>row([(i+1)+" "+n,dg(i*40/3),dg((i+1)*40/3),((i+1)*40/3).toFixed(2)]))];
@@ -83,7 +83,7 @@ module.exports=(lang,file="calc")=>{const hi=lang==="hi",t=(e,h)=>hi?h:e,pn=p=>h
  // year tables
  if(D.festivals){
   F.sankranti=()=>[row([t("Sun enters","Surya kis sign mein jaata hai"),t("Date","Date"),t("Time","Time")]),...D.sankranti.map(x=>row([SG[x[0]-1],dm(x[1].slice(0,10)),x[1].slice(11)]))];
-  F.festivals=()=>[row([t("Date in 2027","2027 mein date"),t("Weekday","Weekday"),t("Festival","Festival")]),...D.festivals.map(x=>row([dm(x[0]),wdOf(x[0]),x[1].replace(/ and /g,t(", "," aur ")).replace(" in the north"," (north)").replace(" in the west"," (west)")]))];
+  F.festivals=()=>[row([t("Date in 2027","2027 mein date"),t("Weekday","Weekday"),t("Festival","Festival")]),...D.festivals.map(x=>row([dm(x[0]),wdOf(x[0]),x[1].replace(/ and /g,", ").replace(" in the north"," (north)").replace(" in the west"," (west)")]))];
   const m2=["Papmochani,Kamada","Varuthini,Mohini","Apara,Nirjala","Yogini,Devshayani","Kamika,Putrada","Aja,Parivartini","Indira,Papankusha","Rama,Dev Uthani","Utpanna,Mokshada","Saphala,Pausha Putrada","Shattila,Jaya","Vijaya,Amalaki"].map(x=>x.split(","));
   F.ekadashis=()=>{const a=D.vrat.filter(x=>x[1]==="Ekadashi").map(x=>[dm(x[0]),x[2]===11?m2[x[3]-1][1]:m2[x[3]%12][0]]),n=Math.ceil(a.length/2);return [row([t("Date","Date"),"Ekadashi",t("Date","Date"),"Ekadashi"]),...[...Array(n).keys()].map(i=>row([...a[i],...(a[i+n]||["",""])]))];};
   F.moons=()=>{const P=D.vrat.filter(x=>x[1]==="Purnima"),A=D.vrat.filter(x=>x[1]==="Amavasya"),n=Math.max(P.length,A.length);return [row(["Purnima",t("Weekday","Weekday"),"Amavasya",t("Weekday","Weekday")]),...[...Array(n).keys()].map(i=>row([P[i],A[i]].flatMap(x=>x?[dm(x[0]),wdOf(x[0])]:["",""])))];};

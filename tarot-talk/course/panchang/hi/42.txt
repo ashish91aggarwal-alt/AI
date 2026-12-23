@@ -1,0 +1,51 @@
+@ch 42 | Ready reference | Session mein yeh pages khule rakhiye. Inme poore course ke numbers aur lists ek saath hain.
+@can ek minute se kam mein star, tithi ya hour dhoondhna
+>> In pages ko print kijiye aur apni notebook mein rakhiye.
+## Formulas
+| Part | Formula | Step |
+| Tithi | Chandra minus Surya, 12 se divide | Poore number mein 1 jodiye. |
+| Karana | Chandra minus Surya, 6 se divide | Poore number mein 1 jodiye. |
+| Nakshatra | Chandra, 13.333 se divide | Poore number mein 1 jodiye. |
+| Yoga | Surya plus Chandra, 13.333 se divide | Poore number mein 1 jodiye. |
+| Star ka quarter | Bacha hua part, 3.333 se divide | Poore number mein 1 jodiye. |
+| Tara | Din ka star minus birth star plus 1 | Zaroorat ho to 27 jodiye, aur phir 9 ya 18 ghataiye. |
+| Chandra ki jagah | Din ka sign minus Moon sign plus 1 | Zaroorat ho to 12 jodiye. |
+| Rahu Kaal | Din ki length, 8 se divide | Weekday wala part lijiye. |
+| Ek muhurta | Din ki length, 15 se divide | Abhijit aathvan part hai. |
+| Planetary hour | Din ki length, 12 se divide | Pehla hour weekday ke lord ka hai. |
+| Choghadiya | Din ki length, 8 se divide | Pehla part weekday par depend karta hai. |
+Difference zero se neeche ho, to 360 degrees jodiye. Sum 360 se upar ho, to 360 ghataiye.
+====
+@sec Stars ke degrees
+%data stardeg
+====
+@sec Kis event ke liye kaun sa star
+%data eventstar
+"Haan" ka matlab hai ki star event ki main list mein hai. "Fair" ka matlab hai ki ek book ise accept karti hai, ya insaan ko achha support chahiye. Khaali box ka matlab hai ki event doosre star ka wait karta hai. Kabir ki journey ke liye "Travel" column dekhiye, aur treatment ke liye "Care" column dekhiye.
+^ Kalaprakasika 8, 14, 21, 26, 27, 29 aur 31, Muhurta Chintamani 11.9 aur 13.1, Jyotishsar, page 31
+====
+@sec Har event ki tithi, weekday aur rising sign
+| Event{16} | Achhi tithis | Achhe weekdays | Achhe rising signs |
+| Wedding | 2, 3, 5, 7, 10, 11, 13 | Monday, Wednesday, Thursday, Friday | Gemini, Virgo, Libra |
+| Naya ghar | 2, 3, 5, 7, 10, 11, 13 | Monday, Wednesday, Thursday, Friday | Taurus, Leo, Scorpio, Aquarius |
+| Pehla stone | 2, 3, 5, 6, 7, 10, 11, 13 | Monday, Wednesday, Thursday, Friday, Saturday | Taurus, Leo, Scorpio, Aquarius |
+| Travel | 2, 3, 5, 7, 10, 11, 13 | Direction decide karti hai. | Taurus, Leo, Libra |
+| Dukaan | 2, 3, 5, 7, 10, 11, 13, 15 | Friday, Wednesday, Thursday, Monday | Taurus, Gemini, Leo, Libra, Scorpio |
+| Padhai | 2, 3, 5, 6, 10, 11 | Wednesday, Thursday, Friday | Gemini, Virgo, Sagittarius, Pisces |
+| Gold | 4, 9, 14, 15 nahi | Monday, Wednesday, Thursday, Friday | Taurus, Leo, Scorpio, Aquarius |
+| Vehicle | 1, 6, 11, 15 nahi | Monday, Wednesday, Thursday, Friday | Hour ka chart decide karta hai. |
+| Naming | 1, 2, 3, 5, 7, 11, 12, 13 | Monday, Wednesday, Thursday, Friday | Taurus, Leo, Scorpio, Aquarius |
+| Pehla haircut | 2, 3, 5, 7, 10, 11, 13 | Monday, Wednesday, Thursday, Friday | Taurus, Gemini, Cancer, Virgo, Libra, Capricorn, Pisces |
+^ Har event ke chapter mein bataayi gayi books
+====
+@sec Kya search ko khatam karta hai aur kya kami ko dhakta hai
+%listtop list=stoplist,coverlist n=16
+====
+@sec Din ke hours
+%data parts8
+Din sunrise se sunset tak aath barabar parts mein baanta jaata hai, aur number part ka naam hai. Course ki parts wali table bhi yahi ginti leti hai.
+%data chogday
+%data chognight
+===
+%data horaday
+%data taras
