@@ -8,13 +8,13 @@ sys.path[:0]=[os.path.join(ENG,d) for d in("engine","rules")]
 from chart import BirthData, vedic_chart, SIGNS
 SLOW=["Saturn","Jupiter","Rahu","Ketu"]
 d=sys.argv[1];P=json.load(open(d+"/people.json"));T=P.pop("_today")
-def sky(x):
-    c=vedic_chart(BirthData(x.year,x.month,x.day,12,0,5.5,28.6139,77.209,place="Delhi"));return {p["name"]:p for p in c["planets"]}
+def sky(x,h=12,m=0):
+    c=vedic_chart(BirthData(x.year,x.month,x.day,h,m,5.5,28.6139,77.209,place="Delhi"));return {p["name"]:p for p in c["planets"]}
 def aya(b):   # Lahiri ayanamsha at birth
     swe.set_sid_mode(swe.SIDM_LAHIRI);return round(swe.get_ayanamsa_ut(swe.julday(b[0],b[1],b[2],b[3]+b[4]/60-5.5)),4)
-t=date.fromisoformat(T);S=sky(t);ch=[];a=S
+t=date.fromisoformat(T);S=sky(t);ch=[];a=sky(t,23,59)   # the sign at the end of the day, so a change belongs to the day on which it happens in India
 for i in range(1,1100):
-    x=t+timedelta(i);b=sky(x);ch+=[[p,b[p]["sign"],x.isoformat(),b[p]["retrograde"]] for p in SLOW if a[p]["sign"]!=b[p]["sign"]];a=b
+    x=t+timedelta(i);b=sky(x,23,59);ch+=[[p,b[p]["sign"],x.isoformat(),b[p]["retrograde"]] for p in SLOW if a[p]["sign"]!=b[p]["sign"]];a=b
 o={"today":T,"sky":{p:[v["sign"],round(v["longitude"]%30,2),bool(v["retrograde"])] for p,v in S.items()},"changes":ch,"people":{}}
 for k,b in P.items():
     y,m,dd,H,M,la,lo,pl=b;c=vedic_chart(BirthData(y,m,dd,H,M,5.5,la,lo,place=pl))
