@@ -9,6 +9,7 @@ Ashish and Sakshi set these on 22 and 23 December 2026. The checker (`make.js`) 
 - Make the full English edition first. Then write the Hinglish edition.
 - Hinglish means the way people really talk: science, symbol, result, strength, house, sign, remedy. Do not write pure Hindi in English letters: no vigyan, chinha, parinaam, granth, adhyay, shlok. Say "Lagna, yani rising sign" and use both. **auto** (word list)
 - Each course has its own colour theme (`themes.json`).
+- "Keep in the course exact inference: if this is the condition, then this is the meaning. Extensive list of condition to meaning at every place, along with special combinations and weighing." Every topic of every course ends its explanation with a condition list, a list of special combinations and one worked weighing. The format is in `README.md`, "Condition lists". The meanings come from the books, never from imagination. **auto** (source, points and wording of every condition; list of chapters without conditions)
 - Topics are never skipped. Each course is complete on its own.
 
 ## 2. How to write
@@ -64,7 +65,7 @@ An outside reviewer found 19 types in the first edition. Read the finished book 
 Keep a ledger: chapter, type, before, after. See `../beginner/full/ledger.py` for the PDF version.
 
 ## 5. Order of work
-1. Make the contents list. Each chapter needs a promise, an explanation, a worked example, rules with sources, practice with answers, and a quick guide page.
+1. Make the contents list. Each chapter needs a promise, an explanation, a worked example, rules with sources, condition lists with special combinations and a worked weighing, practice with answers, and a quick guide page.
 2. Write the English chapters. Build often: `node make.js <book folder> 0-5`.
 3. Clear every message from the checker. A book with any message is written only as `NAME-draft.pdf`.
 4. Look at every page as a picture (`sheet.sh`). Text checks cannot see an overlap.

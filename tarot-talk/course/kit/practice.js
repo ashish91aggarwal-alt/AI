@@ -7,8 +7,8 @@
 //   {s12} and {a12}                                  the page of sheet 12, and the page of its answer
 // A sheet without an answer stops the build. "%sheet form | ..." makes a blank form, which needs no answer.
 const fs=require("fs");
-module.exports=({M,W,B,BD,charts})=>{
- const lang=B.lang||"en",ctx={lang,charts,score:M.score,today:B.today},D={...require("./drills")(M,ctx),...(fs.existsSync(BD+"/drills.js")?require(BD+"/drills.js")(M,ctx):{})};
+module.exports=({M,W,B,BD,charts,conds})=>{
+ const lang=B.lang||"en",ctx={lang,charts,score:M.score,today:B.today,conds},D={...require("./drills")(M,ctx),...(fs.existsSync(BD+"/drills.js")?require(BD+"/drills.js")(M,ctx):{})};
  const S=W.practice,sheets=[],wait=[];let chapter=0;
  const main=B.mainCharts?JSON.parse(fs.readFileSync(require("path").resolve(BD,B.mainCharts))):{},born=new Set(Object.values(main).map(c=>c.birth));
  for(const [k,c] of Object.entries(charts))if(c.birth&&born.has(c.birth))throw Error("chart "+k+" is already used in the main book");
