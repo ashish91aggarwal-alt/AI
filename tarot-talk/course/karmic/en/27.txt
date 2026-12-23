@@ -1,0 +1,59 @@
+@ch 27 | When planets share a house | Two planets in one house live together like two people in one room. You read their joint lesson, and you learn to weigh a crowded house.
+@can read the important pairs without Rahu and Ketu; weigh three or more planets together; name the leader of a crowded house
+!rule Brihat Jataka 14.5 :: When three or more planets sit together, you combine the results of the pairs.
+!rule Saravali 15.23 :: The result of a pair grows or shrinks with the good or bad divisions in which the planets stand.
+These two rules give you the method. You break a large group into pairs, and then you check how well each planet is placed.
+## Condition list: pairs that ask for work
+%list pairs-work
+!if {Sun+Saturn} :: The person learns to respect authority and to be a fair authority. The father is often a strict teacher. ^ Saravali 15.7, extended =-2
+!if {Moon+Saturn} :: The heart is serious and expects little. The person is dear to the public and forgets their own needs. ^ Saravali 15.12, extended =-2
+!if {Mars+Saturn} :: The person wants to run and is held back. Skill with tools or a technical profession turns this into strength. ^ Saravali 15.16, extended =-2
+!if {Sun+Mars} :: There is much heat, courage and impatience in one place. ^ Saravali 15.3, extended =~2
+!if {Moon+Mars} :: The person feels quickly and answers quickly. The lesson is one breath between feeling and answer. ^ Saravali 15.8, extended =~2
+!if {Mercury+Saturn} :: The person thinks deeply and slowly, and must watch promises about money. ^ Saravali 15.19, extended =~2
+!if {Venus+Saturn} :: Love grows slowly and becomes loyal. Art and handwork do the person good. ^ Saravali 15.22, extended =~2
+!if {Mars+Mercury} :: The tongue is sharp, and it can become a tool for debate, medicine or craft. ^ Saravali 15.13, extended =~2
+===
+## Condition list: pairs that bring a gift
+%list pairs-gift
+!if {Sun+Jupiter} :: The person has a good mind and is a natural teacher who gains through friends. ^ Saravali 15.5 =+2
+!if {Sun+Mercury} :: The person speaks sweetly and is well liked. ~n Half of all charts have this pair, so it is a light line. ^ Saravali 15.4 =+1
+!if {Moon+Jupiter} :: The person is a firm friend who honours relatives and wise people. ^ Saravali 15.10 =+2
+!if {Moon+Mercury} :: The person has a talent for poems and stories. ^ Saravali 15.9 =+2
+!if {Moon+Venus} :: The person loves beauty and knows about trade, and must work against laziness. ^ Saravali 15.11 =+2
+!if {Mars+Jupiter} :: The person is wise, brave and speaks well. ^ Saravali 15.14 =+2
+!if {Mars+Venus} :: The person is honoured, and desire needs an honest path. ^ Saravali 15.15, extended =~2
+!if {Mercury+Jupiter} :: The person is learned and happy and has a talent for music. ^ Saravali 15.17 =+2
+!if {Mercury+Venus} :: The person is a good speaker, a singer and a clever artist. ^ Saravali 15.18 =+2
+!if {Jupiter+Venus} :: The person lives by knowledge and has a sound understanding. ^ Saravali 15.20 =+2
+!if {Jupiter+Saturn} :: The person is brave, respected and leads a group. ^ Saravali 15.21 =+2
+===
+## Three or more planets in one house
+%steps Name the leader :: The planet with the highest total on the score card leads the group. || Break it into pairs :: Read each pair with the leader first. || Look at the lord of the house :: If the lord is strong, the group has a good host. || Say one sentence :: Name the house, the leader and the main conflict.
+%list crowd
+!if Three planets sit in one house :: The subject of this house takes much time and strength. ^ Brihat Jataka 14.5, extended =~2
+!if Four or more planets sit in one house :: One part of life is overfull, and the person needs a second place to rest. Only 8 charts out of 100 have this. ^ Modern practice =~4
+!if The lord of the house is strong :: The crowd becomes a team. ^ Modern practice =+2
+!if The lord of the house is weak :: The planets compete, and the person feels pulled in many directions. ^ Modern practice =-2
+!if The crowd holds the Atmakaraka :: The main lesson of the life happens in this house. ^ Modern practice =~3
+!if The crowd sits in house 6, 8 or 12 :: Much of the work is not seen by others. ^ Modern practice =~2
+!if A benefic leads the group :: Kindness wins in this subject. ^ Modern practice =+2
+!if A malefic leads the group :: Effort wins in this subject. ^ Modern practice =~2
+## Special combinations
+%list pair-combinations
+!combo {Mars+Saturn & Jupiter>Mars} :: Anger and patience find a teacher, and the person can do very hard work for a good aim. ^ Modern practice =+4
+!combo {Moon+Saturn & Jupiter>Moon} :: The serious heart becomes a wise heart. ^ Modern practice =+4
+!combo {Moon+Saturn & Moon=weak} :: The person hides sadness behind work. A friend or a counsellor is a good support. ~~ {Jupiter>Moon} ^ Modern practice =-4
+!combo {Sun+Saturn & Sun=weak} :: The person feels judged and must learn to judge themselves gently. ~~ {Jupiter>Sun} ^ Modern practice =-4
+!combo {Mars+Venus & Saturn+Venus} :: Desire, love and duty sit in one room. The person needs a relationship in which all three may speak. ^ Modern practice =~4
+!combo {Moon+Jupiter & Moon=strong} :: Kindness brings respect, and the person is remembered for it. ^ Saravali 15.10, extended =+4
+===
+## Worked example: Advait
+%kundli s=280 chart=advait hl=11y || Mars, Venus and Saturn sit in house 11 in Sagittarius. // Mars is strong. // Jupiter, the lord of the house, sits in house 5 and looks at all three.
+%reading chart=advait list=pairs-work,pairs-gift,pair-combinations
+%steps The leader :: Mars has the highest total in this house, so courage leads. || The main conflict :: Mars wants to run, and Saturn holds back. || The host :: Jupiter looks at the group and gives it a good aim. || The sentence :: "In your circle of friends you start things, you doubt them, and you still finish them when the aim is good."
+!example "Your group needs you for the start and also for the end. Tell them at the beginning how much you can carry. Then you do not need to become angry later."
+?? How do you read four planets in one house? :: You name the leader by the score card, you read the pairs, and you look at the lord of the house.
+?? Why is the pair of the Sun and Mercury a light line? :: Half of all charts have it, because Mercury never moves far from the Sun.
+?? The Moon and Saturn sit together and Jupiter looks at the Moon. Which line do you use? :: You use the combination: the serious heart becomes a wise heart. You do not count the single line again.
+?? Does Saravali call Jupiter with Saturn a hard pair? :: No. It says that the person is brave, respected and leads a group.

@@ -1,0 +1,1 @@
+module.exports=()=>require("../facts-core")("en",{to:"to",namesh:["Parts","First","Second","Third","Fourth"],soulh:["Rank","Planet","Degree","House","Sign in D9"],degh:["Planet","Sign","Degree inside the sign"],d60h:["Point","Degree","Part","Name","Kind","Sign in D60","House in D60"],starh:["Planet","Sign","Nakshatra","Pada"],rising:"Rising sign",hard:"Hard",soft:"Soft"});

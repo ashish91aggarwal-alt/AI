@@ -1,0 +1,64 @@
+@ch 26 | Exalted, debilitated and combust planets | An exalted planet has a duty, a debilitated planet has a hidden skill, and a combust planet has given its light to the Sun.
+@can read the exalted, debilitated and combust state of every planet as gift or lesson; check a cancelled debilitation; avoid pride and fear
+In a class there is always one child who can already do the sum. A good teacher does not only praise this child. The teacher says, "Please help your neighbour." You read an exalted planet in this way.
+## Condition list: exalted planets
+%list exalted
+!if {Sun=exalted} :: The person leads with courage, and the duty is to give others courage too. ^ Horasara 9.5, extended =+3
+!if {Moon=exalted} :: The heart is steady, and the duty is to give others a calm place. ^ Horasara 10.12, extended =+3
+!if {Mars=exalted} :: Strength and discipline are united, and the duty is to protect the weak. ^ Horasara 11.24, extended =+3
+!if {Mercury=exalted} :: The mind sees every detail, and the duty is to teach clearly. ^ Horasara 12.11, extended =+3
+!if {Jupiter=exalted} :: Wisdom and kindness are united, and the duty is to guide without pride. ^ Horasara 13.9, extended =+3
+!if {Venus=exalted} :: Love is wide and generous, and the duty is to share beauty and not to keep it. ^ Horasara 14.20, extended =+3
+!if {Saturn=exalted} :: The sense of justice is strong, and the duty is to be fair to people who have less power. ^ Horasara 15.12, extended =+3
+!if {Rahu@Taurus} :: The wish for success is strong and practical, and the person must keep it honest. ^ Brihat Parashara Hora Shastra 47.34-39, extended =+2
+!if {Ketu@Scorpio} :: The person looks deep and can let go of much. ^ Brihat Parashara Hora Shastra 47.34-39, extended =+2
+!tip Teachers disagree about the exaltation of Rahu and Ketu. The verse above gives Taurus for Rahu and Scorpio for Ketu. Because of this disagreement the two lines get only 2 points.
+===
+## Condition list: debilitated planets
+%list debilitated
+!if {Sun=debilitated} :: The person compares themselves with others, and learns that worth does not depend on a rank. ^ Modern practice =-3
+!if {Moon=debilitated} :: The person feels everything deeply, and learns to calm the heart without holding on to pain. ^ Modern practice =-3
+!if {Mars=debilitated} :: The person acts out of hurt feelings, and learns to act from a clear decision. ^ Modern practice =-3
+!if {Mercury=debilitated} :: The mind works in pictures and not in lists, and the person learns to explain step by step. ^ Modern practice =-3
+!if {Jupiter=debilitated} :: The person trusts results more than words, and learns to believe before there is proof. ^ Modern practice =-3
+!if {Venus=debilitated} :: The person sees every fault in love and in themselves, and learns to accept what is good enough. ^ Modern practice =-3
+!if {Saturn=debilitated} :: The person hurries and hates waiting, and learns that slow work is also progress. ^ Modern practice =-3
+## When the debilitation is cancelled
+You know the idea from the basic course. For a karmic reading it means that the lesson is learned well and becomes a profession or a gift.
+%list debilitation-help
+!if The lord of the sign of the debilitated planet sits in house 1, 4, 7 or 10 from the rising sign or from the Moon :: The weak subject becomes a strong one after effort. ^ Phaladeepika 7.26-30 =+3
+!if The planet that is exalted in this sign sits in house 1, 4, 7 or 10 from the rising sign or from the Moon :: A helper with this very skill appears. ^ Phaladeepika 7.26-30 =+3
+!if The lord of the sign looks at the debilitated planet :: The person receives support from the place where they feel weakest. ^ Phaladeepika 7.26-30 =+3
+!if The planet is debilitated in the birth chart and exalted in D9 :: The beginning is hard, and later life is much better. ^ Jataka Parijata 18.72, extended =+3
+!if The planet is exalted in the birth chart and debilitated in D9 :: The gift is seen by everyone and still feels empty until it serves others. ^ Hora Sara 24.27, extended =-3
+!if Nothing cancels the debilitation :: The lesson stays, and the person becomes very kind to others who have the same weakness. ^ Modern practice =~2
+===
+## Condition list: combust planets
+A planet that stands very close to the Sun cannot be seen in the sky. Karmic teachers say that its subject has melted into the self. The person cannot see it from outside.
+%list combust
+!if {Moon=combust} :: The person puts feelings under will and duty, and a new beginning often follows an inner crisis. ^ Modern practice =-2
+!if {Mars=combust} :: Courage and pride mix, so the person is either too loud or too silent. ^ Modern practice =-2
+!if {Mercury=combust} :: The person takes criticism of an idea as criticism of themselves. ~n This is found in 40 charts out of 100, so it is a light line. ^ Modern practice =-1
+!if {Jupiter=combust} :: The person believes only in their own knowledge, or loses faith in luck. ^ Horasara 13.23, extended =-2
+!if {Venus=combust} :: The person wants love very much and hides the wish. ^ Modern practice =-2
+!if {Saturn=combust} :: The person takes duties that belong to others and grows old early inside. ^ Horasara 15.18, extended =-2
+!if The combust planet is in its own sign or exalted :: The planet keeps its skill, although nobody praises it. ^ Modern practice =+1
+!if The combust planet is lord of house 1 :: The person confuses themselves with the role that they play. ^ Modern practice =-3
+===
+## Special combinations
+%list state-combinations
+!combo {Sun=exalted & Sun@9,10} :: The person can lead many people in work or in faith. ^ Horasara 9.5, extended =+4
+!combo {Saturn=exalted & Moon=weak} :: The person is fair to everyone and hard on themselves. ^ Modern practice =~4
+!combo {Jupiter=debilitated & Saturn=strong} :: Faith grows out of work, and the person trusts what they have built. ^ Modern practice =+3
+!combo {Venus=combust & L7=weak} :: The person waits to be asked and must learn to ask. ~~ {Jupiter>7} ^ Modern practice =-4
+!combo {Mars=exalted & Saturn>Mars} :: Strength is held by discipline, and hard tasks succeed. ^ Modern practice =+4
+!combo {Mercury=exalted & Mercury=combust} :: The person knows the answer and does not say that they know it. ^ Modern practice =~3
+## Worked example: Rehan
+%kundli s=280 chart=rehan hl=9g,6r || The Sun is exalted in house 9. // Venus and Mercury sit close to it, and both are combust. // Jupiter is debilitated in house 6. Its sign is Capricorn, and the lord of this sign is Saturn in house 8.
+%reading chart=rehan list=exalted,debilitated,combust,state-combinations
+%steps Is Jupiter's debilitation cancelled? :: Saturn, the lord of the sign, sits in house 8 with the Moon. Counted from the Moon it is in house 1, so the first line of the list applies. || The meaning :: He finds it hard to believe before he sees proof. Through work with people in difficulty, trust becomes his strength. || The combust Venus :: Venus is also his Atmakaraka. He wants love very much and hides the wish.
+!example "You give courage to others, and that is real. Do not forget to tell one person what you need. Nobody can see it from outside."
+?? What is the duty of an exalted Mars? :: Its duty is to protect the weak.
+?? Why does a combust Mercury get only 1 point? :: It is found in 40 charts out of 100, so it is a light line.
+?? The Sun is exalted in the birth chart and debilitated in D9. What do you say? :: The gift is seen by everyone and still feels empty until it serves others.
+?? A client says, "My Moon is debilitated, so I will never be happy." What do you answer? :: "This Moon feels everything deeply. You learn to calm the heart, and then you can calm others too. It does not decide whether you are happy."

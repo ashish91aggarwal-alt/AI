@@ -1,0 +1,51 @@
+@ch 23 | The sign of Saturn and his neighbours | The sign shows the style of the duty. The planets beside Saturn and in the next sign show the kind of work and the companions on the way.
+@can read Saturn in the four groups of signs; use the neighbours of Saturn as the Nadi teachers do; try the past-chart method of Katwe and name its limits
+Saturn stays in one sign for about two and a half years. So everyone who is born in the same two years shares the sign of Saturn. The sign describes a generation, and the house describes the person.
+## Condition list: Saturn in the signs
+%list saturn-sign
+!if {Saturn@Aries} :: Duty asks for patience before action. ^ Modern practice =-1
+!if {Saturn@Taurus} :: Duty is learned through property, food and steady habits. ^ Modern practice =~1
+!if {Saturn@Gemini} :: Duty is learned through words, papers and learning. ^ Modern practice =~1
+!if {Saturn@Cancer} :: Duty is learned through family feelings, and the person must also mother themselves. ^ Modern practice =-1
+!if {Saturn@Leo} :: Duty is learned through leadership and pride. ^ Modern practice =-1
+!if {Saturn@Virgo} :: Duty is learned through service and exact work. ^ Modern practice =+1
+!if {Saturn@Libra} :: Duty is learned through fairness, and the person is a natural judge. ^ Modern practice =+1
+!if {Saturn@Scorpio} :: Duty is learned through loss, secrets and deep trust. ^ Modern practice =-1
+!if {Saturn@Sagittarius} :: Duty is learned through faith, law and teaching. ^ Modern practice =~1
+!if {Saturn@Capricorn} :: Duty is learned through position and long work. ^ Modern practice =+1
+!if {Saturn@Aquarius} :: Duty is learned through service to many people. ^ Modern practice =+1
+!if {Saturn@Pisces} :: Duty is learned through compassion and solitude. ^ Modern practice =~1
+!if {Saturn@Cancer,Scorpio,Pisces} :: The person was a seeker already, as one author sees it, and the interest in the inner life comes early. ^ H. N. Katwe, Adhyatma Jyotish Vichar, page 285 =+1
+!if {Saturn@Aries,Gemini,Leo,Libra,Sagittarius,Aquarius} :: The person becomes a seeker in this life, as the same author sees it. ^ H. N. Katwe, Adhyatma Jyotish Vichar, page 285 =+1
+===
+## The Nadi way: who stands beside Saturn?
+The Bhrigu Nandi Nadi compares the signs beside each other and does not use the rising sign. It looks at Saturn as the work of the person. The planets in the same sign and in the next sign show what the work is joined with.
+%steps Find Saturn :: Write his sign. || Look at the same sign :: These planets are mixed into the work. || Look at the next sign :: These planets are what the work leads to. || Look at the seventh sign :: This planet faces the work and answers it.
+%list saturn-neighbours
+!if {Mercury+Saturn or Mercury@Saturn2} Mercury sits with Saturn or in the next sign :: The work is joined with trade, writing or accounts. ^ Bhrigu Nandi Nadi, charts 48 and 56 =+2
+!if {Sun+Saturn or Sun@Saturn2} The Sun sits with Saturn or in the next sign :: The work is joined with the government or a large institution. ^ Bhrigu Nandi Nadi, charts 16 and 27 =+2
+!if {Venus+Saturn or Venus@Saturn2} Venus sits with Saturn or in the next sign :: The work is joined with money, art or comfort. ^ Bhrigu Nandi Nadi, charts 2 and 16 =+2
+!if {Mars+Saturn or Mars@Saturn2} Mars sits with Saturn or in the next sign :: The person settles disputes and also gets into them. ^ Bhrigu Nandi Nadi, chart 2 =~2
+!if {Jupiter+Saturn or Jupiter@Saturn2} Jupiter sits with Saturn or in the next sign :: The work is decent and respected. ^ Bhrigu Nandi Nadi, chart 36 =+2
+!if {Moon+Saturn or Moon@Saturn2} The Moon sits with Saturn or in the next sign :: The work brings travel and change. ^ Bhrigu Nandi Nadi, chart 43, extended =~2
+!if {Ketu+Saturn or Ketu@Saturn2} Ketu sits with Saturn or in the next sign :: The work has a serious or spiritual side, and the start is slow. ^ Bhrigu Nandi Nadi, charts 46 and 50, extended =~2
+!if {Rahu+Saturn or Rahu@Saturn2} Rahu sits with Saturn or in the next sign :: The work is unusual or has to do with foreign things. ^ Modern practice =~2
+!if {Jupiter@Saturn7} :: Early troubles are followed by wealth. The person is joined to right action and to work at the same time. ^ Bhrigu Nandi Nadi, chart 20 =+3
+!combo {Jupiter@Saturn3 & Ketu@Saturn4} :: The person becomes a teacher or the head of a religious group. ^ Bhrigu Nandi Nadi, chart 40 =+4
+!combo {Jupiter+Saturn & Ketu@Saturn2} :: This is a refined person who feels guided from above. ^ Bhrigu Nandi Nadi, chart 71 =+4
+!combo {Moon@Saturn2 & Ketu@Saturn3} :: The person learns wisdom by wandering and is drawn to a simple life. ^ Bhrigu Nandi Nadi, chart 43 =~4
+===
+## One author's experiment: the past chart
+H. N. Katwe suggests a method for people who are curious about an earlier birth. He takes the sign of Saturn as the rising sign of the previous birth and reads the same planets from there.
+!rule H. N. Katwe, Adhyatma Jyotish Vichar, page 285 :: The sign in which Saturn stands is taken as the rising sign of the previous birth.
+%steps Take the sign of Saturn as house 1 :: Advait's Saturn is in Sagittarius. || Count the other houses from there :: Capricorn is house 2, Aquarius is house 3, and so on. || Place the planets :: Mars and Venus are also in house 1. The Sun, Mercury and Rahu are in house 2. Jupiter is in house 7. The Moon is in house 9. Ketu is in house 8. || Say one theme :: Strong planets in houses 1 and 9 suggest courage and faith. Jupiter in house 7 suggests a wise companion.
+!caution This is the idea of one modern author. All people who are born within about two and a half years would receive the same rising sign. So you never present the result as the client's history. You may use one theme as a question: "Courage and faith come up here. Do you know these from your own life?"
+===
+## Worked example: Devika
+%kundli s=280 chart=devika hl=9g || Saturn sits in Aquarius in house 9 with the Moon. // The next sign is Pisces, and it is empty. // The seventh sign from Saturn is Leo, and it is empty.
+%reading chart=devika list=saturn-sign,saturn-neighbours
+!example "Your work grows when people and movement are part of it. A desk alone would make you sad. You also want your work to serve many people."
+?? Why does the sign of Saturn say little about a single person? :: Saturn stays in a sign for about two and a half years, so everyone born in that time shares it.
+?? Mercury stands in the sign after Saturn. What does the Nadi method say? :: The work leads to trade, writing or accounts.
+?? What is the problem with the past-chart method of Katwe? :: It gives the same past rising sign to everybody who is born within about two and a half years, and nobody can check it.
+?? What does Saturn in Libra teach? :: It teaches duty through fairness, and the person is a natural judge.
