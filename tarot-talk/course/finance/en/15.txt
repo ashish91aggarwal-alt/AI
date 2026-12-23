@@ -22,13 +22,57 @@ The table says that a person spends too easily when the lord of 12 is in house 1
 ## Useful spending is good news
 When a benefic sits in house 12, do not frighten the client about expenses. The money goes to something that has value. Ask what it is, and help the client to plan for it.
 ===
+## What house 12 and its lord mean
+%list spending-a
+!if {L12+benefic or L12=own or L12=exalted} The lord of 12 is with a benefic, in its own sign or exalted :: Money goes to useful things. ^ Brihat Parashara Hora Shastra 23.1 to 23.4 =+3
+!if {rising=Leo & Moon=own or rising=Leo & Moon=exalted or rising=Leo & Moon@5,9,11} The lord of 12 is the Moon in its own sign, exalted or in house 5, 9 or 11 :: Money goes to a fine home, clothes and comfort. ^ Brihat Parashara Hora Shastra 23.1 to 23.4 =+3
+!if {L1>12} The lord of 1 looks at house 12 :: The person spends freely. ^ Brihat Parashara Hora Shastra 42.15 =-2
+!if {Jupiter@12} Jupiter is in house 12 :: Money goes to tolls, tax and dues. ^ Jataka Tattva Q.22 =~2
+!if A benefic is alone in house 12 :: The person can also save money. ^ Jataka Tattva Q.24 =+2
+!if Many malefics look at house 12 :: Money loss can come again and again. ^ Jataka Tattva Q.2 =-1
+## Special combinations
+%list spending-combos
+!combo {Venus@12 & Jupiter@12} Venus and Jupiter are in house 12 :: Money goes to good causes. ^ Jataka Tattva D.90 =+3
+!combo {Moon@12 & Mercury@12} The Moon and Mercury are in house 12 :: Money goes to good causes. ^ Jataka Tattva D.90 =+3
+!combo {Jupiter@11 & Venus@2 & benefic@12 & L2+benefic} Jupiter is in house 11, Venus is in house 2, a benefic is in house 12 and the lord of 2 is with a benefic :: Money goes to religious and charitable work. ^ Brihat Parashara Hora Shastra 13.9 =+4
+!combo {Sun@12 & Venus@12 & Rahu@12} The Sun, Venus and Rahu are in house 12 :: Money goes to courts and fines. ^ Jataka Tattva Q.21 =-3
+!combo {Saturn@12 & Mars@12} Saturn and Mars are in house 12 :: A brother or sister becomes a reason for expense. ^ Jataka Tattva Q.25 =-3
+!combo {Mercury@12 & Mercury+malefic or Mercury@12 & malefic>Mercury} Mercury is in house 12 and pressed by malefics :: Money goes to family disputes. ^ Jataka Tattva D.72 =-3
+!combo {L12=weak & L12+L4 or L12=weak & L12>L4 or L12=weak & L4>L12 or L12=weak & L12<>L4} The lord of 12 is Weak and linked with the lord of 4 :: Money goes out through the mother or the home. ^ Jataka Tattva D.96 =-4
+!combo {L12=weak & L12+L5 or L12=weak & L12>L5 or L12=weak & L5>L12 or L12=weak & L12<>L5} The lord of 12 is Weak and linked with the lord of 5 :: Money goes out through children. ^ Jataka Tattva D.94 =-4
+!combo {L12=weak & L12+L6 or L12=weak & L12>L6 or L12=weak & L6>L12 or L12=weak & L12<>L6} The lord of 12 is Weak and linked with the lord of 6 :: Money goes out through rivals and disputes. ^ Jataka Tattva D.91 =-4
+!combo {L12=weak & L12+L7 or L12=weak & L12>L7 or L12=weak & L7>L12 or L12=weak & L12<>L7} The lord of 12 is Weak and linked with the lord of 7 :: Money goes out through the spouse or a partner. ^ Jataka Tattva D.92 =-4
+!combo {L12=weak & L12+L10 or L12=weak & L12>L10 or L12=weak & L10>L12 or L12=weak & L12<>L10} The lord of 12 is Weak and linked with the lord of 10 :: Money goes out through the father or work. ^ Jataka Tattva D.95 =-4
+!combo {L12=weak & L12+Mars or L12=weak & L12>Mars or L12=weak & Mars>L12} The lord of 12 is Weak and linked with Mars :: Money goes out through a brother. ^ Jataka Tattva D.93 =-4
+## How to weigh these lines
+- Name the subject and never blame the person. A link with house 7 shows an expense in that part of life, and it does not show that the spouse is careless.
+- When a benefic and a malefic both touch house 12, both kinds of spending are true.
+- The lines of the Krishnamurti method for this topic are in {p27}.
+### Work it out on one chart
+%kundli s=250 chart=manoj hl=12r || **Manoj.** // Aquarius rises, and Saturn is the lord of house 12. It sits in its exalted sign. // Mercury sits in house 12, and it is Weak and pressed by a malefic.
+%reading chart=manoj ch=15
+!example "Manoj, most of your spending goes to useful things. The leak is in family matters, where money is promised in a hurry. So agree on one fixed amount for the family every month."
+===
 ## Practise: Vikram
 %kundli s=280 chart=vikram hl=12r,6r || Leo rises, and house 12 is Cancer. // The Moon, its lord, sits in house 12 in its own sign, together with Rahu. // The Sun, lord of house 1, sits in house 6 and looks at house 12.
 ?? Which rule about free spending applies to Vikram? :: The lord of the rising sign looks at house 12, so the rule for free spending applies.
 ?? The lord of 12 sits in house 12. What does the table say? :: Spending is heavy, and it makes the person irritable.
 ?? The Moon is in its own sign there. Does it change anything? :: Yes. The lord of 12 in its own sign sends part of the money to good causes and family. So part of the spending is useful.
 ?? Which kind of spending should you check first? :: Check duty first, because Vikram has four loans, and the Sun and Mars from house 6 look at house 12. Then look for the leak that Rahu shows, which is sudden buying.
-## Quick guide: Chapter 15
-- The house of the lord of 12 names the subject of spending.
-- Sort spending as useful, duty or leak.
-- Close one leak at a time, and move that money on the salary day.
+===
+## The remedies for this topic
+These lines belong to the fixed set of this course. Choose from them, and tell the client the reason as well.
+!rem spending-page | Spending runs ahead of income. The lord of house 12 sits in house 1 or 2, or house 12 is active in the running period. :: The client writes all expenses once a week for ten minutes. A purchase above a fixed amount waits for 24 hours. If the client wishes, the client can also give simple food once a month from a small fixed amount. ~w The written page shows the leak, and the waiting time cools the wish. The giving has a limit, so it does not become another leak. ~d Do it for three months, and then look at the pages together. ~! Do not count every rupee every day, because this only creates worry. ^ Brihat Parashara Hora Shastra 24.133 to 24.134; Common tradition; Modern practice
+!together A benefic is alone in house 12. Many malefics look at house 12 :: The person can save, and a few losses can come from outside. ^ Jataka Tattva Q.24; Jataka Tattva Q.2
+!together Venus and Jupiter are in house 12. The lord of 1 looks at house 12 :: Money goes to good causes, and the person spends freely. Fix an amount for giving. ^ Jataka Tattva D.90; Brihat Parashara Hora Shastra 42.15
+!together The lord of 12 is with a benefic, in its own sign or exalted. The Sun, Venus and Rahu are in house 12 :: One part of the money goes to useful things, and another part goes to courts and fines. ^ Brihat Parashara Hora Shastra 23.1 to 23.4; Jataka Tattva Q.21
+!together The lord of 12 is Weak and linked with the lord of 7. The lord of 12 is Weak and linked with the lord of 5 :: Money goes out through the spouse or a partner and through children. Make one written family budget. ^ Jataka Tattva D.92; Jataka Tattva D.94
+!together The support is at least double the pressure :: Say that most of the spending is useful. Add the pressure as a small warning. ^ Modern practice
+!together The pressure is at least double the support :: Say that a leak has to be closed first. Then name the support that is still there. ^ Modern practice
+!together Support and pressure are close to each other :: Both are true. Say the bigger side first, and let the period show when each side comes. ^ Modern practice
+!mistake The spouse is blamed for a link with house 7. :: Name the subject of the expense, and never blame a person.
+!mistake All spending is called loss. :: Sort it as useful, duty or leak.
+!mistake The client is told to stop all spending. :: Close one leak at a time.
+!point The house of the lord of 12 names the subject of spending.
+!point Sort spending as useful, duty or leak.
+!point Close one leak at a time, and move that money on the salary day.

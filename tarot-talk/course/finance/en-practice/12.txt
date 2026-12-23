@@ -1,53 +1,88 @@
-@level 6 | Tests, answers and forms | You test yourself, and you find all answers and blank forms here. | take three timed tests; find the exact step of a mistake; copy a blank form for a new client
-@ch 12 | Three timed tests | You work without the course book and with a clock.
-Take the first test after Set 3, the second after Set 7 and the third after Set 11. Mark your own work with the answers. Then read the last sheet of this set, because it shows which chapter to read again.
+@ch 12 | Conditions and weighing | You turn a condition into its meaning, find it in a chart and weigh the lines that disagree.
 %sheets
-%sheet medium | 1 to 10 | 30 | Test 1: the birth chart
-%marks Date || Points out of 20
-### A. Seven points: give half a point for each lord
-%drill mlords list=4,9
-### B. Four points
-%drill twojobs n=4 seed=71
-### C. Four points
-%drill exkind n=4 seed=72
-### D. Five points
-%drill horad n=5 seed=73
-%sheet hard | 11 to 24 | 40 | Test 2: votes, sums and time
-%marks Date || Points out of 20
-### A. Five points
-%drill votesd n=5 seed=74
-### B. Three points
-%drill surplus n=3 seed=75
-### C. Three points
-%drill cleard n=3 seed=76
-### D. Five points
-%drill labeld n=5 seed=77
-### E. Four points
-%drill doubled n=4 seed=78
-%sheet hard | 3, 4 | 25 | Test 3, first part: Sarita's money card
-%marks Date || Points out of 8
-%drill moneycard chart=sarita
-Give one point for each correct row.
-%sheet hard | 13, 23, 29 | 40 | Test 3, second part: Sarita's question
-%marks Points out of 12 || Total out of 20
-Sarita bakes cakes at home and asks, "Will my income grow if I rent a kitchen?" Fill in the votes for house 11.
-%drill vote chart=sarita key=11 hl=11y
-The sub-period changes on 23 December 2026. Mercury then runs until 23 May 2028. Write its label and your answer.
-%blank 7
-@@ Give nine points for the nine lines of the vote table, one point for the label, one point for a clear answer and one point for one safe action.
-@@ **Label:** Mercury owns houses 4 and 7, sits in house 2 and is Middle. So the label is Build. It has no link with house 11, so the third vote still says no.
-@@ !example "Sarita, your chart supports income, and the time vote does not support a big step yet. The next sub-period is good for savings and for customers. So rent a shared kitchen by the day first, write down every cost, and decide on your own kitchen after six months."
-%sheet easy | 1 to 30 | 10 | After the test: find the exact step
-Mark the line where you lost most points. Then read only that chapter again.
-| My mistake was here{46/44} | Read again{18} | Date{18} | Done{14} |
-| I named the wrong lord. | Chapter 3 | | |
-| I gave the wrong strength. | Chapter 4 | | |
-| I mixed up the kinds of exchange. | Chapter 6 | | |
-| I counted a half yes as a yes. | Chapter 13 | | |
-| I made a mistake in the surplus. | Chapter 14 | | |
-| I forgot a test for clearing a loan. | Chapter 17 | | |
-| I gave the wrong label to a period. | Chapter 23 | | |
-| I counted a transit from the wrong place. | Chapter 24 | | |
-| My sentence promised a result. | Chapter 29 | | |
-| My remedy had no reason. | Chapter 30 | | |
-@@ This sheet has no single answer. If you scored 16 or more in all three tests, begin with real clients while your teacher guides you. If you scored less, repeat the sheets of the weak chapter after three days.
+%sheet easy | 1 | 15 | The rules of weighing
+Write a short answer and the reason for it.
+| No.{8} | Question{46} | My answer and reason |
+| 1 | Mars is in house 11, and the lord of 11 is Weak. One line gives +2 and the other gives −3. Who speaks first? | |
+| 2 | A special combination says "The lord of 5 is in house 5, and the lord of 9 is in house 9". Do you also count "The lord of 5 is in house 5"? | |
+| 3 | A line gives +3, and its planet is Strong. How many points do you write? | |
+| 4 | A line gives −3, and its planet is Strong. How many points do you write? | |
+| 5 | A line gives −2. Its planet is Weak, and the box "Weaker" is also true. How many points do you write? | |
+| 6 | The support is 9 and the pressure is 4. What is the answer? | |
+| 7 | The support is 7 and the pressure is 5. What is the answer? | |
+| 8 | The support is 1 and the pressure is 1. What do you tell the client? | |
+| 9 | Mercury gives +2 in one line and −3 in another line. What remains? | |
+| 10 | Jupiter gives +3, and Saturn gives −3. Do they cancel each other? | |
+| 11 | The points give a clear support, and the three votes give Low. What do you say? | |
+| 12 | Half of a condition is true in the chart. How many points does it get? | |
+@@ | No.{8} | Answer |
+@@ | 1 | The pressure speaks first, because it is bigger. Neither side is double the other, so both are true. |
+@@ | 2 | No. The combination already holds its single parts, so you do not count them again. |
+@@ | 3 | You write +4. A Strong planet adds 1 point of support. |
+@@ | 4 | You write −2. A Strong planet takes away 1 point of pressure. |
+@@ | 5 | You write −2. The Weak planet adds 1 point of pressure and the box takes 1 away, so nothing changes. |
+@@ | 6 | The support is the answer, because 9 is more than double 4. You add the pressure as a small "but". |
+@@ | 7 | Both are true. You say the support first and the pressure after it, and the dasha shows when each one comes. |
+@@ | 8 | You say that the chart shows too little about this question. The total is only 2 points, and an answer needs 3. |
+@@ | 9 | Only −1 remains, because both lines come from the same planet. |
+@@ | 10 | No. They are two different planets, so each one gives its result in its own period. |
+@@ | 11 | You say the good meaning in a small voice, and you speak about protection first. The points tell what to say, and the votes tell how sure you are. |
+@@ | 12 | It gets no points. A condition must be fully true before you count it. |
+%sheet easy | 2, 3 | 15 | Meanings: money houses and the lord of the rising sign
+%drill condmean list=houses-a,houses-combos,rising-lord-a,rising-lord-combos n=10 seed=1
+%sheet easy | 4 | 15 | Meanings: the lords of savings and income
+%drill condmean list=lords-a,lords-b,lords-combos n=10 seed=2
+%sheet easy | 5 | 15 | Meanings: planets in the houses of money
+%drill condmean list=planets-a,planets-b,planets-c,planets-d,planets-e,planets-f,planets-g,planets-h,planets-i n=10 seed=3
+%sheet easy | 6, 11 | 15 | Meanings: exchanges and yogas
+%drill condmean list=exchange-a,exchange-combos,yogas-a,yogas-b,yogas-c,yogas-combos n=10 seed=4
+%sheet easy | 13, 14 | 15 | Meanings: income and savings
+%drill condmean list=income-a,income-combos,savings-a,savings-combos n=10 seed=5
+%sheet easy | 15, 16, 17 | 15 | Meanings: spending and loans
+%drill condmean list=spending-a,spending-combos,loan-a,loan-combos,clearing-a,clearing-combos n=10 seed=6
+%sheet easy | 18, 20 | 15 | Meanings: losses and family money
+%drill condmean list=loss-a,loss-combos,family-a,family-combos n=10 seed=7
+%sheet easy | 19 | 15 | Meanings: house, land and vehicle
+%drill condmean list=property-a,property-b,property-c,property-d,property-combos n=10 seed=8
+%sheet easy | 21, 22 | 15 | Meanings: business and shares
+%drill condmean list=business-a,business-combos,shares-a,shares-combos n=10 seed=9
+%sheet easy | 23, 24 | 15 | Meanings: dasha and transit
+%drill condmean list=dasha-a,dasha-combos,transit-a,transit-b,transit-c n=10 seed=10
+%sheet medium | 4 | 20 | Find the lines: Yamini
+%drill condfind list=lords-a,lords-b,lords-combos chart=yamini n=8 seed=1
+%sheet medium | 5 | 20 | Find the lines: Tarun
+%drill condfind list=planets-a,planets-b,planets-c,planets-d,planets-e,planets-f,planets-g,planets-h,planets-i chart=tarun n=10 seed=2
+%sheet medium | 13, 14 | 20 | Find the lines: Gauri
+%drill condfind list=income-a,savings-a,savings-combos chart=gauri n=10 seed=3
+%sheet medium | 16, 17 | 20 | Find the lines: Hitesh
+%drill condfind list=loan-a,clearing-a,clearing-combos chart=hitesh n=10 seed=4
+%sheet medium | 19 | 20 | Find the lines: Onir
+%drill condfind list=property-a,property-b,property-c,property-d,property-combos chart=onir n=10 seed=5
+%sheet medium | 20 | 20 | Find the lines: Bela
+%drill condfind list=family-a,family-combos chart=bela n=10 seed=6
+%sheet medium | 22 | 20 | Find the lines: Vinay
+%drill condfind list=shares-a,shares-combos chart=vinay n=10 seed=7
+%sheet medium | 23 | 20 | Find the lines: Jatin
+%drill condfind list=dasha-a,dasha-b,dasha-c,dasha-combos chart=jatin n=8 seed=8
+%sheet hard | 4 | 30 | Weigh the lines: Tarun's savings and income
+%drill condweigh list=lords-a,lords-b,lords-combos chart=tarun rows=6
+%sheet hard | 5 | 30 | Weigh the lines: Mehul's planets
+%drill condweigh list=planets-a,planets-b,planets-c,planets-d,planets-e,planets-f,planets-g,planets-h,planets-i,planets-combos chart=mehul rows=8
+%sheet hard | 11 | 30 | Weigh the lines: Naina's yogas
+%drill condweigh list=yogas-a,yogas-b,yogas-c,yogas-combos chart=naina rows=5
+%sheet hard | 13 | 30 | Weigh the lines: Hitesh's income
+%drill condweigh list=income-a,income-b,income-combos chart=hitesh rows=5
+%sheet hard | 16 | 30 | Weigh the lines: Tarun's loans
+%drill condweigh list=loan-a,loan-b,loan-c,loan-combos chart=tarun rows=5
+%sheet hard | 17 | 30 | Weigh the lines: Seema's way out of loans
+%drill condweigh list=clearing-a,clearing-b,clearing-combos chart=seema rows=5
+%sheet hard | 18 | 30 | Weigh the lines: Hitesh's losses
+%drill condweigh list=loss-a,loss-b,loss-combos chart=hitesh rows=5
+%sheet hard | 19 | 30 | Weigh the lines: Yamini's home
+%drill condweigh list=property-a,property-b,property-c,property-d,property-combos chart=yamini rows=8
+%sheet hard | 20 | 30 | Weigh the lines: Naina's family money
+%drill condweigh list=family-a,family-combos chart=naina rows=5
+%sheet hard | 22 | 30 | Weigh the lines: Mehul's trading
+%drill condweigh list=shares-a,shares-combos chart=mehul rows=6
+%sheet hard | 23 | 30 | Weigh the lines: Gauri's running period
+%drill condweigh list=dasha-a,dasha-b,dasha-c,dasha-combos chart=gauri rows=6

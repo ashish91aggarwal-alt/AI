@@ -32,6 +32,37 @@ Ek hi sign mile to apne paas rakhiye. House 8 mein ek planet hona aam baat hai, 
 %kundli s=280 chart=leela hl=9g || **Leela** ka Lagna Libra hai. // House 9 Gemini hai, aur uska lord **Budh** wahin hai. // House 11 Leo hai, aur uska lord **Surya** bhi house 9 mein hai. // House 9 aur 11 ke lord saath hain, isliye pehla rule lagta hai.
 !example "Leela ji, aapki kundli mein ruka hua paisa laut aane ka pattern hai. Yeh ho sakta hai, par iska promise nahi hai. Isliye har receipt rakhiye, aur paisa likhkar maangiye."
 ===
+## Kis tarah ka loss hai
+%list loss-a
+!if {L2@6} House 2 ka lord house 6 mein hai :: Rivals ya court ke kaam se loss aata hai. ~~ {Jupiter>L2} ^ Jataka Tattva D.97 =-3
+!if {Rahu@5,9 or Rahu+L5 or Rahu+L9} Rahu house 5 ya 9 se juda hai :: Salah dene wale insaan ko check kijiye. ^ Modern practice =-2
+!if Planet house 5, 8 aur 12 se juda hai :: Uske period mein loss ho sakta hai. ^ Krishnamurti Reader 6 =-2
+## Paisa kab wapas aa sakta hai
+%list loss-b
+!if {L9<>L11 or L9+L11} House 9 aur 11 ke lord saath hain, ya unka exchange hai :: Gaya hua paisa wapas aata hai. ^ Sarvartha Chintamani 7.101 se 7.102 =+3
+!if Planet house 2, 6 aur 11 se juda hai :: Uske period mein gayi hui cheez wapas aa sakti hai. ^ Krishnamurti Reader 6 =+2
+!if Apne sign mein baithe planet ka period hai :: Gayi hui cheezein wapas mil sakti hain. ^ Phaladeepika 9.15 =+2
+## Special combinations
+%list loss-combos
+!combo {L2@6,12 & L11@6,8,12} House 2 ka lord house 12 ya 6 mein hai, aur house 11 ka lord house 6, 8 ya 12 mein hai :: Paisa ja sakta hai. ^ Jataka Parijata 11.60 =-4
+!combo {L12@2 & L11@6,8,12} House 12 ka lord house 2 mein hai, aur house 11 ka lord house 6, 8 ya 12 mein hai :: Savings kharch ho jaati hain. ^ Jataka Parijata 11.60 =-4
+!combo {L2@6 & L2+malefic} House 2 ka lord house 6 mein Surya ya kisi aur malefic ke saath hai :: Court ke kharch se loss aata hai. ^ Jataka Tattva D.76 =-4
+!combo {L1=weak & L2@12 & L2+Sun} Lagna ka lord Weak hai, aur house 2 ka lord Surya ke saath house 12 mein hai :: Official action se loss aata hai, isliye papers saaf rakhiye. ^ Sarvartha Chintamani 3.72 =-4
+!combo {L12@2 & L11@12 & L2@6,8,12} House 12 ka lord house 2 mein, house 11 ka lord house 12 mein aur house 2 ka lord house 6, 8 ya 12 mein hai :: Fine ya penalty se loss aata hai. ^ Sarvartha Chintamani 3.73 =-4
+!combo {L2@8 & L2=debilitated & L2+malefic} House 2 ka lord house 8 mein debilitated hai, aur malefics ke saath hai :: Fine ya penalty se loss aata hai. ^ Sarvartha Chintamani 3.74 =-4
+!combo {L10@8 & L10+malefic} House 10 ka lord house 8 mein malefics ke saath hai :: Public complaint se loss aata hai, isliye likha hua proof zaroori hai. ^ Sarvartha Chintamani 3.79 =-4
+!combo {Sun@12 & Moon@12 & moon=shrinking} Surya aur ghatta Chandra house 12 mein hain :: Koi authority kuch time ke liye paisa rok sakti hai. ^ Jataka Tattva Q.23 =-3
+!combo {Rahu@2 & Rahu+Mercury or Ketu@2 & Ketu+Mercury or Rahu+L2 & Rahu+Mercury or Ketu+L2 & Ketu+Mercury} Rahu ya Ketu house 2 aur Budh se juda hai :: Messages, passwords aur online offers check kijiye. ^ Modern practice =-3
+!combo {Mars=weak & Mars@2 or Mars=weak & Mars>2 or Mars=weak & Mars+L2 or Mars=weak & Mars>L2 or Mars=weak & L2>Mars} Mangal house 2 se juda hai aur Weak hai :: Jaldbaazi, locks aur jhagde par dhyan dijiye. ^ Modern practice =-3
+!combo Guru aur Shukra ka effect house 9 aur uske lord par hai, aur Lagna aur house 2 ke lord Strong hain :: Luck jaata hai aur phir wapas aata hai. ^ Sarvartha Chintamani 7.99 =+4
+## In lines ko kaise tolein
+- Kuch kehne se pehle do lines ek hi tarah ke loss ki honi chahiye. Ek line sirf aapka private note hai.
+- Paisa wapas aane wali line bhi ho, to warning aur ummeed saath mein bataiye.
+### Ek kundli par karke dekhte hain
+%kundli s=250 chart=asha hl=2y,6r,12r || **Asha.** // Budh house 2 ka lord hai. Woh house 6 mein Surya aur Rahu ke saath hai. // Yahan Rahu messages aur online offers check karne ko bolta hai.
+%reading chart=asha ch=18
+!example "Asha ji, do baaton ka dhyan rakhiye. Har payment ka written proof rakhiye, aur phone par kabhi code ya password mat bataiye. Online paisa jaaye to usi din 1930 par call kijiye."
+===
 ## Practice: Vikram aur Asha
 %kundli s=280 chart=vikram hl=2y,6r || Lagna Leo hai. // Budh house 2 aur 11 ka lord hai, aur Mangal ke saath house 6 mein hai. // Guru house 2 se house 6 par nazar daalta hai.
 %kundli s=280 chart=asha hl=2y,6r,7b || Lagna Taurus hai. // House 2 ka lord Budh house 6 mein hai. // House 11 ka lord Guru house 7 mein hai.
@@ -40,8 +71,22 @@ Ek hi sign mile to apne paas rakhiye. House 8 mein ek planet hona aam baat hai, 
 ?? Kya Vikram ke liye koi raahat hai? :: Haan. Guru house 2 se Budh par nazar daalta hai. Guru Weak hai, isliye raahat chhoti hai. Achhi salah jaldi maangne par unki help karti hai.
 ?? Kya yahi rule Asha par lagta hai? :: Nahi. House 2 ka lord house 6 mein hai, par house 11 ka lord house 7 mein hai. Pattern aadha hai, isliye aap loss ki baat nahi karenge.
 ?? Client kehta hai ki kundli dekhkar chor ka naam bataiye. Aap kya kahenge? :: "Kundli se kisi ka naam nahi liya jaata. Pehle complaint karte hain, aur woh darwaza band karte hain jahan se yeh hua."
-## Quick guide: Chapter 18
-- Loss ki baat karne se pehle do signs aur ek period chahiye.
-- Online fraud ke baad pehla call 1930 par kijiye.
-- Chor ka naam kabhi mat lijiye.
-- House 9 aur 11 ke lord saath hon to paisa lautne ko support milta hai.
+===
+## Is topic ki remedies
+Yeh lines is course ke fixed set ka hissa hain. Inhi mein se chuniye, aur client ko reason bhi bataiye.
+!rem fraud-guard | Fraud ya achanak loss ka khatra hai. Rahu ya Ketu house 2, house 9 ya Budh se juda hai, ya house 2 aur 11 ke lords dono mushkil houses mein hain :: Code kabhi share mat kijiye, call back sirf bank card par chhape number par kijiye, aur login ka doosra step on rakhiye. Fraud ho jaaye to turant 1930 aur bank ko call kijiye. Client chahe to Durga Chalisa bhi padh sakte hain, ya Saturday ko kisi cleaner ki help kar sakte hain. ~w Har fraud jaldi karwane par chalta hai, aur call back us jaldi ko tod deta hai. Report jaldi ho to bank paisa rok sakta hai. ~d Code aur call back ka rule life bhar rakhiye. ~! Client se card number, PIN ya code kabhi mat poochhiye. ^ Jataka Parijata 11.60; Common tradition; Modern practice
+!rem loss-courage | Loss ke baad himmat kam hai. House 8 ka lord Strong hai, ya Surya ya Lagna ka lord Weak hai :: Har hafte ek chhota step lijiye, aur sirf likhe hue paper aur kuch advance payment ke saath. Client chahe to ugte Surya ko jal bhi de sakte hain, ya subah ki roshni mein paanch minute shaant baith sakte hain. ~w Chhote steps safal hote hain to apne decision par trust wapas aata hai. Advance payment woh darwaza band karti hai jahan se loss aaya tha. ~d Yeh barah hafte kijiye. ~! Kam himmat wale client ko bada risk lene ko mat kahiye. ^ Phaladeepika 15.15 se 15.16; Common tradition; Modern practice
+!together House 2 ka lord house 12 ya 6 mein hai, aur house 11 ka lord house 6, 8 ya 12 mein hai. House 9 aur 11 ke lord saath hain, ya unka exchange hai :: Paisa ja sakta hai, aur wapas bhi aa sakta hai. Warning aur ummeed saath mein dijiye. ^ Jataka Parijata 11.60; Sarvartha Chintamani 7.101 se 7.102
+!together Rahu ya Ketu house 2 aur Budh se juda hai. Rahu house 5 ya 9 se juda hai :: Do lines galat salah aur online offers par aati hain. Paisa dene se pehle insaan aur message dono check kijiye. ^ Modern practice
+!together Guru aur Shukra ka effect house 9 aur uske lord par hai, aur Lagna aur house 2 ke lord Strong hain. Mangal house 2 se juda hai aur Weak hai :: Luck jaata hai aur wapas aata hai, aur jaldbaazi se loss hota hai. Locks check kijiye, aur ek raat rukiye. ^ Sarvartha Chintamani 7.99; Modern practice
+!together Planet house 2, 6 aur 11 se juda hai. Planet house 5, 8 aur 12 se juda hai :: Ek planet khoyi property wapas la sakta hai, aur doosra loss la sakta hai. Har ek apne period mein kaam karta hai. ^ Krishnamurti Reader 6
+!together Support pressure se kam se kam double hai :: Boliye ki paisa safe hai ya wapas aa sakta hai. Pressure ko chhoti warning ki tarah boliye. ^ Modern practice
+!together Pressure support se kam se kam double hai :: Boliye ki paise ko abhi protection chahiye. Phir jo support bacha hai, use bhi bataiye. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain :: Dono sach hain. Badi side pehle boliye, aur dasha se dekhiye ki kaun si side kab aayegi. ^ Modern practice
+!mistake Kundli dekh kar chor ka naam bata dete hain. :: Sirf locks, cards aur passwords ki baat kijiye, aur client ko police ke paas bhejiye.
+!mistake Ek hi line se loss bol dete hain. :: Ek jaise do signals aur period ka wait kijiye.
+!mistake Online fraud ke baad pehle kundli padhte hain. :: Pehle 1930 par call kijiye, phir bank ko, aur kundli baad mein padhiye.
+!point Loss ki baat karne se pehle do signs aur ek period chahiye.
+!point Online fraud ke baad pehla call 1930 par kijiye.
+!point Chor ka naam kabhi mat lijiye.
+!point House 9 aur 11 ke lord saath hon to paisa lautne ko support milta hai.

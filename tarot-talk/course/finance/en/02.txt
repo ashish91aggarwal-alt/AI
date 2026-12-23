@@ -40,6 +40,28 @@ A house in the red group is not a bad house. House 6 also shows a salaried job a
 In the three votes, use **Jupiter** for income and savings, **Saturn** for loans, **Mars** for house and land, **Venus** for a vehicle and **Mercury** for business.
 !remember One planet often rules two houses. For Asha, Jupiter rules house 11 and house 8, so the same planet brings income and sudden change. Say both parts to the client.
 ===
+## What a planet group does in a money house
+%list houses-a
+!if {benefic@2 & !malefic@2} A benefic is in house 2, and no malefic is there :: Savings grow, and the family helps with money. ^ Brihat Parashara Hora Shastra 13.1 to 13.2 =+2
+!if {malefic@2 & !benefic>2} A malefic is in house 2, and no benefic looks at it :: Savings come and go, so the person needs a fixed rule for money. ^ Brihat Parashara Hora Shastra 13.1 to 13.2 =-2
+!if {Sun@11 & Sun=strong or Mars@11 & Mars=strong or Saturn@11 & Saturn=strong} A Strong malefic is in house 11 :: Income is large, and it comes through effort and competition. ^ How to Judge a Horoscope, volume 2, page 373, by B. V. Raman =+2
+!if {benefic@12} A benefic is in house 12 :: Money is spent on good causes. ^ Brihat Parashara Hora Shastra 23.1 to 23.4 =+2
+!if {malefic@12 or L12+malefic} A malefic is in house 12 or with its lord :: Money goes to things that the person later regrets. ^ Jataka Tattva D.88 =-2
+!if {!11=empty} Any planet is in house 11 :: It can bring gains, and its nature shows the source. ^ Brihat Jataka 20.3 to 20.9 =+2
+## Special combinations
+%list houses-combos
+!combo {Mercury@2 & L1=strong or Jupiter@2 & L1=strong or Venus@2 & L1=strong} Mercury, Jupiter or Venus is in house 2, and the lord of the rising sign is Strong :: The person controls money well and builds wealth. ^ Hora Ratnam 6b.8 =+4
+!combo {benefic@2 & !L2@6,8,12 or benefic>2 & !L2@6,8,12} House 2 has a benefic or a benefic looks at it, and its lord is well placed :: Wealth comes together with good food, education and a caring family. ^ Phaladeepika 6.46 =+4
+!combo {benefic@4 & !L4@6,8,12 or benefic>4 & !L4@6,8,12} House 4 has a benefic or a benefic looks at it, and its lord is well placed :: Wealth comes as a large home, stores and comforts. ^ Phaladeepika 6.48 =+4
+!combo {benefic@5 & !L5@6,8,12 or benefic>5 & !L5@6,8,12} House 5 has a benefic or a benefic looks at it, and its lord is well placed :: Good judgement, good advice and children support wealth. ^ Phaladeepika 6.49 =+4
+!combo {benefic@9 & !L9@6,8,12 or benefic>9 & !L9@6,8,12} House 9 has a benefic or a benefic looks at it, and its lord is well placed :: Fortune lasts, and respected people help. ^ Phaladeepika 6.53 =+4
+!combo {benefic@11 & !L11@6,8,12 or benefic>11 & !L11@6,8,12} House 11 has a benefic or a benefic looks at it, and its lord is well placed :: Income collects into savings, and the home has many celebrations. ^ Phaladeepika 6.55 =+4
+!combo {!benefic@angle & Sun@10 or !benefic@angle & Saturn@10 or !benefic@angle & Rahu@10 or !benefic@angle & Ketu@10} No benefic is in an angle, and a malefic other than Mars is in house 10 :: Money stays tight for long periods, so a reserve comes first. ^ Hora Ratnam 6b.43 =-4
+## Work it out on one chart
+%kundli s=250 chart=deepak hl=2y,9g,11y || **Deepak.** // Look at houses 2, 9 and 11 first, and then look at the four angles. // The table below lists every line of this chapter that is true in his chart.
+%reading chart=deepak ch=2
+!example "Deepak, your income and your luck have good support. The same chart also shows long periods in which money stays tight. So build a reserve in the good months, because it will be needed."
+===
 ## Practise the map
 %kundli s=290 chart=farida hl=2y,11y || This is **Farida's** chart. Scorpio rises. // Find the sign in house 2 and name its lord. // Find the sign in house 11 and name its lord. // Then look for where each lord sits.
 ?? Which sign is in Farida's house 2, and who is its lord? :: Sagittarius is in house 2, and its lord is Jupiter.
@@ -56,3 +78,17 @@ In the three votes, use **Jupiter** for income and savings, **Saturn** for loans
 | My loan is not ending. | Read house 6 and Saturn. |
 | My brother is asking for his share of the land. | Read houses 4, 8 and 9. |
 | My partner keeps the accounts. | Read house 7 and Mercury. |
+!together Mercury, Jupiter or Venus is in house 2, and the lord of the rising sign is Strong. House 2 has a benefic or a benefic looks at it, and its lord is well placed :: The person controls money well, and the family and education also support wealth. ^ Hora Ratnam 6b.8; Phaladeepika 6.46
+!together House 11 has a benefic or a benefic looks at it, and its lord is well placed. A malefic is in house 12 or with its lord :: Income collects into savings, and a small part goes to things that the person later regrets. ^ Phaladeepika 6.55; Jataka Tattva D.88
+!together A benefic is in house 2, and no malefic is there. A malefic is in house 12 or with its lord :: Savings grow, and spending also takes money out. Make a spending limit together with the saving plan. ^ Brihat Parashara Hora Shastra 13.1 to 13.2; Jataka Tattva D.88
+!together No benefic is in an angle, and a malefic other than Mars is in house 10. Any planet is in house 11 :: Some gains come, but money stays tight for long periods. The reserve comes first. ^ Hora Ratnam 6b.43; Brihat Jataka 20.3 to 20.9
+!together The support is at least double the pressure :: Say that the houses of money are well supported. Add the pressure as a small warning. ^ Modern practice
+!together The pressure is at least double the support :: Say that money needs a fixed plan first. Then name the support that is still there. ^ Modern practice
+!together Support and pressure are close to each other :: Both are true. Say the bigger side first, and let the period show when each side comes. ^ Modern practice
+!mistake House 11 is read for savings. :: Read house 11 for income and house 2 for savings.
+!mistake A planet with two houses is read for one house only. :: Say both parts, because the same planet brings both results.
+!mistake A malefic in house 11 is called bad. :: Say that income comes through effort and competition.
+!point House 11 shows how money comes in, and house 2 shows whether it stays.
+!point House 12 shows where money goes out, and house 4 shows home and land.
+!point Houses 5 and 9 give wealth through their lords.
+!point One planet often rules two houses, so say both parts.

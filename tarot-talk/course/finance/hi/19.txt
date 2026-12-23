@@ -62,6 +62,66 @@ Vehicle ki value har saal ghatti hai, isliye woh aaraam hai, investment nahi. Po
 RERA har state ki woh authority hai jo naye housing projects register karti hai. Payment se pehle title ke papers property lawyer se padhwaiye.
 !caution Do bhai, ya seller aur buyer, zameen par lad rahe hon to mat kahiye ki kaun jeetega. Client ko lawyer ke paas bhejiye. Free legal aid 15100 par milti hai.
 ===
+## Ghar ko kya support karta hai
+%list property-a
+!if {L1<>L4} Lagna aur house 4 ke lords ka exchange hai :: Insaan ghar leta hai. ^ Jataka Tattva F.81 =+3
+!if House 4, uska lord aur uska natural ruler fixed signs mein hain :: Insaan ek hi ghar mein lambe time tak rehta hai. ^ Jataka Tattva F.99 =+3
+!if House 4, uska lord aur uska natural ruler movable signs mein hain :: Insaan baar baar ghar badalta hai. ^ Jataka Tattva F.98 =~3
+!if {L4@12} House 4 ka lord house 12 mein hai :: Insaan family ki jagah chhodkar kahin aur ghar banata hai. ^ Sarvartha Chintamani 4.168 =~3
+!if {L4@8} House 4 ka lord house 8 mein hai :: Ek book mein insaan ghar banata hai, aur doosri mein ghar todkar phir banata hai. ^ Sarvartha Chintamani 4.168 aur Jataka Tattva F.96 =~3
+!if {Saturn@4} Shani house 4 mein hai :: Insaan door kisi purane ghar mein reh sakta hai. ^ Bhavartha Ratnakara 4.9 =~2
+!if {Mars+L4} Mangal house 4 ke lord ke saath hai :: Ghar aur zameen aati hai. ^ Bhavartha Ratnakara 13.9 =+3
+## Zameen ko kya support karta hai
+%list property-b
+!if {L4+L3 or L4+Mars} House 4 ka lord house 3 ke lord ya Mangal ke saath hai :: Zameen bhai ke through aati hai. ^ Jataka Tattva F.107 =+3
+!if {L1@4 & L1=strong or L4@1 & L4=strong} Lagna ka lord house 4 mein Strong hai, ya house 4 ka lord Lagna mein Strong hai :: Zameen apni mehnat se aati hai. ^ Jataka Tattva F.108 =+3
+## Kahan care chahiye
+%list property-c
+!if {L4@6,8,12} House 4 ka lord house 6, 8 ya 12 mein hai :: Zameen mushkil se aati hai. ~~ {Jupiter>L4} ^ Uttara Kalamrita 4.10 =-3
+!if Mangal do malefics ke beech mein hai, ya us par malefics ki nazar hai :: Zameen ki deal dheere aur check karke kijiye. ^ Jataka Tattva F.113 =-1
+## Vehicle
+%list property-d
+!if {rising=Cancer,Aquarius & Venus@9,10,11} Shukra house 4 ka lord hai, aur house 9, 10 ya 11 mein hai :: Kai vehicles aate hain. ^ Bhavartha Ratnakara 4.5 =+3
+!if {Venus@Moon3,7,11} Shukra Chandra se house 3, 7 ya 11 mein hai :: Insaan ke paas vehicle hota hai. ^ Jataka Tattva P.5 se P.6 =+2
+!if {L4+Moon or L4>Moon or Moon>L4} House 4 ka lord Chandra se juda hai :: Achhe vehicles aate hain. ^ Bhavartha Ratnakara 4.6 =+3
+!if {L1<>L10} Lagna aur house 10 ke lords ka exchange hai :: Vehicle se aaraam milta hai. ^ Jataka Tattva P.22 =+3
+!if {malefic@4 or malefic>4 or L4+malefic} Malefic house 4 se juda hai :: Vehicle ka repair kharch badhta hai. ^ Brihat Parashara Hora Shastra 15.10 se 15.14 =-2
+## Special combinations
+%list property-combos
+### Ghar ko kya support karta hai
+!combo {L1+L4 & L1@1} Lagna ka lord house 4 ke lord ke saath Lagna mein hai :: Ghar aata hai. ^ Sarvartha Chintamani 4.55 =+4
+!combo {L1+L4 & L1@4} Lagna aur house 4 ke lord house 4 mein saath hain :: Ghar achanak aa sakta hai. ^ Jataka Tattva F.90 =+4
+!combo {L4=strong & L4@angle & benefic>L4} House 4 ka lord angle house mein Strong hai, aur us par benefics ki nazar hai :: Insaan ko ghar milta hai. ^ Jataka Tattva F.82 =+4
+!combo House 9 ka lord angle house mein, house 4 ka lord exalted ya friend ke sign mein aur house 4 mein exalted planet hai :: Ghar sundar hota hai. ^ Jataka Tattva F.85 =+4
+!combo {L4+L10 & L4+Saturn & L4@angle} House 4 ka lord angle house mein house 10 ke lord aur Shani ke saath hai :: Ghar mein kai floors hote hain. ^ Sarvartha Chintamani 4.62 =+4
+!combo {L4+L10 & L4+Moon & L4+Saturn} House 4 aur 10 ke lord Chandra aur Shani ke saath hain :: Ghar pyaara hota hai. ^ Jataka Tattva F.89 =+4
+### Zameen ko kya support karta hai
+!combo {L4<>L10 & Mars=strong} House 4 aur 10 ke lords ka exchange hai, aur Mangal Strong hai :: Zameen upjaau hoti hai. ^ Jataka Tattva F.103 =+4
+!combo House 4 aur 10 ke lord friend hain, aur dono Strong hain :: Zameen upjaau hoti hai. ^ Jataka Tattva F.104 =+4
+!combo {benefic@4 & L4+benefic} House 4 aur uske lord ke saath benefics hain :: Zameen upjaau hoti hai. ^ Jataka Tattva F.105 =+4
+!combo {Venus@4 & L4@7} Shukra house 4 mein hai, aur house 4 ka lord house 7 mein hai :: Zameen spouse ke through aati hai. ^ Jataka Tattva F.109 =+4
+!combo House 4 aur 6 ke lords ka exchange hai, aur house 4 ka lord zyada strong hai :: Jhagde ke baad zameen aati hai. ^ Jataka Tattva F.110 =+4
+!combo {L4=strong & L4=own & L4@3,6,10,11} House 4 ka lord house 3, 6, 10 ya 11 mein apne sign mein Strong hai :: Zameen kai taraf se aati hai. ^ Jataka Tattva F.111 =+4
+### Kahan care chahiye
+!combo {L4@6,8,12 & L4+malefic} House 4 ka lord malefics ke saath house 6, 8 ya 12 mein hai :: Ghar sambhaalna mushkil hota hai. ^ Sarvartha Chintamani 4.63 =-4
+!combo {L4=debilitated & L4@2 & L4+malefic} House 4 ka lord house 2 mein malefics ke saath debilitated hai :: Zameen ja sakti hai ya jaldbaazi mein bik sakti hai. ^ Sarvartha Chintamani 4.93 =-4
+!combo {L4=exalted & L4+malefic} House 4 ka lord exalted hai, aur malefics ke saath hai :: Zameen bik jaati hai. ^ Sarvartha Chintamani 4.93 =-4
+!combo {L10@4 & L10+malefic} House 10 ka lord malefic ke saath house 4 mein hai :: Kaam ya business mein zameen ja sakti hai. ^ Jataka Tattva F.118 =-4
+!combo {L4@10 & L4+Sun} House 4 ka lord Surya ke saath house 10 mein hai :: Dues ke liye zameen li ja sakti hai, isliye property tax bhariye. ^ Jataka Tattva F.120 =-4
+### Vehicle
+!combo {L4+Venus & L4@1} House 4 ka lord Shukra ke saath Lagna mein hai :: Vehicle se aaraam milta hai. ^ Jataka Tattva P.16 =+4
+!combo {L4+Jupiter & L4@1} House 4 ka lord Guru ke saath Lagna mein hai :: Vehicle se aaraam milta hai. ^ Jataka Tattva P.17 =+4
+!combo {L4@11 & Jupiter>L4} House 4 ka lord house 11 mein hai, aur us par Guru ki nazar hai :: Bahut vehicles aate hain. ^ Jataka Tattva P.7 =+4
+!combo {L4@11 & L9@11} House 4 aur 9 ke lord house 11 mein hain :: Vehicle aur har aaraam aata hai. ^ Jataka Parijata 12.117 =+4
+## In lines ko kaise tolein
+- Property apni hogi ya nahi, yeh house 4 ke lord se dekhiye. Zameen Mangal se aur vehicle Shukra se dekhiye. Teeno alag answer dein to har question ka alag answer dijiye.
+- Zameen milne wali line aur zameen jaane wali line, dono sach ho sakti hain. Pehli apne achhe period mein chalti hai, aur doosri apne mushkil period mein.
+- Is topic ki Krishnamurti method wali lines {p27} mein hain.
+### Ek kundli par karke dekhte hain
+%kundli s=250 chart=deepak hl=4b || **Deepak.** // Surya house 4 ka lord hai, aur house 7 mein Mangal ke saath hai. // Shani aur Rahu house 4 mein hain. // Shani house 10 ka lord bhi hai.
+%reading chart=deepak ch=19
+!example "Deepak ji, aapki kundli mein ghar aur zameen ko achha support hai. Risk tab aata hai jab property ko business se jodte hain. Isliye business loan ke liye ghar ko security mein mat dijiye."
+===
 ## Practice: Sunita
 %kundli s=290 chart=sunita hl=4b,9g || Lagna Aries hai. // House 4 Cancer hai, aur wahan **Shani** hai. // Uska lord **Chandra** (+1) house 9 mein hai. // Zameen ka ruler **Mangal** (-1) house 7 mein hai.
 ?? Chandra ki jagah se property ke baare mein kya pata chalta hai? :: House 4 ka lord house 9 mein hai, isliye luck aur bade log ghar ko support karte hain.
@@ -69,9 +129,23 @@ RERA har state ki woh authority hai jo naye housing projects register karti hai.
 ?? Natural ruler ka check kya hai? :: Mangal Weak hai, isliye yeh check nahi hai. Zameen ke kaam mein ek sambhalkar chalne wala helper chahiye.
 ?? Woh ek purana plot bechna chahti hain. Aap pehle kaun sa house padhenge? :: House 3 padhiye, kyunki woh house 4 se 12th house hai. Phir house 5, 10 aur 12 padhiye.
 ?? Woh poochhti hain, "Kya is flat ka price badhega?" Aap kya kahenge? :: Kahiye ki kundli mein price nahi dikhta. Usi area ki recent sales compare karne ki salah dijiye.
-## Quick guide: Chapter 19
-- House 4, uska lord, aur zameen ke liye Mangal ya vehicle ke liye Shukra padhiye.
-- House 4 aur 11 khareedne ko support karte hain, aur house 4 aur 12 bechne ko.
-- Bechne ke liye pehle house 3 padhiye, kyunki woh house 4 se 12th hai.
-- House 4 par double transit achhi window dikhata hai. Yeh modern practice hai.
-- Har period se pehle title ke papers aur RERA number dekhiye.
+===
+## Is topic ki remedies
+Yeh lines is course ke fixed set ka hissa hain. Inhi mein se chuniye, aur client ko reason bhi bataiye.
+!rem home-papers | Ghar ya zameen ko lekar doubt hai. House 4 ka lord ya Mangal Weak hai, ya house 4 ka lord house 6, 8 ya 12 mein hai :: Teen offers compare kijiye. Token dene se pehle lawyer se title papers padhwaiye. Jo paper jis din dikhaya jaaye, us din sign mat kijiye. Family chahe to ghar mein aane se pehle Dharti ko thank you kehne ki chhoti prayer bhi kar sakti hai. ~w Paisa safe rehte hue hi papers ki chhupi problem dikh jaati hai. Ek din rukne ka rule client ko dabaav se bachata hai. ~d Yeh tab tak kijiye jab tak har paper saaf na ho. ~! Family se deewar todne ya mehnga ritual karwane ko kabhi mat kahiye. ^ Brihat Parashara Hora Shastra 24.42 se 24.48; Common tradition; Modern practice
+!rem vehicle-day | Vehicle par zyada kharch hota hai. Koi malefic house 4 se juda hai, ya Shukra Weak hai :: Mahine mein ek din tyres, brakes aur insurance ki date check kijiye. Repair ke liye har mahine ek chhota amount alag account mein rakhiye. Client chahe to khareedne ke din ek phool aur chhoti prayer bhi kar sakte hain. ~w Chhoti kharabi bada bill banne se pehle mil jaati hai. Repair ka paisa zaroorat par taiyaar rehta hai. ~d Yeh har mahine ek hi date par kijiye. ~! Kya repair karna hai, yeh sirf company ki service book bataati hai. ^ Phaladeepika 15.15 se 15.16; Common tradition; Modern practice
+!together House 4 ka lord angle house mein Strong hai, aur us par benefics ki nazar hai. Lagna aur house 4 ke lords ka exchange hai :: Insaan ko ghar milta hai, aur do lines yahi bolti hain. ^ Jataka Tattva F.82; Jataka Tattva F.81
+!together Lagna ka lord house 4 ke lord ke saath Lagna mein hai. Malefic house 4 se juda hai :: Ghar aata hai, aur vehicle ka repair kharch badhta hai. ^ Sarvartha Chintamani 4.55; Brihat Parashara Hora Shastra 15.10 se 15.14
+!together House 4 aur 6 ke lords ka exchange hai, aur house 4 ka lord zyada strong hai. Mangal do malefics ke beech mein hai, ya us par malefics ki nazar hai :: Zameen jhagde ke baad aati hai, aur deal ko dheere check karna chahiye. ^ Jataka Tattva F.110; Jataka Tattva F.113
+!together House 4 aur 10 ke lords ka exchange hai, aur Mangal Strong hai. House 4 ka lord Surya ke saath house 10 mein hai :: Zameen upjaau hai, par dues ke liye ja sakti hai. Property tax time par bhariye. ^ Jataka Tattva F.103; Jataka Tattva F.120
+!together Support pressure se kam se kam double hai :: Boliye ki ghar, zameen ya vehicle ko support hai. Pressure ko chhoti warning ki tarah boliye. ^ Modern practice
+!together Pressure support se kam se kam double hai :: Boliye ki khareedne se pehle time aur lawyer chahiye. Phir jo support bacha hai, use bhi bataiye. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain :: Dono sach hain. Badi side pehle boliye, aur dasha se dekhiye ki kaun si side kab aayegi. ^ Modern practice
+!mistake Ghar, zameen aur vehicle ka ek hi answer de dete hain. :: Zameen ke liye Mangal aur vehicle ke liye Shukra padhiye, aur alag alag answer dijiye.
+!mistake Bechne ka question house 4 se dekhte hain. :: Bechne ke liye pehle house 3 padhiye.
+!mistake Achha period ho to papers check nahi karte. :: Har period se pehle title papers aur RERA number check kijiye.
+!point House 4, uska lord, aur zameen ke liye Mangal ya vehicle ke liye Shukra padhiye.
+!point House 4 aur 11 khareedne ko support karte hain, aur house 4 aur 12 bechne ko.
+!point Bechne ke liye pehle house 3 padhiye, kyunki woh house 4 se 12th hai.
+!point House 4 par double transit achhi window dikhata hai. Yeh modern practice hai.
+!point Har period se pehle title ke papers aur RERA number dekhiye.

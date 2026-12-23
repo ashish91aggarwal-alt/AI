@@ -36,6 +36,39 @@ A client may also ask when a friend will return a loan. Read this from house 11,
 ## A note on fear and shame
 Loans can break a person's sleep. If a client says that life has no meaning, stop the reading. Stay with the person, and call Tele-MANAS on 14416 or the emergency number 112. A chart can wait.
 ===
+## What helps to clear a loan
+%list clearing-a
+!if {L6@8,12 & !L6+Sun & !L6+Moon & !L6+Mars & !L6+Mercury & !L6+Jupiter & !L6+Venus & !L6+Saturn & !L6+Rahu & !L6+Ketu} The lord of 6 is in house 8 or 12, alone :: Loans fall away. ^ Uttara Kalamrita 4.22 =+3
+!if {L6@6} The lord of 6 is in house 6 :: The trouble stays inside its own house. ~~ {malefic>L6} ^ Phaladeepika 6.63 =+3
+!if {Sun@6 or Mars@6 or Saturn@6} The Sun, Mars or Saturn is in house 6 :: The person fights the loan and wins. ^ Brihat Jataka 20.10 =+2
+!if {benefic@6 & !malefic@6} A benefic is in house 6 without a malefic :: The loan stays longer, because the person avoids a hard talk. ^ Brihat Jataka 20.10 =-2
+!if {L6=weak} The lord of 6 is Weak :: The loan loses its force. ^ Modern practice =+3
+!if {Mars@12} Mars is in house 12 :: Savings slip away, and debts are cleared in the end. ^ Graha Vichaar by H. N. Katwe, page 229 =~2
+!if {Mercury@11} Mercury is in house 11 :: Debts stay away. ^ Chamatkar Chintamani 4.11 =+2
+!if {benefic@4,5,8,12} A benefic is in house 4, 5, 8 or 12 :: Its period can clear a loan. ^ Krishnamurti Reader 3 =+2
+!if The sub-period planet is linked with houses 4, 5, 8 and 12 :: A loan can be closed. ^ Krishnamurti Reader 3 =+2
+!if The sub-period planet is linked with houses 8 and 12 :: Repayment is active. ^ Krishnamurti Reader 3 =+2
+!if The planet is linked with houses 5, 6, 8 and 12 together :: Several lenders ask at the same time, so make one list. ^ Krishnamurti Reader 3 =-2
+!if Good Saturn moves through house 2 :: Income rises, and a loan can be cleared. ^ Gochar Vichar by Future Point, page 15 =+1
+!if The Sun moves over a good Mars of the birth chart :: There is energy to clear dues in that month. ^ Gochar Vichar by Future Point, page 32 =+1
+## Money that others owe to the person
+%list clearing-b
+!if The sub-period planet is linked with houses 2, 6, 10 and 11 :: Lent money can come back. ^ Krishnamurti Reader 3 =+2
+!if {L9<>L11 or L9+L11} The lords of 9 and 11 are together or exchange places :: Lost money can come back. ^ Sarvartha Chintamani 7.101 to 7.102 =+3
+!if The sub-period planet is linked with houses 10 and 11, and the asset is with a lender :: The asset can be taken back. ^ Krishnamurti Reader 3 =+2
+## Special combinations
+%list clearing-combos
+!combo {dasha=Mercury & Mercury@2 or dasha=Mercury & Mercury>2 or dasha=Mercury & Mercury+L2 or dasha=Mercury & Mercury>L2 or dasha=Mercury & L2>Mercury} A Mercury period runs, and Mercury is linked with house 2 :: Loans are cleared, and earning is good. ^ How to Judge a Horoscope, volume 1, by B. V. Raman, page 102 =+4
+!combo {dasha=Mercury & Mercury+malefic or dasha=Mercury & malefic>Mercury} The Mercury period runs, and malefics press Mercury :: The same period brings paper trouble, so check every statement. ^ How to Judge a Horoscope, volume 1, by B. V. Raman, page 102 =-4
+!combo {rising=Capricorn & Moon@2 & !Moon+Sun & !Moon+Mars & !Moon+Mercury & !Moon+Jupiter & !Moon+Venus & !Moon+Saturn & !Moon+Rahu & !Moon+Ketu} The lord of 7 is the Moon, alone in house 2 :: Lost wealth comes back. ^ Bhavartha Ratnakara 2.10 =+4
+## How to weigh these lines
+- Count the helpful lines and the hard lines only for the running period. A birth chart line without its period can wait.
+- The lines of the Krishnamurti method for this topic are in {p27}.
+### Work it out on one chart
+%kundli s=250 chart=manoj hl=6r,8r,12r || **Manoj.** // The Moon is the lord of house 6, and it sits alone in house 8. // Mars sits in house 12. // Venus is a benefic, and it also sits in house 12.
+%reading chart=manoj ch=17
+!example "Manoj, your chart is good at closing loans. Savings may become smaller while you repay, and that is all right. Finish the loan with the highest interest first."
+===
 ## Practise: Gurpreet and Joseph
 %kundli s=280 chart=gurpreet hl=6r,8r || Capricorn rises. // House 6 is Gemini and it is empty. Its lord **Mercury** (0) sits in house 8. // The lord of the rising sign, **Saturn** (+3), sits in house 10.
 %kundli s=280 chart=joseph hl=6r,2y || Virgo rises. // House 6 is Aquarius and it is empty. Its lord **Saturn** (+3) sits in house 2. // The lord of the rising sign, **Mercury** (-2), sits in house 3.
@@ -44,7 +77,20 @@ Loans can break a person's sleep. If a client says that life has no meaning, sto
 ?? What will you tell him? :: Steady payment will clear his loan.
 ?? How many tests does Joseph pass? :: He passes none. Saturn is in house 2, house 6 is empty, and Mercury is weaker than Saturn.
 ?? Joseph is about to take a home loan. Does this mean he should not? :: No. It means that he should keep the loan small and should not add another one beside it.
-## Quick guide: Chapter 17
-- Test the place of the lord of 6, the malefics in house 6 and the stronger side.
-- Clear the loan with the highest interest first, and protect the roof.
-- Give the client a written order and one date.
+===
+## The remedies for this topic
+These lines belong to the fixed set of this course. Choose from them, and tell the client the reason as well.
+!rem old-loans | Old loans do not end. The lord of house 6 is linked with house 2 or 11, or it is stronger than the lord of the rising sign. :: The client writes every loan with its interest rate on one page and pays the fixed instalment on all of them. Every Tuesday any extra money goes to the loan with the highest interest. The client writes to the lender before a payment is missed. If the client wishes, the client can also read the Rinamochaka Mangala Stotra on Tuesday after the payment. ~w The most costly loan ends first, and its instalment then helps the next one. The fixed day turns a worry into a weekly habit. ~d Do it until the first loan is closed, and then begin with the next one. ~! Never close a loan with a loan at a higher interest. ^ Brihat Jataka 20.10; Common tradition for the prayer; Modern practice for the order
+!together The lord of 6 is in house 8 or 12, alone. The Sun, Mars or Saturn is in house 6 :: Loans fall away, and the person fights them and wins. ^ Uttara Kalamrita 4.22; Brihat Jataka 20.10
+!together The lord of 6 is Weak. The planet is linked with houses 5, 6, 8 and 12 together :: The loan loses its force, and several lenders ask at the same time. Make one list with dates. ^ Modern practice; Krishnamurti Reader 3
+!together A Mercury period runs, and Mercury is linked with house 2. The Mercury period runs, and malefics press Mercury :: The Mercury period clears loans, and the same period brings paper trouble. Check every statement. ^ How to Judge a Horoscope, volume 1, by B. V. Raman, page 102
+!together The sub-period planet is linked with houses 8 and 12. A benefic is in house 6 without a malefic :: Repayment is active, and the loan stays longer because a hard talk is avoided. Speak to the lender now. ^ Krishnamurti Reader 3; Brihat Jataka 20.10
+!together The support is at least double the pressure :: Say that steady payment will clear the loan. Add the pressure as a small warning. ^ Modern practice
+!together The pressure is at least double the support :: Say that the loan needs a written plan and a longer time. Then name the support that is still there. ^ Modern practice
+!together Support and pressure are close to each other :: Both are true. Say the bigger side first, and let the period show when each side comes. ^ Modern practice
+!mistake A birth chart line is counted without its period. :: Count the lines of the period that is running.
+!mistake The date of the last instalment is promised. :: Give a period, and tie it to the repayment plan.
+!mistake Extra money goes to all loans in small parts. :: Protect the home first, and then pay the loan with the highest interest.
+!point Test the place of the lord of 6, the malefics in house 6 and the stronger side.
+!point Clear the loan with the highest interest first, and protect the roof.
+!point Give the client a written order and one date.

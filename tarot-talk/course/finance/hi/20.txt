@@ -38,14 +38,55 @@ Release paper, jise relinquishment deed bhi kehte hain, woh paper hai jismein in
 Insurance bhi house 8 ka topic hai. Client family ko support karta ho to do question poochhiye: "Kya aapke paas health insurance hai?" aur "Aapki income ruk jaaye to family kaise chalegi?" Client ko licensed adviser ke paas bhejiye, aur kisi company ka naam mat lijiye.
 !caution "Aapko insurance ka paisa milega" kabhi mat kahiye. Yeh loss ki prediction jaisa lagta hai. Kahiye, "Apna insurance chalu rakhiye."
 ===
+## Family ke paise ko kya support karta hai
+%list family-a
+!if {Sun@4 & Sun=strong} Strong Surya house 4 mein hai :: Inheritance se paisa aata hai. ^ How to Judge a Horoscope, volume 1, B. V. Raman, page 174 =+2
+!if {Sun@10} Surya house 10 mein hai :: Inheritance ka paisa achhe naam ke saath aata hai. ^ Jataka Parijata 8.89 =+2
+!if {Sun>1} Surya ki nazar Lagna par hai :: Pita se paisa aata hai. ^ Jataka Parijata 11.43 =+1
+!if {L2+Sun or L2>Sun or Sun>L2 or L2+L9 or L2>L9 or L9>L2 or L2<>L9} House 2 ka lord Surya ya house 9 ke lord se juda hai :: Insaan ko inheritance mil sakti hai. ^ How to Judge a Horoscope, volume 1, B. V. Raman, page 81 =+3
+!if {L2+L9} House 2 ka lord house 9 ke lord ke saath hai :: Paisa pita ya teacher se aata hai. ^ Sarvartha Chintamani 3.68 =+3
+!if {L2+L4} House 2 ka lord house 4 ke lord ke saath hai :: Paisa maa se aata hai. ^ Jataka Tattva D.49 =+3
+!if {benefic@8} House 8 mein benefics hain :: Inheritance ya achanak koi amount aa sakta hai. ^ Jataka Tattva D.69 =+2
+!if {L2@8} House 2 ka lord house 8 mein hai :: Ek book mein achanak gain hai, aur doosri mein purana paisa kharch hota hai. ^ Jataka Tattva D.50 aur How to Judge a Horoscope, volume 1, B. V. Raman, page 84 =~3
+!if {L4@7} House 4 ka lord house 7 mein hai :: Insaan apna hissa chhod sakta hai. ~~ {Jupiter>L4} ^ Brihat Parashara Hora Shastra 24.43 =-3
+!if {L4@1} House 4 ka lord Lagna mein hai :: Inheritance ka ek hissa ja sakta hai. ~~ {Jupiter>L4} ^ How to Judge a Horoscope, volume 1, B. V. Raman, page 174 =-3
+!if {Sun@9} Surya house 9 mein hai :: Pita se aane wala paisa kam hota hai. ~~ {Jupiter>9} ^ How to Judge a Horoscope, volume 2, B. V. Raman, page 193 =-2
+!if {Ketu@12} Ketu house 12 mein hai :: Inheritance ki property nikal sakti hai, isliye uske papers sambhaaliye. ~~ {Jupiter>12} ^ How to Judge a Horoscope, volume 2, B. V. Raman, page 432 =-2
+!if {L3@9 & !L3=weak} House 3 ka lord house 9 mein achhi haalat mein hai :: Bhai family property mein hissa rakhte hain aur help karte hain. ^ How to Judge a Horoscope, volume 1, B. V. Raman =+3
+## Special combinations
+%list family-combos
+!combo {L2@9 & L9@1} House 2 ka lord house 9 mein hai, aur house 9 ka lord Lagna mein hai :: Inheritance achhi hoti hai. ^ How to Judge a Horoscope, volume 1, B. V. Raman, page 84 =+4
+!combo {L2=strong & L2+L5 & L2+Jupiter or L2=strong & L2+L5 & L2>Jupiter or L2=strong & L2+L5 & Jupiter>L2 or L2=strong & L2>L5 & L2+Jupiter or L2=strong & L2>L5 & L2>Jupiter or L2=strong & L2>L5 & Jupiter>L2 or L2=strong & L5>L2 & L2+Jupiter or L2=strong & L5>L2 & L2>Jupiter or L2=strong & L5>L2 & Jupiter>L2 or L2=strong & L2<>L5 & L2+Jupiter or L2=strong & L2<>L5 & L2>Jupiter or L2=strong & L2<>L5 & Jupiter>L2} House 2 ka lord Strong hai, aur house 5 ke lord aur Guru se juda hai :: Paisa bachche ke through aata hai. ^ Jataka Tattva D.52 =+4
+## In lines ko kaise tolein
+- In lines se kabhi andaaza mat lagaiye ki family mein kiski death kab hogi. Sirf papers, hisse aur family ke faislon par baat kijiye.
+- Gain wali aur loss wali line dono hon, to hissa milta hai aur uska ek part kharch ya doosre rishtedaaron ke paas jaata hai.
+- Is topic ki Krishnamurti method wali lines {p27} mein hain.
+### Ek kundli par karke dekhte hain
+%kundli s=250 chart=leela hl=4b,8r,9g || **Leela.** // Mangal house 2 ka lord hai, aur Budh house 9 ka lord hai. // Shukra house 8 mein hai. // Shani house 4 ka lord hai, aur house 7 mein baitha hai. // Surya house 9 mein hai.
+%reading chart=leela ch=20
+!example "Leela ji, family ke paise mein hissa mil sakta hai, aur woh ummeed se chhota ho sakta hai. Ghar mein shaanti ke liye aap uska kuch hissa chhod bhi sakti hain. Isliye kuch bhi sign karne se pehle papers padhwaiye."
+===
 ## Practice: Gurpreet
 %kundli s=290 chart=gurpreet hl=8r,9g || Lagna Capricorn hai, aur house 8 Leo hai. // Uska lord **Surya** wahin apne sign mein hai, Budh ke saath. // Budh house 9 ka lord hai. // Guru ki nazar house 8 par hai.
 ?? Inheritance ka kaun sa sign pehle dikhta hai? :: House 8 ka lord house 8 mein strong hai, isliye family ke paise ko support hai.
 ?? Budh house 9 ka lord hai aur house 8 mein hai. Yeh kya jodta hai? :: Isse pita aur bade log family ke paise se judte hain. Budh par Guru ki nazar hai, isliye is link ko benefic ka support hai.
 ?? Woh poochhte hain ki pita ka paisa kab milega. Aap kya kahenge? :: Pyaar se mana kijiye, kyunki yeh kisi ki death ka question hai. Family jo papers taiyaar kar sakti hai, unki baat kijiye.
 ?? Unki behen chahti hain ki woh aaj hi release paper sign karein. Aapki salah kya hai? :: Usi din sign nahi karna chahiye. Pehle lawyer paper padhe.
-## Quick guide: Chapter 20
-- Family ke paise ke liye house 2, 4, 8 aur 9 ko jodiye.
-- House 8 ke benefics support dete hain.
-- Kisi ki death ke time ka answer kabhi mat dijiye.
-- Will, list aur nominee family ko bachate hain.
+===
+## Is topic ki remedies
+Yeh lines is course ke fixed set ka hissa hain. Inhi mein se chuniye, aur client ko reason bhi bataiye.
+!rem family-talk | Family aur paisa ek doosre mein mix hain. House 2 ya 12 ka lord house 3, 4, 7, 9 ya 10 ke lord se juda hai :: Family mahine mein ek baar paise par shaanti se baat kare, aur likhe ki kaun kitna dega. Client ek fixed amount dein, aur har nayi maang ka answer agle din dein. Client chahein to baat ke baad saath khana kha sakte hain, ya shaam ko ek diya jala sakte hain. ~w Feeling se zyada aasaan hai likhe hue amount ko respect karna. Ek din rukne se client bina darr ke answer de paate hain. ~d Yeh chhah mahine kijiye, phir amount theek na lage to badliye. ~! Koi client ko control kare ya dhamki de, to 181 aur 112 ke numbers dijiye. ^ Brihat Parashara Hora Shastra 24.134 se 24.142; Common tradition; Modern practice
+!rem family-wealth | Family ka paisa ya insurance ka paisa aaya hai. House 8 ya uska lord active hai, ya house 2, 8 aur 9 ke lords jude hain :: Paisa 90 din bank deposit mein rahe, aur koi bada decision na ho. Is time mein saare papers ki list banaiye, nominee badliye aur licensed adviser se miliye. Client chahe to family member ki yaad mein simple khana bhi khila sakte hain. ~w Dukh aur jaldi achhe adviser nahi hain, aur 90 din mein dono kam ho jaate hain. List se pata chalta hai ki family ke paas asal mein kya hai. ~d Yeh paisa aane ke din se 90 din tak kijiye. ~! Kisi ki death ki wajah par baat mat kijiye. ^ Krishnamurti Reader 3; Common tradition; Modern practice
+!together House 2 ka lord house 9 mein hai, aur house 9 ka lord Lagna mein hai. Ketu house 12 mein hai :: Inheritance achhi hai, aur uske papers sambhaalne chahiye. ^ How to Judge a Horoscope, volume 1, B. V. Raman, page 84; How to Judge a Horoscope, volume 2, B. V. Raman, page 432
+!together House 2 ka lord Surya ya house 9 ke lord se juda hai. House 4 ka lord house 7 mein hai :: Insaan ko inheritance mil sakti hai, aur woh apna hissa chhod bhi sakta hai. Har paper pehle lawyer ko dikhaiye. ^ How to Judge a Horoscope, volume 1, B. V. Raman, page 81; Brihat Parashara Hora Shastra 24.43
+!together House 8 mein benefics hain. House 2 ka lord house 8 mein hai :: Inheritance ya achanak amount aa sakta hai, aur purana paisa kharch bhi ho sakta hai. ^ Jataka Tattva D.69; Jataka Tattva D.50 aur How to Judge a Horoscope, volume 1, B. V. Raman, page 84
+!together Support pressure se kam se kam double hai :: Boliye ki family ke hisse ko support hai. Pressure ko chhoti warning ki tarah boliye. ^ Modern practice
+!together Pressure support se kam se kam double hai :: Boliye ki family ke papers ko care chahiye. Phir jo support bacha hai, use bhi bataiye. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain :: Dono sach hain. Badi side pehle boliye, aur dasha se dekhiye ki kaun si side kab aayegi. ^ Modern practice
+!mistake Kisi ki death ka time andaaze se bolte hain. :: Pyaar se mana kijiye, aur will, list aur nominee ki baat kijiye.
+!mistake House 8 ko sirf darr ki tarah batate hain. :: Boliye ki wahan benefics hon to inheritance ya insurance ke paise ko support milta hai.
+!mistake Kundli achhi dekh kar release paper sign kar dete hain. :: Usi din sign mat kijiye, aur lawyer ko padhne dijiye.
+!point Family ke paise ke liye house 2, 4, 8 aur 9 ko jodiye.
+!point House 8 ke benefics support dete hain.
+!point Kisi ki death ke time ka answer kabhi mat dijiye.
+!point Will, list aur nominee family ko bachate hain.

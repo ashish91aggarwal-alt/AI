@@ -36,6 +36,39 @@ Client yeh bhi poochh sakta hai ki friend loan kab lautayega. Ise house 11 se pa
 ## Darr aur sharm ke baare mein
 Loan se neend ud sakti hai. Client kahe ki life ka koi matlab nahi hai, to reading rok dijiye. Uske saath rahiye, aur Tele-MANAS 14416 ya emergency number 112 par call kijiye. Kundli baad mein bhi padhi ja sakti hai.
 ===
+## Loan khatam karne mein kya help karta hai
+%list clearing-a
+!if {L6@8,12 & !L6+Sun & !L6+Moon & !L6+Mars & !L6+Mercury & !L6+Jupiter & !L6+Venus & !L6+Saturn & !L6+Rahu & !L6+Ketu} House 6 ka lord house 8 ya 12 mein akela hai :: Loan khatam hote jaate hain. ^ Uttara Kalamrita 4.22 =+3
+!if {L6@6} House 6 ka lord house 6 mein hai :: Pareshani apne hi house ke andar rehti hai. ~~ {malefic>L6} ^ Phaladeepika 6.63 =+3
+!if {Sun@6 or Mars@6 or Saturn@6} House 6 mein Surya, Mangal ya Shani hai :: Insaan loan se ladta hai aur jeetta hai. ^ Brihat Jataka 20.10 =+2
+!if {benefic@6 & !malefic@6} House 6 mein benefic hai, aur malefic nahi hai :: Loan zyada time tak rehta hai, kyunki insaan mushkil baat karne se bachta hai. ^ Brihat Jataka 20.10 =-2
+!if {L6=weak} House 6 ka lord Weak hai :: Loan ka zor kam ho jaata hai. ^ Modern practice =+3
+!if {Mars@12} Mangal house 12 mein hai :: Savings nikal jaati hain, aur ant mein loan khatam ho jaata hai. ^ Graha Vichaar H. N. Katwe, page 229 =~2
+!if {Mercury@11} Budh house 11 mein hai :: Loan door rehta hai. ^ Chamatkar Chintamani 4.11 =+2
+!if {benefic@4,5,8,12} House 4, 5, 8 ya 12 mein benefic hai :: Uska period loan khatam kar sakta hai. ^ Krishnamurti Reader 3 =+2
+!if Antardasha ka planet house 4, 5, 8 aur 12 se juda hai :: Loan band ho sakta hai. ^ Krishnamurti Reader 3 =+2
+!if Antardasha ka planet house 8 aur 12 se juda hai :: Loan chukane ka kaam chalta rehta hai. ^ Krishnamurti Reader 3 =+2
+!if Planet house 5, 6, 8 aur 12 se ek saath juda hai :: Kai lenders ek saath paisa maangte hain, isliye ek list banaiye. ^ Krishnamurti Reader 3 =-2
+!if Achha Shani house 2 se guzarta hai :: Income badhti hai, aur loan khatam ho sakta hai. ^ Gochar Vichar Future Point, page 15 =+1
+!if Surya kundli ke achhe Mangal ke upar se guzarta hai :: Us mahine mein dues chukane ki energy rehti hai. ^ Gochar Vichar Future Point, page 32 =+1
+## Doosron ke paas atka paisa
+%list clearing-b
+!if Antardasha ka planet house 2, 6, 10 aur 11 se juda hai :: Diya hua loan wapas aa sakta hai. ^ Krishnamurti Reader 3 =+2
+!if {L9<>L11 or L9+L11} House 9 aur 11 ke lord saath hain, ya unka exchange hai :: Gaya hua paisa wapas aa sakta hai. ^ Sarvartha Chintamani 7.101 se 7.102 =+3
+!if Antardasha ka planet house 10 aur 11 se juda hai, aur asset lender ke paas hai :: Asset wapas liya ja sakta hai. ^ Krishnamurti Reader 3 =+2
+## Special combinations
+%list clearing-combos
+!combo {dasha=Mercury & Mercury@2 or dasha=Mercury & Mercury>2 or dasha=Mercury & Mercury+L2 or dasha=Mercury & Mercury>L2 or dasha=Mercury & L2>Mercury} Budh ka period hai, aur Budh house 2 se juda hai :: Loan khatam hota hai aur kamaai achhi hoti hai. ^ How to Judge a Horoscope, volume 1, B. V. Raman, page 102 =+4
+!combo {dasha=Mercury & Mercury+malefic or dasha=Mercury & malefic>Mercury} Budh ka period hai, aur Budh par malefics ka dabaav hai :: Isi period mein papers ki pareshani aati hai, isliye har statement check kijiye. ^ How to Judge a Horoscope, volume 1, B. V. Raman, page 102 =-4
+!combo {rising=Capricorn & Moon@2 & !Moon+Sun & !Moon+Mars & !Moon+Mercury & !Moon+Jupiter & !Moon+Venus & !Moon+Saturn & !Moon+Rahu & !Moon+Ketu} House 7 ka lord Chandra house 2 mein akela hai :: Gaya hua paisa wapas aata hai. ^ Bhavartha Ratnakara 2.10 =+4
+## In lines ko kaise tolein
+- Helpful aur mushkil lines sirf chal rahe period ke liye giniye. Kundli ki jis line ka period nahi hai, woh ruk sakti hai.
+- Is topic ki Krishnamurti method wali lines {p27} mein hain.
+### Ek kundli par karke dekhte hain
+%kundli s=250 chart=manoj hl=6r,8r,12r || **Manoj.** // Chandra house 6 ka lord hai, aur house 8 mein akela hai. // Mangal house 12 mein hai. // Shukra benefic hai, aur woh bhi house 12 mein hai.
+%reading chart=manoj ch=17
+!example "Manoj ji, aapki kundli loan khatam karne mein achhi hai. Repayment ke time savings kam ho sakti hain, aur yeh theek hai. Sabse zyada interest wala loan pehle khatam kijiye."
+===
 ## Practice: Gurpreet aur Joseph
 %kundli s=280 chart=gurpreet hl=6r,8r || Lagna Capricorn hai. // House 6 Gemini hai aur khaali hai. Uska lord **Budh** (0) house 8 mein hai. // Lagna ka lord **Shani** (+3) house 10 mein hai.
 %kundli s=280 chart=joseph hl=6r,2y || Lagna Virgo hai. // House 6 Aquarius hai aur khaali hai. Uska lord **Shani** (+3) house 2 mein hai. // Lagna ka lord **Budh** (-2) house 3 mein hai.
@@ -44,7 +77,20 @@ Loan se neend ud sakti hai. Client kahe ki life ka koi matlab nahi hai, to readi
 ?? Aap unhe kya kahenge? :: Lagataar payment se unka loan khatam ho jaayega.
 ?? Joseph kitne test pass karte hain? :: Ek bhi nahi. Shani house 2 mein hai, house 6 khaali hai, aur Budh Shani se weak hai.
 ?? Joseph home loan lene wale hain. Kya iska matlab hai ki unhe nahi lena chahiye? :: Nahi. Iska matlab hai ki loan chhota rakhein aur uske saath doosra loan na lein.
-## Quick guide: Chapter 17
-- House 6 ke lord ki jagah, house 6 ke malefics aur strong side test kijiye.
-- Pehle sabse zyada interest wala loan chukaiye, aur ghar ko bachaiye.
-- Client ko likha hua order aur ek date dijiye.
+===
+## Is topic ki remedies
+Yeh lines is course ke fixed set ka hissa hain. Inhi mein se chuniye, aur client ko reason bhi bataiye.
+!rem old-loans | Purane loan khatam nahi hote. House 6 ka lord house 2 ya 11 se juda hai, ya Lagna ke lord se strong hai :: Har loan aur uska interest ek page par likhiye, aur sabki fixed instalment bhariye. Har Tuesday extra paisa sabse zyada interest wale loan mein daaliye. Payment chhootne se pehle hi lender ko likhkar bataiye. Client chahe to payment ke baad Rinamochaka Mangala Stotra bhi padh sakte hain. ~w Sabse mehnga loan pehle khatam hota hai, aur uski instalment agle loan ki help karti hai. Fixed din se chinta ek weekly habit ban jaati hai. ~d Yeh pehla loan band hone tak kijiye, phir agla loan shuru kijiye. ~! Zyada interest wale naye loan se purana loan kabhi band mat kijiye. ^ Brihat Jataka 20.10; Prayer ke liye Common tradition; Order ke liye Modern practice
+!together House 6 ka lord house 8 ya 12 mein akela hai. House 6 mein Surya, Mangal ya Shani hai :: Loan khatam hote jaate hain, aur insaan ladkar jeetta hai. ^ Uttara Kalamrita 4.22; Brihat Jataka 20.10
+!together House 6 ka lord Weak hai. Planet house 5, 6, 8 aur 12 se ek saath juda hai :: Loan ka zor kam hota hai, aur kai lenders ek saath paisa maangte hain. Dates ke saath ek list banaiye. ^ Modern practice; Krishnamurti Reader 3
+!together Budh ka period hai, aur Budh house 2 se juda hai. Budh ka period hai, aur Budh par malefics ka dabaav hai :: Budh ka period loan khatam karta hai, aur wahi period papers ki pareshani laata hai. Har statement check kijiye. ^ How to Judge a Horoscope, volume 1, B. V. Raman, page 102
+!together Antardasha ka planet house 8 aur 12 se juda hai. House 6 mein benefic hai, aur malefic nahi hai :: Loan chukana chal raha hai, par mushkil baat taalne se loan lamba chalta hai. Lender se abhi baat kijiye. ^ Krishnamurti Reader 3; Brihat Jataka 20.10
+!together Support pressure se kam se kam double hai :: Boliye ki steady payment se loan khatam hoga. Pressure ko chhoti warning ki tarah boliye. ^ Modern practice
+!together Pressure support se kam se kam double hai :: Boliye ki loan ko likha hua plan aur zyada time chahiye. Phir jo support bacha hai, use bhi bataiye. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain :: Dono sach hain. Badi side pehle boliye, aur dasha se dekhiye ki kaun si side kab aayegi. ^ Modern practice
+!mistake Kundli ki line ko uske period ke bina gin lete hain. :: Jo period chal raha hai, uski lines giniye.
+!mistake Aakhri instalment ki date ka promise kar dete hain. :: Period bataiye, aur use repayment plan ke saath jodiye.
+!mistake Extra paisa saare loans mein thoda thoda daalte hain. :: Pehle ghar safe kijiye, phir sabse zyada interest wala loan chukaiye.
+!point House 6 ke lord ki jagah, house 6 ke malefics aur strong side test kijiye.
+!point Pehle sabse zyada interest wala loan chukaiye, aur ghar ko bachaiye.
+!point Client ko likha hua order aur ek date dijiye.

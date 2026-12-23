@@ -46,6 +46,36 @@ Offer three limits. The client puts in only money that can be lost without pain.
 Look for these signs in the talk and not in the chart: the person hides losses, borrows to win back money, feels restless when not playing, or lies to the family. This is a health matter. Speak with kindness, suggest a counsellor, and give the Tele-MANAS number 14416.
 !caution If a client with heavy losses says that life has no meaning, stop the reading and get help at once. Call 14416 or 112, and do not leave the person alone.
 ===
+## What the lines mean
+%list shares-a
+!if {Moon@5} The Moon is in house 5 :: The person is drawn to speculation. ^ How to Judge a Horoscope, volume 1, by B. V. Raman, page 219 =~2
+!if {L10@5} The lord of 10 is in house 5 :: The person may do well as a broker or with investors. ~~ {malefic>L10} ^ Astrology of Professions by A. K. Gour, page 16 =+3
+!if The planet is linked with houses 2, 5, 6 and 11, without houses 8 and 12 :: Risk can bring gain. ^ Astro-secrets and KP, part 1, by M. P. Shanmugam =+3
+!if The planet is linked with houses 8 and 12 :: Risk brings loss. ^ Krishnamurti Reader 3 =-3
+!if {L5+L8 or L5>L8 or L8>L5 or L5<>L8} The lord of 5 is linked with the lord of 8 :: A sudden loss is possible, so no borrowed money goes into risk. ^ Modern practice =-3
+!if {L5+L6 or L5>L6 or L6>L5 or L5<>L6} The lord of 5 is linked with the lord of 6 :: Risk can turn into a loan. ^ Modern practice =-3
+!if {L5+L12 or L5>L12 or L12>L5 or L5<>L12} The lord of 5 is linked with the lord of 12 :: Money goes out through hope. ^ Modern practice =-3
+!if Good Mercury moves through house 5 or 7 :: The mind is sharp for study and trade. ^ Gochar Vichar by Future Point, pages 18 to 19 =+1
+!if Hard Mercury moves through house 7 :: A mistake in words or numbers causes loss, so wait. ^ Gochar Vichar by Future Point, page 19 =-1
+## Special combinations
+%list shares-combos
+!combo {Mercury@5 & Jupiter>5} Mercury is in house 5, and Jupiter looks at it :: Good judgement favours gain. ^ How to Judge a Horoscope, volume 1, by B. V. Raman, page 220 =+3
+!combo {Sun@5 & Sun+malefic or Sun@5 & malefic>Sun} An afflicted Sun is in house 5 :: Speculation brings loss. ^ How to Judge a Horoscope, volume 1, by B. V. Raman, page 219 =-3
+!combo {L11@5 & L11+malefic or L11@5 & malefic>L11} The lord of 11 is in house 5 and pressed by malefics :: The person takes foolish risks. ^ How to Judge a Horoscope, volume 2, by B. V. Raman, page 370 =-4
+!combo {Mercury@12 & Mercury+malefic or Mercury@12 & malefic>Mercury} Mercury is in house 12 and pressed by malefics :: Rash share deals drain money. ^ How to Judge a Horoscope, volume 2, by B. V. Raman, page 423 =-3
+!combo {Mercury@10 & Jupiter@10 or Mercury@10 & Jupiter>10 or Mercury@10 & Jupiter+L10 or Mercury@10 & Jupiter>L10 or Mercury@10 & L10>Jupiter or Mercury>10 & Jupiter@10 or Mercury>10 & Jupiter>10 or Mercury>10 & Jupiter+L10 or Mercury>10 & Jupiter>L10 or Mercury>10 & L10>Jupiter or Mercury+L10 & Jupiter@10 or Mercury+L10 & Jupiter>10 or Mercury+L10 & Jupiter+L10 or Mercury+L10 & Jupiter>L10 or Mercury+L10 & L10>Jupiter or Mercury>L10 & Jupiter@10 or Mercury>L10 & Jupiter>10 or Mercury>L10 & Jupiter+L10 or Mercury>L10 & Jupiter>L10 or Mercury>L10 & L10>Jupiter or L10>Mercury & Jupiter@10 or L10>Mercury & Jupiter>10 or L10>Mercury & Jupiter+L10 or L10>Mercury & Jupiter>L10 or L10>Mercury & L10>Jupiter} Mercury and Jupiter are linked with house 10 :: Work in finance, accounts or a bank suits the person. ^ Astro-secrets and KP, part 1, by M. P. Shanmugam =+3
+!combo {L5=weak & L5+Rahu or L5=weak & Rahu>L5} The lord of 5 is Weak, and Rahu is with it or looks at it :: Excitement decides instead of numbers. ^ Modern practice =-4
+!combo {Saturn=strong & Saturn@5 or Saturn=strong & Saturn>5 or Saturn=strong & Saturn+L5 or Saturn=strong & Saturn>L5 or Saturn=strong & L5>Saturn} Saturn is linked with house 5 and is Strong :: A long and dull investment suits the person better than daily trading. ^ Modern practice =+3
+!combo {Mars=weak & Mars@5 or Mars=weak & Mars>5 or Mars=weak & Mars+L5 or Mars=weak & Mars>L5 or Mars=weak & L5>Mars} Mars is Weak and linked with house 5 :: Haste makes the loss larger. ^ Modern practice =-3
+## How to weigh these lines
+- In this topic one hard line is enough to say no. A good line only means that the person can study the subject with a licensed adviser.
+- Never use a good line to name a share, a coin, a number or a day for betting.
+- The lines of the Krishnamurti method for this topic are in {p27}.
+### Work it out on one chart
+%kundli s=250 chart=farida hl=5g,11y || **Farida.** // Jupiter is the lord of house 5, and it sits in house 11 with Saturn. // Mercury is the lord of house 8, and Mars is the lord of house 6. // See how each of them is linked with Jupiter.
+%reading chart=farida ch=22
+!example "Farida, your chart says no to daily trading. A slow and dull investment suits you better. Ask an adviser registered with SEBI which one is right, and never use borrowed money."
+===
 ## Practise: Vikram
 %kundli s=290 chart=vikram hl=5g,2y || Leo rises, and house 5 is Sagittarius. // Venus sits there. // **Jupiter**, its lord and also the lord of 8, is Weak and sits in house 2 with Saturn. // He asks, "Can I win enough in the lottery to close my loans?"
 ?? What does the chart say about risk? :: The lord of 5 also owns house 8 and it is Weak. So the risk side does not support him.
@@ -53,8 +83,20 @@ Look for these signs in the talk and not in the chart: the person hides losses, 
 ?? Venus sits in house 5. Is that not a good sign? :: It shows creative talent and pleasure. It can help design work in his printing shop. It does not turn a bet into income.
 ?? A client has Mercury in house 5, and Jupiter looks at it. Can you suggest trading? :: No. You can say that judgement is good, and that a registered adviser should guide every investment.
 ?? A client says, "Rahu is in my house 5, so I am made for trading." What will you say? :: Say that Rahu there shows a strong pull towards quick money. A pull is not a skill, and the study by SEBI shows that most traders lose. Suggest a registered adviser and a small fixed limit.
-## Quick guide: Chapter 22
-- Turn "which share" into "does risk suit me at this time".
-- House 5 with 8 or 12 shows loss, and house 5 with 6 and 11 shows gain.
-- Never name a share, a coin, a number or a day for buying.
-- Secret losses and lies are signs of a health problem, so give 14416.
+===
+## The remedies for this topic
+These lines belong to the fixed set of this course. Choose from them, and tell the client the reason as well.
+!rem quick-money | Quick money pulls the client. Rahu is linked with house 5, or the lord of house 5 is linked with the lord of 6, 8 or 12. :: The client waits for seven days before any risky step and never borrows for it. In these days the client asks one wise person who earns nothing from the decision. If the client wishes, the client can also read a prayer to Vishnu or to a teacher on Thursday. ~w The pull of a tip becomes weak in a week. A second voice shows what excitement hides. ~d Do it before every risky step. ~! If the client cannot stop, speak about Tele-MANAS on 14416. ^ Krishnamurti Reader 3; Common tradition; Modern practice
+!together Mercury is in house 5, and Jupiter looks at it. The lord of 5 is linked with the lord of 8 :: Judgement is good, and a sudden loss is still possible. In this topic the hard line decides, so say no to risk. ^ How to Judge a Horoscope, volume 1, by B. V. Raman, page 220; Modern practice
+!together The lord of 5 is Weak, and Rahu is with it or looks at it. Mercury and Jupiter are linked with house 10 :: Work in finance, accounts or a bank suits the person, and own trading does not. ^ Modern practice; Astro-secrets and KP, part 1, by M. P. Shanmugam
+!together Saturn is linked with house 5 and is Strong. The planet is linked with houses 8 and 12 :: A long and dull investment suits the person better than trading. Take no risk in the period of the hard planet. ^ Modern practice; Krishnamurti Reader 3
+!together The support is at least double the pressure :: Say that the person can study the subject with a registered adviser. Add the pressure as a small warning. ^ Modern practice
+!together The pressure is at least double the support :: Say that risk does not suit the person at this time. Then name the support that is still there. ^ Modern practice
+!together Support and pressure are close to each other :: Both are true. Say the bigger side first, and let the hard side decide. ^ Modern practice
+!mistake A share, a coin or a day is named. :: Send the client to an adviser registered with SEBI.
+!mistake Rahu in house 5 is told as a born trader. :: Say that hurry can decide instead of numbers.
+!mistake Good lines are balanced against hard lines here. :: One hard line is enough to say no.
+!point Turn "which share" into "does risk suit me at this time".
+!point House 5 with 8 or 12 shows loss, and house 5 with 6 and 11 shows gain.
+!point Never name a share, a coin, a number or a day for buying.
+!point Secret losses and lies are signs of a health problem, so give 14416.

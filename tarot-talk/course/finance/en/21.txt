@@ -45,6 +45,34 @@ A chartered accountant and a lawyer should prepare it.
 %vs A good sign :: The lord of house 7 in one chart is a friend of the lord of house 1 in the other chart.; One person is strong in work and the other in accounts.; Both have at least a Medium result for income. || A sign to slow down :: Both charts have a Low result for savings.; Both are in a sub-period of a lord of 6, 8 or 12.; Neither person wants to look at the accounts.
 ^ These signs are practical and come from the meaning of the houses. They do not decide whether a person is honest.
 ===
+## What supports a business
+%list business-a
+!if {Sun@3 & Sun=own or Sun@3 & Sun=exalted} The Sun is in house 3, exalted or in its own sign :: The person can run an independent business. ^ Phalit Jyotish ka Saiddhantik Gyan =+2
+!if {Mercury@10 or Mercury>10 or Mercury+L10 or Mercury>L10 or L10>Mercury} Mercury is linked with house 10 :: Trade suits the person. ^ Jataka Parijata 15.66 =+2
+!if {L10@7} The lord of 10 is in house 7 :: Partnership brings profit. ~~ {malefic>L10} ^ How to Judge a Horoscope, volume 2, by B. V. Raman, page 247 =+3
+!if {L2@10} The lord of 2 is in house 10 :: Money comes through business, farming or teaching. ~~ {malefic>L2} ^ How to Judge a Horoscope, volume 1, by B. V. Raman, page 84 =+3
+!if {L1@11} The lord of 1 is in house 11 :: Business gains are steady. ~~ {malefic>L1} ^ How to Judge a Horoscope, volume 1, by B. V. Raman, page 32 =+3
+!if {L1@12} The lord of 1 is in house 12 :: A business under the person's own name needs a small start. ~~ {Jupiter>L1} ^ How to Judge a Horoscope, volume 1, by B. V. Raman, page 32 =-3
+!if {Mercury@2} Mercury is in house 2 :: Business, speech and commerce bring money. ^ How to Judge a Horoscope, volume 1, by B. V. Raman, page 89 =+2
+!if {Mercury@3} Mercury is in house 3 :: Trade does well. ^ How to Judge a Horoscope, volume 1, by B. V. Raman =+2
+!if {Moon+Venus} The Moon and Venus are together :: The person knows how to buy and sell. ^ Mansagari, chapter 2 =+2
+!if {Mercury+Mars} Mercury and Mars are together :: The person can be a trader. ^ Jataka Tattva K.167 =+2
+## Special combinations
+%list business-combos
+!combo {L2=strong & L9=strong & L10=strong & L11=strong} The lords of 2, 9, 10 and 11 are all Strong :: The person can become successful in business. ^ Phalit Jyotish ka Saiddhantik Gyan =+5
+!combo House 3 is Strong, and Venus is in house 2 or 11 :: Wealth grows through business. ^ Phalit Jyotish ka Saiddhantik Gyan =+3
+!combo {L2=strong & L2+L7 & L7@7} The lord of 2 is Strong with the lord of 7 in house 7 :: Trade with other countries is supported. ^ How to Judge a Horoscope, volume 1, by B. V. Raman, page 83 =+4
+!combo {Rahu@2 & Jupiter>2} Rahu is in house 2, and Jupiter looks at house 2 :: Friends and business bring good earnings. ^ How to Judge a Horoscope, volume 1, by B. V. Raman, page 90 =+3
+!combo {L10@6 & L10+malefic} The lord of 10 is in house 6 with malefics :: Disputes and staff costs reduce the profit. ^ Modern practice =-4
+## How to weigh these lines
+- House 7 is the customer and the partner, and house 11 is the profit. If house 7 is good and house 11 is weak, sales are good and profit is small.
+- If the partnership lines are hard and the business lines are good, the person can work alone.
+- The lines of the Krishnamurti method for this topic are in {p27}.
+### Work it out on one chart
+%kundli s=250 chart=manoj hl=2y,10b,12r || **Manoj.** // Jupiter is the lord of house 2, and it sits in house 10. // Mercury and Mars sit together in house 12. // Mercury is linked with the lord of house 10, which is Mars.
+%reading chart=manoj ch=21
+!example "Manoj, your chart can carry a small trade beside your job. Knowledge and teaching suit you more than buying and selling, because Mercury is not strong. So start small and keep the job."
+===
 ## Practise: Vikram's printing shop
 %kundli s=290 chart=vikram hl=7b,10b,11y || Leo rises. // House 7 is Aquarius, and its lord **Saturn** (+3) sits in house 2. // House 10 is Taurus, and its lord **Venus** (+1) sits in house 5. // House 11 is Gemini, and its lord **Mercury** (-2) sits in house 6.
 ?? What does the sales check say? :: Saturn, the lord of 7, is Strong and sits in the house of cash. So customers are steady and they do pay.
@@ -53,6 +81,19 @@ A chartered accountant and a lawyer should prepare it.
 ?? Should he take a partner to clear his loans? :: A partner should come for skill or customers, and not to pay old loans. The old loans must be shown in writing before anyone joins.
 ## Quick guide: Chapter 21
 %flow House 7::Customers come. > House 10::Work is done. > House 11::Profit is made. > House 2::Cash stays.
-- Read cash and profit separately.
-- A crowded house 7 asks for written roles.
-- A partner's chart never proves honesty.
+===
+## The remedies for this topic
+These lines belong to the fixed set of this course. Choose from them, and tell the client the reason as well.
+!rem business-lines | A business or a partner needs clear lines. The lord of house 10 sits in house 6, 8 or 12, or a malefic presses house 7 or house 10. :: The business gets its own account, written terms and one page of profit and loss each month. A new cost is added only after three months with a profit. If the client wishes, the client can also say a short prayer to Ganesha at the workplace on Wednesday. ~w The page shows the truth early, when a mistake is still small. Written terms protect the friendship as well as the money. ~d Do it every month for one year. ~! A chartered accountant checks taxes and written terms. ^ Brihat Parashara Hora Shastra 24.114 to 24.120; Common tradition; Modern practice
+!together The lords of 2, 9, 10 and 11 are all Strong. The lord of 10 is in house 7 :: The person can become successful in business, and a partnership brings profit. ^ Phalit Jyotish ka Saiddhantik Gyan; How to Judge a Horoscope, volume 2, by B. V. Raman, page 247
+!together The lord of 10 is in house 6 with malefics. Rahu is in house 2, and Jupiter looks at house 2 :: Disputes and staff costs reduce the profit, and friends still bring good earnings. Write the terms first. ^ Modern practice; How to Judge a Horoscope, volume 1, by B. V. Raman, page 90
+!together The lord of 1 is in house 12. Mercury is linked with house 10 :: A business under the person's own name needs a small start, and trade itself suits the person. ^ How to Judge a Horoscope, volume 1, by B. V. Raman, page 32; Jataka Parijata 15.66
+!together The support is at least double the pressure :: Say that the business can earn. Add the pressure as a small warning. ^ Modern practice
+!together The pressure is at least double the support :: Say that the business needs a small start and lower costs. Then name the support that is still there. ^ Modern practice
+!together Support and pressure are close to each other :: Both are true. Say the bigger side first, and let the period show when each side comes. ^ Modern practice
+!mistake Sales and profit are read as one thing. :: Read house 7 for sales, and compare house 11 with house 12 for profit.
+!mistake A partnership starts without a paper. :: Write the capital, the profit, the signatures and the way to leave.
+!mistake The job ends as soon as the chart supports business. :: Start small beside the job, and check the cash first.
+!point Read cash and profit separately.
+!point A crowded house 7 asks for written roles.
+!point A partner's chart never proves honesty.

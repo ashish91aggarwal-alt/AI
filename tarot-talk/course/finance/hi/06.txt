@@ -37,14 +37,54 @@ House [[hemmed|dono side se dabaav mein, kyunki usse pehle wale aur baad wale ho
 Asha ke house 11 ko raahat hai. Wahan badhta Chandra baitha hai, aur Guru ki nazar bhi hai. Isliye unki income time par aati hai, par khulkar nahi badhti. Pehle wala Shani lambi duty dikhata hai, aur baad wala Ketu aisa paisa dikhata hai jo pata chale bina nikal jaata hai.
 !tip House ke dono side benefic hon to house protected hota hai. Uttara Kalamrita 4.11 mein ise house ka support gina gaya hai.
 ===
+## Har exchange ka paise mein matlab
+%list exchange-a
+!if {L1<>L2} Lagna aur house 2 ke lords ka exchange hai :: Paisa aam se kam mehnat mein aata hai. ^ Jataka Parijata 11.56 =+3
+!if {L1<>L11} Lagna aur house 11 ke lords ka exchange hai :: Apni mehnat se bada gain aata hai. ^ Brihat Parashara Hora Shastra 22.8 =+3
+!if {L2<>L5} House 2 aur 5 ke lords ka exchange hai :: Achhi samajh se savings banti hai. ^ Bhavartha Ratnakara 2.1 =+3
+!if {L2<>L9} House 2 aur 9 ke lords ka exchange hai :: Luck aur bade log savings ko support karte hain. ^ Brihat Parashara Hora Shastra 36.25 se 36.26 =+3
+!if {L2<>L11} House 2 aur 11 ke lords ka exchange hai :: Income aur savings ek doosre ko support karte hain. ^ Brihat Parashara Hora Shastra 13.4 =+3
+!if {L4<>L11} House 4 aur 11 ke lords ka exchange hai :: Vehicle aate hain. ^ Brihat Parashara Hora Shastra 15.10 se 15.14 =+3
+!if {L4<>L9} House 4 aur 9 ke lords ka exchange hai :: Luck aur vehicle aate hain. ^ Bhavartha Ratnakara 4.10 =+3
+!if {L1<>L4} Lagna aur house 4 ke lords ka exchange hai :: Ghar aur vehicle aate hain. ^ Bhavartha Ratnakara 4.13 aur Jataka Tattva F.81 =+3
+!if {L4<>L5} House 4 aur 5 ke lords ka exchange hai :: Luck aur vehicle aate hain. ^ Bhavartha Ratnakara 4.12 =+3
+!if {L5<>L9} House 5 aur 9 ke lords ka exchange hai :: Achhi samajh aur luck ek doosre ko support karte hain. ^ Bhavartha Ratnakara 4.14 =+3
+!if {L5<>L11} House 5 aur 11 ke lords ka exchange hai :: Ideas aur income ek doosre ko support karte hain. ^ Bhavartha Ratnakara 4.15 =+3
+!if {L3<>L11} House 3 aur 11 ke lords ka exchange hai :: Bhai behen kamaane mein help karte hain. ^ Brihat Parashara Hora Shastra 22.10 =+3
+!if {L6<>L11} House 6 aur 11 ke lords ka exchange hai :: Income mein loss ka risk hota hai, isliye contract dhyan se padhiye. ^ Brihat Parashara Hora Shastra 17.26 =-3
+!if {L9<>L11 or L9+L11} House 9 aur 11 ke lords ka exchange hai, ya dono saath hain :: Gaya hua paisa wapas aata hai. ^ Sarvartha Chintamani 7.101 se 7.102 =+3
+!if House 1, 2, 4, 5, 7, 9, 10 aur 11 mein se kisi do ke lords ka exchange hai :: Yeh helpful exchange hai, aur paisa aur aaraam deta hai. ^ Phaladeepika 6.34 =+3
+## Paise ka house do planets ke beech mein ho
+%list exchange-b
+!if House 11 ya uska lord do benefics ke beech mein hai :: Gains safe rehte hain. ^ Sarvartha Chintamani 8.39 se 8.44 =+3
+!if House 4 do malefics ke beech mein hai :: Ghar ya zameen sambhaalna mushkil hota hai. ^ Bhavartha Ratnakara 13.12 =-2
+## Special combinations
+%list exchange-combos
+!combo {L1<>L9 & Jupiter+L1 or L1<>L9 & Jupiter>L1 or L1<>L9 & Jupiter+L9 or L1<>L9 & Jupiter>L9} Lagna aur house 9 ke lords ka exchange hai, aur Guru unke saath hai ya nazar daalta hai :: Achha luck lambe time tak rehta hai. ^ Jataka Parijata 11.21 =+4
+!combo {L2<>L12 & L1@6 & L1+malefic} House 2 aur 12 ke lords ka exchange hai, aur Lagna ka lord house 6 mein malefic ke saath hai :: Paisa court ke kharch mein jaata hai. ^ Jataka Tattva D.77 =-4
+!combo {L4<>L10 & Mars=strong} House 4 aur 10 ke lords ka exchange hai, aur Mangal Strong hai :: Upjaau zameen aati hai. ^ Jataka Tattva F.103 =+4
+!combo {L7<>L9 & Venus+L9} House 7 aur 9 ke lords ka exchange hai, aur Shukra house 9 ke lord ke saath hai :: Paisa aur luck spouse ke through aate hain. ^ Sarvartha Chintamani 7.95 se 7.96 =+4
+## Ek kundli par karke dekhte hain
+%kundli s=250 chart=joseph hl=2y,5g || **Joseph.** // Shukra house 2 aur 9 ka lord hai, aur Shani house 5 ka lord hai. // Shukra Shani ke sign mein hai, aur Shani Shukra ke sign mein hai. // Isliye ek exchange teen houses ko jodta hai.
+%reading chart=joseph ch=6
+!example "Joseph ji, aapki savings planning aur achhi salah se badhti hain. Isliye pehle decide kijiye, plan likhiye, aur phir paisa lagaiye."
+===
 ## Practice
 %kundli s=290 chart=joseph hl=2y,5g || **Joseph** ka Lagna Virgo hai. // House 2 aur house 5 dekhiye. // Unke lord likhiye, aur dekhiye ki woh kahan baithe hain.
 ?? Kya Joseph ki kundli mein exchange hai, aur kin houses ka? :: Haan. House 2 Libra hai, aur uska lord Shukra house 5 mein hai. House 5 Capricorn hai, aur uska lord Shani house 2 mein hai. Isliye house 2 aur 5 ka exchange hai.
 ?? Yeh teen mein se kaun sa type hai? :: Yeh helpful exchange hai, kyunki dono houses 28 wale group ke hain. Bhavartha Ratnakara 2.1 mein paise ke liye isi jodi ka naam hai.
 ?? Is kundli mein Shani house 6 ka lord bhi hai. Aap kya jodenge? :: Shani house 6 ki duty bhi saath laata hai. Isliye Joseph ka paisa samajh aur lagataar kaam se badhta hai, aur raste mein ek loan aa sakta hai.
 ?? Ek kundli mein house 3 aur house 10 ke lords ne jagah badli hai. Yeh kaun sa type hai? :: Yeh mixed exchange hai, kyunki jodi mein house 3 hai aur house 6, 8 aur 12 nahi hain.
-## Quick guide: Chapter 6
-- Planet jis sign mein baitha hai, us sign ke lord ko check karke exchange dhoondhiye.
-- Pehle house 6, 8 ya 12 dekhiye. Inmein se ek bhi jodi mein ho to exchange difficult hai.
-- House 2 aur 11 ka, ya house 2 aur 5 ka exchange paise ko support karta hai.
-- House hemmed ho to kuch kehne se pehle dekhiye ki andar koi benefic hai ya nahi.
+!together Lagna aur house 9 ke lords ka exchange hai, aur Guru unke saath hai ya nazar daalta hai. House 2 aur 11 ke lords ka exchange hai :: Achha luck tikta hai, aur income aur savings ek doosre ko support karte hain. ^ Jataka Parijata 11.21; Brihat Parashara Hora Shastra 13.4
+!together House 2 aur 11 ke lords ka exchange hai. House 4 do malefics ke beech mein hai :: Income aur savings ek doosre ko support karte hain, par ghar ya zameen sambhaalna mushkil hai. Isliye ghar ka alag fund rakhiye. ^ Brihat Parashara Hora Shastra 13.4; Bhavartha Ratnakara 13.12
+!together House 2 aur 12 ke lords ka exchange hai, aur Lagna ka lord house 6 mein malefic ke saath hai. House 5 aur 11 ke lords ka exchange hai :: Paisa court ke kharch mein jaata hai, par ideas se income ko support milta hai. Nayi saving se pehle jhagda settle kijiye. ^ Jataka Tattva D.77; Bhavartha Ratnakara 4.15
+!together Support pressure se kam se kam double hai :: Boliye ki dono houses ek doosre ki help karte hain. Pressure ko chhoti warning ki tarah boliye. ^ Modern practice
+!together Pressure support se kam se kam double hai :: Boliye ki exchange se rukawat aati hai. Phir jo support bacha hai, use bhi bataiye. ^ Modern practice
+!together Support aur pressure lagbhag barabar hain :: Dono sach hain. Badi side pehle boliye, aur dasha se dekhiye ki kaun si side kab aayegi. ^ Modern practice
+!mistake Ek house mein baithe do planets ko exchange bol dete hain. :: Dekhiye ki dono planets ek doosre ke sign mein baithe hon.
+!mistake Har exchange ko achha bol dete hain. :: Pehle dekhiye ki pair mein house 6, 8 ya 12 to nahi hai.
+!mistake Do malefics ke beech wale house ko andar dekhe bina judge karte hain. :: Bolne se pehle dekhiye ki house ke andar benefic hai ya nahi.
+!point Planet jis sign mein baitha hai, us sign ke lord ko check karke exchange dhoondhiye.
+!point Pehle house 6, 8 ya 12 dekhiye. Inmein se ek bhi jodi mein ho to exchange difficult hai.
+!point House 2 aur 11 ka, ya house 2 aur 5 ka exchange paise ko support karta hai.
+!point House hemmed ho to kuch kehne se pehle dekhiye ki andar koi benefic hai ya nahi.
