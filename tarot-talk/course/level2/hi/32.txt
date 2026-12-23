@@ -1,113 +1,89 @@
-@level 7 | Transits aur yearly chart | Dasha topic batati hai. Transit aur yearly chart months dikhate hain. | five steps mein transit test karna; vedha, latta aur murti use karna; woh months dhoondna jab Guru aur Shani agree karein; yearly chart banana aur padhna
-@ch 32 | Five steps mein transit | Achhe house ka planet bhi block ho sakta hai.
-@can Chandra se transit ginna; blocking house dhoondna; dots aur nakshatras use karna; batana ki transit apna result kab deta hai
->> Basic course mein aapne dekha tha ki slow planet aaj kis sign mein hai. Ab aap test karenge ki kya woh sach mein apna result de sakta hai. Hum 22 December 2026 ka aasmaan use karte hain.
-%data sky_now
-## Kaam ka order
-%steps Dasha dekhiye :: Transit wahi laa sakta hai jo dasha allow kare. || Chandra se giniye :: Kya planet birth Chandra se achhe house mein hai? || Block dekhiye :: Kya blocking house mein koi doosra planet hai? || Dots dekhiye :: Planet ke apne Ashtakavarga mein is sign ke kitne dots hain? || Exact point dekhiye :: Planet birth planet ki degree kab paar karta hai?
+@ch 32 | Conditional dashas aur Kalachakra | Kuch dashas sirf special charts ke liye hain. Unme se ek signs se chalti hai.
+@can eight special dashas ki conditions test karna; unme se ek nikaalna; Chandra ki jagah se chal raha sign nikaalna; sign ko house ki tarah padhna
+>> Purani book kai dasha systems batati hai. Woh yeh bhi batati hai ki har ek kiske liye hai. Condition poori na ho, to us system ko chhod dijiye.
+!rule Brihat Parashara Hora Shastra 46.2-5 :: Aam logon ke liye Vimshottari sabse suitable dasha hai. Baaki special cases ke liye hain.
+## Conditions
+| Dasha | Total years | Kab use karein |
+| Shodashottari | 116 | Lagna Chandra ki hora mein ho aur birth dark half ka ho, ya Lagna Surya ki hora mein ho aur birth bright half ka ho. |
+| Dwadashottari | 112 | Lagna Shukra ke Navamsha mein aata ho. |
+| Panchottari | 105 | Lagna Cancer ho, aur Dwadashamsha bhi Cancer mein aata ho. |
+| Shatabdika | 100 | Lagna vargottama ho. |
+| Chaturashiti-sama | 84 | House 10 ka lord house 10 mein baitha ho. |
+| Dwisaptati-sama | 72 | House 1 ka lord house 1 ya 7 mein baitha ho. |
+| Shashtihayani | 60 | Surya house 1 mein baitha ho. |
+| Shattrimsha-sama | 36 | Birth din mein Surya ki hora mein ho, ya raat mein Chandra ki hora mein ho. |
+^ Brihat Parashara Hora Shastra 46.24-43
+Hora D2 chart wala sign ka aadha hissa hai.
 ===
-## Achhe houses aur blocking houses
-[[vedha|block: ek fixed house ka doosra planet transit ka achha result rok deta hai]] gate ke saamne khadi car ki tarah kaam karta hai. Table Chandra se achhe houses deti hai. Arrow ke baad wala number blocking house hai, woh bhi Chandra se gina hua.
-| Planet | Achha house → blocking house |
-| Surya | 3→9, 6→12, 10→4, 11→5 |
-| Chandra | 1→5, 3→9, 6→12, 7→2, 10→4, 11→8 |
-| Mangal | 3→12, 6→9, 11→5 |
-| Budh | 2→5, 4→3, 6→9, 8→1, 10→8, 11→12 |
-| Guru | 2→12, 5→4, 7→3, 9→10, 11→8 |
-| Shukra | 1→8, 2→7, 3→1, 4→10, 5→9, 8→5, 9→11, 11→3, 12→6 |
-| Shani | 3→12, 6→9, 11→5 |
-| Rahu aur Ketu | 3→12, 6→9, 11→5 |
-^ Phaladeepika, Chapter 26
-Three pairs ek doosre ko kabhi block nahi karte: Surya aur Shani, Chandra aur Budh, aur Rahu aur Ketu.
-!tip Rule ulti direction mein bhi help karta hai. Ek planet blocking house mein ho aur doosra planet achhe house mein ho, to mushkil result bhi ruk jaata hai. Ise reverse vedha kehte hain.
+### Order aur years
+Pehle nakshatra se birth nakshatra tak giniye. Jahan ulta likha ho, wahan ulta giniye. Lords ke number se divide kijiye. Remainder pehla lord batata hai.
+| Dasha | Ginti | Lords aur years |
+| Shodashottari | Pushya se birth tak giniye aur 8 se divide kijiye. | Surya 11, Mangal 12, Guru 13, Shani 14, Ketu 15, Chandra 16, Budh 17 aur Shukra 18. |
+| Dwadashottari | Birth se Revati tak giniye aur 8 se divide kijiye. | Surya 7, Guru 9, Ketu 11, Budh 13, Rahu 15, Mangal 17, Shani 19 aur Chandra 21. |
+| Panchottari | Anuradha se birth tak giniye aur 7 se divide kijiye. | Surya 12, Budh 13, Shani 14, Mangal 15, Shukra 16, Chandra 17 aur Guru 18. |
+| Shatabdika | Revati se birth tak giniye aur 7 se divide kijiye. | Surya 5, Chandra 5, Shukra 10, Budh 10, Guru 20, Mangal 20 aur Shani 30. |
+| Chaturashiti-sama | Swati se birth tak giniye aur 7 se divide kijiye. | Surya, Chandra, Mangal, Budh, Guru, Shukra aur Shani ke 12-12 saal hain. |
+| Dwisaptati-sama | Mula se birth tak giniye aur 8 se divide kijiye. | Surya, Chandra, Mangal, Budh, Guru, Shukra, Shani aur Rahu ke 9-9 saal hain. |
+| Shashtihayani | Nakshatras three aur four ke groups mein diye gaye hain. | Guru, Surya aur Mangal ke 10-10 saal hain. Chandra, Budh, Shukra, Shani aur Rahu ke 6-6 saal hain. |
+| Shattrimsha-sama | Shravana se birth tak giniye aur 8 se divide kijiye. | Chandra 1, Surya 2, Guru 3, Mangal 4, Budh 5, Shani 6, Shukra 7 aur Rahu 8. |
 ===
-## Step by step: 22 December 2026 ko Rohan
-Unka Chandra Virgo mein hai. Is ginti mein Virgo house 1 hai.
-| Planet | Sign | Chandra se house | Achha hai? | Block |
-| Surya | Sagittarius | 4 | Nahi | Koi nahi |
-| Mangal | Leo | 12 | Nahi | Koi nahi |
-| Budh | Sagittarius | 4 | Haan | House 3 khaali hai, isliye yeh free hai. |
-| Guru | Leo | 12 | Nahi | Koi nahi |
-| Shukra | Libra | 2 | Haan | House 7 mein Shani hai, isliye Shukra blocked hai. |
-| Shani | Pisces | 7 | Nahi | Koi nahi |
-| Rahu | Capricorn | 5 | Nahi | Koi nahi |
-| Ketu | Cancer | 11 | Haan | House 5 mein Rahu hai, lekin yeh pair kabhi block nahi karta. |
-**Padhiye.** Budh papers, ghar aur calls mein help karta hai. Shukra paisa aur sweet words laata, lekin Shani use rokta hai. Isliye koi payment late ho sakti hai. House 12 mein Guru aur Mangal paisa aur neend lete hain. Unhe naye saal se pehle ke din calm rakhne chahiye.
-### Ab dots dekhiye
-%data kak_rohan
-22 December ko Pisces ke Shani ke paas dot nahi hai. Shani ke Ashtakavarga mein poore sign ke sirf 2 dots hain. Uska transit duty deta hai aur reward kam. Leo ke Guru ke 5 dots hain. House 12 achha house nahi hai, phir bhi 5 dots result ko soft karte hain: kharch ka purpose achha hai.
-!rule Phaladeepika 23.20 :: Total Ashtakavarga mein 28 se zyada dots wale sign se transit achhe results deta hai. Dots kam hon, to trouble usi hisaab se badhta hai.
+## Step by step: Rohan ki Shodashottari
+%steps Condition test kijiye :: Lagna Gemini ke 18°56' par hai. Odd sign mein doosra half Chandra ki hora hai. Chandra Surya se lagbhag 308 degrees aage hai, isliye dark half hai. Condition poori hoti hai. || Pushya se Chitra tak giniye :: Pushya 1, Ashlesha 2, Magha 3, Purva Phalguni 4, Uttara Phalguni 5, Hasta 6, Chitra 7. || Pehla lord nikaaliye :: 7 Budh hai, jiske 17 saal hain. || Birth par kitna bacha hai :: 17 saal ka 60 per cent 10.2 saal hai, isliye Budh February 2007 mein khatam hota hai. || Agle lords jodiye :: Shukra ke 18 saal February 2025 tak hain. Surya ke 11 saal February 2036 tak hain.
+### Rohan ke liye valid saare systems
+%data cond_rohan
+**Padhiye.** Surya do baar aata hai. Woh house 3 ka lord hai aur house 6 mein baitha hai. Chandra ek baar aata hai aur house 4 mein baitha hai. In saalon mein mehnat, service aur competition hain. Yeh unke houses 3 aur 6 ke exchange se milta hai. Conditional dashas ek baat jodti hain: career ka naya step woh hard work se kamaate hain.
+!tip Normal consultation ke liye Vimshottari aur ek doosra system kaafi hain. Conditional dashas padhai mein use kijiye, ya tab jab dono main systems agree na karein.
 ===
-## Chandra se har house mein slow planets kya karte hain
-| House | Guru | Shani | Rahu |
-| 1 | Kharch aur jagah ka change aate hain. | Heavy kaam aur thakaan aate hain. | Direction saaf nahi rehti. |
-| 2 | Paisa aur family ki khushi aate hain. | Paisa tight rehta hai. | Insaan bina soche bolta hai. |
-| 3 | Kaam mein rukawat aati hai. | Gain aur himmat aate hain. | Himmat aur success aate hain. |
-| 4 | Ghar mein bechaini aati hai. | Ghar mein pressure aata hai. | Ghar mein bechaini aati hai. |
-| 5 | Bachche, learning aur khushi aate hain. | Plans ki chinta aati hai. | Choices confused rehti hain. |
-| 6 | Kaam aur chhote debts aate hain. | Rivals weak hote hain. | Rivals weak hote hain. |
-| 7 | Shaadi, travel aur respect aate hain. | Partnership mein doori aati hai. | Ajeeb partners aate hain. |
-| 8 | Thakaan aur delay aate hain. | Slow change aata hai. | Dar aur secrets aate hain. |
-| 9 | Luck aur progress aate hain. | Belief mein doubt aata hai. | Belief mein doubt aata hai. |
-| 10 | Post ka change aata hai. | Kaam zyada aur tareef kam milti hai. | Achanak kaam aata hai. |
-| 11 | Gain aata hai aur wish poori hoti hai. | Gain aur position aate hain. | Naye fields se gain aata hai. |
-| 12 | Kharch aur travel aate hain. | Kharch badhta hai aur neend kam hoti hai. | Foreign jagah aur kharch aate hain. |
-^ Phaladeepika, Chapter 26, careful words mein
-## Sign ka kaun sa part count hota hai?
-Planet poore sign mein barabar kaam nahi karta.
-| Planets | Sign ka sabse strong part |
-| Surya aur Mangal | Pehle 10 degrees sabse strong hain. |
-| Guru aur Shukra | Beech ke 10 degrees sabse strong hain. |
-| Chandra aur Shani | Last 10 degrees sabse strong hain. |
-| Budh aur Rahu | Poora sign barabar kaam karta hai. |
-^ Phaladeepika, Chapter 26
+## Kalachakra: signs ki dasha
+[[Kalachakra dasha|aisa dasha system jisme periods signs ke hote hain aur jo Chandra ke pada se nikalta hai]] mein period sign ka hota hai, planet ka nahi. Chandra ka exact pada sab kuch decide karta hai. Isliye birth time kuch minutes tak exact hona chahiye.
+!rule Brihat Parashara Hora Shastra 46.52-93 :: Har pada mein nine signs ki ek row hai. Sign ke years uske lord se aate hain.
+| Lord | Surya | Chandra | Mangal | Budh | Guru | Shukra | Shani |
+| Ek sign ke years | 5 | 21 | 7 | 9 | 10 | 16 | 4 |
+### Kaun sa group?
+| Group | Nakshatras |
+| A | Ashwini, Krittika, Punarvasu, Ashlesha, Hasta, Swati, Mula, Uttara Ashadha, Purva Bhadrapada aur Revati. |
+| B | Bharani, Pushya, Chitra, Purva Ashadha aur Uttara Bhadrapada. |
+| C | Rohini, Magha, Vishakha aur Shravana. |
+| D | Mrigashira, Ardra, Purva Phalguni, Uttara Phalguni, Anuradha, Jyeshtha, Dhanishta aur Shatabhisha. |
+Groups A aur B aage chalte hain. Groups C aur D peeche chalte hain.
+### Nine signs ki rows
+Signs numbers mein likhe hain. 1 Aries hai aur 12 Pisces hai.
+%data kalrows
 ===
-## Lords ke transits
-Yeh method easy aur useful hai. Yeh Chandra se nahi, houses ke lords se ginta hai.
-!rule Phaladeepika 16.31-32 :: House apna result tab deta hai jab house 1 ka lord us house ke lord se trikona mein se guzre. Guru jab us lord ke sign ya Navamsha sign se trikona mein se guzre, tab bhi achhe results aate hain.
-%steps House chuniye :: Rohan shaadi ke baare mein poochhte hain: house 7. || Uska lord nikaaliye :: Woh Sagittarius mein baitha Guru hai. || Three trikona signs likhiye :: Sagittarius, Aries aur Leo. || Guru inse kab guzarta hai? :: Guru 25 January 2027 tak Leo mein hai, aur phir 26 June se 26 November 2027 tak.
-**Rohan ke liye sentence:** "July se November 2027 tak ke months shaadi ki baat ke liye sabse khula time hain." Shukra ki dasha ise support karti hai.
+## Step by step: Rohan
+%steps Group aur pada nikaaliye :: Chandra Chitra ke pada 2 mein hai. Yeh group B ki doosri row hai: 11, 10, 9, 1, 2, 3, 4, 5, 6, total 85 saal. || Pada ka kitna hissa guzar chuka hai? :: Chandra Virgo ke 28°40' par hai. Pada 2 26°40' se shuru hota hai. 3°20' mein se 2 degrees guzar chuke hain, yaani 60 per cent. || Ise years mein badliye :: 85 saal ka 60 per cent 51 saal hai. || Poore signs ghataiye :: Aquarius 4, Capricorn 4, Sagittarius 10, Aries 7, Taurus 16 aur Gemini 9 milkar 50 saal hain. Cancer ka ek saal guzar chuka hai. || Pehla period nikaaliye :: Cancer ke 21 saal hain, isliye birth par lagbhag 20 saal bache hain.
+%data kal_rohan
+Row ke last sign ke baad agle pada ka pehla sign aata hai.
+### Sign ko house ki tarah padhiye
+Sign topic ban jaata hai. Virgo Rohan ka house 4 hai, jisme Chandra aur Rahu hain. 2021 se 2030 tak ghar, property, mother aur mann ki shaanti aage rehte hain. Libra unka house 5 hai, jisme Shukra apne sign mein hai. 2030 se topic bachche, creative kaam aur khushi ban jaata hai.
+| Period ka sign kaun sa house hai | Careful words mein result |
+| 1, 5, 9 | Growth, learning, bachche aur faith aage aate hain. |
+| 2, 11 | Paisa, khaana, family aur friends aage aate hain. |
+| 3, 6 | Himmat, kaam aur competition aage aate hain. |
+| 4, 7, 10 | Ghar, partner aur career aage aate hain. |
+| 8, 12 | Change, kharch aur aaram aage aate hain. |
+^ Brihat Parashara Hora Shastra 46.129-154, short form mein
+### Jumps
+Kuch rows mein agla sign paas wala nahi hota. In jagahon ko jumps kehte hain. Yeh direction ka change dikhate hain.
+| Jump | Example |
+| Frog | Ek sign chhoot jaata hai, jaise Virgo se Cancer. |
+| Monkey | Order peeche mudta hai, jaise aisi row mein Cancer se Leo. |
+| Lion | Yeh lamba jump hai, jaise Pisces se Scorpio ya Sagittarius se Aries. |
+^ Brihat Parashara Hora Shastra 46.96-100
+!caution Jumps ki purani lines girne aur danger ki baat karti hain. Consultation mein kahiye, "Yahan se nayi direction shuru hoti hai." Insaan se kahiye ki un months mein jaldi mein koi step na le.
 ===
-## Latta: nakshatra ko kick
-[[latta|chalte hue planet ke nakshatra se ek ginti, jo birth nakshatra ko touch karti hai]] nakshatras mein gini jaati hai. Chalte hue planet ke nakshatra ko number 1 maaniye.
-| Planet | Ginti | Direction |
-| Surya | 12 | aage |
-| Mangal | 3 | aage |
-| Guru | 6 | aage |
-| Shani | 8 | aage |
-| Budh | 7 | peeche |
-| Shukra | 5 | peeche |
-| Rahu | 9 | peeche |
-| Chandra | 22 | peeche |
-^ Muhurta ki books ki common teaching
-**Example.** Guru Ashlesha mein hai, number 9. Six nakshatras aage giniye: 9, 10, 11, 12, 13, 14. Number 14 Chitra hai. Yeh Rohan ka birth nakshatra hai. Guru 25 January se 26 June 2027 tak Ashlesha mein hai. In months mein unhe sirf bharose par bade contracts sign nahi karne chahiye. Latta chhota sign hai. Woh kabhi akele decide nahi karta.
-===
-## Murti: transit ka metal
-[[murti|transit ka metal, jo planet ke sign badalne ke moment par Chandra ki jagah se liya jaata hai]] dikhata hai ki transit kitna smooth feel hota hai. Woh moment lijiye jab slow planet naye sign mein aata hai. Us moment par Chandra birth Chandra se kis house mein hai?
-| Chandra kis house mein hai | Metal | Result |
-| 1, 6, 11 | Gold | Yeh bahut achha hai. |
-| 2, 5, 9 | Silver | Yeh achha hai. |
-| 3, 7, 10 | Copper | Yeh middle hai. |
-| 4, 8, 12 | Iron | Yeh mushkil hai. |
-^ Transits ki books ki common teaching
-| Entry | Chandra kahan hai | Rohan | Meera | Kabir | Tara |
-| Guru Cancer mein, 25 January 2027 | Leo | Iron | Copper | Gold | Gold |
-| Shani Aries mein, 3 June 2027 | Aries | Iron | Copper | Silver | Silver |
-| Guru Leo mein, 26 June 2027 | Aquarius | Gold | Gold | Copper | Iron |
-| Guru Virgo mein, 26 November 2027 | Libra | Silver | Silver | Copper | Iron |
-**Rohan ko check kijiye.** 3 June 2027 ko Chandra Aries mein hai. Virgo se Aries house 8 hai. House 8 iron hai. Shani bhi unke Chandra se house 8 mein hoga. Dono baatein agree karti hain: June 2027 se unhe aaram, saaf papers aur patience chahiye.
-===
-## Practice: Kabir
-Kabir ka Chandra Leo mein hai. 22 December 2026 ko Guru aur Shani test kijiye.
-**Jawab.** Leo mein Guru unke Chandra se house 1 mein hai. Yeh achha house nahi hai: jagah ka change aur kharch. Unke Guru ke Ashtakavarga mein Leo ke sirf 2 dots hain, isliye support kam hai. Pisces mein Shani unke Chandra se house 8 mein hai, jo slow aur heavy hai. Lekin unke Shani ke Ashtakavarga mein Pisces ke 4 dots hain, isliye duty kuch reward laati hai. Advice yeh hai: job jaldi mein mat badaliye, aur achhi neend lijiye.
-## Quick guide
-| Step | Sawaal | Tool |
-| 1 | Kya dasha ise allow karti hai? | Vimshottari |
-| 2 | Kya Chandra se house achha hai? | Achhe houses |
-| 3 | Kya woh blocked hai? | Vedha |
-| 4 | Kitne dots hain? | Ashtakavarga |
-| 5 | Kaun se months sabse strong hain? | Degree |
-?? Shani Chandra se third house mein hai. Surya twelfth mein hai. Kya Shani blocked hai? :: Nahi. House 12 blocking house hai, lekin Surya aur Shani ek doosre ko kabhi block nahi karte.
-?? Shukra Chandra se house 5 mein hai, aur Mangal house 9 mein hai. Kya hota hai? :: House 5 ke Shukra ke liye house 9 blocking house hai, isliye Shukra poora nahi de paata.
-?? Guru achhe house mein hai, lekin dasha sirf kaam ki baat karti hai. Client shaadi ke baare mein poochhta hai. Aap kya kahenge? :: Akela transit bahut weak hai. Achha result kaam mein zyada dikhta hai.
-?? Sign ke andar Shani kab sabse strong hota hai? :: Woh last 10 degrees mein sabse strong hota hai.
+## Kaun sa system chunein?
+| Sawaal | Main system | Doosra witness |
+| General timing | Vimshottari | Yogini |
+| Rahu house 1 ke lord se angle mein hai | Vimshottari | Ashtottari |
+| Birth time bahut exact hai | Vimshottari | Kalachakra |
+| Special dasha ki condition poori hoti hai | Vimshottari | Wahi special dasha use hoti hai. |
+| Koi khaas saal | Vimshottari | {c36} ka ek saal ka chart use hota hai. |
+!remember Zyada systems se date pakki nahi ho jaati. Lagbhag 10,000 dated events ke ek test mein koi bhi timing method chance se saaf behtar nahi nikla. Timing taiyaari karne aur chunne ke liye use kijiye. Isse kisi ko mat daraiye aur koi promise mat kijiye.
+## Practice
+Chandra Aries ke 5 degrees par hai. Group, pada, row aur pehla Kalachakra period nikaaliye.
+**Jawab.** Aries ke 5 degrees Ashwini ka pada 2 hai, kyunki har pada 3°20' ka hai. Ashwini group A mein hai. Doosri row 10, 11, 12, 8, 7, 6, 4, 5, 3 hai, total 85 saal. Pada 2 3°20' se shuru hota hai. Chandra 1°40' paar kar chuka hai, yaani aadha. 85 ka aadha 42.5 saal hai. Capricorn 4, Aquarius 4, Pisces 10, Scorpio 7 aur Libra 16 milkar 41 saal hain. Isliye Virgo ke 1.5 saal guzar chuke hain. Virgo ke 9 saal hain, aur birth par 7.5 saal bache hain.
+?? Surya house 1 mein hai. Kaun si special dasha use ho sakti hai? :: Shashtihayani use ho sakti hai.
+?? House 10 ka lord house 10 mein ho, to kaun si special dasha use hoti hai? :: Chaturashiti-sama use hoti hai.
+?? Kalachakra mein Leo ke kitne saal hain? :: 5 saal hain, kyunki Leo ka lord Surya hai.
+?? Birth time sirf ghante tak pata hai. Kya Kalachakra use kar sakte hain? :: Nahi. Ek ghante mein Chandra doosre pada mein jaa sakta hai.

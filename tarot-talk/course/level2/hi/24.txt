@@ -1,87 +1,81 @@
-@ch 24 | Chandra, Surya aur five great planets ke yogas | Yoga ka naam lene se pehle use test karna seekhiye.
-@can yoga ki strength test karna; Chandra aur Surya ke aas-paas ke yogas dhoondna; five great planets ke yogas judge karna; batana ki yoga apna result kab deta hai
->> Yoga ek fixed pattern hai jiska ek fixed result hai. Sabse famous yogas aapne basic course mein dekhe the. App ek insaan ke liye fifty yogas dikha sakti hai. Unme se zyada weak hote hain. Is chapter mein aap unhe alag karna seekhenge.
-## Yoga ke five tests
-%steps Test 1: kya pattern exact hai? :: Rule ko word by word padhiye. || Test 2: kya planets strong hain? :: Score card aur Shadbala use kijiye. Combust ya debilitated planet yoga ko weak karta hai. || Test 3: kin houses mein? :: Angle aur trikona houses help karte hain. Houses 6, 8 aur 12 result ko andar ki taraf modte hain ya late karte hain. || Test 4: kya hard planets use touch karte hain? :: Shani, Mangal, Rahu ya house 6, 8 ya 12 ka lord use rok sakta hai. || Test 5: kya uski dasha aati hai? :: Result sabse saaf un planets ki dasha ya antardasha mein dikhta hai jo yoga banate hain.
-| Kitne tests pass | Client ke liye words |
-| 5 | "Yeh pattern poora hai. Yeh aapki life mein saaf dikhta hai." |
-| 3 ya 4 | "Yeh gift aapke paas hai. Ise mehnat aur sahi time chahiye." |
-| 1 ya 2 | "Yeh ek chhota hint hai." Is par jawab mat banaiye. |
-!rule Brihat Parashara Hora Shastra 41.17 :: Har yoga ko is se toliye ki uske planets favourable hain ya nahi, aur woh kitne strong hain.
+@ch 24 | Nakshatras ko gehraai se samajhna | Birth nakshatra sirf ek naam nahi hai. Woh kaam, achhe din aur special stars batata hai.
+@can birth nakshatra ko uski verse aur uske kind se padhna; days aur dashas ke liye nine taras use karna; special stars dhoondna; kisi task ke liye nakshatra chunna
+>> Aap 27 nakshatras, unke lords aur four padas jaante hain. Yeh chapter four tools jodta hai jo aap roz use kar sakte hain.
+## Tool 1: purani verses mein birth nakshatra
+Chandra ka nakshatra nature aur gifts batata hai. Yeh lines sixth century ki ek book se hain.
+%data bsnak
+^ Brihat Samhita, Chapter 101, careful words mein. Jahan verse mushkil hai, wahan sirf task diya gaya hai.
+!tip Line padhiye, phir nakshatra ke lord ko dekhiye. Lord strong ho, to gift jaldi dikhta hai. Lord weak ho, to insaan use practice se seekhta hai.
 ===
-## Chandra ke aas-paas ke yogas
-Chandra se second aur twelfth sign dekhiye. Surya, Rahu aur Ketu count nahi hote.
-| Yoga | Pattern | Careful words mein result |
-| Sunapha | Chandra se second mein planet hai. | Insaan apni mehnat se kamata hai aur samajhdaari ke liye respect paata hai. |
-| Anapha | Chandra se twelfth mein planet hai. | Insaan ke manners aur naam achhe hote hain, aur woh simple cheezon mein khush rehta hai. |
-| Durudhara | Dono sides par planets hain. | Comfort, vehicles aur helpers aate hain, aur insaan ko dena pasand hai. |
-| Kemadruma | Kisi side par planet nahi hai. | Insaan akela feel karta hai aur use support banana padta hai. |
-^ Phaladeepika 6.5-7 aur Brihat Parashara Hora Shastra 37.7-10
-**Planet ko bhi padhiye.** Guru wala Sunapha Mangal wale Sunapha se alag hai. Planet ki nature use kijiye.
-### Kemadruma kab cancel hota hai
-Yeh word bahut logon ko daraata hai. Books saaf exceptions deti hain. Ek kaafi hai.
-- Chandra ke saath koi planet baitha hai.
-- Chandra se angle house mein koi planet baitha hai.
-- Chandra Lagna se angle house mein baitha hai.
-^ Phaladeepika 6.5
-%kundli s=260 lagna=5 t=7:Chandra,Surya;11:Guru;5:Mangal,Shani;6:Budh,Shukra,Rahu;12:Ketu || **Nisha.** Chandra Surya ke saath house 7 mein hai. Usse pehle wale sign mein Budh aur Shukra hain. // Yeh Anapha hai. Chandra se twelfth sign ke planets unhe achhe manners aur helpful friends dete hain.
-### Chandra ke four aur patterns
-| Yoga | Pattern | Careful words mein result |
-| Gajakesari | Guru Chandra se house 1, 4, 7 ya 10 mein hai. | Judgement, bolna aur respect achhe hote hain. |
-| Adhi | Benefics Chandra se houses 6, 7 aur 8 mein hain. | Insaan lead karta hai aur log bharosa karte hain. |
-| Shakata | Chandra Guru se house 6, 8 ya 12 mein hai. | Luck wheel ki tarah upar aur neeche jaata hai. |
-| Vasumat | Saare benefics Chandra ya Lagna se houses 3, 6, 10 aur 11 mein hain. | Savings saalon ke saath badhti hain. |
-^ Phaladeepika 6.14-20 aur Brihat Parashara Hora Shastra 37.5-6
-!tip Chandra Lagna se angle house mein ho, to Shakata cancel ho jaata hai. Geeta ka yahi case hai. Kavita ka Shakata hai aur unka Chandra house 8 mein apne sign mein hai. Unhe batayiye ki unka luck har baar wapas aata hai.
+## Tool 2: nine taras
+Birth nakshatra se doosre nakshatra tak giniye. Number batata hai ki dono kitna agree karte hain. Ise [[tarabala|nakshatra ka support, jo birth nakshatra se nine-nine ke groups mein gina jaata hai]] kehte hain.
+%steps Giniye :: Birth nakshatra ko 1 maankar shuru kijiye. || 9 se divide kijiye :: Remainder rakhiye. Remainder 0 ko 9 maaniye. || Name padhiye :: Table use kijiye.
+%data tara_rohan
+**Example.** 22 December 2026 ko Chandra subah 10:45 par Rohini mein aata hai. Chitra se Rohini tak ginti 18 hai. 18 ÷ 9 ka remainder 0 hai, jise 9 maante hain. Tara Ati Mitra hai, yaani bahut achha friend. Baaki din meeting ke liye achha hai.
+### Ise kahan use karein
+| Use | Kaise |
+| Achha din | Birth nakshatra se us din ke nakshatra tak giniye. |
+| Achha saal | Us nakshatra tak giniye jahan se Guru ya Shani guzar raha hai. |
+| Dasha | Us nakshatra tak giniye jahan dasha lord birth chart mein baitha hai. |
+| Do log | Ek birth nakshatra se doosre tak giniye. Yeh gun milan ka Tara kuta hai. |
+!rule Atharvana Jyotisha 9.10 :: Nine ke har group mein pehla, third, fifth aur seventh star chhod dijiye. Apne tasks baaki stars par kijiye.
+Astrologers yahi rule dasha ke liye bhi use karte hain. Third, fifth ya seventh tara wala dasha lord baaki taras wale lord se zyada care maangta hai.
+**Rohan ka dasha lord.** Guru Purva Ashadha mein baitha hai. Chitra se ginti 7 hai, jo Vadha hai. Guru ka period achhi cheezein deta hai, aur discipline bhi maangta hai. Yeh {c18} ke Avayogi wale lesson se milta hai.
+!caution Vadha word ka matlab maarna hai. Client ke saamne yeh word kabhi use mat kijiye. Kahiye, "Yeh star care maangta hai."
 ===
-### Chandra aur Surya
-Surya se Chandra tak giniye.
-| Surya se Chandra | Name | Matlab |
-| 1, 4, 7, 10 | Adhama | Paisa aur aaram shuru mein kam hote hain, isliye apni mehnat chahiye. |
-| 2, 5, 8, 11 | Sama | Middle result aata hai. |
-| 3, 6, 9, 12 | Varishtha | Paisa, learning aur skill aasaani se aate hain. |
-^ Phaladeepika 6.14 aur 6.18
-Akeli yeh list weak hai, kyunki har line millions of log share karte hain. Ise chhote extra ki tarah use kijiye.
+@@EN ### Join the tara with the right planet
+@@EN The Moon is not the only planet that you can count. Every task has its own planet. Count from the birth nakshatra to the nakshatra where this planet stands on the day. Tara 2, 4, 6, 8 and 9 support the task.
+@@EN | Planet | Tasks | How long a nakshatra lasts |
+@@EN | Sun | Office visits, a check-up, the father | About 13 days |
+@@EN | Moon | A family matter, a payment, a talk about feelings | About 1 day |
+@@EN | Mars | A purchase of land, a repair, a sports contest | About 3 weeks |
+@@EN | Mercury | A launch, an exam, a contract, a journey for trade | 1 to 2 weeks |
+@@EN | Jupiter | Higher study, pilgrimage, a teacher | 2 to 6 months |
+@@EN | Venus | A wedding, a purchase of clothes, a work of art | About 11 days |
+@@EN | Saturn | A new job, a building, a long contract | About 13 months |
+@@EN ^ Modern practice
+@@EN %steps Name the task :: Rohan wants to begin an online course in the last days of 2026. Mercury is the planet of study. || Find the nakshatra of the planet :: On 22 December 2026 Mercury enters Mula, and it stays there until 30 December. || Count from the birth nakshatra :: From Chitra to Mula the count is 6. The tara is Sadhaka, and it supports the task. || Add the Moon :: On 26 December the Moon is in Pushya. The count is 22, and 22 ÷ 9 leaves 4, so this tara is good as well. He begins on this day.
+@@EN !caution When a surgery is planned, the doctor names the date. A tara is only a small comfort when the hospital offers two dates.
+## Tool 3: special stars
+Ginti ki kuch jagahon ka apna naam aur apna topic hai.
+%data sstar_rohan
+^ Phaladeepika 26.28 pehle, tenth, nineteenth aur twenty-third star ke naam deti hai. Baaki ginti baad ki lists se aati hai, aur woh lists aapas mein alag hain.
+**Inhe kaise padhein.** Slow planets dekhiye. Jab Shani, Rahu, Ketu ya Mangal special star se guzre, to us topic ko care chahiye. Jab Guru guzre, to us topic ko help milti hai.
+!example Rohan ka work star Dhanishta hai. Rahu April 2027 tak Dhanishta mein hai. Is time mein unhe naye contract ke bina job nahi chhodni chahiye.
+## Tool 4: nakshatra ka kind
+Har nakshatra ek tarah ke kaam ko suit karta hai. Din chunte waqt sabse pehle Chandra ka nakshatra dekhiye.
+%data nakkind
+^ Brihat Samhita 98.6-11 aur Muhurta Chintamani. Fierce aur sharp stars ke liye purani book sirf harsh kaam deti hai, isliye inhe aise tasks ke liye use kijiye jinme force chahiye, jaise cleaning, repair ya kharab aadat chhodna.
 ===
-## Surya ke aas-paas ke yogas
-Surya se second aur twelfth sign dekhiye. Chandra, Rahu aur Ketu count nahi hote.
-| Yoga | Pattern | Benefics ke saath | Malefics ke saath |
-| Vesi | Surya se second mein planet hai. | Insaan sachcha aur calm hota hai. | Insaan ko sharp words control karne hote hain. |
-| Vasi | Surya se twelfth mein planet hai. | Insaan skilful, generous aur famous hota hai. | Memory ya patience ko practice chahiye. |
-| Ubhayachari | Dono sides par planets hain. | Insaan achha bolta hai aur pasand kiya jaata hai. | Naam ki chinta par dhyan dena padta hai. |
-^ Brihat Parashara Hora Shastra 38.1-4 aur Phaladeepika 6.8-10
-!example Budhaditya, yaani Surya ke saath Budh, lagbhag har app dikhati hai. Budh kabhi Surya se door nahi hota, isliye yeh pattern bahut common hai. Ise value tabhi dijiye jab Budh combust na ho aur house achha ho.
-## Five Mahapurusha yogas gehraai se
-[[Mahapurusha yoga|Mangal, Budh, Guru, Shukra ya Shani ka apne ya exalted sign mein house 1, 4, 7 ya 10 mein hona]] strong character dikhata hai. Basic course ne names diye the. Yahan aap inhe grade karna seekhenge.
-| Yoga | Planet | Signs | Character |
-| Ruchaka | Mangal | Aries, Scorpio, Capricorn | Insaan brave aur active hota hai, aur apne kaam par proud hota hai. |
-| Bhadra | Budh | Gemini, Virgo | Insaan clever hota hai, achha bolta hai aur relatives ki help karta hai. |
-| Hamsa | Guru | Sagittarius, Pisces, Cancer | Insaan wise aur kind hota hai, aur achhe log uski respect karte hain. |
-| Malavya | Shukra | Taurus, Libra, Pisces | Insaan steady aur charming hota hai, aur use comfort aur family ki khushi milti hai. |
-| Shasha | Shani | Capricorn, Aquarius, Libra | Insaan patience wala leader hota hai, aur uske kai helpers hote hain. |
-^ Phaladeepika 6.1-4
-!rule Phaladeepika 6.4 :: Yahi yogas Chandra se bhi gine jaate hain. ~~ Jo yoga sirf Chandra se banta hai, woh public se zyada mann mein aur ghar par dikhta hai.
-### Grade kijiye
-%steps House :: House 10 aur house 1 public mein sabse zyada dikhte hain. House 7 partnership mein aur house 4 ghar par dikhta hai. || Combustion aur retrograde motion :: Combust planet character deta hai, lekin naam nahi. Retrograde planet naam baad mein deta hai. || Company :: Usi house ka doosra planet apna topic mila deta hai. || Navamsha :: D9 mein achha sign result ko old age tak rakhta hai. || Dasha :: Dekhiye ki planet ka period kab aata hai.
-**Rohan ka Hamsa yoga.** Guru Sagittarius mein, house 7 mein hai.
-| Test | Result |
-| Pattern | Yeh exact hai. Guru angle house mein apne sign mein hai. |
-| Strength | Score card strong hai. Shadbala thoda kam hai. |
-| House | House 7 ise partnership mein aur clients ke saath dikhata hai. |
-| Hard touch | Mangal ise nahi dekhta. Shani ise house 10 se dekhta hai, isliye yeh delay ke saath aata hai. |
-| Dasha | Guru ka apna period 2019 se 2035 tak chalta hai. |
-**Client se sentence:** "Aapke paas achhi judgement ka gift hai, aur aapko achhi advice bhi milti hai. Yeh sabse zyada tab kaam karta hai jab aap ek time par ek insaan ke saath baithte hain. In saalon mein ise use karne ka sahi time hai."
+### Dekhne ki three directions
+Ek aur list batati hai ki nakshatra kis taraf dekhta hai.
+| Dekhta hai | Nakshatras | Kis kaam ke liye achha |
+| Upar | Rohini, Ardra, Pushya, Uttara Phalguni, Uttara Ashadha, Shravana, Dhanishta, Shatabhisha aur Uttara Bhadrapada. | Yeh roof, upar ke floors, planting aur nayi post ke liye achhe hain. |
+| Neeche | Bharani, Krittika, Ashlesha, Magha, Purva Phalguni, Vishakha, Mula, Purva Ashadha aur Purva Bhadrapada. | Yeh foundation, well, digging aur paisa bachane ke liye achhe hain. |
+| Seedha | Ashwini, Mrigashira, Punarvasu, Hasta, Chitra, Swati, Anuradha, Jyeshtha aur Revati. | Yeh travel, vehicles, roads aur trade ke liye achhe hain. |
+### Nakshatra ko suit karne wala kaam
+Purani lists har star ko logon ke groups se jodti hain. Career ke sawaal mein aap inhe extra hint ki tarah use kar sakte hain. House 10 ke lord ka aur Chandra ka nakshatra dekhiye.
+%data nakwork
+^ Brihat Samhita, Chapter 15, trades ke liye modern words ke saath
+**Rohan.** Unka Chandra Chitra mein hai: design, writing, music, numbers, aankhon ki medicine aur fine cloth. House 10 ka lord Guru Purva Ashadha mein hai: paani, sea travel aur imaandaar log. Design ya writing ke saath advice ka kaam achha fit hota hai.
 ===
+## Paya: birth ka foot
+Families aksar bachche ka paya poochhti hain. Simple rule Lagna se Chandra ka house ginta hai.
+| Chandra ka house | Paya | Traditional matlab |
+| 1, 6, 11 | Gold | Result mixed hota hai, aaram se zyada naam milta hai. |
+| 2, 5, 9 | Silver | Ise sabse zyada pasand kiya jaata hai. |
+| 3, 7, 10 | Copper | Gains apni mehnat se aate hain. |
+| 4, 8, 12 | Iron | Gains delay ke baad aate hain. |
+!caution Classical books mein is rule ki koi verse nahi mili, aur kuch families alag tareeke se ginti hain. Ise tabhi use kijiye jab family poochhe. Iski wajah se kisi bachche ko kabhi unlucky mat kehne dijiye. Rohan ka paya iron hai, aur unka Chandra unke chart ka sabse strong planet hai.
 ## Practice
-%kundli s=270 chart=geeta || **Geeta** ka Lagna Capricorn hai. Mangal Surya ke saath Aries mein, house 4 mein hai. Shani Chandra ke saath Libra mein, house 10 mein hai. // Do Mahapurusha yogas dhoondiye aur unhe grade kijiye.
-**Jawab.** House 4 mein apne sign ka Mangal Ruchaka deta hai. House 10 mein exalted Shani Shasha deta hai. Surya Mangal ke saath hai, isliye combustion ke liye doori dekhiye. Unka Mangal Surya se lagbhag 10 degrees door hai, aur Mangal ki limit 17 degrees hai, isliye woh combust hai. Ruchaka character rakhta hai, lekin naam ka kuch hissa kho deta hai. Mangal aur Shani chart ke aar-paar ek doosre ko dekhte bhi hain. Woh ghar par brave aur kaam par patient hain. Pressure dono taraf se aata hai, isliye aaram aur clear working hours zaroori hain.
+Meera ka Chandra Dhanishta mein hai. Woh us din contract sign karna chahti hain jab Chandra Pushya mein hai. Kya yeh unke liye achha star hai, aur kya yeh achhe kind ka star hai?
+**Jawab.** Dhanishta se Pushya tak ginti 13 hai. 13 ÷ 9 ka remainder 4 hai, jo Kshema hai, yaani well-being ka tara. Pushya light star hai, jo trade aur learning ke liye achha hai. Dono jawab haan hain. Tithi aur hour bhi check kijiye.
 ## Quick guide
-| Kahan se | Ginti | Name |
-| Chandra | signs 2 aur 12 | Sunapha, Anapha, Durudhara |
-| Chandra | signs 6, 7 aur 8 | Adhi |
-| Surya | signs 2 aur 12 | Vesi, Vasi, Ubhayachari |
-| Lagna | houses 1, 4, 7, 10 | Mahapurusha yogas |
-?? Chandra akela hai, aur uske pehle aur baad ke signs khaali hain. Guru Chandra se tenth sign mein hai. Kya yeh Kemadruma hai? :: Pattern hai, lekin cancel ho gaya hai. Guru Chandra se angle house mein hai. Gajakesari yoga bhi hai.
-?? Shukra Pisces mein, house 5 mein hai. Kya yeh Malavya yoga hai? :: Nahi. House 1, 4, 7 ya 10 hona chahiye. Shukra exalted hai aur phir bhi bahut achha hai.
-?? Kisi insaan ka Hamsa yoga hai, aur Guru ki dasha 90 ki age mein aati hai. Aap kya kahenge? :: Character poori life dikhta hai. Strong outer result Guru ki antardashas mein aata hai.
-?? Sunapha ke liye kaun se planets count nahi hote? :: Surya, Rahu aur Ketu count nahi hote.
+| Tara | Client ke liye matlab |
+| 2, 4, 6, 8, 9 | Yeh din aapko support karte hain. |
+| 3, 5, 7 | In dinon mein sirf roz ka kaam kijiye. |
+| 1 | Is din aaram, prayer aur planning kijiye. |
+?? Birth nakshatra se ginti 23 hai. Kaun sa tara hai? :: 23 ÷ 9 ka remainder 5 hai, jo Pratyari hai. Yeh care maangta hai.
+?? Naye ghar mein shift hone ke liye kaun se kind ka nakshatra chunenge? :: Fixed star chuniye, jaise Rohini ya Uttara Phalguni.
+?? Client poochhti hai ki kya uske bete ka iron paya kharab hai. Aap kya kahenge? :: Kahiye ki yeh family custom hai, iske liye koi purani verse nahi mili, aur poora chart decide karta hai.
+?? Rohan course shuru karna chahte hain. Chandra Ashlesha mein hai. Aap kya kahenge? :: Chitra se ginti 23 hai, jo Pratyari hai. Ashlesha sharp star bhi hai. Unhe doosra din chunna chahiye.

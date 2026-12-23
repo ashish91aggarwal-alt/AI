@@ -1,56 +1,50 @@
-@level 6 | Dashas | Dashas show which topic is active. You will go down to the level of a single day, read any pair of planets and compare several dasha systems. | calculate five levels of Vimshottari; read a mahadasha and an antardasha by five questions; use Yogini, Ashtottari and Kalachakra as a second opinion
-@ch 28 | Five levels of Vimshottari | One rule divides a life into years, months, weeks, days and hours.
-@can calculate an antardasha with a short trick; divide it three more times; say how exact the birth time must be
->> You know the mahadasha and the antardasha. The same rule can be used again inside every part. This gives five levels. The third is the [[Pratyantardasha|the third level of Vimshottari, a part of an antardasha]], the fourth is the [[Sookshma dasha|the fourth level of Vimshottari, a part of a pratyantardasha]] and the fifth is the [[Prana dasha|the fifth level of Vimshottari, a part of a sookshma dasha]].
-| Name | Level | Longest part |
-| Mahadasha | 1 | 20 years |
-| Antardasha | 2 | 3 years and 4 months |
-| Pratyantardasha | 3 | 203 days |
-| Sookshma dasha | 4 | 33 days |
-| Prana dasha | 5 | 6 days |
-!rule Phaladeepika 21.2 :: Multiply the length of the larger part by the years of the smaller lord and divide by 120. The first part always belongs to the lord of the larger part. The others follow in the usual order.
-## The order and the years
-%dasha Ketu:7;Venus:20;Sun:6;Moon:10;Mars:7;Rahu:18;Jupiter:16;Saturn:19;Mercury:17
+@ch 28 | Three charts in one: the Sudarshana chakra | See the same planets from the body, the mind and the self.
+@can draw the three circles; judge a house from three sides; find the running year house
+>> Until now you counted houses from the rising sign. You can also count them from the Moon and from the Sun. The [[Sudarshana chakra|one drawing with three circles of houses, counted from the rising sign, the Moon and the Sun]] puts all three together.
+| Circle | Counts from | It shows |
+| Inner | Rising sign | Body, daily life and events. |
+| Middle | Moon | Mind, comfort and how events feel. |
+| Outer | Sun | Self, purpose and respect. |
+!rule Brihat Parashara Hora Shastra 74.4-9 :: The three circles have twelve houses each. The rising sign, the Moon and the Sun each act as house 1. Judge every house by the planets in it.
+!rule Brihat Parashara Hora Shastra 74.18-20 :: Use this method only when the rising sign, the Moon and the Sun are in three different signs. If two of them share a sign, judge from the birth chart.
 ===
-## Step by step: Rohan's next antardasha
-Rohan runs the mahadasha of Jupiter. The antardasha of Venus comes next.
-%steps Multiply the years of both lords :: Jupiter has 16 years and Venus has 20. 16 × 20 = 320. || Read months and days from the result :: Take away the last digit: 32 months. Multiply the last digit by 3 to get days: 0 × 3 = 0. || Write the length :: 32 months are 2 years and 8 months. || Add it to the start :: It starts on 30 December 2026, so it ends on 30 August 2029.
-**A second example.** Jupiter with Sun: 16 × 6 = 96. This gives 9 months and 6 × 3 = 18 days.
-!tip This trick works because an antardasha is the product of the two numbers divided by 120. A year has 12 months, so the product divided by 10 gives months.
-### All nine antardashas of Jupiter
-%data ad_rohan
+## Rohan's three charts
+%kundli s=230 chart=rohan hl=7b || **From the rising sign.** House 7 holds Mercury and Jupiter.
+%kundli s=230 chart=rohan_moon hl=7b || **From the Moon.** House 7 is Pisces with Saturn and Ketu.
+%kundli s=230 chart=rohan_sun hl=7b || **From the Sun.** House 7 is Taurus. It is empty.
 ===
-## The third level
-Take the length of the antardasha in days and use the rule again.
-%steps Change the length into days :: 2 years and 8 months are about 974 days. || Multiply by the years of the smaller lord :: Venus comes first: 974 × 20 = 19,480. || Divide by 120 :: 19,480 ÷ 120 = 162 days. || Add :: 30 December 2026 plus 162 days gives 10 June 2027.
-%data pdv
-!example Rohan asks, "When does my new period really begin to show?" The first part belongs to Venus itself and runs until June 2027. You can say, "The topic of Venus opens slowly in the first half of 2027."
+## How to judge a house from three sides
+%steps Take one house number :: We take house 7 for marriage. || Look at it in each circle :: Planets in the house come first. Then come the planets that look at it. An empty house is judged by its lord. || Count good and hard :: Benefics and the lord of the house help. Malefics press. A malefic in its own or exalted sign does no harm. The Sun is good in house 1. || Join :: Three good answers make a firm statement. Two of three give a likely one.
+^ Brihat Parashara Hora Shastra 74.7-17
+| Circle | House 7 of Rohan | Answer |
+| Rising sign | Mercury and Jupiter are inside, and Jupiter is the lord. | It is good. |
+| Moon | Saturn and Ketu are inside. The lord Jupiter is strong. | It is mixed, with duty and distance. |
+| Sun | The Sun looks at it. The lord Venus is in its own sign. | It is good. |
+**The sentence:** "Life gives you a good partner. In your heart you sometimes feel that you carry a duty alone. Say this aloud. Then the bond stays warm."
+!tip This is the best use of the three circles. The event can be good while the feeling is heavy. Many clients feel understood when you say this difference.
 ===
-## The fourth and the fifth level
-**Sookshma dasha.** The pratyantardasha of Venus has 162 days. The first sookshma dasha is also Venus: 162 × 20 ÷ 120 = 27 days.
-**Prana dasha.** 27 × 20 ÷ 120 = 4.5 days.
-On 22 December 2026 the five levels of Rohan look like this:
-%data d5_rohan
-The five lords are Jupiter, Ketu, Mercury, Jupiter and Rahu. The larger the level, the greater its weight.
-%flow Mahadasha::It gives the theme of many years. > Antardasha::It gives the topic of the year. > Pratyantardasha::It gives the months. > Sookshma and prana::They give days and only colour the mood.
-## How exact must the birth time be?
-The Moon moves about one degree in two hours. An error of 4 minutes in the birth time moves the Moon by about 2 arc minutes. In a mahadasha of Venus this changes all dates by about 20 days.
-| Error in birth time | Shift of the dates | Levels you may use |
-| 1 minute | 2 to 5 days | Use three levels, and the fourth with care. |
-| 5 minutes | 1 to 4 weeks | Use three levels and speak of months. |
-| 15 minutes | 3 weeks to 11 weeks | Use two levels only. |
-| 1 hour | 3 to 10 months | Use the mahadasha, and be careful near its end. |
-!caution A date from the fifth level looks exact, but it is not. Never tell a client, "It will happen on Tuesday." Use levels four and five only for study.
+## The year house
+Every year of life belongs to one house. House 1 rules the first year, house 2 the second, and so on. After twelve years the circle begins again.
+%steps Find the running year :: Rohan became 30 on 6 December 2026, so his 31st year runs. || Divide by 12 :: 31 ÷ 12 leaves 7. A remainder of 0 counts as 12. || Read house 7 in all three circles :: The year is about partnership.
+!rule Brihat Parashara Hora Shastra 74.21-26 :: Each house rules one year. Take it as house 1 of that year. Benefics in houses 1, 4, 5, 7, 8, 9 and 10 from it are good. Malefics are good in houses 3, 6 and 11.
+**Rohan's year.** House 7 becomes house 1 of the year. Mercury and Jupiter sit in it, so the year is good for agreement and partnership. Saturn and Ketu are in the fourth from it, so home needs attention.
+Inside the year each house rules one month in the same way. The first month belongs to house 7, the second to house 8.
+!rule Brihat Parashara Hora Shastra 74.27-28 :: Compare the result with Ashtakavarga. If both agree, the result is full. If they differ, weigh them.
+Rohan's house 7 has only 21 dots. The planets say yes and the dots say "with effort". The year brings a real chance, and he has to work for it.
 ===
-## Practice
-Calculate for a mahadasha of Saturn, which has 19 years.
-1. How long is the antardasha of Mercury?
-2. How long is the antardasha of Moon?
-3. Which antardasha comes first?
-**Answers.** Saturn with Mercury: 19 × 17 = 323. This gives 32 months and 9 days, or 2 years, 8 months and 9 days. Saturn with Moon: 19 × 10 = 190. This gives 19 months. The first antardasha belongs to Saturn itself: 19 × 19 = 361, which is 36 months and 3 days.
-%data md_meera
-Meera's Saturn mahadasha begins on 11 October 2027. Add 36 months and 3 days. Saturn's own antardasha ends in the middle of October 2030.
-?? How long is the antardasha of Rahu in the mahadasha of Venus? :: 20 × 18 = 360. This is 36 months, or 3 years.
-?? Why does the product of the years give months so quickly? :: The rule divides by 120 to get years. A year has 12 months, so you divide by 10 to get months.
-?? A birth time is written as "around 6 in the evening". Which levels do you use? :: Use the mahadasha and, away from its borders, the antardasha.
-?? Which planet rules the first pratyantardasha in the antardasha of Mars? :: Mars.
+## Practice: Meera's work
+%kundli s=230 chart=meera hl=10b || **From the rising sign.**
+%kundli s=230 chart=meera_moon hl=10b || **From the Moon.**
+%kundli s=230 chart=meera_sun hl=10b || **From the Sun.**
+Read house 10 in all three circles.
+**Answer.** From the rising sign, Mars sits in house 10 in Taurus, and the lord Venus sits in house 1 with Jupiter. Work is active and well supported. From the Moon, house 10 is Scorpio. It is empty, and Mars, its lord, looks at it from Taurus. The mind wants independent work. From the Sun, house 10 is Aries. It is empty, and its lord Mars sits in house 11. Purpose turns into gain. All three circles speak of Mars: action, technique and courage. She should not work in a place where every step needs permission.
+## Quick guide
+| Step | Question |
+| 1 | Are the rising sign, the Moon and the Sun in three different signs? |
+| 2 | What does the house say from each of them? |
+| 3 | Do at least two agree? |
+| 4 | Which house rules the running year? |
+?? A person is 24 years old. Which house rules the year? :: The 25th year runs. 25 ÷ 12 leaves 1, so house 1 rules it.
+?? Nisha has the Sun and the Moon in one sign. Can you use this method? :: No. The rule asks for three different signs. Read the birth chart.
+?? From the rising sign house 4 is good, and from the Moon it is under pressure. What do you say? :: The home is good from outside. Inside, the person does not feel at rest there.
+?? Is the Sun in house 1 of the outer circle good or hard? :: It is good. In all other houses the Sun counts as a malefic.
