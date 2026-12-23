@@ -46,6 +46,39 @@ House colours are fixed: 1, 5, 9 green; 4, 7, 10 blue; 6, 8, 12 red; 2, 3, 11 ye
 
 A table whose first column holds only numbers gets a narrow first column, and a table with long first cells and short values gets a wide one. This happens by itself. Use `====` before answers that must start on their own page.
 
+## A course in two volumes
+Write `@volume 1 | Subtitle | One sentence for the cover.` as the first line of the first file, and `@volume 2 | ...` as the first line of the file where the second volume starts. The build then writes `NAME-volume-1.pdf` and `NAME-volume-2.pdf`. Each volume has its own cover and its own page numbers, and `%toc` lists only the chapters of its own volume, so put `@sec Contents` and `%toc` in both. A page number that points to the other volume is printed as "page 45 of Volume 1" without a link. `%glossary` at the end of Volume 1 prints the words up to that place, and at the end of Volume 2 it prints all words. Messages of the checker show the page as `2-45`. See `../basic/en/00.txt`, the end of `22.txt` and the start of `23.txt`.
+
+## Practice sheet book
+Every course has one book of practice sheets with full answers. `example-practice/` shows every drill, `../basic/en-practice/` is a whole book, and `../basic/practice/` holds its 36 new made-up people, three for each rising sign.
+
+In `book.json` set `"practice": true`, `"words": {"chapter": "Set", "level": "Part"}` and `"mainCharts": "../charts.json"` (the build stops if a practice chart is already used in the main book). Point `"charts"` to a folder of your own, with its own `people.json`, then run `charts.py` and `score.py` there. To use the 36 people of the basic course again in another course, give them new birth details: a student has already seen their answers.
+
+| Line | What it makes |
+| --- | --- |
+| `%sheet easy \| 3, 7 \| 10 \| Count the houses` | a new numbered sheet on a new page: level (easy, medium, hard), chapters to learn first, minutes, title |
+| `%sheet form \| \| \| Chart form` | a blank form, which needs no answer |
+| `@@ any page line` | belongs to the answer of this sheet |
+| `%drill name key=value` | questions and their answers, made from the chart data |
+| `%sheets` | table of the sheets of this set, with links |
+| `%answers` | all answers that were not printed yet, each with a link back to its sheet |
+| `{s12}`, `{a12}` | page of sheet 12, page of its answer |
+| `%kundli s=300 num1=4` | chart with only the number of house 1. `%emptychart` has no number |
+| `%kundli chart=rohan zoom=D9` | the divisional chart (D7, D9 or D10) of a person |
+| `%grid 2 s=300 num1=1 :: A. Write the lords. \|\| s=300 num1=2 :: B. Write the signs.` | charts side by side |
+| `\| Planet{16} \| My line \|` | column width in percent, for columns to write in |
+| `%marks`, `%tick` | box for points, boxes to tick |
+
+Drills for every course: `count`, `signs`, `lords`, `dignity`, `combust`, `aspects`, `together`, `western`, `nakshatra`, `navamsha`, `firstdasha`, `antardasha`, `transit`, `relatives`, `degrees` (each with `n=` questions and `seed=`, another seed gives other questions), and for one person: `risingchart r=3 chart=divya`, `place chart=`, `about chart=` (chart, birth details and running dasha), `score chart=`, `lordwork chart= houses=2,7,10`, `whosees chart= houses=`, `patterns chart=`, `seven chart= house=10 ruler=Saturn,Sun zoom=D10` (the seven steps with three votes). Other drills go in `drills.js` in your book folder, in the same form: `module.exports=(M,{lang,charts,score,today})=>({name:({n,seed})=>({q:[page lines],a:[page lines]})})`.
+
+In `book.json`, `"freeColours": [1, 2]` lists the sets that show supportive and testing lords in green and red (drill `risingchart`), so that the check of the house colours leaves them alone.
+
+A sheet without an answer stops the build. Rules for the questions: made-up people only, no chart from the main book, no topic before its chapter, and no question about death, the result of an illness or the sex of a child.
+
+`%data empty_1` to `empty_12` prints what each planet does as a lord for that rising sign before any planet is placed, and `%data empty_signs_1` to `empty_signs_12` prints what the sign alone says about money, partner and work.
+
+`translate.py` keeps the marks, drills and answers of a practice book, so only the words need work.
+
 ## Other tools
 - `reference.js`: the ready reference tables (dasha pages, nakshatras, transit dates, quick lists), printed with `%data`.
 - `python3 sources.py <book folder> <source list folder>`: writes the list of outside books and the verses that the pages use. A Hinglish source list needs its fixed sentences in `text.json` (see `basic/hi-sources/text.json`).
