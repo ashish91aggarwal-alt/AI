@@ -25,9 +25,10 @@ import wealth as W                            # noqa: E402
 import report_pack as RP                      # noqa: E402
 import problem_reading as PR                  # noqa: E402
 import connected as CN                        # noqa: E402
+import granth_remedies as GR                  # noqa: E402
 
 PLANETS = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"]
-VERSION = "padmini-data 2"   # + 21 Dec late: home Vastu per planet, muhurta start dates; 2 (21 Dec 2026): + connected layer (scout lore, remedy paths, book remedies, birth shanti, numbers, Tajika year)
+VERSION = "padmini-data 3"   # 3 (23 Dec 2026): + cards.<P>.granth_remedies, every remedy the books give, weighed; 2: + 21 Dec late: home Vastu per planet, muhurta start dates; 2 (21 Dec 2026): + connected layer (scout lore, remedy paths, book remedies, birth shanti, numbers, Tajika year)
 
 
 def _git(*a):
@@ -161,6 +162,12 @@ def main(argv=None):
             "lord_verses": [i for i, x in enumerate(cn["lore"].get("house_lord_verses") or []) if x["planet"] == p],
             "vastu": _vastu(p, bal.get(p)),
         }
+
+    # 6. granth remedies per planet, weighed for this chart (owner, 23 Dec 2026: solutions come from the granths, with weights)
+    gr = GR.weigh({p: cards[p]["house"] for p in PLANETS}, bal, {p: cards[p]["chart_faults"] for p in PLANETS}, pr.get("period_lords"),
+                  {p: cards[p]["owns"] for p in PLANETS}, a.today, (a.lat, a.lon, a.tz))
+    for p in PLANETS:
+        cards[p]["granth_remedies"] = gr[p]
 
     out = {
         "meta": {"tool": VERSION, "name": a.name, "inputs": {k: v for k, v in vars(a).items() if k != "out"}, "engine_commit": _git("rev-parse", "HEAD"),

@@ -20,13 +20,16 @@ What this report knew about you besides your chart       (only if `context` is n
 ## <Planet>: <short title>                                (order: protect, strengthen, channel, calm; higher S first)
 <summary: sign, house, lordships, strength, for/against, in plain words>
 
+| Weight | What the book gives | Book and verse | Now? |    (generated from cards.<P>.granth_remedies)
+
 ### Problem n / Strength n: <plain-words name>  [*(uses what we know about you)*]
 - What you notice:        what the person lives through, no astrology words
 - Cause in your chart:    the placement / lordship / aspect, from the data
 - Rule:                   the rule that links cause and effect, with the book and verse, or the engine rule, as the data gives it
-- Solution:               concrete steps (what, when, how often); "Optional (...)" if not in the start plan
+- Solution:               the remedy a granth gives (step, book and verse, weight), heaviest allowed first; what is held back and why.
+                          A strength needs none. A habit or money tip never goes here (optional `support` line only)
 - How it helps:           why this step answers this cause
-- How the engine chose it: which layer picked it, and why other remedies were not allowed
+- How the engine chose it: the granth weighing (weight and its parts), and what the balance allowed or held back
 
 ### Why no <gem / daan / puja> for <Planet>              (one per planet that people commonly give these for)
 - Cause in your chart · Rule (balance rule) · So: now / next / later / not at all
