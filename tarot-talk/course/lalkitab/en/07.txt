@@ -28,6 +28,17 @@ The books give a simple order of strength. It is used when two planets clash and
 ^ Lal Kitab 1952, page 37
 !rule Lal Kitab 1952, page 168 :: An exalted planet never harms an enemy that sits with it or that it looks at. A planet in its own house always gives good results.
 !example Meera has the Sun and Mercury in house 12. The Sun treats Mercury as an equal, and Mercury treats the Sun as a friend. Mercury is debilitated in house 12, but it falls silent next to the Sun, so the weakness stays small.
+%% cond
+## If this is present, it means this
+%list friends-and-enemies-at-work
+!if Two planets are in the fifth house from each other :: They help each other. ~n This holds for friends and for enemies. ^ Lal Kitab 1952, pages 102 to 113, 152 and 153, and Lal Kitab ke Arman (1940), section 144 =+2
+!if Two planets are in the eighth house from each other :: They collide, friends or not. ~n Houses 9 and 2 are the exception, and they bring gain. ^ Lal Kitab 1952, pages 102 to 113, 152 and 153, and Lal Kitab ke Arman (1940), section 144 =-2
+!if Two planets are in the seventh house from each other :: The first planet reverses its result for the later house. ~n The person feels it less than the relatives do. ^ Lal Kitab 1952, pages 102 to 113, 152 and 153, and Lal Kitab ke Arman (1940), section 144 =~2
+!if Two male planets share a house :: Their enmity ends, and their friendship stays. ~n The male planets are the Sun, Mars and Jupiter. ^ Lal Kitab 1952, pages 102 to 113, 152 and 153, and Lal Kitab ke Arman (1940), section 144 =+2
+!if An exalted planet sits with an enemy :: It stops giving good results and still does no harm. ~n Remove the quarrel, and the good result returns. ^ Lal Kitab 1952, pages 102 to 113, 152 and 153, and Lal Kitab ke Arman (1940), section 144 =+2
+!if One planet in the chart is exalted :: Its things help against a planet that is bad. ~n Never give away the things of the exalted planet. ^ Lal Kitab 1952, pages 102 to 113, 152 and 153, and Lal Kitab ke Arman (1940), section 144 =+2
+!if A planet that should help is itself fixed :: It cannot help. ~n Choose another helper. Mars in house 3 or 8 is an example. ^ Lal Kitab 1952, pages 102 to 113, 152 and 153, and Lal Kitab ke Arman (1940), section 144 =-2
+%% end cond
 ## Practice
 %teva who=dev s=260 || This is Dev's chart. Read it before you answer questions 3 and 4. // Look at houses 4, 6 and 10, where friends and enemies meet.
 ?? Is Venus a friend of the Moon? :: The Moon calls Venus an equal, but Venus calls the Moon an enemy.

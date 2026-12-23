@@ -4,36 +4,49 @@
 ## The order of reading
 %steps Find the owner :: Is the owner of this house in the group? If yes, it leads. || Find the strongest :: Look for a planet in its fixed or exalted house. || Remove what is already joined :: Two planets that make a third act as one voice. || Find the quarrel :: Mark each planet that calls another one an enemy. || Say one sentence :: Name the matter of the house, the leader and the quarrel.
 !rule Lal Kitab, third part (1941), page 366 :: A house where five or more planets meet is a panchayat, a meeting of the village. If Venus and Jupiter sit there with Saturn, Rahu and Ketu, the person is simple and rich in luck.
-## Groups named in the 1941 book
-| Three planets | What the book says |
-| Jupiter, Sun, Moon | The person is fortunate. |
-| Jupiter, Sun, Mercury | It is a combination of high position. |
-| Jupiter, Moon, Saturn | Friendship lifts many people. House 9 is the exception. |
-| Jupiter, Mars, Moon | All three give excellent results, like three great trees that grow as one. |
-| Jupiter, Saturn, Venus | The result is good in every state. Loss comes from too much pleasure and talk. |
-| Sun, Jupiter, Saturn | The person has respect and standing everywhere. |
-| Sun, Jupiter, Venus | Luck wakes with the wedding day. |
-| Sun, Mercury, Saturn | Trade and mental work gain in the good houses of the Sun. Property gains in the good houses of Saturn. |
-| Sun, Mars, Mercury | The heart is strong. The person must choose to use it well. |
-| Sun, Mars, Saturn | Money is good. |
-| Venus, Mercury, Saturn | The person enjoys the comforts of the world. |
-| Venus, Mars, Saturn | Mars becomes doubly good. |
-| Moon, Mars, Mercury | Money and health are good, most of all in houses 1, 4 and 5. |
-| Moon, Mars, Saturn | There is more show than money, and relatives use much of it. |
-| Moon, Venus, Mercury | Joy from children, work and trade comes late. |
-| Moon, Venus, Sun | Money comes in waves. |
-| Jupiter, Venus, Mercury | Marriage meets obstacles that need patience. |
-^ Lal Kitab, third part (1941), from page 354 to page 362
-| Groups with Rahu or Ketu | What the book says |
-| Rahu, Sun, Moon | Money and peace of mind are both weak for a time. |
-| Rahu, Moon, Jupiter | The Moon and Jupiter are not spoiled, but comfort in marriage is light. |
-| Rahu, Venus, Mercury | Marriage needs special care. |
-| Ketu, Sun, Moon | There is money without peace. |
-| Ketu, Venus, Mercury | Marriage and family life need special care. |
-| Ketu, Mars, Saturn | Mars becomes hard. |
-| Ketu, Sun, Mercury | Nephews and nieces take help and do not return it. |
-^ Lal Kitab, third part (1941), from page 337 and from page 351
-!caution The old book uses hard words for some of these groups. Translate them into care and time, as this table does. "Marriage needs special care" is useful. "Your marriage will break" is cruel, and no chart proves it.
+%% lists here
+%% cond
+## If this is present, it means this
+%list three-planets | Three planets
+!if Three or more planets look at a friend :: The friend is not spoiled and passes the result on to its house. ~n A sleeping friend must be woken first. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =+2
+!if Three or more planets look at an enemy :: The enemy itself is spoiled, but it protects the matters of its house. ~n Read the house and the planet separately. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =~2
+!if {Jupiter+Sun+Moon} Jupiter, the Sun and the Moon are together :: The person is lucky. ~n The three must be steady. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =+4
+!if {Jupiter+Sun+Mercury} Jupiter, the Sun and Mercury are together :: This is a combination for high position. ~n The three must be steady. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =+4
+!if {Jupiter+Moon+Saturn} Jupiter, the Moon and Saturn are together :: Friendship lifts many people. ~n House 9 is the exception. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =+4
+!if {Jupiter+Venus+Mercury} Jupiter, Venus and Mercury are together :: Marriage meets delays and small troubles. ~n Read house 7 with care. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =-4
+!if {Jupiter+Saturn+Venus} Jupiter, Saturn and Venus are together :: The result is excellent in every state, above all in house 9. ~n Careless talk brings loss. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =+4
+!if {Sun+Jupiter+Saturn} The Sun, Jupiter and Saturn are together :: The person is respected everywhere, above all in house 6. ~n Jupiter keeps the other two calm. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =+4
+!if {Sun+Jupiter+Venus} The Sun, Jupiter and Venus are together :: The luck wakes on the day of the wedding. ~n The partner brings good nature and luck. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =+4
+!if {Sun+Mercury+Saturn} The Sun, Mercury and Saturn are together :: In the good houses of the Sun trade and mental work pay. In those of Saturn property grows. ~n The house decides. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =~4
+!if {Sun+Saturn+Venus} The Sun, Saturn and Venus are together :: The home is weak, and the partner needs care. ~n Avoid a red floor. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =-4
+!if {Moon+Venus+Sun} The Moon, Venus and the Sun are together :: Money comes like an ocean and goes to the last grain. ~n Save in the good phase. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =-4
+!if {Moon+Venus+Mercury} The Moon, Venus and Mercury are together :: Work and trade are slow in the first half of life. ~n The act of Mercury helps. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =~4
+!if {Venus+Mercury+Saturn} Venus, Mercury and Saturn are together :: The person has all three comforts of the world. ~n A share of the food for a cow keeps it. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =+4
+!if {Mars+Mercury+Sun} Mars, Mercury and the Sun are together :: The heart is strong and can answer mischief. ~n The strength can also be used wrongly. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =+4
+!if {Mars+Mercury+Moon} Mars, Mercury and the Moon are together :: Money and health are good, above all in houses 1, 4 and 5. ~x Saturn or houses 10 and 11 reverse it. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =+4
+!if {Mars+Moon+Jupiter} Mars, the Moon and Jupiter are together :: All three give excellent results, like three holy trees that grow as one. ~n Nothing in the book reverses it. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =+4
+!if {Mars+Moon+Saturn} Mars, the Moon and Saturn are together :: The money is for show and serves relatives. ~n In houses 3, 4 and 8 the loss is greatest. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =-4
+!if {Mars+Venus+Saturn} Mars, Venus and Saturn are together :: Good Mars works twice. ~n The result supports home and property. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =+4
+!if {Mars+Saturn+Sun} Mars, Saturn and the Sun are together :: Money is good, but other people doubt the person's words. ~n Speak plainly and keep proof. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =~4
+!if {Rahu+Sun+Moon} Rahu, the Sun and the Moon are together :: Money keeps raising problems. ~n The act of Mercury helps. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =-4
+!if {Rahu+Mercury+Jupiter} Rahu, Mercury and Jupiter are together :: The person spends little on himself or herself and is not poor. ~n In house 12 the money is only guarded. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =~4
+!if {Ketu+Sun+Moon} Ketu, the Sun and the Moon are together :: Money is there, and peace is missing. ~n The act of Mercury helps. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =-4
+!if {Ketu+Mars+Saturn} Ketu, Mars and Saturn are together :: Courage is low, and Mars works badly. ~n The act of the Moon helps Mars. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =-4
+!if {Rahu+Moon+Jupiter} Rahu, the Moon and Jupiter are together :: The Moon and Jupiter keep their good result, and comfort in marriage is light. ~n Time for the partner helps. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =~4
+!if {Rahu+Venus+Mercury} Rahu, Venus and Mercury are together :: Marriage needs special care. ~n Clear words help more than secrets. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =-4
+!if {Ketu+Venus+Mercury} Ketu, Venus and Mercury are together :: Marriage and family life need special care. ~n Plan the travel of the family together. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =-4
+!if {Ketu+Sun+Mercury} Ketu, the Sun and Mercury are together :: Nephews and nieces take help and do not return it. ~n Give only what you can spare. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =-4
+%list three-planets-combinations | Three planets: special combinations
+!combo Three or more planets sit in one house, and the house they look at is empty :: Their result stays inside their own house. ~n No other house gains or suffers. ^ Lal Kitab, third part (1941), pages 307 and 337 to 366 =~3
+%list four-and-more-planets | Four and more planets
+!if {Moon+Saturn+Venus+Mars} The Moon, Saturn, Venus and Mars are together :: Official links and comfort come, above all in house 2. ~n The temper is short. ^ Lal Kitab, third part (1941), pages 364 to 367 =+4
+!if {Moon+Jupiter+Mercury+Saturn} The Moon, Jupiter, Mercury and Saturn are together :: Good company brings a good name, and bad company brings bad acts. ~n Friends decide this chart. ^ Lal Kitab, third part (1941), pages 364 to 367 =~4
+!if {Mars+Saturn+Sun+Mercury} Mars, Saturn, the Sun and Mercury are together :: The chart is like a torn kite, and all four are weak. ~n Repair one planet at a time. ^ Lal Kitab, third part (1941), pages 364 to 367 =-4
+!if {Mars+Moon+Venus+Mercury} Mars, the Moon, Venus and Mercury are together :: All four are weak at first. ~n Good results start from the marriage of a daughter. ^ Lal Kitab, third part (1941), pages 364 to 367 =~4
+!if {Moon+Venus+Mercury+Sun} The Moon, Venus, Mercury and the Sun are together :: The person is good, does good and respects both parents. ~n No single planet leads here. ^ Lal Kitab, third part (1941), pages 364 to 367 =+4
+!if Venus and Jupiter sit with Saturn, Rahu and Ketu :: The person lives simply and has rich luck, with happiness at home. ~n This is the chart of a village council, called panchayat. ^ Lal Kitab, third part (1941), pages 364 to 367 =+2
+%% end cond
+!caution The old book uses hard words for some of these groups. Translate them into care and time. "Marriage needs special care" is useful. "Your marriage will break" is cruel, and no chart proves it.
 ## Example: Om's house 4
 %teva who=om s=270 hl=4b,10b || Om has the Sun, the Moon, Mercury and Venus in house 4. // Jupiter in house 10 is the only planet on the other side.
 %steps Owner :: The Moon owns house 4 and also has it as a fixed house. The Moon leads. || Joined voices :: The Sun and Venus make Jupiter. Mercury and Venus make the Sun. The Sun and Mercury make good Mars. || Quarrel :: The Sun and Venus call each other enemies, Venus calls the Moon an enemy, and Mercury calls the Moon an enemy. || One sentence :: Home, mother and property fill Om's life, the mother's voice is the strongest, and too many opinions in the house delay decisions.
@@ -48,6 +61,55 @@ Mars leads and a made Sun stands beside it, so Riya looks confident and quick. M
 ?? Where is the quarrel? :: Ketu calls the Moon and Mars enemies. Mars calls the Moon a friend, so these two agree.
 ?? Give one sentence. :: Arjun's luck comes through travel and advice, and he must keep his temper and his mood quiet to hear it.
 ?? What is a panchayat in the 1941 book? :: It is a house where five or more planets meet.
+@sec Weigh the lines of a chart
+>> You now have more than three hundred lines about planets in houses and about planets together. One chart fits twenty or thirty of them. This page shows how to choose the few that answer one question, and how to add them.
+## The six steps
+%steps Choose the house of the question :: Work is house 10, marriage is house 7 and savings are house 2. Chapter 33 has the full table. Write down the planets in this house, its owner, and the planets that look at it. || Take their lines :: Open Chapters 15 to 25 and copy every line that is true for these planets. A line about two planets counts when one of the two sits in this house or owns it. If a planet has a wide line and an exact line, take the exact one. || Let the combination speak :: When a line joins two or more planets, leave out the single lines of the same planets. A line about a look replaces nothing. || Correct by 1 :: This is only for the line of one planet. A sleeping planet loses 1 point. An enemy in the same house takes 1 from a plus and adds 1 to a minus. When only a friend sits there, it is the other way round. A line never falls below 1. || Add both sides :: Add the support and add the pressure. If one planet gives both, only the difference stays. A line with plus and minus counts on both sides. || Answer :: If one side is at least double the other, it is your answer. If not, both are true, and you say the bigger side first. With fewer than three points in all, the chart says too little.
+^ The six steps and the points are modern practice. The rules behind them are in Lal Kitab 1952, pages 37, 47, 98 and 231, and Lal Kitab ke Arman (1940), sections 14, 15 and 18
+!remember The points help you to choose your words. They do not measure luck, and you never tell a client a number.
+### Rohan asks about work, so you read house 10
+%teva who=rohan s=250 hl=10b,4b || Copy the lines first and correct them afterwards.
+%% weigh rohan 10
+Saturn and Ketu sit in house 10. Saturn owns it. The Moon and Rahu look at it.
+| The chart has this{33} | It means | Points{19} |
+| The Moon is in house 4. | Rahu and Ketu do no harm in this chart. **Rahu beside it is an enemy.** | +2 (3 − 1) |
+| Rahu is in house 4. | Rahu promises not to do harm here. | +2 |
+| Rahu looks at Saturn. | Iron becomes copper, which means that Saturn works like the Sun. | ±1 |
+| Saturn and Ketu are together, and nobody else is with them. | The person is steady and lucky. | +3 |
+
+**Support: 2 + 2 + 1 + 3 = 8. Pressure: 1.** The support is at least double, so the answer is good.
+%% end weigh
+!example You say to Rohan: "Your work is steady, and luck stays with it. The things that could disturb you are quiet, so you can plan for many years."
+### Kabir asks about marriage, so you read house 7
+%teva who=kabir s=250 hl=7b || House 7 is full, and nobody looks at it.
+%% weigh kabir 7
+Mars and Saturn sit in house 7. Venus owns it. No planet looks at it.
+| The chart has this{33} | It means | Points{19} |
+| Venus is in house 11. | Money and daughters grow together, while the mind spins like a top. | ±2 |
+| Mars and Saturn are together. | The result of Saturn doubles, and Rahu decides if it is good. | ±3 |
+
+**Support: 2 + 3 = 5. Pressure: 2 + 3 = 5.** Both sides are equal, so both are true, each in the years of its own planet.
+%% end weigh
+The largest line says that Rahu decides, so you look at Kabir's Rahu next. It sits in house 10, where it follows Saturn, and his Saturn is exalted in house 7. The good side leads. You also ask about the years, because each planet speaks in its own time. Chapters 26 to 28 teach this.
+### Geeta asks about work, so you read house 10
+%teva who=geeta s=250 hl=10b,4b || Here a good line and two hard lines stand side by side.
+%% weigh geeta 10
+The Moon and Saturn sit in house 10. Saturn owns it. The Sun and Mars look at it.
+| The chart has this{33} | It means | Points{19} |
+| The Sun is in house 4, and Saturn is in house 10. | The person runs two households or two kitchens. | ±4 |
+| The Sun or Jupiter looks at the Moon. | The Moon gives good results by itself. | +1 |
+| Mars is in house 4. | Anger stays inside the home, and the expenses are high. **The Sun beside it is a friend.** | −2 (3 − 1) |
+| The Moon and Saturn are in house 10. | The wells of water and money dry up. | −4 |
+
+**Support: 4 + 1 = 5. Pressure: 4 + 2 + 4 = 10.** The pressure is at least double, so the answer is a warning, and the support is the small good news in it.
+%% end weigh
+!example You do not tell Geeta that money dries up. You say, "Work and home both ask for your time. Decide what you spend before the month begins, and keep one day for rest." The hard line has become advice.
+!caution Hard points never become a threat. They show where a person needs care, a plan or a simple act.
+## Practice
+%teva who=dev s=250 hl=10b || Dev asks about work. Weigh house 10 before you read the answers.
+?? Which planets do you write down? :: Jupiter sits in house 10, Saturn owns it, and the Moon and Venus look at it from house 4.
+?? What is the result of the weighing? :: The support is 3 + 2 + 1 = 6, and the pressure is also 3 + 2 + 1 = 6. Both sides are true. Dev has a calm home that helps his work, and he must finish his studies and keep his cash together.
+?? Why does a line about a look replace nothing? :: A look is a small hint of 1 point. The place of the planet stays more important.
 @sec Popular lines and the old books
 >> A client reads one line on a phone and becomes afraid. Before you agree with the line, you look for it in the old books. Sometimes it is there, sometimes only half of it is there, and sometimes the book says the opposite.
 Many short lines are passed on today as Lal Kitab rules. Each line in these tables was looked up in two places: the third part of Lal Kitab from 1941, and Lal Kitab by Goswami and Vashisth. The tables have three columns: the popular line, the finding, and a sentence that you can use.
