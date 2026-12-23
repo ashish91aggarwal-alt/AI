@@ -1,23 +1,55 @@
-@level 3 | Haath se banaiye | App ek second mein table de deta hai. Jab aap use ek baar apne haath se bana lete hain, tab samajh aata hai ki app kya dikha raha hai. | Shani ke bindu gin payenge; D3, D30 aur D27 bana payenge; client ke aane wale saal votes aur habits ke saath likh payenge
-@ch 7 | Bindu, zoom charts aur saal | In sheets mein patience chahiye. Ek din mein ek hi sheet kijiye.
+@level 3 | Conditions ko weigh karna | Course ki lists yaad kijiye, unki lines naye charts mein dhoondhiye aur unhe weigh kijiye. | condition ka matlab turant bata payenge; chart mein sach hone wali lines dhoondh payenge; support aur pressure ko weigh karke ek answer de payenge
+@ch 7 | Is condition ka matlab kya hai? | Har sheet mein course ki lists se aath lines hain. Pehle yaad se matlab likhiye, uske baad answer dekhiye.
 %sheets
-%sheet hard | 15 | 40 | Shani ke bindu: Devika
-%drill binduwork chart=devika
-%sheet hard | 15 | 40 | Shani ke bindu: Vimla
-%drill binduwork chart=vimla
-%sheet medium | 17 | 25 | Usha ka D3 chart
-%drill zoomchart d=3 chart=usha
-%sheet hard | 17 | 30 | Rukmini ka D30 chart
-%drill zoomchart d=30 chart=rukmini
-%sheet hard | 17 | 30 | Satish ka D30 chart
-%drill zoomchart d=30 chart=satish
-%sheet hard | 17 | 40 | Aarti ka D27 chart
-%drill zoomchart d=27 chart=aarti
-%sheet medium | 29 | 20 | Do logon ke liye Shani ka safar
-%drill saturnyears chart=paresh
-====
-%drill saturnyears chart=nalini
-%sheet medium | 28 | 25 | Devika ke aane wale periods
-%drill periodhabits chart=devika
-%sheet medium | 28 | 25 | Bharat ke aane wale periods
-%drill periodhabits chart=bharat
+%sheet easy | 2 | 10 | Matlab: Pehla vote
+%drill condmean list=first-vote,first-vote-combinations n=8 seed=700
+%sheet easy | 3 | 10 | Matlab: Harsh planets aur body parts
+%drill condmean list=harsh-in-house,house-and-lord n=8 seed=701
+%sheet easy | 5 | 10 | Matlab: Thirds aur nakshatras
+%drill condmean list=birth-nakshatra,planet-in-third n=8 seed=702
+%sheet easy | 6 | 10 | Matlab: Weak aur strong planets
+%drill condmean list=planet-weak-strong n=8 seed=703
+%sheet easy | 6 | 10 | Matlab: House 6 ka lord kisi planet ke saath
+%drill condmean list=lord-6-with-planet,lords-1-6-with-planet n=8 seed=704
+%sheet easy | 7 | 10 | Matlab: Constitution
+%drill condmean list=constitution,constitution-combinations n=8 seed=705
+%sheet easy | 8 | 10 | Matlab: House 1 aur uska lord
+%drill condmean list=lord-1,lord-1-combinations n=8 seed=706
+%sheet easy | 9 | 10 | Matlab: House 6
+%drill condmean list=planet-in-6,house-6,house-6-combinations n=8 seed=707
+%sheet easy | 10 | 10 | Matlab: Rest, house 8 aur house 12
+%drill condmean list=lord-8-in-houses,lord-12-in-houses,rest,houses-8-12-combinations n=8 seed=708
+%sheet easy | 11 | 10 | Matlab: Protection
+%drill condmean list=protection,protection-combinations n=8 seed=709
+%sheet easy | 12 | 10 | Matlab: Baaki houses mein planets
+%drill condmean list=planets-in-2,planets-in-3,planets-in-4,planets-in-5,planets-in-7,planets-in-9,planets-in-10,planets-in-11 n=8 seed=710
+%sheet easy | 12 | 10 | Matlab: Saath baithe planets
+%drill condmean list=pairs-seven,pairs-nodes,three-planets n=8 seed=711
+%sheet easy | 13 | 10 | Matlab: Mann
+%drill condmean list=mind,mind-combinations n=8 seed=712
+%sheet easy | 15 | 10 | Matlab: Bindu aur strength
+%drill condmean list=bindus-planet,bindus-house,bindu-combinations,shadbala-combinations n=8 seed=713
+%sheet easy | 16 | 10 | Matlab: Planet ki state
+%drill condmean list=combust,retrograde,ages,state-combinations n=8 seed=714
+%sheet easy | 17 | 10 | Matlab: Zoom charts
+%drill condmean list=lord-1-in-d9,d9-pointers,d3-d30,d27,zoom-combinations n=8 seed=715
+%sheet easy | 21 | 10 | Matlab: Sir, aankhein, kaan aur daant
+%drill condmean list=head-eyes-ears,nose-throat-teeth,head-combinations n=8 seed=716
+%sheet easy | 22 | 10 | Matlab: Chest aur saans
+%drill condmean list=chest,chest-combinations n=8 seed=717
+%sheet easy | 23 | 10 | Matlab: Digestion aur lower back
+%drill condmean list=digestion,lower-back,belly-combinations n=8 seed=718
+%sheet easy | 24 | 10 | Matlab: Joints, skin aur nerves
+%drill condmean list=bones-joints,skin-nerves-blood,joints-skin-combinations n=8 seed=719
+%sheet easy | 26 | 10 | Matlab: Bachche aur budhe log
+%drill condmean list=child,older-person,age-combinations n=8 seed=720
+%sheet easy | 27 | 10 | Matlab: Safety aur recovery
+%drill condmean list=safety,recovery,safety-combinations n=8 seed=721
+%sheet easy | 28 | 10 | Matlab: Periods
+%drill condmean list=period-planet,period-lord,period-place,period-combinations n=8 seed=722
+%sheet easy | 29 | 10 | Matlab: Transits
+%drill condmean list=saturn-transit,saturn-from-moon,other-transits,transit-combinations n=8 seed=723
+%sheet easy | 30 | 10 | Matlab: Yearly chart
+%drill condmean list=muntha-house,year-lord,year-combinations n=8 seed=724
+%sheet easy | 31 | 10 | Matlab: Question chart aur din
+%drill condmean list=question-chart,question-combinations,day-combinations n=8 seed=725

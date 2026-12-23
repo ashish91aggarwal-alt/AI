@@ -52,11 +52,11 @@ Geeta's sister is being treated for a long illness. Geeta is tired and asks, "Wh
 ## If you see this, recovery is quick or slow
 
 %list recovery
-!if {L1=strong} :: It is quick. Follow the doctor's plan fully. ^ Brihat Parashara Hora Shastra 12.1 to 12.4 =+3
+!if {L1=strong} :: Recovery is quick. Follow the doctor's plan fully. ^ Brihat Parashara Hora Shastra 12.1 to 12.4 =+3
 !if {Mars=strong} :: Wounds close well, but the person moves too early. Rest until the doctor allows work. ^ Phaladeepika 14.4 =+1
-!if {Saturn@1,8 or Saturn>1 or Saturn>8} Saturn is linked with house 1 or 8 :: It is slow and steady. Count weeks and not days. ^ Modern practice =-2
-!if {Rahu@1,8} Rahu is in house 1 or 8 :: It goes up and down. Do not change the treatment on advice from a phone. ~~ {Jupiter>Rahu} ^ Modern practice =-2
-!if {Ketu@1,8} Ketu is in house 1 or 8 :: It is quiet, and small signs are missed. Write each sign in a diary. ~~ {Jupiter>Ketu} ^ Modern practice =-2
+!if {Saturn@1,8 or Saturn>1 or Saturn>8} Saturn is linked with house 1 or 8 :: Recovery is slow and steady. Count weeks and not days. ^ Modern practice =-2
+!if {Rahu@1,8} Rahu is in house 1 or 8 :: Recovery goes up and down. Do not change the treatment on advice from a phone. ~~ {Jupiter>Rahu} ^ Modern practice =-2
+!if {Ketu@1,8} Ketu is in house 1 or 8 :: Recovery is quiet, and small signs are missed. Write each sign in a diary. ~~ {Jupiter>Ketu} ^ Modern practice =-2
 !if {Moon=strong} :: Sleep and food heal the person. Protect sleep. ^ Phaladeepika 14.3 =+1
 !if {Jupiter@1,5,8 or Jupiter>1 or Jupiter>5 or Jupiter>8} Jupiter is linked with house 1, 5 or 8 :: Good doctors and good advice come. Ask questions openly. ^ Brihat Parashara Hora Shastra 10.2 =+2
 !if {malefic@12 & !benefic@12 & !benefic>12} A harsh planet is in house 12, and no gentle planet helps :: Rest in bed is difficult. Plan company and quiet hours. ^ Saravali 30.37 =-2
