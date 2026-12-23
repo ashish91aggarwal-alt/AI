@@ -1,0 +1,74 @@
+@level 4 | Time | Find the months in which the subject is active, and say them without a promise. | Choose the planets that are linked with children; Read the dasha and the antardasha; Watch Jupiter and Saturn in the sky; Fill the time sheet and ask the fifth cusp for a second opinion
+@ch 17 | The linked planets and their dashas | A subject becomes active when a planet that is linked with it runs its period.
+@can make the list of linked planets; find the next linked antardasha; read what a period means for parents and for children
+
+>> Time comes after promise. First fill the children card, and only then open the dasha list.
+
+## Which planets are linked with children?
+%list links
+!if A planet is the lord of house 5 :: Its period puts children, study and creative work in the centre. ^ Jataka Parijata 13.49 =+3
+!if A planet sits in house 5 :: Its period brings its own mood into the subject. ^ Jataka Parijata 13.49 =+2
+!if A planet looks at house 5 :: Its period touches the subject from outside. ^ Prasna Marga 19.85 =+1
+!if A planet is Jupiter, the natural ruler :: Its period brings growth, advice and children into many lives. ^ Phaladeepika 19.11 =+2
+!if A planet is the lord of house 9, or it sits there :: Its period brings blessings and new life in the family. ^ Jataka Parijata 13.49 =+2
+!if A planet sits with the lord of house 5 :: It shares the subject with the owner. ^ Uttara Kalamrita 6.26 =+2
+!if A planet is the lord of house 1 or house 5 of D7 :: Its period wakes up the special chart of children. ^ Modern practice =+3
+!if A planet sits in house 1 or house 5 of D7 :: Its period brings the subject closer. ^ Modern practice =+2
+!if A planet is the lord of house 5 from the Moon or from Jupiter :: It is a second opinion for the time. ^ Jataka Parijata 13.49 =+1
+### Special combinations
+%list links-combinations
+!combo The lord of the mahadasha and the lord of the antardasha are both linked with children :: The subject is in the centre of this period. ^ Uttara Kalamrita 6.26 =+5
+!combo Jupiter and Venus run together as mahadasha and antardasha, and both are strong :: The period brings happiness with the partner and children. ^ Uttara Kalamrita 6.26 =+5
+!combo The antardasha lord is linked by both charts, by the birth chart and by D7 :: The time is clear, and you can trust it more. ^ Modern practice =+4
+!combo The mahadasha is linked, and the antardasha lord sits in house 6, 8 or 12 from the mahadasha lord :: The subject is active, and there are interruptions. ^ Modern practice =-3
+
+===
+## Pooja's linked planets
+%data rel_pooja
+
+Read the list from the strongest link to the lightest. Venus and Jupiter are the main planets of this subject for her. Rahu and Mars come after them.
+
+%data ads_pooja
+
+She is in the mahadasha of Jupiter, and this is a linked planet. The antardasha of Saturn has no link of its own, and the next two have no link either. The antardasha of Venus starts on 14 June 2030. This does not mean that nothing can happen before that date. It means that her own chart gives no special time earlier, so you look at Rahul's chart too.
+
+!remember Work with a list for each partner. The child belongs to both, so an active period of one partner is enough to open the subject.
+
+====
+## What the periods mean for this subject
+The books give a general meaning for every dasha. The meaning is good only when the planet stands well in the chart.
+
+%list dashas
+!if {dasha=L5} :: The owner of house 5 runs, so children, study and creative work are the main subject. ^ How to Judge a Horoscope 1, page 223 =+3
+!if {dasha=Jupiter} :: The period brings growth, good deeds, teachers and children. ~~ {Jupiter=weak} ^ Phaladeepika 19.11 =+2
+!if {dasha=Venus} :: The period brings the partner, children, comfort and beautiful things. ~~ {Venus=weak} ^ Jataka Parijata 18.158 =+2
+!if {dasha=Moon} :: The mind is calm and warm, and family life grows. ~~ {Moon=weak} ^ Phaladeepika 19.7 =+2
+!if {dasha=Mercury} :: The period brings friends, learning and talk with the young. ^ Phaladeepika 21.33 =+1
+!if {dasha=Saturn} :: Duty and patience come first, and big steps need a plan. ~x {Saturn=own or Saturn=exalted} ^ Phaladeepika 19.13 =-2
+!if {dasha=Rahu} :: The mind runs fast, and exact information protects from wrong promises. ^ Phaladeepika 19.14 =-2
+!if {dasha=Ketu} :: Old wishes are examined, and some of them are let go. ^ Mansagari 5 =-1
+!if {dasha=Mars} :: There is haste and courage, so the plan should be clear before the start. ^ Phaladeepika 21.29 =~1
+!if {dasha=Sun} :: Work and position take much of the day, so time for the family must be protected. ^ Phaladeepika 19.18 =-1
+### Special combinations
+%list dashas-combinations
+!combo {dasha=L5 & L5=strong} :: The owner runs and has power, so its good results arrive in this period. ^ How to Judge a Horoscope 1, page 223 =+5
+!combo {dasha=L5 & L5=weak} :: The subject is in the centre, and it asks for work, treatment or patience. ^ How to Judge a Horoscope 1, page 223 =~4
+!combo {dasha=Jupiter & dasha=Venus} :: Jupiter and Venus run together, and this is a classic time for the family. ^ Phaladeepika 21.43 =+5
+!combo {dasha=Mars & dasha=Jupiter} :: New friends, pilgrimage and children enter the life. ^ Phaladeepika 21.23 =+4
+
+### How to weigh them: Farhan and Joel
+**Farhan** runs Jupiter in Jupiter until 1 June 2028.
+%reading chart=farhan list=dashas,dashas-combinations
+
+**Joel** runs Venus and Rahu until 25 May 2029.
+%reading chart=joel list=dashas,dashas-combinations
+
+Farhan's time is supportive and light. Joel's time has two voices: Venus wants a partner and comfort, and Rahu brings a restless mind.
+
+===
+## Practice
+%data rel_rahul
+?? Which of these planets has a link in both charts of Rahul? :: Mercury is the lord of house 5 in the birth chart, and it is also the lord of the D7 rising sign.
+?? Rahul's antardasha of Venus runs from 9 April 2027 to 9 June 2028. Is Venus linked? :: Yes. Venus is the lord of house 5 in D7.
+?? A client's period is linked, and both votes of the card are No for both partners. Do you give a date? :: No. Time does not create a promise.
+?? The antardasha has no link. Does this mean that nothing can happen? :: No. It means that this chart gives no special time. You look at the partner's chart and at the sky.

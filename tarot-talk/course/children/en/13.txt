@@ -1,0 +1,59 @@
+@ch 13 | Combinations that support | Old books agree on many supporting combinations, and most charts have at least one.
+@can find the supporting combinations in a chart; know the five great groups; weigh them without a promise
+
+>> Learn these combinations as five groups. Every group says the same thing in another way: a helper meets the house, its lord or Jupiter.
+
+%cards 2 || {g}Group 1: the lord stands well :: The lord of house 5 is in its own sign, exalted, in an angle or in a trine. || {g}Group 2: helpers look :: Jupiter, Venus or Mercury touch the house or its lord. || {b}Group 3: lords meet :: The lord of house 5 meets the lord of house 1, 2, 7 or 9. || {y}Group 4: Jupiter is strong :: The natural ruler has power and stands in a good place. || {p}Group 5: the second opinions agree :: The fifth house from the Moon and from Jupiter also has helpers.
+
+## The single lines
+%list support
+!if {L5@angle} :: The owner stands in a strong place, so the subject has a firm base. ^ Brihat Parashara Hora Shastra 16.1 =+3
+!if {L5@trine} :: Good fortune helps the subject of children. ^ Brihat Parashara Hora Shastra 16.1 =+3
+!if {benefic>L5} :: The owner is protected, and help comes at the right time. ^ Jataka Parijata 13.16 =+1
+!if {L5=friend} :: The owner is comfortable, so help comes from known people. ^ Jataka Tattva G.158 =+1
+!if {L5+Venus} :: Love and children are linked, and the couple is tender with a child. ^ Jataka Tattva G.158 =+2
+!if {benefic@7} :: The partner is a friend in this subject. ^ Jataka Parijata 13.8 =+2
+!if {L9=strong} :: The blessing of elders and teachers is strong in this life. ^ Phaladeepika 15.17 =+1
+!if {benefic+Jupiter} :: The natural ruler has good company, so advice and comfort come together. ^ Jataka Parijata 13.16 =+2
+
+===
+## The special combinations
+%list support-combinations
+!combo {L1=own & L5=own} :: Both the client and the subject stand at home, and there is full happiness from children. ^ Brihat Parashara Hora Shastra 16.1 =+5
+!combo {L1@angle & L5@angle or L1@trine & L5@trine} The lords of house 1 and house 5 are both in angles, or both are in trines :: The client and the subject both stand on firm ground, so children bring happiness. ^ Brihat Parashara Hora Shastra 16.1 =+4
+!combo {L5@angle & Jupiter+L5} :: Jupiter walks with the owner in a strong house. The books link this with a child in the thirties. ^ Brihat Parashara Hora Shastra 16.19 =+5
+!combo {L5@2,5,9 & Jupiter>L5} :: The owner stands in a good house, and Jupiter protects it. ^ Brihat Parashara Hora Shastra 16.16 =+5
+!combo {Jupiter@5 & L5+Venus} :: Trust sits in the house, and love walks with its owner. ^ Brihat Parashara Hora Shastra 16.18 =+5
+!combo {L1@angle & L5@angle & benefic+L5 & L2=strong} The lords of house 1 and house 5 are in angles, a benefic is with the lord of house 5, and the lord of house 2 is strong :: The client, the family and the subject support each other. ^ Jataka Tattva G.164 =+5
+!combo {L9@7 & L1@7 & L2@1} :: Fortune, the client and the family meet in the marriage. ^ Jataka Tattva G.166 =+4
+!combo {L5>L1 & L1>L5} :: The client and the owner of house 5 look at each other, so children and parents stay in contact all their life. ^ Sarvartha Chintamani 5.59 =+4
+!combo {benefic@5 & benefic@Moon5} :: The body of the chart and the heart agree, so the joy with children is easy to see. ^ Jataka Tattva G.202 =+4
+!combo {L5>5 & Jupiter>5} :: The owner and the natural ruler both watch over the house. ^ Phaladeepika 15.1 =+5
+
+!caution The old verses for these combinations say "many children" or give a number, and some name the sex. Translate them as "strong support for this subject". Say nothing about a number.
+
+====
+## Example: Manoj and Joel
+%grid 2 s=215 chart=manoj hl=5g :: **Manoj:** the Sun is in its own sign in house 5. || s=215 chart=joel hl=5g :: **Joel:** Jupiter is in its own sign and looks at house 5.
+
+### How to weigh them: Manoj
+%reading chart=manoj list=support,support-combinations
+
+### How to weigh them: Joel
+%reading chart=joel list=support,support-combinations,lookers
+
+Manoj has one very strong support, because the owner is at home. Joel has several smaller ones. Both men can be told that this part of life has good support.
+
+!example "Joel, children are an easy subject for you. You are a natural teacher. When you and your partner feel ready, you can enter this stage with trust."
+
+===
+## How to weigh supporting combinations
+%steps Count the planets and not the verses :: Three verses about the same Jupiter are one support. The planet speaks once. || Ask for strength :: A combination with a weak planet promises effort and not ease. || Look for the same story in D7 :: A combination that returns in D7 is the best kind of support. || Wait for the dasha :: The planets of the combination give their result in their own periods. Chapter 17 shows how.
+
+!rule Brihat Jataka 8.23 :: When one planet promises two opposite things, the stronger promise remains. Two different planets both give their results, each in its own dasha.
+
+## Practice
+?? The lord of house 5 is in house 9, and Jupiter looks at it. Which combination is it? :: The owner stands in a good house, and Jupiter protects it. It is Brihat Parashara Hora Shastra 16.16, and it counts +5.
+?? A chart has four verses of support, and all of them use Venus. How many supports are there? :: There is one, because all four lines come from one planet. You name it once.
+?? The combination is there, and the planet is weak. What do you say? :: You say that the support is there and that it needs effort and help.
+?? An old book promises "seven children" for a chart. How do you translate it? :: You say, "Your chart gives strong support to this part of life." You say no number.

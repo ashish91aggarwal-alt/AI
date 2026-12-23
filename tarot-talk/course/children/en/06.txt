@@ -1,0 +1,158 @@
+@ch 6 | Jupiter and the second opinions | One place in the chart is never enough, so look from Jupiter and from the Moon as well.
+@can judge Jupiter for this subject; read house 5 from the Moon and from Jupiter; count Jupiter's points in a sign by hand
+
+>> Three starting points give three opinions. When two or three of them agree, you can speak with more confidence.
+
+## Jupiter, the natural ruler
+%list jupiter
+!if {Jupiter=strong} :: Trust, good advice and helpers are near. ^ Phaladeepika 15.17 =+1
+!if {Jupiter=weak} :: Hope needs support from other people. ^ Phaladeepika 15.6 =-1
+!if {Jupiter=combust} :: Teachers and elders are less available, and the client's own wisdom has to help. ^ Saral Jyotish Part 1, p.39 =-1
+!if {Jupiter=retrograde} :: The client gives much advice and later doubts it. ~n In a crisis this person stays calm. ^ Saral Jyotish Part 2, p.165 =~1
+!if {Jupiter@angle or Jupiter@trine} :: Jupiter stands in a supporting place, so guidance is close at hand. ^ Bhavartha Ratnakara 4.20 =+1
+### Special combinations
+%list jupiter-combinations
+!combo {Jupiter@angle & L5@angle & L1@angle or Jupiter@trine & L5@trine & L1@trine} :: The natural ruler, the owner and the client all stand in supporting houses, and there is happiness from children. ^ Bhavartha Ratnakara 4.20 =+5
+!combo {rising=Leo,Scorpio & Jupiter=exalted} :: Jupiter owns house 5 and is exalted, so children do well in life. ^ Bhavartha Ratnakara 8.21 =+4
+
+===
+## House 5 from the Moon and from Jupiter
+%steps From the Moon :: Take the Moon's sign as 1 and count to 5. Read the sign, the guests and the lookers there. It shows how the heart feels about children. || From Jupiter :: Take Jupiter's sign as 1 and count to 5. It shows the subject itself, away from daily life. || Compare :: Write one mark for each of them.
+
+!rule Brihat Parashara Hora Shastra 32.22 to 32.24 and Phaladeepika 15.21 :: The house of a relative can also be counted from the natural ruler of that relative. For children, count house 5 from Jupiter.
+
+%list second-look
+!if {benefic@Moon5} :: The heart meets children with ease. ^ Jataka Parijata 13.8 =+2
+!if {malefic@Moon5} :: The heart is anxious about this subject, so rest and a trusted friend help. ~~ {Jupiter>5} ^ Jataka Parijata 13.8 =-2
+!if {benefic@Jupiter5} :: Seen from the natural ruler, the subject has good company. ^ Jataka Tattva G.217 =+2
+!if {malefic@Jupiter5} :: The client worries about children more than needed. ~~ {Jupiter=strong} ^ Jataka Tattva G.217 =-2
+
+### How to weigh them: Zoya's chart
+%reading chart=zoya list=jupiter,jupiter-combinations,second-look
+
+====
+## Jupiter's points: a small count by hand
+[[Ashtakavarga|an old method in which eight starting points give each sign a point or no point]] is taught fully at Level 2. For this subject you need only one planet, Jupiter, and only two signs.
+
+Eight starting points can give one point each to a sign. Count from the starting point to the sign that you want to know. If the number is in the table, write one point.
+
+| Counted from{24} | Jupiter gets a point in these houses{76} |
+| Sun | 1, 2, 3, 4, 7, 8, 9, 10, 11 |
+| Moon | 2, 5, 7, 9, 11 |
+| Mars | 1, 2, 4, 7, 8, 10, 11 |
+| Mercury | 1, 2, 4, 5, 6, 9, 10, 11 |
+| Jupiter | 1, 2, 3, 4, 7, 8, 10, 11 |
+| Venus | 2, 5, 6, 9, 10, 11 |
+| Saturn | 3, 5, 6, 12 |
+| Rising sign | 1, 2, 4, 5, 6, 7, 9, 10, 11 |
+
+^ Brihat Parashara Hora Shastra 66
+
+### Worked example: Manoj's house 5
+%kundli s=235 chart=manoj hl=5g || **Manoj** was born on 25 August 1982 at 9:40 PM in Nagpur. // Aries is rising, and house 5 is Leo. // We count from each starting point to Leo.
+
+| From | Sign | Count to Leo | Point |
+| Sun | Leo | 1 | Yes |
+| Moon | Scorpio | 10 | No |
+| Mars | Libra | 11 | Yes |
+| Mercury | Virgo | 12 | No |
+| Jupiter | Libra | 11 | Yes |
+| Venus | Cancer | 2 | Yes |
+| Saturn | Virgo | 12 | Yes |
+| Rising sign | Aries | 5 | Yes |
+
+Leo has **6** points out of 8 in Jupiter's own table.
+
+===
+## What the points mean
+| Points{22} | Meaning{50} | How to speak{28} |
+| 5 to 8 | Jupiter supports this sign well. | "There is good support." |
+| 4 | The support is average. | "The support is normal." |
+| 0 to 3 | The support is thin, so other helpers matter more. | "Let us see who else helps." |
+
+!rule Hora Sara 17.50 and Brihat Parashara Hora Shastra 70.30 to 70.33 :: House 5 from the rising sign and the fifth sign from Jupiter should have more than three points in Jupiter's table. ~+ The lord of the sign sits there or looks at it. ~! Some verses turn the points into a number of children. Do not do this, because families choose their size today.
+
+%data dots
+
+^ The last column is the total of all seven planets for that sign. The average of a sign is 28.
+
+Farhan has only three points in house 5, and he has five in the fifth sign from Jupiter. So one opinion is thin and the other is good. This is a normal result, and it is the reason why you ask twice.
+
+## Practice
+%kundli s=225 chart=zoya hl=5g || **Zoya** has Libra rising. The Moon is in Pisces, and Jupiter is in Taurus.
+
+?? Which sign is the fifth from her Moon? :: It is Cancer.
+?? Which sign is the fifth from her Jupiter? :: It is Virgo. The planets in Pisces look at it, because Virgo is opposite Pisces. Jupiter looks at it too.
+?? Count Jupiter's point from the Sun for house 5. The Sun is in Pisces, and house 5 is Aquarius. :: The count from Pisces to Aquarius is 12. The number 12 is not in the Sun's list, so there is no point.
+?? House 5 has three points. Is this a bad result? :: It is a thin support. You look at the fifth sign from Jupiter, at the lord and at the seventh part chart before you speak.
+@ch 7 | The Putrakaraka and other owners in house 5 | Two more tools give detail after the main lines are clear.
+@can find the Putrakaraka from the degrees; read its place; read the other lords when they sit in house 5
+
+>> The main lines tell you how well the subject stands. These two tools tell you more about the kind of story.
+
+## Find the Putrakaraka
+The [[Putrakaraka|the planet with the fifth highest degree among the seven planets from the Sun to Saturn]] comes from the method of Jaimini. It stands for children in one particular chart.
+
+%steps Write the degrees :: Take only the degrees inside the sign for the seven planets from the Sun to Saturn. Leave out Rahu and Ketu. || Put them in order :: The highest degree comes first. || Give the names :: The first is the Atmakaraka, and the fifth is the Putrakaraka. || Read its place :: Look at its sign, its house and its company in the birth chart.
+
+### Example: Grace
+%data ck_grace
+
+Grace's fifth planet is Jupiter, with 10 degrees and 23 minutes. The Moon has 10 degrees and 54 minutes, so the two are close. When two planets are less than one degree apart, check the seconds in your app.
+
+!rule Jaimini Sutras 1.1 :: The seven planets take seven roles according to their degrees. ~n Some teachers use eight planets and count Rahu backwards. This book uses seven, as K. N. Rao's school does for this subject.
+
+===
+## What the Putrakaraka adds
+| Putrakaraka{16} | The theme between parent and child{46} | One habit that helps{38} |
+| Sun | Respect and a good example matter most. | Admit a mistake in front of the child. |
+| Moon | Feeling and daily care matter most. | Ask, "How was your day?" and then wait. |
+| Mars | Energy, sport and courage matter most. | Play or walk together twice a week. |
+| Mercury | Talk and learning matter most. | Read the same book and discuss it. |
+| Jupiter | Values and guidance matter most. | Tell stories and keep lectures short. |
+| Venus | Affection and beauty matter most. | Cook, draw or listen to music together. |
+| Saturn | Time and reliability matter most. | Keep every small promise. |
+
+^ Modern practice, built from the natures of the planets
+
+%list putrakaraka
+!if The Putrakaraka is also the lord of house 5, or it sits in house 5 :: The subject of children is very central in this life. ~+ the planet is strong ^ Modern practice =+3
+!if The Putrakaraka and the Atmakaraka sit together or look at each other :: The child changes the parent deeply. ~+ a helper sits with them ^ Modern practice =+3
+!if The Putrakaraka is in house 6, 8 or 12 :: The bond grows through care and patience. ~x the planet is in its own sign ^ Modern practice =-3
+
+====
+## When another lord sits in house 5
+A guest in house 5 also brings the houses that it owns. This list reads the guest as an owner.
+
+%list owners
+!if {L1@5} :: The client's own self is tied to children, and the first years ask for much attention. ^ Brihat Parashara Hora Shastra 24.5 =+2
+!if {L2@5} :: Family money goes to children and learning. ^ Brihat Parashara Hora Shastra 24.17 =+2
+!if {L3@5} :: Effort and good conduct support this subject. ^ Brihat Parashara Hora Shastra 24.29 =+2
+!if {L4@5} :: There is comfort and a good home for a child. ^ Brihat Parashara Hora Shastra 24.41 =+2
+!if {L6@5} :: Money and friendships go up and down, so a fixed routine helps. ^ Brihat Parashara Hora Shastra 24.65 =-2
+!if {L7@5} :: The partner shares every joy. ^ Brihat Parashara Hora Shastra 24.77 =+2
+!if {L8@5} :: Study or parenting begins slowly. ^ Brihat Parashara Hora Shastra 24.89 =-2
+!if {L9@5} :: Good fortune, devotion to elders and proud moments through children come. ^ Brihat Parashara Hora Shastra 24.101 =+2
+!if {L10@5} :: Learning, joy and success come together. ^ Brihat Parashara Hora Shastra 24.113 =+2
+!if {L11@5} :: Children do well, and they bring gains. ^ Brihat Parashara Hora Shastra 24.125 =+2
+!if {L12@5} :: The client spends money on a wish and may visit holy places for it. ^ Brihat Parashara Hora Shastra 24.137 =-2
+
+!tip A planet usually owns two houses. Read both, and give more weight to the house where its main sign lies.
+
+## The strong combinations of these lords
+%list owners-combinations
+!combo {L1+L5 or L1<>L5} :: The client and children are joined, so this subject is a strong part of life. ^ Jataka Tattva G.163 =+4
+!combo {L2@5 & L2=strong & Jupiter>L2} :: The family grows with joy. ^ Jataka Tattva G.161 =+4
+!combo {L1@5 & L5=strong} :: The client's effort and the owner's strength work together for children. ^ Jataka Tattva G.158 =+4
+!combo {L9@5 & L5@9} :: Elders and children bless each other, and the family line feels strong. ^ Brihat Parashara Hora Shastra 24.101 =+4
+
+### How to weigh them: Pooja's chart
+%reading chart=pooja list=owners,owners-combinations
+
+## Practice
+%data ck_zoya
+
+?? Who is Zoya's Putrakaraka? :: It is Mars, because it has the fifth highest degree.
+?? What theme does it add? :: Energy, sport and courage matter most between her and a child.
+?? Pooja has Jupiter in house 5. Gemini is rising. Which houses does Jupiter own? :: Jupiter owns house 7 (Sagittarius) and house 10 (Pisces). So the partner and the work both enter the subject of children.
+?? Two planets have 10.4 and 10.9 degrees. Why should you be careful? :: A small difference in the birth time or the setting can change their order, mainly when one of them is the Moon.

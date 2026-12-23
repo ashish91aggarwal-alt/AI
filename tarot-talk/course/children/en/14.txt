@@ -1,0 +1,60 @@
+@ch 14 | Combinations that ask for patience | These lines speak about a slow or a different road, and never about a closed one.
+@can find the lines of delay; tell the difference between delay and pressure; name the repair for each line
+
+>> A line of delay is useful only when you also know its repair. Learn the two together.
+
+## The single lines
+%list patience
+!if {Saturn+L5} :: The owner walks slowly, so the client plans well and starts late. ~~ {Jupiter>L5} ^ Sarvartha Chintamani 5.30 =-2
+!if {Saturn>L5} :: Duty comes before pleasure, and children come after other tasks. ~~ {Jupiter>L5} ^ Modern practice =-1
+!if {L5+Rahu or L5+Ketu} :: The usual road does not fit fully, so the client looks for a new one. ~~ {benefic>L5} ^ Jataka Parijata 13.14 =-2
+!if {L5=enemy} :: The owner lives in a house that is not friendly, so relatives have many opinions. ~~ {benefic>L5} ^ Brihat Parashara Hora Shastra 16.8 =-1
+!if {Jupiter@6,8,12} :: Trust is tested, and good advice has to be looked for. ~x {Jupiter=own or Jupiter=exalted} ^ Prasna Marga 19.38 =-1
+!if {Jupiter=debilitated} :: The client expects little from teachers and from fortune, and small successes help. ~~ {Jupiter@angle} ^ Phaladeepika 15.6 =-1
+!if {L1@6,8,12} :: The client is tired from work or worry, so rest is part of the plan. ~x {L1=own} ^ Jataka Tattva G.154 =-1
+!if {malefic+L5} :: The owner has difficult company, so outside pressure has to become smaller first. ~~ {benefic>L5} ^ Phaladeepika 15.3 =-2
+
+===
+## The special combinations
+%list patience-combinations
+!combo {L5=debilitated & L9@1 & Mercury@5 & Ketu@5} :: Children come after great effort. ~~ {Jupiter>5} ^ Brihat Parashara Hora Shastra 16.7 =-5
+!combo {L1@6,8,12 & L5@6,8,12 & L9@6,8,12} :: The three lords of good fortune stand in difficult houses, and children come after a long delay. ~~ {benefic+L5} ^ Jataka Tattva G.154 =-5
+!combo {Saturn@1 & Jupiter@8 & Mars@12} :: The joy of a child comes late in life. ^ Jataka Parijata 13.45 =-4
+!combo {malefic@4 & Moon@5,6} :: Children come after the age of thirty. ~n In a city today this is quite normal. ^ Jataka Tattva G.174 =-3
+!combo {rising=Aries,Leo,Aquarius & malefic@1 & Sun=weak} :: Children come after the age of thirty. ^ Jataka Tattva G.175 =-3
+!combo {L5@6,8,12 & Saturn>5} :: Two different planets say "slowly", so the client needs a plan for years and not for weeks. ~~ {Jupiter>5 or Jupiter>L5} ^ Modern practice =-4
+!combo {L5=combust & malefic+L5} :: The owner is hidden and has hard company. The client keeps the worry secret, and talking about it is the first help. ~~ {benefic>L5} ^ Phaladeepika 15.3 =-4
+!combo {Jupiter=weak & L5=weak} :: The owner and the natural ruler are both tired, so teachers, doctors and friends must carry a part of the load. ~~ {L9=strong} ^ Phaladeepika 15.6 =-4
+
+!caution Many of these verses are harder in the original books. Some of them speak about loss. Do not read the harder words to a client, and do not hint at them.
+
+====
+## Every line has a repair
+| Line of delay | What repairs it in the chart | What helps in life |
+| The lord is weak. | Jupiter or Venus looks at it, or it is strong in D7. | A doctor, a written plan and one trusted friend help. |
+| The lord is in house 6. | It is in its own sign, or a benefic looks at it. | A fixed routine for sleep, food and appointments helps. |
+| The lord is in house 8. | Jupiter looks at it. | An open talk about fear helps, perhaps with a counsellor. |
+| The lord is in house 12. | It is strong there. | Good insurance and a budget for treatment help. |
+| Saturn touches the house. | Jupiter or Venus also looks at it. | A plan for years with small steps helps. |
+| Rahu or Ketu sits there. | House 5 is Aries, Taurus or Cancer. | A modern road and exact information help. |
+| Jupiter is weak. | House 9 or its lord is strong. | An elder, a teacher or a support group helps. |
+
+^ The first column comes from the lists above. The last column is modern practice
+
+## Delay, pressure or a different road?
+%cards 3 || {y}Delay :: Saturn, a retrograde lord and a lord in house 8 say "later". || {r}Pressure :: Mars, the Sun and a lord in house 6 say "less haste and less fighting". || {b}A different road :: Rahu, Ketu and a lord in house 12 say "look also at treatment or adoption".
+
+===
+### How to weigh them: Rahul
+%kundli s=235 chart=rahul hl=5g,8r || **Rahul's** house 5 is Gemini, and Ketu sits there. // Its lord Mercury is in house 8 with the Sun and Mars.
+%reading chart=rahul list=patience,patience-combinations
+
+The pressure is clear in the birth chart. Now use the table of repairs. Mercury is in its own sign in D7, so the first line has its repair. Jupiter is strong in house 7, so his wife and good advisers carry a part of the load.
+
+!example "Rahul, you try to solve this alone, and you tell nobody how heavy it is. Your chart gives you two helpers: your wife and one good adviser. Please use both."
+
+## Practice
+?? Saturn looks at house 5, and Venus looks at it too. What do you say? :: The pace is slow, and there is affection on the way. The look of Venus makes the line weaker.
+?? The lord of house 5 is in house 12 and in its own sign. Is it a line of delay? :: No. The line is cancelled, because the planet is in its own sign. It may still show a hospital, travel or adoption as a road.
+?? Which group of planets speaks about a different road? :: Rahu, Ketu and a lord in house 12 speak about it.
+?? A client's chart says "after thirty", and she is 27. What do you say? :: "Your chart suits a later start. If you want a child earlier, plan it with your doctor. The chart does not forbid it."
