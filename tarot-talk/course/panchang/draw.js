@@ -41,7 +41,7 @@ const angle=(a,f)=>{const [h,side]=split(a),o=opts(h);let s=+o.sun,m=+o.moon;if(
 const tara=(a,f)=>{const [h,side]=split(a),o=opts(h),{N}=data(o),bs=+o.star,ev=+o.event||0;let b="";
  const bad=[0,2,4,6];
  for(let i=0;i<9;i++){const c=C[bad.includes(i)?"r":"g"],x=8,y=8+i*36;b+=`<rect x="${x}" y="${y}" width="684" height="32" rx="6" fill="${c[0]}" stroke="${c[1]}" stroke-width="1"/><text x="${x+10}" y="${y+22}" font-size="16" font-weight="700" fill="${c[1]}">${i+1} ${N.TARA[i]}</text>`;
-  [0,1,2].forEach(k=>{const n=(bs-1+i+9*k)%27+1,on=n===ev,xx=164+k*178;if(on)b+=`<rect x="${xx-6}" y="${y+3}" width="172" height="26" rx="5" fill="${c[1]}"/>`;b+=`<text x="${xx}" y="${y+22}" font-size="16" font-weight="${on?700:500}" fill="${on?"#fff":C.w[1]}">${i+9*k+1} ${N.NK[n-1]}</text>`;});}
+  [0,1,2].forEach(k=>{const n=(bs-1+i+9*k)%27+1,on=n===ev,xx=164+k*178;if(on)b+=`<rect x="${xx-6}" y="${y+3}" width="172" height="26" rx="5" fill="${c[1]}"/>`;b+=`<text x="${xx}" y="${y+22}" font-size="14.6" font-weight="${on?700:500}" fill="${on?"#fff":C.w[1]}">${i+9*k+1} ${N.NK[n-1]}</text>`;});}
  return wide(svg(700,336,b),side,f);};
 // a time line of one limb between two sunrises
 const line=(a,f)=>{const [h,side]=split(a),o=opts(h),{D,N}=data(o),d=D.days[o.day],keys=(o.show||"tithi,nakshatra,yoga,karana").split(",");

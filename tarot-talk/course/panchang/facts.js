@@ -48,7 +48,7 @@ module.exports=(lang,file="calc")=>{const hi=lang==="hi",t=(e,h)=>hi?h:e,pn=p=>h
  const EV=[[t("Wedding","Wedding"),[4,5,10,12,13,15,17,19,21,26,27],[]],[t("Home","Ghar"),[4,5,12,14,17,21,26,27],[7,8,13,22,24]],[t("Travel","Travel"),[1,5,7,8,13,17,22,23,27],[4,12,14,19,21,24]],
   [t("Shop","Dukaan"),[1,4,5,8,12,13,14,17,21,26,27],[]],["Job",[1,4,8,12,13,21,22,26,27],[5,7,17]],[t("Study","Study"),[5,6,7,8,13,14,15,22,23,24],[1,4,12,21,26,27]],[t("Land","Zameen"),[1,4,5,7,8,12,13,15,17,21,22,23,24,26],[]],
   [t("Vehicle","Gaadi"),[1,4,5,7,12,13,14,15,17,21,22,26,27],[]],[t("Care","Care"),[1,4,5,7,8,12,13,14,15,17,21,22,23,24,26,27],[]]];
- F.eventstar=()=>[row(["Nakshatra{24}",...EV.map(e=>e[0]+"{8.4}")]),...NK.map((n,i)=>row([(i+1)+" "+n,...EV.map(e=>e[1].includes(i+1)?"**"+t("yes","haan")+"**":e[2].includes(i+1)?"fair":"")]))];
+ F.eventstar=()=>[row(["Nakshatra{24}",...EV.map(e=>e[0]+"{8}")]),...NK.map((n,i)=>row([(i+1)+" "+n,...EV.map(e=>e[1].includes(i+1)?"**"+t("yes","haan")+"**":e[2].includes(i+1)?"fair":"")]))];
  const dg=x=>SG[Math.floor(x/30+1e-9)%12]+" "+Math.floor(x%30+1e-9)+"°"+String(Math.round((x%30%1)*60)%60).padStart(2,"0")+"′";
  F.stardeg=()=>[row([t("Nakshatra","Nakshatra"),t("Begins at","Shuru"),t("Ends at","Khatam"),t("End in degrees","Khatam, degree mein")]),...NK.map((n,i)=>row([(i+1)+" "+n,dg(i*40/3),dg((i+1)*40/3),((i+1)*40/3).toFixed(2)]))];
  F.nakclass=()=>[row([t("Number","Number"),"Nakshatra",t("Class","Class"),t("Face","Face")]),...NK.map((n,i)=>row([i+1,n,cls.find(c=>c[2].includes(i+1))[0],MUKH.find(c=>c[1].includes(i+1))[0]]))];
@@ -58,7 +58,7 @@ module.exports=(lang,file="calc")=>{const hi=lang==="hi",t=(e,h)=>hi?h:e,pn=p=>h
  F.chogday=()=>[row([t("Weekday","Weekday"),"1","2","3","4","5","6","7","8"]),...WD.map((w,i)=>row([w,...[...Array(8).keys()].map(k=>CH[(DS[i]+k)%7])]))];
  F.chognight=()=>[row([t("Night of","Raat"),"1","2","3","4","5","6","7","8"]),...WD.map((w,i)=>row([w,...[...Array(8).keys()].map(k=>nseq[(nseq.indexOf(nst[i])+k)%7])]))];
  const HO=["Sun","Venus","Mercury","Moon","Saturn","Jupiter","Mars"],DL=["Sun","Moon","Mars","Mercury","Jupiter","Venus","Saturn"];
- F.horaday=()=>[row([t("Weekday","Weekday"),...[1,2,3,4,5,6,7].map(String)]),...WD.map((w,i)=>row([w,...[...Array(7).keys()].map(k=>pn(HO[(HO.indexOf(DL[i])+k)%7]))]))];
+ F.horaday=()=>[row([t("Weekday{16}","Weekday{16}"),...[1,2,3,4,5,6,7].map(String)]),...WD.map((w,i)=>row([w,...[...Array(7).keys()].map(k=>pn(HO[(HO.indexOf(DL[i])+k)%7]))]))];
  F.taras=()=>[row([t("Count","Ginti"),"Tara",t("Stars","Stars"),t("For work","Kaam ke liye")]),...TARA.map((n,i)=>row([i+1,n,`${i+1}, ${i+10}, ${i+19}`,[0,2,4,6].includes(i)?t("avoid","avoid"):t("good","good")]))];
  F.karanahalves=()=>[row(["Tithi",t("First half","Pehla half"),t("Second half","Doosra half"),"Tithi",t("First half","Pehla half"),t("Second half","Doosra half")]),...[...Array(15).keys()].map(i=>row([Tn(i+1).replace(/, .*/,""),kar(2*i+1),kar(2*i+2),Tn(i+16).replace(/, .*/,""),kar(2*i+31),kar(2*i+32)].map(x=>x==="Vishti"?"**Vishti**":x)))];
  F.anandadi=()=>[row([t("Weekday","Weekday"),t("Count starts at","Ginti yahan se")]),...["Ashwini","Mrigashira","Ashlesha","Hasta","Anuradha","Uttara Ashadha","Shatabhisha"].map((n,i)=>row([WD[i],n]))];
