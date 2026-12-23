@@ -1,0 +1,8 @@
+// [name, regex of forms]: each must be explained with [[Term|meaning]] before any other use.
+module.exports=[["kundli","kundli"],["grah","grah"],["rashi","rashi|rashiyan|rashiyon"],["lagna","lagna"],["bhav","bhav"],["swami","swami"],["drishti","drishti"],["yuti","yuti"],["karak","karak"],
+["uchch","uchch"],["neech","neech"],["peedit","peedit"],["ast","ast"],["vakri","vakri"],["shubh grah","shubh grah"],["paap grah","paap grah"],["kendra","kendra"],["trikon","trikon"],["dusthan","dusthan"],["upachay","upachay"],
+["nakshatra","nakshatra"],["pada","pada"],["dasha","dasha"],["mahadasha","mahadasha"],["antardasha","antardasha"],["gochar","gochar"],["yog","yog"],["dosh","dosh"],["neech bhang","neech bhang"],["raja yog","raja yog"],["dhan yog","dhan yog"],["yogkarak","yogkarak"],
+["sade sati","sade sati"],["dhaiya","dhaiya"],["mangal dosh","mangal dosh"],["kaal sarp","kaal sarp"],["navamsha","navamsha|D9"],["dashamsha","dashamsha|D10"],["saptamsha","saptamsha|D7"],["varg","varg|divisional chart"],["ayanamsha","ayanamsha"],
+["tithi","tithi"],["gun milan","gun milan"],["nadi","nadi dosh"],["bhakoot","bhakoot"],["mantra","mantra"],["daan","daan"],["upay","upay"],["gajakesari","gajakesari"],["amavasya","amavasya"],["purnima","purnima"],["BPHS","BPHS"],
+["surya","surya"],["chandra","chandra"],["mangal","mangal"],["budh","budh"],["guru","guru"],["shukra","shukra"],["shani","shani"],["rahu","rahu"],["ketu","ketu"],
+["mesh","mesh"],["vrishabh","vrishabh"],["mithun","mithun"],["kark","kark"],["simha","simha"],["kanya","kanya"],["tula","tula"],["vrishchik","vrishchik"],["dhanu","dhanu"],["makar","makar"],["kumbh","kumbh"],["meen","meen"]];
