@@ -28,6 +28,98 @@ In the fourth signal, take the rising sign of the D9 chart and find the lord of 
 His chart supports marriage more easily than hers. Her Venus is weak, so she may find it hard to ask for affection. His Venus is strong, so he can show it easily. This is a good pair of facts to share with them, because each can help the other.
 !rule Brihat Parashara Hora Shastra 18.1 :: The lord of house 7 in its own sign or its sign of exaltation gives full happiness from the partner.
 !rule Prasna Marga 20.24 :: A partner of good nature is shown when house 7 is occupied or seen by its lord or by soft planets, and when the lord of house 7 and Venus are well placed.
+## Condition and meaning: the lord of house 7
+%list seven-lord
+!if {L7@1} :: The person wants the partner close in every plan. The partner is often someone already known. ^ How to Judge a Horoscope, Volume 2, page 9 =+3
+!if {L7@2} :: Marriage and family money are tied together, so decide early how money is shared. The person may put things off. ^ Brihat Parashara Hora Shastra 24.74 =~3
+!if {L7@3} :: The two grow close through shared effort, travel and talk. ^ Bharatiya Jyotish, page 333 =+3
+!if {L7@4} :: Home and comfort are the centre of the marriage. The partner may want to decide things independently. ^ How to Judge a Horoscope, Volume 2, page 9 =+3
+!if {L7@5} :: Affection and shared joy are strong, and the partner is mature. ^ How to Judge a Horoscope, Volume 2, page 10 =+3
+!if {L7@6} :: Daily duties and disputes test the bond, so anger needs a rule. ~~ {L7=own or L7=exalted} ^ Brihat Parashara Hora Shastra 18.2 and 24.78 =-3
+!if {L7@7} :: The partner is fair and respected, and marriage is a real support. ^ How to Judge a Horoscope, Volume 2, page 10 =+3
+!if {L7@8} :: Private matters and joint money need openness, and trust grows slowly. ~~ {L7=own or L7=exalted} ^ Brihat Parashara Hora Shastra 18.2 =-3
+!if {L7@9} :: The partner brings good advice and shared belief. ^ How to Judge a Horoscope, Volume 2, page 11 =+3
+!if {L7@10} :: The partner often works and helps the career. Time for the marriage must be planned. ^ How to Judge a Horoscope, Volume 2, page 11 =+3
+!if {L7@11} :: Friendship and gains come through marriage. ^ How to Judge a Horoscope, Volume 2, page 11 =+3
+!if {L7@12} :: Distance, sleep or spending can test the bond. Life abroad is also possible. ~~ {L7=own or L7=exalted} ^ Brihat Parashara Hora Shastra 18.2 =-3
+### The strength and the company of this lord
+%list seven-lord-state
+!if {L7=own or L7=exalted} :: Happiness comes from the partner. ^ Brihat Parashara Hora Shastra 18.1 =+3
+!if {L7=debilitated or L7=combust} :: The person expects little and says little about needs. Encourage plain requests. ^ Brihat Parashara Hora Shastra 18.4 and 18.5 =-3
+!if {benefic+L7} :: The partner is kind, and trouble is repaired quickly. ^ Prasna Marga 20.26 =+2
+!if {benefic>L7} :: Kind help reaches the marriage from outside. The partner accepts it. ^ Prasna Marga 20.26 =+1
+!if {malefic+L7} :: The partner carries a burden or speaks with an edge. Share the burden instead of judging it. ~~ {Jupiter>L7} ^ Brihat Parashara Hora Shastra 18.4 =-2
+!if {Jupiter>L7} :: The partner is loyal, and advice is accepted. ^ Prasna Marga 20.28 =+1
+!if {L1+L7} :: The person feels complete in a partnership, and the partner is mature. ^ Jataka Parijata 14.19 =+2
+!if {L1<>L7} :: The person and the partnership exchange places. A marriage is easily arranged, and each takes part in the life of the other. ^ Prasna Marga 17.16 =+3
+### Special combinations of the lord
+%list seven-lord-special
+!combo {L7=exalted & benefic@7 & L1=strong} :: This is one of the best pictures of a warm family life. ^ Brihat Parashara Hora Shastra 18.14 and 18.15 =+5
+!combo {Moon@7 & L7@12 & Venus=weak} :: The person feels lonely inside a partnership. The partner should ask often and listen. ^ Brihat Parashara Hora Shastra 18.18 =-5
+!combo {L1>L7 & L7>L1} :: The two lords look at each other, and great affection is shown. ^ Hora Ratnam 7z.28 =+4
+!combo {L2@1,4,5,7,9,10 & L7@1,4,5,7,9,10 & L12@1,4,5,7,9,10 & Jupiter>L7} :: Family, partnership and private life support each other. ^ Phaladeepika 10.10 =+4
+!combo {L7@3,6,10,11 & Venus@3,6,10,11} :: Life improves after the wedding through effort. ^ Prasna Marga 20.59 =+4
+!combo {L1=weak & L2=weak & L7=weak & Venus=weak} :: Expect a slow start after the wedding. The partner's chart must bring the strength. ^ Prasna Marga 20.64 =-5
+## Condition and meaning: planets in house 7
+%list seven-planets
+!if {Sun@7} :: The partner is capable, hospitable and likes to hold the reins. Respect is the key word. ^ Graha Vichaar, page 48 =~2
+!if {Moon@7} :: The person is kind and gives way to the partner. Moods set the tone of the home. ^ Jataka Parijata 8.79 =+2
+!if {Mars@7} :: Quarrels and misunderstandings come often. ~~ {benefic>7} ^ How to Judge a Horoscope, Volume 2, page 69 =-2
+!if {Mercury@7} :: The partner talks well, learns quickly and is modest. ^ Hora Ratnam 3.55 =+2
+!if {Jupiter@7} :: The person is attached to the partner, who is good-natured and loyal. ^ Jataka Tattva K.100 and K.106 =+2
+!if {Venus@7} :: The partner is charming, kind and truthful. ^ Hora Ratnam 3.79 =+2
+!if {Saturn@7} :: The marriage is stable, and the partner shows little warmth in words. ^ How to Judge a Horoscope, Volume 2, page 69 =~2
+!if {Rahu@7} :: The partner is loving in an even sign, and the person wants independence at work. ^ Graha Vichaar, page 481 =~2
+!if {Ketu@7} :: The person withdraws at times, and joy in the marriage must be protected. ^ Jataka Parijata 8.81 =-2
+!if {7=empty} :: Read the lord of house 7. An empty house is no sign of a missing marriage. ^ Prasna Marga 20.3 =~1
+!if {Jupiter>7} :: The partner is loyal, and the marriage finds good advice. ^ Prasna Marga 20.28 =+1
+!if {Mars>7} :: Anger can enter from outside, for example through work or family. ~~ {Jupiter>7} ^ How to Judge a Horoscope, Volume 2, page 69 =-1
+!if {Saturn>7} :: Marriage comes with duty and patience, and warmth has to be said aloud. ~~ {Jupiter>7} ^ How to Judge a Horoscope, Volume 2, page 69 =-1
+### Special combinations in house 7
+%list seven-planets-special
+!combo {Moon@7 & Jupiter@7} :: Married life is smooth and happy. ^ How to Judge a Horoscope, Volume 2, page 18 =+4
+!combo {Moon@7 & Jupiter>7} :: Married life is smooth and happy. ^ How to Judge a Horoscope, Volume 2, page 18 =+4
+!combo {Venus@7 & Mars@7 & Mercury@7} :: The marriage is stable, and both are successful at work. ^ How to Judge a Horoscope, Volume 2, page 19 =+4
+!combo {Venus@7 & Saturn@7} :: Patience makes the marriage stable. The person stays attached to the partner. ^ How to Judge a Horoscope, Volume 2, page 19, and Bhavartha Ratnakara 6.10 =+4
+!combo {Venus@7 & Sun@7 & Venus=weak} :: Attraction is small, and the two can become indifferent. Small gestures every day help. ^ How to Judge a Horoscope, Volume 2, page 19 =-4
+!combo {Saturn@7 & Jupiter>7} :: The marriage holds. Old hurt must be spoken about, because it stays inside. ^ How to Judge a Horoscope, Volume 2, page 19 =+4
+!combo {Mercury@7 & Saturn@7 & Mercury=strong} :: The partner is educated and refined. ^ How to Judge a Horoscope, Volume 2, page 20 =+4
+!combo {Mars@7 & Jupiter@7} :: Marriage often comes late, and good advice cools the heat. The delay says nothing about quality. ^ Manglik Dosh: Karan aur Nivaran, page 7 =~3
+!combo {Mars@7 & Saturn@7} :: Marriage often comes late, and the couple needs a clear way to end a dispute. The delay says nothing about quality. ^ Manglik Dosh: Karan aur Nivaran, page 7 =-4
+## Condition and meaning: Venus
+%list seven-venus
+!if {Venus=own or Venus=exalted} :: The person can give and receive affection. ^ Prasna Marga 20.24 =+2
+!if {Venus=debilitated or Venus=combust} :: The person feels love and shows it in few ways. ^ Prasna Marga 20.64 =-2
+!if {Venus+Jupiter} :: Affection comes with respect. ^ Prasna Marga 20.28 =+2
+!if {Jupiter>Venus} :: Affection is guided by good sense. ^ Prasna Marga 20.28 =+1
+!if {malefic+Venus} :: Affection meets a condition or a fear. ^ Brihat Parashara Hora Shastra 18.3 =-2
+!if {Venus+Mars} :: Warmth and desire are strong and are shown openly. ~+ {Jupiter>Venus} ^ How to Judge a Horoscope, Volume 2, page 65 =~2
+%list seven-venus-special
+!combo {Venus+Mars & Jupiter>Venus} :: The strong energy flows into something useful. ^ How to Judge a Horoscope, Volume 2, page 64 =+4
+!combo {Venus=strong & L7=strong} :: The person has both the wish for a partner and the means to keep a marriage. ^ Prasna Marga 20.24 =+4
+!combo {Venus=weak & L7=weak} :: The person needs more reassurance than others. A patient partner makes a large difference. ~~ {Jupiter>7} ^ Prasna Marga 20.64 =-4
+### When two facts disagree
+| What you see | What you do |
+| The house of the lord is weak, and its sign is strong. | The sign shows ability, and the house shows where the person has to work. Call the signal Middle. |
+| Soft and harsh planets are together in house 7. | Write half a point. Say the kind part first and the difficult part second. |
+| A harsh planet is in house 7 and rules it. | It helps the partner, so do not count it as harsh. Phaladeepika 10.6 gives this rule. |
+| One line of a list says one thing, and the whole chart says another. | The whole chart wins. The author of How to Judge a Horoscope gives the same warning on page 12. |
+### Weighed for Aarav
+%reading chart=aarav list=seven-lord,seven-lord-state,seven-lord-special,seven-planets,seven-planets-special,seven-venus,seven-venus-special
+### Weighed for Ishita
+%reading chart=ishita list=seven-lord,seven-lord-state,seven-lord-special,seven-planets,seven-planets-special,seven-venus,seven-venus-special
+## Condition and meaning: the two sides together
+%list two-sides
+!if Both sides say yes :: Both people can hold a marriage. This outweighs a low star total. ^ How to Judge a Horoscope, Volume 2, page 66 =+4
+!if One side says yes, and the other says half :: One person gives more support at first, and the other can learn it. ^ KP Reader 4, introduction on marriage =+3
+!if Both sides say half :: Both can build a good marriage with regular effort. ^ KP Reader 4, introduction on marriage =~3
+!if One side says yes, and the other says no :: The stronger person will carry more. Name this work and share it fairly. ^ KP Reader 4, introduction on marriage =~3
+!if One side says half, and the other says no :: Both need help at the same time. Slow steps are better than a quick wedding. ^ KP Reader 4, introduction on marriage =-3
+!if Both sides say no :: Both need patience at the same time. Suggest a longer time to know each other. ^ KP Reader 4, introduction on marriage =-4
+!if Venus is Strong in one chart and Weak in the other :: One can teach the other how to show affection. ^ Prasna Marga 20.24 =+2
+!if Venus is Weak in both charts :: Both wait for the other to begin. Decide who starts on which day. ^ Prasna Marga 20.64 =-2
+!if Only harsh planets touch house 7 in both charts :: Pressure on the marriage is familiar to both. One author reads the same weak house as balance. ^ How to Judge a Horoscope, Volume 2, page 27 =~2
+%reading couple=main list=two-sides rows=2,7
 ## Three signs of strain
 Families sometimes bring a list of "divorce yogas". No single planet can end a marriage. The books do name some placements that ask for more patience, and you should know them.
 !rule How to Judge a Horoscope, Volume 2, page 69 :: Mars in house 7 without a look from a soft planet shows quarrels and misunderstandings.

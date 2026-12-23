@@ -27,6 +27,39 @@ A check that catches almost everyone cannot tell people apart. So use the rising
 %kundli s=280 chart=ishita hl=3y || Ishita's Mars is in Virgo. // From Cancer, her rising sign, Virgo is house 3. // From Pisces, her Moon sign, Virgo is house 7. // From Sagittarius, the sign of her Venus, Virgo is house 10.
 %data main_mangal
 Aarav has no dosha from the rising sign or the Moon. Ishita has it from the Moon. The table says that hers is cancelled. You will see the reason in {p18}.
+## Condition and meaning: Mars from the rising sign
+Each line also names what cancels it. You learn the reasons in {p18}.
+%list mars-rising
+!if {Mars@1} :: The person reacts quickly and wants to lead. The partner needs a turn to decide. ~x {Mars@Aries,Leo,Scorpio,Capricorn,Aquarius or Mars+Jupiter or Mars+Moon or Jupiter>Mars} ^ Jyotishsar, page 90 =-2
+!if {Mars@2} :: Sharp words at the family table need care. Many lists do not count this house. ~x {Mars@Gemini,Virgo,Aries,Leo,Scorpio,Capricorn,Aquarius or Mars+Jupiter or Mars+Moon or Jupiter>Mars} ^ KP Reader 4, chapter on Mars and marriage =-1
+!if {Mars@4} :: Restlessness enters the home, and disputes about the house or its rules are possible. ~x {Mars@Aries,Leo,Scorpio,Capricorn,Aquarius or Mars+Jupiter or Mars+Moon or Jupiter>Mars} ^ KP Reader 4, chapter on Mars and marriage =-2
+!if {Mars@7} :: The heat goes straight to the partner. Quarrels and strong attraction can both appear. ~x {Mars@Cancer,Aries,Leo,Scorpio,Capricorn,Aquarius or Mars+Jupiter or Mars+Moon or Jupiter>Mars} ^ How to Judge a Horoscope, Volume 2, page 69 =-3
+!if {Mars@8} :: Private matters and joint money can cause sudden arguments. ~x {Mars@Sagittarius,Pisces,Aries,Leo,Scorpio,Capricorn,Aquarius or Mars+Jupiter or Mars+Moon or Jupiter>Mars} ^ How to Judge a Horoscope, Volume 2, page 70 =-3
+!if {Mars@12} :: Spending and sleep need a plan, and anger may stay hidden. ~x {Mars@Taurus,Libra,Aries,Leo,Scorpio,Capricorn,Aquarius or Mars+Jupiter or Mars+Moon or Jupiter>Mars} ^ Manglik Dosh: Karan aur Nivaran, page 6 =-2
+!if {Mars@3,5,6,9,10,11} :: There is no Mangal dosha from the rising sign. Mars gives its energy to other parts of life. ^ Jyotishsar, page 90 =+2
+## Condition and meaning: Mars from the Moon
+The same houses are read again from the sign of the Moon. The Moon shows feelings, so here the heat is felt more than it is seen.
+%list mars-moon
+!if {Mars@Moon1} :: The dosha is cancelled at once, because Mars and the Moon sit together. Anger comes and goes quickly. ^ How to Judge a Horoscope, Volume 2, page 70 =~1
+!if {Mars@Moon2} :: Hurt feelings come out as sharp words. ~x {Mars@Gemini,Virgo,Aries,Leo,Scorpio,Capricorn,Aquarius or Mars+Jupiter or Jupiter>Mars} ^ KP Reader 4, chapter on Mars and marriage =-1
+!if {Mars@Moon4} :: The person feels restless at home and wants changes there. ~x {Mars@Aries,Leo,Scorpio,Capricorn,Aquarius or Mars+Jupiter or Jupiter>Mars} ^ KP Reader 4, chapter on Mars and marriage =-1
+!if {Mars@Moon7} :: The person reacts strongly to small things that the partner does. ~x {Mars@Cancer,Aries,Leo,Scorpio,Capricorn,Aquarius or Mars+Jupiter or Jupiter>Mars} ^ KP Reader 4, chapter on Mars and marriage =-2
+!if {Mars@Moon8} :: The person worries about trust and speaks of it late and with force. ~x {Mars@Sagittarius,Pisces,Aries,Leo,Scorpio,Capricorn,Aquarius or Mars+Jupiter or Jupiter>Mars} ^ KP Reader 4, chapter on Mars and marriage =-2
+!if {Mars@Moon12} :: The person hides anger and then loses sleep over it. ~x {Mars@Taurus,Libra,Aries,Leo,Scorpio,Capricorn,Aquarius or Mars+Jupiter or Jupiter>Mars} ^ KP Reader 4, chapter on Mars and marriage =-1
+!if {Mars@Moon3,5,6,9,10,11} :: There is no Mangal dosha from the Moon. ^ KP Reader 4, chapter on Mars and marriage =+1
+### Special combinations
+%list mars-special
+!combo {Mars@1,4,7,8,12 & Mars@Moon4,7,8,12} :: The dosha appears from both starting points, so it counts more. The person knows this heat well and can learn to pause. ~x {Mars@Aries,Leo,Scorpio,Capricorn,Aquarius or Mars+Jupiter or Jupiter>Mars} ^ KP Reader 4, chapter on Mars and marriage =-4
+!combo {Mars@7 & Saturn>7} :: One force hurries and the other delays. Quarrels stop and start again, so the couple needs a date for the end of every dispute. ~~ {Jupiter>7} ^ How to Judge a Horoscope, Volume 2, page 69 =-4
+!combo {Mars@7 & Venus@7} :: Attraction is strong and quarrels are strong too. Both need a pause before an answer. ~~ {Jupiter>7} ^ How to Judge a Horoscope, Volume 2, page 65 =~4
+### When two facts disagree
+| What you see | What you do |
+| One book counts house 2 and another does not. | Count it, as this course does, and give it the smallest weight. |
+| Mars is counted only from Venus. | KP Reader 4 calls this the strongest point. The final sheet does not count it, so mention it as a remark. |
+| Mars is in a counted house from the rising sign and in a free house from the Moon. | The dosha is present. The free house from the Moon makes your words softer. |
+### Weighed for Karan
+%kundli s=280 chart=karan hl=7b || Mars is in Pisces in house 7. // The Moon is in Scorpio, so Mars is in house 5 from the Moon.
+%reading chart=karan list=mars-rising,mars-moon,mars-special
 ## What it means in daily life
 %vs You can say :: You react fast and speak directly.; Agree on a pause word for arguments.; Use your energy in sport or active work. || Never say :: You will harm your partner.; You must marry a tree or a pot first.; Nobody will marry you.
 !caution Old books link this dosha with the death of a partner. Never repeat this. Many people with this placement live a long and happy married life.

@@ -22,6 +22,16 @@ You learnt in the basic course how to test an uncertain birth time. For a match,
 | Only morning or evening is known | Use star matching and the planets by sign. Leave out houses and D9. |
 | Only the date is known | Check whether the Moon changed its nakshatra on that day. Use star matching only if it did not. |
 | Nothing is known | Use the name star for both people, and say clearly that this is a weak method. |
+## What each kind of detail means for the match
+%list birth-details
+!if Both birth times come from a written record :: All ten checks can be used, and the houses of both charts can be trusted. ^ Modern practice =+3
+!if One birth time is rounded to the hour :: The rising sign may still be right, but the D9 rising sign is uncertain. Leave check 9 empty. ^ Modern practice =-1
+!if The rising sign is in its first or last degree :: A mistake of a few minutes changes every house. Compare both rising signs with the life of the person before you match. ^ Modern practice =-2
+!if The Moon changed its nakshatra on the day of birth, and the time is not known :: Two birth stars are possible. Do not count any points. ^ Modern practice =-3
+!if One person gives a birth star and the other gives a name star :: The points have no value. Use the same kind of star for both. ^ Jyotish Sarva Sangrah, page 67 =-3
+!if Both people know only their names :: The name stars can be compared, and the result is a weak hint. ^ Jyotish Sarva Sangrah, page 67 =+1
+!if Two apps show different birth stars for one person :: They use another ayanamsha or another time. Find the reason first. ^ Modern practice =-2
+!combo One time is unknown, and the other rising sign is in its last degree :: Leave out houses, D9 and dashas for both. Give the couple a talk about topics and no High, Medium or Low. ^ Modern practice =-4
 ## Name star and birth star
 The [[birth star|the nakshatra in which the Moon stood at birth]] is the proper base of a match. The [[name star|a nakshatra taken from the first sound of a person's name]] is a second choice for people who do not know their birth details.
 !rule Jyotish Sarva Sangrah, page 67 :: Match a birth star with a birth star, or a name star with a name star. Never mix the two.
