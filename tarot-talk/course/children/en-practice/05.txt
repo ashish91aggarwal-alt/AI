@@ -23,11 +23,9 @@
 %sheet easy | 9 | 20 | The lines of D7
 %drill condmean list=d7-lords,d7-guests n=10 seed=7
 %sheet medium | 9, 16 | 25 | Weigh the D7 of Peter
-%kundli s=235 chart=peter zoom=D7 hl=5n || This is the D7 of **Peter.** // Use this chart, and leave the birth chart below aside.
-%drill condweigh chart=peter list=d7-lords,d7-guests,d7-combinations rows=6
+%drill weigh7 chart=peter rows=6
 %sheet medium | 9, 16 | 25 | Weigh the D7 of Kamal
-%kundli s=235 chart=kamal zoom=D7 hl=5n || This is the D7 of **Kamal.** // Use this chart, and leave the birth chart below aside.
-%drill condweigh chart=kamal list=d7-lords,d7-guests,d7-combinations rows=5
+%drill weigh7 chart=kamal rows=5
 %sheet easy | 17 | 20 | The meaning of a period
 %drill condmean list=dashas,dashas-combinations n=10 seed=9
 %sheet easy | 26 | 15 | The picture in the parent's mind
