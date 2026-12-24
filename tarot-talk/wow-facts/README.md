@@ -8,3 +8,6 @@ Surprising facts from the astro engine that answer questions people ask every da
   Add the calculation for a new fact here before the fact goes into the bank.
 - `check_laws.py` proves the "337-class" laws: exact, true for every kundli, no sampling. Dig for these first.
 - Production rule (Ashish, 25 Dec 2026): every reel is a code video with Sakshi's voice-over; no visual clip of her.
+
+## Third dig (ideas 21 to 30)
+`check_laws2.py` tests them and writes `laws2.json` (about half a minute). They cover the sky of your birth, Diwali, 21,600 breaths, the 59th birthday, the Sun's house as a clock, weekday order, rashi lords as the solar system, Guru and Shani equal at 6 and 6, vakri means near, and Shri Ram's five exalted planets.
