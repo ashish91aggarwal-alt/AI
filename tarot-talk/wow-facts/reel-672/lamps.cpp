@@ -110,7 +110,7 @@ static V shade(V p,V n,V rd,const S&s,int mat,V ldl,V mol){
  if(mat==0){alb=mix(V(.30f,.115f,.052f),V(.47f,.20f,.095f),nn)*(.72f+.5f*vn(p.x*23+s.seed,p.y*60,p.z*23)); F soot=expf(-((p.x-1.2f)*(p.x-1.2f)+p.z*p.z)*9)*sm(.3f,.5f,p.y); alb=alb*(1-.8f*soot); F wet=1-sm(.02f,.20f,p.y+.04f*nn); alb=alb*(1-.5f*wet); gl=.05f+.25f*wet;}
  else if(mat==1){alb=V(.30f,.27f,.21f)*(1-.85f*sm(.75f,1.05f,p.x)); gl=.02f;}
  else {alb=V(.16f,.085f,.018f); gl=1;}
- V c=(alb*AMB*(.6f+.4f*n.y)+alb*MOONC*max(dot(n,mol),0.f))*LIFT; if(mat==0||mat==2)c=c+V(.055f,.090f,.150f)*(COOL*(s.lit>0?.12f:1.f)*(mat==0?1.5f:.55f));
+ V c=(alb*AMB*(.6f+.4f*n.y)+alb*MOONC*max(dot(n,mol),0.f))*LIFT; if(mat==0||mat==2)c=c+V(.055f,.090f,.150f)*(COOL*(s.lit>0?.12f:1.f)*(mat==0?(.35f+1.5f*max(dot(n,mol),0.f))*(.55f+.9f*nn):.30f));
  V nl=ldl; c=c+alb*s.lc*(max(dot(n,nl)*.8f+.2f,0.f)*.62f);
  if(s.lit>0){V fp(1.10f+.0f,1.0f,0); V l=fp-p; F r2=dot(l,l); l=l*(1/sqrtf(r2)); F nd=dot(n,l); F sh=1; if(mat==0&&nd>0){for(F q=.08f;q<1.4f;q+=.12f){F d=bowl(p+l*q); if(d<.004f){sh=.0f;break;} sh=min(sh,.35f+d*9);} }
   V I=V(1.f,.55f,.20f)*(2.5f*s.lit/(r2+.10f)); c=c+alb*I*(max(nd,0.f)*sh);
@@ -162,7 +162,7 @@ struct Cam{V p;F yaw,pit,fov,foc,ap;};
 static Cam mixc(Cam a,Cam b,F u,F up){Cam c;c.p=mix(a.p,b.p,u);F la=logf(a.p.y),lb=logf(b.p.y);c.p.y=expf(mix(la,lb,u));c.yaw=mix(a.yaw,b.yaw,u);c.pit=mix(a.pit,b.pit,up);c.fov=mix(a.fov,b.fov,u);c.foc=0;c.ap=mix(a.ap,b.ap,u);return c;}
 Cam camera(F t){ // hold close, rise, hold over all 672, go down to one patch, up again as the lake empties, down to the two
  struct Kf{F t;Cam c;}; const F P=-1.5707f;
- Kf k[]={{0,{V(3.35f,3.5f,20.6f),0,-.185f,.80f,0,.018f}},{T_RISE0,{V(3.35f,3.1f,18.5f),0,-.185f,.80f,0,.018f}},{T_RISE1,{V(0,243,4),0,P,.62f,0,0}},{T_MARK,{V(0,226,3),0,P,.62f,0,0}},
+ Kf k[]={{0,{V(3.35f,3.5f,20.6f),0,-.185f,.80f,0,.018f}},{T_RISE0,{V(3.35f,3.1f,18.5f),0,-.185f,.80f,0,.018f}},{T_RISE1,{V(0,243,4),0,P,.62f,0,0}},{T_MARK,{V(0,240,3.5f),0,P,.62f,0,0}},
   {T_MID0,{V(FX,33,FZ+2.2f),0,P,.62f,0,0}},{T_MID1,{V(FX,38,FZ+2.2f),0,P,.62f,0,0}},{T_UP,{V(0,176,.02f),0,P,.62f,0,0}},{T_DOWN0,{V(0,165,.02f),0,P,.62f,0,0}},{T_DOWN1,{V(0,1.75f,13.0f),0,-.045f,.80f,0,.012f}},{T_PULL,{V(0,1.25f,11.5f),0,-.020f,.80f,0,.012f}},{T_END+1.5f,{V(0,3.6f,20.5f),0,-.075f,.80f,0,.010f}}};
  int n=sizeof k/sizeof k[0],i=0; while(i<n-2&&t>=k[i+1].t)i++; F u=(t-k[i].t)/(k[i+1].t-k[i].t); bool slow=(i==2||i==4||i==6); F v=slow?sm(0,1,u):smr(0,1,u); F up=v; if(i==1)up=smr(0,.80f,u); Cam c=mixc(k[i].c,k[i+1].c,v,up); if(i==7){F q=smr(0,.86f,u); c.p.z=mix(k[7].c.p.z,k[8].c.p.z,q); c.pit=-atan2f(c.p.y-1.165f,c.p.z);} return c;}
 int main(int c,char**v){ int W=atoi(v[1]),H=atoi(v[2]),SPP=atoi(v[3]); F t0=atof(v[4]),t1=atof(v[5]),dt=atof(v[6]);

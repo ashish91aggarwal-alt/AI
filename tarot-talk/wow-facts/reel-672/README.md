@@ -10,3 +10,5 @@ One unbroken shot, made in code. The picture is a pure function of time, so any 
 
 New voice: put the nine lines as `g0.wav` to `g8.wav`, correct `ST` in `plan.py`, move the matching times in `tl.txt`, render again.
 Music: `assets/audio/.../indian-calm-yaman-D-48s.mp3`. Lake water: freesound.org/s/758708 (CC0), not stored here. Bowl: `sfx-library/real/singing-bowl-hit.wav`.
+
+Silent picture and sound files of the finished version: `/mnt/project-files/reel-672/rebuild/`.
