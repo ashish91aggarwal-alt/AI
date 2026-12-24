@@ -11,3 +11,6 @@ Surprising facts from the astro engine that answer questions people ask every da
 
 ## Third dig (ideas 21 to 30)
 `check_laws2.py` tests them and writes `laws2.json` (about half a minute). They cover the sky of your birth, Diwali, 21,600 breaths, the 59th birthday, the Sun's house as a clock, weekday order, rashi lords as the solar system, Guru and Shani equal at 6 and 6, vakri means near, and Shri Ram's five exalted planets.
+
+## Fourth dig (ideas 31 to 37)
+`check_laws3.py` tests them and writes `laws3.json` (a few seconds). They cover 1,000 full moons, the flower of Shukra, nine dashas needing 84 years, Ram at midday and Krishna at midnight, the Shivratri sliver, 108 Suns, and one degree in a lifetime.
