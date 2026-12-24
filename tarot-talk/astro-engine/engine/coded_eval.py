@@ -29,7 +29,7 @@ NAKS = ["Ashwini", "Bharani", "Krittika", "Rohini", "Mrigashira", "Ardra", "Puna
         "Purva Bhadrapada", "Uttara Bhadrapada", "Revati"]
 KARAKA_ROLES = ["atma", "amatya", "bhratri", "matri", "putra", "gnati", "dara"]
 MOVABLE, FIXED = {0, 3, 6, 9}, {1, 4, 7, 10}
-HEAD_RISING = {2, 4, 5, 6, 10}          # Gemini, Leo, Virgo, Libra, Aquarius (sirshodaya, Brihat Jataka 1.10)
+HEAD_RISING = {2, 4, 5, 6, 7, 10}       # Gemini, Leo, Virgo, Libra, Scorpio, Aquarius (sirshodaya, Saravali 3.24, Hora Ratnam 1.36)
 KTD = {1, 4, 7, 10}
 
 

@@ -67,6 +67,14 @@ ADOPTED = [
   "BPHS 72.9-10 (Santhanam), rules/corpus/bphs_66_72.json, coded", "BPHS read-list audit (topic_queue)", "engine/nakshatra_lore.py life_thirds"),
  ("av_bphs_tables", "A", "The lagna's own Ashtakavarga (49 points), and BPHS's different points for the Moon and Venus, kept as the fallback to the Brihat Jataka tables; also BPHS's subtracting form of the same-lord reduction",
   "BPHS 66.16-68, 68.1-5 (Santhanam); his worked pindas 148, 115 and 197 reproduced", "BPHS read-list audit (topic_queue)", "engine/av_reduced.py ashtakavarga_bphs, ekadhipatya_bphs; rules/variants.py"),
+ # 24 Dec 2026 daily run
+ ("shashtiamsa_names", "A", "The 60 half-degree parts of a sign by name, kind or harsh; a house weakens when its lord is in a harsh one, and does well when its lord is in a benefic's D16. D60 needs an exact birth time", "BPHS 6.33-41, 7.7-8 (Santhanam; kind or harsh by his marks), rules/corpus/bphs_5_8_26_28.json, coded", "BPHS read-list audit (topic_queue)", "engine/bphs_strength.py shashtiamsa, house_lord_divisions"),
+ ("vimshopaka_schemes", "A", "20-point strength in the 6, 7, 10 and 16 division schemes, and how to read it: under 5 cannot help, 5-10 some, 10-15 middling, above 15 wholly favourable", "BPHS 7.17-27 (Santhanam); his worked example, Venus 16.8, reproduced", "BPHS read-list audit (topic_queue)", "engine/bphs_strength.py vimshopaka_scheme, vimshopaka_band"),
+ ("hora_and_sun_distance", "A", "Sun, Mars, Jupiter work in the Sun's hora, Moon, Venus, Saturn in the Moon's, Mercury in both; a planet opposite the Sun works fully, at his degree not at all", "BPHS 7.13-15, 7.28-29 (Santhanam)", "BPHS read-list audit (topic_queue)", "engine/bphs_strength.py hora_effect, sun_distance_share"),
+ ("karaka_houses", "A", "The same house is also read from its planet: 9th, 10th, 11th from the Sun; 1st, 2nd, 4th, 9th, 11th from the Moon; 3rd from Mars, 6th from Mercury, 5th from Jupiter, 7th from Venus", "BPHS 7.39-43 (Santhanam)", "BPHS read-list audit (topic_queue)", "engine/bphs_strength.py karaka_houses"),
+ ("bphs_strength_ways", "A", "BPHS's own way for Varnada, seven-division units, drekkana strength, special aspect values, aspect strength and ishta-kashta, each kept as the fallback to the engine's way; also the least strength needed part by part", "BPHS 5.10-13, 26.9-12, 27.2-6, 27.19, 27.31-36, 28.5-6 (Santhanam)", "BPHS read-list audit (topic_queue)", "engine/bphs_strength.py varnada_bphs and others; rules/variants.py"),
+ ("head_rising_scorpio", "A", "Scorpio is a head-rising sign too; the engine's list had left it out", "Saravali 3.24, Hora Ratnam 1.36, Kalaprakasika 29", "BPHS read-list audit (topic_queue)", "engine/coded_eval.py HEAD_RISING (fixed)"),
+ ("lagna_lord_aim", "C", "The lagna lord's group of houses (1-5-9 learning and principles, 2-6-10 work and earning, 3-7-11 wishes and relationships, 4-8-12 inner peace) as one hint of what draws a person", "house groups: common modern teaching (B); the lagna-lord reading: single teacher", "officiallovegautam Df_Xwaszy6O", "engine/nakshatra_lore.py lagna_lord_aim"),
 ]
 
 # Already in the engine before scouting (counted, nothing to add)
@@ -91,6 +99,12 @@ KNOWN = [
  ("baladi_jagradadi", "Five age states by 6-degree parts and the awake / dreaming / asleep states (BPHS 45.3-6); 22 Dec: debilitated now counts as asleep; old state still 0.25 where the verse says negligible", "engine/classical.py avasthas"),
  ("lagna_lord_12_houses", "Lagna lord in each house: the reel's list agrees in the main with BPHS 24.1-12 for the 2nd, 3rd, 9th, 10th and 11th; the text's own lines are kept (e.g. 5th: honourable but quick to anger; 8th: scholar)", "engine/nakshatra_lore.py bhava_lord_verse (officiallovegautam DWzED2UkyWp)"),
  ("av_reductions_pinda", "Trikona and same-lord reductions, sign and planet factors, yoga pinda (BPHS 67-69)", "engine/classical.py av_pinda, engine/av_reduced.py; verses now in rules/corpus/bphs_66_72.json"),
+ # 24 Dec 2026 daily run
+ ("sixteen_vargas", "The sixteen divisions and their use (BPHS 6.2-33, 7.1-8)", "engine/vargas.py, strength.py d2-d30; verses now in rules/corpus/bphs_5_8_26_28.json"),
+ ("special_lagnas_sign_aspects", "Bhava, Hora, Ghatika lagna (BPHS 5.2-8) and sign aspects (BPHS 8)", "engine/classical.py special_lagnas, engine/jaimini.py rashi_aspects"),
+ ("aspect_values_shadbala", "Common aspect values out of 60 (BPHS 26.6-8; the special aspects differ, see variants special_aspect_values) and the six strengths (BPHS 27)", "engine/strength.py drishti_value, shadbala"),
+ ("nakshatra_deity_mantra_table", "Deity of each star and its name mantra; the reel's table matches ours, except that it prints Indragni for Jyeshtha (its own mantra says Indra, which is right)", "rules/remedy_universe.py NAKSHATRA (officiallovegautam De3qFV8zEsu)"),
+ ("star_lord_in_12th_expense", "A planet whose star lord sits in the 12th links its matters to spending", "engine/kp.py, relations.py (officiallovegautam DWQMVOaS7SX)"),
 ]
 
 # Not adopted, with the reason (so the daily run does not pick them up again)
@@ -115,4 +129,8 @@ REJECTED = [
  ("lagna_lord_every_wish", "Lagna lord in the 11th 'fulfils every wish' and in the 7th 'fortune rises after marriage': BPHS 24.11 gives steady gains and fame, 24.7 gives a benefic lagna lord wandering or want unless strong; text wins"),
  ("lagna_lord_12_foreign", "Lagna lord in the 12th as 'settling abroad': BPHS 24.12 speaks of fruitless spending and lack of ease when no benefic helps, not of foreign lands; text wins"),
  ("prarabdha_fool", "'Who does not accept prarabdha is the biggest fool; nothing is in our hands': no chart rule in it, and fatalistic wording"),
+ # 24 Dec 2026 daily run
+ ("lagna_lord_only_purpose", "'Only the lagna lord tells why you were born, believe me': an absolute from one planet; kept only as a mild hint (lagna_lord_aim)"),
+ ("eleventh_lord_bharani_kitchen", "11th lord in the 4th in Bharani as 'income from a commercial kitchen', and its star lord in the 12th as 'cloud kitchen': fitted to one client; BPHS 24.124 gives gains through the mother's side, house and land; text wins"),
+ ("salt_and_box_circuit", "'Pink salt and a silver box close an energy circuit between the 2nd, 7th and 11th houses and raise income': no text, a promised result; the acts themselves went to the remedy scout"),
 ]
