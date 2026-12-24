@@ -14,6 +14,11 @@ filled file into the report below. The gate refuses a file with a `TODO` left.
 What this report knew about you besides your chart       (only if `context` is not empty)
 - <fact> (source: <where it came from: intake form / earlier chat / the person said so>)
 
+## Every remedy, highest score first                      (generated: `ranked_remedies`)
+| No. | Remedy | Score | Issues it is for | Status | Book and verse |
+
+## Your plan                                              (the rest of `intro`)
+
 ## At a glance                                            (generated from the data, never typed)
 | Planet | Where it sits | Houses it rules | For or against you | Strength | What the engine does | Prayer allowed? | Prayer in plan now | Daan? |
 

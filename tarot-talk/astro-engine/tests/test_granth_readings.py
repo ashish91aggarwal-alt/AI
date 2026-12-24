@@ -80,3 +80,17 @@ def test_the_gate_wants_every_side_and_verses_that_are_named():
     assert any("granth_says" in e for e in err)
     assert any("view 'gochar' has no item" in e for e in err) and not any("view 'lagna' has no item" in e for e in err)
     assert any("does not name BPHS 24.13" in e for e in err)
+
+
+def test_ranked_list_is_every_remedy_by_score_with_its_issues():
+    import padmini_build as B
+    row = lambda i, w, kind="prayer", st="allowed": {"id": i, "step": f"step {i}", "ref": "BPHS 1.1", "weight": w, "kind": kind, "status": st, "held_why": "not now"}
+    cards = {p: {"granth_remedies": []} for p in G.NINE}
+    cards["Mars"]["granth_remedies"] = [row("a", 80), row("b", 60), row("g", 70, "daan", "held")]
+    cards["Ketu"]["granth_remedies"] = [row("k", 30)]
+    it = lambda t: {"kind": "problem", "title": t, "granth": ["a"], "acts": [{"id": "a", "when": "now"}]}
+    o = [x for x in B.ranked_remedies({"cards": cards}, {"planets": [{"planet": "Mars", "items": [it("first")]}, {"planet": "Sun", "items": [it("second")]}]}) if x.startswith("| ") and x[2].isdigit()]
+    assert [x.split(" | ")[2] for x in o] == ["80", "70", "60", "30"]
+    assert "First (Mars) • Second (Sun)" in o[0] and "In your plan now" in o[0]
+    assert "Same issues as no. 1" in o[1] and "Held back: not now" in o[1] and "a swap, not an extra" in o[2]
+    assert "No problem in this report needs it" in o[3]

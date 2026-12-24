@@ -108,6 +108,10 @@ Rules the gate cannot check:
 - By the panchang, a birth before sunrise belongs to the day before.
 - `padmini_build.py annex DATA OUT.md` writes every verse. Put it in its own tab or doc beside the report.
 
+## The ranked remedy list (24 Dec 2026)
+
+Owner: "a list of individual remedies in the starting with its descending score with all the issues it fixes". `render` writes it right after the first paragraph of `intro`, for every report with `granth_remedies`: each remedy, its score (weight), every problem whose `granth` names it, and whether it is in the plan, allowed or held. You write nothing for it, so list in each problem's `granth` every remedy that truly answers it. Keep the birth line as the first paragraph of `intro`. Say "issues it is for", never that a remedy will fix them.
+
 ## The connected layer (data version 2, 21 Dec 2026)
 
 Owner: "connect everything with kundli, padmini and the 50-year report". `padmini_data.py` now also writes `connected`

@@ -444,10 +444,62 @@ def annex(data):
     return "\n".join(o + ["## Passages now (gochar)", ""] + verse_table(v["gochar"])) + "\n"
 
 
+def _name(r):
+    """one clear line for a remedy in the ranked list"""
+    t = re.sub(r" *[(](?:RV|YV|SV|AV) [^)]*[)]", "", r["step"])
+    t = re.sub(r"; rishi/chhanda/devata.*", "", t)
+    t = re.sub(r"\b(Worship|for) (Sun|Moon)\b", r"\1 the \2", t)
+    t = re.sub(r",? and stay away from illicit lust", "", re.sub(r": it makes him[^;]*", "", t))       # harsh side clauses, not steps
+    t = _short(t, 330)
+    return t[:1].upper() + t[1:]
+
+
+def ranked_remedies(data, ch):
+    """Owner, 24 Dec 2026: the report starts with every single remedy, highest score first, and all the issues it is for.
+    The issues are the report's own problems that name the remedy. One no problem names is an alternative for its planet: it points
+    to the planet's best named remedy."""
+    G = {**granth_index(data), **view_rows(data)}
+    if not G: return []
+    hits, keeps, when = {}, {}, {}
+    for s in ch["planets"] + ch.get("views", []):
+        where = s.get("planet") or {"houses": "Houses", "birth_day": "Birth star and day"}.get(s["view"], VIEWS[s["view"]].split(" (")[0])
+        for it in s["items"]:
+            for i in it.get("granth") or []:
+                d = hits if it["kind"] == "problem" else keeps
+                x = f"{it['title'][:1].upper() + it['title'][1:]} ({where})"
+                if x not in d.setdefault(i, []): d[i].append(x)
+            for a in it.get("acts") or []:
+                if a.get("id") in G and a.get("when") in ("now", "next", "later"):
+                    when[a["id"]] = min(when.get(a["id"], "z"), a["when"], key=["now", "next", "later", "z"].index)
+    rows = sorted(G.items(), key=lambda x: (-x[1]["weight"], x[1]["status"] != "allowed", -len(hits.get(x[0], [])), x[0]))
+    no = {i: n for n, (i, _) in enumerate(rows, 1)}
+    own = lambda i: next((p for p in PLANETS if any(r["id"] == i for r in data["cards"][p]["granth_remedies"])), None)
+    best = {}
+    for i, r in rows:
+        if i in hits and own(i) and r["kind"] != "conduct": best.setdefault(own(i), i)
+    o = ["## Every remedy, highest score first", "",
+         f"All {len(rows)} remedies the books give for this chart, one by one. {sum(r['status'] == 'allowed' for _, r in rows)} are allowed now and {sum(r['status'] != 'allowed' for _, r in rows)} are held back. "
+         "The score (0 to 100) is the weight used in the whole report. Under each remedy are all the problems in this report that it is for. The name in brackets is the section where the full chain is.", "",
+         "This is a list to choose from, not a list to do. At most two prayers run at a time. The issues are what the books give the remedy for, not a promise that it fixes them.", "",
+         "| No. | Remedy | Score | Issues it is for | Status | Book and verse |", "|----|--------------|----|--------------------|----------|----------|"]
+    for i, r in rows:
+        p = own(i); of = f"the {p}" if p in ("Sun", "Moon") else p
+        if i in hits: t = " • ".join(hits[i])
+        elif i in keeps: t = "No problem. It keeps a strength: " + " • ".join(keeps[i])
+        elif r["kind"] != "conduct" and p in best:
+            t = f"Same issues as no. {no[best[p]]}. " + (f"It is the book's gift for {of}." if r["kind"] == "daan" else f"It is another practice for {of}: a swap, not an extra.")
+        else: t = "No problem in this report needs it."
+        st = ("Held back: " + r["held_why"].strip() if r["status"] != "allowed" else
+              {"now": "In your plan now", "next": "Next in your plan", "later": "Later in your plan"}.get(when.get(i), "Allowed, not in your plan"))
+        o.append(f"| {no[i]} | {_cell(_name(r))} | {r['weight']} | {_cell(t)} | {_cell(st)} | {_cell(r['ref'])} |")
+    return o + [""]
+
+
 def render(data, ch):
     cards = data["cards"]; m = data["meta"]
     o = [f"# {ch.get('title') or m['name'] + ': every planet, good and bad side, from the engine'}", ""]
-    if ch.get("intro"): o += [ch["intro"], ""]
+    lead, _, rest = (ch.get("intro") or "").partition("\n\n")       # the birth line, then the ranked list, then the plan
+    o += [lead, ""] + ranked_remedies(data, ch) + (["## Your plan", "", rest, ""] if rest.strip() else [])
     if ch.get("context"):
         o += ["**What this report knew about you besides your chart.** These facts did not come from the chart or the engine; they were used only to pick examples, and items that use them are marked *(uses what we know about you)*:", ""]
         o += [f"- {c['fact']} (source: {c['source']})" for c in ch["context"]] + [""]
