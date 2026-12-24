@@ -247,5 +247,11 @@ check("Scorpio rises head first", _CE.HEAD_RISING == {2, 4, 5, 6, 7, 10})
 g = L.lagna_lord_aim(4)
 check("lagna lord's aim", g["aim"] == "moksha" and g["houses"] == [4, 8, 12] and L.lagna_lord_aim(10)["aim"] == "artha")
 
+sh = L.sahasranama_shloka
+check("sahasranama ends", sh(1, 1)["shloka_no"] == 1 and sh(1, 1)["shloka"].startswith("विश्वं") and sh(27, 4)["shloka_no"] == 108 and sh(27, 4)["shloka"].startswith("वनमाली"))
+check("sahasranama middle", sh(nk("Purva Ashadha"), 2)["shloka_no"] == 78 and sh(nk("Purva Ashadha"), 2)["shloka"].startswith("एको नैकः"))
+_all = [sh(n, p)["shloka"] for n in range(1, 28) for p in range(1, 5)]
+check("108 different shlokas of two lines", len(set(_all)) == 108 and all(x.count("।") == 1 and "ॐ" not in x for x in _all))
+
 print("FAIL\n" + "\n".join(fails) if fails else f"nakshatra lore: all checks passed")
 sys.exit(1 if fails else 0)

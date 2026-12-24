@@ -75,6 +75,9 @@ ADOPTED = [
  ("bphs_strength_ways", "A", "BPHS's own way for Varnada, seven-division units, drekkana strength, special aspect values, aspect strength and ishta-kashta, each kept as the fallback to the engine's way; also the least strength needed part by part", "BPHS 5.10-13, 26.9-12, 27.2-6, 27.19, 27.31-36, 28.5-6 (Santhanam)", "BPHS read-list audit (topic_queue)", "engine/bphs_strength.py varnada_bphs and others; rules/variants.py"),
  ("head_rising_scorpio", "A", "Scorpio is a head-rising sign too; the engine's list had left it out", "Saravali 3.24, Hora Ratnam 1.36, Kalaprakasika 29", "BPHS read-list audit (topic_queue)", "engine/coded_eval.py HEAD_RISING (fixed)"),
  ("lagna_lord_aim", "C", "The lagna lord's group of houses (1-5-9 learning and principles, 2-6-10 work and earning, 3-7-11 wishes and relationships, 4-8-12 inner peace) as one hint of what draws a person", "house groups: common modern teaching (B); the lagna-lord reading: single teacher", "officiallovegautam Df_Xwaszy6O", "engine/nakshatra_lore.py lagna_lord_aim"),
+ # 24 Dec 2026, video shared by Ashish
+ ("sahasranama_birth_shloka", "C", "Each of the 108 nakshatra padas is paired in order with one of the 108 shlokas of the Vishnu Sahasranama (Ashwini pada 1 = shloka 1, Revati pada 4 = shloka 108) as a personal verse to recite",
+  "text and numbering: Mahabharata, Anushasana Parva 149; the pairing is a popular devotional custom with no verse behind it", "Sanatan With Ashita, YouTube ECwH9b8cEGA", "engine/nakshatra_lore.py sahasranama_shloka"),
 ]
 
 # Already in the engine before scouting (counted, nothing to add)
@@ -105,6 +108,7 @@ KNOWN = [
  ("aspect_values_shadbala", "Common aspect values out of 60 (BPHS 26.6-8; the special aspects differ, see variants special_aspect_values) and the six strengths (BPHS 27)", "engine/strength.py drishti_value, shadbala"),
  ("nakshatra_deity_mantra_table", "Deity of each star and its name mantra; the reel's table matches ours, except that it prints Indragni for Jyeshtha (its own mantra says Indra, which is right)", "rules/remedy_universe.py NAKSHATRA (officiallovegautam De3qFV8zEsu)"),
  ("star_lord_in_12th_expense", "A planet whose star lord sits in the 12th links its matters to spending", "engine/kp.py, relations.py (officiallovegautam DWQMVOaS7SX)"),
+ ("atmakaraka_highest_degree", "Atmakaraka is the planet with the highest degree within its sign (Jaimini; BPHS 32)", "engine/jaimini.py (Sanatan With Ashita, YouTube ECwH9b8cEGA)"),
 ]
 
 # Not adopted, with the reason (so the daily run does not pick them up again)
@@ -133,4 +137,10 @@ REJECTED = [
  ("lagna_lord_only_purpose", "'Only the lagna lord tells why you were born, believe me': an absolute from one planet; kept only as a mild hint (lagna_lord_aim)"),
  ("eleventh_lord_bharani_kitchen", "11th lord in the 4th in Bharani as 'income from a commercial kitchen', and its star lord in the 12th as 'cloud kitchen': fitted to one client; BPHS 24.124 gives gains through the mother's side, house and land; text wins"),
  ("salt_and_box_circuit", "'Pink salt and a silver box close an energy circuit between the 2nd, 7th and 11th houses and raise income': no text, a promised result; the acts themselves went to the remedy scout"),
+ # 24 Dec 2026, Sanatan With Ashita, YouTube ECwH9b8cEGA
+ ("ishta_from_birth_star", "Ishta devata 'hidden in the birth star': the texts read it from the 12th from karakamsha in the navamsa (Jaimini 1.2, BPHS 33.63-74), which remedy_universe.jaimini_deities already does"),
+ ("atmakaraka_sahasranama_names", "Surya name for a Sun atmakaraka, Soma for the Moon, Shambhu and Shashvata for Saturn: the names are in the hymn, but no text ties them to an atmakaraka"),
+ ("palate_84_points", "'84 marma points of the palate in Ayurveda' that switch on the pituitary and pineal: the 84-point teaching is Yogi Bhajan's modern Kundalini Yoga, not traced to Ayurveda, and no trial shows it"),
+ ("sahasranama_all_vedas_skanda", "'Skanda Purana: Vyasa calls it the essence of all Vedas': the line quoted is the hymn's own introduction and only says that Vyasa is the seer of the thousand names"),
+ ("sahasranama_30min_21day_reset", "30 minutes for 21 days 'resets the nervous system and programs the subconscious': her own method with a promised result; no study of it found"),
 ]

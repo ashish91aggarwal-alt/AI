@@ -492,6 +492,22 @@ def lagna_lord_aim(house):
             "leans_to": AIM_WORDS[aim], "tier": "C", "source": "officiallovegautam Df_Xwaszy6O; house groups: common modern teaching"}
 
 
+# ------------------------------------------------------------------ Birth-star shloka of the Vishnu Sahasranama, tier C
+def sahasranama_shloka(nak_no, pada):
+    """The Vishnu Sahasranama shloka paired with a birth star and pada: Ashwini pada 1 = shloka 1 ... Revati pada 4 = 108.
+    A popular devotional custom, not an instruction of the Mahabharata, so tier C. It does not name the ishta devata
+    (that is read from the 12th from karakamsha: remedy_universe.jaimini_deities)."""
+    if not (1 <= nak_no <= N and 1 <= pada <= 4):
+        raise ValueError("nakshatra is 1-27, pada is 1-4")
+    import json
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "rules", "sahasranama_shlokas.json"), encoding="utf-8") as f:
+        text = json.load(f)["shlokas"]
+    n = 4 * (nak_no - 1) + pada
+    return {"rule": "sahasranama shloka of the birth star", "nakshatra": NAKSHATRAS[nak_no - 1], "pada": pada, "shloka_no": n,
+            "shloka": text[str(n)], "tier": "C",
+            "source": "text: Mahabharata, Anushasana Parva 149; pairing: popular devotional custom"}
+
+
 def lore_for_chart(chart):
     moon = next(p for p in chart["planets"] if p["name"] == "Moon")
     j = moon["nakshatra_no"]
