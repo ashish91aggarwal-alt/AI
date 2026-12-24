@@ -29,7 +29,8 @@ COLOUR = {"Sun": "red", "Mars": "red", "Moon": "white", "Venus": "white", "Mercu
           "Saturn": "black", "Rahu": "black", "Ketu": "smoke-grey"}               # Matsya Purana 93.17
 JAPA = {"Sun": 7000, "Moon": 11000, "Mars": 10000, "Mercury": 9000, "Jupiter": 19000, "Venus": 16000, "Saturn": 23000, "Rahu": 18000,
         "Ketu": 17000}                                                             # BPHS 84.19-20, the full rite
-# full verses compared with the Rig Veda text on sa.wikisource.org, 24 Dec 2026
+# full verses, 24 Dec 2026: Sun, Mars, Jupiter and Rahu compared with the Rig Veda text on sa.wikisource.org, Ketu with sacred-texts.com,
+# Moon with vedicscriptures.in (Yajur Veda 9.40, and 10.18, which repeats it)
 MANTRA = {
     "Sun": ("Aa krishnena rajasa vartamano niveshayann amritam martyam cha, hiranyayena savita rathena devo yati bhuvanani pashyan",
             "आ कृष्णेन रजसा वर्तमानो निवेशयन्नमृतं मर्त्यं च । हिरण्ययेन सविता रथेना देवो याति भुवनानि पश्यन् ॥", "Rig Veda 1.35.2"),
@@ -39,7 +40,12 @@ MANTRA = {
                 "बृहस्पते अति यदर्यो अर्हाद्द्युमद्विभाति क्रतुमज्जनेषु । यद्दीदयच्छवस ऋतप्रजात तदस्मासु द्रविणं धेहि चित्रम् ॥", "Rig Veda 2.23.15"),
     "Rahu": ("Kaya nash chitra aa bhuvad uti sadavridhah sakha, kaya shachishthaya vrita",
              "कया नश्चित्र आ भुवदूती सदावृधः सखा । कया शचिष्ठया वृता ॥", "Rig Veda 4.31.1"),
+    "Moon": ("Imam deva asapatnam suvadhvam mahate kshatraya mahate jyaishthyaya mahate janarajyayendrasyendriyaya, imam amushya putram amushyai putram asyai visha esha vo'mi raja somo'smakam brahmananam raja",
+             "इमं देवा असपत्नꣳ सुवध्वं महते क्षत्राय महते ज्यैष्ठ्याय महते जानराज्यायेन्द्रस्येन्द्रियाय । इमममुष्य पुत्रममुष्यै पुत्रमस्यै विश एष वोऽमी राजा सोमोऽस्माकं ब्राह्मणानाꣳ राजा ॥", "Yajur Veda 9.40"),
+    "Ketu": ("Ketum krinvann aketave pesho marya apeshase, sam ushadbhir ajayathah",
+             "केतुं कृण्वन्नकेतवे पेशो मर्या अपेशसे । समुषद्भिरजायथाः ॥", "Rig Veda 1.6.3"),
 }
+SOLAR_MONTH = {"Gemini": "15 Jun to 16 Jul", "Pisces": "15 Mar to 13 Apr", "Sagittarius": "16 Dec to 13 Jan", "Taurus": "15 May to 14 Jun"}      # the Sun in that sidereal sign
 MARS_21 = ("Mangala, Bhumiputra, Rinaharta, Dhanaprada, Sthirasana, Mahakaya, Sarvakarmavarodhaka, Lohita, Lohitaksha, Samaganam-kripakara, "
            "Dharatmaja, Kuja, Bhauma, Bhutida, Bhuminandana, Angaraka, Yama, Sarvarogapaharaka, Vrishtikarta, Vrishtiharta, Sarvakamaphalaprada")
 FAR = 900                                    # days searched when the first 400 hold no good start
@@ -103,6 +109,14 @@ def start_days(planet, birth_star, birth_sign, after, place, days=400) -> list:
             out.append({"date": p["date"], "time": f"{clock(h['start'])} to {clock(h['end'])}", "hora": lord, "strict": m in KP_MONTHS and not e,
                         "why": f"{m} bright half, {p['tithi']}; {p['nakshatra']} star; {lord}'s hour" + (f"; an eclipse on {d_(e[1])} is not seen from the birthplace" if e else "")})
     return out
+
+
+def _starts(p, star, sign, ref, place):
+    """good starts in the next 400 days; the search goes on to FAR when they all fall in the first 120, so a prayer that waits has one too"""
+    days = start_days(p, star, sign, ref, place)
+    if days and (date.fromisoformat(days[-1]["date"]) - ref.date()).days > 120:
+        return days
+    return start_days(p, star, sign, ref, place, FAR)
 
 
 def _clip(h, bad, least=20):
@@ -221,7 +235,7 @@ def build(rows, today, place, birth_star, birth_sign, dashas, food) -> dict:
     go = {}
     for p, r in planets.items():
         if r and r["status"] == "allowed":
-            go[p] = start_days(p, birth_star, birth_sign, ref, place) or start_days(p, birth_star, birth_sign, ref, place, FAR)
+            go[p] = _starts(p, birth_star, birth_sign, ref, place)
     sap = saptami_days(today, place)
     stays = {p: hard_passages(p, birth_sign, today) for p in ("Jupiter", "Saturn", "Rahu")}
     out = {}
@@ -235,6 +249,7 @@ def build(rows, today, place, birth_star, birth_sign, dashas, food) -> dict:
             vow = [v for v in vow if v < (date.fromisoformat(vow[0]) + timedelta(days=365)).isoformat()]
         seven_run = "vrata:" in step and "seven" in step          # seven weeks in a row from the named day
         lal = r["ref"].startswith("Lal Kitab")
+        run = lal and k == "conduct" and _daily_run(step)
         # ---- timing
         if vow:
             x["dates"] = vow
@@ -253,11 +268,11 @@ def build(rows, today, place, birth_star, birth_sign, dashas, food) -> dict:
             x["tara"] = {n: [f(a, b) for a, b in td.get(t, [])[:3]] for n, t in (("Vipat (jaggery)", 3), ("Janma (vegetables)", 1), ("Pratyari (salt)", 5))}
             x["timing"].append("Only on your weak star days. Next ones: " + "; ".join(f"{n} {', '.join(v)}" for n, v in x["tara"].items() if v))
         elif i.startswith("view:ashtakavarga"):
-            x["timing"].append(f"Only in the solar month of {step.split()[0]}" + (", about 15 Jun to 16 Jul each year" if step.startswith("Gemini") else ""))
+            x["timing"].append(f"Only in the solar month of {step.split()[0]}" + (f", about {SOLAR_MONTH[step.split()[0]]} each year" if step.split()[0] in SOLAR_MONTH else ""))
         elif i.startswith("bphs_w5b_56"):
             x["timing"].append(f"Jupiter-Mercury period: {period('Mercury', dashas['Mercury'], today)}")
         elif lal and k == "conduct":
-            x["timing"].append("No special weekday; between sunrise and sunset (Lal Kitab 1952 p.155)" if "water" in step or "milk" in step else "No fixed day: it is a way of living")
+            x["timing"].append("No special weekday; between sunrise and sunset (Lal Kitab 1952 p.155)" if run else "One time; the book sets no day" if "stone in the floor" in step else "No fixed day: it is a way of living")
         elif k == "daan":
             x["timing"].append("One day; the book sets no weekday" if lal or not p else "One time, on the planet's day by custom")
         elif i.endswith("300_5"):
@@ -286,7 +301,9 @@ def build(rows, today, place, birth_star, birth_sign, dashas, food) -> dict:
                     x["safe"], x["safe_why"] = "Safe for 4 or 8 times, then stop", f"The 4th is {_day(vow[3])}, the 8th is {_day(vow[7])}" if len(vow) >= 8 else "The verse sets the count"
             else:
                 x["safe"], x["safe_why"] = "Safe to continue on each such day", "This verse sets no count; the sister text says 4 or 8 times (Padma Purana Srishti 24)"
-        elif lal and ("water" in step or "milk" in step):
+        elif lal and "stone in the floor" in step:
+            x["safe"], x["safe_why"] = "Safe, one time only", "There is nothing to continue"
+        elif run:
             x["safe"], x["safe_why"] = "Safe for 40 to 43 days, then stop", "A missed day means starting again (Lal Kitab 1941 p.435; 1952 p.154)"
         elif i in ("view:gochar:worship:Jupiter",):
             x["safe"], x["safe_why"] = "Safe only while the passage runs, then stop", "The verse is for an adverse passage, not for all time"
@@ -303,6 +320,11 @@ def build(rows, today, place, birth_star, birth_sign, dashas, food) -> dict:
     return out
 
 
+def _daily_run(step):
+    """a Lal Kitab step done daily for 40 to 43 days (water, milk), not a thing fixed once in the house"""
+    return ("water" in step or "milk" in step or "Moon remedy" in step or "Moon's remedy" in step) and "stone in the floor" not in step
+
+
 def _start(x, i, p, k, lal, vow, seven_run, go, sap, stays, step):
     if vow:
         good = [v for v in vow if not any(combust_check(datetime.fromisoformat(v))[c] for c in ("jupiter_combust", "venus_combust"))]
@@ -315,7 +337,9 @@ def _start(x, i, p, k, lal, vow, seven_run, go, sap, stays, step):
         ok = next(((g, st) for st in stays[p] for g in go.get(p, []) if st[0] <= g["date"] < st[1]), None)
         x["start"] = (f"{_day(ok[0]['date'])}, {ok[0]['time']} ({ok[0]['why']})" + (f". No day before {d_(stays[p][0][1])} passes every rule" if ok[1] is not stays[p][0] else "") if ok
                       else f"No day in these passages passes every start rule. Use any {WEEKDAY[p]} at sunrise while the passage runs")
-    elif lal and ("water" in step or "milk" in step):
+    elif i.startswith("view:ashtakavarga:"):
+        x["start"] = "Any day of that month; the verse sets no day and no muhurta"
+    elif lal and _daily_run(step):
         x["start"] = "Any day, between sunrise and sunset; no weekday is set. Do one Lal Kitab step at a time; when it ends, wait 40 to 43 days before the next (Lal Kitab 1952 p.119)"
     elif i.startswith("view:gochar:") and k == "conduct" or lal:
         x["start"] = "No muhurta is needed. Start any morning"
@@ -371,6 +395,29 @@ def _steps(i, r, p, k, lal, vow, food):
         return ["Check the day in the timing line", "Before you start, give away the thing named for that day. Giving it to someone who can use it is our step", "If you can wait, start on another day instead (our step)"]
     if "Rain water" in r["step"]:
         return ["Collect rain water in a clean, closed vessel and keep it at home. The verse says only that rain water is helpful; the vessel and place are our step", "Keep it for 40 to 43 days, without a break (Lal Kitab 1941 p.435)", "Do not drink it. Keep it covered so that mosquitoes do not breed (our step)"]
+    if "stone in the floor" in r["step"]:
+        return ["Soak palash leaves in milk and lay them under the place", "Fix one stone over them. The colour must not clash with your planets in houses 9 and 4; ask before choosing it (our step)", "Do it only if you are laying a floor anyway and own the house (our step)"]
+    if "Moon remedy" in r["step"] or "Moon's remedy" in r["step"]:
+        return ["Pour a little milk at the root of a banyan tree and put a tilak of the wet soil (the Moon's remedy, Lal Kitab)", "Between sunrise and sunset; once a day is our step", "Keep it to 40 to 43 days, without a break"] + (
+            [] if "banyan" in r["step"] else ["This line only says to do the Moon's remedy. It is the same act wherever the list names it: do it once, not once for each planet (our step)"])
+    if "Rahu remedy" in r["step"]:
+        return ["The line does not say which Rahu remedy, so there is nothing definite to do. Leave it (our step)"]
+    if "iron ball" in r["step"]:
+        return ["Keep one solid round iron ball, coloured red, at home", "Keep it out of a small child's reach (our step)"]
+    if "conciliatory" in r["step"]:
+        return ["Make peace first in a quarrel, and give when you can", "Give from what you have spare; the book sets no amount (our step)"]
+    if "alum" in r["step"]:
+        return ["Clean the teeth gently with a pinch of alum powder, then rinse and spit", "Do not swallow it, and stop if the gums sting; ask a dentist if you plan to do it for long (our step)"]
+    if "Keep red (Sun)" in r["step"]:
+        return ["Keep one red thing in the centre of the house or on its west wall", "One small thing is enough (our step)"]
+    if "goat" in r["step"]:
+        return ["The line names Mercury's remedy for business without saying which", "The goat is for people who keep cattle, so it does not apply to most homes (our step)"]
+    if "black dog" in r["step"]:
+        return ["Feed or look after a fully black dog, at home or in the street (our step; the book only names the dog)"]
+    if i.endswith("stotras_moon_14"):
+        return ["Bathe and sit before a lamp (our step)", "Recite the 28 names of the Moon, or listen to them. They are not printed here; use a printed copy you trust"]
+    if i.startswith("view:ashtakavarga:"):
+        return [f"In that month, {r['step'].partition(': ')[2].replace(' in the solar month of that sign', '')}", "The verse gives no mantra, count or offering; a lamp, white flowers and any Saraswati prayer you know is our step"]
     if "milk" in r["step"]:
         return ["Sprinkle a little milk, between sunrise and sunset; once a day is our step", "The book does not say where; bare earth or the foot of a tree is our step", "Keep it to 40 to 43 days, without a break"]
     if "serving" in r["step"]:

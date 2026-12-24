@@ -96,6 +96,7 @@ def _rows(house_of, period, owns):
     for r in _advisable_remedies() + _lk_conduct():
         f = r["_file"]
         p, cond, step = r.get("planet"), str(r.get("for") or ""), re.sub(r"^remedy:\s*", "", r["content"].strip(), flags=I)
+        step = re.sub(r"helps stop harm to children", "helps", step.replace(", as above)", ")"))      # a pointer inside the book, and a worry no client list should print
         if not f.startswith(BOOKS) or p not in NINE or DETAIL.search(step):
             continue
         if f.startswith("bphs_w5b"):                       # BPHS dasha chapters: only the sub-period running now
@@ -168,6 +169,26 @@ def _dates(when, step, today, place, n=4, days=900):
     return out
 
 
+def _held(b) -> str:
+    """why the balance check holds a planet's prayer, in its own terms (a planet that presses must never read as one that helps)"""
+    flags, act = b.get("flags") or [], b.get("action")
+    if b.get("borderline"):
+        return "its strength is at the enough line, so prayer waits for a birth-time check"
+    if "friend_enemy" in flags:
+        return next((w for w in b.get("why") or [] if "larger need keeps the prayer" in w), "another planet's larger need keeps the prayer")
+    if "cross_area_block" in flags:
+        return "building it would pull more life areas down than up"
+    if "dusthana_block" in flags:
+        return "it rules a 6th, 8th or 12th house, so building it builds those too"
+    if act == "calm":
+        return "its pressure on this chart is too light to call for prayer"
+    if act == "strengthen":
+        return "it is short of strength by too little to call for prayer"
+    if act == "channel":
+        return "it is neutral for this chart, so it is used well and not pushed"
+    return "it already helps this chart, so it is not pushed further"
+
+
 def weigh(house_of, balance, faults, period, owns, today=None, place=None) -> dict:
     md_ad = [x for x in (period or []) if x]
     rows = _rows(house_of, period, owns)
@@ -183,10 +204,10 @@ def weigh(house_of, balance, faults, period, owns, today=None, place=None) -> di
         agree = 1 + 0.1 * min(2, len(books) - 1)
         held = None
         if x["kind"] == "daan" and not b.get("daan_ok"):
-            held = "giving a planet's things away reduces it, and this chart cannot spare it "
+            held = "giving a planet's things away reduces it, and " + ("this one is left as it is" if b.get("action") in ("protect", "channel") or b.get("action") == "calm" and not b.get("prayer_ok") and not b.get("own_lord")
+                                                                      else "this chart cannot spare it") + " "
         elif x["kind"] in ("prayer", "vow") and not b.get("prayer_ok"):
-            held = ("its strength is at the enough line, so prayer waits for a birth-time check" if b.get("borderline") else
-                    "it already helps this chart, so it is not pushed further")
+            held = _held(b)
         by[p].append({"id": x["id"], "ref": x["ref"], "books": x["books"], "tier": x["tier"], "kind": x["kind"], "step": x["step"], "when": x.get("when"),
                       "weight": round(100 * call * src * x["fit"] * agree / 1.2), "parts": {"call": call, "source": src, "fit": x["fit"], "agree": round(agree, 1)},
                       "fit_why": x["fit_why"], "status": "held" if held else "allowed", "held_why": held,
@@ -219,7 +240,7 @@ def views(by, balance, sav=None, adverse=(), shanti=(), tara=None, rins=()) -> d
                 "status": "held" if held else "allowed", "held_why": held}
     out = {k: {"rows": [], "none": v} for k, v in NO_REMEDY.items()}
     if shanti:
-        out["birth_day"]["none"] = "A birth shanti applies: " + "; ".join(shanti) + " (see connected.deep.shanti)."
+        out["birth_day"]["none"] = "The books name a small step for your birth star: " + " ".join(shanti)
     if tara:
         # the same verse: in the first nine stars these are wholly bad, in the second nine only for a third of the star, in the third nine good
         nk = {r["tara_no"]: r["nakshatras"] for r in tara}

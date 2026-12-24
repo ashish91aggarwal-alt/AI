@@ -115,7 +115,8 @@ def _readings(a, b, today, r, bal, gr, deep, pr, transits):
         limbs.pop("vara")
     o["views"] = GD.views(b, c, o, sav, tr, limbs, md, ad, lons, vc["lagna"]["longitude"])
     star = int(lons["Moon"] // (360 / 27)) + 1
-    o["view_remedies"] = GR.views(gr, bal, sav, o["views"]["points_to"]["gochar"], [x["condition"] for x in deep.get("shanti") or []], NL.navatara(star)["rows"],
+    # a birth-shanti condition can be a private finding: only the free step the book names, with its verse, goes on
+    o["view_remedies"] = GR.views(gr, bal, sav, o["views"]["points_to"]["gochar"], [f"{' '.join(x['free'])} ({'; '.join(x['refs'])})" for x in deep.get("shanti") or [] if x.get("free")], NL.navatara(star)["rows"],
                                   [x["rin"] for x in NT.lk_rin(r["planets"])])
     o["sav"], o["transit_signs"], o["summary"] = sav, tr, GD.summary(o)
     return json.loads(json.dumps(o, default=str))

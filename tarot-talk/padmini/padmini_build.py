@@ -434,7 +434,7 @@ def annex(data):
     """every printed verse of the chart, planet by planet and view by view"""
     g = data["granth_readings"]; v = g["views"]; n = g["summary"]; skip = n["not_printed"]
     say = {"modern": "from modern books", "more_conditions": "ask for a further condition the chart does not clearly meet", "sensitive": "speak only of death, illness, family harm or private matters",
-           "case_verse": "Nadi verses or worked example charts", "absence": "say only what is missing", "other_subject": "written for questions, buildings or choosing dates"}
+           "case_verse": "Nadi verses or worked example charts", "absence": "say only what is missing", "act": "are acts the engine does not weigh yet", "other_subject": "written for questions, buildings or choosing dates"}
     tot = {k: sum(x for kk, x in skip.items() if kk in (k, "period_" + k)) for k in say}
     o = [f"# All granth verses for {data['meta']['name']}", "",
          f"{n['total']} verses, heaviest first. Each line is a short English meaning, not the Sanskrit. A † means part of the verse is left out here because it speaks of illness, death, family harm or another private matter.", "",
@@ -488,7 +488,7 @@ def ranked_remedies(data, ch):
     cal, ok = data.get("remedy_calendar") or {}, lambda r: r["status"] == "allowed"
     review = ch.get("review_date")
     o = ["## Every remedy, highest score first", "",
-         f"All {len(rows)} remedies the books give for this chart, one by one. {sum(ok(r) for _, r in rows)} are allowed now and {sum(not ok(r) for _, r in rows)} are held back. "
+         f"All {len(rows)} remedies weighed for this chart, one by one. {sum(ok(r) for _, r in rows)} are allowed now and {sum(not ok(r) for _, r in rows)} are held back. "
          "The score (0 to 100) is the weight used in the whole report. The issues are the problems in this report that the remedy is for; the name in brackets is the section with the full chain.", "",
          "This is a list to choose from, not a list to do. At most two prayers run at a time. The issues are what the books give the remedy for, not a promise that it fixes them.", ""]
     if cal:
@@ -638,7 +638,7 @@ def render(data, ch):
         o += render_views(data, ch)
     if ch.get("yogas"):
         o += ["## Combinations (yogas) and where their steps are", "", ch.get("yoga_intro", ""), "",
-              "| Yoga | Cause in your chart | Rule | What it promises | Steps that activate it |", "|---|---|---|---|---|"]
+              "| Yoga | Cause in your chart | Rule | What it promises | Where it is explained |", "|---|---|---|---|---|"]
         o += [f"| {y['name']} | {y['cause']} | {y['rule']} | {y['promise']} | {y['steps']} |" for y in ch["yogas"]]
         o += ["", ch.get("yoga_note", ""), ""]
     if ch.get("left_out"):
