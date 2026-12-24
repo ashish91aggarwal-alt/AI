@@ -112,6 +112,13 @@ Rules the gate cannot check:
 
 Owner: "a list of individual remedies in the starting with its descending score with all the issues it fixes". `render` writes it right after the first paragraph of `intro`, for every report with `granth_remedies`: each remedy, its score (weight), every problem whose `granth` names it, and whether it is in the plan, allowed or held. You write nothing for it, so list in each problem's `granth` every remedy that truly answers it. Keep the birth line as the first paragraph of `intro`. Say "issues it is for", never that a remedy will fix them.
 
+Owner, same day: "Mark important timings of each remedy like it fall on some day/period. Then mark safe to continue. Also add starting muhurat and procedure." The data now has `remedy_calendar` (engine/remedy_calendar.py, sources in its docstring), and `render` prints it under each remedy, after a list of dates to mark:
+- **Important time**: the verse's own day with its coming dates, else the planet's weekday (custom) and its dasha time.
+- **Safe to continue?** is read as "once started, may it go on without a limit": yes; yes until a count or period ends; swap only; no, held back.
+- **Start muhurta**: first day that passes the start rules, for allowed remedies only. Prayers that wait for a place are dated from `review_date` in CHAINS.json (set it to 30 days after the first start).
+- **Procedure**: the verse's steps with their reference; anything else is marked "(our step)".
+- Lal Kitab asks for one remedy at a time, 40 to 43 days, with the same gap: never put two of them in the plan as "now".
+
 ## The connected layer (data version 2, 21 Dec 2026)
 
 Owner: "connect everything with kundli, padmini and the 50-year report". `padmini_data.py` now also writes `connected`

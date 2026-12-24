@@ -136,7 +136,7 @@ def _rows(house_of, period, owns):
     return out
 
 
-def _dates(when, step, today, place, n=4):
+def _dates(when, step, today, place, n=4, days=900):
     """next days on which a weekday + tithi / nakshatra vow falls (checked at local sunrise); [] when the text sets none"""
     t = f"{when or ''} {step}"
     wd = next((i for i, d in enumerate(WD) if re.search(d[:-3] + r"\w*day\b" if d != "Tuesday" else "Tuesday", t, I)), None)
@@ -152,7 +152,7 @@ def _dates(when, step, today, place, n=4):
     lat, lon, tz = place
     d, out = date.fromisoformat(str(today)[:10]) + timedelta(days=1), []
     swe.set_sid_mode(swe.SIDM_LAHIRI)
-    for _ in range(900):
+    for _ in range(days):
         if d.weekday() == wd:
             jd0 = swe.julday(d.year, d.month, d.day, -tz)
             sr = swe.rise_trans(jd0, swe.SUN, swe.CALC_RISE, (lon, lat, 0))[1][0]

@@ -12,6 +12,7 @@ The gate is what makes two agents' reports agree: the same items must be covered
 the same remedies are allowed or refused, and every item is a full chain.
 """
 import json, re, sys
+from datetime import date
 
 PLANETS = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"]
 CHAIN = ["notice", "cause", "rule", "solution", "helps", "chosen"]
@@ -450,6 +451,10 @@ def _name(r):
     t = re.sub(r"; rishi/chhanda/devata.*", "", t)
     t = re.sub(r"\b(Worship|for) (Sun|Moon)\b", r"\1 the \2", t)
     t = re.sub(r",? and stay away from illicit lust", "", re.sub(r": it makes him[^;]*", "", t))       # harsh side clauses, not steps
+    for a, b in (("Repeating the Sun's seed mantra brings all benefits", "Repeat the Sun's seed mantra"), (": it protects from harm by planets in bad transit", ", given for planets in a hard passage"),
+                 (": then even afflicted planets do good", ""), (", to be spared Saturn's trouble (text says for seven births)", ""), (" at home is lucky; care for a dog", " at home; care for a dog"),
+                 (", called the most effective relief", "")):
+        t = t.replace(a, b)                    # what a verse promises is not part of the step
     t = _short(t, 330)
     return t[:1].upper() + t[1:]
 
@@ -477,21 +482,103 @@ def ranked_remedies(data, ch):
     best = {}
     for i, r in rows:
         if i in hits and own(i) and r["kind"] != "conduct": best.setdefault(own(i), i)
-    o = ["## Every remedy, highest score first", "",
-         f"All {len(rows)} remedies the books give for this chart, one by one. {sum(r['status'] == 'allowed' for _, r in rows)} are allowed now and {sum(r['status'] != 'allowed' for _, r in rows)} are held back. "
-         "The score (0 to 100) is the weight used in the whole report. Under each remedy are all the problems in this report that it is for. The name in brackets is the section where the full chain is.", "",
-         "This is a list to choose from, not a list to do. At most two prayers run at a time. The issues are what the books give the remedy for, not a promise that it fixes them.", "",
-         "| No. | Remedy | Score | Issues it is for | Status | Book and verse |", "|----|--------------|----|--------------------|----------|----------|"]
+    lead = {}                                  # the planet's prayer that is first in the plan: its other prayers join it or replace it
     for i, r in rows:
-        p = own(i); of = f"the {p}" if p in ("Sun", "Moon") else p
+        if when.get(i) == "now" and r["kind"] == "prayer": lead.setdefault(own(i), i)
+    cal, ok = data.get("remedy_calendar") or {}, lambda r: r["status"] == "allowed"
+    review = ch.get("review_date")
+    o = ["## Every remedy, highest score first", "",
+         f"All {len(rows)} remedies the books give for this chart, one by one. {sum(ok(r) for _, r in rows)} are allowed now and {sum(not ok(r) for _, r in rows)} are held back. "
+         "The score (0 to 100) is the weight used in the whole report. The issues are the problems in this report that the remedy is for; the name in brackets is the section with the full chain.", "",
+         "This is a list to choose from, not a list to do. At most two prayers run at a time. The issues are what the books give the remedy for, not a promise that it fixes them.", ""]
+    if cal:
+        o += ["**How to read \"Safe to continue?\"**", "",
+              "- **Yes:** once you have started, you can keep it up. The book sets no end.",
+              "- **Yes, then stop:** the book sets a count or a period. Stop when it is done.",
+              "- **Swap only:** safe, but in place of a prayer in your plan, not on top of it.",
+              "- **No, do not start now:** the chart check holds it back. The reason is given.", "",
+              "The marks are about this chart and the books' own limits. They are not medical advice.", ""] + _coming(cal, rows, no, when, review, own, lead)
+    planet = lambda i: own(i) or next(iter(G[i].get("planets") or []), None)
+    for i, r in rows:
+        p = own(i); of = f"the {p}" if p in ("Sun", "Moon") else p; c = cal.get(i) or {}
+        swap = i not in hits and i not in keeps and r["kind"] != "conduct" and p in best and i not in when
         if i in hits: t = " • ".join(hits[i])
         elif i in keeps: t = "No problem. It keeps a strength: " + " • ".join(keeps[i])
-        elif r["kind"] != "conduct" and p in best:
+        elif swap:
             t = f"Same issues as no. {no[best[p]]}. " + (f"It is the book's gift for {of}." if r["kind"] == "daan" else f"It is another practice for {of}: a swap, not an extra.")
         else: t = "No problem in this report needs it."
-        st = ("Held back: " + r["held_why"].strip() if r["status"] != "allowed" else
-              {"now": "In your plan now", "next": "Next in your plan", "later": "Later in your plan"}.get(when.get(i), "Allowed, not in your plan"))
-        o.append(f"| {no[i]} | {_cell(_name(r))} | {r['weight']} | {_cell(t)} | {_cell(st)} | {_cell(r['ref'])} |")
+        st = ("Held back: " + r["held_why"].strip() if not ok(r) else
+              {"now": "First in your plan", "next": "Next in your plan", "later": "Later in your plan"}.get(when.get(i), "Allowed, not in your plan"))
+        o += [f"**{no[i]}. {_name(r)}**", "", f"- **Score:** {r['weight']}", *_nest("Issues it is for", t.split(" • "), "-")]
+        if c:
+            mark, why = c["safe"], c["safe_why"]
+            if ok(r) and swap and r["kind"] in ("prayer", "vow"):
+                why = f"Do it in place of no. {no[best[p]]}, not on top of it" + ("" if mark == "Safe to continue" else f". {mark}: {why[:1].lower() + why[1:]}")
+                mark = "Swap only"
+            L, wait = lead.get(planet(i)), False
+            if ok(r) and r["kind"] == "prayer" and L != i:
+                if L and when.get(i) == "now": why = f"It is part of no. {no[L]}: together they count as one prayer"
+                elif L and when.get(i): mark, why = "Swap only", f"Do it in place of no. {no[L]}, not on top of it"
+                wait = not L
+            mark = {"Safe to continue": "Yes", "Do not start now": "No, do not start now"}.get(mark, re.sub(r"^Safe,? (?=on|for|only|until)", "Yes, ", mark))
+            o += [f"- **Safe to continue?** {mark}." + (f" {why}." if why else ""), "- **Important time:** " + ". ".join(c["timing"]) + "."]
+            if ok(r):
+                start = c["start"]
+                if "start_days" in c:
+                    start = _start_text(c["start_days"], review if wait or when.get(i) in ("next", "later") else None)
+                if wait: start = "Only when a prayer place is free. " + start
+                o += [f"- **Start muhurta:** {start}.", *_nest("Procedure", c["steps"], "1.")]
+        o += [f"- **Status:** {st}", f"- **Book and verse:** {r['ref']}", ""]
+    return o
+
+
+def _nest(label, xs, sign):
+    """a labelled line, with its parts as a list under it when there is more than one"""
+    xs = [x.rstrip(".") for x in xs]
+    return [f"- **{label}:** {xs[0]}."] if len(xs) == 1 else [f"- **{label}:**", ""] + [f"    {sign} {x}" for x in xs] + [""]
+
+
+def _date(d):
+    d = date.fromisoformat(d)
+    return f"{d:%a} {d.day} {d:%b %Y}"
+
+
+def _start_text(days, after=None):
+    """the first good start day (on or after `after`), and the first in a month the stricter book prefers"""
+    days = [g for g in days if not after or g["date"] >= after]
+    if not days:
+        return "No day in the next two years passes every rule. Use the planet's weekday at sunrise"
+    g, s = days[0], next((x for x in days if x["strict"]), None)
+    return (f"{_date(g['date'])}, {g['time']} ({g['why']})" +
+            (f". One book (Kalaprakasika 10) prefers other months; by it, {_date(s['date'])}, {s['time']}" if s and s is not g else ""))
+
+
+def _coming(cal, rows, no, when, review, own, lead):
+    """the coming year's dates of the remedies in the plan, in order, with those of other allowed vows after them"""
+    G, out = dict(rows), {}
+    name = lambda i: (("the " if own(i) in ("Sun", "Moon") else "") + own(i) + (" vow" if G[i]["kind"] == "vow" else " prayer"))
+    first = min((d for i in when for d in [next((g["date"] for g in cal[i].get("start_days") or []), None)] if d), default=None)
+    limit = str(int((first or min((d for c in cal.values() for d in c["dates"]), default="2000"))[:4]) + 1)
+    for i, r in rows:
+        c = cal.get(i) or {}
+        if r["status"] != "allowed":
+            continue
+        if when.get(i) and c.get("start_days"):
+            g = next((g for g in c["start_days"] if when[i] == "now" or not review or g["date"] >= review), None)
+            if g and g["date"] < limit: out.setdefault(g["date"], []).append((f"{g['time']}: " + ("start" if when[i] == "now" else (f"good day to swap no. {no[lead[own(i)]]} for" if own(i) in lead else "earliest good start, only if a prayer place is free,")), i))
+        for d in c.get("dates") or []:
+            if d < limit: out.setdefault(d, []).append(("", i))
+    o = ["**Dates to mark**", ""]
+    if review: out.setdefault(review, []).insert(0, ("review the first two prayers after 30 days", None))
+    for d in sorted(out):
+        parts, seen = [], {}
+        for w, i in out[d]: seen.setdefault(w, []).append(i)
+        for w, ids in seen.items():
+            if ids == [None]: parts.append(w); continue
+            plan = "" if w or any(when.get(i) for i in ids) else ", not in your plan"
+            parts.append((w + " " if w else "fixed day of ") + "no. " + (" or " if not w and all(G[i]["kind"] == "vow" for i in ids) else ", ").join(str(no[i]) for i in ids) + f" ({name(ids[0])}{plan})")
+        x = "; ".join(parts)
+        o.append(f"- **{_date(d)}:** {x}")
     return o + [""]
 
 

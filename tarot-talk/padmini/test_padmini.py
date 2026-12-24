@@ -106,3 +106,15 @@ def test_connected_layer_is_required_for_new_chains(data):
     assert sk["meta"]["data_version"] == 4
     placed = {c for s in sk["planets"] for it in s["items"] for c in it.get("covers", [])} | set(sk["_place_me"])
     assert set(new) <= placed
+
+
+def test_every_ranked_remedy_has_time_mark_start_and_procedure(data):
+    """Owner, 24 Dec 2026: important time, safe to continue, start muhurta and procedure for each remedy."""
+    ch = B.scaffold(data); G = {**B.granth_index(data), **B.view_rows(data)}
+    assert set(data["remedy_calendar"]) == set(G)
+    text = "\n".join(B.ranked_remedies(data, ch))
+    allowed = sum(r["status"] == "allowed" for r in G.values())
+    count = lambda s: text.count(f"- **{s}")
+    assert count("Safe to continue?**") == count("Important time:**") == len(G)
+    assert count("Start muhurta:**") == count("Procedure:**") == allowed
+    assert count("Safe to continue?** No, do not start now.") == len(G) - allowed

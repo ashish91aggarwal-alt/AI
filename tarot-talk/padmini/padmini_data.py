@@ -200,6 +200,14 @@ def main(argv=None):
     # 7. what the books say about this chart, verse by verse, and the same chart from every other side (owner, 23 Dec 2026)
     readings = _readings(a, b, today, r, bal, gr, deep, pr, cn.get("transits"))
 
+    # 8. when, how long, from which day and how, for every weighed remedy (owner, 24 Dec 2026)
+    import remedy_calendar as RCAL
+    from graha_shanti_texts import NAIVEDYA
+    moon = {x["name"]: x["longitude"] for x in vedic_chart(b)["planets"]}["Moon"]
+    rows = {x["id"]: dict(x, planet=p) for p in PLANETS for x in gr[p]} | {x["id"]: x for v in (readings.get("view_remedies") or {}).values() for x in v["rows"]}
+    calendar = RCAL.build(rows, a.today, (a.lat, a.lon, a.tz), int(moon // (360 / 27)), int(moon // 30),
+                          {p: (pk["mechanism"]["planets"].get(p) or {}).get("dashas") or {} for p in PLANETS}, NAIVEDYA)
+
     out = {
         "meta": {"tool": VERSION, "name": a.name, "inputs": {k: v for k, v in vars(a).items() if k != "out"}, "engine_commit": _git("rev-parse", "HEAD"),
                  "engine_dirty": bool(_git("status", "--porcelain", "--", ".")), "lagna": r.get("lagna", {}).get("sign") if isinstance(r.get("lagna"), dict) else r.get("lagna")},
@@ -212,6 +220,7 @@ def main(argv=None):
         "paths": dict(((pk.get("coded") or {}).get("paths")) or {}, client_axes=RP.CLIENT_AXES),     # each school read alone, then weighed (engine/paths.py)
         "classical": cl,
         "granth_readings": readings,
+        "remedy_calendar": calendar,
         "connected": {"version": cn["version"], "lore": cn["lore"], "remedy_paths": paths_all,
                       "deep": {k: deep.get(k) for k in ("book_remedies", "shanti", "numbers", "tajika_astro", "masa", "av_reduced",
                                                          "jaimini_votes", "variants", "sade_sati", "dhaiya", "caveat", "muhurta")},

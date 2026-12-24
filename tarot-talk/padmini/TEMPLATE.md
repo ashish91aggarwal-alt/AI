@@ -15,7 +15,9 @@ What this report knew about you besides your chart       (only if `context` is n
 - <fact> (source: <where it came from: intake form / earlier chat / the person said so>)
 
 ## Every remedy, highest score first                      (generated: `ranked_remedies`)
-| No. | Remedy | Score | Issues it is for | Status | Book and verse |
+How to read "Safe to continue?" · Dates to mark (from `remedy_calendar`, for the plan and the other allowed vows)
+**<No.>. <Remedy>** then a list: Score · Issues it is for · Safe to continue? · Important time · Start muhurta · Procedure · Status · Book and verse
+(held-back remedies have no start and no procedure)
 
 ## Your plan                                              (the rest of `intro`)
 

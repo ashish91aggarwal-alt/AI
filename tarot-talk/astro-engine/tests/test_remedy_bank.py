@@ -19,6 +19,8 @@ COVERED = {  # in the bank through remedy_rulebook.json / remedy_catalog.json / 
     "life_plan.CAT", "fault_funnel.PERSONA", "domain_model.DOMAINS", "domain_model.PLANETS", "analysis.PLANET_REMEDIES",
     "analysis.LAL_KITAB_RULES", "solver.REMEDIES", "ontology_domains.DOMAINS"}
 IGNORED = {  # not remedies: descriptions, effects, evidence notes, safety patterns, copies made at run time
+    "remedy_calendar.FAST": "a caution beside the fasts, not a remedy",
+    "remedy_calendar.MANTRA": "full text of the graha-shanti mantras already in the bank",
     "corpus_loader.GATE": "regex of never-advise words",
     "graha_shanti_texts.NAIVEDYA_REJECTED": "what the text gives that we never advise",
     "numbers_more.CYCLE": "numerology year themes, not remedies",
