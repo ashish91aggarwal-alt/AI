@@ -40,12 +40,12 @@
     "DY1n_IsT3mb",
     "DZmYdkDTPQW",
     "DYkEo5gTKdl",
-    "DWzED2UkyWp"
-   ],
-   "to_watch": [
+    "DWzED2UkyWp",
     "DWQMVOaS7SX",
     "Df_Xwaszy6O",
-    "De3qFV8zEsu",
+    "De3qFV8zEsu"
+   ],
+   "to_watch": [
     "DU5dV_nkrGj",
     "DTRs8Mlk-R5",
     "DUKWOmrE2dB"
@@ -53,7 +53,7 @@
   },
   {
    "handle": null,
-   "name": "find: a nakshatra or KP teacher with worked charts (one web search, verify handle) (18 Dec: one search found no verifiable handle; skipped, try again; 22 Dec: same again)",
+   "name": "find: a nakshatra or KP teacher with worked charts (one web search, verify handle) (18 Dec: one search found no verifiable handle; skipped, try again; 22 Dec: same again; 24 Dec: same again)",
    "until": "",
    "watched": [],
    "to_watch": []
@@ -88,8 +88,19 @@
  ],
  "topic_queue": [
   {
-   "topic": "BPHS audit: chapters 5-8, 26-28, 43-44 (longevity, maraka: hold back) marked read but have no verse rules in rules/corpus; read the textual ones into bphs_*.json (24, 25, 29-34, 39-42 done; 45.40-155 and 66-72 done 23 Dec)",
-   "kind": "read"
+   "topic": "Tajika uccha bala in rare_more.tajika_balas measures from 0 degrees of the exaltation sign, not the deep exaltation degree (Mars 28 and Venus 27 degrees off); check Tajika Neelakanthi's verse, fix, and compare year-lord results before and after",
+   "source": "Tajika Neelakanthi, pancha-vargiya bala; same slip fixed for Pindayu on 24 Dec (BPHS 43.4-8)",
+   "kind": "check"
+  },
+  {
+   "topic": "Condition words for coded_eval: all benefics in / all malefics in a set of houses, houses counted from a house lord, stronger of two lords, named divisions (Gopura and up); about 20 BPHS 43 rules and many yogas wait for them",
+   "source": "BPHS 43.56-76; rules/coded/bphs_43_44.json needs fields",
+   "kind": "build"
+  },
+  {
+   "topic": "Compare planet strengths with the BPHS fallbacks (special aspect values, drekkana order, seven-division units, Mercury and Jupiter aspects) against the engine's way on random charts: how often does a planet cross its needed strength?",
+   "source": "BPHS 26-27; engine/bphs_strength.py, rules/variants.py",
+   "kind": "check"
   },
   {
    "topic": "Arudha/upapada/argala/upagraha atoms for coded_eval (nth from AL/UL/A7, upagraha in_house, argala count with Rahu/Ketu reversed, graha arudha) so the 226 BPHS 25-31 method rules can be evaluated",

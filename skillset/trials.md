@@ -698,3 +698,4 @@ Preview: queued, needs ~10 free-licence animal photos (cloud run can't download 
 
 ## Poem line per shot: Kashi at night → tarot-talk
 Preview: ready (2026-12-20, first 15 s from stills; gap: needs night temple clips). tarot-talk/previews/Df3B81PyAE-/
+- Ddi2s5XuiQ4 'Floating chat bubble: ex's message twist': preview ready 2026-12-23 (tarot-talk/previews/Ddi2s5XuiQ4), overlay only, score 4/4/4/4/4/4/4; needs Sakshi's selfie take.

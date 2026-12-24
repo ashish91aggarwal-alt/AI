@@ -476,6 +476,22 @@ def life_thirds(house_of):
     return {"rule": "three parts of life", "parts": out, "tier": "A", "source": "BPHS 72.9-10 (Santhanam)"}
 
 
+AIMS = {"dharma": (1, 5, 9), "artha": (2, 6, 10), "kama": (3, 7, 11), "moksha": (4, 8, 12)}
+AIM_WORDS = {"dharma": "learning, principles and guidance", "artha": "work, effort and earning",
+             "kama": "wishes, relationships and partnership", "moksha": "inner peace and the spiritual side"}
+
+
+def lagna_lord_aim(house):
+    """The group of houses (one of the four aims of life) the lagna lord sits in: a leaning of interest, one hint among
+    many. The four groups are common modern teaching (B); reading the lagna lord's group as life's direction is one
+    teacher's (C). Not 'the purpose of birth', and not from one planet alone."""
+    if not 1 <= house <= 12:
+        raise ValueError("houses are 1-12")
+    aim = next(a for a, hs in AIMS.items() if house in hs)
+    return {"rule": "lagna lord by the four aims", "house": house, "aim": aim, "houses": list(AIMS[aim]),
+            "leans_to": AIM_WORDS[aim], "tier": "C", "source": "officiallovegautam Df_Xwaszy6O; house groups: common modern teaching"}
+
+
 def lore_for_chart(chart):
     moon = next(p for p in chart["planets"] if p["name"] == "Moon")
     j = moon["nakshatra_no"]

@@ -159,6 +159,23 @@
    "coverage_before": "85%",
    "coverage_after": "85%",
    "note": "skipped the reel list call (9 reels were queued, 6 left); vidIQ balance 3371 before, 3341 after; coverage unchanged because these chapters were already (wrongly) counted read. bphs_45b is live: false until the random-chart base is rebuilt. Checker fixes applied: Mercury table 5th house (Sun, not Saturn), weak-Mars line split off, 4th from Mercury added, Moon-day rule coded as the avoid half, courtesan and death halves held back, invented good_spouse and happy_marriage traits dropped, 'always / never leaves' promises softened, 27-point month held back. Engine's Moon and Venus Ashtakavarga tables follow Brihat Jataka 9, not BPHS 66 (now a named fallback). Full test folder run: only test_remedy_bank and test_remedy_texts fail, the same as on main; sacred_base_rate.json rebuilt because new birth rules change its count"
+  },
+  {
+   "date": "2026-12-24",
+   "by": "daily",
+   "teacher": "officiallovegautam",
+   "vidiq_credits": 30,
+   "reels_watched": 3,
+   "claims": 13,
+   "adopted": 7,
+   "known": 5,
+   "rejected": 3,
+   "remedies_to_remedy_scout": 3,
+   "topic": "corpus: BPHS 5-8, 26-28 (bphs_5_8_26_28, 96 rules, 93 advise true) and 43-44 (bphs_43_44, 71 rules, all held back: lifespan and maraka); coded 167/167; the BPHS read-list audit is finished",
+   "build": "engine/bphs_strength.py (60 shashtiamsa names, four Vimshopaka schemes, hora and Sun-distance rules, karaka houses, BPHS ways of Varnada, special aspects, drekkana, seven-division, aspect strength, ishta-kashta); 7 fallbacks in rules/variants.py; nakshatra_lore.lagna_lord_aim",
+   "coverage_before": "85%",
+   "coverage_after": "85%",
+   "note": "no reel list call (3 of 6 queued reels watched, 3 left); vidIQ balance 3331 before, 3301 after. Slot 1 handle search failed again. Coverage unchanged because these chapters were already counted read. Fixed in the engine: Scorpio was missing from the head-rising signs (coded_eval), and raw Pindayu years measured from the start of the exaltation sign instead of the deep degree (rare_more, never shown to clients). Checker fixes applied: special aspect values follow the verse, not the notes; several 'built' claims lowered to partial; dropped halves restored; Moon counted among benefics. Tests: only test_remedy_bank and test_remedy_texts fail, same as on main"
   }
  ]
 }
