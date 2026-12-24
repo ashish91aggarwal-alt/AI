@@ -23,6 +23,7 @@ VEDIC_MANTRA_OPENING = {  # the Vedic (not beej) mantra each planet is invoked w
     "Sun": "Aa krishnena rajasa (RV 1.35.2)", "Moon": "Imam deva (YV 9.40)", "Mars": "Agnir murdha (RV 8.44.16)",
     "Mercury": "Udbudhyasva agne (YV 15.54)", "Jupiter": "Brihaspate ati yad aryo (RV 2.23.15)",
     "Venus": "Annat parisruto rasam (YV 19.75)", "Saturn": "Shanno devir abhishtaye (RV 10.9.4)",
+    # Rahu: Matsya Purana 93.33-37 and Garuda 101; Yajnavalkya 1.301 and Agni 164.7 give "Kandat kandat" instead
     "Rahu": "Kaya nash chitra (RV 4.31.1)", "Ketu": "Ketum krinvann aketave (RV 1.6.3)",
 }
 

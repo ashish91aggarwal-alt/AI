@@ -19,6 +19,8 @@ COVERED = {  # in the bank through remedy_rulebook.json / remedy_catalog.json / 
     "life_plan.CAT", "fault_funnel.PERSONA", "domain_model.DOMAINS", "domain_model.PLANETS", "analysis.PLANET_REMEDIES",
     "analysis.LAL_KITAB_RULES", "solver.REMEDIES", "ontology_domains.DOMAINS"}
 IGNORED = {  # not remedies: descriptions, effects, evidence notes, safety patterns, copies made at run time
+    "remedy_calendar.FAST": "a caution beside the fasts, not a remedy",
+    "remedy_calendar.MANTRA": "full text of the graha-shanti mantras already in the bank",
     "corpus_loader.GATE": "regex of never-advise words",
     "graha_shanti_texts.NAIVEDYA_REJECTED": "what the text gives that we never advise",
     "numbers_more.CYCLE": "numerology year themes, not remedies",
@@ -85,7 +87,9 @@ IGNORED = {  # not remedies: descriptions, effects, evidence notes, safety patte
     "ontology_planets.REMEDY_KINDS": "rules for each remedy kind (in bank as notes)",
     "remedy_universe.PLANET": "a view built from remedies.PLANET_REMEDIES, trees and links (no own data)",
     "remedy_universe.NAKSHATRA": "deities plus trees.NAK_TREE (in bank)", "remedy_universe.PLANET_SOURCES": "source notes",
-    "remedy_universe.NAKSHATRA_SOURCE": "source note", "remedy_universe.MISSING_TODO": "to-do list", "remedy_universe.NAVAGRAHA_STOTRA_SOURCE": "source note", "remedy_universe.JAIMINI_AK": "source note", "remedy_universe.KP_SIG": "source note", "remedy_audit.PRACTICE_NAME": "regex of practice names for dedupe", "remedy_audit.TAGS": "audit tags", "remedy_audit.HINDI_SUBST": "audit word map", "remedy_audit.SUBST": "audit word map", "remedy_audit.SKIP": "audit keys",
+    "granth_remedies.NO_REMEDY": "sentences that say a side has no granth remedy", "granth_remedies.SAV_MONTH": "the point counts of BPHS 72.11-28 a report can use, read only by granth_remedies.views",
+    "granth_readings.SIGN_RX": "a pattern of sign names",
+    "granth_remedies.BOOKS": "corpus file names whose rows are already in the bank's corpus", "granth_remedies.DAAN": "a word pattern, no remedy", "remedy_universe.NAKSHATRA_SOURCE": "source note", "remedy_universe.MISSING_TODO": "to-do list", "remedy_universe.NAVAGRAHA_STOTRA_SOURCE": "source note", "remedy_universe.JAIMINI_AK": "source note", "remedy_universe.KP_SIG": "source note", "remedy_audit.PRACTICE_NAME": "regex of practice names for dedupe", "remedy_audit.TAGS": "audit tags", "remedy_audit.HINDI_SUBST": "audit word map", "remedy_audit.SUBST": "audit word map", "remedy_audit.SKIP": "audit keys",
     "remedy_systems.SYSTEMS": "registry of systems", "remedy_checklist.CHECKLIST": "reference checklist",
     "vastu16.ZONES": "zone names and meanings", "vastu16.ZONE_TIER": "source note", "vastu16.AVOID": "what we never advise",
     "vastu16.HOW_TO_MEASURE": "how to read a compass", "vastu16.ELEMENT": "element map", "vastu16.MAIN": "labels",

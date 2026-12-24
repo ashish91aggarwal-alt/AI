@@ -11,6 +11,7 @@ The owner's rules behind it (Ashish, Dec 2026):
 - Nothing goes in that an engine rule does not give.
 - No one-line points. Every item explains what the problem is, what in the chart causes it, the rule linking the two, the solution, how it helps, and how that solution was derived.
 - Items without a full chain are dropped.
+- **A solution is a remedy a granth gives, with its verse and its weight** (23 Dec 2026). A habit or a money tip never stands as the solution. See "Granth remedies" below.
 - Every planet, house and finding is covered, even if nobody asked about it.
 
 ## What makes two runs agree
@@ -31,6 +32,8 @@ There are three steps. Only step 2 is written by you.
      - a strength number that is not the engine's;
    - an engine finding is neither covered nor dropped with a reason. Findings are every fault, every shown book trait, every wealth rating, and every yoga;
    - an item names a personal fact that was not declared (tarot, clients, reels, wife and similar words, plus the `words` of each context entry);
+   - a solution is not a granth remedy, misses its verse, gives a wrong weight, or uses one the balance holds back without saying so;
+   - the heaviest allowed remedy of a planet is used nowhere in its section;
    - a `TODO` from the template is left.
 
    `render` refuses to write the report until the check passes.
@@ -56,7 +59,8 @@ There are three steps. Only step 2 is written by you.
    - `classical.traits_shown`: book traits that passed the gates, with their verse refs.
    - `wealth.ratings` and `wealth.evidence`: the money dimensions, with their verses.
    - `pack.yogas`, `pack.mechanism`, `pack.lal_kitab`.
-   - `problem_reading.start_with` and `faults`: the conduct steps the engine already picked.
+   - `cards.<Planet>.granth_remedies`: the remedies the books give, weighed. The solutions come from here.
+   - `problem_reading.start_with` and `faults`: the faults to explain, and habit steps (for `support` only).
    - Print the checklist of findings you must cover:
      `python -c "import json,sys;sys.path.insert(0,'tarot-talk/padmini');import padmini_build as B;[print(k,'|',v) for k,v in B.coverage_targets(json.load(open('/tmp/padmini_<name>.json'))).items()]"`
 4. **Start from the template:** `python tarot-talk/padmini/padmini_build.py scaffold /tmp/padmini_<name>.json CHAINS.json`.
@@ -66,6 +70,54 @@ There are three steps. Only step 2 is written by you.
 6. **Gate:** `python tarot-talk/padmini/padmini_build.py check /tmp/padmini_<name>.json CHAINS.json`. Fix every FAIL by changing the text or dropping the item with a reason. Never edit the data or the gate to get a pass.
 7. **Render:** `python tarot-talk/padmini/padmini_build.py render DATA CHAINS OUT.md`. Then make a Claude Doc from OUT.md. The person reads a Doc, not a file. Keep the doc and the chains file in the private project files (`/mnt/project-files/padmini/<name>/`), never in the repo.
 8. **Independent review.** Before sending, have a separate helper read the doc against the data file. It answers two questions: does any claim lack a source in the data, and does any item read as a bare point?
+
+## Granth remedies (data version 3, 23 Dec 2026)
+
+Owner: "Most of the solutions are nothing but commercial/financial advises or general habits. Nothing looks from the granths with
+proper weights." `cards.<P>.granth_remedies` (from `astro-engine/engine/granth_remedies.py`) lists every remedy the books give for
+that planet in this chart, heaviest first: id, `ref` (book and verse), the step, `kind` (prayer, vow, daan, conduct), `weight` 0-100
+with its `parts` (the chart's call x the book x the fit x agreement), and `status` allowed or held with `held_why`.
+
+- Every `problem` item carries `granth: [ids]`, names the verse and `weight N` in the solution, and its live acts carry the row's `id` and `kind`.
+- Pick by cause: when another planet does the harm (it aspects, joins or hems in), its own remedy is the solution, even in this planet's section.
+- A held remedy may be shown, with the words "held back" and the reason. Never give it as a live act.
+- When nothing is allowed, say "Nothing usable now" and name what is held. When the books give nothing at all, use `granth_none` with the reason. Never fill the gap with a habit, and never attach a verse that does not give that remedy.
+- If the text's condition is only partly met, say so (example: a sub-period remedy the verse gives for a 2nd or 7th lord).
+- If you join two texts, shorten a rite or choose the weekday yourself, say that it is our step.
+- A `strength` needs no solution: cause and rule are its chain.
+- `support` (optional) holds an everyday habit, printed under its own label. Leave it out unless the person wants habits.
+- List the held remedies in a "For you to decide" section (`left_out_title`), so the person sees where the balance and the books differ.
+- Remedy paths, home corners and other habit findings can be `dropped` with that reason.
+
+## Granth readings and the ten other sides (data version 4, 23 Dec 2026)
+
+Owner: "Add complete proper readings from the granths", then "Is only by planets complete path?" and "Add all". `padmini_data.py` now writes `granth_readings` (from `astro-engine/engine/granth_readings.py`):
+- `planets.<P>.rows[]`: every old-book verse that fires for the planet: `ref`, `cause`, `text` (English meaning), `weight` (its parts in `parts`), `cut` (a private clause was left out). `lagna`, `combinations` and `period` hold the rest. `summary` counts what is printed and what is not, with the reason.
+- `views`: ten sides: `lagna`, `houses`, `combinations`, `birth_day`, `dasha`, `gochar`, `divisional`, `ashtakavarga`, `jaimini`, `lal_kitab`.
+- `view_remedies.<view>`: `rows` (granth remedies for that side, ids `view:<view>:<x>`) and `none` (a sentence for a side where the books give no remedy).
+
+The gate, for `data_version` 4:
+- Every planet section has `granth_says`: `{"text": prose of 25 words or more that names at least 3 verses, "verses": [row ids]}`. Quote good and hard verses, say where books disagree, and end with a fair reading.
+- `views` covers all ten sides, each with a `summary` and at least one item. Items follow the same chain rules as planet items. A problem takes `granth` ids from the planets or from `view_remedies`, or `granth_none`.
+- Prayers in the sides count toward the same two-prayer cap.
+
+Rules the gate cannot check:
+- Say only what the row's `text` says. If a verse is for another condition than your cause (D9 against D10, 12th from the Sun against the 12th house), name that condition.
+- Do not say "all books agree" without counting the rows.
+- `views.points_to` is the engine's tally, not a verse. Say so.
+- By the panchang, a birth before sunrise belongs to the day before.
+- `padmini_build.py annex DATA OUT.md` writes every verse. Put it in its own tab or doc beside the report.
+
+## The ranked remedy list (24 Dec 2026)
+
+Owner: "a list of individual remedies in the starting with its descending score with all the issues it fixes". `render` writes it right after the first paragraph of `intro`, for every report with `granth_remedies`: each remedy, its score (weight), every problem whose `granth` names it, and whether it is in the plan, allowed or held. You write nothing for it, so list in each problem's `granth` every remedy that truly answers it. Keep the birth line as the first paragraph of `intro`. Say "issues it is for", never that a remedy will fix them.
+
+Owner, same day: "Mark important timings of each remedy like it fall on some day/period. Then mark safe to continue. Also add starting muhurat and procedure." The data now has `remedy_calendar` (engine/remedy_calendar.py, sources in its docstring), and `render` prints it under each remedy, after a list of dates to mark:
+- **Important time**: the verse's own day with its coming dates, else the planet's weekday (custom) and its dasha time.
+- **Safe to continue?** is read as "once started, may it go on without a limit": yes; yes until a count or period ends; swap only; no, held back.
+- **Start muhurta**: first day that passes the start rules, for allowed remedies only. Prayers that wait for a place are dated from `review_date` in CHAINS.json (set it to 30 days after the first start).
+- **Procedure**: the verse's steps with their reference; anything else is marked "(our step)".
+- Lal Kitab asks for one remedy at a time, 40 to 43 days, with the same gap: never put two of them in the plan as "now".
 
 ## The connected layer (data version 2, 21 Dec 2026)
 
@@ -104,6 +156,7 @@ balance rules as every other prayer or daan (prayer_ok, daan_ok, two-prayer cap)
  "intro": "Birth line + one sentence on what the doc is",
  "planets": [
   {"planet": "Saturn", "title": "your strongest helper", "summary": "where it sits, what it rules, S, for/against",
+   "granth_says": {"text": "what the granths say about this planet here, with verses", "verses": ["row ids"]},
    "items": [
     {"kind": "problem|strength",
      "title": "plain-words name of the problem or strength",
@@ -113,14 +166,18 @@ balance rules as every other prayer or daan (prayer_ok, daan_ok, two-prayer cap)
      "solution":"the steps, concrete: what, when, how often, how long",
      "helps":   "the mechanism: why this step answers this cause",
      "chosen":  "which engine layer picked it, and why other remedies were not allowed",
+     "granth":  ["graha_shanti:Mars:mantra"],
+     "support": "(optional) an everyday habit, printed under its own label",
      "covers":  ["fault:Saturn:afflicted", "trait:hard_hearted", "wealth:surplus", "yoga:<name>|<members>"],
-     "acts":    [{"type": "conduct|money|care|prayer|daan|gem|puja|lal_kitab|vastu", "name": "...",
+     "acts":    [{"type": "prayer|vow|daan|conduct (live, with id) | gem|puja (never)", "id": "graha_shanti:Mars:mantra", "name": "...",
                   "when": "now|next|later|never", "planet": "(if not this section's)", "instead_of": "(alternative, not an extra prayer)"}],
      "refs":    ["cards.Saturn.balance", "classical.traits_shown", "wealth.ratings"],
      "uses_context": false},
     {"kind": "plan", "title": "Why no <gem>, daan or puja for <planet>", "cause": "...", "rule": "...", "so": "...", "acts": [], "refs": []}
    ]}
  ],
+ "views_intro": "...",
+ "views": [{"view": "lagna", "summary": "what this side is", "items": ["same shape as planet items"]}],
  "yogas": [{"name": "...", "cause": "...", "rule": "...", "promise": "...", "steps": "which items activate it", "covers": ["yoga:..."]}],
  "yoga_intro": "...", "yoga_note": "...",
  "dropped": [{"covers": ["yoga:Paasha|"], "why": "the reason the engine cannot complete a chain for it"}],
@@ -135,10 +192,8 @@ balance rules as every other prayer or daan (prayer_ok, daan_ok, two-prayer cap)
 - Every strength or problem needs a cause in this chart. Don't add generic planet lore.
 - The cause names a planet, house, sign or lordship that is in `cards`. The rule names its book and verse, or the engine rule (balance P1, B2, B4 or B7, a fault rule, the catalog, wealth, a Lal Kitab house).
 - Solutions come only from:
-  - the engine's conduct and fault steps (`start_with`, `faults`);
-  - the remedy catalog;
-  - allowed prayers (`prayer_ok`);
-  - Lal Kitab or Vastu remedies the engine lists for that house.
+  - `cards.<P>.granth_remedies` with status allowed, heaviest first (data version 3);
+  - the engine's conduct steps (`start_with`, `faults`, catalog) only in `support`, never as the solution.
 - Never add a remedy because it is popular. Cinnamon on Shiva, for example, is in no rule.
 - Balance decides what kind of remedy is allowed:
   - **protect** means conduct only;
@@ -160,6 +215,6 @@ balance rules as every other prayer or daan (prayer_ok, daan_ok, two-prayer cap)
 | File | What it does |
 |---|---|
 | `padmini_data.py` | Engine to one deterministic JSON |
-| `padmini_build.py` | `scaffold` (the template as a TODO skeleton), `check` (the gate) and `render` (Markdown in a fixed layout) |
+| `padmini_build.py` | `scaffold` (the template as a TODO skeleton), `check` (the gate), `render` (Markdown in a fixed layout) and `annex` (every granth verse as Markdown) |
 | `TEMPLATE.md` | The report's fixed shape and the rules for filling it (no readings or verses in it) |
 | `test_padmini.py` | Gate tests. They need the private example, and skip without it: `PADMINI_EXAMPLE=... python -m pytest tarot-talk/padmini/test_padmini.py` |

@@ -17,7 +17,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ENGINE = os.path.normpath(os.path.join(HERE, "..", "astro-engine"))
 sys.path.insert(0, os.path.join(ENGINE, "engine")); sys.path.insert(0, os.path.join(ENGINE, "rules"))
 
-from chart import BirthData, SIGNS            # noqa: E402
+from chart import BirthData, SIGNS, vedic_chart   # noqa: E402
 from analysis import analyse                  # noqa: E402
 import classical_match as CM                  # noqa: E402
 import fault_funnel as FF                     # noqa: E402
@@ -25,9 +25,11 @@ import wealth as W                            # noqa: E402
 import report_pack as RP                      # noqa: E402
 import problem_reading as PR                  # noqa: E402
 import connected as CN                        # noqa: E402
+import granth_remedies as GR                  # noqa: E402
+import granth_readings as GD                  # noqa: E402
 
 PLANETS = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"]
-VERSION = "padmini-data 2"   # + 21 Dec late: home Vastu per planet, muhurta start dates; 2 (21 Dec 2026): + connected layer (scout lore, remedy paths, book remedies, birth shanti, numbers, Tajika year)
+VERSION = "padmini-data 4"   # 4 (24 Dec 2026): + granth_readings, what the books say per placement and per view of the chart, and the remedy of each view; 3 (23 Dec 2026): + cards.<P>.granth_remedies, every remedy the books give, weighed; 2: + 21 Dec late: home Vastu per planet, muhurta start dates; 2 (21 Dec 2026): + connected layer (scout lore, remedy paths, book remedies, birth shanti, numbers, Tajika year)
 
 
 def _git(*a):
@@ -90,6 +92,33 @@ def _vastu(p, bp):
     return {"zone": MAIN.get(code, code), "degrees": degrees(code), "mode": "add" if add else "keep_clean",
             "step": step if add else "Keep this corner clean and uncluttered; add nothing new to it for now.",
             "rule": "vastu16 PLANET_ZONE + balance B1 (add only for a planet to build up)", "tier": "C"}
+
+
+def _readings(a, b, today, r, bal, gr, deep, pr, transits):
+    import birth_panchang as BP
+    import nakshatra_lore as NL
+    import notes_layer as NT
+    import sacred as SC
+    from strength import ashtakavarga
+    import birth_facts as BF
+    f = {"female": True, "male": False}.get((a.gender or "").lower())
+    md, ad = (list(pr.get("period_lords") or []) + [None, None])[:2]
+    o = GD.read(b, f, md, ad)
+    c = SC._chart(b, female=f)
+    vc = vedic_chart(b); lons = {p["name"]: p["longitude"] for p in vc["planets"]}
+    sav = ashtakavarga({p: SIGNS.index(v["sign"]) for p, v in r["planets"].items() if p not in ("Rahu", "Ketu")} | {"Lagna": int(vc["lagna"]["longitude"] // 30)})["sav"]
+    tr = {x["planet"]: SIGNS.index(x["sign"]) for x in transits or [] if x["planet"] in ("Jupiter", "Saturn", "Rahu", "Ketu")}
+    vara = BF.facts(b)["vara"]             # the day runs from sunrise to sunrise: a birth before sunrise belongs to the day before
+    days = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"]
+    limbs = BP.janma_phala(lons["Sun"], lons["Moon"], days.index(vara) if vara else 0)
+    if not vara:
+        limbs.pop("vara")
+    o["views"] = GD.views(b, c, o, sav, tr, limbs, md, ad, lons, vc["lagna"]["longitude"])
+    star = int(lons["Moon"] // (360 / 27)) + 1
+    o["view_remedies"] = GR.views(gr, bal, sav, o["views"]["points_to"]["gochar"], [x["condition"] for x in deep.get("shanti") or []], NL.navatara(star)["rows"],
+                                  [x["rin"] for x in NT.lk_rin(r["planets"])])
+    o["sav"], o["transit_signs"], o["summary"] = sav, tr, GD.summary(o)
+    return json.loads(json.dumps(o, default=str))
 
 
 def main(argv=None):
@@ -162,6 +191,23 @@ def main(argv=None):
             "vastu": _vastu(p, bal.get(p)),
         }
 
+    # 6. granth remedies per planet, weighed for this chart (owner, 23 Dec 2026: solutions come from the granths, with weights)
+    gr = GR.weigh({p: cards[p]["house"] for p in PLANETS}, bal, {p: cards[p]["chart_faults"] for p in PLANETS}, pr.get("period_lords"),
+                  {p: cards[p]["owns"] for p in PLANETS}, a.today, (a.lat, a.lon, a.tz))
+    for p in PLANETS:
+        cards[p]["granth_remedies"] = gr[p]
+
+    # 7. what the books say about this chart, verse by verse, and the same chart from every other side (owner, 23 Dec 2026)
+    readings = _readings(a, b, today, r, bal, gr, deep, pr, cn.get("transits"))
+
+    # 8. when, how long, from which day and how, for every weighed remedy (owner, 24 Dec 2026)
+    import remedy_calendar as RCAL
+    from graha_shanti_texts import NAIVEDYA
+    moon = {x["name"]: x["longitude"] for x in vedic_chart(b)["planets"]}["Moon"]
+    rows = {x["id"]: dict(x, planet=p) for p in PLANETS for x in gr[p]} | {x["id"]: x for v in (readings.get("view_remedies") or {}).values() for x in v["rows"]}
+    calendar = RCAL.build(rows, a.today, (a.lat, a.lon, a.tz), int(moon // (360 / 27)), int(moon // 30),
+                          {p: (pk["mechanism"]["planets"].get(p) or {}).get("dashas") or {} for p in PLANETS}, NAIVEDYA)
+
     out = {
         "meta": {"tool": VERSION, "name": a.name, "inputs": {k: v for k, v in vars(a).items() if k != "out"}, "engine_commit": _git("rev-parse", "HEAD"),
                  "engine_dirty": bool(_git("status", "--porcelain", "--", ".")), "lagna": r.get("lagna", {}).get("sign") if isinstance(r.get("lagna"), dict) else r.get("lagna")},
@@ -173,6 +219,8 @@ def main(argv=None):
         "wealth": wl,
         "paths": dict(((pk.get("coded") or {}).get("paths")) or {}, client_axes=RP.CLIENT_AXES),     # each school read alone, then weighed (engine/paths.py)
         "classical": cl,
+        "granth_readings": readings,
+        "remedy_calendar": calendar,
         "connected": {"version": cn["version"], "lore": cn["lore"], "remedy_paths": paths_all,
                       "deep": {k: deep.get(k) for k in ("book_remedies", "shanti", "numbers", "tajika_astro", "masa", "av_reduced",
                                                          "jaimini_votes", "variants", "sade_sati", "dhaiya", "caveat", "muhurta")},
