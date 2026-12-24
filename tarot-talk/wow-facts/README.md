@@ -6,4 +6,5 @@ Surprising facts from the astro engine that answer questions people ask every da
   (tabs: Ideas, Rule book, Reel specs). Read the Rule book tab before digging, and update that doc, not a copy here.
 - `check_facts.py` recounts every number in the bank and writes `results.json`. Setup is in its first lines.
   Add the calculation for a new fact here before the fact goes into the bank.
+- `check_laws.py` proves the "337-class" laws: exact, true for every kundli, no sampling. Dig for these first.
 - Production rule (Ashish, 25 Dec 2026): every reel is a code video with Sakshi's voice-over; no visual clip of her.
