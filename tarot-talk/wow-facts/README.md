@@ -1,0 +1,9 @@
+# Wow fact bank
+
+Surprising facts from the astro engine that answer questions people ask every day, each turned into a reel spec.
+
+- **The bank, rule book and reel specs live in one Claude Doc:** https://claude.ai/artifact/DeRyDdm1kvxyBd19mKf8nQ
+  (tabs: Ideas, Rule book, Reel specs). Read the Rule book tab before digging, and update that doc, not a copy here.
+- `check_facts.py` recounts every number in the bank and writes `results.json`. Setup is in its first lines.
+  Add the calculation for a new fact here before the fact goes into the bank.
+- Production rule (Ashish, 25 Dec 2026): every reel is a code video with Sakshi's voice-over; no visual clip of her.
