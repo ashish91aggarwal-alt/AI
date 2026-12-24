@@ -40,12 +40,17 @@ CUT = re.compile(
     r"caste|low[- ]born|brahmin killer|sudra|chandala|eunuch|thie[fv]|thievish|steal|criminal|sinful|sinner|\bsins?\b|wicked|cruel|shameless|unclean|\bdirty|deceit|deceiv|dishonest|liar|\blies\b|untruth|\bmean\b|base (?:deeds|company)|low deeds|mean (?:deeds|men)|\bvices?\b|evil|liquor|drunk|drink|meat|bastard|another'?s seed|"
     r"(?:loss|lose|loses|losing|lost|without|bereft|grief|harm|trouble|harms|destroys?|deprived|devoid|no|few|lacks?|abandon\w*|separat\w*|quarrel\w*|sorrow|pain\w*|damag\w*|opposed|hostile)\b[^,;.]{0,40}\b(?:wife|wives|spouse|husband|sons?|child(?:ren)?|daughters?|mother|father|parents?|brothers?|sisters?|siblings?|progeny|issue)\b|"
     r"\b(?:wife|wives|spouse|husband|sons?|child(?:ren)?|daughters?|mother|father|parents?|brothers?|sisters?|siblings?)\b[^,;.]{0,30}\b(?:lost|loss|dies?|suffers?|trouble\w*|unfortunate|distress\w*|blemish\w*)|"
-    r"two (?:marriages|wives)|another wife|courtesan|paternity|cremate|unfaithful|promiscu|(?:addicted|attached|liked|enthused|swayed) (?:to|by) (?:young |older )?women|forbidden|consorts|among aged women|passes soon|hunched|ringworm|itching|squint|loss of sight|swollen|bodily|boils|explosives|piles|\brisk (?:of|from)|fear of dogs|(?:snake|fire) fear|year life|peaceful end|full life|child (?:cries|sneezes|comes)|wrong ?do|wrong deeds|violen|to hurt|hypocrit|depress|mental trouble|sinus|yoga cancelled|wild\b|slander|crooked|young partner|(?:belly|teeth) |moral|\bchaste|(?:servant woman|female servant)|from fire|by sword|snakes?\b|slip into|bhang|gambl|\bcheat|womani[sz]er|people due to wife|father's origin|^blood$|hundred years|lives long|seventy years|70 years|\bpartners|intrigues|jealous wife|wife (?:harsh|behaves|under)|women not|enmity over (?:women|sons)|by women|gold brick|gold worn|maidservant|lost glory|burn before|daughter-in-law|years of joy|sword of justice|conversion|atheist|usurp|takes others|questionable|bathroom|low (?:people|status|servants)|without relatives|no comfort|womenfolk|short of happiness|humour|bad spouse|wedding day|father's life|union on the 7th|in-laws|childless|desires sons|longs for sons|blemished|older women|hard heart|wife is|base men|irreligious|unrighteous|through women|bad women|ruin family|ailing|second (?:marriage|wife)|many wives|imprison|confinement|calamit|king'?s wrath|royal wrath|ugly|beggar|alms|destroys his (?:clan|family)|destroys kin", re.I)
+    r"two (?:marriages|wives)|another wife|courtesan|paternity|cremate|unfaithful|promiscu|(?:addicted|attached|liked|enthused|swayed) (?:to|by) (?:young |older )?women|forbidden|consorts|among aged women|passes soon|hunched|ringworm|itching|squint|loss of sight|swollen|bodily|boils|explosives|piles|\brisk (?:of|from)|fear of dogs|(?:snake|fire) fear|year life|peaceful end|full life|child (?:cries|sneezes|comes)|wrong ?do|wrong deeds|violen|to hurt|hypocrit|depress|mental trouble|sinus|yoga cancelled|wild\b|slander|crooked|young partner|(?:belly|teeth) |moral|\bchaste|(?:servant woman|female servant)|from fire|by sword|snakes?\b|slip into|bhang|gambl|\bcheat|womani[sz]er|people due to wife|father's origin|^blood$|hundred years|lives long|seventy years|70 years|\bpartners|intrigues|jealous wife|wife (?:harsh|behaves|under)|women not|enmity over (?:women|sons)|by women|gold brick|gold worn|maidservant|lost glory|burn before|daughter-in-law|years of joy|sword of justice|conversion|atheist|usurp|takes others|questionable|bathroom|low (?:people|status|servants)|without relatives|no comfort|womenfolk|short of happiness|humour|bad spouse|wedding day|father's life|union on the 7th|in-laws|childless|desires sons|longs for sons|blemished|older women|hard heart|wife is|base men|irreligious|unrighteous|through women|bad women|ruin family|ailing|second (?:marriage|wife)|many wives|imprison|confinement|calamit|king'?s wrath|royal wrath|ugly|beggar|alms|destroys his (?:clan|family)|destroys kin|"
+    # 24 Dec 2026: clauses that slipped through on a second chart: a span of life, a parent, childlessness, spouse, crime, illness
+    r"\blife (?:of )?\d+|life (?:in danger|threat)|other than the husband|no offspring|robber|insan|two mothers|family (?:is )?destroyed|pass(?:es)? away|do not survive|"
+    r"parted from the mother|(?:three|several) (?:wives|marriages)|various women|fond of women|other than wife|burnt by a woman|(?:no|without) marital|distress to wife|marriage and children in|"
+    r"anal region|blood disorder|white patches|retching|ulcers|fracture|burn mark|misappropriat|falsif|wife's health|hostile toward the native|(?:grand)?sons?\b|\bdaughters?\b|\bchildhood\b|full bust|^children$|^siblings$|^children and kin|^spouse and wealth|sons? survives?|they are harmed|cool to sons|others?'? (?:young )?spouses|act as enemies|bad sons|troubled by son|children endangered|low women|licentious|disgrace to family|loss of kin|happiness, children|always unwell|foot trouble|unlucky for parents|bad wife|wife unsteady", re.I)
 VAGUE = re.compile(r"text (?:unclear|incomplete|partly|lost|garbled)|as given|verse lost|not standard|irrelevant|incoherent|as printed|claim\)", re.I)
 # a verse that sorts charts by kind of sign, part of a sign or group of houses: which part applies cannot be told from the short text
-SORTS = re.compile(r"\b(?:fixed|dual|movable)\b|\bothers?:|\b(?:1st|2nd|3rd):|\bin \d+, \d+|panaphara|apoklima|parallel sloka|: loss$|Kshudhita|^same\b|^otherwise\b|quarter|Shiva$|weak\)|\([^)]*$|^In \d|^Each gives|even or odd|Adhama|: even in|malefic in 5th|malefic sign|^First a|^Malefics in|^A well, or|^Comfort \d|^Enjoys$|^Snakes|^May slip|^Fire, rearing|Moon in 1st|; in (?:trikona|kendra)|^Unfortunate$|^Unlucky$|^Stupid$|^Large navel$|\bdebility$", re.I)
+SORTS = re.compile(r"\b(?:fixed|dual|movable)\b|\bothers?:|\b(?:1st|2nd|3rd):|\bin \d+, \d+|panaphara|apoklima|parallel sloka|: loss$|Kshudhita|^same\b|^otherwise\b|quarter|Shiva$|weak\)|\([^)]*$|^In \d|^Each gives|even or odd|Adhama|: even in|malefic in 5th|malefic sign|^First a|^Malefics in|^A well, or|^Comfort \d|^Enjoys$|^Snakes|^May slip|^Fire, rearing|Moon in 1st|; in (?:trikona|kendra)|^Unfortunate$|^Unlucky$|^Stupid$|^Large navel$|\bdebility$|^[^(]*\)|^\d+, \d|^Loss \d|^Mars in 7th$|^Digestive fire$|^Daughters?$", re.I)
 MORE = re.compile(r"\b(?:if|when|unless|provided|aspected|joined by|conjunct|hemmed|between two|together with|with (?:a |the )?(?:malefics?|benefics?)|shashtyamsa|vaiseshik\w*|gopur\w*|mridu|haddas?|lagna lord|\d+(?:st|nd|rd|th) lord|vargottama|navamsa|navamsha|trims[ah]\w*|drekkana|decanate|dwadas\w*|dvadas\w*|hora|amsa|retrograde|combust|exalted|debilitated|transit\w*|dasa|dasha|bhukti|sub[- ]?period|full moon|waning|waxing|day birth|night birth|\d+(?:st|nd|rd|th) from)\b", re.I)
 SIGN_RX = "|".join(CM.SIGNS)
+ACT_REF = re.compile(r"^Lal Kitab.* (?:remedy|conduct)$")
 
 
 def _segment(text, p, sign, house):
@@ -350,6 +355,12 @@ def summary(o) -> dict:
     return {"printed": n, "total": sum(n.values()), "not_printed": dict(skip)}
 
 
+def _for_her(r):
+    """the old verses speak to a man: in a woman's report "wife" is printed as "spouse"; the chart's own flag is put in words"""
+    t = re.sub(r"\b([Ww])ife\b", lambda m: "Spouse" if m[1] == "W" else "spouse", r["text"])
+    return dict(r, text=t, cause=re.sub(r"\bfemale: True\b", "a verse for women", r["cause"], flags=re.I))
+
+
 def read(b, female=None, md=None, ad=None) -> dict:
     c = S._chart(b, female=female, md=md, ad=ad)
     P, NP = {p: [] for p in PLANETS}, {p: defaultdict(int) for p in PLANETS + ["chart"]}
@@ -359,6 +370,10 @@ def read(b, female=None, md=None, ad=None) -> dict:
         pl = sorted(S.planets_behind(c, e) & set(PLANETS), key=PLANETS.index)
         one = pl[0] if len(pl) == 1 else None
         r = _row(i, c, one)
+        if isinstance(r, dict) and ACT_REF.search(r["ref"]):
+            r = "act"                    # a thing to do, not a reading: a remedy is shown only once it is weighed
+        if isinstance(r, dict) and female:
+            r = _for_her(r)
         if isinstance(r, str):
             NP[one or "chart"][r] += 1
         elif one:
@@ -376,7 +391,7 @@ def read(b, female=None, md=None, ad=None) -> dict:
             if isinstance(r, str):
                 NP["chart"]["period_" + r] += 1
             else:
-                period.append(dict(r, planets=sorted(pl)))
+                period.append(dict(_for_her(r) if female else r, planets=sorted(pl)))
     out = {"version": VERSION, "planets": {}, "lagna": _dedupe(lagna), "combinations": _dedupe(combos), "period": _dedupe(period),
            "not_printed_chart": dict(NP["chart"])}
     for p in PLANETS:

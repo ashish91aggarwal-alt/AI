@@ -94,3 +94,28 @@ def test_ranked_list_is_every_remedy_by_score_with_its_issues():
     assert "First (Mars) • Second (Sun)" in o[0] and "In your plan now" in o[0]
     assert "Same issues as no. 1" in o[1] and "Held back: not now" in o[1] and "a swap, not an extra" in o[2]
     assert "No problem in this report needs it" in o[3]
+
+
+def test_life_span_parentage_and_childlessness_never_reach_a_client():
+    """24 Dec 2026: these came through on a second chart"""
+    for t in ("Life 30 or 32", "Life of 20 to 32 years", "Text claims a father other than the husband", "No offspring", "Insanity", "Robber",
+              "The father passes away young", "Son is hostile toward the native", "Loss of kin, family distress"):
+        assert not GD._clean(t)[0] or t.startswith("Loss"), t
+    assert "kin" not in GD._clean("Loss of kin, family distress")[0]
+    assert GD.SORTS.search("Benefic in 6th): rivals subdued") and not GD.SORTS.search("Rich (in old age), kind")
+
+
+def test_a_pressing_planet_is_never_said_to_help():
+    """24 Dec 2026: a calmed planet with light pressure was held with 'it already helps this chart'"""
+    base = {"borderline": False, "flags": [], "why": []}
+    assert "helps" not in G._held({**base, "action": "calm"})
+    assert "life areas" in G._held({**base, "action": "protect", "flags": ["cross_area_block"]})
+    assert G._held({**base, "action": "strengthen", "flags": ["friend_enemy"], "why": ["x; the larger need keeps the prayer"]}).startswith("x;")
+    assert "already helps" in G._held({**base, "action": "protect"})
+
+
+def test_a_womans_report_says_spouse_and_hides_sons_and_unweighed_acts():
+    r = GD._for_her({"text": "Wealth through wife", "cause": "female: True; Mars in the 4th house"})
+    assert r["text"] == "Wealth through spouse" and r["cause"].startswith("a verse for women")
+    assert GD._clean("Wealthy, has sons")[0] == "Wealthy"
+    assert GD.ACT_REF.search("Lal Kitab 1941, p.322 Rahu-Sun remedy") and not GD.ACT_REF.search("Lal Kitab 1941, Rahu in house 3")
