@@ -1,0 +1,932 @@
+{
+ "file": "bphs_5_8_26_28",
+ "coder": "daily 2026-12-24",
+ "new_vocab": {},
+ "entries": {
+  "bphs_5_8_26_28_5_1": {
+   "domain": "method",
+   "maps_to": "engine/classical.py:special_lagnas",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_5_2": {
+   "domain": "method",
+   "maps_to": "engine/classical.py:special_lagnas",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_5_3": {
+   "domain": "method",
+   "maps_to": "engine/classical.py:special_lagnas",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_5_4": {
+   "domain": "method",
+   "maps_to": "engine/classical.py:special_lagnas",
+   "status": "partial",
+   "needs": "house reading from Bhava, Hora and Ghatika lagna in one view",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_5_5": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:varnada_bphs",
+   "status": "built",
+   "note": "Santhanam's example (Libra lagna, Scorpio Hora lagna gives Aries) takes the class from the counts, not the signs; engine/points_more.py takes it from the signs. Read his way the counts are always odd, so the difference never applies and only six signs can result. Both kept, see rules/variants.py varnada_class",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_5_6": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:sign_dashas",
+   "status": "partial",
+   "needs": "years from each house to its own Varnada (the engine uses Chara-style years)",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_5_7": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:varnada_bphs",
+   "status": "not_built",
+   "needs": "Varnada dasha of BPHS 5.14-15; lifespan, never for clients",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_5_8_26_28_5_8": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:varnada_bphs",
+   "status": "not_built",
+   "needs": "lifespan reading, never for clients",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_5_8_26_28_5_9": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:varnada_bphs",
+   "status": "partial",
+   "needs": "Varnada of houses 2-12 (the verse does not say how Hora lagna is counted for them) and the sub-periods",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_6_1": {
+   "domain": "method",
+   "maps_to": "engine/vargas.py:all_vargas",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_6_2": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:d2",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_6_3": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:d3",
+   "status": "built",
+   "note": "deities are kept as data; the engine computes only the sign",
+   "data": [
+    "Narada",
+    "Agastya",
+    "Durvasa"
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_6_4": {
+   "domain": "method",
+   "maps_to": "engine/vargas.py:d4",
+   "status": "built",
+   "note": "deities are kept as data; the engine computes only the sign",
+   "data": [
+    "Sanaka",
+    "Sananda",
+    "Kumara",
+    "Sanatana"
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_6_5": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:d7",
+   "status": "built",
+   "note": "deities are kept as data; the engine computes only the sign",
+   "data": [
+    "Kshara",
+    "Kshira",
+    "Dadhi",
+    "Ghrita",
+    "Ikshurasa",
+    "Madya",
+    "Shuddha Jala"
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_6_6": {
+   "domain": "method",
+   "maps_to": "engine/chart.py:navamsa_sign",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_6_7": {
+   "domain": "method",
+   "maps_to": "engine/vargas.py:d10",
+   "status": "built",
+   "note": "deities are kept as data; the engine computes only the sign",
+   "data": [
+    "Indra",
+    "Agni",
+    "Yama",
+    "Rakshasa",
+    "Varuna",
+    "Vayu",
+    "Kubera",
+    "Ishana",
+    "Brahma",
+    "Ananta"
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_6_8": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:d12",
+   "status": "built",
+   "note": "deities are kept as data; the engine computes only the sign",
+   "data": [
+    "Ganesha",
+    "Ashwini Kumara",
+    "Yama",
+    "Sarpa"
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_6_9": {
+   "domain": "method",
+   "maps_to": "engine/vargas.py:d16",
+   "status": "built",
+   "note": "deities are kept as data; the engine computes only the sign",
+   "data": [
+    "Brahma",
+    "Vishnu",
+    "Shiva",
+    "Surya"
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_6_10": {
+   "domain": "method",
+   "maps_to": "engine/vargas.py:d20",
+   "status": "built",
+   "note": "deities are kept as data; the engine computes only the sign",
+   "data": {
+    "odd": [
+     "Kali",
+     "Gauri",
+     "Jaya",
+     "Lakshmi",
+     "Vijaya",
+     "Vimala",
+     "Sati",
+     "Tara",
+     "Jvalamukhi",
+     "Shveta",
+     "Lalita",
+     "Bagalamukhi",
+     "Pratyangira",
+     "Shachi",
+     "Raudri",
+     "Bhavani",
+     "Varada",
+     "Jaya",
+     "Tripura",
+     "Sumukhi"
+    ],
+    "even": [
+     "Daya",
+     "Megha",
+     "Chinnashi",
+     "Pishachini",
+     "Dhumavati",
+     "Matangi",
+     "Bala",
+     "Bhadra",
+     "Aruna",
+     "Anala",
+     "Pingala",
+     "Chuchchuka",
+     "Ghora",
+     "Varahi",
+     "Vaishnavi",
+     "Sita",
+     "Bhuvaneshvari",
+     "Bhairavi",
+     "Mangala",
+     "Aparajita"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_6_11": {
+   "domain": "method",
+   "maps_to": "engine/vargas.py:d24",
+   "status": "built",
+   "note": "deities are kept as data; the engine computes only the sign",
+   "data": [
+    "Skanda",
+    "Parashudhara",
+    "Anala",
+    "Vishvakarma",
+    "Bhaga",
+    "Mitra",
+    "Maya",
+    "Antaka",
+    "Vrishadhvaja",
+    "Govinda",
+    "Madana",
+    "Bhima"
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_6_12": {
+   "domain": "method",
+   "maps_to": "engine/vargas.py:d27",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_6_13": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:d30",
+   "status": "built",
+   "note": "deities are kept as data; the engine computes only the sign",
+   "data": [
+    "Agni",
+    "Vayu",
+    "Indra",
+    "Kubera",
+    "Varuna"
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_6_14": {
+   "domain": "method",
+   "maps_to": "engine/vargas.py:d40",
+   "status": "built",
+   "note": "deities are kept as data; the engine computes only the sign",
+   "data": [
+    "Vishnu",
+    "Chandra",
+    "Marichi",
+    "Tvashta",
+    "Dhata",
+    "Shiva",
+    "Ravi",
+    "Yama",
+    "Yaksha",
+    "Gandharva",
+    "Kala",
+    "Varuna"
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_6_15": {
+   "domain": "method",
+   "maps_to": "engine/vargas.py:d45",
+   "status": "built",
+   "note": "deities are kept as data; the engine computes only the sign",
+   "data": {
+    "movable": [
+     "Brahma",
+     "Shiva",
+     "Vishnu"
+    ],
+    "fixed": [
+     "Shiva",
+     "Vishnu",
+     "Brahma"
+    ],
+    "dual": [
+     "Vishnu",
+     "Brahma",
+     "Shiva"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_6_16": {
+   "domain": "method",
+   "maps_to": "engine/vargas.py:d60",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_6_17": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:shashtiamsa",
+   "status": "built",
+   "note": "names in engine/bphs_strength.py D60; kind or harsh nature follows Santhanam's (B)/(M) marks, not the verse",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_6_18": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:shashtiamsa",
+   "status": "partial",
+   "needs": "a birth time true to about 2 minutes for the lagna",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_6_19": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:VARGA_NAMES",
+   "status": "partial",
+   "needs": "counting is built for the Dashavarga (nakshatra_lore.good_vargas); the names of all four schemes are kept as data",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_6_20": {
+   "domain": "method",
+   "maps_to": "engine/nakshatra_lore.py:good_vargas",
+   "status": "partial",
+   "needs": "the Arudha-angle lords (Santhanam himself prefers the first three only)",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_6_21": {
+   "domain": "method",
+   "maps_to": "engine/nakshatra_lore.py:lord_amsa_verse",
+   "status": "partial",
+   "needs": "combust, war, weakness and state tests before counting",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_7_1": {
+   "domain": "method",
+   "maps_to": "engine/vargas.py:VARGA_MEANING",
+   "status": "partial",
+   "needs": "the engine reads D40 and D45 as mother's and father's lines (modern); the verse gives good and bad effects, and everything",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_7_2": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:house_lord_divisions",
+   "status": "built",
+   "needs": "an exact birth time",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_7_3": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:house_lord_divisions",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_7_4": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:shadbala",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_7_5": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:hora_effect",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_7_6": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:hora_effect",
+   "status": "partial",
+   "needs": "built for the hora only; the same thirds apply to D3, D4, D9 and others",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_7_7": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:d30",
+   "status": "partial",
+   "needs": "a reading that treats Sun as Mars and Moon as Venus in D30",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_7_8": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:vimshopaka_scheme",
+   "status": "built",
+   "data": {
+    "D1": 6,
+    "D2": 2,
+    "D3": 4,
+    "D9": 5,
+    "D12": 2,
+    "D30": 1
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_7_9": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:vimshopaka_scheme",
+   "status": "built",
+   "data": {
+    "D1": 5,
+    "D2": 2,
+    "D3": 3,
+    "D9": 2.5,
+    "D12": 4.5,
+    "D30": 2,
+    "D7": 1
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_7_10": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:vimshopaka_scheme",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_7_11": {
+   "domain": "method",
+   "maps_to": "engine/vargas.py:vimshopaka",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_7_12": {
+   "domain": "method",
+   "maps_to": "engine/vargas.py:vimshopaka",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_7_13": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:vimshopaka_band",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_7_14": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:sun_distance_share",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_7_15": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:vimshopaka_band",
+   "status": "partial",
+   "needs": "the eight steps of 2.5 points are Santhanam's own; heliacal rising is not joined to them",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_7_16": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py:KTD",
+   "status": "partial",
+   "needs": "only angles, trines (with the 1st) and hard houses are named there",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_7_17": {
+   "domain": "method",
+   "maps_to": "engine/vargas.py:VARGA_MEANING",
+   "status": "not_built",
+   "needs": "a table of the house names; meanings of houses are in BPHS 11 rules",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_7_18": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:karaka_houses",
+   "status": "built",
+   "data": {
+    "Sun": [
+     9,
+     10,
+     11
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_7_19": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:karaka_houses",
+   "status": "built",
+   "data": {
+    "Moon": [
+     1,
+     2,
+     4,
+     9,
+     11
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_7_20": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:karaka_houses",
+   "status": "built",
+   "data": {
+    "Mars": [
+     3
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_7_21": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:karaka_houses",
+   "status": "built",
+   "data": {
+    "Mercury": [
+     6
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_7_22": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:karaka_houses",
+   "status": "built",
+   "data": {
+    "Jupiter": [
+     5
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_7_23": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:karaka_houses",
+   "status": "built",
+   "data": {
+    "Venus": [
+     7
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_7_24": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:karaka_houses",
+   "status": "not_built",
+   "needs": "left out of the function on purpose: end of life",
+   "data": {
+    "Saturn": [
+     8,
+     12
+    ]
+   },
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_5_8_26_28_7_25": {
+   "domain": "method",
+   "maps_to": "engine/analysis.py:analyse",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_8_1": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py:rashi_aspects",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_8_2": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py:rashi_aspects",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_8_3": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py:rashi_aspects",
+   "status": "partial",
+   "needs": "drawing only; the aspects themselves are built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_26_1": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:drishti_value",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_26_2": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:drishti_value",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_26_3": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:drishti_value_bphs",
+   "status": "built",
+   "note": "engine/strength.py drishti_value follows the translator's add-on form (45, 30, 15) for the special aspects; both kept, rules/variants.py special_aspect_values",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_26_4": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:drishti_value_bphs",
+   "status": "built",
+   "note": "engine/strength.py drishti_value follows the translator's add-on form (45, 30, 15) for the special aspects; both kept, rules/variants.py special_aspect_values",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_26_5": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:drishti_value_bphs",
+   "status": "built",
+   "note": "engine/strength.py drishti_value follows the translator's add-on form (45, 30, 15) for the special aspects; both kept, rules/variants.py special_aspect_values",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_27_1": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:shadbala",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_27_2": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:saptavargaja_bphs",
+   "status": "built",
+   "note": "engine/strength.py uses 22.5, 15, 7.5, 3.75, 1.875 (Raman) for the last five; both kept, rules/variants.py saptavargaja_units",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_27_3": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:shadbala",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_27_4": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:shadbala",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_27_5": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:drekkana_bala_bphs",
+   "status": "built",
+   "note": "engine/strength.py gives the second to the neuter and the third to the female planets; both kept, rules/variants.py drekkana_bala_order",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_27_6": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:shadbala",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_27_7": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:shadbala",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_27_8": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:shadbala",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_27_9": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:shadbala",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_27_10": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:shadbala",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_27_11": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:shadbala",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_27_12": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:shadbala",
+   "status": "partial",
+   "needs": "the step table; the engine uses the declination formula of the translator's notes",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_27_13": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:shadbala",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_27_14": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:drik_bala_bphs",
+   "status": "built",
+   "note": "engine/strength.py adds only a fourth for Mercury and Jupiter too; both kept, rules/variants.py drik_bala_full_mercury_jupiter",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_27_15": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:shadbala",
+   "status": "partial",
+   "needs": "the engine moves only the difference of position, direction and time strength (Raman), not of the whole",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_27_16": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:shadbala",
+   "status": "partial",
+   "needs": "retrograde into the last sign (30): the engine gives every retrograde planet 60",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_27_17": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:shadbala",
+   "status": "partial",
+   "needs": "the cheshta-kendra method; the engine uses the eight motions of BPHS 27.21-23 instead (said in SHADBALA_NOTES)",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_27_18": {
+   "domain": "method",
+   "maps_to": "engine/classical.py:bhava_bala",
+   "status": "partial",
+   "needs": "the engine puts Cancer with Pisces (strongest at the 4th); BPHS puts it with Scorpio, kept in rules/variants.py bhava_dig_cancer",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_27_19": {
+   "domain": "method",
+   "maps_to": "engine/classical.py:bhava_bala",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_27_20": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:bhava_rising_bala",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_27_21": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:shadbala",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_27_22": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:shadbala_parts_needed",
+   "status": "built",
+   "note": "the translation prints the third and fourth names as time and motion; read here as motion and time, because motion strength cannot pass 60 for the five planets",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_27_23": {
+   "domain": "method",
+   "maps_to": "engine/analysis.py:analyse",
+   "status": "partial",
+   "needs": "naming the strongest planet among those that form a yoga",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_27_24": {
+   "domain": "note",
+   "reason": "advice on the astrologer's own conduct, no chart condition",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_28_1": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:ishta_kashta_bphs",
+   "status": "partial",
+   "needs": "the ray count itself; the function goes straight to the 60-unit form, which is the same thing",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_28_2": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:ishta_kashta_bphs",
+   "status": "partial",
+   "needs": "the cheshta kendra of Mars to Saturn, and of the Sun (the engine uses his ayana strength)",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_28_3": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:ishta_kashta_bphs",
+   "status": "partial",
+   "needs": "the ray count itself; ishta and kashta come out the same without it",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_28_4": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:ishta_kashta_bphs",
+   "status": "built",
+   "note": "engine/classical.py ishta_kashta multiplies the two and takes the root; both kept, rules/variants.py ishta_kashta_mean",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_28_5": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:DIGNITY_POINTS",
+   "status": "partial",
+   "needs": "a function that applies the table, the rest of 60 and the halving",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_28_6": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:DIGNITY_POINTS",
+   "status": "partial",
+   "needs": "a function that names good, even or bad",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_28_7": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:ishta_kashta_bphs",
+   "status": "partial",
+   "needs": "built for the ishta-kashta pair only",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_28_8": {
+   "domain": "method",
+   "maps_to": "engine/bphs_strength.py:ishta_kashta_bphs",
+   "status": "not_built",
+   "needs": "product of DIGNITY_POINTS and shadbala for the seven divisions",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_5_8_26_28_28_9": {
+   "domain": "method",
+   "maps_to": "engine/classical.py:bhava_bala",
+   "status": "partial",
+   "needs": "one net figure that also adds Ashtakavarga points and dignity",
+   "weight": 1.0,
+   "advisable": true
+  }
+ }
+}

@@ -197,8 +197,9 @@ FULL = {"Sun": 19, "Moon": 25, "Mars": 15, "Mercury": 12, "Jupiter": 15, "Venus"
 
 
 def longevity(b: BirthData) -> dict:
+    from strength import DEEP_EXALT
     B = _base(b); lon = B["lon"]
-    pinda = {p: round(FULL[p] * (180 - abs(((lon[p] - EXALT[p] * 30 + 180) % 360) - 180)) / 180, 2) for p in SEVEN}   # full span at exaltation, half at debility
+    pinda = {p: round(FULL[p] * (180 - abs(((lon[p] - DEEP_EXALT[p] + 180) % 360) - 180)) / 180, 2) for p in SEVEN}   # full span at DEEP exaltation (BPHS 43.4-8)
     amsa = {p: round(((lon[p] * 9 / 30) % 12), 2) for p in SEVEN}
     so = dict(B["so"]); so["Lagna"] = B["asc"]
     av = ashtakavarga(so)

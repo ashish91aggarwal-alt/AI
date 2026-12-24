@@ -193,5 +193,59 @@ check("SAV wealth sign", b["wealth_and_comfort"] and not L.sav_house_bands([28] 
 lt = L.life_thirds({"Jupiter": 1, "Venus": 4, "Saturn": 2, "Sun": 5, "Moon": 8, "Mars": 9, "Rahu": 10})["parts"]
 check("life thirds", [lt[k]["lean"] for k in lt] == ["easier", "mixed", "needs more effort"], lt)
 
+# 24 Dec: BPHS 5-7, 27, 28 (engine/bphs_strength.py)
+import bphs_strength as BS
+from strength import shadbala as _sb, compound_relations as _cr
+from chart import BirthData as _BD, vedic_chart as _vc
+check("60 shashtiamsa names", len(BS.D60) == 60 and sum(k for _, k in BS.D60) == 33, sum(k for _, k in BS.D60))
+check("D60 odd and even", BS.shashtiamsa(0.1)["name"] == "Ghora" and BS.shashtiamsa(59.9)["name"] == "Ghora"
+      and BS.shashtiamsa(30.1)["name"] == "Chandrarekha" and BS.shashtiamsa(40.2)["name"] == "Vishadagdha")
+check("D60 sign example", BS.shashtiamsa(270 + 13 + 25 / 60)["sign"] == "Pisces")          # Santhanam: Venus Capricorn 13:25
+check("scheme weights are 20", all(abs(sum(w.values()) - 20) < 1e-9 for w in BS.SCHEMES.values()))
+check("scheme name counts", [len(BS.VARGA_NAMES[k]) for k in BS.VARGA_NAMES] == [5, 6, 9, 15])
+b84 = _BD(1984, 2, 17, 22, 35, 5.5, 28.6, 77.2)                                            # Santhanam's worked chart
+l84 = {p["name"]: p["longitude"] for p in _vc(b84)["planets"]}
+v84 = BS.vimshopaka_scheme(l84, "shadvarga")["Venus"]
+check("vimshopaka example 16.8", v84 == {"score_of_20": 16.8, "band": "wholly favourable"}, v84)
+import vargas as _V
+check("sixteen-division scheme matches vargas.py", {p: x["score_of_20"] for p, x in BS.vimshopaka_scheme(l84).items()}
+      == {p: x["score_of_20"] for p, x in _V.vimshopaka({p: l84[p] for p in _S}).items()})
+check("vimshopaka bands", [BS.vimshopaka_band(x)[:4] for x in (4.9, 5, 12, 15, 15.1)] == ["not ", "some", "midd", "midd", "whol"])
+check("varnada example", BS.varnada_bphs(6, 7) == 0)                                       # Libra and Scorpio give Aries
+hv = BS.hora_effect("Jupiter", 2.0)
+check("hora", hv["hora"] == "Sun" and hv["works"] and hv["hora_strong"] and hv["share"] == "full" and not BS.hora_effect("Venus", 2.0)["works"]
+      and BS.hora_effect("Venus", 44.0)["hora"] == "Moon" and BS.hora_effect("Venus", 44.0)["share"] == "nil" and BS.hora_effect("Mercury", 20.0)["works"], hv)
+check("sun distance", BS.sun_distance_share(190, 10) == 1 and BS.sun_distance_share(10, 10) == 0 and BS.sun_distance_share(350, 80) == 0.5)
+check("karaka houses", BS.karaka_houses(9) == ["Sun", "Moon"] and BS.karaka_houses(7) == ["Venus"] and BS.karaka_houses(8) == [])
+check("drekkana order", [BS.drekkana_bala_bphs(p, x) for p, x in (("Sun", 5), ("Venus", 15), ("Saturn", 25), ("Saturn", 15))] == [15, 15, 15, 0])
+hl = BS.house_lord_divisions({"lagna": {"longitude": 5.0}, "planets": [{"name": "Mars", "longitude": 0.1}]}, 1)
+check("house lord divisions", hl["d60"] == "Ghora" and hl["strain"] and hl["d16_lord"] == "Mars" and not hl["support"], hl)
+s84 = _sb(b84); r84 = _cr({p: l84[p] for p in _S})
+ik = BS.ishta_kashta_bphs(s84)
+check("ishta and kashta make 60", all(abs(x["ishta"] + x["kashta"] - 60) < 0.02 for x in ik.values()))
+pn = BS.shadbala_parts_needed(s84)
+check("parts needed", pn["Moon"]["sthana"]["need"] == 133 and pn["Mars"]["chesta"]["need"] == 40 and
+      all(abs(sum(v["have"] for v in pn[p].values()) + s84["planets"][p]["components_virupa"]["naisargika"] + s84["planets"][p]["components_virupa"]["drik"]
+              + s84["planets"][p]["components_virupa"].get("yuddha", 0) - s84["planets"][p]["total_virupa"]) < 0.5 for p in pn))
+check("saptavargaja units", all(BS.saptavargaja_bphs(p, l84[p], r84) == sum({22.5: 20, 7.5: 10, 3.75: 4, 1.875: 2}.get(v, v)
+      for v in s84["planets"][p]["saptavarga_detail"].values()) for p in _S))
+far = {p: 0.0 for p in _S}; far["Jupiter"] = 180.0                                         # only Jupiter aspects 0 Aries, in full
+check("drik adds the whole of Jupiter", BS.drik_bala_bphs("Sun", far) == 75.0, BS.drik_bala_bphs("Sun", far))
+dv = BS.drishti_value_bphs
+check("special aspects by the verse", [dv("Saturn", x) for x in (45, 60, 75, 255, 285)] == [30, 60, 52.5, 45, 30]
+      and [dv("Mars", x) for x in (75, 90, 105, 195, 225)] == [37.5, 60, 45, 60, 45]
+      and [dv("Jupiter", x) for x in (105, 120, 135, 225, 255)] == [52.5, 60, 45, 52.5, 45] and dv("Venus", 180) == 60 and dv("Saturn", 180) == 60)
+import rare_more as _RM
+from strength import DEEP_EXALT as _DE
+_b0 = _RM._base
+_RM._base = lambda b: dict(_b0(b), lon=dict(_b0(b)["lon"], **_DE))
+check("full years at deep exaltation", _RM.longevity(b84)["Pindayu Dasha"]["years"] == {p: float(n) for p, n in _RM.FULL.items()})
+_RM._base = _b0
+check("rising bala", [BS.bhava_rising_bala(s, "day") for s in (7, 0)] == [15, 0] and BS.bhava_rising_bala(11, "twilight") == 15 and BS.bhava_rising_bala(9, "night") == 15)
+import coded_eval as _CE
+check("Scorpio rises head first", _CE.HEAD_RISING == {2, 4, 5, 6, 7, 10})
+g = L.lagna_lord_aim(4)
+check("lagna lord's aim", g["aim"] == "moksha" and g["houses"] == [4, 8, 12] and L.lagna_lord_aim(10)["aim"] == "artha")
+
 print("FAIL\n" + "\n".join(fails) if fails else f"nakshatra lore: all checks passed")
 sys.exit(1 if fails else 0)
