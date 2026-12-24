@@ -80,11 +80,9 @@ class _Facts:
         return "debilitated" if self.debil(p) else CM.dignity_of(p, self.sign[p]) if p not in ("Rahu", "Ketu") else "neutral"
 
 
-def _weight(f, planets, tone):
-    """the same arithmetic as granth_readings._row: source 1, place 1, no second book"""
-    w = CM.GOOD_W if tone == "+" else CM.BAD_W
-    v = [0.0 if tone == "+" and p in f.combust and p != "Moon" else w[f.dig(p)] for p in planets]
-    return round(100 * (0.5 + 0.5 * sum(v) / len(v)) / 1.3)
+def _weight():
+    """the same arithmetic as granth_readings._row for a verse that names no planet: source 1, place 1, neutral fit 0.75, no second book"""
+    return round(100 * 0.75 / 1.3)
 
 
 def tests(f: _Facts) -> list:
@@ -104,7 +102,7 @@ def tests(f: _Facts) -> list:
 
     def add(i, ref, topic, tone, gives, planets, parts, reading=None):
         R.append({"id": i, "ref": ref, "topic": topic, "tone": tone, "gives": gives, "parts": [[w, bool(m)] for w, m in parts],
-                  "met": all(m for _, m in parts), "weight": _weight(f, planets, tone), "reading": reading})
+                  "met": all(m for _, m in parts), "planets": planets, "weight": _weight(), "reading": reading})
     # debt: Jataka Tattva Q.26-34, Jataka Parijata 11.64
     J = "Jataka Tattva "
     add("jataka_tattva_Q_26", J + "Q.26", "debt", "-", "troubled by debts", [l1], [
@@ -127,11 +125,14 @@ def tests(f: _Facts) -> list:
         (f"the 1st lord ({l1}) weak, or in the 6th, 8th or 12th", l1 in f.combust or f.debil(l1) or H[l1] in dus),
         ("there with the 2nd or 7th lord", any(q in f.withp(l1) for q in (l2, L(7)))),
         (f"the 9th lord ({l9}) without a benefic aspect", not f.seen_by(f.sign[l9], "benefic"))],
-        "a looser reading drops the second part")
+        "every part is asked for together; if weakness alone is enough, the second part drops out")
     add("jataka_parijata_d_11_64", "Jataka Parijata 11.64", "debt", "-", "plunged in debt", [l2], [
         (f"the 2nd lord ({l2}) combust", l2 in f.combust), ("debilitated", f.debil(l2)), ("in a malefic sixtieth part", f.cruel60(l2))])
     add("jataka_tattva_Q_34", J + "Q.34", "repay", "+", "repays debts", [n1], [
         (f"the navamsa lord of the 1st lord ({n1}) in a gentle sixtieth part", not f.cruel60(n1)), ("aspected by Jupiter", f.aspects("Jupiter", f.sign[n1]))])
+    add("jataka_tattva_Q_33", J + "Q.33", "repay", "+", "can repay debts", [LORD[f.nav[dl2]], LORD[f.nav[dl11]]], [
+        (f"the navamsa lord ({LORD[f.nav[d]]}) of the drekkana lord ({d}) of the {n} lord in a kendra or trine", H[LORD[f.nav[d]]] in (1, 4, 5, 7, 9, 10))
+        for n, d in (("2nd", dl2), ("11th", dl11))], "the verse also asks for a Vaiseshika amsa, which is not checked")
     # gains
     add("jataka_tattva_D_63", J + "D.63", "gain", "+", "inflow of wealth", [l2, l11], [
         (f"the 2nd lord ({l2}) in a kendra", H[l2] in ken), (f"the 11th lord ({l11}) in a kendra", H[l11] in ken)])
