@@ -14,3 +14,5 @@ Surprising facts from the astro engine that answer questions people ask every da
 
 ## Fourth dig (ideas 31 to 37)
 `check_laws3.py` tests them and writes `laws3.json` (a few seconds). They cover 1,000 full moons, the flower of Shukra, nine dashas needing 84 years, Ram at midday and Krishna at midnight, the Shivratri sliver, 108 Suns, and one degree in a lifetime.
+
+`check_laws4.py` tests ideas 41 to 43 and writes `laws4.json` (instant, plain arithmetic): gentle grahas hold 63 of the 120 dasha years and the same share inside every sub-period, all 36 graha pairs exchange equal time, and the nine yantra squares.
