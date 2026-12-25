@@ -59,9 +59,16 @@ S = {'g1': ((SEP + 1.25, -8.6, 1.35), (SEP - .25, .0, 2.35), 52, 9.6, 1.4, (1, 1
      's1': ((-1.25, 7.9, hp(0, 7.9) + 1.05), (.35, 14.4, hp(0, 14.4) + 1.75), 48, 5.6, 1.4, (0, 13.5, 0)),
      's2': ((1.1, -7.6, 1.15), (-.1, 0, 2.7), 50, 9.6, 1.6, (0, 2.2, 0))}
 RIM = []
-for nm in WHAT.split(','):
+# moving test: name@first:end:step, 60 frames; the camera glides, the ball rolls
+SHOTS = [(n_, None) for n_ in WHAT.split(',')]
+if '@' in WHAT: n_, q_ = WHAT.split('@'); SHOTS = [(n_, i) for i in range(*map(int, q_.split(':')))]
+MOVE = {'g1': ((-.45, 1.5, .10), .9), 'g2': ((.5, .7, .15), .9), 's1': ((.45, .55, .06), .45), 's2': ((-.5, 1.0, .1), .4)}
+for nm, fr in SHOTS:
+    if fr is not None and os.path.exists(f'{OUT}/{nm}-{fr:03d}.exr'): continue
     for o in RIM: o.hide_render = True
-    p, q, f, foc, fst, (k, by, g) = S[nm]; p, q = Vector(p), Vector(q); cam.matrix_world = Matrix.Translation(p) @ (q - p).to_track_quat('-Z', 'Y').to_matrix().to_4x4(); cd.angle = math.radians(f); cd.dof.focus_distance = foc; cd.dof.aperture_fstop = fst / 1.6
+    p, q, f, foc, fst, (k, by, g) = S[nm]; p, q = Vector(p), Vector(q); u = 0 if fr is None else fr / 59
+    if fr is not None: by0 = by; by += MOVE[nm][1] * (u - .5); p = p + Vector(MOVE[nm][0]) * (u - .5); foc += (by - by0) - MOVE[nm][0][1] * (u - .5)
+    cam.matrix_world = Matrix.Translation(p) @ (q - p).to_track_quat('-Z', 'Y').to_matrix().to_4x4(); cd.angle = math.radians(f); cd.dof.focus_distance = foc; cd.dof.aperture_fstop = fst / 1.6
     for key, v in (('sunny', 1.0 if nm[0] == 'g' else .3), ('fog', .010), ('wind', 2.0)):
         for s_ in WT[key]: s_.default_value = v
     for o in list(LONG) + list(GW): o.hide_render = True
@@ -72,7 +79,7 @@ for nm in WHAT.split(','):
     for d_, e_, z_ in (((1.9, 2.6, 1.9), 520, 1.0), ((-2.5, -.7, 1.3), 120, .9)):
         al = bpy.data.lights.new('rim', 'AREA'); al.energy = e_; al.size = z_; al.color = (1.0, .58, .27); ao = bpy.data.objects.new('rim', al); c.collection.objects.link(ao) if hasattr(c, 'collection') else bpy.context.scene.collection.objects.link(ao)
         ao.location = B_ + Vector(d_); ao.rotation_euler = (-Vector(d_)).to_track_quat('-Z', 'Y').to_euler(); ao.visible_camera = False; RIM.append(ao)
-    t0 = time.time(); r.filepath = f'{OUT}/{nm}.exr'; bpy.ops.render.render(write_still=True); print('done', nm, round(time.time() - t0, 1), flush=True)
+    t0 = time.time(); r.filepath = f'{OUT}/{nm}.exr' if fr is None else f'{OUT}/{nm}-{fr:03d}.exr'; bpy.ops.render.render(write_still=True); print('done', nm, round(time.time() - t0, 1), flush=True)
 """
 if DAY: s=s.replace("'.0014'","'.0005'").replace("((1.9, 2.6, 1.9), 520, 1.0), ((-2.5, -.7, 1.3), 120, .9)","((-2.6, -2.4, 2.2), 160, 2.2),").replace("al.color = (1.0, .58, .27)","al.color = (1.0, .86, .70)").replace("(.030, .026, .026), (.060, .036, .020)","(.12, .11, .11), (.34, .25, .16)")
 open('day.py' if DAY else 'cine.py','w').write(s)
