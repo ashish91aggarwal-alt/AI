@@ -19,3 +19,8 @@ Colour alone did not carry the meaning, so hardship and comfort are shown happen
 - New opening: `mkroad.py` makes `road.py` from `film.py`: one winding road of 120 gates, nine mahadashas in their true lengths and order from Shani. Blossom = the four gentle planets (63 years), bare = the other five (57).
 - `road.sh` renders every 4th frame in full and all frames once with 1 sample and positions; `warp.py` rebuilds the frames between. 129 frames took 18 minutes (about 45 if all were drawn in full).
 - `cut2.py out.mp4` puts the new opening and the finished frames in his order; `edit-v2/` holds the words and times.
+
+## Film look (Ashish, 25 Dec, 9:36 PM IST: "Humari video is mostly game type, Not production hollywood movie type", with a dark kitchen at sunset as the target)
+- Measured: the target has 74% very dark pixels and almost only amber; our frames had 27%, light from the camera side and many colours.
+- `mkcine.py` makes `cine.py` from `film.py`: one low sun from ahead, about a quarter of the old fill light, thin air for depth, darker and glossier stone, narrow amber palette, longer lens with shallow focus, a soft edge light on the ball. `cine.py W H SPP outdir g1,g2,s1,s2` draws the four test stills; `cpost.py out.png a.exr` is the film finish (exposure 0.5 was the pick).
+- Floating glowing words are left out; the names stay woven in the carpets.
