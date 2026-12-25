@@ -247,5 +247,30 @@ check("Scorpio rises head first", _CE.HEAD_RISING == {2, 4, 5, 6, 7, 10})
 g = L.lagna_lord_aim(4)
 check("lagna lord's aim", g["aim"] == "moksha" and g["houses"] == [4, 8, 12] and L.lagna_lord_aim(10)["aim"] == "artha")
 
+# 25 Dec 2026: Tajika exaltation strength (Samjna Tantra 1.31-32), worked example Sun 11s 0d 4m 28s -> 15.56
+_u = _RM.uchcha_20
+check("tajika uchcha example", abs(_u("Sun", 330 + 4 / 60 + 28 / 3600) - 15.56) < 0.01, _u("Sun", 330.0745))
+check("tajika uchcha full and nil", all(abs(_u(p, d) - 20) < 1e-9 and abs(_u(p, (d + 180) % 360)) < 1e-9 for p, d in _DE.items()))
+check("tajika uchcha used", _RM.tajika_balas(b84)["Pancha Vargeeya Bala"]["planets"]["Mars"]["uchcha"] == round(_u("Mars", _b0(b84)["lon"]["Mars"]), 2))
+lm = L.luck_after_marriage
+check("luck after marriage", [(lm(h, True) or {}).get("tier") for h in range(1, 13)] == [None, None, "A", None, "C", "A", "A", None, "C", "A", "A", None]
+      and lm(5) is None and lm(9) is None and lm(10)["tier"] == "A")
+# Bhava Kutuhalam 15 on made-up charts: Aries lagna, Saturn (lord of 10 and 11) and its opposites
+import classical_match as _cm
+_Ch = _cm.Chart
+_bk = json.load(open(os.path.join(ROOT, "rules", "coded", "bhava_kutuhalam_c.json")))["entries"]
+def _on(n, md=None, **sg):
+    pos = dict(Sun=0, Moon=1, Mars=2, Mercury=0, Jupiter=8, Venus=1, Saturn=6, Rahu=5, Ketu=11); pos.update(sg)
+    v = _bk["bhava_kutuhalam_c_" + n]["cond"]
+    return all(_cm.atom(_Ch(pos, 0, md=md), a) if not set(a) & {"any", "all", "not"} else _walk(_Ch(pos, 0, md=md), a) for a in (v if isinstance(v, list) else [v]))
+def _walk(c, a):
+    if isinstance(a, list): return all(_walk(c, x) for x in a)
+    k, v = next(iter(a.items()))
+    return any(_walk(c, x) for x in v) if k == "any" else all(_walk(c, x) for x in v) if k == "all" else (not _walk(c, v)) if k == "not" else _cm.atom(c, a)
+check("BK 15.50 gains", _on("15_49") and not _on("15_50") and _on("15_50", Saturn=0) and _on("15_50", Saturn=5) and not _on("15_49", Saturn=5))
+check("BK 15.43 work", not _on("15_43") and _on("15_43", Saturn=0) and _on("15_43", Saturn=7))
+check("BK 15.32 marriage", not _on("15_33") and _on("15_33", Venus=6, Jupiter=2) and not _on("15_33", Venus=5, Jupiter=2))
+check("BK 16 periods", _on("16_14", md="Saturn") and not _on("16_14", md="Mars") and _on("16_15", md="Jupiter") and _on("16_35", md="Jupiter") and not _on("16_35", md="Jupiter", Jupiter=9))
+
 print("FAIL\n" + "\n".join(fails) if fails else f"nakshatra lore: all checks passed")
 sys.exit(1 if fails else 0)
