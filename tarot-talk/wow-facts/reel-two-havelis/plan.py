@@ -1,12 +1,13 @@
 # timing in one place: change ST when Sakshi's voice comes in. usage: plan.py pic.mp4 W H FPS
 import json,subprocess,sys
-ST=[.3,4.7,9.2,12.5,18.0]; END=23.4
-D=[float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f'g{i}.wav'])) for i in range(5)]
-CAP=[["Aapke sabse ~mushkil~ waqt mein","*sukh* kitne din rukega?"],
-["~Shani~ ki mahadasha mein","*Shukra 3 saal 2 mahine*\nrukta hai"],
-["Aur *Shukra* ki mahadasha mein","~Shani~ bhi"],
-["poore ~3 saal 2 mahine~\nrukta hai"],
-["Dono *bilkul barabar* hain","Ek din bhi kam ya zyada nahi"]]
+ST=[.2,4.0,10.0,13.5,18.9,24.1]; END=30.8
+D=[float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f'g{i}.wav'])) for i in range(6)]
+CAP=[["~Shani ki mahadasha~","jise log ~mushkil waqt~\nkehte hain"],
+["Iske andar bhi","*Shukra ka diya* jalta hai,\nyaani *sukh*","*Poore 3 saal 2 mahine*"],
+["Aur *Shukra ki mahadasha*","yaani *sukh ka waqt*"],
+["Iske andar ~Shani ka diya~ hai,\nyaani ~mushkil~","Woh bhi ~3 saal 2 mahine~"],
+["Yaani mushkil waqt mein\njitna *sukh* hai,","achhe waqt mein\nutni hi ~mushkil~"],
+["Isliye ghabraiye mat","*Shukra ka samay*\nmushkil waqt ke andar","*pehle se tay hai*"]]
 cap=[]
 for s,d,c in zip(ST,D,CAP):
     n=[len(x.replace('*','').replace('~',''))+3 for x in c]; t=s
@@ -16,8 +17,8 @@ cap[0]["t0"]=0
 pic=sys.argv[1]; size=[int(sys.argv[2]),int(sys.argv[3])]; k=size[0]/1080; fps=int(sys.argv[4])
 json.dump({"size":size,"fps":fps,"zone":"organic","lufs":-14,"fonts":"fonts","crf":17,"max_static":60,
  "sources":{"pic":pic},"segments":[{"src":"pic","in":0,"out":END,"audio":"mute","note":"one unbroken code-made shot"}],
- "voice":[{"id":f"g{i}","file":f"g{i}.wav","t":ST[i]} for i in range(5)],
- "captions":cap,"caption_style":{"font":"Poppins","size":round(52*k),"accent":"#FFC94D","y":round(1390*k),"mode":"phrase","outline":max(1,round(3*k))},
+ "voice":[{"id":f"g{i}","file":f"g{i}.wav","t":ST[i]} for i in range(6)],
+ "captions":cap,"caption_style":{"font":"Poppins","size":round(52*k),"accent":"#FFC94D","y":round(1480*k),"mode":"phrase","outline":max(1,round(3*k))},
  "music":{"file":"/tmp/job/music.wav","in":0,"t":0,"gain":-3,"duck":7,"fade_in":.6,"end":"fade","tail":3.0},
  "sfx":[{"file":"amb.wav","t":0,"gain":-16,"hit":0,"why":"lake water: faint in the halls, close when the camera is over it"}]},
  open('edl.json','w'),indent=1,ensure_ascii=False)
