@@ -1,0 +1,12 @@
+# Reel: two havelis (fact bank idea 42)
+Shukra stays in Shani's dasha exactly as long as Shani stays in Shukra's: 3 years 2 months. One haveli stands twice across night water with the light reversed. One unbroken shot; every frame is a pure function of time.
+
+Work in `/tmp/hv` (paths in the scripts point there). Needs `pip install bpy` for the picture and opencv, OpenEXR, numpy for finishing.
+1. `world.py`: the building, from rules in metres
+2. `python bake.py 2048 16`: lamp and moon light on the stone, once (about 8 minutes); then `python smooth.py`
+3. `python shot.py 720 1280 8 24 fin 0:562`: frames, about 7 s each on 4 cores (1080x1920 about 22 s); safe to restart
+4. `python film.py fin pic.mp4 24 562`, then `python plan.py pic.mp4 720 1280 24`
+5. `edit.py render edl.json out.mp4` from `../reel-672/`
+
+New voice: replace `g0.wav` to `g4.wav`, set `ST` and `END` in `plan.py`, and move the camera keys in `shot.py` (`camera`) to match.
+Music and water are the ones used in `../reel-672/`.
