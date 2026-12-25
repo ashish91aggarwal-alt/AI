@@ -1,8 +1,8 @@
-"""Frames to silent film with the names in the scene. usage: film.py dir out.mp4 FPS n [t0,t1,.. -> stills]"""
-import sys, subprocess, cv2, numpy as np; sys.path.insert(0, '/tmp/hv'); from post import finish; from labels import draw
+"""Frames to silent film. usage: film.py dir out.mp4 FPS n [t0,t1,.. -> stills]"""
+import sys, subprocess, cv2, numpy as np; sys.path.insert(0, '/tmp/hv'); from post import finish
 from concurrent.futures import ThreadPoolExecutor
 d, out, fps, n = sys.argv[1], sys.argv[2], float(sys.argv[3]), int(sys.argv[4]); cv2.setNumThreads(1)
-one = lambda k: draw(finish(f'{d}/{k:05d}.exr', k), k / fps)
+one = lambda k: finish(f'{d}/{k:05d}.exr', k)
 if len(sys.argv) > 5:
     with ThreadPoolExecutor(4) as ex: cv2.imwrite(out, np.hstack(list(ex.map(lambda t: one(int(float(t) * fps)), sys.argv[5].split(','))))); sys.exit()
 h, w = one(0).shape[:2]

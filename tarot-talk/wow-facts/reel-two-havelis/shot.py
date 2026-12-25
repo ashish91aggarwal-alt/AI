@@ -97,6 +97,31 @@ for k, root in enumerate(ROOT):
     for p in FRONT: hang(root, p, own, .95, 6.25)
     hang(root, HERO, 'h' + guest, 1.25, CAP + 1.94)
 
+# ---- a woven carpet down the middle of each hall, lit by the same baked light as the floor under it
+fm = bpy.data.objects['floor'].data; top = max((p for p in fm.polygons if p.normal.z > .9), key=lambda p: p.area); uv = fm.uv_layers.active.data
+import numpy as np
+Q = np.array([(*fm.vertices[fm.loops[i].vertex_index].co[:2], 1) for i in top.loop_indices]); AF = np.linalg.lstsq(Q, np.array([uv[i].uv[:] for i in top.loop_indices]), rcond=None)[0]
+PLAIN = []
+def carpet(k, tag=''):
+    n = N(f'carpet{k}'); im = bpy.data.images.load(f'/tmp/hv/carpet{k}{tag}.png'); a = n('TexImage', props={'image': im}, Vector=n('UVMap', props={'uv_map': 'pic'}))
+    def tex(g): i = bpy.data.images.load(f'/tmp/hv/baked/floor_{g}.exr', check_existing=True); i.colorspace_settings.name = 'Non-Color'; return n('TexImage', props={'image': i}, Vector=n('UVMap', props={'uv_map': 'light'}))
+    own, guest = ((.17, .36, 1.0), (1.0, .56, .24)) if k == 0 else ((1.0, .60, .30), (.17, .36, 1.0))
+    ot, gt = tex('own'), tex('guest'); o_ = n.mul(n.scale(ot, n.math('POWER', n.math('ADD', n('RGBToBW', Color=ot), .02), .22)), own); g_ = n.mul(n.scale(gt, n.ramp(n.math('POWER', n('RGBToBW', Color=gt), .5), .40, 2.3, .12, 1.0)), guest)
+    L = n.add(n.scale(o_, weight(n, f'own{k}')), n.scale(g_, weight(n, f'guest{k}'))); fz = n('TexNoise', 0, Vector=n('TexCoord', 3), Scale=9.0, Detail=5.0, Roughness=.6)
+    sheen = n.math('MULTIPLY', n.ramp(n('LayerWeight', 1, Blend=.35), .2, 1.0, 1.0, 1.35), n.ramp(fz, .3, .7, .88, 1.08)); m = n.done(n('Emission', Color=n.scale(n.mul(a, L), sheen), Strength=(2.4, 1.75)[k]))
+    x, y0, y1, h, V, F, U = 1.75, -16.9, -.70, .014, [], [], []
+    def q(pts, us): b = len(V); V.extend(pts); F.append(tuple(range(b, b + 4))); U.extend(us)
+    q([(-x, y0, h), (x, y0, h), (x, y1, h), (-x, y1, h)], [(0, 0), (1, 0), (1, 1), (0, 1)] if k == 0 else [(1, 1), (0, 1), (0, 0), (1, 0)])
+    for a_, b_ in (((-x, y0), (x, y0)), ((x, y0), (x, y1)), ((x, y1), (-x, y1)), ((-x, y1), (-x, y0))): q([(*a_, .001), (*b_, .001), (*b_, h), (*a_, h)], [(.002, .002)] * 4)
+    rr = random.Random(k)
+    for ye, d in ((y0, -1), (y1, 1)):   # knotted fringe
+        for i in range(190): px = -x + .01 + 2 * x * i / 190; e = rr.uniform(-.012, .012); q([(px, ye, .011), (px + .011, ye, .011), (px + .009 + e, ye + d * rr.uniform(.10, .135), .003), (px + .002 + e, ye + d * .11, .003)], [(.02 + .001 * j, .012) for j in range(4)])
+    me = bpy.data.meshes.new('carpet'); me.from_pydata(V, [], F); me.materials.append(m); u1, u2 = me.uv_layers.new(name='pic'), me.uv_layers.new(name='light')
+    for p in me.polygons:
+        for i in p.loop_indices: v = V[me.loops[i].vertex_index]; u1.data[i].uv = U[me.loops[i].vertex_index]; u2.data[i].uv = np.array((v[0], v[1], 1)) @ AF
+    o = bpy.data.objects.new('carpet', me); o.matrix_world = ROOT[k]; C.objects.link(o); PLAIN.append(o)
+carpet(0); carpet(1); carpet(1, 'plain')
+
 # ---- glow behind the front windows, and lamps at the wall foot
 def pane(root, col, key, x, z, w, h, y=-.45):
     n = N('pane'); g = n('TexNoise', 0, Vector=n('TexCoord', 3), Scale=.8); m = n.done(haze(n, n('Emission', Color=col, Strength=n.math('MULTIPLY', weight(n, key), n.ramp(g, .3, .7, .35, 1.0)))))
@@ -139,25 +164,48 @@ def mono(keys, t):   # smooth curve through keys, no overshoot
     g = [0] + [0 if d[i - 1] * d[i] <= 0 else 2 * d[i - 1] * d[i] / (d[i - 1] + d[i]) for i in range(1, m - 1)] + [0]
     i = max(j for j in range(m - 1) if T[j] <= t); h = T[i + 1] - T[i]; u = (t - T[i]) / h
     return (2 * u**3 - 3 * u * u + 1) * Y[i] + (u**3 - 2 * u * u + u) * h * g[i] + (-2 * u**3 + 3 * u * u) * Y[i + 1] + (u**3 - u * u) * h * g[i + 1]
-HB = M4 @ Vector(HERO); END = 23.4
+HB = M4 @ Vector(HERO); END = 24.8
 def camera(t):
     # walk through the first hall, glide over the water, slow down on the steps, half a circle around the blue lantern
-    y = mono([(-1.2, -17.2), (0, -15.9), (4.0, -10.9), (6.4, -7.3), (8.6, -2.6), (10.0, 5.0), (11.3, 17.0), (12.4, 27.4), (13.4, 33.4), (14.9, HB.y - 2.9)], t)
+    y = mono([(-1.2, -17.2), (0, -15.9), (4.0, -10.9), (6.4, -7.3), (8.6, -2.6), (10.0, 5.0), (11.4, 16.5), (12.7, 26.2), (13.8, 31.0), (14.9, 34.0), (16.4, HB.y - 2.9)], t)
     x = mono([(0, .0), (3.6, .12), (6.2, .80), (8.4, .10), (9.5, 0), (15, 0)], t)
-    z = mono([(0, 1.66), (6, 1.62), (8.6, 1.60), (10.5, .75), (11.6, .85), (13.2, 1.62), (15.5, 1.74), (END, 1.90)], t)
-    u = min(max((t - 13.5) / 5.5, 0), 1); u = u * u * (3 - 2 * u); f = pi * u; r = 1 / math.hypot(math.sin(f) / 1.45, math.cos(f) / 2.9)
-    push = .16 * sm(18.5, END + 2.5, t)
+    z = mono([(0, 2.35), (1.2, 2.25), (4.4, 1.62), (8.6, 1.60), (10.5, .75), (11.6, .95), (13.1, 2.25), (14.2, 2.2), (16.6, 1.74), (END, 1.90)], t)
+    u = min(max((t - 14.9) / 5.5, 0), 1); u = u * u * (3 - 2 * u); f = pi * u; r = 1 / math.hypot(math.sin(f) / 1.45, math.cos(f) / 2.9)
+    push = .16 * sm(19.9, 33.0, t)
     p = Vector((x + r * math.sin(f) + .72 * u, y + 2.9 - r * math.cos(f) - push, z))
-    look1 = Vector((mono([(0, 0), (4.2, .10), (6.0, .1), (8, 0)], t), y + 8, z + mono([(0, 1.05), (4.5, .85), (7, .55), (9, 1.10), (11.3, 1.35), (13, .9), (15, .75)], t)))
-    look2 = Vector((HB.x + .36 * u, HB.y, HB.z - mono([(12, -.10), (16, -.05), (END, .02)], t))); q = sm(12.2, 14.6, t)
-    d = (look1 - p).normalized().lerp((look2 - p).normalized(), q).normalized(); return p, d, mono([(0, 70), (6, 72), (10.5, 76), (15, 70), (18.8, 60), (END, 54)], t)
+    look1 = Vector((mono([(0, 0), (4.2, .10), (6.0, .1), (8, 0)], t), y + 8, z + mono([(0, -3.3), (.9, -3.0), (3.4, .35), (4.8, .75), (7, .55), (9, 1.10), (11.3, 1.2), (12.9, -1.9), (13.6, -1.9), (15.2, .4), (16.4, .75)], t)))
+    look2 = Vector((HB.x + .36 * u, HB.y, HB.z - mono([(13.4, -.10), (17.4, -.05), (END, .02)], t))); q = sm(14.0, 16.4, t)
+    d = (look1 - p).normalized().lerp((look2 - p).normalized(), q).normalized(); return p, d, mono([(0, 70), (6, 72), (10.5, 76), (16.4, 70), (20.2, 60), (END, 54)], t)
+# ---- words of solid metal hanging in the air: fixed places, the camera flies past them
+FONT = bpy.data.fonts.load('/tmp/hv/fonts/cinzel.ttf')
+def word(i, s, col, size):
+    n = N(f'w{i}'); f = n('SeparateXYZ', 2, i0=n('TexCoord', 1)); face = n.ramp(f, .90, .97); hot, deep = ((1.0, .70, .30), (1.0, .42, .10)) if col == 'g' else ((.62, .82, 1.0), (.16, .42, 1.0))
+    y = n('SeparateXYZ', 1, i0=n('TexCoord', 3)); em = n('Emission', Color=n.lerp(n.ramp(y, -.1 * size, .8 * size), deep, hot), Strength=1.15)
+    side = n('AddShader', i0=n('BsdfAnisotropic', Color=tuple(.25 + .6 * x for x in deep), Roughness=.22), i1=n('Emission', Color=tuple(.16 * x for x in deep), Strength=1.0))
+    m = n.done(n('MixShader', i0=weight(n, f'w{i}'), i1=n('BsdfTransparent'), i2=n('MixShader', i0=face, i1=side, i2=em)))
+    cu = bpy.data.curves.new('t', 'FONT'); cu.body = s; cu.font = FONT; cu.size = size; cu.align_x = 'CENTER'; cu.align_y = 'CENTER'; cu.space_line = .85; cu.extrude = size * .11; cu.bevel_depth = size * .012; cu.bevel_resolution = 2; cu.materials.append(m)
+    o = bpy.data.objects.new('w', cu); C.objects.link(o); return o
+def rig(t): p, d, f = camera(t); rt = d.cross(Vector((0, 0, 1))).normalized(); return p, d, rt, rt.cross(d)
+# text, colour, letter size, moment it is d metres ahead, right, up, first seen, gone, turn
+WORDS = [('3 SAAL', 'g', .25, 4.0, 2.4, -.46, .56, 2.6, 5.6, .30), ('2 MAHINE', 'g', .23, 4.7, 2.4, .36, .62, 3.0, 6.3, -.25), ('SUKH', 'g', .34, 5.5, 2.4, .22, -.16, 3.9, 7.0, .18), ('SHUKRA', 'g', .36, 7.2, 3.0, 0, .75, 6.0, 9.2, 0),
+         ('SHANI', 'b', .32, 16.4, 2.0, 0, -.52, 15.0, 17.0, .15), ('MUSHKIL', 'b', .17, 17.7, 1.3, 0, -.36, 16.9, 18.7, -.10), ('3 SAAL', 'b', .20, 18.7, 1.5, -.05, .52, 17.9, 20.0, .2), ('2 MAHINE', 'b', .20, 19.6, 1.8, -.10, -.42, 18.7, 20.9, -.1),
+         ('MUSHKIL\n3 SAAL 2 MAHINE', 'b', .125, 23.0, 2.7, .20, .98, 21.0, 99, -.10), ('SUKH\n3 SAAL 2 MAHINE', 'g', .68, 23.0, 17.0, -2.25, -1.5, 20.6, 26.4, .06), ('SHUKRA\nKA SAMAY', 'g', .235, 30.4, 3.2, -.42, -.34, 25.8, 99, .12)]
+WO = []
+for i, (s, col, size, ts, d_, rx, uz, a, b, tw) in enumerate(WORDS): p, d, rt, up = rig(ts); WO.append((word(i, s, col, size), p + d * d_ + rt * rx + up * uz, (p - (p + d * d_ + rt * rx * .4)).normalized(), a, b, tw))
+def place(t):
+    for i, (o, q, face, a, b, tw) in enumerate(WO):
+        if i == len(WO) - 1: k = sm(25.6, 30.4, t); q = (ROOT[0] @ Vector(HERO) + Vector((0, 0, -.6))).lerp(q, k)
+        q = q + Vector((0, 0, .018 * math.sin(t * 1.1 + i * 2))); M = face.to_track_quat('Z', 'Y').to_matrix().to_4x4()
+        o.matrix_world = Matrix.Translation(q) @ M @ Matrix.Rotation(tw + .10 * math.sin(t * .8 + i), 4, 'Y'); v = sm(a, a + .5, t) * (1 - sm(b - .5, b, t)); o.hide_render = v < .002
+        for s in WT[f'w{i}']: s.default_value = v
 cd = bpy.data.cameras.new('c'); cam = bpy.data.objects.new('c', cd); C.objects.link(cam); sc.camera = cam; cd.sensor_fit = 'VERTICAL'; cd.clip_start = .05; cd.clip_end = 2000
 def fl_(t, s): return 1 + .055 * math.sin(t * 7.3 + s) + .035 * math.sin(t * 12.9 + 2 * s) + .03 * math.sin(t * 3.1 + 3 * s)
 def setup(t):
-    p, d, f = camera(t); cam.matrix_world = Matrix.Translation(p) @ d.to_track_quat('-Z', 'Y').to_matrix().to_4x4(); cd.angle = math.radians(f)
+    PLAIN[1].hide_render = t > 17.3; PLAIN[2].hide_render = t <= 17.3   # the name is only needed on the way in; swapped while it is out of sight
+    place(t); p, d, f = camera(t); cam.matrix_world = Matrix.Translation(p) @ d.to_track_quat('-Z', 'Y').to_matrix().to_4x4(); cd.angle = math.radians(f)
     a, b = fl_(t, 0), fl_(t, 5)
     V = {'own0': .42 * a, 'own1': .60 * b, 'guest0': .60 * b, 'guest1': .60 * a, 'moon0': .07, 'moon1': .02, 'lg': b, 'lb': a * 1.25, 'pb': .20 * a, 'pg': .55 * b, 'time': t}
-    far = sm(15.0, 17.5, t); near = .42 + .58 * sm(2.0, 8.0, t)   # out of sight, or too slow to notice: the far haveli steps back, then forward
+    far = sm(16.4, 18.9, t); near = .42 + .58 * sm(2.0, 8.0, t)   # out of sight, or too slow to notice: the far haveli steps back, then forward
     V['guest0'] *= 1 + 3.2 * far; V['own0'] *= 1 + .55 * far; V['pb'] *= 1 + 1.2 * far; V['hg'] = b * (1 + 5 * far); V['own1'] *= near; V['pg'] *= near
     for k, v in V.items():
         for s in WT[k]: s.default_value = v

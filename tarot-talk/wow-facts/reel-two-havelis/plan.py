@@ -1,6 +1,6 @@
 # timing in one place: change ST when Sakshi's voice comes in. usage: plan.py pic.mp4 W H FPS
 import json,subprocess,sys
-ST=[.1,5.6,10.0,13.5,18.9,24.1]; END=30.8
+ST=[.1,5.6,11.3,15.2,20.3,25.5]; END=32.2
 D=[float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f'g{i}.wav'])) for i in range(6)]
 CAP=[["Shani ke 19 saal ke\n~mushkil waqt~ mein,","*3 saal 2 mahine sukh*\nke bhi hain"],
 ["Ise kehte hain\n*Shukra ka samay*"],
