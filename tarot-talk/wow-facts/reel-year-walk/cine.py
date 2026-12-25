@@ -118,6 +118,24 @@ def petals(points, n, size, seed, up=0.0, open_=.9):
         for k in range(n):
             a = a0 + 2 * pi * k / n; e = math.cos(a) * u + math.sin(a) * v; w = -math.sin(a) * u + math.cos(a) * v; b = len(V); q_ = np.array(q); V += [q_, q_ + s * (.6 * e + .38 * w + .25 * ax), q_ + s * (e * open_ + .42 * ax), q_ + s * (.6 * e - .38 * w + .25 * ax)]; F.append((b, b + 1, b + 2, b + 3))
     return V, F
+def ruffled(O, E, W, A, S, rise, droop, g):
+    '''many petals at once: narrow foot, wide wavy lip that curls back; O foot, E outward, W sideways, A up'''
+    m = len(O); L_ = np.array((.05, .50, .86, 1.0)); B_ = np.array((.08, .30, .37, .20)); P = []
+    for l_, b_ in zip(L_, B_):
+        for s_ in (-1, 0, 1):
+            wav = g.normal(0, .07, m) * l_; h_ = rise * l_ - droop * l_ * l_ + wav + .10 * abs(s_) * l_; P.append(O + (S * l_ * (1 - .07 * (s_ == 0) * (l_ == 1)))[:, None] * E + (S * b_ * s_)[:, None] * W + (S * h_)[:, None] * A)
+    P = np.stack(P, 1).reshape(-1, 3); q = np.array([(3 * i + j, 3 * i + j + 1, 3 * i + j + 4, 3 * i + j + 3) for i in range(3) for j in (0, 1)]); return P, (q[None] + 12 * np.arange(m)[:, None, None]).reshape(-1, 4)
+def heads(C_, A, size, layers, seed):
+    g = np.random.default_rng(seed); C_, A = np.array(C_, float), np.array(A, float); A = A / np.linalg.norm(A, axis=1)[:, None]; U = np.cross(A, (.31, .52, .79)); U /= np.linalg.norm(U, axis=1)[:, None]; W = np.cross(A, U); size = np.broadcast_to(size, len(C_)) * g.uniform(.86, 1.12, len(C_)); Vs, Fs, o = [], [], 0
+    for j, (n_, k_, h_, rise, droop) in enumerate(layers):
+        t = (2 * pi * np.arange(n_) / n_ + j * .4)[None] + g.uniform(-.13, .13, (len(C_), n_)) + g.uniform(0, 6, (len(C_), 1)); E = np.cos(t)[..., None] * U[:, None] + np.sin(t)[..., None] * W[:, None]; X = -np.sin(t)[..., None] * U[:, None] + np.cos(t)[..., None] * W[:, None]; AA = np.broadcast_to(A[:, None], E.shape); S = (size[:, None] * k_ * g.uniform(.85, 1.1, t.shape)); O = np.broadcast_to((C_ + A * (size * h_)[:, None])[:, None], E.shape)
+        P, F_ = ruffled(O.reshape(-1, 3), E.reshape(-1, 3), X.reshape(-1, 3), AA.reshape(-1, 3), S.ravel(), rise, droop, g); Vs.append(P); Fs.append(F_ + o); o += len(P)
+    return np.concatenate(Vs), np.concatenate(Fs)
+MARIG = [(13, 1.0, .0, .30, .32), (13, .90, .14, .55, .42), (12, .74, .28, .85, .50), (9, .54, .40, 1.2, .55), (6, .34, .50, 1.7, .5)]
+petals_ = petals
+def petals(points, n, size, seed, up=0.0, open_=.9):
+    if n < 7: return petals_(points, n, size, seed, up, open_)
+    g = np.random.default_rng(seed); A = g.normal(0, 1, (len(points), 3)); A[:, 2] += up; V, F = heads(points, A, size, MARIG if n == 9 and open_ > .85 else MARIG[2:], seed); return V.tolist(), F.tolist()
 def group(name, parts):
     g = bpy.data.collections.new(name)
     for me in parts: g.objects.link(bpy.data.objects.new(name, me))
@@ -264,13 +282,8 @@ for v in bm.verts: p = v.co.normalized(); v.co = p * BR * (1 + .035 * mn.noise(p
 me = bpy.data.meshes.new('stone'); bm.to_mesh(me); bm.free(); me.materials.append(BALLM); me.polygons.foreach_set('use_smooth', [True] * len(me.polygons)); BALL = obj('stoneball', me)
 rr2 = np.random.default_rng(5); FB = []   # the same load when life is easy: a ball of marigolds
 V, F = [], []; V2, F2 = [], []
-for i in range(720):
-    a = i * 2.39996; zq = 1 - 2 * (i + .5) / 720; c_ = np.array((math.sqrt(1 - zq * zq) * math.cos(a), math.sqrt(1 - zq * zq) * math.sin(a), zq)); tgt = (V, F) if rr2.random() < .72 else (V2, F2)
-    for j, (sz, n_) in enumerate(((.128, 11), (.092, 9), (.055, 6))):
-        u = np.cross(c_, (.31, .52, .79)); u /= np.linalg.norm(u); v = np.cross(c_, u)
-        for k in range(n_):
-            t = 2 * pi * k / n_ + j * .4; e = math.cos(t) * u + math.sin(t) * v; w_ = -math.sin(t) * u + math.cos(t) * v; o_ = c_ * (.93 + .016 * j); b = len(tgt[0]); up_ = .10 + .35 * j
-            tgt[0].extend([o_, o_ + sz * (.6 * e + .42 * w_ + up_ * c_), o_ + sz * (e + up_ * c_ * .8), o_ + sz * (.6 * e - .42 * w_ + up_ * c_)]); tgt[1].append((b, b + 1, b + 2, b + 3))
+i = np.arange(520); zq = 1 - 2 * (i + .5) / 520; a = i * 2.39996; q_ = np.stack((np.sqrt(1 - zq * zq) * np.cos(a), np.sqrt(1 - zq * zq) * np.sin(a), zq), 1); pick = rr2.random(520) < .72; q2 = q_ + rr2.normal(0, .10, q_.shape)
+(V, F), (V2, F2) = [tuple(x.tolist() for x in heads(q_[m_] * .90, q2[m_], .125, MARIG, sd_)) for m_, sd_ in ((pick, 1), (~pick, 2))]
 FLOW = [obj('fb1', mesh('fb1', V, F, MARI)), obj('fb2', mesh('fb2', V2, F2, MARI2))]
 core = bpy.data.meshes.new('core'); bm = __import__('bmesh').new(); __import__('bmesh').ops.create_icosphere(bm, subdivisions=4, radius=.93); bm.to_mesh(core); bm.free(); core.materials.append(LEAF); FLOW.append(obj('core', core)); bd = ornate.M()   # iron bands and rivets: the weight
 for ax in (0, 1):
