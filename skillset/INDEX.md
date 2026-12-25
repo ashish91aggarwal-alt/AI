@@ -12,6 +12,7 @@ Open trials with worked examples: [trials.md](trials.md) · Profiles for weekly 
 | [Making a flat graphic/thumbnail pop](editing/design-tips.md) (+4 candidates 2026-12-21: colour is relative, face priority, hierarchy, alignment) | candidate | all |
 | [Ghost / soul-leaving-body effect](editing/ghost-effect.md) | candidate | tarot-talk, hindi-romance |
 | [Beat-synced letter-strip reveal](editing/letter-strip-reveal.md) | trial (tarot-talk) | tarot-talk, ambient, kids |
+| [Richly detailed 3D worlds made only with code (carved stone, gold, lamps) and how to render them faster](editing/detailed-3d-worlds.md) | approved look (Ashish, 2026-12-25) | all |
 | [12 lighting moods (what each one makes the viewer feel)](editing/lighting-moods.md) | candidate | all |
 | ["What is this place? This is ___" montage](editing/place-reveal.md) | trial (tarot-talk) | tarot-talk, ambient |
 | [Poetry reels (sung/recited Hindi poem with lines on screen)](editing/poetry-reels.md) | trial (tarot-talk) | tarot-talk, ambient |

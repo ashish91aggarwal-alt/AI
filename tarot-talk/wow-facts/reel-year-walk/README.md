@@ -14,3 +14,8 @@ Colour alone did not carry the meaning, so hardship and comfort are shown happen
 - `edit/plan.py` holds the voice times and captions; change `ST` when Sakshi's voice comes in.
 - `join.py dir out.mp4 24 864` joins the frames and fills the skipped ones by motion. Alone on the machine a 720x1280 frame takes 10 to 17 s at 8 samples (climb.py: 24 s, with less detail).
 - Sent 25 Dec 2026: `year-walk-preview-v1.mp4`, 36 s, guide voice. To better in the full version: last sky words "3 SAAL 2 MAHINE" are pale, lawn tiles show from above.
+
+## Version 2 (Ashish, 25 Dec, 8:48 PM IST: "Mesmerising graphics", "Its very slow", and his script order: 120 saal, then Shani and Shukra equal)
+- New opening: `mkroad.py` makes `road.py` from `film.py`: one winding road of 120 gates, nine mahadashas in their true lengths and order from Shani. Blossom = the four gentle planets (63 years), bare = the other five (57).
+- `road.sh` renders every 4th frame in full and all frames once with 1 sample and positions; `warp.py` rebuilds the frames between. 129 frames took 18 minutes (about 45 if all were drawn in full).
+- `cut2.py out.mp4` puts the new opening and the finished frames in his order; `edit-v2/` holds the words and times.
