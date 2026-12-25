@@ -289,13 +289,13 @@ def ass(E,TL,p):
     esc=lambda t:t.replace('{','(').replace('}',')').replace('\n','\\N')
     cx=round(W*.475) if H>W else W//2
     for x in captions(E,TL):
-        pos=f"{{\\an5\\pos({cx},{st['y']})\\1c{col(st['color'])}}}"
+        pos=f"{{\\an5\\pos({cx},{x.get('y',st['y'])})\\1c{col(st['color'])}}}"
         if x.get('words') and st['mode']=='word':
             ws=x['words']
             for i,w in enumerate(ws):
                 a=x['t0'] if i==0 else w['s']; b=ws[i+1]['s'] if i+1<len(ws) else x['t1']; L.append(f"Dialogue: 1,{ts(a)},{ts(b)},B,,0,0,0,,{pos}"+' '.join((f"{{\\1c{col(st['accent'])}}}{esc(q['w'])}{{\\1c{col(st['color'])}}}" if j==i else esc(q['w'])) for j,q in enumerate(ws)))
         else:
-          L.append(f"Dialogue: 0,{ts(x['t0'])},{ts(x['t1'])},B,,0,0,0,,{{\\an5\\pos({cx},{st['y']})\\1a&HFF&\\3c&H000000&\\3a&H38&\\4a&HFF&\\bord{st['size']*.42:.0f}\\blur{st['size']*.30:.0f}\\fad({0 if x['t0']<.05 else 120},120)}}{esc(x['text']).replace('*','').replace('~','')}")   # soft shade so white text stays readable over flames
+          L.append(f"Dialogue: 0,{ts(x['t0'])},{ts(x['t1'])},B,,0,0,0,,{{\\an5\\pos({cx},{x.get('y',st['y'])})\\1a&HFF&\\3c&H000000&\\3a&H38&\\4a&HFF&\\bord{st['size']*.42:.0f}\\blur{st['size']*.30:.0f}\\fad({0 if x['t0']<.05 else 120},120)}}{esc(x['text']).replace('*','').replace('~','')}")   # soft shade so white text stays readable over flames
           L.append(f"Dialogue: 1,{ts(x['t0'])},{ts(x['t1'])},B,,0,0,0,,{pos}\\fad({0 if x['t0']<.05 else 120},120)}}".replace('}\\fad','\\fad')+re.sub(r'\*(.+?)\*',lambda m:f"{{\\1c{col(st['accent'])}}}{m[1]}{{\\1c{col(st['color'])}}}",re.sub(r'~(.+?)~',lambda m:f"{{\\1c{col('#A9BFE4')}}}{m[1]}{{\\1c{col(st['color'])}}}",esc(x['text']))))
     for x in E.get('text',[]):
         y=x.get('y',H*.3); X=x.get('x',cx); sz=x.get('size',round(W*.075)); an={'pop':r'\fscx82\fscy82\t(0,110,\fscx104\fscy104)\t(110,190,\fscx100\fscy100)','fade':r'\fad(160,160)','none':''}.get(x.get('anim','fade'),''); mv=f'\\move({X},{y+40:.0f},{X},{y:.0f},0,220)\\fad(160,120)' if x.get('anim')=='rise' else f'\\pos({X},{y:.0f})'

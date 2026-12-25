@@ -189,7 +189,7 @@ def rig(t): p, d, f = camera(t); rt = d.cross(Vector((0, 0, 1))).normalized(); r
 # text, colour, letter size, moment it is d metres ahead, right, up, first seen, gone, turn
 WORDS = [('3 SAAL', 'g', .25, 4.0, 2.4, -.46, .56, 2.6, 5.6, .30), ('2 MAHINE', 'g', .23, 4.7, 2.4, .36, .62, 3.0, 6.3, -.25), ('SUKH', 'g', .34, 5.5, 2.4, .22, -.16, 3.9, 7.0, .18), ('SHUKRA', 'g', .36, 7.2, 3.0, 0, .75, 6.0, 9.2, 0),
          ('SHANI', 'b', .32, 16.4, 2.0, 0, -.52, 15.0, 17.0, .15), ('MUSHKIL', 'b', .17, 17.7, 1.3, 0, -.36, 16.9, 18.7, -.10), ('3 SAAL', 'b', .20, 18.7, 1.5, -.05, .52, 17.9, 20.0, .2), ('2 MAHINE', 'b', .20, 19.6, 1.8, -.10, -.42, 18.7, 20.9, -.1),
-         ('MUSHKIL\n3 SAAL 2 MAHINE', 'b', .125, 23.0, 2.7, .20, .98, 21.0, 99, -.10), ('SUKH\n3 SAAL 2 MAHINE', 'g', .68, 23.0, 17.0, -2.25, -1.5, 20.6, 26.4, .06), ('SHUKRA\nKA SAMAY', 'g', .235, 30.4, 3.2, -.42, -.34, 25.8, 99, .12)]
+         ('MUSHKIL\n3 SAAL 2 MAHINE', 'b', .125, 23.0, 2.7, .20, .98, 21.0, 99, -.10), ('SUKH\n3 SAAL 2 MAHINE', 'g', .68, 23.0, 17.0, -2.25, -1.5, 20.6, 26.4, .06), ('SHUKRA\nKA SAMAY', 'g', .205, 30.4, 3.2, -.38, -.34, 25.8, 99, .12)]
 WO = []
 for i, (s, col, size, ts, d_, rx, uz, a, b, tw) in enumerate(WORDS): p, d, rt, up = rig(ts); WO.append((word(i, s, col, size), p + d * d_ + rt * rx + up * uz, (p - (p + d * d_ + rt * rx * .4)).normalized(), a, b, tw))
 def place(t):
