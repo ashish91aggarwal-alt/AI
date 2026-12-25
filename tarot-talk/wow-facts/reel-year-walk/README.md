@@ -1,0 +1,21 @@
+# Reel: walk through the years (fact bank idea 42, picked by Ashish 25 Dec 2026)
+Colour alone did not carry the meaning, so hardship and comfort are shown happening. One arch is one year. Shani's path has 19 arches in a storm; Shukra's has 20 in a garden. The exchanged 3 years 2 months sit at their true place: years 6.81 to 9.98 of Shani's dasha bloom, years 12.83 to 16.0 of Shukra's are stormy.
+
+`walk.py W H SPP outdir 1,2,3,4` makes the stills (needs bpy). It uses `world.py` (as `hworld.py`), `post.py` and the carpets from `../reel-two-havelis/` (`carpet.py`, plus `carpet(0, None, None, 0)` for the plain Shani one). The sun reaches the ground only where a cloud sheet above has a hole, and `bloom()`/`alive()` switch every plant, stone and raindrop at the same line.
+720x1280 takes about 45 s a frame at 16 samples on 4 cores. Status: four stills sent, moving shot not made yet.
+
+## Climb version (Ashish, 25 Dec, 4:20 PM IST: "Instead of drowned area, shani time can be shown as hardship, effort complaint, slow")
+`climb.py` replaces the storm. Hard years are a steep, dusty climb behind a cracked stone ball, with complaints (KAB TAK?, AUR KITNA?, THAK GAYE) hanging in rusted iron. In the exchanged years the path is level, a garden, and the load becomes a ball of marigolds. Stills 1, 7, 2, 3, 6, 5. For the moving shot: the camera must be slow and laboured on the climbs and glide in the garden.
+
+## Moving preview (Ashish, 25 Dec: "Go / Optimize the process without loosi g qualitu", then "Have details like these" with a picture of carved black stone, gold flame-work and brass lamps)
+- `textures.py` paints the stone, earth and metal pictures, `ornate.py` models the carving (flame scrolls, lotus, beads, turned pillars), `film.py` is the world plus the whole camera, stone and word timeline (`film()`).
+- `film.py W H SPP outdir from:to:step 24` renders missing frames only. `go5.sh 0 999999` and `go5.sh 1 999999` run side by side, every 16th frame first, so faults show early. Paths point at `/tmp/yr`; run `textures.py` there first, with the carpets from `../reel-two-havelis/carpet.py`.
+- Speed: patterns are pictures instead of live noise, bounced light uses plain colours, each shot keeps only the lamps and gates it can meet, and the slow closing aerial is rendered every 4th frame and filled in by motion. Samples and size stay the same.
+- `edit/plan.py` holds the voice times and captions; change `ST` when Sakshi's voice comes in.
+- `join.py dir out.mp4 24 864` joins the frames and fills the skipped ones by motion. Alone on the machine a 720x1280 frame takes 10 to 17 s at 8 samples (climb.py: 24 s, with less detail).
+- Sent 25 Dec 2026: `year-walk-preview-v1.mp4`, 36 s, guide voice. To better in the full version: last sky words "3 SAAL 2 MAHINE" are pale, lawn tiles show from above.
+
+## Version 2 (Ashish, 25 Dec, 8:48 PM IST: "Mesmerising graphics", "Its very slow", and his script order: 120 saal, then Shani and Shukra equal)
+- New opening: `mkroad.py` makes `road.py` from `film.py`: one winding road of 120 gates, nine mahadashas in their true lengths and order from Shani. Blossom = the four gentle planets (63 years), bare = the other five (57).
+- `road.sh` renders every 4th frame in full and all frames once with 1 sample and positions; `warp.py` rebuilds the frames between. 129 frames took 18 minutes (about 45 if all were drawn in full).
+- `cut2.py out.mp4` puts the new opening and the finished frames in his order; `edit-v2/` holds the words and times.
