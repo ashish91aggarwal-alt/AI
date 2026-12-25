@@ -6,11 +6,51 @@
     3
   ],
   "chapters_extra": [
+    "1.31-32, 1.39-40 (exaltation and five-fold strength)",
     "1.60-1.68 (year lord, muntha)"
   ],
   "chapters_not_found": [],
   "notes": "Chapter numbers = prakaranas of the Samjna Tantra in this edition (1 rashi/bhava, 2 graha and 16 yogas, 3 sahams). Worked examples (e.g. 2.26-27, 2.29-30, 2.32-33, 2.35) are not rules and are not recorded. Engine comparison: tri-rashi lords, five office-bearers, muntha, deeptamsha, Tajika friendship and the 16 yoga names/core definitions match engine/annual.py; the engine's Mitra saham (Jupiter-Punya) and Asha saham (Saturn-Mars) differ from this text (Mitra = Guru saham - Punya + Venus; Asha = Saturn - Venus); the engine's Labha saham is not in this text's fifty. OCR doubts: 2.11-12 aspect table values partly garbled; 2.73 Scorpio/Libra parts of the Moon; 3.9 the Samartha exception.",
   "rules": [
+    {
+      "tier": "A",
+      "kind": "table",
+      "planet": null,
+      "when": null,
+      "claimed_result": null,
+      "advise": true,
+      "id": "tajika_neelakanthi_1_31",
+      "ref": "Tajika Neelakanthi, Samjna Tantra 1.31",
+      "for": "deep exaltation degrees",
+      "content": "Deepest exaltation: Sun Aries 10, Moon Taurus 3, Mars Capricorn 28, Mercury Virgo 15, Jupiter Cancer 5, Venus Pisces 27, Saturn Libra 20 degrees.",
+      "engine": "known:engine/strength.py DEEP_EXALT"
+    },
+    {
+      "tier": "A",
+      "kind": "rule",
+      "planet": null,
+      "when": null,
+      "claimed_result": null,
+      "advise": true,
+      "id": "tajika_neelakanthi_1_32",
+      "ref": "Tajika Neelakanthi, Samjna Tantra 1.32",
+      "for": "exaltation strength (uchcha bala) in the year chart",
+      "content": "Fall is the 7th from exaltation. Take the planet minus its deepest fall point; if over six signs subtract from twelve; the degrees over 9 give exaltation strength, at most 20.",
+      "engine": "known:engine/rare_more.py uchcha_20 (corrected 25 Dec 2026)"
+    },
+    {
+      "tier": "A",
+      "kind": "rule",
+      "planet": null,
+      "when": null,
+      "claimed_result": null,
+      "advise": true,
+      "id": "tajika_neelakanthi_1_39",
+      "ref": "Tajika Neelakanthi, Samjna Tantra 1.39-40",
+      "for": "five-fold strength (pancha-vargiya bala)",
+      "content": "Full points: own sign 30, exaltation 20, own hadda 15, own decanate 10, own navamsha 5. A friend's place gives three quarters, a neutral's half, an unfriendly one a quarter. Total over 4; below 5 is weak.",
+      "engine": "known:engine/rare_more.py tajika_balas"
+    },
     {
       "id": "tajika_neelakanthi_1_1",
       "ref": "Tajika Neelakanthi, Samjna Tantra 1.60",

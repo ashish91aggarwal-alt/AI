@@ -1103,6 +1103,28 @@
 "status": "partial",
 "topic": "month entry: Sun reaches natal sign-degree plus one sign per month; day entry plus one degree per day",
 "advisable": true
+},
+"tajika_neelakanthi_1_31": {
+"advisable": true,
+"domain": "method",
+"maps_to": "engine/strength.py",
+"status": "built",
+"weight": 1.0
+},
+"tajika_neelakanthi_1_32": {
+"advisable": true,
+"domain": "method",
+"maps_to": "engine/rare_more.py:uchcha_20",
+"status": "built",
+"weight": 1.0
+},
+"tajika_neelakanthi_1_39": {
+"advisable": true,
+"domain": "method",
+"maps_to": "engine/rare_more.py:tajika_balas",
+"status": "partial",
+"needs": "the edition prints a sign-distance friendship (Hillaja) for the year chart; the function uses natural friendships",
+"weight": 1.0
 }
 }
 }

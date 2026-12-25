@@ -492,6 +492,20 @@ def lagna_lord_aim(house):
             "leans_to": AIM_WORDS[aim], "tier": "C", "source": "officiallovegautam Df_Xwaszy6O; house groups: common modern teaching"}
 
 
+def luck_after_marriage(seventh_lord_house, jupiter_aspects_lord=False):
+    """7th lord's house as a hint that luck improves after marriage. Jataka Tattva M.73 names 3, 6, 7, 10 and 11;
+    the 5th and 9th with Jupiter's aspect are one teacher's addition. A leaning, never 'only after marriage'.
+    None when neither applies."""
+    if not 1 <= seventh_lord_house <= 12:
+        raise ValueError("houses are 1-12")
+    out = {"rule": "luck after marriage", "house": seventh_lord_house, "hint": "luck tends to improve after marriage"}
+    if seventh_lord_house in (3, 6, 7, 10, 11):
+        return dict(out, tier="A", source="Jataka Tattva M.73")
+    if seventh_lord_house in (5, 9) and jupiter_aspects_lord:
+        return dict(out, tier="C", source="officiallovegautam DUKWOmrE2dB")
+    return None
+
+
 def lore_for_chart(chart):
     moon = next(p for p in chart["planets"] if p["name"] == "Moon")
     j = moon["nakshatra_no"]

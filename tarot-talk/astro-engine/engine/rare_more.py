@@ -289,6 +289,13 @@ def _rel(p, lord):
     return "friend" if lord in fr else "enemy" if lord in en else "neutral"
 
 
+def uchcha_20(p: str, lon: float) -> float:
+    """Tajika exaltation strength out of 20: distance from the deepest debility point, in degrees, over 9
+    (Tajika Neelakanthi, Samjna Tantra 1.31-32; full at the deep exaltation degree, not at the start of the sign)."""
+    from strength import DEEP_EXALT
+    return (180 - abs(((lon - DEEP_EXALT[p] + 180) % 360) - 180)) / 9
+
+
 def tajika_balas(b: BirthData) -> dict:
     B = _base(b); lon, so, asc = B["lon"], B["so"], B["asc"]
     rise, sset, _ = _sun_events(b); day = rise <= b.jd_ut() < sset
@@ -307,7 +314,7 @@ def tajika_balas(b: BirthData) -> dict:
     panch = {}
     for p in SEVEN:
         k = W[_rel(p, SIGN_LORD[so[p]])] * 30
-        u = 20 * (180 - abs(((lon[p] - EXALT[p] * 30 + 180) % 360) - 180)) / 180
+        u = uchcha_20(p, lon[p])
         hd = W[_rel(p, hadda_lord(lon[p]))] * 15
         dr = W[_rel(p, SIGN_LORD[SIGNS.index(va[p]["D3"])])] * 10
         nv = W[_rel(p, SIGN_LORD[SIGNS.index(va[p]["D9"])])] * 5

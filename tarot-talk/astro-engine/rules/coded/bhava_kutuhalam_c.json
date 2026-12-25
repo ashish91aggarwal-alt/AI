@@ -1,0 +1,5154 @@
+{
+ "file": "bhava_kutuhalam_c",
+ "coder": "daily 2026-12-25",
+ "new_vocab": {
+  "maternal_uncle_worry": {
+   "theme": "family",
+   "tone": "-",
+   "client": false,
+   "en": "worry for the mother's brothers",
+   "hi": "मामा पक्ष की चिंता"
+  },
+  "early_danger_lifted": {
+   "theme": "longevity",
+   "tone": "+",
+   "client": false,
+   "en": "the text says early dangers are lifted",
+   "hi": "ग्रंथ बाल्यकाल के अरिष्ट का शमन बताता है"
+  }
+ },
+ "entries": {
+  "bhava_kutuhalam_c_4_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "from_sun": [
+        "Mars",
+        10
+       ]
+      },
+      {
+       "from_sun": [
+        "Saturn",
+        10
+       ]
+      },
+      {
+       "from_sun": [
+        "Rahu",
+        10
+       ]
+      },
+      {
+       "from_sun": [
+        "Ketu",
+        10
+       ]
+      }
+     ]
+    },
+    {
+     "lord_weak": 10
+    }
+   ],
+   "traits": [
+    {
+     "key": "father_hardship",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false,
+   "note": "10th lord read from the lagna; 'afflicted' read as weak"
+  },
+  "bhava_kutuhalam_c_4_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "weak": "Moon"
+    },
+    {
+     "paksha": "krishna"
+    },
+    {
+     "any": [
+      {
+       "from_moon": [
+        "Sun",
+        12
+       ]
+      },
+      {
+       "from_moon": [
+        "Mars",
+        12
+       ]
+      },
+      {
+       "from_moon": [
+        "Saturn",
+        12
+       ]
+      },
+      {
+       "from_moon": [
+        "Rahu",
+        12
+       ]
+      },
+      {
+       "from_moon": [
+        "Ketu",
+        12
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "from_moon": [
+        "Sun",
+        2
+       ]
+      },
+      {
+       "from_moon": [
+        "Mars",
+        2
+       ]
+      },
+      {
+       "from_moon": [
+        "Saturn",
+        2
+       ]
+      },
+      {
+       "from_moon": [
+        "Rahu",
+        2
+       ]
+      },
+      {
+       "from_moon": [
+        "Ketu",
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "from_moon": [
+        "Sun",
+        4
+       ]
+      },
+      {
+       "from_moon": [
+        "Mars",
+        4
+       ]
+      },
+      {
+       "from_moon": [
+        "Saturn",
+        4
+       ]
+      },
+      {
+       "from_moon": [
+        "Rahu",
+        4
+       ]
+      },
+      {
+       "from_moon": [
+        "Ketu",
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "from_moon": [
+        "Sun",
+        7
+       ]
+      },
+      {
+       "from_moon": [
+        "Mars",
+        7
+       ]
+      },
+      {
+       "from_moon": [
+        "Saturn",
+        7
+       ]
+      },
+      {
+       "from_moon": [
+        "Rahu",
+        7
+       ]
+      },
+      {
+       "from_moon": [
+        "Ketu",
+        7
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "mother_worries",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_4_3": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "from_planet": [
+       "Sun",
+       "Mars",
+       3
+      ]
+     },
+     {
+      "from_planet": [
+       "Saturn",
+       "Mars",
+       3
+      ]
+     },
+     {
+      "from_planet": [
+       "Rahu",
+       "Mars",
+       3
+      ]
+     },
+     {
+      "from_planet": [
+       "Ketu",
+       "Mars",
+       3
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "siblings_struggle",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_4_4": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "from_planet": [
+        "Mars",
+        "Mercury",
+        6
+       ]
+      },
+      {
+       "from_planet": [
+        "Saturn",
+        "Mercury",
+        6
+       ]
+      },
+      {
+       "from_planet": [
+        "Rahu",
+        "Mercury",
+        6
+       ]
+      },
+      {
+       "from_planet": [
+        "Ketu",
+        "Mercury",
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "dignity": [
+      "Mercury",
+      "debilitated"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "maternal_uncle_worry",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_4_5": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:atom",
+   "status": "not_built",
+   "needs": "an atom for the lord of a house counted from a planet",
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_4_6": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_planet": [
+      "Sun",
+      "Venus",
+      7
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Sun",
+        "Mars"
+       ]
+      },
+      {
+       "with": [
+        "Sun",
+        "Saturn"
+       ]
+      },
+      {
+       "with": [
+        "Sun",
+        "Rahu"
+       ]
+      },
+      {
+       "with": [
+        "Sun",
+        "Ketu"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false,
+   "note": "the Sun and Venus are never seven signs apart, so this cannot occur in a real chart as the verse is worded"
+  },
+  "bhava_kutuhalam_c_4_7": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "from_planet": [
+         "Sun",
+         "Saturn",
+         8
+        ]
+       },
+       {
+        "strong": "Sun"
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "from_planet": [
+         "Mars",
+         "Saturn",
+         8
+        ]
+       },
+       {
+        "strong": "Mars"
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false,
+   "note": "only the Sun and Mars tested, as the nodes have no strength reading"
+  },
+  "bhava_kutuhalam_c_5_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "paksha": "shukla"
+    },
+    {
+     "strong": "Moon"
+    },
+    {
+     "any": [
+      {
+       "from_moon": [
+        "Jupiter",
+        12
+       ]
+      },
+      {
+       "from_moon": [
+        "Venus",
+        12
+       ]
+      },
+      {
+       "from_moon": [
+        "Mercury",
+        12
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "from_moon": [
+        "Jupiter",
+        2
+       ]
+      },
+      {
+       "from_moon": [
+        "Venus",
+        2
+       ]
+      },
+      {
+       "from_moon": [
+        "Mercury",
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "early_danger_lifted",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false,
+   "note": "full Moon read as a waxing Moon"
+  },
+  "bhava_kutuhalam_c_5_2": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:atom",
+   "status": "not_built",
+   "needs": "an atom for a planet in a benefic's divisions (vargas)",
+   "traits": [
+    {
+     "key": "early_danger_lifted",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_5_3": {
+   "domain": "natal",
+   "cond": [
+    {
+     "strong": "Moon"
+    },
+    {
+     "aspected_by": [
+      "Moon",
+      "Sun"
+     ]
+    },
+    {
+     "aspected_by": [
+      "Moon",
+      "Mars"
+     ]
+    },
+    {
+     "aspected_by": [
+      "Moon",
+      "Mercury"
+     ]
+    },
+    {
+     "aspected_by": [
+      "Moon",
+      "Jupiter"
+     ]
+    },
+    {
+     "aspected_by": [
+      "Moon",
+      "Venus"
+     ]
+    },
+    {
+     "aspected_by": [
+      "Moon",
+      "Saturn"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "early_danger_lifted",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_5_4": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:atom",
+   "status": "not_built",
+   "needs": "an atom for a planet in a benefic's divisions (vargas)",
+   "traits": [
+    {
+     "key": "early_danger_lifted",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_5_5": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Moon",
+        "Taurus"
+       ]
+      },
+      {
+       "in_sign": [
+        "Moon",
+        "Gemini"
+       ]
+      },
+      {
+       "in_sign": [
+        "Moon",
+        "Virgo"
+       ]
+      },
+      {
+       "in_sign": [
+        "Moon",
+        "Libra"
+       ]
+      },
+      {
+       "in_sign": [
+        "Moon",
+        "Sagittarius"
+       ]
+      },
+      {
+       "in_sign": [
+        "Moon",
+        "Pisces"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_navamsa": [
+        "Moon",
+        "Taurus"
+       ]
+      },
+      {
+       "in_navamsa": [
+        "Moon",
+        "Gemini"
+       ]
+      },
+      {
+       "in_navamsa": [
+        "Moon",
+        "Virgo"
+       ]
+      },
+      {
+       "in_navamsa": [
+        "Moon",
+        "Libra"
+       ]
+      },
+      {
+       "in_navamsa": [
+        "Moon",
+        "Sagittarius"
+       ]
+      },
+      {
+       "in_navamsa": [
+        "Moon",
+        "Pisces"
+       ]
+      }
+     ]
+    },
+    {
+     "aspected_by": [
+      "Moon",
+      "Venus"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "early_danger_lifted",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false,
+   "note": "division read as the navamsa of any benefic; the tika says sign or navamsa"
+  },
+  "bhava_kutuhalam_c_5_6": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Sun",
+      11
+     ]
+    },
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "kendra": "Jupiter"
+        },
+        {
+         "strong": "Jupiter"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "kendra": "Venus"
+        },
+        {
+         "strong": "Venus"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "kendra": "Mercury"
+        },
+        {
+         "strong": "Mercury"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "early_danger_lifted",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_5_7": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_strong": 1
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "lord_aspected_by": [
+         1,
+         "Sun"
+        ]
+       },
+       {
+        "lord_aspected_by": [
+         1,
+         "Mars"
+        ]
+       },
+       {
+        "lord_aspected_by": [
+         1,
+         "Saturn"
+        ]
+       },
+       {
+        "lord_aspected_by": [
+         1,
+         "Rahu"
+        ]
+       },
+       {
+        "lord_aspected_by": [
+         1,
+         "Ketu"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "lord_aspected_by": [
+      1,
+      "Jupiter"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "long_life",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false,
+   "note": "'all benefics' read through Jupiter alone, since Mercury and Venus seldom aspect together"
+  },
+  "bhava_kutuhalam_c_5_8": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_strong": 1
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "lord_aspected_by": [
+         1,
+         "Sun"
+        ]
+       },
+       {
+        "lord_aspected_by": [
+         1,
+         "Mars"
+        ]
+       },
+       {
+        "lord_aspected_by": [
+         1,
+         "Saturn"
+        ]
+       },
+       {
+        "lord_aspected_by": [
+         1,
+         "Rahu"
+        ]
+       },
+       {
+        "lord_aspected_by": [
+         1,
+         "Ketu"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "lord_aspected_by": [
+      1,
+      "Jupiter"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true,
+   "note": "'all benefics' read through Jupiter alone, so half weight"
+  },
+  "bhava_kutuhalam_c_5_9": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Jupiter",
+      1
+     ]
+    },
+    {
+     "any": [
+      {
+       "dignity": [
+        "Jupiter",
+        "own"
+       ]
+      },
+      {
+       "dignity": [
+        "Jupiter",
+        "exalted"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "early_danger_lifted",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false,
+   "note": "the tika also allows its own navamsa"
+  },
+  "bhava_kutuhalam_c_5_10": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:atom",
+   "status": "not_built",
+   "needs": "an atom for a planet in a benefic's divisions (vargas)",
+   "traits": [
+    {
+     "key": "early_danger_lifted",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_5_11": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Rahu",
+        3
+       ]
+      },
+      {
+       "in_house": [
+        "Rahu",
+        6
+       ]
+      },
+      {
+       "in_house": [
+        "Rahu",
+        11
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Rahu",
+        "Jupiter"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Rahu",
+        "Jupiter"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Rahu",
+        "Venus"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Rahu",
+        "Venus"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Rahu",
+        "Mercury"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Rahu",
+        "Mercury"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "early_danger_lifted",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_5_12": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "dignity": [
+        "Sun",
+        "friend"
+       ]
+      },
+      {
+       "dignity": [
+        "Sun",
+        "own"
+       ]
+      },
+      {
+       "dignity": [
+        "Sun",
+        "exalted"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "dignity": [
+        "Moon",
+        "friend"
+       ]
+      },
+      {
+       "dignity": [
+        "Moon",
+        "own"
+       ]
+      },
+      {
+       "dignity": [
+        "Moon",
+        "exalted"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "dignity": [
+        "Mars",
+        "friend"
+       ]
+      },
+      {
+       "dignity": [
+        "Mars",
+        "own"
+       ]
+      },
+      {
+       "dignity": [
+        "Mars",
+        "exalted"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "dignity": [
+        "Mercury",
+        "friend"
+       ]
+      },
+      {
+       "dignity": [
+        "Mercury",
+        "own"
+       ]
+      },
+      {
+       "dignity": [
+        "Mercury",
+        "exalted"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "dignity": [
+        "Jupiter",
+        "friend"
+       ]
+      },
+      {
+       "dignity": [
+        "Jupiter",
+        "own"
+       ]
+      },
+      {
+       "dignity": [
+        "Jupiter",
+        "exalted"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "dignity": [
+        "Venus",
+        "friend"
+       ]
+      },
+      {
+       "dignity": [
+        "Venus",
+        "own"
+       ]
+      },
+      {
+       "dignity": [
+        "Venus",
+        "exalted"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "dignity": [
+        "Saturn",
+        "friend"
+       ]
+      },
+      {
+       "dignity": [
+        "Saturn",
+        "own"
+       ]
+      },
+      {
+       "dignity": [
+        "Saturn",
+        "exalted"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "early_danger_lifted",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false,
+   "note": "only the second reading (friendly, own or exaltation sign) is coded; the demand that all be strong is not read"
+  },
+  "bhava_kutuhalam_c_15_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_dusthana": 1
+    },
+    {
+     "any": [
+      {
+       "lord_with": [
+        1,
+        "Sun"
+       ]
+      },
+      {
+       "lord_with": [
+        1,
+        "Mars"
+       ]
+      },
+      {
+       "lord_with": [
+        1,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_with": [
+        1,
+        "Rahu"
+       ]
+      },
+      {
+       "lord_with": [
+        1,
+        "Ketu"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "short_lived_joys",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_c_15_2": {
+   "domain": "method",
+   "maps_to": "engine/analysis.py",
+   "status": "partial",
+   "needs": "lord in a dusthana is weighed for each house; the added malefic company is not a separate test",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_c_15_3": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "lord_dignity": [
+       1,
+       "debilitated"
+      ]
+     },
+     {
+      "lord_dignity": [
+       1,
+       "enemy"
+      ]
+     },
+     {
+      "all": [
+       {
+        "lord_dusthana": 1
+       },
+       {
+        "not": {
+         "lord_dignity": [
+          1,
+          "own"
+         ]
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "low_energy",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false,
+   "note": "read for the lagna lord; the Moon-sign lord has no atom"
+  },
+  "bhava_kutuhalam_c_15_4": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "lord_dignity": [
+       1,
+       "debilitated"
+      ]
+     },
+     {
+      "lord_dignity": [
+       1,
+       "enemy"
+      ]
+     },
+     {
+      "all": [
+       {
+        "lord_dusthana": 1
+       },
+       {
+        "not": {
+         "lord_dignity": [
+          1,
+          "own"
+         ]
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "low_energy",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false,
+   "note": "read for the lagna lord"
+  },
+  "bhava_kutuhalam_c_15_5": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "lord_dignity": [
+       1,
+       "exalted"
+      ]
+     },
+     {
+      "lord_dignity": [
+       1,
+       "own"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "contented",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_comforts",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "own divisions not read"
+  },
+  "bhava_kutuhalam_c_15_6": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "lord_dignity": [
+       1,
+       "exalted"
+      ]
+     },
+     {
+      "lord_dignity": [
+       1,
+       "own"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "long_life",
+     "tone": "+"
+    },
+    {
+     "key": "strong_constitution",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_15_7": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_with": [
+        2,
+        "Venus"
+       ]
+      }
+     ]
+    },
+    {
+     "lords_together": [
+      1,
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false,
+   "note": "only the conjunction reading is coded"
+  },
+  "bhava_kutuhalam_c_15_8": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      2
+     ]
+    },
+    {
+     "in_house": [
+      "Sun",
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_15_9": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lords_together": [
+      1,
+      2
+     ]
+    },
+    {
+     "lords_together": [
+      1,
+      4
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_with": [
+        1,
+        "Sun"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "mother_worries",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false,
+   "note": "the exception for an exalted or own-sign planet is not read"
+  },
+  "bhava_kutuhalam_c_15_10": {
+   "domain": "natal",
+   "cond": [
+    {
+     "dusthana": "Jupiter"
+    },
+    {
+     "lord_dusthana": 2
+    }
+   ],
+   "traits": [
+    {
+     "key": "unclear_speech",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_15_11": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        2,
+        9
+       ]
+      },
+      {
+       "lord_in": [
+        2,
+        10
+       ]
+      },
+      {
+       "lord_in": [
+        2,
+        11
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_strong": 2
+      },
+      {
+       "lord_dignity": [
+        2,
+        "exalted"
+       ]
+      },
+      {
+       "lord_dignity": [
+        2,
+        "own"
+       ]
+      },
+      {
+       "lord_dignity": [
+        2,
+        "friend"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "lasting_wealth",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_c_15_12": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "lord_in": [
+       3,
+       3
+      ]
+     },
+     {
+      "lord_in": [
+       3,
+       6
+      ]
+     },
+     {
+      "lord_in": [
+       3,
+       8
+      ]
+     },
+     {
+      "lord_in": [
+       3,
+       12
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "sibling_friction",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true,
+   "note": "many texts call a lord in its own house good for that house; kept as this book's view"
+  },
+  "bhava_kutuhalam_c_15_13": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_with": [
+        3,
+        "Sun"
+       ]
+      },
+      {
+       "lord_with": [
+        3,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_with": [
+        3,
+        "Rahu"
+       ]
+      },
+      {
+       "lord_with": [
+        3,
+        "Ketu"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Mars",
+        "Sun"
+       ]
+      },
+      {
+       "with": [
+        "Mars",
+        "Saturn"
+       ]
+      },
+      {
+       "with": [
+        "Mars",
+        "Rahu"
+       ]
+      },
+      {
+       "with": [
+        "Mars",
+        "Ketu"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "siblings_struggle",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false,
+   "note": "only the reading with malefic company is coded"
+  },
+  "bhava_kutuhalam_c_15_14": {
+   "domain": "natal",
+   "cond": {
+    "lord_in": [
+     3,
+     3
+    ]
+   },
+   "traits": [
+    {
+     "key": "siblings_count",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_15_15": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      4,
+      4
+     ]
+    },
+    {
+     "lords_together": [
+      1,
+      4
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_comforts",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_c_15_16": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_dusthana": 4
+    },
+    {
+     "lords_together": [
+      1,
+      4
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "home_needs_care",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_c_15_17": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py",
+   "status": "not_built",
+   "needs": "a 'subject of concern' list by 4th lord",
+   "data": {
+    "Jupiter": "happiness",
+    "Venus": "ornaments, spouse, vehicles",
+    "Mercury": "ornaments, spouse, vehicles",
+    "Saturn": "comfort from low sources",
+    "Rahu": "comfort from low sources",
+    "Sun": "father",
+    "Moon": "mother",
+    "Mars": "land"
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_c_15_18": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_kendra": 4
+      },
+      {
+       "lord_trikona": 4
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_strong": 4
+      },
+      {
+       "lord_dignity": [
+        4,
+        "exalted"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "the tika makes dignity a second way on its own; the narrower reading is coded"
+  },
+  "bhava_kutuhalam_c_15_19": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      5,
+      6
+     ]
+    },
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "lagna": "Aries"
+        },
+        {
+         "in_sign": [
+          "Mars",
+          "Aries"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Aries"
+        },
+        {
+         "in_sign": [
+          "Mars",
+          "Scorpio"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Taurus"
+        },
+        {
+         "in_sign": [
+          "Venus",
+          "Aries"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Taurus"
+        },
+        {
+         "in_sign": [
+          "Venus",
+          "Scorpio"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Gemini"
+        },
+        {
+         "in_sign": [
+          "Mercury",
+          "Aries"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Gemini"
+        },
+        {
+         "in_sign": [
+          "Mercury",
+          "Scorpio"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Cancer"
+        },
+        {
+         "in_sign": [
+          "Moon",
+          "Aries"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Cancer"
+        },
+        {
+         "in_sign": [
+          "Moon",
+          "Scorpio"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Leo"
+        },
+        {
+         "in_sign": [
+          "Sun",
+          "Aries"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Leo"
+        },
+        {
+         "in_sign": [
+          "Sun",
+          "Scorpio"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Virgo"
+        },
+        {
+         "in_sign": [
+          "Mercury",
+          "Aries"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Virgo"
+        },
+        {
+         "in_sign": [
+          "Mercury",
+          "Scorpio"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Libra"
+        },
+        {
+         "in_sign": [
+          "Venus",
+          "Aries"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Libra"
+        },
+        {
+         "in_sign": [
+          "Venus",
+          "Scorpio"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Scorpio"
+        },
+        {
+         "in_sign": [
+          "Mars",
+          "Aries"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Scorpio"
+        },
+        {
+         "in_sign": [
+          "Mars",
+          "Scorpio"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Sagittarius"
+        },
+        {
+         "in_sign": [
+          "Jupiter",
+          "Aries"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Sagittarius"
+        },
+        {
+         "in_sign": [
+          "Jupiter",
+          "Scorpio"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Capricorn"
+        },
+        {
+         "in_sign": [
+          "Saturn",
+          "Aries"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Capricorn"
+        },
+        {
+         "in_sign": [
+          "Saturn",
+          "Scorpio"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Aquarius"
+        },
+        {
+         "in_sign": [
+          "Saturn",
+          "Aries"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Aquarius"
+        },
+        {
+         "in_sign": [
+          "Saturn",
+          "Scorpio"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Pisces"
+        },
+        {
+         "in_sign": [
+          "Jupiter",
+          "Aries"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Pisces"
+        },
+        {
+         "in_sign": [
+          "Jupiter",
+          "Scorpio"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_15_20": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_dignity": [
+      5,
+      "debilitated"
+     ]
+    },
+    {
+     "lord_dusthana": 5
+    },
+    {
+     "any": [
+      {
+       "lord_with": [
+        5,
+        "Sun"
+       ]
+      },
+      {
+       "lord_with": [
+        5,
+        "Mars"
+       ]
+      },
+      {
+       "lord_with": [
+        5,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_with": [
+        5,
+        "Rahu"
+       ]
+      },
+      {
+       "lord_with": [
+        5,
+        "Ketu"
+       ]
+      }
+     ]
+    },
+    {
+     "in_house": [
+      "Ketu",
+      5
+     ]
+    },
+    {
+     "in_house": [
+      "Mercury",
+      5
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "few_children",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_15_21": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_dignity": [
+      5,
+      "debilitated"
+     ]
+    },
+    {
+     "in_house": [
+      "Mercury",
+      5
+     ]
+    },
+    {
+     "in_house": [
+      "Saturn",
+      5
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "few_children",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false,
+   "note": "'not aspecting the 5th' not read"
+  },
+  "bhava_kutuhalam_c_15_22": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      9,
+      1
+     ]
+    },
+    {
+     "lord_dignity": [
+      5,
+      "debilitated"
+     ]
+    },
+    {
+     "in_house": [
+      "Ketu",
+      5
+     ]
+    },
+    {
+     "in_house": [
+      "Mercury",
+      5
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "child_timing",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_15_23": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_kendra": 5
+      },
+      {
+       "lord_trikona": 5
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_with": [
+        5,
+        "Jupiter"
+       ]
+      },
+      {
+       "lord_with": [
+        5,
+        "Venus"
+       ]
+      },
+      {
+       "lord_with": [
+        5,
+        "Mercury"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    },
+    {
+     "key": "child_timing",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_15_24": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:atom",
+   "status": "not_built",
+   "needs": "an atom for a lord in odd or even signs",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_15_25": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        6,
+        1
+       ]
+      },
+      {
+       "lord_in": [
+        6,
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "lord_with": [
+         6,
+         "Sun"
+        ]
+       },
+       {
+        "lord_with": [
+         6,
+         "Mars"
+        ]
+       },
+       {
+        "lord_with": [
+         6,
+         "Saturn"
+        ]
+       },
+       {
+        "lord_with": [
+         6,
+         "Rahu"
+        ]
+       },
+       {
+        "lord_with": [
+         6,
+         "Ketu"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_15_26": {
+   "domain": "method",
+   "maps_to": "engine/analysis.py",
+   "status": "not_built",
+   "needs": "house lord with karaka and 6th lord together in a dusthana, per relative",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_15_27": {
+   "domain": "method",
+   "maps_to": "engine/analysis.py",
+   "status": "not_built",
+   "needs": "body place by planet for sores",
+   "data": {
+    "Sun": "head",
+    "Moon": "face",
+    "Mars": "throat",
+    "Mercury": "navel",
+    "Jupiter": "nose",
+    "Venus": "feet, eyes",
+    "Saturn": "belly",
+    "Rahu": "belly",
+    "Ketu": "belly"
+   },
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_15_28": {
+   "domain": "method",
+   "maps_to": "engine/analysis.py",
+   "status": "not_built",
+   "needs": "named lords of the 1st and 6th joined with Moon, Rahu or Saturn",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_15_29": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_dusthana": 7
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "lord_dignity": [
+         7,
+         "exalted"
+        ]
+       },
+       {
+        "lord_dignity": [
+         7,
+         "own"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_15_30": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Venus",
+      7
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "passionate",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false,
+   "note": "only the first half is coded"
+  },
+  "bhava_kutuhalam_c_15_31": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      7,
+      4
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_in": [
+        1,
+        1
+       ]
+      },
+      {
+       "lord_in": [
+        1,
+        7
+       ]
+      },
+      {
+       "lord_in": [
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_15_32": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:atom",
+   "status": "not_built",
+   "needs": "count of planets in a house aspected by its lord",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_15_33": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_dignity": [
+        7,
+        "exalted"
+       ]
+      },
+      {
+       "lord_dignity": [
+        7,
+        "own"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_kendra": 7
+      },
+      {
+       "lord_trikona": 7
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "any": [
+        {
+         "lord_with": [
+          7,
+          "Jupiter"
+         ]
+        },
+        {
+         "lord_with": [
+          7,
+          "Venus"
+         ]
+        },
+        {
+         "lord_with": [
+          7,
+          "Mercury"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "lord_aspected_by": [
+          7,
+          "Jupiter"
+         ]
+        },
+        {
+         "lord_aspected_by": [
+          7,
+          "Venus"
+         ]
+        },
+        {
+         "lord_aspected_by": [
+          7,
+          "Mercury"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_timing",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_c_15_34": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_with": [
+        8,
+        "Sun"
+       ]
+      },
+      {
+       "lord_with": [
+        8,
+        "Mars"
+       ]
+      },
+      {
+       "lord_with": [
+        8,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_with": [
+        8,
+        "Rahu"
+       ]
+      },
+      {
+       "lord_with": [
+        8,
+        "Ketu"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_with": [
+        1,
+        "Sun"
+       ]
+      },
+      {
+       "lord_with": [
+        1,
+        "Mars"
+       ]
+      },
+      {
+       "lord_with": [
+        1,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_with": [
+        1,
+        "Rahu"
+       ]
+      },
+      {
+       "lord_with": [
+        1,
+        "Ketu"
+       ]
+      }
+     ]
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "any": [
+         {
+          "lord_aspected_by": [
+           8,
+           "Jupiter"
+          ]
+         },
+         {
+          "lord_aspected_by": [
+           8,
+           "Venus"
+          ]
+         },
+         {
+          "lord_aspected_by": [
+           8,
+           "Mercury"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "lord_aspected_by": [
+           1,
+           "Jupiter"
+          ]
+         },
+         {
+          "lord_aspected_by": [
+           1,
+           "Venus"
+          ]
+         },
+         {
+          "lord_aspected_by": [
+           1,
+           "Mercury"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_15_35": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_with": [
+        8,
+        "Sun"
+       ]
+      },
+      {
+       "lord_with": [
+        8,
+        "Mars"
+       ]
+      },
+      {
+       "lord_with": [
+        8,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_with": [
+        8,
+        "Rahu"
+       ]
+      },
+      {
+       "lord_with": [
+        8,
+        "Ketu"
+       ]
+      }
+     ]
+    },
+    {
+     "lord_weak": 8
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "lord_dignity": [
+         8,
+         "exalted"
+        ]
+       },
+       {
+        "lord_dignity": [
+         8,
+         "own"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false,
+   "note": "weak includes combust"
+  },
+  "bhava_kutuhalam_c_15_36": {
+   "domain": "method",
+   "maps_to": "engine/analysis.py",
+   "status": "not_built",
+   "needs": "held back on purpose: death is never forecast",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_15_37": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_kendra": 8
+      },
+      {
+       "lord_trikona": 8
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_dignity": [
+        8,
+        "exalted"
+       ]
+      },
+      {
+       "lord_dignity": [
+        8,
+        "own"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "long_life",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_15_38": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "benefic_in": 9
+     },
+     {
+      "house_aspected_by_benefic": 9
+     },
+     {
+      "lord_in": [
+       9,
+       9
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true,
+   "note": "counted from the lagna; the 9th from the Moon and the lord's aspect are not read; half weight because the test is wide"
+  },
+  "bhava_kutuhalam_c_15_39": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "in_house": [
+         "Sun",
+         3
+        ]
+       },
+       {
+        "strong": "Sun"
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "in_house": [
+         "Moon",
+         3
+        ]
+       },
+       {
+        "strong": "Moon"
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "in_house": [
+         "Mars",
+         3
+        ]
+       },
+       {
+        "strong": "Mars"
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "in_house": [
+         "Mercury",
+         3
+        ]
+       },
+       {
+        "strong": "Mercury"
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "in_house": [
+         "Jupiter",
+         3
+        ]
+       },
+       {
+        "strong": "Jupiter"
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "in_house": [
+         "Venus",
+         3
+        ]
+       },
+       {
+        "strong": "Venus"
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "in_house": [
+         "Saturn",
+         3
+        ]
+       },
+       {
+        "strong": "Saturn"
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "in_house": [
+         "Jupiter",
+         1
+        ]
+       },
+       {
+        "strong": "Jupiter"
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "in_house": [
+         "Jupiter",
+         5
+        ]
+       },
+       {
+        "strong": "Jupiter"
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "full aspects: any planet from the 3rd, only Jupiter from the 5th and lagna"
+  },
+  "bhava_kutuhalam_c_15_40": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "in_house": [
+         "Sun",
+         9
+        ]
+       },
+       {
+        "dignity": [
+         "Sun",
+         "exalted"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "in_house": [
+         "Moon",
+         9
+        ]
+       },
+       {
+        "dignity": [
+         "Moon",
+         "exalted"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "in_house": [
+         "Mars",
+         9
+        ]
+       },
+       {
+        "dignity": [
+         "Mars",
+         "exalted"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "in_house": [
+         "Mercury",
+         9
+        ]
+       },
+       {
+        "dignity": [
+         "Mercury",
+         "exalted"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "in_house": [
+         "Jupiter",
+         9
+        ]
+       },
+       {
+        "dignity": [
+         "Jupiter",
+         "exalted"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "in_house": [
+         "Venus",
+         9
+        ]
+       },
+       {
+        "dignity": [
+         "Venus",
+         "exalted"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "in_house": [
+         "Saturn",
+         9
+        ]
+       },
+       {
+        "dignity": [
+         "Saturn",
+         "exalted"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    },
+    {
+     "key": "virtuous",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "the ruler half needs a ruling family"
+  },
+  "bhava_kutuhalam_c_15_41": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Jupiter",
+      9
+     ]
+    },
+    {
+     "in_house": [
+      "Venus",
+      9
+     ]
+    },
+    {
+     "in_house": [
+      "Mercury",
+      9
+     ]
+    },
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "lagna": "Aries"
+        },
+        {
+         "aspected_by": [
+          "Jupiter",
+          "Sun"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Pisces"
+        },
+        {
+         "aspected_by": [
+          "Jupiter",
+          "Moon"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Cancer"
+        },
+        {
+         "aspected_by": [
+          "Jupiter",
+          "Mars"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Sagittarius"
+        },
+        {
+         "aspected_by": [
+          "Jupiter",
+          "Mars"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Virgo"
+        },
+        {
+         "aspected_by": [
+          "Jupiter",
+          "Saturn"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Libra"
+        },
+        {
+         "aspected_by": [
+          "Jupiter",
+          "Saturn"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "virtuous",
+     "tone": "+"
+    },
+    {
+     "key": "advisor",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "strength of all three not demanded, as they cannot all hold dignity in one sign"
+  },
+  "bhava_kutuhalam_c_15_42": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "lord_dignity": [
+       9,
+       "debilitated"
+      ]
+     },
+     {
+      "lord_dignity": [
+       9,
+       "enemy"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "the combust case is not read"
+  },
+  "bhava_kutuhalam_c_15_43": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "lord_dignity": [
+       10,
+       "debilitated"
+      ]
+     },
+     {
+      "all": [
+       {
+        "lord_dusthana": 10
+       },
+       {
+        "not": {
+         "any": [
+          {
+           "lord_dignity": [
+            10,
+            "exalted"
+           ]
+          },
+          {
+           "lord_dignity": [
+            10,
+            "own"
+           ]
+          }
+         ]
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    },
+    {
+     "key": "career_changes",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_c_15_44": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_kendra": 10
+      },
+      {
+       "lord_trikona": 10
+      }
+     ]
+    },
+    {
+     "lord_strong": 10
+    },
+    {
+     "any": [
+      {
+       "lord_aspected_by": [
+        10,
+        "Mercury"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        10,
+        "Jupiter"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_fine_things",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "the tika adds Venus"
+  },
+  "bhava_kutuhalam_c_15_45": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "lord_kendra": 10
+     },
+     {
+      "lord_trikona": 10
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "public_service",
+     "tone": "+"
+    },
+    {
+     "key": "good_host",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_c_15_46": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:atom",
+   "status": "not_built",
+   "needs": "a source-of-livelihood list by planet in the 10th",
+   "data": {
+    "Sun": "father",
+    "Moon": "mother",
+    "Mars": "opponents",
+    "Mercury": "friends",
+    "Jupiter": "brothers",
+    "Venus": "wife",
+    "Saturn": "son"
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_c_15_47": {
+   "domain": "method",
+   "maps_to": "engine/career_fit.py",
+   "status": "partial",
+   "needs": "names the kind of work from the navamsa lord; the text's own list for each planet is not matched item by item",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_c_15_48": {
+   "domain": "method",
+   "maps_to": "engine/career_fit.py",
+   "status": "not_built",
+   "needs": "sign relation of the 10th lord's navamsa lord",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_c_15_49": {
+   "domain": "natal",
+   "cond": {
+    "lord_kendra": 11
+   },
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_c_15_50": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "lord_dignity": [
+       11,
+       "debilitated"
+      ]
+     },
+     {
+      "lord_dusthana": 11
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "fluctuating_wealth",
+     "tone": "-"
+    },
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_c_15_51": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "in_house": [
+       "Sun",
+       11
+      ]
+     },
+     {
+      "aspects_house": [
+       "Sun",
+       11
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "the verse also names gain through thieves (kept apart, held back)"
+  },
+  "bhava_kutuhalam_c_15_52": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "in_house": [
+       "Sun",
+       11
+      ]
+     },
+     {
+      "aspects_house": [
+       "Sun",
+       11
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "questionable_means",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_15_53": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "in_house": [
+       "Moon",
+       11
+      ]
+     },
+     {
+      "aspects_house": [
+       "Moon",
+       11
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "gains_through_women",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "water goods have no trait of their own"
+  },
+  "bhava_kutuhalam_c_15_54": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "in_house": [
+       "Mars",
+       11
+      ]
+     },
+     {
+      "aspects_house": [
+       "Mars",
+       11
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "gains_from_property",
+     "tone": "+"
+    },
+    {
+     "key": "technical_work",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_c_15_55": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "in_house": [
+       "Mercury",
+       11
+      ]
+     },
+     {
+      "aspects_house": [
+       "Mercury",
+       11
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "craft_skills",
+     "tone": "+"
+    },
+    {
+     "key": "writing_skill",
+     "tone": "+"
+    },
+    {
+     "key": "business_minded",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_c_15_56": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "in_house": [
+       "Jupiter",
+       11
+      ]
+     },
+     {
+      "aspects_house": [
+       "Jupiter",
+       11
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "gains_from_religious_work",
+     "tone": "+"
+    },
+    {
+     "key": "gains_from_property",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_c_15_57": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "in_house": [
+       "Venus",
+       11
+      ]
+     },
+     {
+      "aspects_house": [
+       "Venus",
+       11
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "eloquent",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "the verse's other source is held back separately"
+  },
+  "bhava_kutuhalam_c_15_58": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "in_house": [
+       "Venus",
+       11
+      ]
+     },
+     {
+      "aspects_house": [
+       "Venus",
+       11
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "questionable_means",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_15_59": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "in_house": [
+       "Saturn",
+       11
+      ]
+     },
+     {
+      "aspects_house": [
+       "Saturn",
+       11
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "gains_from_property",
+     "tone": "+"
+    },
+    {
+     "key": "technical_work",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "the OCR also shows 'vyasana' (addictions), which the tika reads as gambling houses; left out as unsure"
+  },
+  "bhava_kutuhalam_c_15_60": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:atom",
+   "status": "not_built",
+   "needs": "count of planets in or aspecting a house",
+   "traits": [
+    {
+     "key": "multiple_income",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_c_15_61": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "in_house": [
+       "Jupiter",
+       12
+      ]
+     },
+     {
+      "in_house": [
+       "Venus",
+       12
+      ]
+     },
+     {
+      "in_house": [
+       "Mercury",
+       12
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true,
+   "note": "other books read benefics in the 12th as spending on good causes"
+  },
+  "bhava_kutuhalam_c_15_62": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "in_house": [
+       "Sun",
+       12
+      ]
+     },
+     {
+      "in_house": [
+       "Mars",
+       12
+      ]
+     },
+     {
+      "in_house": [
+       "Saturn",
+       12
+      ]
+     },
+     {
+      "in_house": [
+       "Rahu",
+       12
+      ]
+     },
+     {
+      "in_house": [
+       "Ketu",
+       12
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "high_expenses",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_c_15_63": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      12
+     ]
+    },
+    {
+     "paksha": "krishna"
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Moon",
+        "Sun"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Mars"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Moon",
+        "Mars"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "losses_through_authority",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "fines and taxes are our words for 'the king takes it'"
+  },
+  "bhava_kutuhalam_c_16_1": {
+   "domain": "method",
+   "maps_to": "engine/chart.py",
+   "status": "built",
+   "data": {
+    "Sun": 6,
+    "Moon": 10,
+    "Mars": 7,
+    "Rahu": 18,
+    "Jupiter": 16,
+    "Saturn": 19,
+    "Mercury": 17,
+    "Ketu": 7,
+    "Venus": 20
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_c_16_2": {
+   "domain": "method",
+   "maps_to": "engine/chart.py",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_c_16_3": {
+   "domain": "method",
+   "maps_to": "engine/chart.py",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_c_16_4": {
+   "domain": "method",
+   "maps_to": "engine/chart.py",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_c_16_5": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Sun"
+    }
+   ],
+   "traits": [
+    {
+     "key": "worrier",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_16_6": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Moon"
+    },
+    {
+     "strong": "Moon"
+    }
+   ],
+   "traits": [
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_pleasures",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_fine_things",
+     "tone": "+"
+    },
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "strength added from the chapter's own rule 16.24 (a weak lord gives little)"
+  },
+  "bhava_kutuhalam_c_16_7": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Mars"
+    }
+   ],
+   "traits": [
+    {
+     "key": "worrier",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_16_8": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Rahu"
+    }
+   ],
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "authority_friction",
+     "tone": "-"
+    },
+    {
+     "key": "easily_confused",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_16_9": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Jupiter"
+    },
+    {
+     "strong": "Jupiter"
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "many_friends",
+     "tone": "+"
+    },
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "strength added from the chapter's own rule 16.24 (a weak lord gives little)"
+  },
+  "bhava_kutuhalam_c_16_10": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Saturn"
+    }
+   ],
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_16_11": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Mercury"
+    },
+    {
+     "strong": "Mercury"
+    }
+   ],
+   "traits": [
+    {
+     "key": "enjoys_good_food",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "owns_property",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "strength added from the chapter's own rule 16.24 (a weak lord gives little); the verse's spouse and children lines left out"
+  },
+  "bhava_kutuhalam_c_16_12": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Ketu"
+    }
+   ],
+   "traits": [
+    {
+     "key": "worrier",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_16_13": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Venus"
+    },
+    {
+     "strong": "Venus"
+    }
+   ],
+   "traits": [
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_comforts",
+     "tone": "+"
+    },
+    {
+     "key": "musical",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "has_support",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "strength added from the chapter's own rule 16.24 (a weak lord gives little)"
+  },
+  "bhava_kutuhalam_c_16_14": {
+   "domain": "period",
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "dasha": "Sun"
+       },
+       {
+        "dignity": [
+         "Sun",
+         "exalted"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Moon"
+       },
+       {
+        "dignity": [
+         "Moon",
+         "exalted"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Mars"
+       },
+       {
+        "dignity": [
+         "Mars",
+         "exalted"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Mercury"
+       },
+       {
+        "dignity": [
+         "Mercury",
+         "exalted"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Jupiter"
+       },
+       {
+        "dignity": [
+         "Jupiter",
+         "exalted"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Venus"
+       },
+       {
+        "dignity": [
+         "Venus",
+         "exalted"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Saturn"
+       },
+       {
+        "dignity": [
+         "Saturn",
+         "exalted"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_fine_things",
+     "tone": "+"
+    },
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    },
+    {
+     "key": "overcomes_rivals",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "king-like rank and union with a fine woman left out"
+  },
+  "bhava_kutuhalam_c_16_15": {
+   "domain": "period",
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "dasha": "Sun"
+       },
+       {
+        "dignity": [
+         "Sun",
+         "own"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Moon"
+       },
+       {
+        "dignity": [
+         "Moon",
+         "own"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Mars"
+       },
+       {
+        "dignity": [
+         "Mars",
+         "own"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Mercury"
+       },
+       {
+        "dignity": [
+         "Mercury",
+         "own"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Jupiter"
+       },
+       {
+        "dignity": [
+         "Jupiter",
+         "own"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Venus"
+       },
+       {
+        "dignity": [
+         "Venus",
+         "own"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Saturn"
+       },
+       {
+        "dignity": [
+         "Saturn",
+         "own"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_fine_things",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "overcomes_rivals",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "the verse's new woman left out"
+  },
+  "bhava_kutuhalam_c_16_16": {
+   "domain": "period",
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "dasha": "Sun"
+       },
+       {
+        "dignity": [
+         "Sun",
+         "friend"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Moon"
+       },
+       {
+        "dignity": [
+         "Moon",
+         "friend"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Mars"
+       },
+       {
+        "dignity": [
+         "Mars",
+         "friend"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Mercury"
+       },
+       {
+        "dignity": [
+         "Mercury",
+         "friend"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Jupiter"
+       },
+       {
+        "dignity": [
+         "Jupiter",
+         "friend"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Venus"
+       },
+       {
+        "dignity": [
+         "Venus",
+         "friend"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Saturn"
+       },
+       {
+        "dignity": [
+         "Saturn",
+         "friend"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "happy_family",
+     "tone": "+"
+    },
+    {
+     "key": "has_support",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_c_16_17": {
+   "domain": "period",
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "dasha": "Sun"
+       },
+       {
+        "dignity": [
+         "Sun",
+         "enemy"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Moon"
+       },
+       {
+        "dignity": [
+         "Moon",
+         "enemy"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Mars"
+       },
+       {
+        "dignity": [
+         "Mars",
+         "enemy"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Mercury"
+       },
+       {
+        "dignity": [
+         "Mercury",
+         "enemy"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Jupiter"
+       },
+       {
+        "dignity": [
+         "Jupiter",
+         "enemy"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Venus"
+       },
+       {
+        "dignity": [
+         "Venus",
+         "enemy"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Saturn"
+       },
+       {
+        "dignity": [
+         "Saturn",
+         "enemy"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "restless",
+     "tone": "-"
+    },
+    {
+     "key": "worrier",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "bodily thinness in the verse left out"
+  },
+  "bhava_kutuhalam_c_16_18": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha_lord_of": 6
+    },
+    {
+     "lord_weak": 6
+    }
+   ],
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "low_status",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_c_16_19": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha_lord_of": 6
+    },
+    {
+     "lord_weak": 6
+    }
+   ],
+   "traits": [
+    {
+     "key": "low_energy",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_16_20": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha_lord_of": 8
+    }
+   ],
+   "traits": [
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_16_21": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha_lord_of": 12
+    }
+   ],
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_16_22": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha_lord_of": 7
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_16_23": {
+   "domain": "period",
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "dasha": "Moon"
+       },
+       {
+        "combust": "Moon"
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Mars"
+       },
+       {
+        "combust": "Mars"
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Mercury"
+       },
+       {
+        "combust": "Mercury"
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Jupiter"
+       },
+       {
+        "combust": "Jupiter"
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Venus"
+       },
+       {
+        "combust": "Venus"
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Saturn"
+       },
+       {
+        "combust": "Saturn"
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "authority_friction",
+     "tone": "-"
+    },
+    {
+     "key": "low_status",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_c_16_24": {
+   "domain": "period",
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "dasha": "Moon"
+       },
+       {
+        "combust": "Moon"
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Mars"
+       },
+       {
+        "combust": "Mars"
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Mercury"
+       },
+       {
+        "combust": "Mercury"
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Jupiter"
+       },
+       {
+        "combust": "Jupiter"
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Venus"
+       },
+       {
+        "combust": "Venus"
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Saturn"
+       },
+       {
+        "combust": "Saturn"
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "low_energy",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_16_25": {
+   "domain": "method",
+   "maps_to": "engine/summary_engine.py",
+   "status": "not_built",
+   "needs": "Moon's strength on the date the period starts",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_c_16_26": {
+   "domain": "method",
+   "maps_to": "engine/coded_weigh.py",
+   "status": "partial",
+   "needs": "single rules ask for a strong or weak lord; there is no three-step scale",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_c_16_27": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha_lord_of": 1
+    },
+    {
+     "lord_strong": 1
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "strong lord added from 16.24 and 16.27"
+  },
+  "bhava_kutuhalam_c_16_28": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha_lord_of": 2
+    }
+   ],
+   "traits": [
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_16_29": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha_lord_of": 3
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_16_30": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha_lord_of": 4
+    },
+    {
+     "lord_strong": 4
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "strong lord added from 16.24 and 16.27"
+  },
+  "bhava_kutuhalam_c_16_31": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha_lord_of": 5
+    },
+    {
+     "lord_strong": 5
+    }
+   ],
+   "traits": [
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "strong lord added from 16.24 and 16.27"
+  },
+  "bhava_kutuhalam_c_16_32": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha_lord_of": 6
+    }
+   ],
+   "traits": [
+    {
+     "key": "worrier",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_16_33": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha_lord_of": 7
+    }
+   ],
+   "traits": [
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_16_34": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha_lord_of": 8
+    }
+   ],
+   "traits": [
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_16_35": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha_lord_of": 9
+    },
+    {
+     "lord_strong": 9
+    }
+   ],
+   "traits": [
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "virtuous",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "strong lord added from 16.24 and 16.27"
+  },
+  "bhava_kutuhalam_c_16_36": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha_lord_of": 10
+    },
+    {
+     "lord_strong": 10
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "strong lord added from 16.24 and 16.27"
+  },
+  "bhava_kutuhalam_c_16_37": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha_lord_of": 11
+    },
+    {
+     "lord_strong": 11
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "strong lord added from 16.24 and 16.27"
+  },
+  "bhava_kutuhalam_c_16_38": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha_lord_of": 12
+    }
+   ],
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_c_16_39": {
+   "domain": "method",
+   "maps_to": "engine/coded_weigh.py",
+   "status": "partial",
+   "needs": "used as the strength condition on 16.25-26; benefic divisions not read",
+   "weight": 1.0,
+   "advisable": true
+  }
+ }
+}
