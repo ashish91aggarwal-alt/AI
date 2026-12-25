@@ -118,3 +118,9 @@
 - Overlays that just appear read static: 0.96→1 scale-in over 0.2 s and 0.25 s caption fades lift motion to 4.
 - Melancholic piano from the CC0 lofi track: asetrate ×0.89 + lowpass 3.5 kHz + aecho 90|160 ms. Pink-noise riser needs a≈0.6 or it measures as silence after loudnorm.
 - Text-over-photo lists: a busy prop photo fights the text; desaturate (~0.65), blur (~6 px) and add a dark warm wash so the list reads calm like the reference (DglTF87SunY, 2026-12-24).
+
+## Quality notes: line-art mind animation (2026-12-25 preview DglW10XP0pg)
+- Draw the line art at 1080x1920, then scale it 1.32x and crop around the head, so the head fills about 80% of the height. Use 26+ hair strands, 1-2 px wide, with a sine wobble (x += 14*sin(y/90+i)).
+- Put the fire at the temple, between the eye and the ear, not at the back of the head.
+- Put a caption that sits over hair on a blurred dark band (alpha 200, blur 30). Caveat at 66 px fits one line.
+- Smoke drawn as round puffs scores motion 3. Draw curly strokes instead.

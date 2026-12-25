@@ -525,6 +525,7 @@ Caption (shortest): 'Kuch aansu aag bujhane ke liye hote hain.'
 Audio: ambient hum, fades out
 Cost 0, code-drawn
 ```
+Preview: ready (nightly 2026-12-25), tarot-talk/previews/DglW10XP0pg/. Scores 4/4/3/4/4/3/4. Gap: the smoke reads as puffs, not wisps.
 
 ## Same loving reaction, flipping captions → tarot-talk
 Source: https://www.instagram.com/reel/Dd_wQsMvgz2/
