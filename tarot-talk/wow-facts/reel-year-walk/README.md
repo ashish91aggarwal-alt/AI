@@ -6,3 +6,9 @@ Colour alone did not carry the meaning, so hardship and comfort are shown happen
 
 ## Climb version (Ashish, 25 Dec, 4:20 PM IST: "Instead of drowned area, shani time can be shown as hardship, effort complaint, slow")
 `climb.py` replaces the storm. Hard years are a steep, dusty climb behind a cracked stone ball, with complaints (KAB TAK?, AUR KITNA?, THAK GAYE) hanging in rusted iron. In the exchanged years the path is level, a garden, and the load becomes a ball of marigolds. Stills 1, 7, 2, 3, 6, 5. For the moving shot: the camera must be slow and laboured on the climbs and glide in the garden.
+
+## Moving preview (Ashish, 25 Dec: "Go / Optimize the process without loosi g qualitu", then "Have details like these" with a picture of carved black stone, gold flame-work and brass lamps)
+- `textures.py` paints the stone, earth and metal pictures, `ornate.py` models the carving (flame scrolls, lotus, beads, turned pillars), `film.py` is the world plus the whole camera, stone and word timeline (`film()`).
+- `film.py W H SPP outdir from:to:step 24` renders missing frames only. `go.sh 0` and `go.sh 1` run side by side, every 16th frame first, so faults show early. Paths point at `/tmp/yr`; run `textures.py` there first, with the carpets from `../reel-two-havelis/carpet.py`.
+- Speed: patterns are pictures instead of live noise, bounced light uses plain colours, each shot keeps only the lamps and gates it can meet, and the slow closing aerial is rendered every 4th frame and filled in by motion. Samples and size stay the same.
+- `edit/plan.py` holds the voice times and captions; change `ST` when Sakshi's voice comes in.
