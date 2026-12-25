@@ -10,3 +10,5 @@ Work in `/tmp/hv` (paths in the scripts point there). Needs `pip install bpy` fo
 
 New voice: replace `g0.wav` to `g4.wav`, set `ST` and `END` in `plan.py`, and move the camera keys in `shot.py` (`camera`) to match.
 Music and water are the ones used in `../reel-672/`.
+
+Open for the full reel (second review): the bottom knob of the lantern looks faceted from close (more segments in `lantern`), a plain block sticks out of the right pillar at the end (the side blocks "where the arches begin" in `world.py`), finer marble on the walls, slightly softer arrival at 11.5-12.5 s, and the closing lines with the link-in-bio CTA.

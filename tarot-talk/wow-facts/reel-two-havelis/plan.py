@@ -6,7 +6,7 @@ CAP=[["Aapke sabse ~mushkil~ waqt mein","*sukh* kitne din rukega?"],
 ["~Shani~ ki mahadasha mein","*Shukra 3 saal 2 mahine*\nrukta hai"],
 ["Aur *Shukra* ki mahadasha mein","~Shani~ bhi"],
 ["poore ~3 saal 2 mahine~\nrukta hai"],
-["Dono *bilkul barabar* hain","Na ek din kam, na zyada"]]
+["Dono *bilkul barabar* hain","Ek din bhi kam ya zyada nahi"]]
 cap=[]
 for s,d,c in zip(ST,D,CAP):
     n=[len(x.replace('*','').replace('~',''))+3 for x in c]; t=s
