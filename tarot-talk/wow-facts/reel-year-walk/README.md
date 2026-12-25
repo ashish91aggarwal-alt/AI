@@ -9,6 +9,8 @@ Colour alone did not carry the meaning, so hardship and comfort are shown happen
 
 ## Moving preview (Ashish, 25 Dec: "Go / Optimize the process without loosi g qualitu", then "Have details like these" with a picture of carved black stone, gold flame-work and brass lamps)
 - `textures.py` paints the stone, earth and metal pictures, `ornate.py` models the carving (flame scrolls, lotus, beads, turned pillars), `film.py` is the world plus the whole camera, stone and word timeline (`film()`).
-- `film.py W H SPP outdir from:to:step 24` renders missing frames only. `go.sh 0` and `go.sh 1` run side by side, every 16th frame first, so faults show early. Paths point at `/tmp/yr`; run `textures.py` there first, with the carpets from `../reel-two-havelis/carpet.py`.
+- `film.py W H SPP outdir from:to:step 24` renders missing frames only. `go5.sh 0 999999` and `go5.sh 1 999999` run side by side, every 16th frame first, so faults show early. Paths point at `/tmp/yr`; run `textures.py` there first, with the carpets from `../reel-two-havelis/carpet.py`.
 - Speed: patterns are pictures instead of live noise, bounced light uses plain colours, each shot keeps only the lamps and gates it can meet, and the slow closing aerial is rendered every 4th frame and filled in by motion. Samples and size stay the same.
 - `edit/plan.py` holds the voice times and captions; change `ST` when Sakshi's voice comes in.
+- `join.py dir out.mp4 24 864` joins the frames and fills the skipped ones by motion. Alone on the machine a 720x1280 frame takes 10 to 17 s at 8 samples (climb.py: 24 s, with less detail).
+- Sent 25 Dec 2026: `year-walk-preview-v1.mp4`, 36 s, guide voice. To better in the full version: last sky words "3 SAAL 2 MAHINE" are pale, lawn tiles show from above.

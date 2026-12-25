@@ -238,8 +238,10 @@ RUST = m_word('rust', (.85, .40, .15), (.45, .20, .09), .34)
 for tx, k, yb, dx, dz, sz in (('KAB TAK?', 0, 1.5, 0, 3.05, .50), ('THAK GAYE', 0, 3.52, 0, 3.15, .46), ('AUR KITNA?', 0, 4.78, 0, 4.02, .40), ('KAB TAK?', 1, 13.5, 0, 3.05, .50), ('AUR KITNA?', 1, 15.5, 0, 3.05, .46)):
     y = yb * BAY; label(tx, sz * 1.1, RUST, Matrix.Translation((PATH[k]['x'] + dx, y, hp(k, y) + dz)) @ Matrix.Rotation(math.radians(97), 4, 'X') @ Matrix.Rotation(.05 * (-1) ** int(yb), 4, 'Y'), .05) if tx != 'THAK GAYE' else label(tx, sz * 1.1, RUST, Matrix.Translation((PATH[k]['x'], y, hp(k, y) + dz)) @ Matrix.Rotation(-pi / 2 + .1, 4, 'Z') @ Matrix.Rotation(math.radians(97), 4, 'X'), .05)
 for q, a, mat, y in ((PATH[0], 'SUKH', GOLDM, PATH[0]['b'] * BAY + 7.4), (PATH[1], 'MUSHKIL', STEEL, (PATH[1]['a'] + PATH[1]['b']) / 2 * BAY + 2.2)):
-    tl = Matrix.Rotation(math.radians(35), 4, 'X'); g_ = hp(PATH.index(q), y); z = 6.5 + g_; cx = q['x'] + (-1.2 if q['x'] == 0 else 1.0)
-    for dy, tx, sz in ((0, a, 3.3), (-3.9, '3 SAAL 2 MAHINE', 1.72)): LONG.append(label(tx, sz, mat, Matrix.Translation((cx, y + dy - 6.5 * (y + dy + 34) / (58 - g_), z)) @ tl))
+    tl = Matrix.Rotation(math.radians(35), 4, 'X'); g_ = hp(PATH.index(q), y); z = 6.5 + g_; cx = q['x'] + (2.5 if q['x'] == 0 else -.6)
+    for dy, tx, sz in ((0, a, 3.9), (-4.3, '3 SAAL 2 MAHINE', 1.85)): LONG.append(label(tx, sz, mat, Matrix.Translation((cx, y + dy - 6.5 * (y + dy + 34) / (58 - g_), z)) @ tl))
+for q, a, b, x_ in ((PATH[0], 'SHANI', '19 SAAL', 1.2), (PATH[1], 'SHUKRA', '20 SAAL', -.3)):   # headings over each road, for the view from above
+    for tx, sz, y in ((a, 4.6, 80), (b, 3.0, 73.2)): m_ = .8 if a == 'SHANI' else 1; LONG.append(label(tx, sz * m_, GOLDM, Matrix.Translation((SEP / 2 + (q['x'] + x_ - SEP / 2) * m_, -2 + (y - 20) * m_, 64 - 38 * m_)) @ Matrix.Rotation(math.radians(35), 4, 'X')))
 # ---- the carpet, one long runner; in the storm it is wet, muddy and torn
 def carpet(k):
     q = PATH[k]; n = N(f'carpet{k}'); uv = n('UVMap', props={'uv_map': 'u'}); v = n('SeparateXYZ', 1, i0=uv)
@@ -337,7 +339,7 @@ def mono(keys, t):
     i = max(j for j in range(m - 1) if T[j] <= t); h = T[i + 1] - T[i]; u = (t - T[i]) / h
     return (2 * u**3 - 3 * u * u + 1) * Y[i] + (u**3 - 2 * u * u + u) * h * g[i] + (-2 * u**3 + 3 * u * u) * Y[i + 1] + (u**3 - u * u) * h * g[i + 1]
 def push(t, v, per=1.3, a=1.22): w_ = 2 * pi / per; return v * (t - a * math.sin(w_ * t) / w_)   # shove, stall, slip back a little
-CUT = [0, 5.5, 8.15, 10.95, 16.2, 19.45, 22.85]; END = 34.6
+CUT = [0, 5.5, 8.15, 10.95, 16.2, 19.45, 22.85, 27.75]; END = 34.6
 def film(t):
     """eye, target, lens, sunny, fog, ball path, ball y, flowers, roll"""
     n = max(i for i, c_ in enumerate(CUT) if t >= c_ - 1e-6); u = t - CUT[n]; roll = 0
@@ -354,9 +356,13 @@ def film(t):
         by = mono([(0, -.4), (3.4, 9.2)], u + .0001) if False else -.6 + 2.75 * u; cy = -8.1 + 2.15 * u; return E_(1, cy, mono([(0, 2.7), (3.25, 1.95)], u), .1), (SEP, cy + mono([(0, 7.6), (3.25, 6.5)], u), mono([(0, .9), (3.25, 2.0)], u)), 70, .9, .008, 1, by, 1, 0
     if n == 5:
         by = mono([(0, 43.2), (.9, 45.3), (1.5, 46.1)], u) + (push(u - 1.5, .42) if u > 1.5 else 0); cy = mono([(0, 38.9), (1.2, 41.2), (3.4, 43.2)], u); a = sstep(1.0, 2.0, u); zc = 1.95 + .03 * math.sin(u * 4.8) * a; return E_(1, cy, zc, .15), (SEP, cy + 5.2, hp(1, 46.2) + mono([(0, 1.9), (1.4, 2.3), (3.4, 3.2)], u)), 70 + 2 * a, .88 - .55 * sstep(.5, 2.4, u), .008 + .004 * a, 1, by, 1 - sstep(.95, 1.9, u), .7 * a * math.sin(u * 4.8)
+    if n == 7:   # out of the dark climb, over the crest, into the garden
+        cy = mono([(0, 11.6), (1.6, 13.0), (3.4, 16.6), (5.2, 20.6), (6.85, 22.6)], u); zc = mono([(0, 1.35), (2, 1.6), (4, 2.2), (6.85, 2.5)], u); a = sstep(1.6, 5.4, u)
+        return E_(0, cy, zc, 0), (0, cy + 6, mono([(0, hp(0, 17.6) + 3.0), (1.6, hp(0, 19) + 3.0), (3.4, hp(0, 22.6) + 2.7), (5.2, hp(0, 26) + 2.7), (6.85, hp(0, 26) + 2.7)], u)), 74 - 4 * a, .12 + .78 * a, .012 - .004 * a, 0, 60, 1, 0
+    e = (SEP / 2, -2 + .7 * u, 64.5 - .6 * u); return e, (SEP / 2, 42.5, 6), 50, .3, .0008, 0, 16.0, 0, 0
     k = sstep(0, 4.2, u); m = sstep(4.6, 12.6, u); e = Vector((SEP / 2 - .5, -30, 50)).lerp(Vector((SEP / 2 + 1, -34, 58)), k).lerp(Vector((7.0, -25, 51)), m); q = Vector((SEP / 2 - .5, 33, 8)).lerp(Vector((SEP / 2, 36, 9)), k).lerp(Vector((6.6, 35, 11.0)), m); return e, q, 50, .3, .0008, 0, 16.0, 0, 0
 INS = [(o, o.matrix_world.translation.copy()) if o.instance_type != 'COLLECTION' or o.location.length == 0 else (o, o.location.copy()) for o in bpy.data.objects if o.name in C.objects and (o.instance_type == 'COLLECTION' or (o.type == 'LIGHT' and o.data.type == 'POINT') or (o.type == 'FONT' and o not in LONG and o not in GW))]
-RANGE = [(0, -9, 48), (0, 0, 34), (0, 9, 60), (0, 16, 74), (1, -9, 80), (1, 36, 80), None]; shot = [None]
+RANGE = [(0, -9, 48), (0, 0, 34), (0, 9, 60), (0, 16, 74), (1, -9, 80), (1, 36, 80), None, (0, 9, 60)]; shot = [None]
 def cull(n):   # only what the camera can meet in this shot
     if shot[0] == n: return
     shot[0] = n
@@ -366,14 +372,17 @@ else: jobs = [(None, float(x)) for x in WHAT.split(',')]
 for i, t in jobs:
     fn = f'{OUT}/{i:05d}.exr' if i is not None else f'{OUT}/s{t:05.2f}.exr'
     if i is not None and os.path.exists(fn): continue
-    t0 = time.time(); p, q, f, sun, fog, k, by, g, roll = film(t); p, q = Vector(p), Vector(q); top = t >= CUT[6]
+    t0 = time.time(); p, q, f, sun, fog, k, by, g, roll = film(t); p, q = Vector(p), Vector(q); top = CUT[6] <= t < CUT[7]
     cam.matrix_world = Matrix.Translation(p) @ (q - p).to_track_quat('-Z', 'Y').to_matrix().to_4x4() @ Matrix.Rotation(math.radians(roll), 4, 'Z'); cd.angle = math.radians(f)
     for key, v in (('sunny', sun), ('fog', fog), ('wind', 2.0 + .012 * t)):
         for s_ in WT[key]: s_.default_value = v
     cull(max(i_ for i_, c_ in enumerate(CUT) if t >= c_ - 1e-6))
     for o in bpy.data.objects:
-        if o.type == 'FONT' and ((o.data.body == 'THAK GAYE' and CUT[2] <= t < CUT[3]) or (o.data.body in ('KAB TAK?', 'AUR KITNA?') and CUT[4] <= t)): o.hide_render = True
+        if o.type == 'FONT' and ((o.data.body == 'THAK GAYE' and (CUT[2] <= t < CUT[3] or t >= CUT[7])) or (o.data.body in ('KAB TAK?', 'AUR KITNA?') and CUT[4] <= t)): o.hide_render = True
     for o in LONG: o.hide_render = not top
     sh = sstep(2.7, 3.5, t); fw = (q - p).normalized()   # golden words rise out of the garden on the hill
     for o, dz, dx in zip(GW, (3.95, 3.05), (0, 0)): o.hide_render = not (2.7 < t < CUT[1]); pos = Vector((0, 20, hp(0, 24.5) + 4)).lerp(Vector((dx, 2.6 - .25 * (t - 3.5), 4.4 + dz)), sh ** .6); o.matrix_world = Matrix.Translation(pos) @ Matrix.Rotation(pi / 2 + .12, 4, 'X') @ Matrix.Rotation(.10 * math.sin(t * 1.1), 4, 'Y') @ Matrix.Scale(.15 + .85 * sh, 4)
+    if t >= CUT[7]:
+        sh = sstep(CUT[7] + 3.3, CUT[7] + 5.0, t)
+        o = GW[0]; o.hide_render = sh <= 0; GW[1].hide_render = True; o.matrix_world = Matrix.Translation((0, 28.4, hp(0, 26) + 5.42 - .9 * (1 - sh))) @ Matrix.Rotation(pi / 2 + .10, 4, 'X') @ Matrix.Rotation(.05 * math.sin(t * 1.1), 4, 'Y') @ Matrix.Scale(.3 + .7 * sh, 4)
     ball(k, by, g); weather(t + 3, p, not top); r.filepath = fn + '.tmp.exr'; bpy.ops.render.render(write_still=True); os.replace(fn + '.tmp.exr', fn); print('done', i if i is not None else t, round(time.time() - t0, 1), flush=True)
