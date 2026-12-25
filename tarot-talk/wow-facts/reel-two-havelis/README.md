@@ -15,3 +15,4 @@ Open for the full reel (second review): the bottom knob of the lantern looks fac
 
 ## Version 2 (25 Dec 2026): meaning first
 Ashish on version 1: cool graphics, but the meaning takes time. So the lines say "mushkil waqt" and "sukh" outright, `labels.py` puts each name and its time inside the scene (hall name, lantern name, "3 saal 2 mahine"), and the shot holds longer at the end (30.8 s). `film.py` draws the names, `plan.py` holds the new line times. Still a 720p preview with the guide voice.
+First-time viewer tests moved the main point into the first line ("3 saal 2 mahine sukh ke bhi hain"): understood at about 3 s instead of 18 s.

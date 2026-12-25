@@ -18,7 +18,7 @@ def card(l1, l2, c, s=96, gap=1.25, k2=.62):
     if l2: d.text((w / 2, s * 1.32), l2, font=f2, fill=(*WHITE, 255), anchor='ma')
     a = np.asarray(im).astype(np.float32) / 255; a[..., :3] *= a[..., 3:]; return a
 A = {'shani': card('SHANI KI MAHADASHA', '19 saal, mushkil waqt', BLUE), 'shukra': card('SHUKRA KI MAHADASHA', '20 saal, sukh ka waqt', GOLD),
-     'g1': card('SHUKRA, yaani sukh', '3 saal 2 mahine', GOLD, k2=.85), 'b1': card('SHANI, yaani mushkil', '3 saal 2 mahine', BLUE, k2=.85), 'g2': card('SHUKRA', '3 saal 2 mahine', GOLD), 'b2': card('SHANI', '3 saal 2 mahine', BLUE)}
+     'g1': card('SHUKRA, yaani sukh', '3 saal 2 mahine', GOLD, k2=.85), 'b1': card('SHANI, yaani mushkil', '3 saal 2 mahine', BLUE, k2=.85), 'g2': card('SHUKRA KA DIYA', '3 saal 2 mahine', GOLD), 'b2': card('SHANI KA DIYA', '3 saal 2 mahine', BLUE)}
 def cam(t, W, H):
     p, d, f = g['camera'](t); p, d = np.array(p), np.array(d); r = np.cross(d, (0, 0, 1)); r /= np.linalg.norm(r); u = np.cross(r, d); k = H / 2 / math.tan(math.radians(f) / 2)
     def pr(q): q = np.array(q) - p; z = q @ d; return (W / 2 + k * (q @ r) / z, H / 2 - k * (q @ u) / z, z)
@@ -33,15 +33,15 @@ def fade(t, a, b, k=.45): sm = g['sm']; return sm(a, a + k, t) * (1 - sm(b - k, 
 def plane(pr, y, cx, cz, w, a, back=False):
     h = w * a.shape[0] / a.shape[1]; return [pr((cx + sx * w / 2, y, cz + sz * h / 2)) for sx, sz in ((-1, 1), (1, 1), (1, -1), (-1, -1))]
 def tag(pr, pos, a, H, m, lo, hi, side=1):   # lantern name, hung under the lantern (side 1) or over it (-1)
-    x, y, z = pr(pos); w = min(max(m / z, lo), hi) * H; h = w * a.shape[0] / a.shape[1]; y0 = y if side > 0 else y - h
+    x, y, z = pr(pos); w = min(max(m / z, lo), hi) * H; h = w * a.shape[0] / a.shape[1]; x = min(max(x, w / 2 + .03 * H), H * .5625 - w / 2 - .03 * H); y0 = y if side > 0 else y - h
     return [(x - w / 2, y0), (x + w / 2, y0), (x + w / 2, y0 + h), (x - w / 2, y0 + h)]
 def draw(im, t):
     H, W = im.shape[:2]; pr = cam(t, W, H); im = im.astype(np.float32)
-    if t < 4.6: im = put(im, A['shani'], [q[:2] for q in plane(pr, -7.40, 0, 5.40, 3.7, A['shani'])], fade(t, -1, 4.4))
+    if t < 4.6: im = put(im, A['shani'], [q[:2] for q in plane(pr, -7.40, 0, 5.40, 3.7, A['shani'])], fade(t, -1, 3.3))
     if 2.6 < t < 6.6: im = put(im, A['g1'], tag(pr, (0, -7.2, 1.52), A['g1'], H, .8, .19, .30), fade(t, 2.8, 5.45))
     if 8.2 < t < 12: im = put(im, A['shukra'], [q[:2] for q in plane(pr, 34, 0, 21.4, 17.5, A['shukra'])], fade(t, 8.7, 11.1))
-    if 13.0 < t < 18: im = put(im, A['b1'], tag(pr, (0, 41.2, 1.52), A['b1'], H, .8, .19, .27), fade(t, 13.1, 14.9))
+    if 13.0 < t < 18: im = put(im, A['b1'], tag(pr, (0, 41.2, 3.0), A['b1'], H, .8, .19, .27, -1), fade(t, 13.1, 14.9))
     if t > 18:
-        o = fade(t, 18.5, 99); im = put(im, A['b2'], tag(pr, (0, 41.2, 2.96), A['b2'], H, .55, .10, .185, -1), o * (1 - .6 * g['sm'](24.0, 25.2, t)))
-        im = put(im, A['g2'], tag(pr, (0, -7.2, 1.35), A['g2'], H, 0, .205, .24), o)
+        o = fade(t, 18.5, 99); im = put(im, A['b2'], tag(pr, (0, 41.2, 2.96), A['b2'], H, .7, .10, .23, -1), o * (1 - .6 * g['sm'](24.0, 25.2, t)))
+        im = put(im, A['g2'], tag(pr, (0, -7.2, 1.35), A['g2'], H, 0, .23, .25), o)
     return np.clip(im + .5, 0, 255).astype(np.uint8)
