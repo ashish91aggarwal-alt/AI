@@ -1,13 +1,13 @@
 {
- "note": "Teachers are rotated one per day (next_teacher). Add handles freely. 'until' = cursor for older reels; empty = start from newest.",
- "next_teacher": 1,
+ "note": "Teachers are rotated one per day (next_teacher). Add handles freely. 'until' = cursor for older reels; empty = start from newest. A stored 'until' no longer works (vidIQ: cannot jump to a date): list the newest first, then page with the nextUntil of that same session.",
+ "next_teacher": 0,
  "teachers": [
   {
    "handle": "officiallovegautam",
    "name": "Love Gautam",
    "focus": "nakshatra, navatara, ashtakavarga",
-   "until": "2025-12-31T03:45:19.000Z",
-   "newest_seen": "2026-12-14",
+   "until": "",
+   "newest_seen": "2026-12-25",
    "watched": [
     "Dgz4_PBToOb",
     "Dg7hBz_TCBO",
@@ -46,13 +46,19 @@
     "De3qFV8zEsu",
     "DU5dV_nkrGj",
     "DTRs8Mlk-R5",
-    "DUKWOmrE2dB"
+    "DUKWOmrE2dB",
+    "DhQEQSWBQn4",
+    "DhXzySizbpy",
+    "DhFb0xqTbL-"
    ],
-   "to_watch": []
+   "to_watch": [
+    "DhIrTdnziZV",
+    "DhAsRDRz-lB"
+   ]
   },
   {
    "handle": null,
-   "name": "find: a nakshatra or KP teacher with worked charts (one web search, verify handle) (18 Dec: one search found no verifiable handle; skipped, try again; 22 Dec: same again; 24 Dec: same again; 25 Dec: same again, 6th time)",
+   "name": "find: a nakshatra or KP teacher with worked charts (one web search, verify handle) (18 Dec: one search found no verifiable handle; skipped, try again; 22 Dec: same again; 24 Dec: same again; 25 and 26 Dec: same again, 7 times)",
    "until": "",
    "watched": [],
    "to_watch": []
@@ -92,13 +98,13 @@
    "kind": "check"
   },
   {
-   "topic": "Bhava Kutuhalam ch.7 (raja yogas and yogas that break them), 14 (wealth and debt yogas), 6 and 9 (held back topics), 13 (age and mood states), 1-3",
+   "topic": "Bhava Kutuhalam ch.1, 3, 6, 9 (basics; 6 and 9 mostly held back); 8 and 10 are body marks, last",
    "source": "archive.org kiwx-bhava-kutuhalam-hindi-commentary-by-harishankar-pa, clean text",
    "kind": "learn"
   },
   {
-   "topic": "Condition words for coded_eval: all benefics in / all malefics in a set of houses, houses counted from a house lord, stronger of two lords, named divisions (Gopura and up); about 20 BPHS 43 rules and many yogas wait for them",
-   "source": "BPHS 43.56-76; rules/coded/bphs_43_44.json needs fields",
+   "topic": "Switch on waiting BPHS 43 and 39-40 rules with the 26 Dec condition words (@L5 lord tokens, count_at_least, all_in_signs, good_vargas_min); still missing: stronger of two lords, atmakaraka conditions",
+   "source": "BPHS 39-40, 43.56-76; rules/coded/bphs_43_44.json and bphs_32_34_39_40.json needs fields; tools/code_all_rules.md (26 Dec additions)",
    "kind": "build"
   },
   {
@@ -109,11 +115,6 @@
   {
    "topic": "Arudha/upapada/argala/upagraha atoms for coded_eval (nth from AL/UL/A7, upagraha in_house, argala count with Rahu/Ketu reversed, graha arudha) so the 226 BPHS 25-31 method rules can be evaluated",
    "source": "BPHS 25, 29-31; rules/coded/bphs_25_31.json needs fields",
-   "kind": "build"
-  },
-  {
-   "topic": "Karaka-relative and lord-aspect atoms for coded_eval: AK/AmK dispositor, AK with a benefic, benefics counted from AK, house lord aspecting a house or another lord, count of exalted planets, so ~60 BPHS 39-40 raja yoga rules can be evaluated",
-   "source": "BPHS 39-40; rules/coded/bphs_32_34_39_40.json not_built needs",
    "kind": "build"
   },
   {

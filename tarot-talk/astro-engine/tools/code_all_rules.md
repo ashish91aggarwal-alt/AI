@@ -86,3 +86,12 @@ opposite-tone pairs after coding; the engine keeps the stronger as primary and t
   count of planets, arudha, saham, sphuta), use domain `method` with `status: "not_built"`, a `needs` field naming
   what is missing, and keep `traits` so it can be switched on when the evaluator learns it.
 - Sub-period levels below bhukti: a `levels` field {pratyantar: P, ...} on a period entry.
+
+## Additions, 26 Dec 2026
+- `"@L5"` may stand wherever a planet can: the lord of the 5th house; `"@L9/Moon"` is the lord of the 9th from the
+  Moon. So `{"aspected_by": ["@L10", "@L5"]}`, `{"combust": "@L1"}`, `{"aspects_house": ["@L1", 1]}`. When one planet
+  rules both houses, `with`, `aspected_by` and `from_planet` answer False.
+- `count_at_least [n, [cond, ...]]`: at least n of the listed conditions hold (e.g. three planets exalted).
+- `all_in_signs [signs]`: Sun to Saturn all inside the named signs.
+- `good_vargas_min [P, n]`: own or exaltation sign in at least n of the ten vargas (Parijata 2 ... Paravata 6,
+  Devaloka 7), from the engine's `good_vargas`.

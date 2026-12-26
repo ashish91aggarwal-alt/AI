@@ -23,7 +23,8 @@ no_malefic_in no_benefic_in house_aspected_by_benefic house_aspected_by_malefic 
 lord_kendra lord_trikona lord_dusthana lord_strong lord_weak empty_from meets_first in_navamsa navamsa_lagna
 navamsa_dignity navamsa_lord vargottama in_drekkana dasha bhukti bhukti_from_dasha dasha_lord_of in_nakshatra
 nakshatra_pada degree_range combust retrograde karaka karakamsa_sign house_from_karakamsa in_varga female day_birth
-night_birth paksha tithi vara house_occupants_count planets_in_kendra moon_in lagna_kind head_rising chart avastha""".split())
+night_birth paksha tithi vara house_occupants_count planets_in_kendra moon_in lagna_kind head_rising chart avastha
+count_at_least all_in_signs good_vargas_min""".split())
 GRAMMAR_A = {"natal", "period", "annual", "prashna"}
 
 
@@ -53,6 +54,8 @@ def atoms_ok(c, errs, rid):
         for k, v in c.items():
             if k in ("any", "all", "not"):
                 atoms_ok(v, errs, rid)
+            elif k == "count_at_least":
+                atoms_ok(v[1], errs, rid)
             elif k not in ATOMS:
                 errs.append(f"{rid}: unknown atom {k}")
     else:

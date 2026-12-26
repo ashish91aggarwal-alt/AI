@@ -247,6 +247,9 @@ def _true_atoms(c, cond, out):
                 _true_atoms(c, v, out)
             elif k == "not":
                 out.append(("not", v))        # said as "not: ..." by _say
+            elif k == "count_at_least":       # say the listed conditions that hold
+                for x in v[1]:
+                    if CE.holds(c, x): _true_atoms(c, x, out)
             else:
                 out.append((k, v))
     return out
@@ -259,7 +262,11 @@ def _art(w):
 def _say(c, k, v):
     H = lambda h: f"the {ORD(h)} house"
     lord = lambda h: f"the {ORD(h)} lord {c.lord(h)}"
-    name = lambda p: {"@dasha": c.md, "@bhukti": c.ad}.get(p, p)
+    def name(p):
+        if p.startswith("@L"):                # "@L5" -> the 5th lord Mars, "@L9/Moon" -> the lord of the 9th from the Moon
+            h, _, frm = p[2:].partition("/")
+            return f"the {ORD(int(h))} lord {'from the ' + frm + ', ' if frm else ''}{CE.lord_token(c, p)}"
+        return {"@dasha": c.md, "@bhukti": c.ad}.get(p, p)
     L = [name(x) if isinstance(x, str) else x for x in v] if isinstance(v, list) else [name(v) if isinstance(v, str) else v]
     try:
         if k == "in_house": return f"{L[0]} in {H(L[1])}"
@@ -285,7 +292,7 @@ def _say(c, k, v):
             return f"{' and '.join(p for p in c.in_h(L[0]) if p in grp)} ({k[:7]}) in {H(L[0])}"
         if k in ("no_malefic_in", "no_benefic_in"): return f"no {k[3:10]} in {H(L[0])}"
         if k in ("house_aspected_by_malefic", "house_aspected_by_benefic"): return f"{H(L[0])} aspected by a {k[-7:]}"
-        if k in ("kendra", "trikona", "dusthana"): return f"{L[0]} in {H(c.house(L[0]))} (a {k})"
+        if k in ("kendra", "trikona", "dusthana"): return f"{L[0]} in {H(c.house(CE.lord_token(c, v)))} (a {k})"
         if k in ("lord_kendra", "lord_trikona", "lord_dusthana"): return f"{lord(L[0])} in {H(c.house(c.lord(L[0])))} (a {k[5:]})"
         if k == "in_navamsa": return f"{L[0]} in {L[1]} navamsa"
         if k == "navamsa_lord": return f"{L[0]} in a navamsa of {L[1]}"
@@ -304,6 +311,9 @@ def _say(c, k, v):
         if k == "dasha_lord_of": return f"main period of {lord(L[0])}"
         if k == "house_from_karakamsa": return f"{L[0]} {ORD(L[1])} from the karakamsha"
         if k == "karakamsa_sign": return f"karakamsha in {L[0]}"
+        if k == "all_in_signs": return f"Sun to Saturn all in {', '.join(L)}"
+        if k == "good_vargas_min": return f"{L[0]} in its own or exaltation sign in at least {L[1]} of the ten divisions"
+        if k == "navamsa_dignity": return f"{L[0]} {L[1] if L[1] in ('exalted', 'debilitated') else 'in its own sign' if L[1] == 'own' else 'in ' + _art(L[1]) + ' sign'} in the navamsa"
         if k == "avastha": return f"{L[1]} in the {L[2]} state"
         if k == "degree_range": return f"{L[0]} between {L[1]} and {L[2]} degrees of its sign"
         if k == "paksha": return f"born in the {'bright' if L[0] == 'shukla' else 'dark'} half of the Moon"
@@ -329,7 +339,7 @@ def _plain(c, k, v):
     if k in ("malefic_in", "benefic_in"):
         return f"a {k[:7]} in the {ORD(v)} house"
     if k in ("kendra", "trikona", "dusthana"):
-        return f"{v} in a {k}"
+        return f"the {ORD(int(v[2:].partition('/')[0]))} lord {CE.lord_token(c, v)} in a {k}" if v.startswith("@L") else f"{v} in a {k}"
     if k in ("lord_kendra", "lord_trikona", "lord_dusthana"):
         return f"the {ORD(v)} lord in a {k[5:]}"
     return _say(c, k, v)
