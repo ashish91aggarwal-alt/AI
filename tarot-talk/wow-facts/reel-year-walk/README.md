@@ -38,3 +38,6 @@ Colour alone did not carry the meaning, so hardship and comfort are shown happen
 - `splat.py` lays the finished pictures on their true 3D shape and films that from the camera of each frame; `sclip.py SHOT 0 N 0 out.mp4` makes a clip, about 1 to 2 s a frame.
 - In the stone-to-flowers shots the stone rests and the camera glides less than a metre, with a finished picture every 6 frames while light and flowers change.
 - Result on that shot: jump 1.3 to 0.05 px, flicker 8.5 to 0.7.
+- Whole reel (v4): `keys2.sh`, `keys3.sh` draw, `clips.sh` and `re.sh` build the clips, join in the order R A B C D E F G, then `edit-v4/edl.json`; `poster4.py` makes the poster. About 1.5 hours at 1080x1920 on 4 cores.
+- `splat.level()`: while light changes, a place seen by only one picture gets the light of the moment. Without it a pale copy of the gate showed in the sky.
+- Measured: jump 0.05 to 0.09 px in the ground shots, up to 0.17 px in the opening road (thin branches).

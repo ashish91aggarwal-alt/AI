@@ -87,10 +87,21 @@ def seen(K, cam, ball, fov, S=2):
     h, w = K.z.shape
     if not hasattr(K, 'j'): K.j = joined(K.z, K.o)
     B = (ball @ np.linalg.inv(K.ball)); Q = project(K.p, K.o, cam[:3, :3].astype(np.float32), cam[:3, 3].astype(np.float32), B[:3, :3].astype(np.float32), B[:3, 3].astype(np.float32), np.float32(h / 2 / np.tan(fov / 2)), w, h, S); return raster(Q, K.c, K.j, K.z, np.float32(S), w * S, h * S, 8)
+def level(ca, za, cb, zb, n=16):
+    """how much brighter picture B is than A, place by place, from what both can see; sky and solid things apart. log ratio at 1/n size"""
+    both = (np.abs(za - zb) < .03 * za) & (za < 1e8); out = []
+    for sky in (0, 1):
+        m = (both & ((za > 1e3) == bool(sky))).astype(np.float32); h, w = m.shape; q = lambda x: cv2.resize(x, (w // n, h // n), interpolation=cv2.INTER_AREA); M = q(m); A = q(np.minimum(ca, 4) * m[..., None]); B = q(np.minimum(cb, 4) * m[..., None]); g = np.zeros_like(A)
+        for sg in (200, 40, 14, 5):   # wide first, nearer where enough is seen
+            b = lambda x: cv2.GaussianBlur(x, (0, 0), sg, borderType=cv2.BORDER_REFLECT)
+            k = b(M)[..., None]; r = np.log((b(B) + 1e-4 * k + 1e-7) / (b(A) + 1e-4 * k + 1e-7)); t = np.clip(k * 4, 0, 1); g = g * (1 - t) + r * t
+        out.append(np.clip(g, -1.6, 1.6).astype(np.float32))
+    return np.stack(out)
 @nb.njit(parallel=True, cache=True)
-def merge(ca, za, cb, zb, u):
-    H, W = za.shape; o = np.zeros((H, W, 3), np.float32); Z = np.empty((H, W), np.float32)
+def merge(ca, za, cb, zb, u, L):   # where only one picture sees a place, its light is brought to the moment by the level field, so no pale or dark copies of the gates appear
+    H, W = za.shape; o = np.zeros((H, W, 3), np.float32); Z = np.empty((H, W), np.float32); _, lh, lw, _ = L.shape
     for y in nb.prange(H):
+        fy = min(max((y + .5) * lh / H - .5, 0), lh - 1.001); y0 = int(fy); fy -= y0
         for x in range(W):
             a, b = za[y, x], zb[y, x]
             if a > 1e8 and b > 1e8: Z[y, x] = -1; continue
@@ -99,8 +110,15 @@ def merge(ca, za, cb, zb, u):
             elif b < a * .97: wa = 0.0; wb = 1.0
             s = wa + wb
             if s <= 0: wa, wb = (1.0, 0.0) if a < 1e8 else (0.0, 1.0); s = 1.0
-            Z[y, x] = a if wa >= wb else b
-            for e in range(3): o[y, x, e] = (wa * ca[y, x, e] + wb * cb[y, x, e]) / s
+            z = a if wa >= wb else b; Z[y, x] = z; p = 0.0
+            if wa == 0: p = -(1 - u)
+            elif wb == 0: p = u
+            if p != 0:
+                fx = min(max((x + .5) * lw / W - .5, 0), lw - 1.001); x0 = int(fx); fx -= x0; k = 1 if z > 1e3 else 0
+            for e in range(3):
+                v = (wa * ca[y, x, e] + wb * cb[y, x, e]) / s
+                if p != 0: v *= np.exp(p * ((1 - fy) * ((1 - fx) * L[k, y0, x0, e] + fx * L[k, y0, x0 + 1, e]) + fy * ((1 - fx) * L[k, y0 + 1, x0, e] + fx * L[k, y0 + 1, x0 + 1, e])))
+                o[y, x, e] = v
     return o, Z
 @nb.njit(cache=True)
 def fill_(C, Z):   # what no finished picture has seen takes the colour of the farther side of the gap, line by line
@@ -126,7 +144,7 @@ def fill(C, Z):   # smooth, from the farther side, so no streaks
 def frame(A, B, u, cam, ball, fov, foc, dof=True, S=2):
     a = seen(A, cam, ball, fov, S)
     if B is None: c, z = a[0], np.where(a[1] > 1e8, -1, a[1]).astype(np.float32)
-    else: b = seen(B, cam, ball, fov, S); c, z = merge(a[0], a[1], b[0], b[1], np.float32(u))
+    else: b = seen(B, cam, ball, fov, S); c, z = merge(a[0], a[1], b[0], b[1], np.float32(u), level(a[0], a[1], b[0], b[1]))
     hole = float((z < 0).mean()); c, z = fill(c, z); h, w = A.z.shape; return (lens(c, z, fov, foc, w, h) if dof else cv2.resize(c, (w, h), interpolation=cv2.INTER_AREA)), z, hole
 def disc(r): n = int(np.ceil(r)); y, x = np.mgrid[-n:n + 1, -n:n + 1]; k = np.clip(r + .5 - np.hypot(x, y), 0, 1).astype(np.float32); return k / k.sum()
 def lens(c, z, fov, foc, w, h, stop=.875):

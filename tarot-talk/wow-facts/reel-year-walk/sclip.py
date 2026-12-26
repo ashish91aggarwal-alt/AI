@@ -8,6 +8,11 @@ import glob,os
 HAVE=sorted(int(f[-7:-4]) for f in glob.glob(f'stk/{nm}*.exr') if 'tmp' not in f and os.path.exists(f.replace('stk','stp1'))); HAVE=[h for h in HAVE if st==0 or h%st==0]
 def near(i): lo=max([h for h in HAVE if h<=i] or HAVE[:1]); return lo,min([h for h in HAVE if h>i] or [lo])
 W,H=1080,1920; G=np.random.default_rng(1).normal(0,1,(H+200,W+200)).astype(np.float32); G=np.round(cv2.GaussianBlur(G,(0,0),.7)*2.3*1.3).astype(np.int16)
+ONLY=[int(x) for x in sys.argv[6].split(',')] if len(sys.argv)>6 else None
+if ONLY:
+    R=[]
+    for i in ONLY: k,k2=near(i); z=np.load(f'stc/{nm}{i:03d}.npz'); im,_,h=splat.frame(K(k),K(k2),(i-k)/max(k2-k,1),z['cam'],z['ball'],float(z['fov']),float(z['foc'])); R.append(cv2.resize(cpost.finish(im.astype('f'),0,.5+.4*float(z['day']),0),(540,960),interpolation=3)); print(i,k,k2,h,flush=True)
+    cv2.imwrite(out,np.hstack(R)); sys.exit()
 p=subprocess.Popen(f'ffmpeg -v error -y -f rawvideo -pix_fmt bgr24 -s {W}x{H} -r 24 -i - -vf scale=out_color_matrix=bt709 -c:v libx264 -crf 16 -preset veryfast -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 {out}'.split(),stdin=subprocess.PIPE); t0=time.time(); hs=[]
 for i in range(a,b):
     k,k2=near(i); z=np.load(f'stc/{nm}{i:03d}.npz'); im,_,h=splat.frame(K(k),K(k2),(i-k)/max(k2-k,1),z['cam'],z['ball'],float(z['fov']),float(z['foc'])); hs.append(h); d=float(z['day'])

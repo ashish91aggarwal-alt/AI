@@ -1,0 +1,154 @@
+{
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "zone": "organic",
+ "lufs": -14,
+ "fonts": "fonts",
+ "crf": 17,
+ "max_static": 60,
+ "sources": {
+  "pic": "pic.mp4"
+ },
+ "segments": [
+  {
+   "src": "pic",
+   "in": 0,
+   "out": 31.2,
+   "audio": "mute",
+   "note": "code-made film, cuts inside"
+  }
+ ],
+ "voice": [
+  {
+   "id": "g0",
+   "file": "g0.wav",
+   "t": 0.15
+  },
+  {
+   "id": "g1",
+   "file": "g1.wav",
+   "t": 5.5
+  },
+  {
+   "id": "g2",
+   "file": "g2.wav",
+   "t": 11.35
+  },
+  {
+   "id": "g3",
+   "file": "g3.wav",
+   "t": 16.5
+  },
+  {
+   "id": "g4",
+   "file": "g4.wav",
+   "t": 18.8
+  },
+  {
+   "id": "g5",
+   "file": "g5.wav",
+   "t": 23.2
+  }
+ ],
+ "captions": [
+  {
+   "text": "*120 saal* mein insaan\nsab kuch dekh leta hai,",
+   "t0": 0,
+   "t1": 3.53,
+   "y": 420
+  },
+  {
+   "text": "aur woh bhi *barabar*",
+   "t0": 3.55,
+   "t1": 5.39,
+   "y": 420
+  },
+  {
+   "text": "~Shani ki mahadasha~ mein",
+   "t0": 5.5,
+   "t1": 7.11,
+   "y": 250
+  },
+  {
+   "text": "jitni *Shukra ki antardasha* hai,",
+   "t0": 7.13,
+   "t1": 9.52,
+   "y": 1400
+  },
+  {
+   "text": "*Shukra ki mahadasha* mein",
+   "t0": 11.35,
+   "t1": 13.01,
+   "y": 250
+  },
+  {
+   "text": "utni hi ~Shani ki antardasha~ hai",
+   "t0": 13.03,
+   "t1": 15.4,
+   "y": 1400
+  },
+  {
+   "text": "Dono *3 saal 2 mahine*",
+   "t0": 16.5,
+   "t1": 18.78,
+   "y": 1400
+  },
+  {
+   "text": "Yaani mushkil mein\njitna *sukh*,",
+   "t0": 18.8,
+   "t1": 20.87,
+   "y": 1400
+  },
+  {
+   "text": "sukh mein utni hi ~mushkil~",
+   "t0": 20.89,
+   "t1": 22.92,
+   "y": 1400
+  },
+  {
+   "text": "Isliye ghabraiye mat",
+   "t0": 23.2,
+   "t1": 24.7,
+   "y": 1400
+  },
+  {
+   "text": "*Achha samay*,\nmushkil waqt ke andar",
+   "t0": 24.72,
+   "t1": 27.15,
+   "y": 1400
+  },
+  {
+   "text": "*pehle se tay hai*",
+   "t0": 27.17,
+   "t1": 28.68,
+   "y": 1400
+  },
+  {
+   "text": "Apni mahadasha jaaniye\n*link in bio*",
+   "t0": 28.95,
+   "t1": 31.2,
+   "y": 1400
+  }
+ ],
+ "caption_style": {
+  "font": "Poppins",
+  "size": 52,
+  "accent": "#FFC94D",
+  "y": 1480,
+  "mode": "phrase",
+  "outline": 3
+ },
+ "music": {
+  "file": "/tmp/job/music.wav",
+  "in": 0,
+  "t": 0,
+  "gain": -3,
+  "duck": 7,
+  "fade_in": 0.6,
+  "end": "fade",
+  "tail": 3.6
+ }
+}
