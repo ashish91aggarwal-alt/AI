@@ -43,3 +43,11 @@ His words: "Humari video is mostly game type, Not production hollywood movie typ
 - **Finish** (`cpost.py`): deep blacks, soft highlights, red-tinted glow only around real lights, fine grain added last.
 - **Frames filled in by motion** (every 3rd drawn) work for slow glides. Where a thing changes shape, draw every frame, or it smears.
 - Cost on 4 cores: about 60 to 90 s a frame at 720x1280 with two running side by side; 31 s took about 3.5 hours.
+
+## Steady picture, no flicker, short render (Ashish, 26 Dec 2026: "Everything is just wobbling", "Flickering lights and shadows")
+- **Never fill frames by motion guessing** (`interp.py`), not even in slow glides. It bends edges and shows as a wobble every drawn frame. This replaces the older advice above.
+- **Few finished pictures, true shape between them.** Draw 2 to 10 pictures a shot at full size, save each pixel's 3D position, and film those (`splat.py`, `sclip.py` in `tarot-talk/wow-facts/reel-year-walk/`). Light and shadow stay fixed because they are painted once.
+- **Calm camera:** one slow glide per shot at even speed, no roll, no handheld shake. When something transforms, let it rest in place.
+- **Sun stays in one place inside a shot.** Change its strength and colour, not its direction.
+- **Draw 7% wider than needed**, so the frame edge never falls outside a finished picture.
+- **Measure before sending:** `wob.py` (jump under 0.1 px) and `flick.py` (compare with the last version). The normal quality check does not catch either.

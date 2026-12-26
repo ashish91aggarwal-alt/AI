@@ -31,3 +31,10 @@ Colour alone did not carry the meaning, so hardship and comfort are shown happen
 - `mkreel.py` makes `reel.py` (needs day.py): shots A to G, `reel.py 720 1280 12 rl C@0:88:3`. `mkroad3.py` makes the opening crane shot and `road3sky.py`, a clean sky strip that covers the floating word.
 - `full1.sh`, `full2.sh`, `full3.sh` are the render queues; the stone-to-flowers frames (C 22-55, E 11-35) are drawn one by one.
 - `cut3.py pic.mp4` joins, finishes and enlarges to 1080x1920; `edit-v3/plan.py` holds words and times; `poster.py` makes the poster.
+
+## Steady version (Ashish, 26 Dec, 2:51 PM IST: "Everything is just wobbling", "takes too much time to render", "Flickering lights and shadows")
+- Causes, measured with `wob.py` and `flick.py`: every 3rd frame was drawn and the rest guessed by motion, so the picture jumped about 1.3 px every 3rd frame; light was sampled again for each drawn frame, so it shimmered; the camera and ball rolled fast.
+- `mksteady.py` makes `steady.py` (needs reel.py), `mksteadyroad.py` makes `steadyroad.py` (needs road3.py). Three passes, 1080x1920: `key` (finished picture, 10 samples, about 80 s), `pos` (true position of every pixel, 5 s), `cam` (camera only). Queues: `keys2.sh`, `keys3.sh`.
+- `splat.py` lays the finished pictures on their true 3D shape and films that from the camera of each frame; `sclip.py SHOT 0 N 0 out.mp4` makes a clip, about 1 to 2 s a frame.
+- In the stone-to-flowers shots the stone rests and the camera glides less than a metre, with a finished picture every 6 frames while light and flowers change.
+- Result on that shot: jump 1.3 to 0.05 px, flicker 8.5 to 0.7.
