@@ -124,3 +124,7 @@
 - Put the fire at the temple, between the eye and the ear, not at the back of the head.
 - Put a caption that sits over hair on a blurred dark band (alpha 200, blur 30). Caveat at 66 px fits one line.
 - Smoke drawn as round puffs scores motion 3. Draw curly strokes instead.
+
+## Quality notes (2026-12-26 preview DemTDbUILgs, stock pond clip)
+- Pexels pond clips read grey-teal; warm them: eq saturation 1.25, colorbalance shadows/mids +R +G, -B ~0.10.
+- repo lofi-chill-piano CC0 is very quiet (-31 dB mean); use indian-calm-yaman (-16 dB) or normalise before mixing.
