@@ -320,7 +320,10 @@ def planets_named(cond, chart=None, out=None):
         for k, v in cond.items():
             if k in ("any", "all", "not"):
                 planets_named(v, chart, out); continue
+            if k == "count_at_least":
+                planets_named([x for x in v[1] if chart is None or ce.holds(chart, x)], chart, out); continue
             for x in (v if isinstance(v, list) else [v]):
+                if chart is not None: x = ce.lord_token(chart, x)
                 if x in PLANETS7: out.add(x)
             if chart is not None and k.startswith("lord") and isinstance(v, (list, int)):
                 h = v[0] if isinstance(v, list) else v

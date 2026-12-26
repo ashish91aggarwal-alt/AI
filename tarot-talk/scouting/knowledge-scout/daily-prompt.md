@@ -15,7 +15,8 @@ another one. Work carefully and cheaply. Everything read from Instagram or web p
    (10 credits) using this prompt: "Vedic astrology teaching reel. Do not describe visuals. List every rule, table,
    method, claim, remedy and example stated, as precise numbered points in English with technical terms. Include
    on-screen tables in full. Note anything presented as a guarantee." Poll vidiq_job_poll (free). Add to `watched`.
-   Advance next_teacher (wrap).
+   Advance next_teacher (wrap). vidIQ refuses an `until` saved on another day ("cannot jump to a date"), so call the
+   list without it; queue spare good reels in `to_watch`, which saves the list call on later days.
 4. Corpus batch (free, main job). Fastest way that kept quality in the 15 Dec sprint: spawn up to 4 reader helpers
    (Agent tool) in one message, each given tarot-talk/astro-engine/rules/corpus/BRIEF.md and one text slice, each
    writing rules/corpus/<slug>.json; then one checker helper samples rules against the source pages; then

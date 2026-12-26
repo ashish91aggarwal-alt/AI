@@ -82,6 +82,15 @@ ADOPTED = [
   "Bhava Kutuhalam (Jivanatha), Sanskrit with Pathak's Hindi", "corpus reading", "rules/corpus/bhava_kutuhalam_c.json, rules/coded/bhava_kutuhalam_c.json"),
  ("luck_after_marriage_5_9_jupiter", "C", "7th lord in the 5th or 9th with Jupiter's aspect as a hint that luck improves after marriage (helper only, no report calls it yet)",
   "single teacher; the texts name the 3rd, 6th, 7th, 10th and 11th (Jataka Tattva M.73)", "@officiallovegautam DUKWOmrE2dB", "engine/nakshatra_lore.py luck_after_marriage"),
+ # 26 Dec 2026 daily run
+ ("bhava_kutuhalam_wealth_yogas", "A", "Named wealth links: an angle lord joined with a trine lord even when not strong (the strong form is promised as kingship and held back), and the lagna lord in its own sign in the lagna with its helpers, sign by sign",
+  "Bhava Kutuhalam 14.14-26 (Jivanatha), Sanskrit with Pathak's Hindi", "corpus reading", "rules/corpus/bhava_kutuhalam_d.json, rules/coded/bhava_kutuhalam_d.json"),
+ ("bhava_kutuhalam_debt_signs", "A", "Signs of loans: a lagna lord that is combust, fallen, in an unfriendly sign or in the 6th, 8th or 12th, joined with the 2nd or 7th lord and not helped by the 9th lord or a benefic; or one tied to the 6th, 8th or 12th lord with no benefic looking on; read as care with borrowing, never as a verdict",
+  "Bhava Kutuhalam 14.31-32", "corpus reading", "rules/coded/bhava_kutuhalam_d.json"),
+ ("bhava_kutuhalam_comfort_yogas", "A", "Comfort and standing from the 10th lord (from the lagna or the Moon) strong in an angle, trine or the 2nd, and from Jupiter, Venus or the 4th lord well placed",
+  "Bhava Kutuhalam 7.21-43", "corpus reading", "rules/coded/bhava_kutuhalam_d.json"),
+ ("house_lord_conditions", "A", "The engine can now ask a condition of any house lord, from the lagna or the Moon (joined, aspected, combust, dignity), count how many of a list hold, and test sign groups and own or exalted divisions",
+  "needed by Bhava Kutuhalam 7 and 14, BPHS 39-40 and 43", "topic queue", "engine/coded_eval.py lord_token, count_at_least, all_in_signs, good_vargas_min"),
 ]
 
 # Already in the engine before scouting (counted, nothing to add)
@@ -116,6 +125,10 @@ KNOWN = [
  ("luck_after_marriage_7th_lord", "7th lord in the 7th, 10th or 11th (also 3rd, 6th): luck improves after marriage (Jataka Tattva M.73)", "rules/corpus/jataka_tattva*.json, bharatiya_jyotish (officiallovegautam DUKWOmrE2dB)"),
  ("tenth_lord_star_lord", "The star lord of the 10th house planet shows how career matters open; the Moon stands for food, Saturn for oil and the disabled", "same as starlord_theory: engine/kp.py, relations.py (officiallovegautam DU5dV_nkrGj)"),
  ("lagna_lord_12_houses_again", "The lagna lord in twelve houses, a second reel with the same list", "engine/nakshatra_lore.py bhava_lord_verse; differences already ruled on 23 Dec (officiallovegautam DTRs8Mlk-R5)"),
+ # 26 Dec 2026 daily run
+ ("ninth_lord_house_and_star", "The 9th lord's house names the field where fortune opens, and its star lord shows how (Hasta: skill of the hands)", "BPHS 24.97-108 in engine/nakshatra_lore.py bhava_lord_verse; star lord as starlord_theory, engine/kp.py (officiallovegautam DhQEQSWBQn4)"),
+ ("vipat_tara_days", "Vipat is the 3rd, 12th and 21st star from the birth star; do not begin large matters on those Moon days", "engine/nakshatra_lore.py navatara, engine/daily.py tarabala (officiallovegautam DhXzySizbpy)"),
+ ("highest_sav_house_as_11th", "The house with the most points also serves the house from which it is the 11th", "engine/nakshatra_lore.py sav_income_house (officiallovegautam DhFb0xqTbL-)"),
 ]
 
 # Not adopted, with the reason (so the daily run does not pick them up again)
@@ -147,4 +160,8 @@ REJECTED = [
  # 25 Dec 2026 daily run
  ("feeding_100_percent_career", "'Feeding blind or leprosy-affected people on Saturdays gives a 100% benefit to career': a guarantee; the giving itself went to the remedy scout"),
  ("success_only_after_marriage", "'Your real success, in money and health, will come only after marriage': an absolute, and a health promise. For the 7th lord Jataka Tattva M.73 only says lucky after marriage (M.72 does say 'only', but of Venus); we keep the milder reading"),
+ # 26 Dec 2026 daily run
+ ("vipat_lord_gems_colours", "Gem and colour picked by the lord of the Vipat star: gems are on the never-advise list; the Ishta puja and giving went to the remedy scout"),
+ ("vipat_partner_ban", "Refusing a business partner because their birth star is your Vipat: tara koota belongs to marriage matching, where it is one part among many; no text found that uses it alone to refuse a partner"),
+ ("tenth_lord_12_only_hospital", "'100 percent confirmed: with the 10th lord in the 12th, career works only through hospital or foreign work': a guarantee; BPHS 24.120 speaks of spending through rulers and worry despite skill; text wins"),
 ]

@@ -7,7 +7,8 @@ None is never counted as True or False: such rules are listed, not read.
 
 Chart domains (natal, period, annual, prashna, lal_kitab) use grammar A: classical_match atoms plus the
 atoms added for the full pass (in_nakshatra, degree_range, combust, retrograde, karaka, in_varga incl. D150,
-female, day/night birth, paksha, tithi, vara, house_occupants_count, planets_in_kendra, karakamsa, not).
+female, day/night birth, paksha, tithi, vara, house_occupants_count, planets_in_kendra, karakamsa, not,
+count_at_least, all_in_signs, good_vargas_min; "@L5" names the 5th lord wherever a planet can stand).
 Transit uses grammar B. The other domains (nakshatra, numbers, muhurta, vastu, swara, omen) are matched
 key by key against a facts dict: a key the facts lack makes the rule None.
 """
@@ -31,6 +32,7 @@ KARAKA_ROLES = ["atma", "amatya", "bhratri", "matri", "putra", "gnati", "dara"]
 MOVABLE, FIXED = {0, 3, 6, 9}, {1, 4, 7, 10}
 HEAD_RISING = {2, 4, 5, 6, 7, 10}       # Gemini, Leo, Virgo, Libra, Scorpio, Aquarius (sirshodaya, Saravali 3.24, Hora Ratnam 1.36)
 KTD = {1, 4, 7, 10}
+SEVEN = ("Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn")
 
 
 # yogas the engine detects (classical.nabhasa_yogas, moon_sun_yogas); others stay Unknown
@@ -142,12 +144,39 @@ def _varga(name, lon):
     return VARGA_FN[name](lon)
 
 
+def lord_token(c, x):
+    """'@L5' stands for the lord of the 5th house, '@L9/Moon' for the lord of the 9th from the Moon (26 Dec 2026), so
+    every planet atom can also ask about a house lord."""
+    if not (isinstance(x, str) and x.startswith("@L")):
+        return x
+    h, _, base = x[2:].partition("/")
+    if not h.isdigit() or not 1 <= int(h) <= 12 or (base and base not in c.sign):
+        raise Unknown("lord token " + x)
+    return LORD[(c.sign[base] + int(h) - 1) % 12] if base else c.lord(int(h))
+
+
+PAIR_ATOMS = {"with", "aspected_by", "from_planet"}
+
+
 def atom(c: FullChart, a: dict):
     (k, v), = a.items()
     if k == "not":
         return not holds(c, v)
     if k in ("any", "all"):
         return holds(c, a)
+    if k == "count_at_least":            # [n, [conditions]]: at least n of the conditions hold
+        return sum(bool(holds(c, x)) for x in v[1]) >= v[0]
+    if isinstance(v, (str, list)):
+        w = [lord_token(c, x) for x in v] if isinstance(v, list) else lord_token(c, v)
+        if k in PAIR_ATOMS and w[0] == w[1]:
+            return False                 # one planet cannot join or aspect itself (also when it rules both houses)
+        v, a = w, {k: w}
+    if k == "all_in_signs":              # Sun to Saturn all inside the named signs (the nodes are not counted)
+        want = {SIGNS.index(s) for s in v}
+        return all(c.sign[p] in want for p in SEVEN)
+    if k == "good_vargas_min":           # [P, n]: own or exaltation sign in at least n of the ten vargas (BPHS 6.42-53)
+        from nakshatra_lore import good_vargas
+        return good_vargas(v[0], c.L(v[0])) >= v[1]
     if k == "yoga":
         if c.yogas is None: raise Unknown("yoga list")
         name = {"pasha": "paasha", "veena": "vallaki"}.get(str(v).split("(")[0].split("/")[0].strip().lower(), str(v).split("(")[0].split("/")[0].strip().lower())
