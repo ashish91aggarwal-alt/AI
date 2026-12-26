@@ -26,3 +26,8 @@ Colour alone did not carry the meaning, so hardship and comfort are shown happen
 - Floating glowing words are left out; the names stay woven in the carpets.
 - Ashish, 25 Dec, 10:31 PM IST: "Shukra mahadasha shall be bright not so dark to just match the theme". So `mkcine.py day` makes `day.py` (`g1`, `g2`): Shukra in a bright morning, side-back sun, blue sky, fresh colours, finish at exposure 0.9. `mkcine.py` alone makes `cine.py` for Shani's dark evening (`s1`, `s2`). Flowers now have layered, wavy petals (`heads()`).
 - Moving test: `cine.py 720 1280 12 mv s1@0:61:3` and `day.py 720 1280 12 mv g1@0:61:3` side by side, then `mvjoin.py out.mp4` (every 3rd frame drawn, rest filled by motion). 42 drawn frames took about 33 minutes, so the whole 31 s reel is about 3 to 4 hours on this machine.
+
+## Version 3, whole reel in the film look (Ashish, 26 Dec, 6:54 AM IST: "complete it")
+- `mkreel.py` makes `reel.py` (needs day.py): shots A to G, `reel.py 720 1280 12 rl C@0:88:3`. `mkroad3.py` makes the opening crane shot and `road3sky.py`, a clean sky strip that covers the floating word.
+- `full1.sh`, `full2.sh`, `full3.sh` are the render queues; the stone-to-flowers frames (C 22-55, E 11-35) are drawn one by one.
+- `cut3.py pic.mp4` joins, finishes and enlarges to 1080x1920; `edit-v3/plan.py` holds words and times; `poster.py` makes the poster.

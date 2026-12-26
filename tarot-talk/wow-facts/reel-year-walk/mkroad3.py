@@ -112,3 +112,6 @@ i=s.index("k = sstep(-.6, 6.0, t); y = "); j=s.index("\n",i); s=s[:i]+"k = sstep
 r("('sunny', .22), ('fog', .0022)","('sunny', .75), ('fog', .0060)")
 r("HERO = [label(","for o in BIG: o.hide_render = True   # floating names looked like a game\nHERO = [label(")
 open('road3.py','w').write(s)
+# the same sky without the word: only the strip where the word stands
+i=s.index("for i, t in jobs:"); s=s[:i]+"HERO[0].hide_render = True; r.use_border = True; r.use_crop_to_border = True; r.border_min_x, r.border_max_x, r.border_min_y, r.border_max_y = 0, 1, .74, .88; bpy.data.objects['ground'].hide_render = False\n"+s[i:]
+open('road3sky.py','w').write(s)

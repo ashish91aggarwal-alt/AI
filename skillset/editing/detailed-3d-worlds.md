@@ -31,3 +31,15 @@ Measured: about 95% of the time is light calculation, so only fewer full frames 
 5. Stills first, then every 16th frame of the whole film, then the rest. Changing the ending after the render cost the most time.
 6. Run no more than two renders side by side.
 7. A rented GPU is the big step (minutes, not hours). It costs money, so ask first with the price.
+
+## Film look instead of game look (Ashish, 25-26 Dec 2026)
+His words: "Humari video is mostly game type, Not production hollywood movie type", then "Shukra mahadasha shall be bright not so dark to just match the theme".
+- **Light with a reason.** One low sun from ahead or the side, never from behind the camera. Cut the fill light to about a quarter. Dark scene: half or more of the picture close to black. A game look is even light, everything sharp, many strong colours.
+- **Mood follows meaning.** Hard time = dark evening; happy time = bright morning (side-back sun, blue sky, fresh colours). Do not darken a happy world to match a reference. Move one `day` value from 0 to 1 and sun, sky, fill and exposure change together, so the light itself tells the turn.
+- **Lens.** 46 to 58 degrees tall, about f/1.4 focused on the subject, one soft object close to the camera.
+- **Edge light** on the main object from behind, plus a weak soft light from the side so its texture shows.
+- **Flowers and small things** need curved, wavy petals in layers (`heads()` in mkcine.py); flat folded shapes look like paper.
+- **No floating glowing words** and no streaks in the air. Names stay woven or carved; the caption carries the rest.
+- **Finish** (`cpost.py`): deep blacks, soft highlights, red-tinted glow only around real lights, fine grain added last.
+- **Frames filled in by motion** (every 3rd drawn) work for slow glides. Where a thing changes shape, draw every frame, or it smears.
+- Cost on 4 cores: about 60 to 90 s a frame at 720x1280 with two running side by side; 31 s took about 3.5 hours.
