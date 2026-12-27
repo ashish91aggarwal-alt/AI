@@ -110,12 +110,13 @@ def tripataki(b: BirthData, year_no: int) -> dict:
 
 
 # ------------------------------------------------ pancha-vargiya bala on the year chart
-def year_balas(b: BirthData, year_no: int) -> dict:
+def year_balas(b: BirthData, year_no: int, way: str = "engine") -> dict:
     """rare_more.tajika_balas run on the year chart, and the year lord re-chosen by pancha-vargiya bala as Samjna
-    Tantra 1.63-64 says (annual.varshaphal uses Parashari shadbala as a stand-in)."""
+    Tantra 1.63-64 says (annual.varshaphal uses Parashari shadbala as a stand-in). way "tajika" = the text's own friendships, decanates
+    and hadda table (fallback, rules/variants.py tajika_five_fold)."""
     year = _year(b, year_no)
     yv = varshaphal(b, year)
-    tb = _tajika_balas(yv["_birth"])
+    tb = _tajika_balas(yv["_birth"], way)
     pv = tb["Pancha Vargeeya Bala"]["planets"]
     vl = SIGNS.index(yv["varsha_lagna"])
     P = {p["name"]: p for p in yv["_chart"]["planets"]}

@@ -1122,9 +1122,36 @@
 "advisable": true,
 "domain": "method",
 "maps_to": "engine/rare_more.py:tajika_balas",
-"status": "partial",
-"needs": "the edition prints a sign-distance friendship (Hillaja) for the year chart; the function uses natural friendships",
-"weight": 1.0
+"status": "built",
+"weight": 1.0,
+"note": "tajika_balas(b, way='tajika') follows the text's friendship by place, decanates and hadda; the default keeps natural friendships (variants tajika_five_fold)"
+},
+"tajika_neelakanthi_1_30": {
+"domain": "method",
+"maps_to": "engine/rare_more.py:tajika_decanate_lord",
+"status": "built",
+"weight": 1.0,
+"advisable": true
+},
+"tajika_neelakanthi_1_33": {
+"domain": "method",
+"maps_to": "engine/rare_more.py:hadda_lord",
+"status": "built",
+"weight": 1.0,
+"advisable": true,
+"data": {
+"Gemini": "Mercury 6, Venus 6, Jupiter 5, Mars 7, Saturn 6",
+"Sagittarius": "Jupiter 12, Venus 5, Mercury 4, Mars 5, Saturn 4",
+"Aquarius": "Venus 7, Mercury 6, Jupiter 7, Mars 5, Saturn 5",
+"rest": "as engine/rare_more.py HADDA"
+}
+},
+"tajika_neelakanthi_1_40b": {
+"domain": "method",
+"maps_to": "engine/rare_more.py:tajika_relation",
+"status": "built",
+"weight": 1.0,
+"advisable": true
 }
 }
 }

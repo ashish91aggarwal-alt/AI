@@ -280,13 +280,35 @@ HADDA = [  # Egyptian terms used in Tajika: (lord, end degree)
     [("Venus", 12), ("Jupiter", 16), ("Mercury", 19), ("Mars", 28), ("Saturn", 30)]]
 
 
-def hadda_lord(lon): s, d = int(lon // 30) % 12, lon % 30; return next(l for l, e in HADDA[s] if d < e)
+def hadda_lord(lon, table=HADDA): s, d = int(lon // 30) % 12, lon % 30; return next(l for l, e in table[s] if d < e)
 
 
 def _rel(p, lord):
     if lord == p: return "own"
     fr, en = NAT_FRIENDS[p]
     return "friend" if lord in fr else "enemy" if lord in en else "neutral"
+
+
+# The three verse ways of Tajika Neelakanthi that differ from the engine's (28 Dec 2026; a fallback, see rules/variants.py)
+HADDA_TN = [list(x) for x in HADDA]   # Samjna Tantra 1.33-38; the same as HADDA except in Gemini, Sagittarius and Aquarius
+HADDA_TN[2] = [("Mercury", 6), ("Venus", 12), ("Jupiter", 17), ("Mars", 24), ("Saturn", 30)]
+HADDA_TN[8] = [("Jupiter", 12), ("Venus", 17), ("Mercury", 21), ("Mars", 26), ("Saturn", 30)]
+HADDA_TN[10] = [("Venus", 7), ("Mercury", 13), ("Jupiter", 20), ("Mars", 25), ("Saturn", 30)]
+_WEEK = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
+
+
+def tajika_decanate_lord(lon: float) -> str:
+    """Samjna Tantra 1.30: first tens of degrees count from Mars, second from the Sun, third from Venus, in weekday
+    order from Aries (Aries: Mars, Sun, Venus; Taurus: Mercury, Moon, Saturn)."""
+    return _WEEK[((2, 0, 5)[int(lon % 30 // 10)] + int(lon // 30) % 12) % 7]
+
+
+def tajika_relation(p: str, lord: str, so: dict) -> str:
+    """Friendship by place in the year chart: 3, 5, 9, 11 friend; 2, 6, 8, 12 neutral; 1, 4, 7, 10 enemy
+    (edition's verses after Samjna Tantra 1.40; the same grouping of aspects in 2.13)."""
+    if lord == p: return "own"
+    h = (so[lord] - so[p]) % 12 + 1
+    return "friend" if h in (3, 5, 9, 11) else "neutral" if h in (2, 6, 8, 12) else "enemy"
 
 
 def uchcha_20(p: str, lon: float) -> float:
@@ -296,7 +318,9 @@ def uchcha_20(p: str, lon: float) -> float:
     return (180 - abs(((lon - DEEP_EXALT[p] + 180) % 360) - 180)) / 9
 
 
-def tajika_balas(b: BirthData) -> dict:
+def tajika_balas(b: BirthData, way: str = "engine") -> dict:
+    """way "engine": natural friendships, Parashari decanates, Egyptian terms. way "tajika": the verse's own friendship
+    by place, decanate lords and hadda table, for the five-fold strength only (fallback, rules/variants.py)."""
     B = _base(b); lon, so, asc = B["lon"], B["so"], B["asc"]
     rise, sset, _ = _sun_events(b); day = rise <= b.jd_ut() < sset
     HOUSE = {"Sun": 9, "Moon": 3, "Mars": 6, "Mercury": 1, "Jupiter": 11, "Venus": 5, "Saturn": 12}
@@ -311,13 +335,15 @@ def tajika_balas(b: BirthData) -> dict:
         harsha[p] = {"points": 5 * len(pts), "of": 20, "why": pts}
     W = {"own": 1.0, "friend": .75, "neutral": .5, "enemy": .25}
     va = all_vargas({p: lon[p] for p in SEVEN})
+    tj = way == "tajika"
+    rel = (lambda p, l: tajika_relation(p, l, so)) if tj else _rel
     panch = {}
     for p in SEVEN:
-        k = W[_rel(p, SIGN_LORD[so[p]])] * 30
+        k = W[rel(p, SIGN_LORD[so[p]])] * 30
         u = uchcha_20(p, lon[p])
-        hd = W[_rel(p, hadda_lord(lon[p]))] * 15
-        dr = W[_rel(p, SIGN_LORD[SIGNS.index(va[p]["D3"])])] * 10
-        nv = W[_rel(p, SIGN_LORD[SIGNS.index(va[p]["D9"])])] * 5
+        hd = W[rel(p, hadda_lord(lon[p], HADDA_TN if tj else HADDA))] * 15
+        dr = W[rel(p, tajika_decanate_lord(lon[p]) if tj else SIGN_LORD[SIGNS.index(va[p]["D3"])])] * 10
+        nv = W[rel(p, SIGN_LORD[SIGNS.index(va[p]["D9"])])] * 5
         tot = k + u + hd + dr + nv
         panch[p] = {"kshetra": round(k, 2), "uchcha": round(u, 2), "hadda": round(hd, 2), "drekkana": round(dr, 2), "navamsa": round(nv, 2),
                     "total": round(tot, 2), "vimshopaka_of_20": round(tot / 4, 2)}
@@ -327,7 +353,8 @@ def tajika_balas(b: BirthData) -> dict:
         good = [v for v in VG if _rel(p, SIGN_LORD[SIGNS.index(va[p][v])]) in ("own", "friend") or SIGNS.index(va[p][v]) == EXALT[p]]
         dw[p] = {"good_vargas": len(good), "of": 12, "list": good}
     return {"Harsha Bala": {"planets": harsha, "conf": "classical"},
-            "Pancha Vargeeya Bala": {"planets": panch, "conf": "simplified", "note": "natural friendships; Egyptian terms for hadda"},
+            "Pancha Vargeeya Bala": {"planets": panch, "conf": "classical" if tj else "simplified",
+                                     "note": "friendship by place, decanates and hadda as in Tajika Neelakanthi" if tj else "natural friendships; Egyptian terms for hadda"},
             "Dwadasha Vargeeya Bala": {"planets": dw, "conf": "simplified", "note": "count of 12 vargas in own, friendly or exaltation sign"}}
 
 

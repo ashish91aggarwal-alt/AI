@@ -255,6 +255,23 @@ check("tajika uchcha used", _RM.tajika_balas(b84)["Pancha Vargeeya Bala"]["plane
 lm = L.luck_after_marriage
 check("luck after marriage", [(lm(h, True) or {}).get("tier") for h in range(1, 13)] == [None, None, "A", None, "C", "A", "A", None, "C", "A", "A", None]
       and lm(5) is None and lm(9) is None and lm(10)["tier"] == "A")
+# 28 Dec 2026: Tajika Neelakanthi's own year-chart ways (fallback), the edition's worked example: Sun 11s 0d 4m 28s,
+# Jupiter enemy, Venus and Saturn neutral, Moon friend -> 7.5 + 15.56 + 7.5 + 5 + 3.75
+_TJ = _RM.tajika_relation
+_so = {"Sun": 11, "Moon": 7, "Jupiter": 2, "Venus": 0, "Saturn": 0}
+check("tajika friendship by place", [_TJ("Sun", p, _so) for p in ("Jupiter", "Venus", "Moon", "Sun")] == ["enemy", "neutral", "friend", "own"])
+check("tajika decanates", [_RM.tajika_decanate_lord(x) for x in (5, 15, 25, 35, 45, 55, 330.07)] == ["Mars", "Sun", "Venus", "Mercury", "Moon", "Saturn", "Saturn"])
+check("tajika hadda table", all(t[-1][1] == 30 and sorted(l for l, _ in t) == ["Jupiter", "Mars", "Mercury", "Saturn", "Venus"] for t in _RM.HADDA_TN)
+      and [i for i in range(12) if _RM.HADDA_TN[i] != _RM.HADDA[i]] == [2, 8, 10] and _RM.hadda_lord(330.07, _RM.HADDA_TN) == "Venus")
+_e, _t = (_RM.tajika_balas(b84, w)["Pancha Vargeeya Bala"]["planets"] for w in ("engine", "tajika"))
+check("tajika way leaves exaltation strength and the default alone", all(_e[p]["uchcha"] == _t[p]["uchcha"] for p in _e) and _e != _t
+      and _RM.tajika_balas(b84)["Pancha Vargeeya Bala"]["planets"] == _e)
+_ov = _RM._base
+_RM._base = lambda b: dict(_ov(b), lon=dict(_ov(b)["lon"], Sun=330 + 4 / 60 + 28 / 3600), so=dict(_ov(b)["so"], **_so))
+_s = _RM.tajika_balas(b84, "tajika")["Pancha Vargeeya Bala"]["planets"]["Sun"]
+_RM._base = _ov
+check("tajika worked example", (_s["kshetra"], _s["hadda"], _s["drekkana"], _s["navamsa"]) == (7.5, 7.5, 5.0, 3.75) and abs(_s["total"] - 39.31) < 0.02, _s)
+
 # Bhava Kutuhalam 15 on made-up charts: Aries lagna, Saturn (lord of 10 and 11) and its opposites
 import classical_match as _cm
 _Ch = _cm.Chart
