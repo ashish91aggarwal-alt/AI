@@ -506,6 +506,15 @@ def luck_after_marriage(seventh_lord_house, jupiter_aspects_lord=False):
     return None
 
 
+def mirror_house(house):
+    """Bhavat bhavam: as many houses on from a house as its own number (5th -> 9th, 10th -> 7th). A second place to
+    look at for the same matter, never a verdict by itself."""
+    if not 1 <= house <= 12:
+        raise ValueError("houses are 1-12")
+    return {"rule": "bhavat bhavam", "house": house, "mirror": (2 * house - 2) % 12 + 1, "tier": "B",
+            "source": "Saral Jyotish Part I p.21-22; common modern practice; parent rule Phaladeepika 15.20"}
+
+
 def lore_for_chart(chart):
     moon = next(p for p in chart["planets"] if p["name"] == "Moon")
     j = moon["nakshatra_no"]

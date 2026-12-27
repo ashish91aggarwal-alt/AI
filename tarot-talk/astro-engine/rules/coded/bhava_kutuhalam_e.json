@@ -1,0 +1,8844 @@
+{
+"file": "bhava_kutuhalam_e",
+"coder": "daily 2026-12-27",
+"new_vocab": {
+"womens_chart_verdict": {
+"theme": "other",
+"tone": "~",
+"client": false,
+"en": "the text passes a verdict on a woman's character or rank",
+"hi": "ग्रंथ स्त्री के स्वभाव या पद पर निर्णय देता है"
+}
+},
+"entries": {
+"bhava_kutuhalam_e_1_1-3": {
+"domain": "note",
+"reason": "salutation and purpose, no rule",
+"weight": 1.0,
+"advisable": true
+},
+"bhava_kutuhalam_e_1_4": {
+"domain": "method",
+"maps_to": "engine/analysis.py",
+"status": "built",
+"weight": 1.0,
+"advisable": true
+},
+"bhava_kutuhalam_e_1_5": {
+"domain": "method",
+"maps_to": "engine/chart.py:SIGN_LORD",
+"status": "built",
+"weight": 1.0,
+"advisable": true
+},
+"bhava_kutuhalam_e_1_6-7_a": {
+"domain": "method",
+"maps_to": "engine/strength.py:compound_relations",
+"status": "built",
+"weight": 1.0,
+"advisable": true
+},
+"bhava_kutuhalam_e_1_7_b": {
+"domain": "method",
+"maps_to": "engine/strength.py:compound_relations",
+"status": "built",
+"weight": 1.0,
+"advisable": true
+},
+"bhava_kutuhalam_e_1_8-9_a": {
+"domain": "method",
+"maps_to": "engine/strength.py:DEEP_EXALT",
+"status": "built",
+"weight": 1.0,
+"advisable": true
+},
+"bhava_kutuhalam_e_1_9_b": {
+"domain": "method",
+"maps_to": "engine/chart.py:EXALT",
+"status": "partial",
+"needs": "the engine keeps Taurus and Scorpio for the nodes; this way is a fallback in rules/variants.py node_exaltation",
+"data": {
+"exalted": {
+"Rahu": "Gemini",
+"Ketu": "Sagittarius"
+},
+"own": {
+"Rahu": "Virgo",
+"Ketu": "Pisces"
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"bhava_kutuhalam_e_1_10": {
+"domain": "method",
+"maps_to": "engine/strength.py:d3",
+"status": "built",
+"weight": 1.0,
+"advisable": true
+},
+"bhava_kutuhalam_e_1_11": {
+"domain": "method",
+"maps_to": "engine/strength.py:d30",
+"status": "built",
+"weight": 1.0,
+"advisable": true
+},
+"bhava_kutuhalam_e_1_12": {
+"domain": "method",
+"maps_to": "engine/strength.py:drishti_value",
+"status": "built",
+"weight": 1.0,
+"advisable": true
+},
+"bhava_kutuhalam_e_1_13": {
+"domain": "method",
+"maps_to": "engine/coded_eval.py:atom",
+"status": "partial",
+"needs": "only movable, fixed and dual have a lookup of their own; the other kinds follow from the sign number",
+"weight": 1.0,
+"advisable": true
+},
+"bhava_kutuhalam_e_1_14": {
+"domain": "method",
+"maps_to": "engine/classical.py:bhava_bala",
+"status": "partial",
+"needs": "a sign-kind lookup of its own; the function uses the groups only for house strength",
+"weight": 1.0,
+"advisable": true
+},
+"bhava_kutuhalam_e_1_15": {
+"domain": "method",
+"maps_to": "engine/chart.py:MOOLA",
+"status": "built",
+"weight": 1.0,
+"advisable": true
+},
+"bhava_kutuhalam_e_3_1_a": {
+"domain": "method",
+"maps_to": "engine/coded_eval.py:atom",
+"status": "not_built",
+"needs": "a twilight-birth fact",
+"traits": [
+{
+"key": "infant_danger",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "the verse says the ends of signs; the tika makes it the ninth navamsa"
+},
+"bhava_kutuhalam_e_3_1_b": {
+"domain": "natal",
+"cond": [
+{
+"kendra": "Moon"
+},
+{
+"any": [
+{
+"in_house": [
+"Moon",
+1
+]
+},
+{
+"in_house": [
+"Sun",
+1
+]
+},
+{
+"in_house": [
+"Mars",
+1
+]
+},
+{
+"in_house": [
+"Saturn",
+1
+]
+},
+{
+"in_house": [
+"Rahu",
+1
+]
+},
+{
+"in_house": [
+"Ketu",
+1
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Moon",
+4
+]
+},
+{
+"in_house": [
+"Sun",
+4
+]
+},
+{
+"in_house": [
+"Mars",
+4
+]
+},
+{
+"in_house": [
+"Saturn",
+4
+]
+},
+{
+"in_house": [
+"Rahu",
+4
+]
+},
+{
+"in_house": [
+"Ketu",
+4
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Moon",
+7
+]
+},
+{
+"in_house": [
+"Sun",
+7
+]
+},
+{
+"in_house": [
+"Mars",
+7
+]
+},
+{
+"in_house": [
+"Saturn",
+7
+]
+},
+{
+"in_house": [
+"Rahu",
+7
+]
+},
+{
+"in_house": [
+"Ketu",
+7
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Moon",
+10
+]
+},
+{
+"in_house": [
+"Sun",
+10
+]
+},
+{
+"in_house": [
+"Mars",
+10
+]
+},
+{
+"in_house": [
+"Saturn",
+10
+]
+},
+{
+"in_house": [
+"Rahu",
+10
+]
+},
+{
+"in_house": [
+"Ketu",
+10
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "infant_danger",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "the verse has all four kendras filled; the tika only a kendra"
+},
+"bhava_kutuhalam_e_3_2_a": {
+"domain": "natal",
+"cond": [
+{
+"any": [
+{
+"lagna": "Cancer"
+},
+{
+"lagna": "Scorpio"
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Sun",
+1
+]
+},
+{
+"in_house": [
+"Sun",
+2
+]
+},
+{
+"in_house": [
+"Sun",
+3
+]
+},
+{
+"in_house": [
+"Sun",
+4
+]
+},
+{
+"in_house": [
+"Sun",
+5
+]
+},
+{
+"in_house": [
+"Sun",
+6
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Mars",
+1
+]
+},
+{
+"in_house": [
+"Mars",
+2
+]
+},
+{
+"in_house": [
+"Mars",
+3
+]
+},
+{
+"in_house": [
+"Mars",
+4
+]
+},
+{
+"in_house": [
+"Mars",
+5
+]
+},
+{
+"in_house": [
+"Mars",
+6
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Saturn",
+1
+]
+},
+{
+"in_house": [
+"Saturn",
+2
+]
+},
+{
+"in_house": [
+"Saturn",
+3
+]
+},
+{
+"in_house": [
+"Saturn",
+4
+]
+},
+{
+"in_house": [
+"Saturn",
+5
+]
+},
+{
+"in_house": [
+"Saturn",
+6
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+7
+]
+},
+{
+"in_house": [
+"Jupiter",
+8
+]
+},
+{
+"in_house": [
+"Jupiter",
+9
+]
+},
+{
+"in_house": [
+"Jupiter",
+10
+]
+},
+{
+"in_house": [
+"Jupiter",
+11
+]
+},
+{
+"in_house": [
+"Jupiter",
+12
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Venus",
+7
+]
+},
+{
+"in_house": [
+"Venus",
+8
+]
+},
+{
+"in_house": [
+"Venus",
+9
+]
+},
+{
+"in_house": [
+"Venus",
+10
+]
+},
+{
+"in_house": [
+"Venus",
+11
+]
+},
+{
+"in_house": [
+"Venus",
+12
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Mercury",
+7
+]
+},
+{
+"in_house": [
+"Mercury",
+8
+]
+},
+{
+"in_house": [
+"Mercury",
+9
+]
+},
+{
+"in_house": [
+"Mercury",
+10
+]
+},
+{
+"in_house": [
+"Mercury",
+11
+]
+},
+{
+"in_house": [
+"Mercury",
+12
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "infant_danger",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "the nodes always sit opposite each other, so only Sun, Mars and Saturn are tested; the first half is read as houses 1-6 as in the tika"
+},
+"bhava_kutuhalam_e_3_2_b": {
+"domain": "natal",
+"cond": [
+{
+"malefic_in": 1
+},
+{
+"malefic_in": 7
+}
+],
+"traits": [
+{
+"key": "infant_danger",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "verse kamini-tanu = 7th and lagna, as Brihat Jataka 6; the tika reads female signs"
+},
+"bhava_kutuhalam_e_3_3": {
+"domain": "natal",
+"cond": [
+{
+"any": [
+{
+"in_house": [
+"Moon",
+1
+]
+},
+{
+"in_house": [
+"Moon",
+7
+]
+},
+{
+"in_house": [
+"Moon",
+8
+]
+}
+]
+},
+{
+"any": [
+{
+"with": [
+"Moon",
+"Sun"
+]
+},
+{
+"with": [
+"Moon",
+"Mars"
+]
+},
+{
+"with": [
+"Moon",
+"Saturn"
+]
+},
+{
+"with": [
+"Moon",
+"Rahu"
+]
+},
+{
+"with": [
+"Moon",
+"Ketu"
+]
+}
+]
+},
+{
+"not": {
+"any": [
+{
+"aspected_by": [
+"Moon",
+"Jupiter"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Venus"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mercury"
+]
+}
+]
+}
+}
+],
+"traits": [
+{
+"key": "infant_danger",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_3_4_a": {
+"domain": "natal",
+"cond": [
+{
+"malefic_in": 1
+},
+{
+"malefic_in": 7
+},
+{
+"not": {
+"any": [
+{
+"with": [
+"Moon",
+"Jupiter"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Jupiter"
+]
+},
+{
+"with": [
+"Moon",
+"Venus"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Venus"
+]
+},
+{
+"with": [
+"Moon",
+"Mercury"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mercury"
+]
+}
+]
+}
+}
+],
+"traits": [
+{
+"key": "infant_danger",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "aga in the verse is the number 7, as Brihat Jataka 6 has it; the tika takes it as a fixed sign"
+},
+"bhava_kutuhalam_e_3_4_b": {
+"domain": "natal",
+"cond": [
+{
+"in_house": [
+"Moon",
+12
+]
+},
+{
+"paksha": "krishna"
+},
+{
+"malefic_in": 1
+},
+{
+"malefic_in": 7
+},
+{
+"malefic_in": 8
+},
+{
+"no_benefic_in": 1
+},
+{
+"no_benefic_in": 4
+},
+{
+"no_benefic_in": 7
+},
+{
+"no_benefic_in": 10
+}
+],
+"traits": [
+{
+"key": "infant_danger",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "ku, gaja and aga are read as 1, 8 and 7; Brihat Jataka and the tika have the lagna and 8th only"
+},
+"bhava_kutuhalam_e_3_5": {
+"domain": "natal",
+"cond": [
+{
+"any": [
+{
+"in_house": [
+"Moon",
+6
+]
+},
+{
+"in_house": [
+"Moon",
+8
+]
+}
+]
+},
+{
+"any": [
+{
+"any": [
+{
+"with": [
+"Moon",
+"Sun"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Sun"
+]
+},
+{
+"with": [
+"Moon",
+"Mars"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+},
+{
+"with": [
+"Moon",
+"Saturn"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+},
+{
+"with": [
+"Moon",
+"Rahu"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Rahu"
+]
+},
+{
+"with": [
+"Moon",
+"Ketu"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Ketu"
+]
+}
+]
+},
+{
+"any": [
+{
+"with": [
+"Moon",
+"Jupiter"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Jupiter"
+]
+},
+{
+"with": [
+"Moon",
+"Venus"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Venus"
+]
+},
+{
+"with": [
+"Moon",
+"Mercury"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mercury"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "infant_danger",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "the three age bands share one condition here; the ages are kept in the text only"
+},
+"bhava_kutuhalam_e_3_6_a": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"all": [
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+6
+]
+},
+{
+"in_house": [
+"Jupiter",
+8
+]
+}
+]
+},
+{
+"any": [
+{
+"all": [
+{
+"aspected_by": [
+"Jupiter",
+"Sun"
+]
+},
+{
+"strong": "Sun"
+}
+]
+},
+{
+"all": [
+{
+"aspected_by": [
+"Jupiter",
+"Mars"
+]
+},
+{
+"strong": "Mars"
+}
+]
+},
+{
+"all": [
+{
+"aspected_by": [
+"Jupiter",
+"Saturn"
+]
+},
+{
+"strong": "Saturn"
+}
+]
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"any": [
+{
+"in_house": [
+"Venus",
+6
+]
+},
+{
+"in_house": [
+"Venus",
+8
+]
+}
+]
+},
+{
+"any": [
+{
+"all": [
+{
+"aspected_by": [
+"Venus",
+"Sun"
+]
+},
+{
+"strong": "Sun"
+}
+]
+},
+{
+"all": [
+{
+"aspected_by": [
+"Venus",
+"Mars"
+]
+},
+{
+"strong": "Mars"
+}
+]
+},
+{
+"all": [
+{
+"aspected_by": [
+"Venus",
+"Saturn"
+]
+},
+{
+"strong": "Saturn"
+}
+]
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"any": [
+{
+"in_house": [
+"Mercury",
+6
+]
+},
+{
+"in_house": [
+"Mercury",
+8
+]
+}
+]
+},
+{
+"any": [
+{
+"all": [
+{
+"aspected_by": [
+"Mercury",
+"Sun"
+]
+},
+{
+"strong": "Sun"
+}
+]
+},
+{
+"all": [
+{
+"aspected_by": [
+"Mercury",
+"Mars"
+]
+},
+{
+"strong": "Mars"
+}
+]
+},
+{
+"all": [
+{
+"aspected_by": [
+"Mercury",
+"Saturn"
+]
+},
+{
+"strong": "Saturn"
+}
+]
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"paksha": "shukla"
+},
+{
+"any": [
+{
+"in_house": [
+"Moon",
+6
+]
+},
+{
+"in_house": [
+"Moon",
+8
+]
+}
+]
+},
+{
+"any": [
+{
+"all": [
+{
+"aspected_by": [
+"Moon",
+"Sun"
+]
+},
+{
+"strong": "Sun"
+}
+]
+},
+{
+"all": [
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+},
+{
+"strong": "Mars"
+}
+]
+},
+{
+"all": [
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+},
+{
+"strong": "Saturn"
+}
+]
+}
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "infant_danger",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "a waxing Moon counts as a benefic; the nodes have no strength reading, so they are not tested"
+},
+"bhava_kutuhalam_e_3_6_b": {
+"domain": "method",
+"maps_to": "engine/coded_eval.py:atom",
+"status": "not_built",
+"needs": "planetary war (who won) as a condition",
+"traits": [
+{
+"key": "infant_danger",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_3_7_a": {
+"domain": "natal",
+"cond": [
+{
+"in_house": [
+"Moon",
+1
+]
+},
+{
+"paksha": "krishna"
+},
+{
+"malefic_in": 8
+},
+{
+"any": [
+{
+"in_house": [
+"Sun",
+1
+]
+},
+{
+"in_house": [
+"Sun",
+4
+]
+},
+{
+"in_house": [
+"Sun",
+7
+]
+},
+{
+"in_house": [
+"Sun",
+10
+]
+},
+{
+"in_house": [
+"Mars",
+1
+]
+},
+{
+"in_house": [
+"Mars",
+4
+]
+},
+{
+"in_house": [
+"Mars",
+7
+]
+},
+{
+"in_house": [
+"Mars",
+10
+]
+},
+{
+"in_house": [
+"Saturn",
+1
+]
+},
+{
+"in_house": [
+"Saturn",
+4
+]
+},
+{
+"in_house": [
+"Saturn",
+7
+]
+},
+{
+"in_house": [
+"Saturn",
+10
+]
+},
+{
+"in_house": [
+"Rahu",
+1
+]
+},
+{
+"in_house": [
+"Rahu",
+4
+]
+},
+{
+"in_house": [
+"Rahu",
+7
+]
+},
+{
+"in_house": [
+"Rahu",
+10
+]
+},
+{
+"in_house": [
+"Ketu",
+1
+]
+},
+{
+"in_house": [
+"Ketu",
+4
+]
+},
+{
+"in_house": [
+"Ketu",
+7
+]
+},
+{
+"in_house": [
+"Ketu",
+10
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "infant_danger",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "the waning Moon itself is not counted among the malefics in a kendra"
+},
+"bhava_kutuhalam_e_3_7_b": {
+"domain": "natal",
+"cond": [
+{
+"any": [
+{
+"in_house": [
+"Moon",
+4
+]
+},
+{
+"in_house": [
+"Moon",
+7
+]
+},
+{
+"in_house": [
+"Moon",
+8
+]
+}
+]
+},
+{
+"any": [
+{
+"from_moon": [
+"Sun",
+2
+]
+},
+{
+"from_moon": [
+"Mars",
+2
+]
+},
+{
+"from_moon": [
+"Saturn",
+2
+]
+},
+{
+"from_moon": [
+"Rahu",
+2
+]
+},
+{
+"from_moon": [
+"Ketu",
+2
+]
+}
+]
+},
+{
+"any": [
+{
+"from_moon": [
+"Sun",
+12
+]
+},
+{
+"from_moon": [
+"Mars",
+12
+]
+},
+{
+"from_moon": [
+"Saturn",
+12
+]
+},
+{
+"from_moon": [
+"Rahu",
+12
+]
+},
+{
+"from_moon": [
+"Ketu",
+12
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "infant_danger",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "split from the next half as in Brihat Jataka 6; the tika joins the two"
+},
+"bhava_kutuhalam_e_3_7_c": {
+"domain": "natal",
+"cond": [
+{
+"in_house": [
+"Moon",
+1
+]
+},
+{
+"malefic_in": 7
+},
+{
+"malefic_in": 8
+},
+{
+"any": [
+{
+"from_moon": [
+"Sun",
+2
+]
+},
+{
+"from_moon": [
+"Mars",
+2
+]
+},
+{
+"from_moon": [
+"Saturn",
+2
+]
+},
+{
+"from_moon": [
+"Rahu",
+2
+]
+},
+{
+"from_moon": [
+"Ketu",
+2
+]
+}
+]
+},
+{
+"any": [
+{
+"from_moon": [
+"Sun",
+12
+]
+},
+{
+"from_moon": [
+"Mars",
+12
+]
+},
+{
+"from_moon": [
+"Saturn",
+12
+]
+},
+{
+"from_moon": [
+"Rahu",
+12
+]
+},
+{
+"from_moon": [
+"Ketu",
+12
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "infant_danger",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_3_8_a": {
+"domain": "natal",
+"cond": [
+{
+"degree_range": [
+"Moon",
+26.6667,
+30
+]
+},
+{
+"not": {
+"any": [
+{
+"aspected_by": [
+"Moon",
+"Jupiter"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Venus"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mercury"
+]
+}
+]
+}
+},
+{
+"malefic_in": 5
+},
+{
+"malefic_in": 9
+}
+],
+"traits": [
+{
+"key": "infant_danger",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "bha-virati is the end of a sign (last navamsa), as Brihat Jataka 6; the tika reads lagna or 8th"
+},
+"bhava_kutuhalam_e_3_8_b": {
+"domain": "natal",
+"cond": [
+{
+"in_house": [
+"Moon",
+1
+]
+},
+{
+"malefic_in": 7
+}
+],
+"traits": [
+{
+"key": "infant_danger",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "naga is the number 7, as Brihat Jataka 6; the tika reads the 10th"
+},
+"bhava_kutuhalam_e_3_9_a": {
+"domain": "natal",
+"cond": [
+{
+"in_house": [
+"Moon",
+1
+]
+},
+{
+"tithi": [
+15
+]
+},
+{
+"any": [
+{
+"with": [
+"Moon",
+"Rahu"
+]
+},
+{
+"with": [
+"Moon",
+"Ketu"
+]
+}
+]
+},
+{
+"any": [
+{
+"with": [
+"Moon",
+"Saturn"
+]
+},
+{
+"with": [
+"Moon",
+"Mars"
+]
+}
+]
+},
+{
+"in_house": [
+"Mars",
+8
+]
+}
+],
+"traits": [
+{
+"key": "infant_danger",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "an eclipse is read as a full Moon beside a node; with Mars in the 8th the malefic can only be Saturn"
+},
+"bhava_kutuhalam_e_3_9_b": {
+"domain": "natal",
+"cond": [
+{
+"in_house": [
+"Sun",
+1
+]
+},
+{
+"tithi": [
+30,
+1
+]
+},
+{
+"any": [
+{
+"with": [
+"Sun",
+"Rahu"
+]
+},
+{
+"with": [
+"Sun",
+"Ketu"
+]
+}
+]
+},
+{
+"with": [
+"Sun",
+"Saturn"
+]
+},
+{
+"in_house": [
+"Mars",
+8
+]
+}
+],
+"traits": [
+{
+"key": "infant_danger",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "an eclipse is read as a new Moon beside a node"
+},
+"bhava_kutuhalam_e_3_10": {
+"domain": "natal",
+"cond": [
+{
+"any": [
+{
+"all": [
+{
+"in_house": [
+"Moon",
+1
+]
+},
+{
+"not": {
+"any": [
+{
+"all": [
+{
+"strong": "Jupiter"
+},
+{
+"with": [
+"Moon",
+"Jupiter"
+]
+}
+]
+},
+{
+"all": [
+{
+"strong": "Jupiter"
+},
+{
+"aspected_by": [
+"Moon",
+"Jupiter"
+]
+}
+]
+},
+{
+"all": [
+{
+"strong": "Venus"
+},
+{
+"with": [
+"Moon",
+"Venus"
+]
+}
+]
+},
+{
+"all": [
+{
+"strong": "Venus"
+},
+{
+"aspected_by": [
+"Moon",
+"Venus"
+]
+}
+]
+},
+{
+"all": [
+{
+"strong": "Mercury"
+},
+{
+"with": [
+"Moon",
+"Mercury"
+]
+}
+]
+},
+{
+"all": [
+{
+"strong": "Mercury"
+},
+{
+"aspected_by": [
+"Moon",
+"Mercury"
+]
+}
+]
+}
+]
+}
+}
+]
+},
+{
+"all": [
+{
+"in_house": [
+"Sun",
+1
+]
+},
+{
+"not": {
+"any": [
+{
+"all": [
+{
+"strong": "Jupiter"
+},
+{
+"with": [
+"Sun",
+"Jupiter"
+]
+}
+]
+},
+{
+"all": [
+{
+"strong": "Jupiter"
+},
+{
+"aspected_by": [
+"Sun",
+"Jupiter"
+]
+}
+]
+},
+{
+"all": [
+{
+"strong": "Venus"
+},
+{
+"with": [
+"Sun",
+"Venus"
+]
+}
+]
+},
+{
+"all": [
+{
+"strong": "Venus"
+},
+{
+"aspected_by": [
+"Sun",
+"Venus"
+]
+}
+]
+},
+{
+"all": [
+{
+"strong": "Mercury"
+},
+{
+"with": [
+"Sun",
+"Mercury"
+]
+}
+]
+},
+{
+"all": [
+{
+"strong": "Mercury"
+},
+{
+"aspected_by": [
+"Sun",
+"Mercury"
+]
+}
+]
+}
+]
+}
+}
+]
+}
+]
+},
+{
+"malefic_in": 5
+},
+{
+"malefic_in": 8
+},
+{
+"malefic_in": 9
+}
+],
+"traits": [
+{
+"key": "infant_danger",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_3_11": {
+"domain": "natal",
+"cond": [
+{
+"in_house": [
+"Saturn",
+12
+]
+},
+{
+"in_house": [
+"Sun",
+9
+]
+},
+{
+"in_house": [
+"Moon",
+1
+]
+},
+{
+"in_house": [
+"Mars",
+8
+]
+},
+{
+"not": {
+"all": [
+{
+"strong": "Jupiter"
+},
+{
+"any": [
+{
+"aspected_by": [
+"Saturn",
+"Jupiter"
+]
+},
+{
+"aspected_by": [
+"Sun",
+"Jupiter"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Jupiter"
+]
+},
+{
+"aspected_by": [
+"Mars",
+"Jupiter"
+]
+}
+]
+}
+]
+}
+}
+],
+"traits": [
+{
+"key": "infant_danger",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_3_12": {
+"domain": "natal",
+"cond": [
+{
+"any": [
+{
+"in_house": [
+"Moon",
+1
+]
+},
+{
+"in_house": [
+"Moon",
+5
+]
+},
+{
+"in_house": [
+"Moon",
+7
+]
+},
+{
+"in_house": [
+"Moon",
+8
+]
+},
+{
+"in_house": [
+"Moon",
+9
+]
+},
+{
+"in_house": [
+"Moon",
+12
+]
+}
+]
+},
+{
+"any": [
+{
+"with": [
+"Moon",
+"Sun"
+]
+},
+{
+"with": [
+"Moon",
+"Mars"
+]
+},
+{
+"with": [
+"Moon",
+"Saturn"
+]
+},
+{
+"with": [
+"Moon",
+"Rahu"
+]
+},
+{
+"with": [
+"Moon",
+"Ketu"
+]
+}
+]
+},
+{
+"not": {
+"any": [
+{
+"with": [
+"Moon",
+"Jupiter"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Jupiter"
+]
+},
+{
+"with": [
+"Moon",
+"Venus"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Venus"
+]
+},
+{
+"with": [
+"Moon",
+"Mercury"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mercury"
+]
+}
+]
+}
+}
+],
+"traits": [
+{
+"key": "infant_danger",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_3_13": {
+"domain": "method",
+"maps_to": "engine/coded_eval.py:transit_holds",
+"status": "not_built",
+"needs": "held back on purpose: a time of death is never worked out",
+"traits": [
+{
+"key": "infant_danger",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_6_1_a": {
+"domain": "natal",
+"cond": [
+{
+"any": [
+{
+"lord_in": [
+5,
+5
+]
+},
+{
+"aspects_house": [
+"@L5",
+5
+]
+}
+]
+},
+{
+"benefic_in": 5
+}
+],
+"traits": [
+{
+"key": "children_blessed",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_6_1_b": {
+"domain": "natal",
+"cond": [
+{
+"not": {
+"any": [
+{
+"lord_in": [
+5,
+5
+]
+},
+{
+"aspects_house": [
+"@L5",
+5
+]
+}
+]
+}
+},
+{
+"no_benefic_in": 5
+}
+],
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "the tika adds malefics in the 5th"
+},
+"bhava_kutuhalam_e_6_2_a": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"lord_in": [
+1,
+1
+]
+},
+{
+"lord_in": [
+1,
+2
+]
+},
+{
+"lord_in": [
+1,
+3
+]
+}
+]
+},
+"traits": [
+{
+"key": "first_child_son",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_6_2_b": {
+"domain": "natal",
+"cond": {
+"lord_in": [
+1,
+4
+]
+},
+"traits": [
+{
+"key": "first_child_daughter",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_6_3": {
+"domain": "method",
+"maps_to": "engine/coded_eval.py:atom",
+"status": "not_built",
+"needs": "held back on purpose: number and sex of children are never worked out",
+"traits": [
+{
+"key": "child_sex",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_6_4": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"lord_in": [
+3,
+1
+]
+},
+{
+"lord_in": [
+3,
+2
+]
+},
+{
+"lord_in": [
+3,
+3
+]
+},
+{
+"lord_in": [
+3,
+5
+]
+},
+{
+"lord_in": [
+3,
+12
+]
+}
+]
+},
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_6_5_a": {
+"domain": "natal",
+"cond": [
+{
+"any": [
+{
+"in_sign": [
+"Venus",
+"Gemini"
+]
+},
+{
+"in_sign": [
+"Venus",
+"Virgo"
+]
+},
+{
+"in_sign": [
+"Venus",
+"Pisces"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_sign": [
+"Mars",
+"Gemini"
+]
+},
+{
+"in_sign": [
+"Mars",
+"Virgo"
+]
+},
+{
+"in_sign": [
+"Mars",
+"Pisces"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_sign": [
+"Moon",
+"Gemini"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Virgo"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Pisces"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "children_blessed",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "the tika also puts them in the 5th house; the verse does not"
+},
+"bhava_kutuhalam_e_6_5_b": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"lagna": "Leo"
+},
+{
+"lagna": "Scorpio"
+}
+]
+},
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_6_6_a": {
+"domain": "natal",
+"cond": [
+{
+"in_sign": [
+"Sun",
+"Cancer"
+]
+},
+{
+"in_sign": [
+"Venus",
+"Leo"
+]
+},
+{
+"in_sign": [
+"Saturn",
+"Libra"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Aries"
+]
+}
+],
+"traits": [
+{
+"key": "virility_concern",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_6_6_b": {
+"domain": "natal",
+"cond": [
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"in_house": [
+"Moon",
+1
+]
+},
+{
+"in_house": [
+"Saturn",
+5
+]
+}
+],
+"traits": [
+{
+"key": "virility_concern",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_6_6_c": {
+"domain": "natal",
+"cond": [
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"in_house": [
+"Sun",
+1
+]
+},
+{
+"in_house": [
+"Mars",
+8
+]
+}
+],
+"traits": [
+{
+"key": "virility_concern",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "Mercury and Saturn own a sign of every kind (movable, fixed, dual), so the kendra clause is true for every lagna"
+},
+"bhava_kutuhalam_e_6_7": {
+"domain": "natal",
+"cond": [
+{
+"lagna": "Virgo"
+},
+{
+"aspects_house": [
+"Mercury",
+1
+]
+},
+{
+"aspects_house": [
+"Saturn",
+1
+]
+},
+{
+"any": [
+{
+"in_sign": [
+"Venus",
+"Capricorn"
+]
+},
+{
+"in_sign": [
+"Venus",
+"Aquarius"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "virility_concern",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "Mercury aspects Virgo only from Pisces"
+},
+"bhava_kutuhalam_e_6_8": {
+"domain": "natal",
+"cond": [
+{
+"any": [
+{
+"dignity": [
+"Jupiter",
+"debilitated"
+]
+},
+{
+"dignity": [
+"Venus",
+"debilitated"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_sign": [
+"Mercury",
+"Taurus"
+]
+},
+{
+"in_sign": [
+"Mercury",
+"Cancer"
+]
+},
+{
+"in_sign": [
+"Mercury",
+"Virgo"
+]
+},
+{
+"in_sign": [
+"Mercury",
+"Scorpio"
+]
+},
+{
+"in_sign": [
+"Mercury",
+"Capricorn"
+]
+},
+{
+"in_sign": [
+"Mercury",
+"Pisces"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_sign": [
+"Sun",
+"Aries"
+]
+},
+{
+"in_sign": [
+"Sun",
+"Gemini"
+]
+},
+{
+"in_sign": [
+"Sun",
+"Leo"
+]
+},
+{
+"in_sign": [
+"Sun",
+"Libra"
+]
+},
+{
+"in_sign": [
+"Sun",
+"Sagittarius"
+]
+},
+{
+"in_sign": [
+"Sun",
+"Aquarius"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_6_9": {
+"domain": "natal",
+"cond": [
+{
+"in_sign": [
+"Moon",
+"Cancer"
+]
+},
+{
+"any": [
+{
+"any": [
+{
+"with": [
+"Moon",
+"Sun"
+]
+},
+{
+"with": [
+"Moon",
+"Mars"
+]
+},
+{
+"with": [
+"Moon",
+"Saturn"
+]
+},
+{
+"with": [
+"Moon",
+"Rahu"
+]
+},
+{
+"with": [
+"Moon",
+"Ketu"
+]
+}
+]
+},
+{
+"any": [
+{
+"aspected_by": [
+"Moon",
+"Sun"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Rahu"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Ketu"
+]
+}
+]
+}
+]
+},
+{
+"aspected_by": [
+"Sun",
+"Saturn"
+]
+}
+],
+"traits": [
+{
+"key": "children_late",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_6_10": {
+"domain": "natal",
+"cond": [
+{
+"any": [
+{
+"lagna": "Aries"
+},
+{
+"lagna": "Leo"
+},
+{
+"lagna": "Scorpio"
+},
+{
+"lagna": "Capricorn"
+},
+{
+"lagna": "Aquarius"
+}
+]
+},
+{
+"malefic_in": 1
+},
+{
+"in_sign": [
+"Sun",
+"Scorpio"
+]
+},
+{
+"in_sign": [
+"Mars",
+"Gemini"
+]
+}
+],
+"traits": [
+{
+"key": "children_late",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_6_11": {
+"domain": "natal",
+"cond": [
+{
+"in_sign": [
+"Jupiter",
+"Scorpio"
+]
+},
+{
+"in_sign": [
+"Venus",
+"Scorpio"
+]
+},
+{
+"in_house": [
+"Mercury",
+1
+]
+},
+{
+"in_house": [
+"Saturn",
+1
+]
+}
+],
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_6_12_a": {
+"domain": "method",
+"maps_to": "engine/coded_eval.py:atom",
+"status": "not_built",
+"needs": "'joined by an enemy planet' as a condition",
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "ripu-samyuta may also mean placed in the 6th"
+},
+"bhava_kutuhalam_e_6_12_b": {
+"domain": "natal",
+"cond": [
+{
+"in_house": [
+"Saturn",
+6
+]
+},
+{
+"aspected_by": [
+"Saturn",
+"Sun"
+]
+},
+{
+"aspected_by": [
+"Saturn",
+"Moon"
+]
+},
+{
+"aspected_by": [
+"Saturn",
+"Mercury"
+]
+},
+{
+"house_aspected_by_malefic": 1
+}
+],
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_6_13": {
+"domain": "natal",
+"cond": [
+{
+"any": [
+{
+"in_sign": [
+"Sun",
+"Capricorn"
+]
+},
+{
+"in_sign": [
+"Sun",
+"Aquarius"
+]
+}
+]
+},
+{
+"any": [
+{
+"aspected_by": [
+"Sun",
+"Mars"
+]
+},
+{
+"aspected_by": [
+"Sun",
+"Saturn"
+]
+},
+{
+"aspected_by": [
+"Sun",
+"Rahu"
+]
+},
+{
+"aspected_by": [
+"Sun",
+"Ketu"
+]
+}
+]
+},
+{
+"any": [
+{
+"navamsa_lagna": "Aries"
+},
+{
+"navamsa_lagna": "Leo"
+},
+{
+"navamsa_lagna": "Scorpio"
+},
+{
+"navamsa_lagna": "Capricorn"
+},
+{
+"navamsa_lagna": "Aquarius"
+}
+]
+}
+],
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "division read as the navamsa; the verse's api va may also make the two halves separate causes, the prose order and tika join them"
+},
+"bhava_kutuhalam_e_6_14_a": {
+"domain": "natal",
+"cond": {
+"in_house": [
+"Mars",
+5
+]
+},
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_6_14_b": {
+"domain": "method",
+"maps_to": "engine/coded_eval.py:atom",
+"status": "not_built",
+"needs": "a house lord in the 7th navamsa from the navamsa lagna",
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_6_15_a": {
+"domain": "natal",
+"cond": [
+{
+"weak": "@L5/Jupiter"
+},
+{
+"any": [
+{
+"with": [
+"@L5/Jupiter",
+"Sun"
+]
+},
+{
+"with": [
+"@L5/Jupiter",
+"Mars"
+]
+},
+{
+"with": [
+"@L5/Jupiter",
+"Saturn"
+]
+},
+{
+"with": [
+"@L5/Jupiter",
+"Rahu"
+]
+},
+{
+"with": [
+"@L5/Jupiter",
+"Ketu"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_6_15_b": {
+"domain": "natal",
+"cond": [
+{
+"no_malefic_in": 6
+},
+{
+"lord_in": [
+6,
+8
+]
+}
+],
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "the tika reads a benefic in the 6th; the verse only says free of malefics"
+},
+"bhava_kutuhalam_e_6_16_a": {
+"domain": "natal",
+"cond": {
+"in_house": [
+"Sun",
+5
+]
+},
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_6_16_b": {
+"domain": "natal",
+"cond": [
+{
+"any": [
+{
+"lord_with": [
+1,
+"Sun"
+]
+},
+{
+"lord_with": [
+1,
+"Mars"
+]
+},
+{
+"lord_with": [
+1,
+"Saturn"
+]
+},
+{
+"lord_with": [
+1,
+"Rahu"
+]
+},
+{
+"lord_with": [
+1,
+"Ketu"
+]
+}
+]
+},
+{
+"any": [
+{
+"lord_in": [
+5,
+8
+]
+},
+{
+"lord_in": [
+5,
+12
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_6_17": {
+"domain": "method",
+"maps_to": "engine/coded_eval.py:atom",
+"status": "not_built",
+"needs": "which planet is 'at fault' for the 5th house",
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_6_18_a": {
+"domain": "remedy",
+"target": {
+"condition": "wish for children",
+"planet": "Mercury"
+},
+"steps": [
+{
+"text": "If Mercury or Venus is the troubled planet: worship of Shiva.",
+"kind": "prayer",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_6_18_b": {
+"domain": "remedy",
+"target": {
+"condition": "wish for children",
+"planet": "Moon"
+},
+"steps": [
+{
+"text": "If Jupiter or the Moon is the troubled planet: yantra, mantra and herbs.",
+"kind": "ritual",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_6_19_a": {
+"domain": "remedy",
+"target": {
+"condition": "wish for children",
+"planet": "Sun"
+},
+"steps": [
+{
+"text": "If the Sun is the troubled planet: singing the names of Hari.",
+"kind": "prayer",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_6_19_b": {
+"domain": "remedy",
+"target": {
+"condition": "wish for children",
+"planet": "Rahu"
+},
+"steps": [
+{
+"text": "If Rahu is the troubled planet: giving away a bride in marriage.",
+"kind": "daan",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_6_19_c": {
+"domain": "remedy",
+"target": {
+"condition": "wish for children",
+"planet": "Ketu"
+},
+"steps": [
+{
+"text": "If Ketu is the troubled planet: gift of a tawny cow.",
+"kind": "daan",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_6_19_d": {
+"domain": "remedy",
+"target": {
+"condition": "wish for children",
+"planet": "Saturn"
+},
+"steps": [
+{
+"text": "If Saturn or Mars is the troubled planet: recitation of the six-part Rudra hymn with its rite.",
+"kind": "ritual",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_6_20": {
+"domain": "remedy",
+"target": {
+"condition": "wish for children",
+"planet": null
+},
+"steps": [
+{
+"text": "For every kind of fault: worship of Hari as Santana Gopala, the Tuesday fast and the Kamadeva fast.",
+"kind": "vrata",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_1": {
+"domain": "method",
+"maps_to": "engine/sacred.py:read",
+"status": "not_built",
+"needs": "moving a result to the husband; held back on purpose",
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_2": {
+"domain": "method",
+"maps_to": "engine/coded_eval.py:atom",
+"status": "partial",
+"needs": "a rule that picks the stronger of the lagna and the Moon",
+"weight": 1.0,
+"advisable": true
+},
+"bhava_kutuhalam_e_9_3": {
+"domain": "method",
+"maps_to": "engine/analysis.py",
+"status": "partial",
+"needs": "the widowhood reading is held back on purpose",
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_4_a": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"count_at_least": [
+1,
+[
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+7
+]
+},
+{
+"aspects_house": [
+"Jupiter",
+7
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Venus",
+7
+]
+},
+{
+"aspects_house": [
+"Venus",
+7
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Mercury",
+7
+]
+},
+{
+"aspects_house": [
+"Mercury",
+7
+]
+}
+]
+}
+]
+]
+}
+],
+"traits": [
+{
+"key": "husband_affection",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "one condition for the three steps; the waxing Moon is not counted"
+},
+"bhava_kutuhalam_e_9_4_b": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"count_at_least": [
+1,
+[
+{
+"any": [
+{
+"in_house": [
+"Sun",
+7
+]
+},
+{
+"aspects_house": [
+"Sun",
+7
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Mars",
+7
+]
+},
+{
+"aspects_house": [
+"Mars",
+7
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Saturn",
+7
+]
+},
+{
+"aspects_house": [
+"Saturn",
+7
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Rahu",
+7
+]
+},
+{
+"aspects_house": [
+"Rahu",
+7
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Ketu",
+7
+]
+},
+{
+"aspects_house": [
+"Ketu",
+7
+]
+}
+]
+}
+]
+]
+}
+],
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "one condition for the three steps"
+},
+"bhava_kutuhalam_e_9_5_a": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"in_house": [
+"Sun",
+7
+]
+}
+],
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_5_b": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"in_house": [
+"Mars",
+7
+]
+}
+],
+"traits": [
+{
+"key": "widowhood",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_5_c": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"in_house": [
+"Saturn",
+7
+]
+}
+],
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "the last part (malefics aspecting the 7th) has its own entry, 9.5 part d"
+},
+"bhava_kutuhalam_e_9_5_d": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"house_aspected_by_malefic": 7
+}
+],
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_6_a": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"any": [
+{
+"lagna": "Taurus"
+},
+{
+"lagna": "Cancer"
+},
+{
+"lagna": "Virgo"
+},
+{
+"lagna": "Scorpio"
+},
+{
+"lagna": "Capricorn"
+},
+{
+"lagna": "Pisces"
+}
+]
+},
+{
+"any": [
+{
+"in_sign": [
+"Moon",
+"Taurus"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Cancer"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Virgo"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Scorpio"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Capricorn"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Pisces"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "attractive",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "ramarksha is a woman's, that is an even, sign, as the next verse and Brihat Jataka 24.2 show; the tika takes rama as the number 3"
+},
+"bhava_kutuhalam_e_9_7": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"lagna": "Aries"
+},
+{
+"lagna": "Gemini"
+},
+{
+"lagna": "Leo"
+},
+{
+"lagna": "Libra"
+},
+{
+"lagna": "Sagittarius"
+},
+{
+"lagna": "Aquarius"
+}
+]
+},
+{
+"any": [
+{
+"in_sign": [
+"Moon",
+"Aries"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Gemini"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Leo"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Libra"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Sagittarius"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Aquarius"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "gender_nature",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_8": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"in_house": [
+"Venus",
+7
+]
+},
+{
+"in_house": [
+"Jupiter",
+7
+]
+},
+{
+"in_house": [
+"Mercury",
+7
+]
+}
+],
+"traits": [
+{
+"key": "husband_affection",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "the two benefics read as Jupiter and Mercury; a waxing Moon could be one of them"
+},
+"bhava_kutuhalam_e_9_9": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"in_house": [
+"Venus",
+1
+]
+}
+]
+},
+{
+"in_house": [
+"Mercury",
+7
+]
+},
+{
+"in_sign": [
+"Mercury",
+"Virgo"
+]
+},
+{
+"in_sign": [
+"Mars",
+"Capricorn"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Cancer"
+]
+}
+],
+"traits": [
+{
+"key": "womens_chart_verdict",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_10": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"lagna": "Pisces"
+},
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"in_sign": [
+"Moon",
+"Cancer"
+]
+},
+{
+"in_sign": [
+"Mercury",
+"Virgo"
+]
+},
+{
+"in_sign": [
+"Venus",
+"Taurus"
+]
+}
+],
+"traits": [
+{
+"key": "womens_chart_verdict",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "Mercury and Venus are never this far apart (at least 90 degrees), so it cannot occur in a real sky"
+},
+"bhava_kutuhalam_e_9_11": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"in_house": [
+"Sun",
+7
+]
+}
+],
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_12": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"in_house": [
+"Moon",
+7
+]
+},
+{
+"in_sign": [
+"Moon",
+"Taurus"
+]
+}
+],
+"traits": [
+{
+"key": "attractive",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_13": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"in_house": [
+"Mars",
+7
+]
+},
+{
+"any": [
+{
+"in_sign": [
+"Mars",
+"Cancer"
+]
+},
+{
+"all": [
+{
+"in_sign": [
+"Mars",
+"Leo"
+]
+},
+{
+"with": [
+"Mars",
+"Saturn"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "widowhood",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_14": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"in_house": [
+"Mercury",
+7
+]
+},
+{
+"dignity": [
+"Mercury",
+"exalted"
+]
+}
+],
+"traits": [
+{
+"key": "spouse_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_15_a": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"in_house": [
+"Jupiter",
+7
+]
+}
+],
+"traits": [
+{
+"key": "virtuous",
+"tone": "+"
+},
+{
+"key": "religious",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "the tika asks for exaltation; in the verse that belongs to the next half; her devotion to the husband is kept in part c"
+},
+"bhava_kutuhalam_e_9_15_b": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"in_house": [
+"Jupiter",
+7
+]
+},
+{
+"in_sign": [
+"Jupiter",
+"Cancer"
+]
+}
+],
+"traits": [
+{
+"key": "enjoys_fine_things",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "her great charm is kept in part c"
+},
+"bhava_kutuhalam_e_9_15_c": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"in_house": [
+"Jupiter",
+7
+]
+}
+],
+"traits": [
+{
+"key": "faithful_partner",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_16_a": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"in_house": [
+"Venus",
+7
+]
+},
+{
+"in_sign": [
+"Venus",
+"Pisces"
+]
+}
+],
+"traits": [
+{
+"key": "musical",
+"tone": "+"
+},
+{
+"key": "fond_of_finery",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"bhava_kutuhalam_e_9_16_b": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"in_house": [
+"Venus",
+7
+]
+},
+{
+"in_sign": [
+"Venus",
+"Pisces"
+]
+}
+],
+"traits": [
+{
+"key": "husband_nature",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_17_a": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"in_house": [
+"Saturn",
+7
+]
+},
+{
+"not": {
+"dignity": [
+"Saturn",
+"exalted"
+]
+}
+}
+],
+"traits": [
+{
+"key": "spouse_health",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_17_b": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"in_house": [
+"Saturn",
+7
+]
+},
+{
+"dignity": [
+"Saturn",
+"exalted"
+]
+}
+],
+"traits": [
+{
+"key": "good_spouse",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_18_a": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"in_house": [
+"Rahu",
+7
+]
+},
+{
+"not": {
+"in_sign": [
+"Rahu",
+"Gemini"
+]
+}
+}
+],
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "exaltation as this book gives it (1.9): Gemini"
+},
+"bhava_kutuhalam_e_9_18_b": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"in_house": [
+"Rahu",
+7
+]
+},
+{
+"in_sign": [
+"Rahu",
+"Gemini"
+]
+}
+],
+"traits": [
+{
+"key": "happy_marriage",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "exaltation as this book gives it (1.9): Gemini"
+},
+"bhava_kutuhalam_e_9_19": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"navamsa_lord": [
+"Venus",
+"Saturn"
+]
+},
+{
+"navamsa_lord": [
+"Saturn",
+"Venus"
+]
+},
+{
+"aspected_by": [
+"Venus",
+"Saturn"
+]
+},
+{
+"aspected_by": [
+"Saturn",
+"Venus"
+]
+}
+]
+},
+{
+"all": [
+{
+"any": [
+{
+"lagna": "Taurus"
+},
+{
+"lagna": "Libra"
+}
+]
+},
+{
+"navamsa_lagna": "Aquarius"
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "passionate",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_20": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_house": [
+"Moon",
+1
+]
+},
+{
+"lagna": "Cancer"
+}
+]
+},
+{
+"all": [
+{
+"in_house": [
+"Moon",
+7
+]
+},
+{
+"in_house": [
+"Mars",
+7
+]
+},
+{
+"in_house": [
+"Jupiter",
+7
+]
+},
+{
+"in_house": [
+"Mercury",
+7
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "attractive",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "the tika puts the Moon in Cancer in either house and takes Mars, Mercury and Jupiter as a further condition"
+},
+"bhava_kutuhalam_e_9_21": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Mars",
+"Capricorn"
+]
+},
+{
+"in_sign": [
+"Jupiter",
+"Pisces"
+]
+}
+]
+},
+{
+"all": [
+{
+"in_house": [
+"Venus",
+4
+]
+},
+{
+"in_house": [
+"Saturn",
+4
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "enjoys_fine_things",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"bhava_kutuhalam_e_9_22": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"from_moon": [
+"Mars",
+7
+]
+},
+{
+"from_moon": [
+"Saturn",
+7
+]
+},
+{
+"from_moon": [
+"Rahu",
+7
+]
+},
+{
+"from_moon": [
+"Sun",
+7
+]
+},
+{
+"in_house": [
+"Mars",
+6
+]
+},
+{
+"in_house": [
+"Mars",
+7
+]
+},
+{
+"in_house": [
+"Mars",
+8
+]
+},
+{
+"in_house": [
+"Saturn",
+6
+]
+},
+{
+"in_house": [
+"Saturn",
+7
+]
+},
+{
+"in_house": [
+"Saturn",
+8
+]
+},
+{
+"in_house": [
+"Rahu",
+6
+]
+},
+{
+"in_house": [
+"Rahu",
+7
+]
+},
+{
+"in_house": [
+"Rahu",
+8
+]
+},
+{
+"in_house": [
+"Sun",
+6
+]
+},
+{
+"in_house": [
+"Sun",
+7
+]
+},
+{
+"in_house": [
+"Sun",
+8
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "widowhood",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "read as any of the four; the tika adds the lagna itself"
+},
+"bhava_kutuhalam_e_9_23": {
+"domain": "method",
+"maps_to": "engine/coded_eval.py:atom",
+"status": "not_built",
+"needs": "an atom for a planet or house in a malefic's divisions (vargas)",
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_24": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"malefic_in": 2
+},
+{
+"malefic_in": 12
+},
+{
+"any": [
+{
+"from_moon": [
+"Sun",
+2
+]
+},
+{
+"from_moon": [
+"Mars",
+2
+]
+},
+{
+"from_moon": [
+"Saturn",
+2
+]
+},
+{
+"from_moon": [
+"Rahu",
+2
+]
+},
+{
+"from_moon": [
+"Ketu",
+2
+]
+}
+]
+},
+{
+"any": [
+{
+"from_moon": [
+"Sun",
+12
+]
+},
+{
+"from_moon": [
+"Mars",
+12
+]
+},
+{
+"from_moon": [
+"Saturn",
+12
+]
+},
+{
+"from_moon": [
+"Rahu",
+12
+]
+},
+{
+"from_moon": [
+"Ketu",
+12
+]
+}
+]
+},
+{
+"not": {
+"any": [
+{
+"aspected_by": [
+"Moon",
+"Jupiter"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Venus"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mercury"
+]
+}
+]
+}
+},
+{
+"not": {
+"house_aspected_by_benefic": 1
+}
+}
+],
+"traits": [
+{
+"key": "infidelity",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_25_a": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_sign": [
+"Rahu",
+"Aries"
+]
+},
+{
+"in_sign": [
+"Rahu",
+"Scorpio"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Rahu",
+8
+]
+},
+{
+"in_house": [
+"Rahu",
+12
+]
+}
+]
+},
+{
+"any": [
+{
+"with": [
+"Rahu",
+"Sun"
+]
+},
+{
+"with": [
+"Rahu",
+"Mars"
+]
+},
+{
+"with": [
+"Rahu",
+"Saturn"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "widowhood",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_25_b": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"in_house": [
+"Sun",
+7
+]
+},
+{
+"in_house": [
+"Mars",
+7
+]
+},
+{
+"in_sign": [
+"Mars",
+"Cancer"
+]
+}
+],
+"traits": [
+{
+"key": "widowhood",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_26": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_house": [
+"Mars",
+1
+]
+},
+{
+"in_house": [
+"Mars",
+4
+]
+},
+{
+"in_house": [
+"Mars",
+7
+]
+},
+{
+"in_house": [
+"Mars",
+8
+]
+},
+{
+"in_house": [
+"Mars",
+12
+]
+}
+]
+},
+{
+"any": [
+{
+"with": [
+"Mars",
+"Sun"
+]
+},
+{
+"with": [
+"Mars",
+"Saturn"
+]
+},
+{
+"with": [
+"Mars",
+"Rahu"
+]
+},
+{
+"with": [
+"Mars",
+"Ketu"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "infidelity",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_27": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"navamsa_lord": [
+"Mars",
+"Venus"
+]
+},
+{
+"navamsa_lord": [
+"Venus",
+"Mars"
+]
+}
+],
+"traits": [
+{
+"key": "infidelity",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_28_a": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_house": [
+"Sun",
+7
+]
+},
+{
+"weak": "Sun"
+},
+{
+"any": [
+{
+"aspected_by": [
+"Sun",
+"Mars"
+]
+},
+{
+"aspected_by": [
+"Sun",
+"Saturn"
+]
+},
+{
+"aspected_by": [
+"Sun",
+"Rahu"
+]
+},
+{
+"aspected_by": [
+"Sun",
+"Ketu"
+]
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"in_house": [
+"Mars",
+7
+]
+},
+{
+"weak": "Mars"
+},
+{
+"any": [
+{
+"aspected_by": [
+"Mars",
+"Sun"
+]
+},
+{
+"aspected_by": [
+"Mars",
+"Saturn"
+]
+},
+{
+"aspected_by": [
+"Mars",
+"Rahu"
+]
+},
+{
+"aspected_by": [
+"Mars",
+"Ketu"
+]
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"in_house": [
+"Saturn",
+7
+]
+},
+{
+"weak": "Saturn"
+},
+{
+"any": [
+{
+"aspected_by": [
+"Saturn",
+"Sun"
+]
+},
+{
+"aspected_by": [
+"Saturn",
+"Mars"
+]
+},
+{
+"aspected_by": [
+"Saturn",
+"Rahu"
+]
+},
+{
+"aspected_by": [
+"Saturn",
+"Ketu"
+]
+}
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "the tika reads 'without a benefic's aspect'; the nodes have no strength reading"
+},
+"bhava_kutuhalam_e_9_28_b": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"in_house": [
+"Mars",
+7
+]
+},
+{
+"in_house": [
+"Venus",
+7
+]
+},
+{
+"in_house": [
+"Moon",
+7
+]
+}
+],
+"traits": [
+{
+"key": "infidelity",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_29_a": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"malefic_in": 1
+},
+{
+"malefic_in": 7
+}
+],
+"traits": [
+{
+"key": "widowhood",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_29_b": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_house": [
+"Moon",
+6
+]
+},
+{
+"in_house": [
+"Moon",
+8
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "widowhood",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "the tika keeps only the 8th and joins it to the first half"
+},
+"bhava_kutuhalam_e_9_30": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"lords_exchange": [
+7,
+8
+]
+},
+{
+"any": [
+{
+"lord_aspected_by": [
+7,
+"Sun"
+]
+},
+{
+"lord_aspected_by": [
+7,
+"Mars"
+]
+},
+{
+"lord_aspected_by": [
+7,
+"Saturn"
+]
+},
+{
+"lord_aspected_by": [
+7,
+"Rahu"
+]
+},
+{
+"lord_aspected_by": [
+7,
+"Ketu"
+]
+},
+{
+"lord_aspected_by": [
+8,
+"Sun"
+]
+},
+{
+"lord_aspected_by": [
+8,
+"Mars"
+]
+},
+{
+"lord_aspected_by": [
+8,
+"Saturn"
+]
+},
+{
+"lord_aspected_by": [
+8,
+"Rahu"
+]
+},
+{
+"lord_aspected_by": [
+8,
+"Ketu"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "widowhood",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_31": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"lord_in": [
+7,
+6
+]
+},
+{
+"lord_in": [
+7,
+12
+]
+}
+]
+},
+{
+"any": [
+{
+"lord_in": [
+8,
+6
+]
+},
+{
+"lord_in": [
+8,
+12
+]
+}
+]
+},
+{
+"any": [
+{
+"lord_with": [
+7,
+"Sun"
+]
+},
+{
+"lord_aspected_by": [
+7,
+"Sun"
+]
+},
+{
+"lord_with": [
+7,
+"Mars"
+]
+},
+{
+"lord_aspected_by": [
+7,
+"Mars"
+]
+},
+{
+"lord_with": [
+7,
+"Saturn"
+]
+},
+{
+"lord_aspected_by": [
+7,
+"Saturn"
+]
+},
+{
+"lord_with": [
+7,
+"Rahu"
+]
+},
+{
+"lord_aspected_by": [
+7,
+"Rahu"
+]
+},
+{
+"lord_with": [
+7,
+"Ketu"
+]
+},
+{
+"lord_aspected_by": [
+7,
+"Ketu"
+]
+}
+]
+},
+{
+"any": [
+{
+"lord_with": [
+8,
+"Sun"
+]
+},
+{
+"lord_aspected_by": [
+8,
+"Sun"
+]
+},
+{
+"lord_with": [
+8,
+"Mars"
+]
+},
+{
+"lord_aspected_by": [
+8,
+"Mars"
+]
+},
+{
+"lord_with": [
+8,
+"Saturn"
+]
+},
+{
+"lord_aspected_by": [
+8,
+"Saturn"
+]
+},
+{
+"lord_with": [
+8,
+"Rahu"
+]
+},
+{
+"lord_aspected_by": [
+8,
+"Rahu"
+]
+},
+{
+"lord_with": [
+8,
+"Ketu"
+]
+},
+{
+"lord_aspected_by": [
+8,
+"Ketu"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "widowhood",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_32_a": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"in_house": [
+"Moon",
+1
+]
+},
+{
+"in_house": [
+"Venus",
+1
+]
+},
+{
+"any": [
+{
+"lagna": "Aries"
+},
+{
+"lagna": "Scorpio"
+},
+{
+"lagna": "Capricorn"
+},
+{
+"lagna": "Aquarius"
+}
+]
+},
+{
+"any": [
+{
+"aspected_by": [
+"Moon",
+"Sun"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Rahu"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Ketu"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "infidelity",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_32_b": {
+"domain": "method",
+"maps_to": "engine/coded_eval.py:atom",
+"status": "not_built",
+"needs": "held back on purpose: a health forecast",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_33_mars": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Aries"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Aries"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Aries"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Aries"
+]
+}
+]
+},
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Scorpio"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Scorpio"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Scorpio"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Scorpio"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "womens_chart_verdict",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "the dual anga-chandrau in 9.33 may mean both at once; read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_33_saturn": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Aries"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Aquarius"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Aries"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Aquarius"
+]
+}
+]
+},
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Scorpio"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Capricorn"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Scorpio"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Capricorn"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "womens_chart_verdict",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "the dual anga-chandrau in 9.33 may mean both at once; read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_33_jupiter": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Aries"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Sagittarius"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Aries"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Sagittarius"
+]
+}
+]
+},
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Scorpio"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Pisces"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Scorpio"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Pisces"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "womens_chart_verdict",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "the dual anga-chandrau in 9.33 may mean both at once; read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_33_mercury": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Aries"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Gemini"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Aries"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Gemini"
+]
+}
+]
+},
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Scorpio"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Virgo"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Scorpio"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Virgo"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "womens_chart_verdict",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "the dual anga-chandrau in 9.33 may mean both at once; read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_33_venus": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Aries"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Libra"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Aries"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Libra"
+]
+}
+]
+},
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Scorpio"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Taurus"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Scorpio"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Taurus"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "womens_chart_verdict",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "the dual anga-chandrau in 9.33 may mean both at once; read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_34_mars": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Taurus"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Scorpio"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Taurus"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Scorpio"
+]
+}
+]
+},
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Libra"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Aries"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Libra"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Aries"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "womens_chart_verdict",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_34_saturn": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Taurus"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Capricorn"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Taurus"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Capricorn"
+]
+}
+]
+},
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Libra"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Aquarius"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Libra"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Aquarius"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "multiple_marriages",
+"tone": "~"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_34_jupiter": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Taurus"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Pisces"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Taurus"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Pisces"
+]
+}
+]
+},
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Libra"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Sagittarius"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Libra"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Sagittarius"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "womens_chart_verdict",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_34_mercury": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Taurus"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Virgo"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Taurus"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Virgo"
+]
+}
+]
+},
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Libra"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Gemini"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Libra"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Gemini"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "learned",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": true,
+"note": "read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_34_venus": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Taurus"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Taurus"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Taurus"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Taurus"
+]
+}
+]
+},
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Libra"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Libra"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Libra"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Libra"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "passionate",
+"tone": "~"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_35_mars": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Gemini"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Aries"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Gemini"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Aries"
+]
+}
+]
+},
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Virgo"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Scorpio"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Virgo"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Scorpio"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "womens_chart_verdict",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_35_saturn": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Gemini"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Aquarius"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Gemini"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Aquarius"
+]
+}
+]
+},
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Virgo"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Capricorn"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Virgo"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Capricorn"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "gender_nature",
+"tone": "~"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_35_jupiter": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Gemini"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Sagittarius"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Gemini"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Sagittarius"
+]
+}
+]
+},
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Virgo"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Pisces"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Virgo"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Pisces"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "faithful_partner",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_35_mercury": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Gemini"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Gemini"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Gemini"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Gemini"
+]
+}
+]
+},
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Virgo"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Virgo"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Virgo"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Virgo"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "learned",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": true,
+"note": "read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_35_venus": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Gemini"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Libra"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Gemini"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Libra"
+]
+}
+]
+},
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Virgo"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Taurus"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Virgo"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Taurus"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "passionate",
+"tone": "~"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_36_mars": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Cancer"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Scorpio"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Cancer"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Scorpio"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "infidelity",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_36_saturn": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Cancer"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Capricorn"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Cancer"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Capricorn"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "spouse_longevity",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_36_jupiter": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Cancer"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Pisces"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Cancer"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Pisces"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "womens_chart_verdict",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_36_mercury": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Cancer"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Virgo"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Cancer"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Virgo"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "craft_skills",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": true,
+"note": "read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_36_venus": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Cancer"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Taurus"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Cancer"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Taurus"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "infidelity",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_37_mars": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Leo"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Aries"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Leo"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Aries"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "gender_nature",
+"tone": "~"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_37_saturn": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Leo"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Aquarius"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Leo"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Aquarius"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "womens_chart_verdict",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "verse varangana, an excellent woman; the tika reads varangana with a long first vowel, a courtesan. read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_37_jupiter": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Leo"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Sagittarius"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Leo"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Sagittarius"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "womens_chart_verdict",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_37_mercury": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Leo"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Gemini"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Leo"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Gemini"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "womens_chart_verdict",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_37_venus": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Leo"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Libra"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Leo"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Libra"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "infidelity",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_38_mars": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Sagittarius"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Aries"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Sagittarius"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Aries"
+]
+}
+]
+},
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Pisces"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Scorpio"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Pisces"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Scorpio"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "womens_chart_verdict",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_38_saturn": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Sagittarius"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Aquarius"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Sagittarius"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Aquarius"
+]
+}
+]
+},
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Pisces"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Capricorn"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Pisces"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Capricorn"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "womens_chart_verdict",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_38_jupiter": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Sagittarius"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Sagittarius"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Sagittarius"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Sagittarius"
+]
+}
+]
+},
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Pisces"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Pisces"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Pisces"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Pisces"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "wise",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": true,
+"note": "read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_38_mercury": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Sagittarius"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Gemini"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Sagittarius"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Gemini"
+]
+}
+]
+},
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Pisces"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Virgo"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Pisces"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Virgo"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "learned",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": true,
+"note": "read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_38_venus": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Sagittarius"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Libra"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Sagittarius"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Libra"
+]
+}
+]
+},
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Pisces"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Taurus"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Pisces"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Taurus"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "attractive",
+"tone": "~"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_39_mars": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Capricorn"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Scorpio"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Capricorn"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Scorpio"
+]
+}
+]
+},
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Aquarius"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Aries"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Aquarius"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Aries"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "womens_chart_verdict",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_39_saturn": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Capricorn"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Capricorn"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Capricorn"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Capricorn"
+]
+}
+]
+},
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Aquarius"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Aquarius"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Aquarius"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Aquarius"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "infidelity",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_39_jupiter": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Capricorn"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Pisces"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Capricorn"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Pisces"
+]
+}
+]
+},
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Aquarius"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Sagittarius"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Aquarius"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Sagittarius"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "womens_chart_verdict",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_39_mercury": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Capricorn"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Virgo"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Capricorn"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Virgo"
+]
+}
+]
+},
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Aquarius"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Gemini"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Aquarius"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Gemini"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "womens_chart_verdict",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_39_venus": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Capricorn"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Taurus"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Capricorn"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Taurus"
+]
+}
+]
+},
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Aquarius"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Libra"
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Aquarius"
+},
+{
+"in_varga": [
+"D30",
+"Lagna",
+"Libra"
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "childlessness",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "read for either the Moon or the lagna; Brihat Jataka 24.6 takes the stronger of the two"
+},
+"bhava_kutuhalam_e_9_40_a": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"lagna": "Aries"
+},
+{
+"lagna": "Gemini"
+},
+{
+"lagna": "Leo"
+},
+{
+"lagna": "Libra"
+},
+{
+"lagna": "Sagittarius"
+},
+{
+"lagna": "Aquarius"
+}
+]
+},
+{
+"weak": "Venus"
+},
+{
+"weak": "Moon"
+},
+{
+"weak": "Mercury"
+},
+{
+"strong": "Sun"
+},
+{
+"strong": "Mars"
+},
+{
+"strong": "Jupiter"
+},
+{
+"not": {
+"strong": "Saturn"
+}
+},
+{
+"not": {
+"weak": "Saturn"
+}
+}
+],
+"traits": [
+{
+"key": "gender_nature",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_40_b": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"lagna": "Taurus"
+},
+{
+"lagna": "Cancer"
+},
+{
+"lagna": "Virgo"
+},
+{
+"lagna": "Scorpio"
+},
+{
+"lagna": "Capricorn"
+},
+{
+"lagna": "Pisces"
+}
+]
+},
+{
+"strong": "Jupiter"
+},
+{
+"strong": "Mars"
+},
+{
+"strong": "Sun"
+},
+{
+"strong": "Mercury"
+}
+],
+"traits": [
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "spiritual_study",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "Brihat Jataka 24.15 has Venus where this verse has the Sun"
+},
+"bhava_kutuhalam_e_9_41_a": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+8
+]
+},
+{
+"in_house": [
+"Venus",
+8
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "child_loss",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_41_b": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"in_house": [
+"Mars",
+8
+]
+}
+],
+"traits": [
+{
+"key": "infidelity",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_41_c": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"in_house": [
+"Moon",
+8
+]
+}
+],
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_42_a": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"in_house": [
+"Saturn",
+8
+]
+}
+],
+"traits": [
+{
+"key": "spouse_health",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_42_b": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"in_house": [
+"Sun",
+8
+]
+}
+],
+"traits": [
+{
+"key": "low_mood",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_42_c": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"in_house": [
+"Rahu",
+8
+]
+}
+],
+"traits": [
+{
+"key": "infidelity",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_43": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"house_aspected_by_benefic": 5
+},
+{
+"any": [
+{
+"lord_kendra": 5
+},
+{
+"lord_trikona": 5
+}
+]
+}
+],
+"traits": [
+{
+"key": "many_children",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "the tika also asks for a benefic's aspect on the 5th lord"
+},
+"bhava_kutuhalam_e_9_44_a": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_house": [
+"Jupiter",
+5
+]
+},
+{
+"strong": "Jupiter"
+}
+]
+},
+{
+"all": [
+{
+"in_house": [
+"Venus",
+5
+]
+},
+{
+"strong": "Venus"
+}
+]
+},
+{
+"all": [
+{
+"in_house": [
+"Moon",
+5
+]
+},
+{
+"strong": "Moon"
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "many_children",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_44_b": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"malefic_in": 5
+}
+],
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_45_a": {
+"domain": "nakshatra",
+"cond": {
+"tithi": [
+2,
+17
+],
+"nakshatra": [
+"Ashlesha"
+],
+"vara": [
+"Sunday"
+],
+"female": true
+},
+"traits": [
+{
+"key": "vishakanya_dosha",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "answers None today: the birth facts carry no sex; paired in order as the tika and BPHS 80.43 do; the verse lists tithis, stars and days"
+},
+"bhava_kutuhalam_e_9_45_b": {
+"domain": "nakshatra",
+"cond": {
+"tithi": [
+7,
+22
+],
+"nakshatra": [
+"Krittika"
+],
+"vara": [
+"Saturday"
+],
+"female": true
+},
+"traits": [
+{
+"key": "vishakanya_dosha",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "answers None today: the birth facts carry no sex; paired in order as the tika and BPHS 80.43 do; the verse lists tithis, stars and days"
+},
+"bhava_kutuhalam_e_9_45_c": {
+"domain": "nakshatra",
+"cond": {
+"tithi": [
+12,
+27
+],
+"nakshatra": [
+"Shatabhisha"
+],
+"vara": [
+"Tuesday"
+],
+"female": true
+},
+"traits": [
+{
+"key": "vishakanya_dosha",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "answers None today: the birth facts carry no sex; paired in order as the tika and BPHS 80.43 do; the verse lists tithis, stars and days"
+},
+"bhava_kutuhalam_e_9_45_d": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"lagna": "Aries"
+},
+{
+"lagna": "Leo"
+},
+{
+"lagna": "Scorpio"
+},
+{
+"lagna": "Capricorn"
+},
+{
+"lagna": "Aquarius"
+}
+]
+},
+{
+"malefic_in": 1
+},
+{
+"count_at_least": [
+2,
+[
+{
+"in_house": [
+"Sun",
+6
+]
+},
+{
+"in_house": [
+"Mars",
+6
+]
+},
+{
+"in_house": [
+"Saturn",
+6
+]
+},
+{
+"in_house": [
+"Rahu",
+6
+]
+},
+{
+"in_house": [
+"Ketu",
+6
+]
+}
+]
+]
+}
+],
+"traits": [
+{
+"key": "vishakanya_dosha",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_46_a": {
+"domain": "nakshatra",
+"cond": {
+"tithi": [
+2,
+17
+],
+"nakshatra": [
+"Ashlesha"
+],
+"vara": [
+"Saturday"
+],
+"female": true
+},
+"traits": [
+{
+"key": "vishakanya_dosha",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "answers None today: the birth facts carry no sex; tithi in either fortnight"
+},
+"bhava_kutuhalam_e_9_46_b": {
+"domain": "nakshatra",
+"cond": {
+"tithi": [
+7,
+22
+],
+"nakshatra": [
+"Shatabhisha"
+],
+"vara": [
+"Tuesday"
+],
+"female": true
+},
+"traits": [
+{
+"key": "vishakanya_dosha",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "answers None today: the birth facts carry no sex; tithi in either fortnight"
+},
+"bhava_kutuhalam_e_9_46_c": {
+"domain": "nakshatra",
+"cond": {
+"tithi": [
+12,
+27
+],
+"nakshatra": [
+"Vishakha"
+],
+"vara": [
+"Sunday"
+],
+"female": true
+},
+"traits": [
+{
+"key": "vishakanya_dosha",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "answers None today: the birth facts carry no sex; tithi in either fortnight"
+},
+"bhava_kutuhalam_e_9_47": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"in_house": [
+"Saturn",
+1
+]
+},
+{
+"in_house": [
+"Sun",
+5
+]
+},
+{
+"in_house": [
+"Mars",
+9
+]
+}
+],
+"traits": [
+{
+"key": "vishakanya_dosha",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_48": {
+"domain": "method",
+"maps_to": "engine/sacred.py:read",
+"status": "not_built",
+"needs": "held back on purpose: a harsh label",
+"traits": [
+{
+"key": "vishakanya_dosha",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_49": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"lord_in": [
+7,
+7
+]
+},
+{
+"benefic_in": 7
+},
+{
+"from_moon": [
+"Jupiter",
+7
+]
+},
+{
+"from_moon": [
+"Venus",
+7
+]
+},
+{
+"from_moon": [
+"Mercury",
+7
+]
+},
+{
+"from_moon": [
+"@L7/Moon",
+7
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "dosha_cancelled",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_50": {
+"domain": "method",
+"maps_to": "engine/muhurta.py",
+"status": "not_built",
+"needs": "held back on purpose: a harsh label",
+"weight": 1.0,
+"advisable": false
+},
+"bhava_kutuhalam_e_9_51": {
+"domain": "remedy",
+"target": {
+"condition": "widowhood yoga"
+},
+"steps": [
+{
+"text": "a pacifying rite, then marriage by Vedic rites to a long-lived man",
+"kind": "ritual",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+}
+}
+}

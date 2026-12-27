@@ -49,16 +49,16 @@
     "DUKWOmrE2dB",
     "DhQEQSWBQn4",
     "DhXzySizbpy",
-    "DhFb0xqTbL-"
-   ],
-   "to_watch": [
+    "DhFb0xqTbL-",
     "DhIrTdnziZV",
-    "DhAsRDRz-lB"
-   ]
+    "DhAsRDRz-lB",
+    "DhYHw_Sza2S"
+   ],
+   "to_watch": []
   },
   {
    "handle": null,
-   "name": "find: a nakshatra or KP teacher with worked charts (one web search, verify handle) (18 Dec: one search found no verifiable handle; skipped, try again; 22 Dec: same again; 24 Dec: same again; 25 and 26 Dec: same again, 7 times)",
+   "name": "find: a nakshatra or KP teacher with worked charts (one web search, verify handle) (18 Dec: one search found no verifiable handle; skipped, try again; 22 Dec: same again; 24 Dec: same again; 25 and 26 Dec: same again, 7 times; 27 Dec: not searched, waiting for a handle from Ashish)",
    "until": "",
    "watched": [],
    "to_watch": []
@@ -98,9 +98,19 @@
    "kind": "check"
   },
   {
-   "topic": "Bhava Kutuhalam ch.1, 3, 6, 9 (basics; 6 and 9 mostly held back); 8 and 10 are body marks, last",
+   "topic": "Held-back rules (advise false) still count in coded_weigh scores, so they can tilt a planet's strength nudge or cancel a client line without being shown. Measure on random charts how often, then ask Ashish whether they should count",
+   "source": "engine/coded_weigh.py planet_tilt, resolve; engine/report_pack.py _coded (found by the 27 Dec check)",
+   "kind": "check"
+  },
+  {
+   "topic": "Bhava Kutuhalam ch.8 and 10 (body marks; will be held back), the last two chapters of the book",
    "source": "archive.org kiwx-bhava-kutuhalam-hindi-commentary-by-harishankar-pa, clean text",
    "kind": "learn"
+  },
+  {
+   "topic": "A condition word for a planet, a house lord or a house in a benefic's or malefic's divisions (vargas), and one for 'joined by an enemy planet' and 'beaten in planetary war', so waiting Bhava Kutuhalam 3.6, 5.2, 5.4, 6.12, 9.23 rules can be evaluated",
+   "source": "rules/coded/bhava_kutuhalam_c.json and _e.json needs fields; engine/coded_eval.py",
+   "kind": "build"
   },
   {
    "topic": "Switch on waiting BPHS 43 and 39-40 rules with the 26 Dec condition words (@L5 lord tokens, count_at_least, all_in_signs, good_vargas_min); still missing: stronger of two lords, atmakaraka conditions",
