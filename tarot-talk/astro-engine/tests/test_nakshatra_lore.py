@@ -272,5 +272,28 @@ check("BK 15.43 work", not _on("15_43") and _on("15_43", Saturn=0) and _on("15_4
 check("BK 15.32 marriage", not _on("15_33") and _on("15_33", Venus=6, Jupiter=2) and not _on("15_33", Venus=5, Jupiter=2))
 check("BK 16 periods", _on("16_14", md="Saturn") and not _on("16_14", md="Mars") and _on("16_15", md="Jupiter") and _on("16_35", md="Jupiter") and not _on("16_35", md="Jupiter", Jupiter=9))
 
+# 27 Dec 2026: mirror house, and Bhava Kutuhalam 1, 3, 6, 9
+check("mirror house", [L.mirror_house(h)["mirror"] for h in range(1, 13)] == [1, 3, 5, 7, 9, 11, 1, 3, 5, 7, 9, 11])
+import random as _rnd
+_be = json.load(open(os.path.join(ROOT, "rules", "coded", "bhava_kutuhalam_e.json")))["entries"]
+def _fc(female=True, lagna=0, llon=None, **lon):
+    base = dict(Sun=5, Moon=35, Mars=65, Mercury=10, Jupiter=245, Venus=40, Saturn=185, Rahu=155, Ketu=335); base.update(lon)
+    from chart import navamsa_sign as _nv
+    ll = lagna * 30 + 1 if llon is None else llon
+    return _CE.FullChart({p: int(x // 30) for p, x in base.items()}, int(ll // 30), nav={p: _nv(x) for p, x in base.items()},
+                         nav_lagna=_nv(ll), lon=base, lagna_lon=ll, female=female, md="none", ad="none")
+_ev = lambda n, c: _CE.evaluate(_be["bhava_kutuhalam_e_" + n], c)
+check("BK 9.15 Jupiter 7th", _ev("9_15_a", _fc(lagna=2)) is True and _ev("9_15_a", _fc(lagna=2, female=False)) is False and _ev("9_15_b", _fc(lagna=9, Jupiter=95)) is True)
+check("BK 9.34 trimsamsa", _ev("9_34_mercury", _fc(Moon=30 + 8)) is True and _ev("9_34_jupiter", _fc(Moon=30 + 15)) is True and _be["bhava_kutuhalam_e_9_34_jupiter"]["advisable"] is False and _ev("9_34_mercury", _fc(Moon=30 + 15)) is False)
+def _one(lon, lag, v):         # each sign group fires exactly one of its five trimsamsa rows for the Moon
+    c = _fc(Moon=lon, llon=lag)
+    return sum(_ev(f"9_{v}_{p}", c) is True for p in ("mars", "saturn", "jupiter", "mercury", "venus"))
+_r = _rnd.Random(3)
+check("BK 9.33-39 one row each", all(_one(s * 30 + _r.uniform(0, 29.9), (s * 30 + 120) % 360 + 1, v) == 1
+      for v, ss in {33: (0, 7), 34: (1, 6), 35: (2, 5), 36: (3,), 37: (4,), 38: (8, 11), 39: (9, 10)}.items() for s in ss for _ in range(8)))
+_cv = json.load(open(os.path.join(ROOT, "rules", "classical_placements.json")))["vocab"]
+check("BK held rules carry no client trait", not [k for k, e in _be.items() if not e["advisable"] for t in e.get("traits", []) if (_cv.get(t["key"]) or {}).get("client")])
+check("BK ch.3 and 6 held back", all(e["advisable"] is False for k, e in _be.items() if k.startswith(("bhava_kutuhalam_e_3_", "bhava_kutuhalam_e_6_"))))
+
 print("FAIL\n" + "\n".join(fails) if fails else f"nakshatra lore: all checks passed")
 sys.exit(1 if fails else 0)

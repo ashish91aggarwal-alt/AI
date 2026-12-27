@@ -230,6 +230,9 @@ VARIANTS = [
                  "src": "engine/classical.py ishta_kashta"},
      "fallbacks": [{"rule": "Ishta = half the sum of the two strengths; kashta = 60 less ishta", "ref": "BPHS 28.5-6 (Santhanam)",
                     "how": "bphs_strength.ishta_kashta_bphs(shadbala(b))"}], "wired": "bphs_strength.ishta_kashta_bphs"},
+    {"id": "node_exaltation", "topic": "strength", "client": False,
+     "primary": {"rule": "Rahu exalted in Taurus, Ketu in Scorpio", "src": "engine/chart.py EXALT (common convention)"},
+     "fallbacks": [{"rule": "Rahu exalted in Gemini, Ketu in Sagittarius; Virgo is Rahu's own sign and Pisces Ketu's", "ref": "Bhava Kutuhalam 1.9"}]},
 ]
 
 BY_ID = {v["id"]: v for v in VARIANTS}

@@ -91,6 +91,13 @@ ADOPTED = [
   "Bhava Kutuhalam 7.21-43", "corpus reading", "rules/coded/bhava_kutuhalam_d.json"),
  ("house_lord_conditions", "A", "The engine can now ask a condition of any house lord, from the lagna or the Moon (joined, aspected, combust, dignity), count how many of a list hold, and test sign groups and own or exalted divisions",
   "needed by Bhava Kutuhalam 7 and 14, BPHS 39-40 and 43", "topic queue", "engine/coded_eval.py lord_token, count_at_least, all_in_signs, good_vargas_min"),
+ # 27 Dec 2026 daily run
+ ("mirror_house", "B", "Bhavat bhavam: count as many houses on from a house as its own number (5th to 9th, 10th to 7th, 11th to 9th, 4th to 7th); the house reached is a second place to look, never a verdict by itself",
+  "Saral Jyotish Part I p.21-22 and common modern practice; Phaladeepika 15.20 has only the parent rule (treat any house as a lagna)", "@officiallovegautam DhIrTdnziZV", "engine/nakshatra_lore.py mirror_house (helper)"),
+ ("node_exaltation_gemini", "A", "Rahu exalted in Gemini, Ketu in Sagittarius, with Virgo and Pisces as their own signs, kept as the fallback to the engine's Taurus and Scorpio",
+  "Bhava Kutuhalam 1.9 (Jivanatha)", "corpus reading", "rules/variants.py node_exaltation"),
+ ("bhava_kutuhalam_basics_women", "A", "Bhava Kutuhalam 1, 3, 6 and 9: basics, childhood dangers, children, women's charts; only learning, talents and comforts may reach a client line; the rest is held back and carries no client wording",
+  "Bhava Kutuhalam (Jivanatha), Sanskrit with Pathak's Hindi", "corpus reading", "rules/corpus/bhava_kutuhalam_e.json, rules/coded/bhava_kutuhalam_e.json"),
 ]
 
 # Already in the engine before scouting (counted, nothing to add)
@@ -129,6 +136,9 @@ KNOWN = [
  ("ninth_lord_house_and_star", "The 9th lord's house names the field where fortune opens, and its star lord shows how (Hasta: skill of the hands)", "BPHS 24.97-108 in engine/nakshatra_lore.py bhava_lord_verse; star lord as starlord_theory, engine/kp.py (officiallovegautam DhQEQSWBQn4)"),
  ("vipat_tara_days", "Vipat is the 3rd, 12th and 21st star from the birth star; do not begin large matters on those Moon days", "engine/nakshatra_lore.py navatara, engine/daily.py tarabala (officiallovegautam DhXzySizbpy)"),
  ("highest_sav_house_as_11th", "The house with the most points also serves the house from which it is the 11th", "engine/nakshatra_lore.py sav_income_house (officiallovegautam DhFb0xqTbL-)"),
+ # 27 Dec 2026 daily run
+ ("sav_11_vs_12", "Total points of the 11th above the 12th: income stays above spending; the reverse: money comes but does not stay", "engine/wealth.py surp.sav_10_11_12 (Jataka Parijata 10.56), rules/teacher_notes.py sav_flow (officiallovegautam DhAsRDRz-lB)"),
+ ("sav_10_vs_11", "Total points of the 11th above the 10th: gains come easily for the effort; the reverse: more effort than gain", "same as sav_flow and Jataka Parijata 10.56 (officiallovegautam DhAsRDRz-lB; one line of the reel's own table prints the two the wrong way round)"),
 ]
 
 # Not adopted, with the reason (so the daily run does not pick them up again)
@@ -164,4 +174,8 @@ REJECTED = [
  ("vipat_lord_gems_colours", "Gem and colour picked by the lord of the Vipat star: gems are on the never-advise list; the Ishta puja and giving went to the remedy scout"),
  ("vipat_partner_ban", "Refusing a business partner because their birth star is your Vipat: tara koota belongs to marriage matching, where it is one part among many; no text found that uses it alone to refuse a partner"),
  ("tenth_lord_12_only_hospital", "'100 percent confirmed: with the 10th lord in the 12th, career works only through hospital or foreign work': a guarantee; BPHS 24.120 speaks of spending through rulers and worry despite skill; text wins"),
+ # 27 Dec 2026 daily run
+ ("career_10th_alone_100_wrong", "'Judge career from the 10th alone without the 7th and you will be 100 percent wrong': an absolute; the mirror house is kept only as a second place to look"),
+ ("sav_1_vs_8_health", "Lagna points above the 8th as 'good health', below as a health warning: a health forecast, and no text found for the pair"),
+ ("sav_12_over_11_foreign", "12th points above the 11th as charity or foreign life: one teacher's reading of a plain sign of spending; no text found"),
 ]
