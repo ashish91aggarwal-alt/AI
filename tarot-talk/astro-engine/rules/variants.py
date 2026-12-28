@@ -233,6 +233,12 @@ VARIANTS = [
     {"id": "node_exaltation", "topic": "strength", "client": False,
      "primary": {"rule": "Rahu exalted in Taurus, Ketu in Scorpio", "src": "engine/chart.py EXALT (common convention)"},
      "fallbacks": [{"rule": "Rahu exalted in Gemini, Ketu in Sagittarius; Virgo is Rahu's own sign and Pisces Ketu's", "ref": "Bhava Kutuhalam 1.9"}]},
+    {"id": "tajika_five_fold", "topic": "tajika", "client": False,
+     "primary": {"rule": "Five-fold strength in the year chart with natural friendships, Parashari decanate lords and Egyptian terms",
+                 "src": "engine/rare_more.py tajika_balas"},
+     "fallbacks": [{"rule": "Friendship by place (3, 5, 9, 11 friend; 2, 6, 8, 12 neutral; 1, 4, 7, 10 enemy), decanate lords in weekday order from Mars, Sun and Venus, and the text's own hadda table (differs in Gemini, Sagittarius, Aquarius)",
+                    "ref": "Tajika Neelakanthi, Samjna Tantra 1.30, 1.33-38, verses after 1.40, 2.13", "how": "tajika_more.year_balas(b, year, way='tajika')"}],
+     "wired": "tajika_more.year_balas"},
 ]
 
 BY_ID = {v["id"]: v for v in VARIANTS}

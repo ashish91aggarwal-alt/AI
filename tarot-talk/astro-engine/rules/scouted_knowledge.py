@@ -98,6 +98,11 @@ ADOPTED = [
   "Bhava Kutuhalam 1.9 (Jivanatha)", "corpus reading", "rules/variants.py node_exaltation"),
  ("bhava_kutuhalam_basics_women", "A", "Bhava Kutuhalam 1, 3, 6 and 9: basics, childhood dangers, children, women's charts; only learning, talents and comforts may reach a client line; the rest is held back and carries no client wording",
   "Bhava Kutuhalam (Jivanatha), Sanskrit with Pathak's Hindi", "corpus reading", "rules/corpus/bhava_kutuhalam_e.json, rules/coded/bhava_kutuhalam_e.json"),
+ # 28 Dec 2026 daily run
+ ("tajika_friendship_by_place", "B", "In the year chart friendship goes by place: 3rd, 5th, 9th, 11th friend; 2nd, 6th, 8th, 12th neutral; 1st, 4th, 7th, 10th enemy; kept as a fallback for the five-fold strength",
+  "verses quoted after Samjna Tantra 1.40 (Hillaja's view); the same grouping of aspects in 2.13", "text reading, topic queue", "engine/rare_more.py tajika_relation"),
+ ("tajika_decanates_and_hadda", "A", "The year chart's decanate lords run in weekday order from Mars, the Sun and Venus; the text's hadda table differs from ours in Gemini, Sagittarius and Aquarius; kept as a fallback",
+  "Tajika Neelakanthi, Samjna Tantra 1.30 and 1.33-38 (one edition read; no second copy checked)", "text reading, topic queue", "engine/rare_more.py tajika_decanate_lord, HADDA_TN; tajika_more.year_balas way='tajika'"),
 ]
 
 # Already in the engine before scouting (counted, nothing to add)
@@ -139,6 +144,9 @@ KNOWN = [
  # 27 Dec 2026 daily run
  ("sav_11_vs_12", "Total points of the 11th above the 12th: income stays above spending; the reverse: money comes but does not stay", "engine/wealth.py surp.sav_10_11_12 (Jataka Parijata 10.56), rules/teacher_notes.py sav_flow (officiallovegautam DhAsRDRz-lB)"),
  ("sav_10_vs_11", "Total points of the 11th above the 10th: gains come easily for the effort; the reverse: more effort than gain", "same as sav_flow and Jataka Parijata 10.56 (officiallovegautam DhAsRDRz-lB; one line of the reel's own table prints the two the wrong way round)"),
+ # 28 Dec 2026 daily run
+ ("sampat_tara_wealth", "Sampat, the 2nd, 11th and 20th star from the birth star, is the wealth star of the nine; all three share one star lord", "engine/nakshatra_lore.py navatara (officiallovegautam DfUbvpNzGy2)"),
+ ("samudrika_mark_lists", "Fish, umbrella, lotus, flag, plough and like marks on palm or sole as signs of rank and wealth", "Brihat Samhita 68-70 and Samudrik Bhagya in rules/corpus; Bhava Kutuhalam 8 says much the same"),
 ]
 
 # Not adopted, with the reason (so the daily run does not pick them up again)
@@ -178,4 +186,8 @@ REJECTED = [
  ("career_10th_alone_100_wrong", "'Judge career from the 10th alone without the 7th and you will be 100 percent wrong': an absolute; the mirror house is kept only as a second place to look"),
  ("sav_1_vs_8_health", "Lagna points above the 8th as 'good health', below as a health warning: a health forecast, and no text found for the pair"),
  ("sav_12_over_11_foreign", "12th points above the 11th as charity or foreign life: one teacher's reading of a plain sign of spending; no text found"),
+ # 28 Dec 2026 daily run
+ ("sampat_lord_100_wealth", "'Worship the deity of your Sampat star's lord and you will 100% build great wealth': a guarantee; the worship itself went to the remedy scout"),
+ ("deity_table_venus_ganesha", "The reel's deity table gives Venus to Ganesha and Mercury to Lakshmi; ours keeps Venus with Lakshmi and Mercury with Vishnu or Ganesha (rules/remedy_universe.py PLANET); no source given in the reel"),
+ ("womens_body_marks", "Bhava Kutuhalam 10 judges a woman's worth, conduct, fertility and her husband's life by her body: recorded as held back, never used; the symbolic marriage rite in 10.125-127 is not advised either"),
 ]
