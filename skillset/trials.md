@@ -451,6 +451,7 @@ Cost 0, code only
 
 ## 'Rahu, Ketu, Shani badnaam hain… asli khel Chandra ka' → tarot-talk
 Source: https://www.instagram.com/reel/DfropG9tGy-/
+Preview: ready 2026-12-28 23:20 IST (tarot-talk/previews/DfropG9tGy-/), score 4/3/3/4/4/4/3; gap: needs a Sakshi selfie hook.
 
 Your note: hook = moon is the hidden gangster; plan different visual and song.
 
