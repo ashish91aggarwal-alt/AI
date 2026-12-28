@@ -1,74 +1,75 @@
-# Tarot Talk trends: songs, styles, reel ideas (weekly run, Mon 21 Dec 2026, ~11:15 IST)
+# Tarot Talk trends: songs, styles, reel ideas (weekly run, Mon 28 Dec 2026, ~11:15 IST)
 
+(latest = copy of 2026-12-28.md)
 
-(latest = copy of 2026-12-21.md)
-Sources: vidIQ Instagram outlier search (India, Hindi/English, reels posted 13–20 Dec; 3 searches, 15 credits), web search for Instagram reels song charts.
+Sources: vidIQ Instagram outlier search (India, Hindi/English, reels posted 20–27 Dec; 3 searches), web search for Instagram reels song lists (mostly 2026 year-enders).
 Use songs only from Instagram's in-app library at upload; never download them. Follow skillset/audio-rules.md (music never ends abruptly).
-Views/dates are vidIQ's indexed figures (read 21 Dec). "Nx" = times the creator's median. Song names come from vidIQ audio labels or on-screen lyrics; "unverified" = no second source. Most songs had only one indexed India outlier this week, so most rows have one example.
+Views/dates are vidIQ's indexed figures (read 28 Dec). "Nx" = times the creator's median. Song names come from vidIQ audio labels; most songs had one indexed India outlier this week, so most have one example row.
+Theme of the week: year-end / New Year prayers and "is saal / naya saal" lines on devotional and love reels.
 
 ## 1. Ten songs/audios that fit the page this week
 
 | # | Song (artist) | Why it fits | Example reel | Views | Date | Post style |
 |---|---|---|---|---|---|---|
-| 1 | Aatma Rama Ananda Ramana (Hanuman/Ram bhajan; version unverified) | Biggest devotional outlier of the week; Tue/Sat | [https://www.instagram.com/reel/DhCFTkPhcBs/](https://www.instagram.com/reel/DhCFTkPhcBs/) | 11.6M (84x) | 17 Dec | One AI Bal-Hanuman meditating, parallax, synced lyric text |
-| 1 | Aatma Rama (likely; vidIQ: Hindi devotional) | Same Hanuman wave | [https://www.instagram.com/reel/DhEoXHohufh/](https://www.instagram.com/reel/DhEoXHohufh/) | 1.3M (21x) | 18 Dec | AI Hanuman image sequence, one sentence across frames |
-| 2 | Bahut Pyaar Karte Hain (cover/remix) | Love/soulmate readings | [https://www.instagram.com/reel/Dg4QNWRtjQc/](https://www.instagram.com/reel/Dg4QNWRtjQc/) | 3.5M (5x) | 13 Dec | AI couple art loop + animated lyrics |
-| 3 | Be Intehaan (Atif Aslam, Sunidhi Chauhan) | "Peak romance" mood; relationship posts | [https://www.instagram.com/reel/DhIE-DqtxVk/](https://www.instagram.com/reel/DhIE-DqtxVk/) | 3.5M (3x) | 19 Dec | Film-clip fan edit + "This over texting" (we use the song only, no film clips) |
-| 4 | Ik Sath Tera Ho To (artist unverified) | Commitment line, couple tag bait | [https://www.instagram.com/reel/Dg3taXSImsE/](https://www.instagram.com/reel/Dg3taXSImsE/) | 3.4M (22x) | 13 Dec | Static couple art + synced lyrics |
-| 5 | Yaadan Teriyaan Meriyaan (Zee Music) | New release push, memories theme | [https://www.instagram.com/reel/DhApCZzoOBI/](https://www.instagram.com/reel/DhApCZzoOBI/) | 2.5M (35x) | 16 Dec | Couple trip montage + "Yaadein bhi na, waqt nahi dekhti" |
-| 6 | Ve Tu (Asees Kaur, Rajat Nagpal) | Self-worth quote reels | [https://www.instagram.com/reel/DhHRz3fIG-5/](https://www.instagram.com/reel/DhHRz3fIG-5/) | 2.4M (68x) | 19 Dec | Faceless "write this line in your bio" text card |
-| 7 | "Anjani ke Lala meri bigdi bana de" (Hanuman bhajan; artist unverified) | Wish/prayer bhajan, lip-sync friendly | [https://www.instagram.com/reel/Dg_hoOFxUlL/](https://www.instagram.com/reel/Dg_hoOFxUlL/) | 2.3M (7x) | 16 Dec | Two girls lip-sync the bhajan outdoors |
-| 8 | Ishq Hai Dillagi (devotional remix) | Shiv bhakti + love bridge, Monday | [https://www.instagram.com/reel/Dg7dRlzyMZh/](https://www.instagram.com/reel/Dg7dRlzyMZh/) | 1.8M (3.5x) | 14 Dec | Slow-mo Shivling abhishek + word-by-word lyrics |
-| 9 | Jiya Dhadak Dhadak Jaye (Kalyug) | "Send to your special one" | [https://www.instagram.com/reel/DhDRYingJtX/](https://www.instagram.com/reel/DhDRYingJtX/) | 1.8M (9x) | 17 Dec | Talk-to-camera line then lip-sync |
-| 10 | Kehdo Na Ho Sanam (remix) | Night/winter romance | [https://www.instagram.com/reel/DhADAKfK8mA/](https://www.instagram.com/reel/DhADAKfK8mA/) | 1.7M (65x) | 19 Dec | Night boat montage, "This is for you" + lyrics |
+| 1 | Der Na Ho Jaye Kahi (Golu Lal) | Biggest devotional-love audio this week; Radha-Krishna love = soulmate readings | https://www.instagram.com/reel/DhP7EZjIUDe/ | 3.8M (3.7x) | 22 Dec | AI Radha-Krishna stills cut with creator's own photos, one-word text "Radha" |
+| 2 | Moh Moh Ke Dhaage (Dum Laga Ke Haisha) | Soft love song; loyalty/soulmate theme | https://www.instagram.com/reel/DhXKuG0CLns/ | 4.8M (11.6x) | 25 Dec | One static shot of a couple + one relatable text line |
+| 3 | Ye Drishya Jagat (Aiye Aiye) | Hanuman/Tuesday devotional; Saturday-Tuesday posts | https://www.instagram.com/reel/DhS07uQTkQ8/ | 561K (5.9x) | 23 Dec | One static AI Hanuman with red particles blowing, music only, looped |
+| 4 | Siya Ram Jay Ram Jay Jay Ram (dhun) | Calm Ram-Hanuman dhun; "Shubh Mangalvar" posts | https://www.instagram.com/reel/DhNq3OiRNJl/ | 597K (1.0x) | 21 Dec | Slow AI Hanuman slideshow with particles + "शुभ मंगलवार" text |
+| 5 | Hanuman Chalisa (chant) | Evergreen; strong for remedy reels | https://www.instagram.com/reel/DhPrniXNHWr/ | 112K (108x) | 22 Dec | Cinematic AI Hanuman/vanara image compilation on the beat |
+| 6 | Kahe Ko Tu Ghabrata Hai (devotional) | Reassurance lyric = "don't worry, it'll work out" readings | https://www.instagram.com/reel/DhUCvQmIPsS/ | 27.6K (6.1x) | 24 Dec | Temple/statue clips with the lyric as text |
+| 7 | Aaj Tujhse Jo Kehna Hai (Honeymoon Travels) | Confession song; "what they want to tell you" tarot | https://www.instagram.com/reel/DhZ7n6NsvTn/ | 438K (5.3x) | 26 Dec | Night car POV, lyric captions, faceless |
+| 8 | Chalka Chalka Re (Saathiya) | Upbeat; perfect for "delusional lover" relatable humour | https://www.instagram.com/reel/DhSG6BoSQK4/ | 230K (1.6x) | 23 Dec | B/W still + "How I sound while typing his DOB as my password" |
+| 9 | Dil Jhoom | Happy-in-love mood; tag-your-person CTA | https://www.instagram.com/reel/DhUMOKkPXMl/ | 391K (28x) | 24 Dec | Couple clip montage, lyric-matched text |
+| 10 | Genda Phool (Badshah ft. Payal Dev) | Zodiac humour; already used on a rashi reel | https://www.instagram.com/reel/DhXUQFjxBd9/ | 25.5K (11.7x) | 25 Dec | Creator holds a sign per rashi with an "honest compliment" |
 
-Also seen: Gehra Hua ([https://www.instagram.com/reel/DhCOqUhtKKs/](https://www.instagram.com/reel/DhCOqUhtKKs/) 1.7M, 17 Dec); Tujhko Hi Chaha ([https://www.instagram.com/reel/DhHkvThB9Ee/](https://www.instagram.com/reel/DhHkvThB9Ee/) 1.5M, 19 Dec, night platform b-roll); Chori Kiya Re Jiya remix ([https://www.instagram.com/reel/Dg4eqQQIKiI/](https://www.instagram.com/reel/Dg4eqQQIKiI/) 1.1M); soft devotional flute under text cards ([https://www.instagram.com/reel/Dg3mV5jT_3b/](https://www.instagram.com/reel/Dg3mV5jT_3b/) 2.8M; [https://www.instagram.com/reel/Dg87NEFNeM_/](https://www.instagram.com/reel/Dg87NEFNeM_/) 657K).
+Also seen (no second check): Neend Churayi Meri on a faceless poetry card, https://www.instagram.com/reel/DhOIF9lM-t0/ (145K); Tu Jhoothi Main Makkaar title track on a "mention your person" nature montage, https://www.instagram.com/reel/DhSHHmVIqg2/ (223K).
 
-## 2. Top post styles this week
+## 2. Top 3 post styles this week
 
-| Style | Example reel | Views |
-|---|---|---|
-| A. AI deity/couple still + synced lyric text (loop) | [https://www.instagram.com/reel/DhCFTkPhcBs/](https://www.instagram.com/reel/DhCFTkPhcBs/) | 11.6M |
-| A. AI deity/couple still + synced lyric text (loop) | [https://www.instagram.com/reel/Dg4QNWRtjQc/](https://www.instagram.com/reel/Dg4QNWRtjQc/) | 3.5M |
-| A. AI deity/couple still + synced lyric text (loop) | [https://www.instagram.com/reel/Dg3taXSImsE/](https://www.instagram.com/reel/Dg3taXSImsE/) | 3.4M |
-| B. "Ladke ki best jodi kis naam/rashi ki ladki se?" static chart | [https://www.instagram.com/reel/Dg4wIyUxpNV/](https://www.instagram.com/reel/Dg4wIyUxpNV/) | 2.2M |
-| B. "Ladke ki best jodi kis naam/rashi ki ladki se?" static chart | [https://www.instagram.com/reel/Dg-XklihapD/](https://www.instagram.com/reel/Dg-XklihapD/) | 1.6M |
-| B. Rashi-specific static text card (one sign, one dated message) | [https://www.instagram.com/reel/Dg3mV5jT_3b/](https://www.instagram.com/reel/Dg3mV5jT_3b/) | 2.8M |
-| C. Faceless "read for 15 seconds" prayer/plea text card on calm music | [https://www.instagram.com/reel/DhB3kNFy2jK/](https://www.instagram.com/reel/DhB3kNFy2jK/) | 1.3M |
-| C. Faceless "read for 15 seconds" prayer/plea text card on calm music | [https://www.instagram.com/reel/Dg87NEFNeM_/](https://www.instagram.com/reel/Dg87NEFNeM_/) | 657K |
-| C. Faceless "read for 15 seconds" prayer/plea text card on calm music | [https://www.instagram.com/reel/DhHRz3fIG-5/](https://www.instagram.com/reel/DhHRz3fIG-5/) | 2.4M |
-| D. Handwritten bhajan/poem on a notebook page (static) | [https://www.instagram.com/reel/Dg82iguJrJP/](https://www.instagram.com/reel/Dg82iguJrJP/) | 1.2M |
-| D. Handwritten bhajan/poem on a notebook page (static) | [https://www.instagram.com/reel/DhFulcfoNrS/](https://www.instagram.com/reel/DhFulcfoNrS/) | 948K |
+| Style | Example reel | Views | Date | Song/audio |
+|---|---|---|---|---|
+| A. Static deity still + one-line prayer/"is saal" text, music only | https://www.instagram.com/reel/DhWgr6SBuJX/ | 132K (134x) | 25 Dec | devotional chant |
+| A | https://www.instagram.com/reel/DhOxM7ZhpDy/ | 247K (32x) | 22 Dec | Hindi devotional song |
+| A | https://www.instagram.com/reel/DhS07uQTkQ8/ | 561K (5.9x) | 23 Dec | Ye Drishya Jagat |
+| B. Single static shot + one relatable love/"delusional" line on a romantic song | https://www.instagram.com/reel/DhXKuG0CLns/ | 4.8M (11.6x) | 25 Dec | Moh Moh Ke Dhaage |
+| B | https://www.instagram.com/reel/DhSG6BoSQK4/ | 230K (1.6x) | 23 Dec | Chalka Chalka Re |
+| B | https://www.instagram.com/reel/DhSLOeRsame/ | 288K (9.6x) | 23 Dec | Punjabi track |
+| C. Tarot reader holds 2 cards to camera: "someone is about to make a move / save & see in 24–48 h" | https://www.instagram.com/reel/DhZxF2oCbia/ | 471K (523x) | 26 Dec | voice only |
+| C (related: DOB-in-comments love guidance) | https://www.instagram.com/reel/DhK8VNYSi--/ | 62.6K (16x) | 20 Dec | soft Hindi pop |
 
-Not for us: @mr_tarak_bhai_908 Kumbh "sawdhan" infidelity warning (fear hook, against AGENTS.md); @guru_ji_da1111 vashikaran/shabar mantra page.
+## 3. Ready-to-paste Tarot Talk reel ideas (checked against skillset/INDEX.md: not duplicates)
 
-## 3. Three ready-to-paste Tarot Talk reel ideas (checked against skillset/INDEX.md and formats.md; not duplicates)
+### Idea A: "Saari pareeksha isi saal le lena, Prabhu" (year-end prayer card)
+- Song: Ye Drishya Jagat (Aiye Aiye) or Siya Ram dhun, from the in-app library. Post Tue 29 Dec or Sat 2 Jan.
+- Hook text (0–3 s): "2026 ki aakhri prarthana 🙏"
+- 0–3 s: AI Hanuman still, warm sunset, slow push-in, red petals drifting.
+- 3–9 s: same still; text fades in: "Saari pareeksha isi saal le lena, Prabhu…"
+- 9–14 s: text 2: "2027 mein bas aapka haath sar par chahiye."
+- 14–18 s: text 3: "Jo maan-ta hai, 'Jai Shri Ram' likhe." Music fades out over 2 s (audio-rules).
+- Caption: "Is saal jo bhi hua, usme bhi uski marzi thi. Naye saal ki pehli prarthana aaj hi kar lijiye 🙏 #jaihanuman #newyear2027 #tarottalkbysakshi"
+- CTA: "Comment 'Jai Shri Ram' and share with someone who had a tough 2026."
 
-### Idea 1 (style A): "Aatma Rama" card-of-the-day loop — 12 s
-- Audio: Aatma Rama Ananda Ramana (in-app), start at the first "Aatma Rama" line; fade out over the last 1 s (audio-rules).
-- Hook text (0–2 s): "Shanivar ki shanti 🧡 aaj ka card Hanuman ji ke saath"
-- Shots: 0–4 s AI Bal-Hanuman meditating on a rock at dawn, slow parallax · 4–8 s lyric words appear on the beat over the sky · 8–11 s one tarot card (Temperance) fades in on the rock beside him · 11–12 s text "Dhairya rakho. Sab samay pe hoga."
-- Caption: "Temperance + Aatma Rama = shaant mann, sahi samay. Aaj jaldi mat karna 🧡 #hanumanji #aatmarama #tarotreading #tarottalkbysakshi"
-- CTA: "Comment 'Jai Shri Ram' aur save karo — mann bechain ho toh dobara dekhna."
+### Idea B: "Rashi wale delusional lovers" (relatable humour)
+- Song: Chalka Chalka Re (in-app). 
+- Hook text (0–2 s): "Meen rashi walon ka pyaar 😭"
+- 0–5 s: Sakshi still/B&W selfie, smiling off-camera; text: "Uski DOB se uski kundli bhi bana li… shaadi ki date bhi nikaal li."
+- 5–8 s: punch text: "Usne abhi tak 'hi' ka reply nahi kiya."
+- 8–10 s: end card: "Apni rashi ke saath tag karo 👇" Loop back to start.
+- Caption: "Meen, Kark aur Vrishchik… sach batana 😂 Kaunsi rashi sabse zyada delusional hai? #rashi #zodiacmemes #tarottalkbysakshi"
+- CTA: "Comment your rashi; series continues with the most-commented one."
 
-### Idea 2 (style B): "Tumhari rashi ki best jodi kaunsi rashi?" chart — 10 s
-- Audio: Ik Sath Tera Ho To (in-app), chorus; fade under the last 1 s.
-- Hook text (0–2 s): "Aapki rashi ki sabse pakki jodi kaunsi rashi se banegi? 💞"
-- Shots: 0–2 s Sakshi pointing up at an empty chart · 2–9 s one static chart: 12 rashi symbols, each with its best match (Mesh ↔ Singh, Vrishabh ↔ Kanya, Mithun ↔ Tula, Kark ↔ Meen, Singh ↔ Dhanu, Kanya ↔ Makar, Tula ↔ Kumbh, Vrishchik ↔ Kark, Dhanu ↔ Mesh, Makar ↔ Vrishabh, Kumbh ↔ Mithun, Meen ↔ Vrishchik) · 9–10 s "Screenshot lo 📸".
-- Caption: "Element ke hisaab se sabse natural jodi (Agni–Agni, Prithvi–Jal, Vayu–Vayu). Kundli milan alag cheez hai — poori kundli ke liye DM. #rashi #compatibility #tarottalkbysakshi"
-- CTA: "Comment mein apni aur partner ki rashi likho, main bataungi 'pakki' hai ya 'kachchi' 😄"
-
-### Idea 3 (style C): "15 second shaant hokar padhiye" Mahadev letter — 15 s
-- Audio: soft devotional flute (in-app), music only.
-- Hook text (0–3 s), top of a static diya-lit Shivling still: "15 second shaant hokar padhiye… ye aapke liye hai 🕉️"
-- Shots: 0–15 s one static frame; text block appears at 3 s: "Jo tumne kho diya, wo tumhara tha hi nahi. Jo tumhara hai, wo raste mein hai. Mahadev der karte hain, andher nahi. Bas haath mat chhodna." · last 2 s small line: "— aaj ka sandesh, Tarot Talk"
-- Caption: "Jab sab ruk sa jaye, bas itna yaad rakhna 🔱 #mahadev #harharmahadev #sandesh #tarottalkbysakshi"
-- CTA: "'Har Har Mahadev' likho aur us ek insaan ko bhejo jise aaj ye padhna zaroori hai."
+### Idea C: "Kaun aapki taraf kadam badhane wala hai?" (2-card tarot to camera)
+- Audio: Sakshi's voice only (soft room tone), optional low Aaj Tujhse Jo Kehna Hai bed at the end.
+- Hook text (0–3 s): "Koi aapko surprise karne wala hai. Save karo, 48 ghante mein dekhna…"
+- 0–3 s: Sakshi holds two face-down cards right at the lens.
+- 3–10 s: "Left card: koi purana insaan jo chup-chaap aapko dekh raha hai. Right card: koi naya, jo pehla message karega."
+- 10–18 s: flips each card (e.g., Knight of Cups / Two of Cups), one line each.
+- 18–22 s: "Jo card aapne chuna, comment karo. Detail pinned comment mein."
+- Caption: "Left ya right? Jis card pe dil ruka, wahi aapka message hai 🔮 #tarotreading #pickacard #lovetarot #tarottalkbysakshi"
+- CTA: "Save + comment LEFT or RIGHT."
 
 ## 4. Saved profiles (new reels since last check)
-- @Aevyvideoschool: 9 new reels (18–20 Dec). Watched DhIl02JT76X (743K, colour is relative). Others are reposts of the same colour lesson or a tool demo (DhFne3STdgN image→SVG). Learned → skillset/editing/design-tips.md (candidate).
-- @yogiarts_designschool: retry of DgztwyNFRLz worked (Face priority). New: DhDS3HAB5V5 (visual hierarchy), DhF2_R1hc5F (alignment) watched; Dg-BO8osMxA / DhAmGtUnDBJ skipped (update news, portfolio ad). Learned → design-tips.md.
-- oye_banarasi: still private to vidIQ; date unchanged.
-- 5 rows still "(resolve)": skipped.
-
-Sources: [vidIQ outlier search](https://vidiq.com) · [metricool trending Instagram songs](https://metricool.com/trending-instagram-songs/) · [songray Instagram viral songs 2026](https://songray.in/instagram-viral-songs-2026/)
+- @Aevyvideoschool (since 21 Dec): ~22 new reels; watched 5. Learned: 6-keyword anime-3D prompt (DhdOPSYR50j), AI direction loop "storyboard → feed refs → critique → keep/reject" (DhaVJIyNE9-, DhP4Xw5t7jR), scale-by-analogy documentary format (DhPq02yxsSF), hybrid practical + VFX breakdown (DhdpzEazEO-). Added to skillset as candidates.
+- @yogiarts_designschool (since 21 Dec): 5 new; watched 3. Learned: colour psychology of posters (DhNeV5bhuF5), diagonal/oblique/elliptical grids (DhStrXUS2fK), modular grid (DhVYCLLMEkm). Added to editing/design-tips.md.
+- oye_banarasi: still private to vidIQ (28 Dec); date unchanged.
+- Rows marked (resolve) skipped.

@@ -128,3 +128,9 @@
 ## Quality notes (2026-12-26 preview DemTDbUILgs, stock pond clip)
 - Pexels pond clips read grey-teal; warm them: eq saturation 1.25, colorbalance shadows/mids +R +G, -B ~0.10.
 - repo lofi-chill-piano CC0 is very quiet (-31 dB mean); use indian-calm-yaman (-16 dB) or normalise before mixing.
+
+## Added 2026-12-28 (weekly trends, candidates)
+- **Year-end prayer card** (Source: https://www.instagram.com/reel/DhWgr6SBuJX/, 132K, 134x; https://www.instagram.com/reel/DhOxM7ZhpDy/, 247K): one deity still, music only, 2–3 lines like "Saari pareeksha isi saal le lena, Prabhu". Status: candidate. For: tarot-talk.
+- **Delusional-lover one-liner** (Source: https://www.instagram.com/reel/DhSG6BoSQK4/, 230K; https://www.instagram.com/reel/DhXKuG0CLns/, 4.8M): one static shot + one funny/relatable love line on an upbeat or soft romantic song; rashi version for Tarot Talk. Status: candidate. For: tarot-talk, hindi-romance.
+- **Two cards at the lens, 24–48 h prediction** (Source: https://www.instagram.com/reel/DhZxF2oCbia/, 471K, 523x): reader holds two cards to camera, save-and-watch hook, pinned-comment detail. Status: candidate. For: tarot-talk.
+- **Deity art cut with own selfie** (Source: https://www.instagram.com/reel/DhP7EZjIUDe/, 3.8M): AI Radha-Krishna stills alternating with the creator's photos on Der Na Ho Jaye Kahi. Status: candidate. For: tarot-talk.

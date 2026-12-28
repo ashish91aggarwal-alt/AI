@@ -11,3 +11,8 @@ Use for carousels, covers, end cards, text-card reels.
 - **Face priority** (Source: https://www.instagram.com/reel/DgztwyNFRLz/, @yogiarts_designschool): eyes go to a face first, then where the face looks. Put Sakshi's/deity's face large and have the gaze point at the headline or card ("Where he looks, you look"). Status: candidate.
 - **Visual hierarchy = size, contrast, spacing** (Source: https://www.instagram.com/reel/DhDS3HAB5V5/): decide order (headline → visual → CTA) and give each step less size/contrast; on carousels and text cards keep one dominant line. Status: candidate.
 - **Alignment on a grid with equal margins** (Source: https://www.instagram.com/reel/DhF2_R1hc5F/): one left/centre axis and equal margins make text cards read as clean and easy to scan. Status: candidate.
+
+## Candidates added 2026-12-28 (from @yogiarts_designschool)
+- **Colour = genre signal** (Source: https://www.instagram.com/reel/DhNeV5bhuF5/): black serious/mysterious, red danger/intensity, blue calm/lonely, yellow fun, purple magic/mystery, white vulnerable/empty. For Tarot Talk covers: purple for tarot, red for Mangal/Rahu warnings, blue for healing. Status: candidate.
+- **Experimental grids** (Source: https://www.instagram.com/reel/DhStrXUS2fK/): diagonal (text along rotated lines = motion), oblique (asymmetric off-axis lines), elliptical (text on concentric ovals; good for a zodiac wheel). Status: candidate.
+- **Modular grid** (Source: https://www.instagram.com/reel/DhVYCLLMEkm/): rows x columns make modules; put each element in one module or a block of modules (12-rashi carousel slides). Status: candidate.
