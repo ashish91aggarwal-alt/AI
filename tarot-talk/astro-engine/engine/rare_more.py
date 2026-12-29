@@ -290,10 +290,10 @@ def _rel(p, lord):
 
 
 # The three verse ways of Tajika Neelakanthi that differ from the engine's (28 Dec 2026; a fallback, see rules/variants.py)
-HADDA_TN = [list(x) for x in HADDA]   # Samjna Tantra 1.33-38; the same as HADDA except in Gemini, Sagittarius and Aquarius
+HADDA_TN = [list(x) for x in HADDA]   # Samjna Tantra 1.33-38; the same as HADDA except in Gemini and Sagittarius (Hayanaratna 2.5, critical edition;
+# our copy of Samjna Tantra has Venus before Mercury in Aquarius, where the critical text agrees with HADDA)
 HADDA_TN[2] = [("Mercury", 6), ("Venus", 12), ("Jupiter", 17), ("Mars", 24), ("Saturn", 30)]
 HADDA_TN[8] = [("Jupiter", 12), ("Venus", 17), ("Mercury", 21), ("Mars", 26), ("Saturn", 30)]
-HADDA_TN[10] = [("Venus", 7), ("Mercury", 13), ("Jupiter", 20), ("Mars", 25), ("Saturn", 30)]
 _WEEK = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
 
 

@@ -46,10 +46,14 @@ def solar_return(b: BirthData, year: int) -> float:
     return jd
 
 
-# Tajika tri-rashi pati by the year's lagna sign: (day, night) - Tajika Neelakanthi table
+# Tajika tri-rashi pati by the year's lagna sign: (day, night) - Samjna Tantra 1.60; Hayanaratna 5.7 (Manittha). Sagittarius to
+# Pisces have one lord for day and night: Saturn, Mars, Jupiter, Moon (night lords of the last three corrected 29 Dec 2026)
 TRI_RASHI = [("Sun", "Jupiter"), ("Venus", "Moon"), ("Saturn", "Mercury"), ("Venus", "Mars"), ("Jupiter", "Sun"),
-             ("Moon", "Venus"), ("Mercury", "Saturn"), ("Mars", "Venus"), ("Saturn", "Saturn"), ("Mars", "Moon"),
-             ("Jupiter", "Mercury"), ("Moon", "Mars")]
+             ("Moon", "Venus"), ("Mercury", "Saturn"), ("Mars", "Venus"), ("Saturn", "Saturn"), ("Mars", "Mars"),
+             ("Jupiter", "Jupiter"), ("Moon", "Moon")]
+# Muntha houses from the year's lagna that help; 4, 6, 7, 8 and 12 ask for effort and care (Varsha Tantra 2.5-16; Hayanaratna
+# 5.3-5.4; corrected 29 Dec 2026: 4 and 7 used to count as growth, 2 and 3 as mixed)
+MUNTHA_GOOD = (1, 2, 3, 5, 9, 10, 11)
 
 
 def varshaphal(b: BirthData, year: int, lat=None, lon=None, tz=None) -> dict:
@@ -84,9 +88,7 @@ def varshaphal(b: BirthData, year: int, lat=None, lon=None, tz=None) -> dict:
     return {"year": year, "age": age, "return_moment_local": local.isoformat(timespec="minutes"),
             "varsha_lagna": SIGNS[vl], "muntha_sign": SIGNS[muntha],
             "muntha_house": (muntha - vl) % 12 + 1,
-            "muntha_reading": ("growth year" if (muntha - vl) % 12 + 1 in (1, 4, 5, 7, 9, 10, 11)
-                               else "effort/caution year" if (muntha - vl) % 12 + 1 in (6, 8, 12)
-                               else "mixed year"),
+            "muntha_reading": "growth year" if (muntha - vl) % 12 + 1 in MUNTHA_GOOD else "effort/caution year",
             "year_lord_candidates": cands, "year_lord": lord,
             "planets": {p["name"]: {"sign": p["sign"], "house": p["house"]} for p in vc["planets"]},
             "_chart": vc, "_birth": rb, "_day": day,

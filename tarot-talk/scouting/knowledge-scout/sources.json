@@ -1,6 +1,6 @@
 {
  "note": "Teachers are rotated one per day (next_teacher). Add handles freely. 'until' = cursor for older reels; empty = start from newest. A stored 'until' no longer works (vidIQ: cannot jump to a date): list the newest first, then page with the nextUntil of that same session.",
- "next_teacher": 1,
+ "next_teacher": 0,
  "teachers": [
   {
    "handle": "officiallovegautam",
@@ -59,7 +59,7 @@
   },
   {
    "handle": null,
-   "name": "find: a nakshatra or KP teacher with worked charts (one web search, verify handle) (18 Dec: one search found no verifiable handle; skipped, try again; 22 Dec: same again; 24 Dec: same again; 25 and 26 Dec: same again, 7 times; 27 Dec: not searched, waiting for a handle from Ashish)",
+   "name": "find: a nakshatra or KP teacher with worked charts (one web search, verify handle) (18 Dec: one search found no verifiable handle; skipped, try again; 22 Dec: same again; 24 Dec: same again; 25 and 26 Dec: same again, 7 times; 27 Dec: not searched, waiting for a handle from Ashish; 29 Dec: skipped the same way)",
    "until": "",
    "watched": [],
    "to_watch": []
@@ -99,9 +99,19 @@
    "kind": "build"
   },
   {
-   "topic": "Find a second edition of Tajika Neelakanthi (or Varsha Tantra, Hayana Ratna) to confirm the hadda table for Gemini, Sagittarius and Aquarius and the weekday-order decanates; then ask whether the text's way should lead, since it changes the year lord in about 3 of 10 year charts",
-   "source": "Samjna Tantra 1.30, 1.33-38; engine/rare_more.py HADDA_TN, variants tajika_five_fold",
-   "kind": "check"
+   "topic": "Waiting for Ashish: should the year-chart texts' own strength (friendship by place, their decanates and hadda table, now confirmed by a second critical edition) lead for the year lord? It changes the year lord in about 3 of 10 year charts",
+   "source": "engine/tajika_more.py year_balas way='tajika'; variants tajika_five_fold",
+   "kind": "build"
+  },
+  {
+   "topic": "Year-chart condition words for coded_eval (muntha house, planet with or seeing the muntha, year lord and its grade, ithasala between two lords, Tajika aspects instead of the birth-chart ones), so the waiting Hayanaratna and Varshphal rules can be evaluated",
+   "source": "rules/coded/hayanaratna.json and varsh_phal_hindi.json needs and draft_cond fields; engine/annual.py. Also check: rare_more harsha bala counts Mercury as male, Samjna Tantra 2.4 calls it female",
+   "kind": "build"
+  },
+  {
+   "topic": "Hayanaratna chapters 3 (sixteen configurations), 4 (sahamas), 6 (twelve houses), 7 (periods), 8 (months and days), then 1",
+   "source": "archive.org oapen-20.500.12657-42540 (CC BY 4.0), English on odd pages, page p = pdf page p+14",
+   "kind": "learn"
   },
   {
    "topic": "A condition word for a planet, a house lord or a house in a benefic's or malefic's divisions (vargas), and one for 'joined by an enemy planet' and 'beaten in planetary war', so waiting Bhava Kutuhalam 3.6, 5.2, 5.4, 6.12, 9.23 rules can be evaluated",
