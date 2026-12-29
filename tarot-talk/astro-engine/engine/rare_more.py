@@ -289,7 +289,7 @@ def _rel(p, lord):
     return "friend" if lord in fr else "enemy" if lord in en else "neutral"
 
 
-# The three verse ways of Tajika Neelakanthi that differ from the engine's (28 Dec 2026; a fallback, see rules/variants.py)
+# The three verse ways of Tajika Neelakanthi that differ from the engine's (28 Dec 2026; they lead for the year lord since 29 Dec 2026, see rules/variants.py)
 HADDA_TN = [list(x) for x in HADDA]   # Samjna Tantra 1.33-38; the same as HADDA except in Gemini and Sagittarius (Hayanaratna 2.5, critical edition;
 # our copy of Samjna Tantra has Venus before Mercury in Aquarius, where the critical text agrees with HADDA)
 HADDA_TN[2] = [("Mercury", 6), ("Venus", 12), ("Jupiter", 17), ("Mars", 24), ("Saturn", 30)]
@@ -320,7 +320,7 @@ def uchcha_20(p: str, lon: float) -> float:
 
 def tajika_balas(b: BirthData, way: str = "engine") -> dict:
     """way "engine": natural friendships, Parashari decanates, Egyptian terms. way "tajika": the verse's own friendship
-    by place, decanate lords and hadda table, for the five-fold strength only (fallback, rules/variants.py)."""
+    by place, decanate lords and hadda table, for the five-fold strength only; it leads for the year lord (annual.pick_year_lord)."""
     B = _base(b); lon, so, asc = B["lon"], B["so"], B["asc"]
     rise, sset, _ = _sun_events(b); day = rise <= b.jd_ut() < sset
     HOUSE = {"Sun": 9, "Moon": 3, "Mars": 6, "Mercury": 1, "Jupiter": 11, "Venus": 5, "Saturn": 12}

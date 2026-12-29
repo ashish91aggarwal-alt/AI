@@ -49,7 +49,7 @@ def one(name, t):
     o["kala"] = X.kalachakra(lon["Moon"], utc, NOW)
     o["taras"] = N.navatara(int(lon["Moon"] // (360 / 27)) + 1); o["stars"] = N.special_nakshatras(int(lon["Moon"] // (360 / 27)) + 1)
     yr = NOW.year if (NOW.month, NOW.day) >= (m, d) else NOW.year - 1
-    o["year"] = A.year_view(b, yr); o["tajika"] = TM.tajika_more(b, yr)
+    o["year"] = A.year_view(b, yr); o["tajika"] = TM.tajika_more(b, yr, way="engine")   # the printed course uses natural friendships
     vc = A.varshaphal(b, yr)["_chart"]; o["year_lon"] = {**{p["name"]: p["longitude"] for p in vc["planets"]}, "Lagna": vc["lagna"]["longitude"]}
     # Tajika exaltation strength is counted from the exact exaltation degree (rare_more.tajika_balas counts from the start of the sign)
     pv = o["tajika"]["balas"]["pancha_vargiya"]

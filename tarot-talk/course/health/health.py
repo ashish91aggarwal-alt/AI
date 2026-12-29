@@ -48,10 +48,10 @@ def ingress(p, a, z):  # the sky at the end of each Indian day, so a change belo
     return res
 sky = {p: ingress(p, datetime(2026, 1, 1), datetime(2031, 12, 31)) for p in ("Saturn", "Jupiter", "Rahu")}
 def yearly(t, y):
-    """the year of a person. The engine picks the year lord by Shadbala. Tajika Neelakanthi 1.62 to 1.64 uses the five-fold strength (of 20),
+    """the year of a person. The engine picks the year lord by the texts' own five-fold tables (the course keeps natural friendships, way='engine'). Tajika Neelakanthi 1.62 to 1.64 uses the five-fold strength (of 20),
     with exaltation counted from the exact degree, and only a candidate that looks at the rising sign of the year (not in house 2, 6, 8 or 12)."""
     v = annual.varshaphal(bd(t), y); vc = v["_chart"]; L = int(vc["lagna"]["longitude"] // 30); lon = {p["name"]: p["longitude"] for p in vc["planets"]}
-    pv = tajika_more.tajika_more(bd(t), y)["balas"]["pancha_vargiya"]; marks = {}
+    pv = tajika_more.tajika_more(bd(t), y, way="engine")["balas"]["pancha_vargiya"]; marks = {}
     for p in dict.fromkeys(v["year_lord_candidates"].values()):
         u = 20 * (180 - abs((lon[p] - strength.DEEP_EXALT[p] + 180) % 360 - 180)) / 180
         marks[p] = [round((pv[p]["total"] - pv[p]["uchcha"] + u) / 4, 1), (int(lon[p] // 30) - L) % 12 + 1]

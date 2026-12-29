@@ -16,7 +16,7 @@ from datetime import datetime, timedelta
 import swisseph as swe
 
 from chart import BirthData, SIGNS, SIGN_LORD, _planet_longitudes, vedic_chart
-from annual import varshaphal, solar_return, tajika_yogas, _tajika_link, DEEPTAMSA
+from annual import varshaphal, solar_return, tajika_yogas, _tajika_link, DEEPTAMSA, pick_year_lord
 from points_more import patyayini as _patyayini_raw
 from rare_more import tajika_balas as _tajika_balas
 from strength import SEVEN
@@ -129,30 +129,26 @@ def moon_rule(vc: dict, tri_rashi_lord: str) -> tuple:
     return SIGN_LORD[int(P["Moon"]["longitude"] // 30)], "lord of the Moon's sign"
 
 
-def year_balas(b: BirthData, year_no: int, way: str = "engine") -> dict:
-    """rare_more.tajika_balas run on the year chart, and the year lord re-chosen by pancha-vargiya bala as Samjna
-    Tantra 1.63-64 says (annual.varshaphal uses Parashari shadbala as a stand-in). way "tajika" = the text's own friendships, decanates
-    and hadda table (fallback, rules/variants.py tajika_five_fold)."""
+def year_balas(b: BirthData, year_no: int, way: str = "tajika") -> dict:
+    """The year chart's strengths and the year lord by five-fold strength (Samjna Tantra 1.63-64; annual.pick_year_lord).
+    way "tajika" (leads): the texts' own friendships, decanates and hadda table, as in annual.varshaphal; way "engine":
+    natural friendships and Parashari decanates (fallback, rules/variants.py tajika_five_fold)."""
     year = _year(b, year_no)
     yv = varshaphal(b, year)
     tb = _tajika_balas(yv["_birth"], way)
     pv = tb["Pancha Vargeeya Bala"]["planets"]
     vl = SIGNS.index(yv["varsha_lagna"])
     P = {p["name"]: p for p in yv["_chart"]["planets"]}
-    asp = lambda p: (vl - int(P[p]["longitude"] // 30)) % 12 + 1 not in (2, 6, 8, 12)
     cands = yv["year_lord_candidates"]
-    ok = {k: v for k, v in cands.items() if asp(v)}
-    pool = ok or cands
-    best = max(pool.values(), key=lambda p: pv[p]["vimshopaka_of_20"])
-    weak_all = all(pv[p]["vimshopaka_of_20"] < 5 for p in cands.values())
-    lord = cands["muntha_lord"] if weak_all and ok else best            # 1.64: all five weak -> muntha lord
+    lord = pick_year_lord(yv["_birth"], cands, lambda p: (vl - int(P[p]["longitude"] // 30)) % 12 + 1 not in (2, 6, 8, 12), way)
     acting, why = moon_rule(yv["_chart"], cands["tri_rashi_pati"]) if lord == "Moon" else (lord, "")
+    old = yv["year_lord_shadbala"]
     return {"year": year, "pancha_vargiya": pv, "harsha": tb["Harsha Bala"]["planets"],
             "dwadasha_vargiya": tb["Dwadasha Vargeeya Bala"]["planets"],
-            "year_lord_by_pancha_vargiya": lord, "year_lord_engine": yv["year_lord"],
-            "same_lord": lord == yv["year_lord"], "year_lord_grade": year_lord_grade(pv[lord]["vimshopaka_of_20"]),
+            "year_lord_by_pancha_vargiya": lord, "year_lord_shadbala": old, "same_lord": lord == old,
+            "year_lord_grade": year_lord_grade(pv[lord]["vimshopaka_of_20"]),
             "acting_lord": acting, "acting_why": why,            # differs from the year lord only when the Moon is chosen
-            "line": f"Year {year}: year lord by pancha-vargiya bala {lord} (engine's shadbala choice {yv['year_lord']}).",
+            "line": f"Year {year}: year lord by pancha-vargiya bala {lord} (fallback by shadbala: {old}).",
             "source": "Tajika Neelakanthi, Samjna Tantra 1.61-1.64; rare_more.tajika_balas; grade and Moon rule Hayanaratna 2.5, 5.9",
             "conf": tb["Pancha Vargeeya Bala"]["conf"]}
 
@@ -191,6 +187,6 @@ def patyayini_dasha(b: BirthData, year_no: int) -> dict:
             "status": "rule; ties (3.67) not resolved by strength"}
 
 
-def tajika_more(b: BirthData, year_no: int) -> dict:
-    return {"tripataki": tripataki(b, year_no), "balas": year_balas(b, year_no),
+def tajika_more(b: BirthData, year_no: int, way: str = "tajika") -> dict:
+    return {"tripataki": tripataki(b, year_no), "balas": year_balas(b, year_no, way),
             "patyayini": patyayini_dasha(b, year_no), "months": masa_all(b, year_no)}
