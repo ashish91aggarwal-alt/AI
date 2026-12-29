@@ -99,9 +99,9 @@ ADOPTED = [
  ("bhava_kutuhalam_basics_women", "A", "Bhava Kutuhalam 1, 3, 6 and 9: basics, childhood dangers, children, women's charts; only learning, talents and comforts may reach a client line; the rest is held back and carries no client wording",
   "Bhava Kutuhalam (Jivanatha), Sanskrit with Pathak's Hindi", "corpus reading", "rules/corpus/bhava_kutuhalam_e.json, rules/coded/bhava_kutuhalam_e.json"),
  # 28 Dec 2026 daily run
- ("tajika_friendship_by_place", "B", "In the year chart friendship goes by place: 3rd, 5th, 9th, 11th friend; 2nd, 6th, 8th, 12th neutral; 1st, 4th, 7th, 10th enemy; kept as a fallback for the five-fold strength",
+ ("tajika_friendship_by_place", "B", "In the year chart friendship goes by place: 3rd, 5th, 9th, 11th friend; 2nd, 6th, 8th, 12th neutral; 1st, 4th, 7th, 10th enemy; used for the year lord since 29 Dec 2026",
   "verses quoted after Samjna Tantra 1.40 (Hillaja's view); the same grouping of aspects in 2.13", "text reading, topic queue", "engine/rare_more.py tajika_relation"),
- ("tajika_decanates_and_hadda", "A", "The year chart's decanate lords run in weekday order from Mars, the Sun and Venus; the text's hadda table differs from ours in Gemini and Sagittarius; kept as a fallback",
+ ("tajika_decanates_and_hadda", "A", "The year chart's decanate lords run in weekday order from Mars, the Sun and Venus; the text's hadda table differs from ours in Gemini and Sagittarius; used for the year lord since 29 Dec 2026",
   "Tajika Neelakanthi, Samjna Tantra 1.30 and 1.33-38; confirmed 29 Dec 2026 by the critical edition of Hayanaratna 2.5, which has our engine's row for Aquarius", "text reading, topic queue", "engine/rare_more.py tajika_decanate_lord, HADDA_TN; tajika_more.year_balas way='tajika'"),
  # 29 Dec 2026 daily run
  ("tajika_tri_rashi_night_lords", "A", "Correction: in a year chart rising in Capricorn, Aquarius or Pisces the tri-rashi lord is Mars, Jupiter or the Moon by night as well as by day",

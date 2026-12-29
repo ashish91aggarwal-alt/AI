@@ -326,6 +326,13 @@ for _y in range(2000, 2024):
     _yb = _TM.year_balas(_b, _y)
     check(f"year lord grade {_y}", _yb["year_lord_grade"] == _TM.year_lord_grade(_yb["pancha_vargiya"][_yb["year_lord_by_pancha_vargiya"]]["vimshopaka_of_20"]))
     check(f"acting lord {_y}", _yb["year_lord_by_pancha_vargiya"] == "Moon" or (_yb["acting_lord"], _yb["acting_why"]) == (_yb["year_lord_by_pancha_vargiya"], ""))
+    _pv = _RM.tajika_balas(_v["_birth"], "tajika")["Pancha Vargeeya Bala"]["planets"]; _c = _v["year_lord_candidates"].values()
+    _P = {p["name"]: int(p["longitude"] // 30) for p in _v["_chart"]["planets"]}
+    _see = [p for p in _c if (_vl - _P[p]) % 12 + 1 not in (2, 6, 8, 12)]
+    _want = max(_see or _c, key=lambda p: _pv[p]["vimshopaka_of_20"]) if not _see or max(_pv[p]["vimshopaka_of_20"] for p in _c) >= 5 else _v["year_lord_candidates"]["muntha_lord"]
+    check(f"year lord by the texts' strength {_y}", _v["year_lord"] == _want == _yb["year_lord_by_pancha_vargiya"] and _v["year_lord_shadbala"] in _c)
+    _acts.append((_v["year_lord"], _TM.year_balas(_b, _y, "engine")["year_lord_by_pancha_vargiya"], _v["year_lord_shadbala"]))
+check("the fallbacks differ in some years", any(a != e for a, e, _ in _acts) and any(a != s for a, _, s in _acts))
 check("muntha reading", all((_seen[h] == "growth year") == (h not in (4, 6, 7, 8, 12)) for h in _seen) and {4, 7} & set(_seen) and {2, 3} & set(_seen))
 check("grade limits", [_TM.year_lord_grade(x) for x in (4.9, 5, 6, 6.1, 12, 12.1)] == ["powerless", "little", "little", "middling", "middling", "full"])
 def _mc(**lon):

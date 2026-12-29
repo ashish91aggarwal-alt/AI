@@ -1512,7 +1512,7 @@ def _annual(A, q, b, today, say):
         "annual.varshaphal (muntha); tajika_more.year_balas (year lord by pancha-vargiya bala)",
         f"{v['return_moment_local'][:10]} के जन्मदिन से आपका वर्ष (आयु {v['age']}): मुंथा {v['muntha_house']}वें भाव में; वर्षेश {PL_HI.get(yl, yl)}।")
     if A["audience"] == "astrologer" and not yb["same_lord"]:
-        say(f"Year lord: {yl} by pancha-vargiya bala; the engine's shadbala stand-in picks {yb['year_lord_engine']}.", "tajika_more.year_balas (astrologer)")
+        say(f"Year lord: {yl} by pancha-vargiya bala; the fallback by shadbala picks {yb['year_lord_shadbala']}.", "tajika_more.year_balas (astrologer)")
     sh = v.get("sahams") or {}
     sup = [w for k, w in SAHAM_OK.items() if (sh.get(k) or {}).get("reading", "").startswith("supported")]
     weak = [w for k, w in SAHAM_OK.items() if (sh.get(k) or {}).get("reading", "").startswith("weak")]

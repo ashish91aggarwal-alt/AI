@@ -515,7 +515,7 @@ def _v5_rest(b, today, debt, live):
         pd = TM.patyayini_dasha(b, yr + 1)
         out["tajika_astro"] = {"year": yr + 1, "tripataki": {"tone": tp["tone"], "year_lagna": tp["year_lagna"], "malefic_vedha": tp["malefic_vedha"], "benefic_vedha": tp["benefic_vedha"]},
                                "pancha_vargiya": {p: x["vimshopaka_of_20"] for p, x in yb["pancha_vargiya"].items()},
-                               "year_lord_by_bala": yb.get("year_lord_by_pancha_vargiya"), "year_lord_engine": yb.get("year_lord_engine"),
+                               "year_lord_by_bala": yb.get("year_lord_by_pancha_vargiya"), "year_lord_shadbala": yb.get("year_lord_shadbala"),
                                "patyayini": [[x["lord"], x["start"], x["end"]] for x in pd["periods"]]}
     except Exception as e:  # noqa: BLE001
         out["masa_error"] = str(e)

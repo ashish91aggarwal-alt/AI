@@ -56,6 +56,18 @@ TRI_RASHI = [("Sun", "Jupiter"), ("Venus", "Moon"), ("Saturn", "Mercury"), ("Ven
 MUNTHA_GOOD = (1, 2, 3, 5, 9, 10, 11)
 
 
+def pick_year_lord(rb: BirthData, cands: dict, sees_lagna, way: str = "tajika") -> str:
+    """Year lord = the strongest of the five candidates that see the year lagna (all five if none does), by five-fold
+    strength; the muntha lord if all five are under 5 of 20 and one sees the lagna (Samjna Tantra 1.63-64). way "tajika" (leads, Ashish 29 Dec
+    2026): the year-chart texts' own strength tables; way "engine": natural friendships and Parashari decanates."""
+    from rare_more import tajika_balas
+    pv = tajika_balas(rb, way)["Pancha Vargeeya Bala"]["planets"]
+    ok = [p for p in cands.values() if sees_lagna(p)]
+    if ok and all(pv[p]["vimshopaka_of_20"] < 5 for p in cands.values()):
+        return cands["muntha_lord"]
+    return max(ok or cands.values(), key=lambda p: pv[p]["vimshopaka_of_20"])
+
+
 def varshaphal(b: BirthData, year: int, lat=None, lon=None, tz=None) -> dict:
     lat = b.lat if lat is None else lat
     lon = b.lon if lon is None else lon
@@ -84,15 +96,16 @@ def varshaphal(b: BirthData, year: int, lat=None, lon=None, tz=None) -> dict:
         return h not in (2, 6, 8, 12)
     ok = {k: v for k, v in cands.items() if aspects_lagna(v)}
     pool = ok or cands
-    lord = max(pool.values(), key=lambda p: sb["planets"][p]["rupas"])
+    lord = pick_year_lord(rb, cands, aspects_lagna)
+    by_shadbala = max(pool.values(), key=lambda p: sb["planets"][p]["rupas"])      # the engine's way before 29 Dec 2026, a fallback
     return {"year": year, "age": age, "return_moment_local": local.isoformat(timespec="minutes"),
             "varsha_lagna": SIGNS[vl], "muntha_sign": SIGNS[muntha],
             "muntha_house": (muntha - vl) % 12 + 1,
             "muntha_reading": "growth year" if (muntha - vl) % 12 + 1 in MUNTHA_GOOD else "effort/caution year",
-            "year_lord_candidates": cands, "year_lord": lord,
+            "year_lord_candidates": cands, "year_lord": lord, "year_lord_shadbala": by_shadbala,
             "planets": {p["name"]: {"sign": p["sign"], "house": p["house"]} for p in vc["planets"]},
             "_chart": vc, "_birth": rb, "_day": day,
-            "source": "Tajika Neelakanthi", "status": "built: year lord from five candidates incl. tri-rashi pati, chosen by Parashari shadbala as a stand-in for pancha-vargiya bala; Tajika aspects with deeptamsa orbs"}
+            "source": "Tajika Neelakanthi", "status": "built: year lord from five candidates incl. tri-rashi pati, chosen by the Tajika texts' own pancha-vargiya bala; Tajika aspects with deeptamsa orbs"}
 
 
 def mudda_dasha(b: BirthData, year: int, start_local: datetime) -> list:
