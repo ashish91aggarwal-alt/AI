@@ -262,7 +262,7 @@ _so = {"Sun": 11, "Moon": 7, "Jupiter": 2, "Venus": 0, "Saturn": 0}
 check("tajika friendship by place", [_TJ("Sun", p, _so) for p in ("Jupiter", "Venus", "Moon", "Sun")] == ["enemy", "neutral", "friend", "own"])
 check("tajika decanates", [_RM.tajika_decanate_lord(x) for x in (5, 15, 25, 35, 45, 55, 330.07)] == ["Mars", "Sun", "Venus", "Mercury", "Moon", "Saturn", "Saturn"])
 check("tajika hadda table", all(t[-1][1] == 30 and sorted(l for l, _ in t) == ["Jupiter", "Mars", "Mercury", "Saturn", "Venus"] for t in _RM.HADDA_TN)
-      and [i for i in range(12) if _RM.HADDA_TN[i] != _RM.HADDA[i]] == [2, 8, 10] and _RM.hadda_lord(330.07, _RM.HADDA_TN) == "Venus")
+      and [i for i in range(12) if _RM.HADDA_TN[i] != _RM.HADDA[i]] == [2, 8] and _RM.hadda_lord(330.07, _RM.HADDA_TN) == "Venus")
 _e, _t = (_RM.tajika_balas(b84, w)["Pancha Vargeeya Bala"]["planets"] for w in ("engine", "tajika"))
 check("tajika way leaves exaltation strength and the default alone", all(_e[p]["uchcha"] == _t[p]["uchcha"] for p in _e) and _e != _t
       and _RM.tajika_balas(b84)["Pancha Vargeeya Bala"]["planets"] == _e)
@@ -311,6 +311,33 @@ check("BK 9.33-39 one row each", all(_one(s * 30 + _r.uniform(0, 29.9), (s * 30 
 _cv = json.load(open(os.path.join(ROOT, "rules", "classical_placements.json")))["vocab"]
 check("BK held rules carry no client trait", not [k for k, e in _be.items() if not e["advisable"] for t in e.get("traits", []) if (_cv.get(t["key"]) or {}).get("client")])
 check("BK ch.3 and 6 held back", all(e["advisable"] is False for k, e in _be.items() if k.startswith(("bhava_kutuhalam_e_3_", "bhava_kutuhalam_e_6_"))))
+
+# 29 Dec 2026: Tajika corrections and Hayanaratna 2 and 5
+import annual as _AN, tajika_more as _TM, rare_more as _RM
+check("tri-rashi lords", _AN.TRI_RASHI[8:] == [("Saturn", "Saturn"), ("Mars", "Mars"), ("Jupiter", "Jupiter"), ("Moon", "Moon")] and _AN.TRI_RASHI[7] == ("Mars", "Venus"))
+check("muntha houses", sorted(_AN.MUNTHA_GOOD) == [1, 2, 3, 5, 9, 10, 11])
+from chart import BirthData as _BD, SIGNS as _S, SIGN_LORD as _SL
+_b, _seen = _BD(1990, 3, 14, 6, 30, 5.5, 28.61, 77.21), {}
+_acts = []
+for _y in range(2000, 2024):
+    _v = _AN.varshaphal(_b, _y); _seen[_v["muntha_house"]] = _v["muntha_reading"]
+    _vl = _S.index(_v["varsha_lagna"])
+    check(f"tri-rashi in chart {_y}", _v["year_lord_candidates"]["tri_rashi_pati"] == _AN.TRI_RASHI[_vl][0 if _v["_day"] else 1])
+    _yb = _TM.year_balas(_b, _y)
+    check(f"year lord grade {_y}", _yb["year_lord_grade"] == _TM.year_lord_grade(_yb["pancha_vargiya"][_yb["year_lord_by_pancha_vargiya"]]["vimshopaka_of_20"]))
+    check(f"acting lord {_y}", _yb["year_lord_by_pancha_vargiya"] == "Moon" or (_yb["acting_lord"], _yb["acting_why"]) == (_yb["year_lord_by_pancha_vargiya"], ""))
+check("muntha reading", all((_seen[h] == "growth year") == (h not in (4, 6, 7, 8, 12)) for h in _seen) and {4, 7} & set(_seen) and {2, 3} & set(_seen))
+check("grade limits", [_TM.year_lord_grade(x) for x in (4.9, 5, 6, 6.1, 12, 12.1)] == ["powerless", "little", "little", "middling", "middling", "full"])
+def _mc(**lon):
+    base = dict(Sun=100, Moon=35, Mars=101, Mercury=102, Jupiter=103, Venus=104, Saturn=105); base.update(lon)
+    return {"planets": [{"name": p, "longitude": x, "retrograde": False} for p, x in base.items()]}
+check("Moon rule: tri-rashi", _TM.moon_rule(_mc(), "Moon")[0] == "Moon")
+check("Moon rule: closest link", _TM.moon_rule(_mc(Jupiter=157, Saturn=220), "Venus")[0] == "Jupiter")     # Moon 5 deg Taurus, Jupiter 7 deg Virgo, Saturn 10 deg Scorpio
+check("Moon rule: past link does not count", _TM.moon_rule(_mc(Moon=60 + 28, Jupiter=120 + 22, Sun=10, Mars=11, Mercury=12, Venus=13, Saturn=14), "Venus")[0] == "Mercury")
+check("Moon rule: own sign", _TM.moon_rule(_mc(Moon=118, Sun=10, Mars=11, Mercury=12, Jupiter=13, Venus=14, Saturn=15), "Venus")[0] == "Moon")
+_hr = json.load(open(os.path.join(ROOT, "rules", "coded", "hayanaratna.json")))["entries"]
+check("Hayanaratna held back", all(not e["advisable"] for k, e in _hr.items() if k.startswith(("hayanaratna_5_12_", "hayanaratna_5_15_"))))
+check("Hayanaratna held rules carry no client trait", not [k for k, e in _hr.items() if not e["advisable"] for t in e.get("traits", []) if (_cv.get(t["key"]) or {}).get("client")])
 
 print("FAIL\n" + "\n".join(fails) if fails else f"nakshatra lore: all checks passed")
 sys.exit(1 if fails else 0)

@@ -101,8 +101,19 @@ ADOPTED = [
  # 28 Dec 2026 daily run
  ("tajika_friendship_by_place", "B", "In the year chart friendship goes by place: 3rd, 5th, 9th, 11th friend; 2nd, 6th, 8th, 12th neutral; 1st, 4th, 7th, 10th enemy; kept as a fallback for the five-fold strength",
   "verses quoted after Samjna Tantra 1.40 (Hillaja's view); the same grouping of aspects in 2.13", "text reading, topic queue", "engine/rare_more.py tajika_relation"),
- ("tajika_decanates_and_hadda", "A", "The year chart's decanate lords run in weekday order from Mars, the Sun and Venus; the text's hadda table differs from ours in Gemini, Sagittarius and Aquarius; kept as a fallback",
-  "Tajika Neelakanthi, Samjna Tantra 1.30 and 1.33-38 (one edition read; no second copy checked)", "text reading, topic queue", "engine/rare_more.py tajika_decanate_lord, HADDA_TN; tajika_more.year_balas way='tajika'"),
+ ("tajika_decanates_and_hadda", "A", "The year chart's decanate lords run in weekday order from Mars, the Sun and Venus; the text's hadda table differs from ours in Gemini and Sagittarius; kept as a fallback",
+  "Tajika Neelakanthi, Samjna Tantra 1.30 and 1.33-38; confirmed 29 Dec 2026 by the critical edition of Hayanaratna 2.5, which has our engine's row for Aquarius", "text reading, topic queue", "engine/rare_more.py tajika_decanate_lord, HADDA_TN; tajika_more.year_balas way='tajika'"),
+ # 29 Dec 2026 daily run
+ ("tajika_tri_rashi_night_lords", "A", "Correction: in a year chart rising in Capricorn, Aquarius or Pisces the tri-rashi lord is Mars, Jupiter or the Moon by night as well as by day",
+  "Tajika Neelakanthi, Samjna Tantra 1.60; Hayanaratna 5.7 (Manittha, Tejahsimha), Gansten 2020", "text reading", "engine/annual.py TRI_RASHI"),
+ ("muntha_houses_corrected", "A", "Correction: the muntha helps in houses 1, 2, 3, 5, 9, 10 and 11 of the year chart and asks for effort and care in 4, 6, 7, 8 and 12 (4 and 7 were read as growth, 2 and 3 as mixed)",
+  "Varsha Tantra 2.5-16 and Tejahsimha, quoted in Hayanaratna 5.3-5.4", "text reading", "engine/annual.py MUNTHA_GOOD; engine/report_pack.py month charts"),
+ ("year_lord_grade", "B", "How much a year lord can deliver by its five-fold points of 20: under 5 powerless, up to 6 little, up to 12 middling, above 12 full",
+  "Hayanaratna 2.5: Balabhadra for 6 and 12, Hillaja for under 5", "text reading", "engine/tajika_more.py year_lord_grade"),
+ ("moon_as_year_lord", "A", "When the Moon is chosen year lord, the planet it applies to acts for it (the closest one is our tie-break), else the lord of the Moon's sign; the Moon acts itself in Cancer or when it is also the tri-rashi lord",
+  "Hayanaratna 5.9 (Tajikamuktavali-tippani 4.6-8; Tejahsimha 14.3)", "text reading", "engine/tajika_more.py moon_rule"),
+ ("hayanaratna_ch2_ch5", "A", "Hayanaratna chapters 2 and 5: Tajika aspects, dignities, strengths, muntha, year lord and year-chart combinations; those about danger, death, illness, loss or royal rank, and promises of a certain good result, are held back; nearly all wait for year-chart condition words",
+  "Hayanaratna (Balabhadra, 1649), ed. and tr. Gansten, Brill 2020, CC BY 4.0", "corpus reading", "rules/corpus/hayanaratna.json, rules/coded/hayanaratna.json"),
 ]
 
 # Already in the engine before scouting (counted, nothing to add)

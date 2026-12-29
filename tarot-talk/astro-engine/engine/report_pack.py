@@ -499,6 +499,7 @@ def _v5_rest(b, today, debt, live):
     # Tajika month entry charts whose month starts in next calendar year
     try:
         import tajika_more as TM
+        from annual import MUNTHA_GOOD
         ms = []
         for y in (nY - 1, nY):
             for m in TM.masa_all(b, y):
@@ -506,7 +507,7 @@ def _v5_rest(b, today, debt, live):
                     h = m["muntha_house_in_month_chart"]
                     ms.append({"entry": m["entry_local"], "year": m["year"], "month_no": m["month_no"], "month_lagna": m["month_lagna"],
                                "muntha_house": h, "area": HOUSE_KEY[h - 1],
-                               "reading": "growth" if h in (1, 4, 5, 7, 9, 10, 11) else "effort"})
+                               "reading": "growth" if h in MUNTHA_GOOD else "effort"})
         out["masa"] = sorted(ms, key=lambda x: x["entry"])
         yr = today.year if (today.month, today.day) >= (b.month, b.day) else today.year - 1
         tp = TM.tripataki(b, yr + 1)

@@ -1,0 +1,5379 @@
+{
+ "file": "hayanaratna.json",
+ "coder": "daily 2026-12-29",
+ "new_vocab": {
+  "money_losses": {
+   "theme": "money",
+   "tone": "-",
+   "client": false,
+   "en": "money losses",
+   "hi": "धन की हानि"
+  },
+  "reputation_loss": {
+   "theme": "work",
+   "tone": "-",
+   "client": false,
+   "en": "loss of good name",
+   "hi": "बदनामी"
+  },
+  "accident_risk": {
+   "theme": "health",
+   "tone": "-",
+   "client": false,
+   "en": "risk of accident or injury",
+   "hi": "चोट का जोखिम"
+  }
+ },
+ "entries": {
+  "hayanaratna_2_1_1": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:_tajika_link",
+   "status": "partial",
+   "topic": "friendly aspect",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_1_2": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:_tajika_link",
+   "status": "partial",
+   "topic": "friendly aspect",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_1_3": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:_tajika_link",
+   "status": "built",
+   "topic": "hostile aspect",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_1_4": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:_tajika_link",
+   "status": "built",
+   "topic": "hostile aspect",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_1_5": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "result by Tajika aspect kind",
+   "traits": [
+    {
+     "key": "many_friends",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_1_6": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "result by Tajika aspect kind",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_2_1_7": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "result by Tajika aspect kind",
+   "traits": [
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_2_1_8": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "result by Tajika aspect kind",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_2_1_9": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:_tajika_link",
+   "status": "partial",
+   "topic": "aspect strengths differ by school",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_1_10": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:_tajika_link",
+   "status": "not_built",
+   "needs": "same-sign aspect judged by dignity",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_1_11": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "Yavana names of aspects",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_2_1_12": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:_tajika_link",
+   "status": "partial",
+   "topic": "engine uses the planets' own orbs",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_1_13": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:_tajika_link",
+   "status": "partial",
+   "topic": "outside the orb the engine sees no link",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_1_14": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:_tajika_link",
+   "status": "partial",
+   "topic": "equal degrees count as separating",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_1_15": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:_tajika_link",
+   "status": "not_built",
+   "needs": "aspect result scaled by planet nature",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_2_1": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:_tajika_link",
+   "status": "not_built",
+   "needs": "right and left aspect strength",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_3_1": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:_tajika_link",
+   "status": "not_built",
+   "needs": "aspect points table",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_3_2": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:_tajika_link",
+   "status": "not_built",
+   "needs": "aspect points, second method",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_3_2b": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:_tajika_link",
+   "status": "not_built",
+   "needs": "aspect points, second method",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_3_3": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:_tajika_link",
+   "status": "built",
+   "topic": "only aspect signs count",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_3_4": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "planet of aspect by rising times",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_3_5": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:_tajika_link",
+   "status": "not_built",
+   "needs": "aspect points scaled by orb",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_4_1": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_relation",
+   "status": "built",
+   "topic": "friendship by place",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_4_2": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_relation",
+   "status": "not_built",
+   "needs": "five-kind friendship",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_4_3": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "friendship by good or bad aspect",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_4_4": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_balas",
+   "status": "not_built",
+   "needs": "constant two-group friendship",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_5_1": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_balas",
+   "status": "built",
+   "topic": "five-fold strength",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_5_2": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:uchcha_20",
+   "status": "built",
+   "topic": "exaltation degrees",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_5_3": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:hadda_lord",
+   "status": "built",
+   "topic": "HADDA_TN; other signs as in the engine's table",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_5_4": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_decanate_lord",
+   "status": "built",
+   "topic": "decanate lords",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_5_5": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_balas",
+   "status": "built",
+   "topic": "navamsha part",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_5_6": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_balas",
+   "status": "built",
+   "topic": "dignity weights",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_5_7": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_balas",
+   "status": "built",
+   "topic": "dignity points",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_5_8": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:uchcha_20",
+   "status": "built",
+   "topic": "exaltation strength",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_5_9": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_balas",
+   "status": "not_built",
+   "needs": "five-kind friendship weights",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_5_10": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_balas",
+   "status": "not_built",
+   "needs": "two-kind friendship weights",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_5_11": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_balas",
+   "status": "not_built",
+   "needs": "five dignities of the lagna",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_5_12": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "topic": "strength grades",
+   "advisable": true,
+   "weight": 1.0,
+   "needs": "second grading of points"
+  },
+  "hayanaratna_2_5_13": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "partial",
+   "topic": "year_lord_grade has the year lord limits, not the period ones",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_5_14": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_balas",
+   "status": "not_built",
+   "needs": "combined Tajika strength",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_6_1": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_balas",
+   "status": "not_built",
+   "needs": "detailed place strength",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_6_2": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_balas",
+   "status": "not_built",
+   "needs": "detailed place strength",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_6_3": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_balas",
+   "status": "not_built",
+   "needs": "Samarasimha house strength",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_6_4": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_balas",
+   "status": "built",
+   "topic": "Harsha bala, joy house",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_6_5": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_balas",
+   "status": "not_built",
+   "needs": "Tajika time strength",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_6_6": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:shadbala",
+   "status": "built",
+   "topic": "natural strength",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_6_7": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_balas",
+   "status": "not_built",
+   "needs": "Tajika motion strength",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_6_8": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "days between rising, setting and turning",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_6_9": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_balas",
+   "status": "not_built",
+   "needs": "Tajika aspect strength",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_7_1": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:sahams",
+   "status": "not_built",
+   "needs": "saham strength",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_7_2": {
+   "domain": "method",
+   "maps_to": "engine/classical.py:bhava_bala",
+   "status": "partial",
+   "topic": "sign strength by place",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_7_3": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_balas",
+   "status": "not_built",
+   "needs": "six-point strength scale",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_2_7_4_sun": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "planet under five of twenty in the year chart",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "low_status",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_2_7_4_moon": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "planet under five of twenty in the year chart",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_2_7_4_mars": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "planet under five of twenty in the year chart",
+   "traits": [
+    {
+     "key": "reputation_loss",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_2_7_4_mercury": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "planet under five of twenty in the year chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_2_7_4_jupiter": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "planet under five of twenty in the year chart",
+   "traits": [
+    {
+     "key": "less_religious",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_2_7_4_venus": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "planet under five of twenty in the year chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_2_7_4_saturn": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "planet under five of twenty in the year chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_2_7_5": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_balas",
+   "status": "not_built",
+   "needs": "sixteen good and bad marks",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_7_6": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_balas",
+   "status": "not_built",
+   "needs": "sixteen good and bad marks",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_7_7": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_balas",
+   "status": "not_built",
+   "needs": "sixteen good and bad marks",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_7_8": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_balas",
+   "status": "not_built",
+   "needs": "good and bad share of dignity",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_7_9": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_balas",
+   "status": "not_built",
+   "needs": "eight-mark strength",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_7_10": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_balas",
+   "status": "built",
+   "topic": "engine uses the five dignities",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_8_1": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_balas",
+   "status": "partial",
+   "topic": "engine counts twelve Parashari vargas",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_8_2": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_balas",
+   "status": "partial",
+   "topic": "twelve-varga count",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_8_3": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_balas",
+   "status": "not_built",
+   "needs": "twelve divisions of house cusps",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_8_4": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_balas",
+   "status": "not_built",
+   "needs": "twelve-division points",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_9_1": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_balas",
+   "status": "built",
+   "topic": "Harsha bala",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_9_2": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_balas",
+   "status": "not_built",
+   "needs": "graded joys",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_9_3": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_balas",
+   "status": "not_built",
+   "needs": "extra joy houses",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_2_9_4": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_balas",
+   "status": "not_built",
+   "needs": "fifth joy",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_1_1": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "built",
+   "topic": "muntha sign",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_1_2": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha moving through the year",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_1_3": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha degree",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_2_1": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha lord's place and state",
+   "traits": [
+    {
+     "key": "hard_life",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_2_2": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha lord's place and state",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_2_3": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha lord's place and state",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_2_4": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha lord's place and state",
+   "traits": [
+    {
+     "key": "courageous",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "wise",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_2_5": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha lord's place and state",
+   "traits": [
+    {
+     "key": "gains_through_friends",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_2_6": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "built",
+   "topic": "muntha_reading: houses 1, 2, 3, 5, 9, 10, 11 good; 4, 6, 7, 8, 12 careful",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_2_7": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house in birth chart and its lord's nature",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_3_1": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house in the year chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_3_2": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house in the year chart",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_good_food",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_3_3": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house in the year chart",
+   "traits": [
+    {
+     "key": "courageous",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "close_to_siblings",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_3_4": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house in the year chart",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "low_mood",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_3_5": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house in the year chart",
+   "traits": [
+    {
+     "key": "wise",
+     "tone": "+"
+    },
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_3_6": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house in the year chart",
+   "traits": [
+    {
+     "key": "low_energy",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_3_7": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house in the year chart",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_3_8": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house in the year chart",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_3_9": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house in the year chart",
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_3_10": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house in the year chart",
+   "traits": [
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_3_11": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house in the year chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_3_12": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house in the year chart",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_3_13": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "planet joined to or aspecting the muntha",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_4_1": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "planet joined to or aspecting the muntha",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_4_2": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "planet joined to or aspecting the muntha",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_4_3": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house in birth chart and year chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_4_4": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house in birth chart and year chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_4_5": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house in birth chart; planet with muntha",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_4_6": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house in birth chart; planet with muntha",
+   "traits": [
+    {
+     "key": "inheritance",
+     "tone": "+"
+    },
+    {
+     "key": "hard_life",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_4_7": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house in birth chart; planet with muntha",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_4_8": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "contacts of muntha in birth and year chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_5_sun": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "planet joined to or aspecting the muntha",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "virtuous",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_5_moon": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "planet joined to or aspecting the muntha",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_5_mars": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "planet joined to or aspecting the muntha",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_5_mercury": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "planet joined to or aspecting the muntha",
+   "traits": [
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_5_venus": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "planet joined to or aspecting the muntha",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_5_jupiter": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "planet joined to or aspecting the muntha",
+   "traits": [
+    {
+     "key": "happy_family",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_5_saturn": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "planet joined to or aspecting the muntha",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "reputation_loss",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_5_8": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha against Rahu's degree",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_5_9": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "planet joined to or aspecting the muntha; planet in its birth sign",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_5_10": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "planet joined to or aspecting the muntha",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_5_11": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house in birth and year chart",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_5_12": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha lord's period inside the year",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_5_13": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "muntha lord as year lord",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_6_1": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year chart from a question chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_7_1": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "built",
+   "topic": "TRI_RASHI table (night lords of Capricorn, Aquarius, Pisces corrected 29 Dec 2026)",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_7_2": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "second tri-rashi scheme",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_8_1": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "built",
+   "topic": "year lord candidates",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_8_2": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "built",
+   "topic": "year lord choice",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_8_3": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord tie-breaks",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_8_4": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord when none aspects the lagna",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_8_5": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "no year lord",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_9_1": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year chart from a question chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_9_2": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord is muntha lord; its place in both charts",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_9_3": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "built",
+   "topic": "moon_rule",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_9_4": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "built",
+   "topic": "moon_rule",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_9_5": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "kamboola in the birth chart",
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_9_6": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "durupha test on year lord",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_10_1": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; its place in both charts",
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_10_2": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord and its strength grade",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_10_3": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "strength of the four year-chart lords",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_10_4": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord and its strength grade",
+   "traits": [
+    {
+     "key": "enjoys_comforts",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_10_5": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord and its strength grade",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_10_6": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord and its strength grade",
+   "traits": [
+    {
+     "key": "hard_life",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_10_7": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord's ithasala with house lords",
+   "traits": [
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_10_8": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "strength of the five candidates",
+   "traits": [
+    {
+     "key": "has_support",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_10_9": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "strength of the year-chart lords",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_10_10": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; Saturn's state in both charts",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_10_11": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "ithasala of house lords; planet in its birth house",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_10_12": {
+   "domain": "method",
+   "maps_to": "engine/classical.py:avasthas",
+   "status": "partial",
+   "topic": "dignity states",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_10_13": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord's ithasala and ishrafa",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_10_14": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord and its strength grade",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_10_15": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "ishrafa or ithasala of the birth promise's planet",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_10_16": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "hadda and ithasala in both charts",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_10_17_sun": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "planet under five of twenty and holding one of the offices",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "low_status",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_10_17_moon": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "planet under five of twenty and holding one of the offices",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_10_17_mars": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "planet under five of twenty and holding one of the offices",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_10_17_mercury": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "planet under five of twenty and holding one of the offices",
+   "traits": [
+    {
+     "key": "easily_confused",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_10_17_jupiter": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "planet under five of twenty and holding one of the offices",
+   "traits": [
+    {
+     "key": "hard_life",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_10_17_venus": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "planet under five of twenty and holding one of the offices",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_10_17_saturn": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "planet under five of twenty and holding one of the offices",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_sun_strong": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_sun_middling": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_sun_weak": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_moon_strong": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "happy_family",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_fine_things",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_moon_middling": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_moon_weak": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_mars_strong": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade",
+   "traits": [
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    },
+    {
+     "key": "overcomes_rivals",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_mars_middling": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade",
+   "traits": [
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_mars_weak": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade",
+   "traits": [
+    {
+     "key": "reputation_loss",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_mercury_strong": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade",
+   "traits": [
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "writing_skill",
+     "tone": "+"
+    },
+    {
+     "key": "advisor",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_mercury_middling": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_mercury_weak": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "easily_confused",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_jupiter_strong": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade",
+   "traits": [
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_jupiter_middling": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_jupiter_weak": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_venus_strong": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_venus_middling": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_venus_weak": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade",
+   "traits": [
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_saturn_strong": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade",
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_saturn_middling": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade",
+   "traits": [
+    {
+     "key": "modest_comforts",
+     "tone": "-"
+    },
+    {
+     "key": "service_work",
+     "tone": "0"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_saturn_weak": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_hs": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "scope of the detailed results",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_sun_general": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_moon_general": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_mars_general": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_mercury_general": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade",
+   "traits": [
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "many_friends",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_jupiter_general": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "pilgrimage",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_venus_general": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_saturn_general": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade",
+   "traits": [
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_sun_moon": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_sun_mars": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_sun_mercury": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_sun_jupiter": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_sun_venus": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_sun_saturn": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "low_energy",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_sun_rahu": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "hard_life",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_sun_ketu": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "low_energy",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_moon_sun": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_moon_mars": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_moon_mercury": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "intelligent",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_moon_jupiter": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "religious",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_moon_venus": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_moon_saturn": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_moon_rahu": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_moon_ketu": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "low_energy",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_mars_sun": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_mars_moon": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "many_friends",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_mars_mercury": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_mars_jupiter": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_mars_venus": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_mars_saturn": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "reputation_loss",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_mars_rahu": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_mars_ketu": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_mercury_sun": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_mercury_moon": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_mercury_mars": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_mercury_jupiter": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_mercury_venus": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "many_friends",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_mercury_saturn": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "less_religious",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_mercury_rahu": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_mercury_ketu": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "low_mood",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_jupiter_sun": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_jupiter_moon": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_jupiter_mars": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_jupiter_mercury": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "calm",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "intelligent",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_jupiter_venus": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_jupiter_saturn": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_jupiter_rahu": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "hard_life",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_jupiter_ketu": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_venus_sun": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_venus_moon": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_venus_mars": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "easily_confused",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_venus_mercury": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "intelligent",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_venus_jupiter": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_venus_saturn": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_venus_rahu": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_venus_ketu": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_saturn_sun": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_saturn_moon": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_saturn_mars": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_saturn_mercury": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_saturn_jupiter": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_saturn_venus": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "many_friends",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_saturn_rahu": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_saturn_ketu": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:year_balas",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; year lord with or aspected by a planet",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_grade": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:tajika_balas",
+   "status": "partial",
+   "topic": "dignity points",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_1": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "order of judgement",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_2": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika aspects and full year-chart strength; draft_cond covers only part of the verse",
+   "draft_cond": [
+    {
+     "lord_in": [
+      1,
+      8
+     ]
+    },
+    {
+     "lord_with": [
+      1,
+      "Mars"
+     ]
+    },
+    {
+     "any": [
+      {
+       "combust": "Mercury"
+      },
+      {
+       "combust": "Venus"
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_3": {
+   "domain": "annual",
+   "cond": [
+    {
+     "combust": "Moon"
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Moon",
+        6
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        8
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        12
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_4": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house with house lords",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_5": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "birth lagna lord's strength in the year chart",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_6": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha lord combust",
+   "traits": [
+    {
+     "key": "hard_life",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_7": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "ishrafa and kamboola by nature",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_8": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "strength of all benefics and malefics",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_9": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Jupiter in an enemy's division",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_10": {
+   "domain": "annual",
+   "cond": [
+    {
+     "dignity": [
+      "Moon",
+      "debilitated"
+     ]
+    },
+    {
+     "combust": "Venus"
+    },
+    {
+     "any": [
+      {
+       "combust": "Mercury"
+      },
+      {
+       "combust": "Jupiter"
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_11": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lagna counted from birth lagna",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_12": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika aspects and full year-chart strength; draft_cond covers only part of the verse",
+   "draft_cond": [
+    {
+     "lord_in": [
+      8,
+      1
+     ]
+    },
+    {
+     "lord_in": [
+      1,
+      8
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_13": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika aspects and full year-chart strength; draft_cond covers only part of the verse",
+   "draft_cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        1,
+        7
+       ]
+      },
+      {
+       "lord_in": [
+        1,
+        12
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_with": [
+        1,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_with": [
+        1,
+        "Mars"
+       ]
+      },
+      {
+       "lord_with": [
+        1,
+        "Rahu"
+       ]
+      },
+      {
+       "lord_with": [
+        1,
+        "Ketu"
+       ]
+      },
+      {
+       "lord_with": [
+        1,
+        "Sun"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_14": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "tri-rashi lord's dignity",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_15": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord and its strength grade",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_16": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "kamboola of Mercury and Saturn",
+   "traits": [
+    {
+     "key": "hard_life",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_17": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "lagna lord in a malefic's division",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_18": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "ishrafa of the year lord",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_19": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika aspects and full year-chart strength; draft_cond covers only part of the verse",
+   "draft_cond": [
+    {
+     "lord_in": [
+      8,
+      1
+     ]
+    },
+    {
+     "lord_in": [
+      1,
+      8
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_20": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "planet of the birth 8th in the year lagna",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_21": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha with the lords",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_22": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "birth lagna lord in the year chart",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_23": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika aspects and full year-chart strength; draft_cond covers only part of the verse",
+   "draft_cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "in_house": [
+          "Mars",
+          12
+         ]
+        },
+        {
+         "not": {
+          "retrograde": "Mars"
+         }
+        },
+        {
+         "in_house": [
+          "Saturn",
+          2
+         ]
+        },
+        {
+         "retrograde": "Saturn"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Saturn",
+          12
+         ]
+        },
+        {
+         "not": {
+          "retrograde": "Saturn"
+         }
+        },
+        {
+         "in_house": [
+          "Mars",
+          2
+         ]
+        },
+        {
+         "retrograde": "Mars"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Sun",
+          12
+         ]
+        },
+        {
+         "not": {
+          "retrograde": "Sun"
+         }
+        },
+        {
+         "in_house": [
+          "Mars",
+          2
+         ]
+        },
+        {
+         "retrograde": "Mars"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Sun",
+          12
+         ]
+        },
+        {
+         "not": {
+          "retrograde": "Sun"
+         }
+        },
+        {
+         "in_house": [
+          "Saturn",
+          2
+         ]
+        },
+        {
+         "retrograde": "Saturn"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_24": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika aspects and full year-chart strength; draft_cond covers only part of the verse",
+   "draft_cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "malefic_in": 12
+        },
+        {
+         "malefic_in": 2
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "malefic_in": 6
+        },
+        {
+         "malefic_in": 8
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_25": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika aspects and full year-chart strength; draft_cond covers only part of the verse",
+   "draft_cond": [
+    {
+     "lord_in": [
+      1,
+      8
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_with": [
+        1,
+        "Mars"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        1,
+        "Mars"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_26": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house in the year chart; planet joined to or aspecting the muntha",
+   "traits": [
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_27": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house in birth and year chart",
+   "traits": [
+    {
+     "key": "hard_life",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_28": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika aspects and full year-chart strength; draft_cond covers only part of the verse",
+   "draft_cond": [
+    {
+     "in_house": [
+      "Moon",
+      7
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_in": [
+        1,
+        6
+       ]
+      },
+      {
+       "lord_in": [
+        1,
+        8
+       ]
+      },
+      {
+       "lord_in": [
+        1,
+        12
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_in": [
+        8,
+        6
+       ]
+      },
+      {
+       "lord_in": [
+        8,
+        8
+       ]
+      },
+      {
+       "lord_in": [
+        8,
+        12
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "hard_life",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_29": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "birth Moon-sign lord in the year chart",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_30": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "hadda lord of the Moon",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_31": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      1
+     ]
+    },
+    {
+     "in_house": [
+      "Mars",
+      7
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_32": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "corrupt malefic's hostile aspect",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_33": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      4
+     ]
+    },
+    {
+     "in_house": [
+      "Rahu",
+      4
+     ]
+    },
+    {
+     "in_house": [
+      "Saturn",
+      4
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_34": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "two malefics on the 8th without Jupiter's aspect",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_35": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika aspects and full year-chart strength; draft_cond covers only part of the verse",
+   "draft_cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Moon",
+        1
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        6
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        7
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        8
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        12
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Moon",
+        "Mars"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Saturn"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Rahu"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Ketu"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Sun"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Moon",
+        "Mars"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Moon",
+        "Saturn"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Moon",
+        "Sun"
+       ]
+      }
+     ]
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "with": [
+         "Moon",
+         "Jupiter"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Moon",
+         "Jupiter"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "hard_life",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_12_36": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lords counted from the Moon, benefic aspect test",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_13_1": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika aspects and full year-chart strength; draft_cond covers only part of the verse",
+   "draft_cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Jupiter",
+        1
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        4
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        5
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        7
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        9
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        10
+       ]
+      }
+     ]
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "aspected_by": [
+         "Jupiter",
+         "Mars"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Jupiter",
+         "Saturn"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Jupiter",
+         "Sun"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "any": [
+      {
+       "aspected_by": [
+        "Jupiter",
+        "Venus"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Jupiter",
+        "Mercury"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Jupiter",
+        "Moon"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_13_2": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika aspects and full year-chart strength; draft_cond covers only part of the verse",
+   "draft_cond": [
+    {
+     "lord_strong": 1
+    },
+    {
+     "any": [
+      {
+       "lord_kendra": 1
+      },
+      {
+       "lord_trikona": 1
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_with": [
+        1,
+        "Jupiter"
+       ]
+      },
+      {
+       "lord_with": [
+        1,
+        "Venus"
+       ]
+      },
+      {
+       "lord_with": [
+        1,
+        "Mercury"
+       ]
+      },
+      {
+       "lord_with": [
+        1,
+        "Moon"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        1,
+        "Jupiter"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        1,
+        "Venus"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        1,
+        "Mercury"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        1,
+        "Moon"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_13_3": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika aspects and full year-chart strength; draft_cond covers only part of the verse",
+   "draft_cond": [
+    {
+     "lord_in": [
+      7,
+      1
+     ]
+    },
+    {
+     "in_house": [
+      "Jupiter",
+      1
+     ]
+    },
+    {
+     "no_malefic_in": 1
+    },
+    {
+     "not": {
+      "house_aspected_by_malefic": 1
+     }
+    },
+    {
+     "house_aspected_by_benefic": 1
+    }
+   ],
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_13_4": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika aspects and full year-chart strength; draft_cond covers only part of the verse",
+   "draft_cond": [
+    {
+     "lord_in": [
+      9,
+      1
+     ]
+    },
+    {
+     "lord_in": [
+      2,
+      1
+     ]
+    },
+    {
+     "lord_strong": 9
+    },
+    {
+     "lord_strong": 2
+    },
+    {
+     "not": {
+      "house_aspected_by_malefic": 1
+     }
+    }
+   ],
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_13_5": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "strength and house of the three lords",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_13_6": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "all malefics in 3, 6, 11 and all benefics in angles or trines",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_13_7": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "ithasala of an exalted planet; strong Mars in 2",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_13_8": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika aspects and full year-chart strength; draft_cond covers only part of the verse",
+   "draft_cond": [
+    {
+     "lord_in": [
+      4,
+      4
+     ]
+    },
+    {
+     "lord_strong": 4
+    },
+    {
+     "any": [
+      {
+       "lord_with": [
+        4,
+        "Mercury"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        4,
+        "Mercury"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_with": [
+        4,
+        "Jupiter"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        4,
+        "Jupiter"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_with": [
+        4,
+        "Venus"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        4,
+        "Venus"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_13_9": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lagna counted from birth lagna",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_13_10": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "benefics in 11, angles, trines; malefic in 3, 6, 11 from lagna or Moon",
+   "traits": [
+    {
+     "key": "overcomes_rivals",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_13_11": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; Venus in an angle",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_13_12": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Mrityu saham strength",
+   "traits": [
+    {
+     "key": "hard_life",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_13_13": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika aspects and full year-chart strength; draft_cond covers only part of the verse",
+   "draft_cond": [
+    {
+     "in_house": [
+      "Jupiter",
+      1
+     ]
+    },
+    {
+     "any": [
+      {
+       "lagna": "Sagittarius"
+      },
+      {
+       "lagna": "Pisces"
+      }
+     ]
+    }
+   ],
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_13_14": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "tri-rashi lord's state",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_13_15": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika aspects and full year-chart strength; draft_cond covers only part of the verse",
+   "draft_cond": [
+    {
+     "aspected_by": [
+      "Jupiter",
+      "Venus"
+     ]
+    },
+    {
+     "kendra": "Jupiter"
+    },
+    {
+     "not": {
+      "kendra": "Venus"
+     }
+    }
+   ],
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_13_16": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "list of troubling marks",
+   "traits": [
+    {
+     "key": "hard_life",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_13_17": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "trouble and relief balance",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_14_1": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika aspects and full year-chart strength; draft_cond covers only part of the verse",
+   "draft_cond": [
+    {
+     "lord_in": [
+      4,
+      4
+     ]
+    },
+    {
+     "lord_strong": 4
+    },
+    {
+     "any": [
+      {
+       "lord_with": [
+        4,
+        "Jupiter"
+       ]
+      },
+      {
+       "lord_with": [
+        4,
+        "Venus"
+       ]
+      },
+      {
+       "lord_with": [
+        4,
+        "Mercury"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        4,
+        "Jupiter"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        4,
+        "Venus"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        4,
+        "Mercury"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_14_2": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika aspects and full year-chart strength; draft_cond covers only part of the verse",
+   "draft_cond": [
+    {
+     "lord_in": [
+      7,
+      1
+     ]
+    },
+    {
+     "lord_strong": 7
+    },
+    {
+     "any": [
+      {
+       "lord_with": [
+        7,
+        "Jupiter"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        7,
+        "Jupiter"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_14_3": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika aspects and full year-chart strength; draft_cond covers only part of the verse",
+   "draft_cond": [
+    {
+     "lagna": "Cancer"
+    },
+    {
+     "in_house": [
+      "Jupiter",
+      1
+     ]
+    },
+    {
+     "in_sign": [
+      "Sun",
+      "Aries"
+     ]
+    },
+    {
+     "in_house": [
+      "Moon",
+      2
+     ]
+    }
+   ],
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_14_4": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika aspects and full year-chart strength; draft_cond covers only part of the verse",
+   "draft_cond": [
+    {
+     "lagna": "Cancer"
+    },
+    {
+     "in_house": [
+      "Jupiter",
+      1
+     ]
+    },
+    {
+     "in_house": [
+      "Moon",
+      1
+     ]
+    },
+    {
+     "in_sign": [
+      "Mars",
+      "Aries"
+     ]
+    },
+    {
+     "in_sign": [
+      "Sun",
+      "Leo"
+     ]
+    }
+   ],
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_14_5": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; ithasala of Sun and Moon",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_14_6": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "all benefics in angles, all malefics in 3, 6, 11",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_14_7": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "ithasala among the five candidates",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_14_8": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika aspects and full year-chart strength; draft_cond covers only part of the verse",
+   "draft_cond": [
+    {
+     "lord_in": [
+      10,
+      1
+     ]
+    },
+    {
+     "in_house": [
+      "Moon",
+      10
+     ]
+    },
+    {
+     "lord_in": [
+      1,
+      10
+     ]
+    },
+    {
+     "house_aspected_by_benefic": 10
+    }
+   ],
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_14_9": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "ithasala of the 10th lord with lagna lord or Moon",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_14_10": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika aspects and full year-chart strength; draft_cond covers only part of the verse",
+   "draft_cond": [
+    {
+     "in_house": [
+      "Moon",
+      10
+     ]
+    },
+    {
+     "lord_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "lord_in": [
+      1,
+      10
+     ]
+    },
+    {
+     "house_aspected_by_benefic": 10
+    }
+   ],
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_14_11": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "joy house of the 10th lord",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_14_12": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "lord of the exaltation sign",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_14_13": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "all others in trines or 11",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_14_14": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "lagna": "Pisces"
+        },
+        {
+         "in_house": [
+          "Venus",
+          1
+         ]
+        },
+        {
+         "in_house": [
+          "Jupiter",
+          1
+         ]
+        },
+        {
+         "in_house": [
+          "Mars",
+          11
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Taurus"
+        },
+        {
+         "in_house": [
+          "Mercury",
+          1
+         ]
+        },
+        {
+         "in_house": [
+          "Moon",
+          1
+         ]
+        },
+        {
+         "in_house": [
+          "Venus",
+          1
+         ]
+        },
+        {
+         "kendra": "Jupiter"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_14_15": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika aspects and full year-chart strength; draft_cond covers only part of the verse",
+   "draft_cond": [
+    {
+     "lord_in": [
+      1,
+      1
+     ]
+    },
+    {
+     "dignity": [
+      "Mars",
+      "exalted"
+     ]
+    }
+   ],
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_14_16": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika aspects and full year-chart strength; draft_cond covers only part of the verse",
+   "draft_cond": [
+    {
+     "kendra": "Moon"
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Moon",
+        "Cancer"
+       ]
+      },
+      {
+       "in_sign": [
+        "Moon",
+        "Taurus"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_14_17": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "birth lagna lord in the year's 4th",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_14_18": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika aspects and full year-chart strength; draft_cond covers only part of the verse",
+   "draft_cond": [
+    {
+     "lord_in": [
+      7,
+      1
+     ]
+    },
+    {
+     "in_house": [
+      "Jupiter",
+      1
+     ]
+    },
+    {
+     "not": {
+      "house_aspected_by_malefic": 1
+     }
+    },
+    {
+     "house_aspected_by_benefic": 1
+    }
+   ],
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_14_19": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika aspects and full year-chart strength; draft_cond covers only part of the verse",
+   "draft_cond": [
+    {
+     "lord_strong": 9
+    },
+    {
+     "lord_in": [
+      2,
+      1
+     ]
+    },
+    {
+     "benefic_in": 1
+    },
+    {
+     "not": {
+      "house_aspected_by_malefic": 1
+     }
+    }
+   ],
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_14_20": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "own divisions; ithasala of the three",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_14_21": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      2
+     ]
+    },
+    {
+     "strong": "Mars"
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "close_to_family",
+     "tone": "+"
+    },
+    {
+     "key": "religious",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_14_22": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "kamboola of Moon and Jupiter",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_14_23": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "ithasala of Sun with benefics",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_14_24": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "own haddas",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_14_25": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "ishrafa of Venus and Mercury",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_14_26": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha lord's dignity; tri-rashi lord Mars",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_14_27": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "tri-rashi lord's division; kamboola",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_14_28": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "kamboola with exalted planets",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_14_29": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika aspects and full year-chart strength; draft_cond covers only part of the verse",
+   "draft_cond": [
+    {
+     "lord_dignity": [
+      9,
+      "exalted"
+     ]
+    },
+    {
+     "lord_aspected_by": [
+      9,
+      "Sun"
+     ]
+    },
+    {
+     "lord_aspected_by": [
+      9,
+      "Moon"
+     ]
+    },
+    {
+     "lord_aspected_by": [
+      9,
+      "Jupiter"
+     ]
+    }
+   ],
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_14_30": {
+   "domain": "annual",
+   "cond": [
+    {
+     "dignity": [
+      "Saturn",
+      "exalted"
+     ]
+    },
+    {
+     "dignity": [
+      "Venus",
+      "exalted"
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_14_31": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:tajika_yogas",
+   "status": "built",
+   "topic": "Ikkavala, Induvara",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_14_32": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "birth dignity with year sign",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_15_1": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      12
+     ]
+    },
+    {
+     "in_house": [
+      "Saturn",
+      12
+     ]
+    },
+    {
+     "in_house": [
+      "Venus",
+      6
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_15_2": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika aspects and full year-chart strength; draft_cond covers only part of the verse",
+   "draft_cond": [
+    {
+     "lord_weak": 9
+    },
+    {
+     "lord_in": [
+      2,
+      1
+     ]
+    },
+    {
+     "malefic_in": 1
+    },
+    {
+     "not": {
+      "house_aspected_by_benefic": 1
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_15_3": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "states of all malefics and benefics",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_15_4": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika aspects and full year-chart strength; draft_cond covers only part of the verse",
+   "draft_cond": [
+    {
+     "any": [
+      {
+       "combust": "Jupiter"
+      },
+      {
+       "dignity": [
+        "Jupiter",
+        "debilitated"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "combust": "Venus"
+      },
+      {
+       "dignity": [
+        "Venus",
+        "debilitated"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_15_5": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "birth 10th lord as year 10th lord",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_15_6": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house in birth and year chart",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_15_7": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord and its strength grade; ishrafa of 10th and lagna lords",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_15_8": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "strength and house of the five candidates",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_15_9": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "ithasala with the lord of the fall sign",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_15_10": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "state of the office holders",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_5_10_11b": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord's house, strength and contacts",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_10_11c": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "strength of the four lords",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_5_11_saturn_burnt": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord combust",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  }
+ }
+}
