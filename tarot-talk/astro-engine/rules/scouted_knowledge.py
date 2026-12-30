@@ -114,6 +114,21 @@ ADOPTED = [
   "Hayanaratna 5.9 (Tajikamuktavali-tippani 4.6-8; Tejahsimha 14.3)", "text reading", "engine/tajika_more.py moon_rule"),
  ("hayanaratna_ch2_ch5", "A", "Hayanaratna chapters 2 and 5: Tajika aspects, dignities, strengths, muntha, year lord and year-chart combinations; those about danger, death, illness, loss or royal rank, and promises of a certain good result, are held back; nearly all wait for year-chart condition words",
   "Hayanaratna (Balabhadra, 1649), ed. and tr. Gansten, Brill 2020, CC BY 4.0", "corpus reading", "rules/corpus/hayanaratna.json, rules/coded/hayanaratna.json"),
+ # 30 Dec 2026 daily run
+ ("tajika_yogas_corrected", "A", "Correction: in the year chart Nakta needs a swifter planet leaving one lord and reaching the other, Yamaya a planet slower than both, Manau counts Mars or Saturn on either side of the swifter lord, Kamboola the Moon reaching either lord, two weak linked lords are helped by a dignified third planet, and Gairi-kamboola needs a Moon without links about to reach a dignified planet",
+  "Samjna Tantra 2.25-36 with its examples; Hayanaratna 3.5-3.9 and 3.13 (Gansten 2020)", "text reading", "engine/annual.py tajika_yogas"),
+ ("tajika_aspect_by_sign", "A", "Correction: a year-chart aspect is the one the two signs make; planets at the far ends of signs were linked by a neighbouring aspect; equal degrees, or less than one degree past, still count as coming together. Known gap: a link across a sign end is not made",
+  "Hayanaratna 3.3-3.6 (aspect by place, then by orb); Samjna Tantra 2.18", "text reading", "engine/annual.py _tajika_link (also used by engine/prashna.py)"),
+ ("saham_points_corrected", "A", "Correction: name, friends and greatness are built on the finished fortune point (with its extra sign), and ability is Jupiter less Mars when Mars rules the lagna; the fallback way of friends now follows the verse",
+  "Samjna Tantra 3.5-3.9; Hayanaratna 4.2-4.3", "text reading", "engine/annual.py saham_point, sahams"),
+ ("saham_full_table", "A", "Seventy-three sahams of the year-chart texts as points, day and night; private ones are marked held back; not used in reports yet",
+  "Samjna Tantra 3.5-24; Yadava, Tajikamuktavali and Hillaja in Hayanaratna 4.3", "corpus reading", "engine/sahams_more.py saham_table"),
+ ("saham_strength", "B", "A saham is strong when its lord or a benefic joins or sees it and its lord is sound; malefic joined but benefic seeing means trouble first, good later; poverty, death, illness, rivals, strife, dullness and debts are read in reverse",
+  "Hayanaratna 4.6 (Romaka, Yadava, Samjna Tantra 3.33, 3.36); the three grades are our join of their rules", "corpus reading", "engine/sahams_more.py saham_reading"),
+ ("ithasala_points", "B", "How strong a year-chart link is, of 20, by the swifter planet's orb, and Yadava's twelve days for each degree still to go; not tested as timing",
+  "Hayanaratna 3.3-3.4 (Balabhadra's own verses, with his example); Tajikayogasudhanidhi 6.35", "corpus reading", "engine/tajika_more.py link_points"),
+ ("hayanaratna_ch3_ch4", "A", "Hayanaratna chapters 3 and 4: the sixteen year-chart yogas and the sahams with their results; loss, danger, death, relatives, marriage, children and promises are held back; most results wait for year-chart condition words",
+  "Hayanaratna (Balabhadra, 1649), ed. and tr. Gansten, Brill 2020, CC BY 4.0", "corpus reading", "rules/corpus/hayanaratna.json, rules/coded/hayanaratna.json"),
 ]
 
 # Already in the engine before scouting (counted, nothing to add)

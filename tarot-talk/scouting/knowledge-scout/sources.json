@@ -1,6 +1,6 @@
 {
  "note": "Teachers are rotated one per day (next_teacher). Add handles freely. 'until' = cursor for older reels; empty = start from newest. A stored 'until' no longer works (vidIQ: cannot jump to a date): list the newest first, then page with the nextUntil of that same session.",
- "next_teacher": 0,
+ "next_teacher": 1,
  "teachers": [
   {
    "handle": "officiallovegautam",
@@ -99,14 +99,24 @@
    "kind": "build"
   },
   {
-   "topic": "Year-chart condition words for coded_eval (muntha house, planet with or seeing the muntha, year lord and its grade, ithasala between two lords, Tajika aspects instead of the birth-chart ones), so the waiting Hayanaratna and Varshphal rules can be evaluated",
+   "topic": "Year-chart condition words for coded_eval (muntha house, planet with or seeing the muntha, year lord and its grade, ithasala between two lords, Tajika aspects instead of the birth-chart ones, a saham joined or seen by a planet, grade of a kambula), so the waiting Hayanaratna and Varshphal rules can be evaluated",
    "source": "rules/coded/hayanaratna.json and varsh_phal_hindi.json needs and draft_cond fields; engine/annual.py. Also check: rare_more harsha bala counts Mercury as male, Samjna Tantra 2.4 calls it female",
    "kind": "build"
   },
   {
-   "topic": "Hayanaratna chapters 3 (sixteen configurations), 4 (sahamas), 6 (twelve houses), 7 (periods), 8 (months and days), then 1",
-   "source": "archive.org oapen-20.500.12657-42540 (CC BY 4.0), English on odd pages, page p = pdf page p+14",
+   "topic": "Hayanaratna chapters 6 (twelve houses), 7 (periods), 8 (months and days), then 1",
+   "source": "archive.org oapen-20.500.12657-42540 (CC BY 4.0), English on odd pages; in pdftotext output split by form feed, printed page p is item p+14 counted from 0",
    "kind": "learn"
+  },
+  {
+   "topic": "Use the full saham table and saham strength in the year part of reports: Hayanaratna 4.6 says weigh a saham in the birth chart first and read only the strong ones; today reports use the house of 17 points only",
+   "source": "engine/sahams_more.py; rules/corpus/hayanaratna.json 4.6; engine/report_pack.py _sahams_good, engine/ask.py _annual",
+   "kind": "build"
+  },
+  {
+   "topic": "Year chart: engine way vs the texts, on random charts, then a decision card for Ashish as for the year lord: orb (half the sum vs the swifter planet's own), hopes point (Saturn less Mars vs less Venus), friends point (Jupiter less fortune vs teacher less fortune plus Venus), and a link across a sign end, which the engine never makes",
+   "source": "rules/variants.py tajika_orb; engine/annual.py _tajika_link orb_way",
+   "kind": "check"
   },
   {
    "topic": "A condition word for a planet, a house lord or a house in a benefic's or malefic's divisions (vargas), and one for 'joined by an enemy planet' and 'beaten in planetary war', so waiting Bhava Kutuhalam 3.6, 5.2, 5.4, 6.12, 9.23 rules can be evaluated",

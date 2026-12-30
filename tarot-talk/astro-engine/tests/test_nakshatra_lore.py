@@ -346,5 +346,66 @@ _hr = json.load(open(os.path.join(ROOT, "rules", "coded", "hayanaratna.json")))[
 check("Hayanaratna held back", all(not e["advisable"] for k, e in _hr.items() if k.startswith(("hayanaratna_5_12_", "hayanaratna_5_15_"))))
 check("Hayanaratna held rules carry no client trait", not [k for k, e in _hr.items() if not e["advisable"] for t in e.get("traits", []) if (_cv.get(t["key"]) or {}).get("client")])
 
+# 30 Dec 2026: Hayanaratna 3 and 4 (worked examples from the texts)
+import sahams_more as _SM
+def _yc(asc, **lon):
+    base = dict(Sun=0, Moon=0, Mars=0, Mercury=0, Jupiter=0, Venus=0, Saturn=0, Rahu=0, Ketu=180); base.update(lon)
+    return {"lagna": {"longitude": asc, "sign": _S[int(asc // 30)]},
+            "planets": [{"name": p, "longitude": x % 360, "retrograde": False} for p, x in base.items()]}
+_yg = lambda v, a, b: {y["yoga"] for y in _AN.tajika_yogas(v) if set(y["between"]) == {a, b}}
+_lk = lambda v, a, b, *w: _AN._tajika_link({p["name"]: p for p in v["planets"]}, a, b, *w)
+# Samjna Tantra 2.26-27: Virgo lagna, Mercury Leo 10, Jupiter Pisces 12, Moon Sagittarius (or Taurus) 11
+for _m in (251, 252, 41, 42):
+    check(f"Nakta example {_m}", _yg(_yc(155, Mercury=130, Jupiter=342, Moon=_m, Sun=105, Mars=65, Venus=95, Saturn=20), "Mercury", "Jupiter") == {"Nakta"})
+check("Nakta beyond orb (Yadava 6.15)", "Nakta" in _yg(_yc(335, Jupiter=342, Mercury=152, Moon=97, Sun=130, Mars=65, Venus=125, Saturn=28), "Jupiter", "Mercury"))
+check("no Nakta when the Moon reaches both", "Nakta" not in _yg(_yc(155, Mercury=130, Jupiter=342, Moon=245, Sun=105, Mars=65, Venus=95, Saturn=20), "Mercury", "Jupiter"))
+# Samjna Tantra 2.29-30: Libra lagna, Venus Aries 16, Moon Taurus 6, Jupiter Cancer 10
+check("Yamaya example", _yg(_yc(185, Venus=16, Moon=36, Jupiter=100, Sun=355, Mercury=1, Mars=200, Saturn=140), "Venus", "Moon") == {"Yamaya"})
+# Yadava 6.20: Virgo lagna, Mercury 10, Jupiter Pisces 17, Mars Gemini 11, or behind at 9: Manau both ways
+for _m in (71, 69):
+    check(f"Manau example {_m}", "Manau" in _yg(_yc(155, Mercury=160, Jupiter=347, Mars=_m, Moon=28, Sun=140, Venus=125, Saturn=118), "Mercury", "Jupiter"))
+check("no Manau without Mars", "Manau" not in _yg(_yc(155, Mercury=160, Jupiter=347, Mars=29, Moon=28, Sun=140, Venus=125, Saturn=118), "Mercury", "Jupiter"))
+# Kamboola by the lord of the matter only: Aries lagna, Mars 20 and Sun 17 Aries, Moon Cancer 14 (Samjna Tantra 2.48); then a Moon that has passed Sun but not Mars
+_kb = dict(Mars=20, Sun=17, Mercury=350, Venus=340, Jupiter=65, Saturn=215)
+check("Kamboola example", "Kamboola" in _yg(_yc(2, Moon=104, **_kb), "Mars", "Sun") and "Kamboola" in _yg(_yc(2, Moon=108.5, **_kb), "Mars", "Sun") and "Kamboola" not in _yg(_yc(2, Moon=112, **_kb), "Mars", "Sun"))
+check("Kamboola by the matter's lord alone", "Kamboola" in _yg(_yc(122, Moon=104, Mars=20, Sun=17, Mercury=350, Venus=340, Jupiter=65, Saturn=215), "Sun", "Mars") and "Kamboola" in _yg(_yc(122, Moon=108.5, Mars=20, Sun=17, Mercury=350, Venus=340, Jupiter=65, Saturn=215), "Sun", "Mars"))
+check("aspect by sign", _lk(_yc(5, Sun=1, Moon=119), "Sun", "Moon") is None and _lk(_yc(5, Sun=10, Moon=105), "Sun", "Moon")["aspect"] == 90 and _lk(_yc(5, Sun=105, Moon=10), "Sun", "Moon")["aspect"] == 270)
+_P = {p["name"]: p for p in _yc(5, Mars=226, Sun=122)["planets"]}
+check("itthasala points example", _TM.link_points(_P, "Sun", "Mars") == {"points": 1.33, "applying": True, "days": 168} and _AN._tajika_link(_P, "Sun", "Mars") is None)
+check("isarapha points", _TM.link_points({**_P, "Sun": {"longitude": 141}}, "Sun", "Mars")["points"] == round(20 * 5 / 15, 2))
+_lp = lambda f, sl, **k: _TM.link_points({"Moon": {"longitude": f, **k}, "Saturn": {"longitude": sl}}, "Moon", "Saturn")
+check("equal degrees are a full ithasala", _lp(12, 12) == {"points": 20.0, "applying": True, "days": 0} and _lp(12.5, 12)["applying"] and not _lp(13, 12)["applying"])
+check("retrograde swifter planet turns it round", _lp(14, 12, retrograde=True)["applying"] and not _lp(10, 12, retrograde=True)["applying"])
+# Hayanaratna 3.13: Leo lagna, Sun Libra 7, Saturn Aries 9, Mars Aries 6: help through another
+_dd = _yc(125, Sun=187, Saturn=9, Mars=6, Moon=45, Mercury=170, Venus=230, Jupiter=310)
+for _p in _dd["planets"]:
+    _p["dignity"] = {"Sun": "debilitated", "Saturn": "debilitated", "Mars": "moolatrikona_sign"}.get(_p["name"])
+check("Dutthottha example", _yg(_dd, "Sun", "Saturn") == {"Dutthottha-davira"})
+# Samjna Tantra 2.58-60: Leo lagna, Sun Aries 8, Mars Aquarius 12, Moon last degree of Virgo, Saturn exalted in Libra
+def _gk(dig, **k):
+    v = _yc(125, **{**dict(Sun=8, Mars=312, Moon=179.5, Saturn=183, Mercury=350, Venus=20, Jupiter=46), **k})
+    for p in v["planets"]: p["dignity"] = dig if p["name"] == "Saturn" else None
+    return {y["yoga"] for y in _AN.tajika_yogas(v) if y["between"] == ["Moon"]}
+check("Gairi-kamboola example", _gk("exalted") == {"Gairi-kamboola"} and _gk(None) == {"Khallasara"} and _gk("exalted", Moon=165) != {"Gairi-kamboola"})
+check("fortune, day and night examples", round(_SM.saham_table(_yc(250, Sun=128 + 1 / 6, Moon=192 + 1 / 6), True)["Punya"], 6) == 344 and round(_SM.saham_table(_yc(74, Sun=128 + 1 / 6, Moon=192 + 1 / 6), False)["Punya"], 6) == 10)
+check("fortune without the extra sign", round(_SM.saham_table(_yc(250, Sun=128 + 1 / 6, Moon=192 + 1 / 6), True, False)["Punya"], 6) == 314)
+_st = _SM.saham_table(_yc(5, Sun=100, Moon=40, Mars=200, Mercury=90, Jupiter=250, Venus=70, Saturn=300), True)
+check("ability when Mars rules the lagna", _st["Samartha"] == _AN.saham_point(250, 200, 5) and _st["Daridra"] == _st["Punya"] and _st["Gaurava"] == _AN.saham_point(250, 40, 100))
+_same = {"Punya (fortune)": "Punya", "Yasas (fame)": "Yasas", "Mahatmya (greatness)": "Mahatmya", "Samartha (ability)": "Samartha", "Karma (work)": "Karma",
+         "Artha (money)": "Artha", "Paradesa (abroad)": "Paradesha", "Labha (gains)": "Labha", "Vanik (trade)": "Vanik", "Vidya (learning)": "Vidya"}
+for _y in range(2000, 2012):
+    _v = _AN.varshaphal(_b, _y); _c, _d = _v["_chart"], _v["_day"]
+    _t, _e, _f = _SM.saham_table(_c, _d), _AN.sahams(_c, _d), _AN.sahams(_c, _d, "tajika_neelakanthi")
+    check(f"two saham tables agree {_y}", all(_e[k]["sign"] == _S[int(_t[m] // 30)] for k, m in _same.items())
+          and _f["Mitra (friends)"]["sign"] == _S[int(_t["Mitra"] // 30)] and _f["Asha (hopes)"]["sign"] == _S[int(_t["Asha"] // 30)])
+    _n = _AN.sahams(_c, _d, "no_extra_sign")
+    check(f"no extra sign {_y}", all((_S.index(_e[k]["sign"]) - _S.index(_n[k]["sign"])) % 12 in (0, 1) for k in ("Vidya (learning)", "Karma (work)", "Artha (money)")))
+_w = _yc(5, Sun=200, Moon=150, Mars=65, Mercury=215, Jupiter=250, Venus=310, Saturn=75, Rahu=95, Ketu=275)
+_r1 = _SM.saham_reading(_w, True, "Karma", 70.0)      # Gemini: Mars and Saturn inside, Jupiter opposite, lord Mercury in the 8th
+check("saham strength", _r1["grade"] == "middling" and _r1["lord_ok"] is False and "Jupiter" in _r1["helped_by"] and {"Mars", "Saturn"} <= set(_r1["hurt_by"]))
+_r2 = _SM.saham_reading(_yc(5, Sun=75, Moon=50, Mars=70, Mercury=20, Jupiter=245, Venus=130, Saturn=65, Rahu=95, Ketu=275), True, "Karma", 70.0)
+check("trouble first, good later", _r2["order"] == "trouble first, good later" and _r2["grade"] == "strong")
+check("held and reversed sahams", {"Mrityu", "Roga", "Vivaha", "Putra", "Bandhana"} <= _SM.HELD and _SM.saham_reading(_w, True, "Roga")["reversed"] and not {"Karma", "Punya", "Artha"} & _SM.HELD and _SM.REVERSED <= _SM.HELD <= set(_SM.SAHAMS))
+
 print("FAIL\n" + "\n".join(fails) if fails else f"nakshatra lore: all checks passed")
 sys.exit(1 if fails else 0)
