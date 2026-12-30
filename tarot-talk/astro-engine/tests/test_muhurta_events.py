@@ -112,6 +112,14 @@ la = MU.loan_avoid_days(ST, 30, LAT, LON, TZ)
 tues = [(ST + timedelta(days=i)).date().isoformat() for i in range(30) if (ST + timedelta(days=i)).weekday() == 1]
 check("loan avoid: every Tuesday listed", set(tues) <= {x["date"] for x in la["avoid_days"]})
 
+# Muhurta Chintamani 2.27: Hasta on a Sunday, and the lender's side
+from datetime import datetime as _dt
+la = MU.loan_avoid_days(_dt(2027, 5, 17, 12), 31, LAT, LON, TZ)["avoid_days"]      # Hasta on Monday 17 May, Sunday 13 June 2027
+check("loan avoid: Hasta on Sunday", {x["date"] for x in la if "Hasta on Sunday" in x["why"]} == {"2027-06-13"})
+check("Hasta alone or Sunday alone is not barred by that rule", MU._hasta_sunday({"nakshatra": "Hasta", "vara": "Monday"}) is False and MU._hasta_sunday({"nakshatra": "Swati", "vara": "Sunday"}) is False)
+check("event bar", "Hasta on Sunday" in MU._event_bars("loan_taking", MU.EVENT_RULES["loan_taking"], MU.panchang(_dt(2027, 6, 13, 12), LAT, LON, TZ), []))
+check("lending bars", [x["why"] for x in MU.lending_bars({"vara": "Wednesday", "nakshatra": "Swati"})] == ["Wednesday"] and [x["why"] for x in MU.lending_bars({"vara": "Friday", "nakshatra": "Mula"})] == ["Mula star"] and MU.lending_bars({"vara": "Friday", "nakshatra": "Pushya"}) == [])
+
 print("muhurta events:", ", ".join(f"{k} {v}" for k, v in counts.items()), f"| lagna windows checked {nwin}")
 for f in fails[:40]: print("FAIL", f)
 print("muhurta_events:", "PASS" if not fails else f"FAIL ({len(fails)})"); sys.exit(1 if fails else 0)

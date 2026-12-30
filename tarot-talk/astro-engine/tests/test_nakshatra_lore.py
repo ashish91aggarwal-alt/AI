@@ -407,5 +407,15 @@ _r2 = _SM.saham_reading(_yc(5, Sun=75, Moon=50, Mars=70, Mercury=20, Jupiter=245
 check("trouble first, good later", _r2["order"] == "trouble first, good later" and _r2["grade"] == "strong")
 check("held and reversed sahams", {"Mrityu", "Roga", "Vivaha", "Putra", "Bandhana"} <= _SM.HELD and _SM.saham_reading(_w, True, "Roga")["reversed"] and not {"Karma", "Punya", "Artha"} & _SM.HELD and _SM.REVERSED <= _SM.HELD <= set(_SM.SAHAMS))
 
+# 30 Dec 2026, posts of mahakal_pujari_vishal_pandit
+_open = {s: set(L.mahapurusha_for_lagna(s)["open"]) for s in _S}
+check("only Malavya is open to every lagna", {y for y in ("Ruchaka", "Bhadra", "Hamsa", "Malavya", "Shasha") if all(y in o for o in _open.values())} == {"Malavya"})
+check("seats are kendras", all(x["house"] in (1, 4, 7, 10) for s in _S for v in L.mahapurusha_for_lagna(s)["open"].values() for x in v["seats"]))
+check("Pisces lagna", _open["Pisces"] == {"Bhadra", "Hamsa", "Malavya"} and _open["Leo"] == {"Ruchaka", "Malavya", "Shasha"})
+check("transit part of a sign", L.transit_act_part("Saturn", 25)["acting"] and not L.transit_act_part("Saturn", 5)["acting"] and L.transit_act_part("Mars", 9.99)["acting"]
+      and not L.transit_act_part("Mars", 10)["acting"] and all(L.transit_act_part("Mercury", d)["acting"] for d in (0, 15, 29.9)) and L.transit_act_part("Jupiter", 10)["acting"] and L.transit_act_part("Rahu", 3) is None)
+import coded_eval as _CE
+check("dasha part by rising type", all((L.dasha_result_part(s)["part"] == "first") == (i in _CE.HEAD_RISING) for i, s in enumerate(_S)) and L.dasha_result_part("Pisces")["part"] == "middle" and L.dasha_result_part("Aries")["part"] == "last")
+
 print("FAIL\n" + "\n".join(fails) if fails else f"nakshatra lore: all checks passed")
 sys.exit(1 if fails else 0)

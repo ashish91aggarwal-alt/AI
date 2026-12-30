@@ -515,6 +515,55 @@ def mirror_house(house):
             "source": "Saral Jyotish Part I p.21-22; common modern practice; parent rule Phaladeepika 15.20"}
 
 
+_SIGN_LIST = ("Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces")
+# Pancha Mahapurusha: own or exaltation signs of the five planets (BPHS 75.1-2: that sign must be a kendra)
+_MAHAPURUSHA = {"Ruchaka": ("Mars", (0, 7, 9)), "Bhadra": ("Mercury", (2, 5)), "Hamsa": ("Jupiter", (8, 11, 3)),
+                "Malavya": ("Venus", (1, 6, 11)), "Shasha": ("Saturn", (9, 10, 6))}
+
+
+def mahapurusha_for_lagna(lagna_sign):
+    """Which of the five Mahapurusha yogas a lagna can form at all, with the sign and house the planet would need.
+    Only Malavya is open to all twelve: Venus's three signs are one movable, one fixed and one dual."""
+    L = _SIGN_LIST.index(lagna_sign)
+    out = {}
+    for yoga, (planet, signs) in _MAHAPURUSHA.items():
+        seats = [{"sign": _SIGN_LIST[s], "house": (s - L) % 12 + 1} for s in signs if (s - L) % 3 == 0]
+        if seats:
+            out[yoga] = {"planet": planet, "seats": seats}
+    return {"rule": "mahapurusha yogas open to a lagna", "lagna": lagna_sign, "open": out, "tier": "A",
+            "source": "computed from the yoga's definition (BPHS 75.1-2)"}
+
+
+def transit_act_part(planet, degree_in_sign):
+    """Which part of a sign a transiting planet acts in, and whether it is there now: Sun and Mars the first ten degrees,
+    Jupiter and Venus the middle ten, Saturn and Moon the last ten, Mercury all through. The verses say beginning, middle
+    and end; ten degrees each is the usual reading. For transits only, not for the parts of a dasha."""
+    if not 0 <= degree_in_sign < 30:
+        raise ValueError("degree in sign is 0 to under 30")
+    part = {"Sun": "first", "Mars": "first", "Jupiter": "middle", "Venus": "middle", "Saturn": "last", "Moon": "last",
+            "Mercury": "all"}.get(planet)
+    if part is None:
+        return None                                     # the verses name no part for Rahu and Ketu
+    now = ("first", "middle", "last")[int(degree_in_sign // 10)]
+    return {"rule": "part of the sign a transit acts in", "planet": planet, "part": part, "now": now,
+            "acting": part in ("all", now), "tier": "A",
+            "source": "Brihat Jataka 22.6; Saravali 53.9-10; Jataka Parijata 2.82; Muhurta Chintamani 4.19"}
+
+
+def dasha_result_part(sign):
+    """Which third of its dasha a planet gives its result in, by the rising type of the sign it sits in."""
+    if sign in ("Gemini", "Leo", "Virgo", "Libra", "Scorpio", "Aquarius"):
+        part = "first"
+    elif sign == "Pisces":
+        part = "middle"
+    elif sign in _SIGN_LIST:
+        part = "last"
+    else:
+        raise ValueError(sign)
+    return {"rule": "part of a dasha", "sign": sign, "part": part, "tier": "A",
+            "source": "BPHS 50.88-89; Saravali 41.75 (which also puts a debilitated planet's result last)"}
+
+
 def lore_for_chart(chart):
     moon = next(p for p in chart["planets"] if p["name"] == "Moon")
     j = moon["nakshatra_no"]
