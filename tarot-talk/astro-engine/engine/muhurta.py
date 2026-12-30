@@ -95,7 +95,7 @@ AVOID_WEEKDAY.update({
     "annaprashan": {"Sunday", "Tuesday", "Saturday"},          # MC 5.17; KP 3.19
     "engagement": {"Sunday", "Tuesday", "Saturday"},           # KP 14.10 (marriage weekdays)
     "gold_purchase": {"Sunday", "Tuesday", "Saturday"},        # KP 21.2 (Mon, Wed, Thu, Fri good)
-    "loan_taking": {"Tuesday"},                                # popular rule (Drik Panchang loan pages), as debt_repay_days
+    "loan_taking": {"Tuesday"},                                # MC 2.27 (nare grahyam rinam tu)
     "court_filing": {"Tuesday", "Friday"},                     # MC 11.16-17: Tue, Fri are kula days, which favour the defender
 })
 # Per-event day bars beyond the shared ones (Rikta, bad yoga, Bhadra, eclipse, Yamaghanta/Jwalamukhi, tara/chandra bala).
@@ -112,7 +112,8 @@ EVENT_RULES = {
     "engagement": {"tithi": {1} | _both(4, 9, 14) | {30}, "krishna_upto": 8, "janma_offsets": {0, 2, 4, 6, 18}},
     "gold_purchase": {"tithi": _both(4, 9, 14) | {15, 30},
                       "karana": {"Vishti", "Shakuni", "Chatushpada", "Naga", "Kimstughna"}},
-    "loan_taking": {"tithi": _both(4, 9, 14) | {30}, "sankranti": True, "bar_yoga": {"Vriddhi", "Vyatipata"}},
+    "loan_taking": {"tithi": _both(4, 9, 14) | {30}, "sankranti": True, "bar_yoga": {"Vriddhi", "Vyatipata"},
+                    "hasta_sunday": True},
     "court_filing": {"tithi": {1} | _both(4, 6, 8, 9, 12, 14) | {15, 30}, "ghata_moon": True},
 }
 SOURCES = {
@@ -162,8 +163,9 @@ SOURCES = {
     "loan_taking": {"nakshatra": "Kalaprakasika 21 (loan on pledge): not sadharana, ugra or tikshna stars "
                                  "(Kalaprakasika 21 star groups)",
                     "tithi": "no rikta tithi (shared rule)",
-                    "weekday": "popular rule (Drik Panchang loan pages): never borrow on Tuesday",
-                    "bars": "popular rule: no Sankranti, no Vriddhi yoga; Kalaprakasika 32 (eclipse): no lending or "
+                    "weekday": "Muhurta Chintamani 2.27: never borrow on Tuesday",
+                    "bars": "Muhurta Chintamani 2.27: not on Sankranti, in Vriddhi yoga, or when Hasta falls on a Sunday; "
+                            "Kalaprakasika 32 (eclipse): no lending or "
                             "borrowing on an eclipse day with Vyatipata",
                     "lagna": "Kalaprakasika 32 (eclipse): not Rahu in lagna"},
     "court_filing": {"nakshatra": "Muhurta Chintamani 11.9 (stars for setting out against an opponent)",
@@ -369,6 +371,23 @@ def _natal_moon(b: BirthData) -> dict:
     return {"nak_no": nm["nakshatra_no"], "sign": int(nm["longitude"] // 30)}
 
 
+def _hasta_sunday(p: dict) -> bool:
+    """MC 2.27 'kare 'rke 'hni': Hasta AND Sunday together (Pramitakshara: a Sunday joined with Hasta). One Hindi tika
+    reads them as two separate bars; the older commentary is followed."""
+    return p["nakshatra"] == "Hasta" and p["vara"] == "Sunday"
+
+
+def lending_bars(p: dict) -> list:
+    """Reasons not to GIVE money out on loan on this day (the lender's side; borrowing is loan_avoid_days)."""
+    out = []
+    if p["vara"] == "Wednesday":
+        out.append({"why": "Wednesday", "tier": "A", "source": "Muhurta Chintamani 2.27 (na cha budhe deyam)"})
+    if p["nakshatra"] in STAR_GROUP["sadharana"] | STAR_GROUP["ugra"] | STAR_GROUP["tikshna"]:
+        note = "; Muhurta Chintamani 2.27 allows Vishakha" if p["nakshatra"] == "Vishakha" else ""
+        out.append({"why": f"{p['nakshatra']} star", "tier": "A", "source": "Kalaprakasika 21.18" + note})
+    return out
+
+
 def _event_bars(event: str, R: dict, p: dict, natal: list) -> list:
     """Day bars of the wider events (EVENT_RULES; refs in SOURCES). Labels feed days_rejected_by_reason."""
     if not R:
@@ -401,6 +420,8 @@ def _event_bars(event: str, R: dict, p: dict, natal: list) -> list:
         why.append("sankranti")
     if p["yoga"] in R.get("bar_yoga", ()):
         why.append("yoga")
+    if R.get("hasta_sunday") and _hasta_sunday(p):
+        why.append("Hasta on Sunday")
     for nm in natal:
         if R.get("janma_offsets") and (p["nakshatra_no"] - nm["nak_no"]) % 27 in R["janma_offsets"]:
             why.append("janma star count")
@@ -586,7 +607,7 @@ def lagna_windows(day: datetime, event: str = "business_start", lat=28.6139, lon
 
 
 def loan_avoid_days(start: datetime, days=30, lat=28.6139, lon=77.2090, tz=5.5) -> dict:
-    """Days NOT to take a loan, with reasons: Tuesday, Sankranti, Vriddhi yoga (popular rule, as debt_repay_days),
+    """Days NOT to take a loan, with reasons: Tuesday, Sankranti, Vriddhi yoga, Hasta on a Sunday (MC 2.27),
     sadharana/ugra/tikshna stars (KP 21.18), eclipse days and Vyatipata (KP 32.5), rikta tithis.
     The days barred for borrowing are the days favoured for repaying (see debt_repay_days)."""
     ecl = _eclipse_dates(start, days, tz)
@@ -597,6 +618,7 @@ def loan_avoid_days(start: datetime, days=30, lat=28.6139, lon=77.2090, tz=5.5) 
         why = [r for r, ok in (("Tuesday", p["vara"] == "Tuesday"),
                                ("Sankranti", _sankranti(p["_rise_jd"], p["_rise_jd"] + 1) is not None),
                                ("Vriddhi yoga", p["yoga"] == "Vriddhi"),
+                               ("Hasta on Sunday", _hasta_sunday(p)),
                                ("Vyatipata yoga", p["yoga"] == "Vyatipata"),
                                (f"{p['nakshatra']} star (lent money does not return)", p["nakshatra"] in bad_nak),
                                ("eclipse", p["date"] in ecl),
@@ -634,9 +656,9 @@ def remedy_timing(b: BirthData, planet: str, start: datetime, days=30,
 
 def debt_repay_days(b: BirthData, start: datetime, days=90, limit=3,
                     lat=28.6139, lon=77.2090, tz=5.5) -> dict:
-    """Good days to repay a loan. Popular muhurta rule (as printed by Drik Panchang's loan pages):
-    never borrow on a Tuesday, at Sankranti or in Vriddhi yoga; the days barred for borrowing are the days
-    favoured for repaying. Rejected: Rikta tithis (incl. Amavasya), bad yogas, Bhadra, eclipse days, poor
+    """Good days to repay a loan. Muhurta Chintamani 2.27 bars borrowing on a Tuesday, at Sankranti and in Vriddhi yoga;
+    its commentary (Jyotih-prakasha) says to clear debts on Tuesday. That Sankranti and Vriddhi are also good for
+    repaying is the popular extension (Drik Panchang's loan pages). Rejected: Rikta tithis (incl. Amavasya), bad yogas, Bhadra, eclipse days, poor
     tarabala or chandrabala. Sankranti counts from its moment; one after sunset counts for the next day.
     Window: Mars hora (else a good choghadiya) outside Rahu kaal and Yamaganda, and after the Sankranti moment."""
     from daily import _local
@@ -668,8 +690,9 @@ def debt_repay_days(b: BirthData, start: datetime, days=90, limit=3,
                 if len(out) >= limit:
                     break
         d += timedelta(days=1)
-    return {"event": "debt_repay", "dates": out, "avoid_borrowing": "Tuesday, Sankranti, Vriddhi yoga",
-            "source": "popular muhurta rule (Drik Panchang loan pages)", "status": "popular tradition"}
+    return {"event": "debt_repay", "dates": out, "avoid_borrowing": "Tuesday, Sankranti, Vriddhi yoga, Hasta on a Sunday",
+            "source": "Tuesday: Muhurta Chintamani 2.27 commentary (Jyotih-prakasha); Sankranti and Vriddhi: popular muhurta rule "
+                      "(Drik Panchang loan pages)", "status": "text for Tuesday, popular tradition for the rest"}
 
 
 # worry -> the step a client can time, with its plain label. Marriage, children, health and the mind get no timing (owner's rule).

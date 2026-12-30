@@ -2240,7 +2240,7 @@ def _muhurta(A, q, b, today, lat, lon, tz, say):
                 w = [y for y in w if y.strip().lower() != str(x["vara"]).lower()]     # no "Tuesday: Tuesday"
                 return (": " + ", ".join(dict.fromkeys(w[:2]))) if w else ""
             say("Days not to take a loan in the next 30 days: " + "; ".join(f"{x['date']} ({x['vara']}{why(x)})" for x in av) + ".",
-                "muhurta.loan_avoid_days (Tuesday, Sankranti, Vriddhi/Vyatipata, sadharana/ugra/tikshna stars, eclipse, rikta)",
+                "muhurta.loan_avoid_days (Tuesday, Sankranti, Vriddhi/Vyatipata, Hasta on Sunday, sadharana/ugra/tikshna stars, eclipse, rikta)",
                 "इन दिनों ऋण न लें: " + "; ".join(f"{x['date']} ({x['vara']})" for x in av) + "।")
     say("The final time is best fixed with your astrologer from this shortlist.", "muhurta note (shortlist only)",
         "अंतिम समय इस सूची से अपने ज्योतिषी के साथ तय करें।")

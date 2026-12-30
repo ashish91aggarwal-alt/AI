@@ -129,6 +129,17 @@ ADOPTED = [
   "Hayanaratna 3.3-3.4 (Balabhadra's own verses, with his example); Tajikayogasudhanidhi 6.35", "corpus reading", "engine/tajika_more.py link_points"),
  ("hayanaratna_ch3_ch4", "A", "Hayanaratna chapters 3 and 4: the sixteen year-chart yogas and the sahams with their results; loss, danger, death, relatives, marriage, children and promises are held back; most results wait for year-chart condition words",
   "Hayanaratna (Balabhadra, 1649), ed. and tr. Gansten, Brill 2020, CC BY 4.0", "corpus reading", "rules/corpus/hayanaratna.json, rules/coded/hayanaratna.json"),
+ # 30 Dec 2026, owner's ask: 50 newest posts of mahakal_pujari_vishal_pandit checked against the texts
+ ("loan_hasta_sunday", "A", "No borrowing when Hasta falls on a Sunday, on a Tuesday, at Sankranti or in Vriddhi yoga: such a debt is said to stay in the family. The last three were in the engine as a popular rule only; the verse is now cited. The reel makes Sunday and Hasta two separate bars; the older commentary reads them together",
+  "Muhurta Chintamani 2.27 with Pramitakshara", "mahakal_pujari_vishal_pandit Dgmd7fcolId", "engine/muhurta.py EVENT_RULES loan_taking, loan_avoid_days"),
+ ("lending_wednesday", "A", "Money is not given out on loan on a Wednesday, nor under the stars from which lent things do not return",
+  "Muhurta Chintamani 2.27; Kalaprakasika 21.18", "text reading (the same verse as mahakal_pujari_vishal_pandit Dgmd7fcolId)", "engine/muhurta.py lending_bars"),
+ ("malavya_every_lagna", "A", "Malavya is the only one of the five Mahapurusha yogas every lagna can form; the engine now lists which of the five a lagna can form, and where the planet must sit",
+  "computed from BPHS 75.1-2", "mahakal_pujari_vishal_pandit DhFLE-FBLZj", "engine/nakshatra_lore.py mahapurusha_for_lagna"),
+ ("transit_part_of_sign", "A", "A transiting Sun or Mars acts early in a sign, Jupiter and Venus in the middle, Saturn and Moon at the end, Mercury all through. The reel puts Mercury at the start and stretches the rule to dashas; the texts do neither",
+  "Brihat Jataka 22.6; Saravali 53.9-10; Jataka Parijata 2.82; Muhurta Chintamani 4.19", "mahakal_pujari_vishal_pandit DgRNrwwoEcY", "engine/nakshatra_lore.py transit_act_part"),
+ ("dasha_part_by_rising_type", "A", "When within its dasha a planet gives its result goes by the sign it sits in: head-rising first, Pisces middle, back-rising last",
+  "BPHS 50.88-89; Saravali 41.75", "text reading (the rule mahakal_pujari_vishal_pandit DgRNrwwoEcY should have used for dashas)", "engine/nakshatra_lore.py dasha_result_part"),
 ]
 
 # Already in the engine before scouting (counted, nothing to add)
@@ -173,6 +184,18 @@ KNOWN = [
  # 28 Dec 2026 daily run
  ("sampat_tara_wealth", "Sampat, the 2nd, 11th and 20th star from the birth star, is the wealth star of the nine; all three share one star lord", "engine/nakshatra_lore.py navatara (officiallovegautam DfUbvpNzGy2)"),
  ("samudrika_mark_lists", "Fish, umbrella, lotus, flag, plough and like marks on palm or sole as signs of rank and wealth", "Brihat Samhita 68-70 and Samudrik Bhagya in rules/corpus; Bhava Kutuhalam 8 says much the same"),
+ # 30 Dec 2026, 50 newest posts of mahakal_pujari_vishal_pandit
+ ("moon_6_8_paksha_protects", "Moon in the 6th or 8th protects when birth is by day in the dark half or by night in the bright half (an infancy rule, not a promise of lifelong health)", "rules/corpus: Mansagari 4.AB.2, Sarvartha Chintamani 11.7, Jataka Parijata 4.75 (mahakal_pujari_vishal_pandit Dghv1Bio2NR)"),
+ ("teeth_aries_taurus_sagittarius", "Aries, Taurus or Sagittarius lagna seen by a malefic: tooth trouble (health: for the astrologer only)", "rules/corpus: Jataka Parijata 6.46 (mahakal_pujari_vishal_pandit DgWuQZkOvaW)"),
+ ("happy_after_30", "Lord of the navamsa sign of the lagna lord or the 11th lord in a kendra, trine or exaltation: happiness after 30 (the post says after 26 and kendra only)", "rules/corpus: Sarvartha Chintamani 2.115 (mahakal_pujari_vishal_pandit DgkiYmCoZDL)"),
+ ("eleventh_lord_navamsa_gain", "Navamsa lord of the 11th lord a benefic, seen by the 2nd lord: gains of wealth (the post adds a guarantee)", "rules/corpus: Sarvartha Chintamani 8.39-44 (mahakal_pujari_vishal_pandit DfM0_k0OLVj)"),
+ ("sleeping_house_second", "A house with no planet and no aspect sleeps; the Moon wakes the 2nd (Lal Kitab only; Parashari judges an empty house by its lord)", "engine/lal_kitab_rules.py sleeping_houses, AWAKEN (mahakal_pujari_vishal_pandit DfSANkUuqyY)"),
+ ("jwalamukhi_yoga", "Jwalamukhi: Mula on tithi 1, Rohini on 9, Ashlesha on 10 (and Bharani on 5, Krittika on 8, which the post leaves out)", "engine/notes_layer.py JWALAMUKHI; Jyotish Sarva Sangrah p.128-129 (mahakal_pujari_vishal_pandit DhVYWV0uLB0)"),
+ ("confinement_lords_1_6", "Lagna lord and 6th lord with Saturn, Rahu or Ketu in a kendra or trine: confinement (held back)", "rules/corpus: Sarvartha Chintamani 5.80-81 (mahakal_pujari_vishal_pandit DhX_tWVOy2y)"),
+ ("no_child_verses", "Malefics in 1, 7, 12 with a weak Moon in the 5th; malefics in 5, 8, 12; 5th lord fallen; the 5th lord with Saturn or Rahu (held back)", "rules/corpus: Prasna Marga 19.24-29, 18.16, 18.54-58, Jataka Parijata 14.5 (mahakal_pujari_vishal_pandit DdbeXnfObw0)"),
+ ("second_lord_in_sixth", "2nd lord in the 6th with a malefic: loss through opponents, so take care in standing surety", "rules/corpus: BPHS 24.18 (mahakal_pujari_vishal_pandit DhQGq8WoM67)"),
+ ("second_lord_in_ninth", "2nd lord in the 9th: wealthy, diligent, skilled", "rules/corpus: BPHS 24.21 (mahakal_pujari_vishal_pandit DhS1KkOkpPO)"),
+ ("house_lords_hard_places", "2nd lord in 12, 4th lord in 6, 8th lord in 4, 9th lord in 8, 12th lord in 1, 4 or 5 are hard places; the 12th lord in the 2nd is not (good deeds, happy)", "rules/corpus: BPHS 24.24, 42, 88, 104, 133-137 (mahakal_pujari_vishal_pandit Dg-AoB3IGbJ)"),
 ]
 
 # Not adopted, with the reason (so the daily run does not pick them up again)
@@ -216,4 +239,22 @@ REJECTED = [
  ("sampat_lord_100_wealth", "'Worship the deity of your Sampat star's lord and you will 100% build great wealth': a guarantee; the worship itself went to the remedy scout"),
  ("deity_table_venus_ganesha", "The reel's deity table gives Venus to Ganesha and Mercury to Lakshmi; ours keeps Venus with Lakshmi and Mercury with Vishnu or Ganesha (rules/remedy_universe.py PLANET); no source given in the reel"),
  ("womens_body_marks", "Bhava Kutuhalam 10 judges a woman's worth, conduct, fertility and her husband's life by her body: recorded as held back, never used; the symbolic marriage rite in 10.125-127 is not advised either"),
+ # 30 Dec 2026, 50 newest posts of mahakal_pujari_vishal_pandit
+ ("ketu_most_benefic", "'Ketu is the most benefic planet and gives great results in the 2nd, 4th, 8th and 9th': Mansagari and Hora Ratnam 3.110-112 call the 2nd, 4th and mostly the 8th bad, Jataka Parijata 8.88 and Bhavartha Ratnakara 9.4 the 9th; they praise the 3rd and 6th, which the post calls weak; text wins (mahakal_pujari_vishal_pandit DcpgYLuoOOz)"),
+ ("ketu_star_disease", 'Ketu by star as suicidal thoughts, violent rage, jaundice, blood or urinary disease: health and fear claims, no text found (mahakal_pujari_vishal_pandit Dfr96xsudac, DfpMyaMO3nb, DftMuH2IIBP, DfmrUCRu94-)'),
+ ("saturn_star_cancer", "Weak Saturn in Jupiter's stars as high blood pressure or cancer, in the Moon's stars as loneliness and menstrual trouble: health and fear claims, no text found (mahakal_pujari_vishal_pandit Dfv6TVPIVcS)"),
+ ("jupiter_star_digestion", "Weak Jupiter in the Sun's stars as lasting digestive trouble: a health reading, no star rule found (mahakal_pujari_vishal_pandit DgNOItUOxD5)"),
+ ("moon_saturn_star_self_harm", "Moon in Saturn's stars with a node as risk of self-harm: never read from a chart; such a person is pointed to people and a helpline (mahakal_pujari_vishal_pandit DhiKgYlu0pd)"),
+ ("tantra_if_troubled", "'If you have these yogas and troubles you are under tantra': fear; Prasna Marga 15 judges this from a prashna by quite other rules (mahakal_pujari_vishal_pandit DhDNi-hoQPe)"),
+ ("troubles_never_end", "'Troubles never end, one planet binds the whole chart': absolutes; the texts weigh strength, aspects and dasha, and give cancellations (mahakal_pujari_vishal_pandit Dg-AoB3IGbJ, DhkwVytvcC1, DgcuYcCort2)"),
+ ("eighth_lord_retro_last_moment", '8th lord retrograde or combust in 5, 9 or 11 as work failing at the last moment: no text found; BPHS 24.89 and 24.95 judge by house and company (mahakal_pujari_vishal_pandit DemFQX9v2vL)'),
+ ("jail_release_mantra", "'Chant this seed mantra and you will be freed': a guarantee about a court matter (mahakal_pujari_vishal_pandit DhX_tWVOy2y)"),
+ ("planet_star_wealth_sure", "Wealth, rank or success called certain from one planet's star or one yoga: guarantees; no text found for the star groups, and texts name what cancels a raja yoga (Saravali 39.17) (mahakal_pujari_vishal_pandit DhfonC_OBX1, DhdCGT-urT6, DhNc1y2oX4o, Dfher_gur2N, DgeeB1KIcg2)"),
+ ("rahu_star_summit", "Rahu in 3, 6 or 11 seen by Jupiter as 'will surely reach the summit': Saravali 12.3-5 only says it removes evils; the star list has no text and Jyotish Kaumudi reads most of those stars poorly (mahakal_pujari_vishal_pandit DhIdE04o1qQ)"),
+ ("venus_uttara_phalguni", 'Venus in Uttara Phalguni in 1, 2, 4 or 7 as lifelong trouble: no text found; in Virgo Venus is fallen, which the engine already weighs (mahakal_pujari_vishal_pandit DgsQk8EoNIj)'),
+ ("sixth_lord_2_11_debt", '6th lord in the 2nd or 11th as a debt trap: BPHS 24.62 and 24.71 call it adventurous, famous, gaining through opponents; text wins (mahakal_pujari_vishal_pandit DhQGq8WoM67)'),
+ ("sun_jupiter_uttara_ashadha", 'Sun or Jupiter in Uttara Ashadha as many failures and then certain success: no text found; the advice to keep working is sound (mahakal_pujari_vishal_pandit DgC5AaDOz9j)'),
+ ("weak_house_dasha_death", "A fallen planet in 3, 6 or 8 as 'death-like suffering': fear; BPHS 39.19 even makes it part of a raja yoga (mahakal_pujari_vishal_pandit DgZ_-IPIt7e)"),
+ ("dual_sign_joy_with_trouble", "Lords of 1 and 6 in dual signs as '100 percent' trouble with every joy: a guarantee, no text found (mahakal_pujari_vishal_pandit DgH-RytO8fB)"),
+ ("oil_bath_cures", "The Naraka Chaturdashi oil bath before sunrise is an old custom, but 'frees from any disease' is a health promise (mahakal_pujari_vishal_pandit DfUmRcoOlNr)"),
 ]
