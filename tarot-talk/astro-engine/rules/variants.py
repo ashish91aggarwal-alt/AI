@@ -243,6 +243,17 @@ VARIANTS = [
     {"id": "tajika_tri_rashi", "topic": "tajika", "client": False,
      "primary": {"rule": "Tri-rashi lords of the year lagna: one lord by day and one by night for Aries to Scorpio, and Saturn, Mars, Jupiter, Moon for Sagittarius to Pisces day and night", "src": "engine/annual.py TRI_RASHI (Samjna Tantra 1.60; Hayanaratna 5.7)"},
      "fallbacks": [{"rule": "Repeat every four signs from Aries: day Sun, Venus, Saturn, Venus; night Jupiter, Moon, Mercury, Mars; constant Saturn, Mars, Jupiter, Moon; take the stronger of the constant lord and the day or night lord", "ref": "Samarasimha and Tajikamuktavali-tippani 1.12-13, quoted in Hayanaratna 5.7"}]},
+    {"id": "tajika_orb", "topic": "tajika", "client": False,
+     "primary": {"rule": "Two planets are linked in the year chart when they stand within half the sum of their orbs", "src": "engine/annual.py _tajika_link; a modern convention, no verse found for it"},
+     "fallbacks": [{"rule": "Within the swifter planet's own orb (Sun 2 and Mars 16 then still make an ithasala of 1 1/3 points of 20)",
+                    "ref": "Samjna Tantra 2.19-20; Hayanaratna 3.3 (Balabhadra's worked example)", "how": "annual._tajika_link(P, a, b, 'swifter'); tajika_more.link_points"},
+                   {"rule": "Within a flat twelve degrees", "ref": "Tajikatilaka, quoted in Hayanaratna 3.3"}],
+     "wired": "annual._tajika_link orb_way"},
+    {"id": "saham_extra_sign", "topic": "tajika", "client": False,
+     "primary": {"rule": "Add one sign to a saham when the added point does not lie between the two others", "src": "engine/annual.py saham_point (Samjna Tantra 3.5; Tejahsimha; Vamana)"},
+     "fallbacks": [{"rule": "Never add the sign", "ref": "Haribhatta, Keshava and Ganesha, reported in Hayanaratna 4.2; the editor finds this closer to Samarasimha",
+                    "how": "sahams(vc, day, variant='no_extra_sign'); sahams_more.saham_table(vc, day, False)"}],
+     "wired": "annual.sahams variant, sahams_more.saham_table"},
 ]
 
 BY_ID = {v["id"]: v for v in VARIANTS}

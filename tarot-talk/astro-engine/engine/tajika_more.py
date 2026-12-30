@@ -116,6 +116,18 @@ def year_lord_grade(points: float) -> str:
     return "powerless" if points < 5 else "little" if points <= 6 else "middling" if points <= 12 else "full"
 
 
+def link_points(P: dict, a: str, b: str) -> dict | None:
+    """How strong a Tajika link is, of 20, by the swifter planet's own orb: an ithasala is fuller the closer it is, an
+    ishrafa the farther it has gone; and Yadava's rule of 12 days for each degree still to go. None when there is no link
+    (Hayanaratna 3.3-3.4: Balabhadra; Tajikayogasudhanidhi 6.35). Not tested as timing."""
+    l = _tajika_link(P, a, b, "swifter")
+    if not l:
+        return None
+    orb, gap = DEEPTAMSA[l["fast"]], l["gap"]
+    return {"points": round(20 * ((orb - gap) if l["applying"] else gap) / orb, 2), "applying": l["applying"],
+            "days": None if not l["applying"] else round(12 * l["to_go"]) if l["to_go"] > 0 else 0}
+
+
 def moon_rule(vc: dict, tri_rashi_lord: str) -> tuple:
     """Who acts when the Moon is chosen year lord (Hayanaratna 5.9: Tajikamuktavali-tippani 4.6-8, Tejahsimha 14.3): the Moon
     itself if it is also the tri-rashi lord; else the planet in applying ithasala with the Moon (closest first, our tie-break); else the lord of the

@@ -136,29 +136,39 @@ SAHAM = {   # name: (A, B, reverse at night) ; saham = A - B + lagna (+30 if lag
 }
 
 
+def saham_point(a: float, b_: float, add: float, extra_sign: bool = True) -> float:
+    """a - b_ + add, and one more sign when `add` is not between b_ and a counted forward (Samjna Tantra 3.5; Hayanaratna
+    4.2). extra_sign False: Haribhatta, Keshava and Ganesha leave that step out (fallback, rules/variants.py)."""
+    v = norm(a - b_ + add)
+    return norm(v + 30) if extra_sign and not ((add - b_) % 360 <= (a - b_) % 360) else v
+
+
 def sahams(vc: dict, day: bool, variant: str = "engine") -> dict:
     """variant 'tajika_neelakanthi' (fallback, rules/variants.py): Asha = Saturn - Venus, Mitra = Guru saham - Punya + Venus,
-    no Labha saham (not among that text's 50)."""
+    no Labha saham (not among that text's 50; Hayanaratna 4.3 has it from Hillaja). variant 'no_extra_sign': see saham_point.
+    Corrected 30 Dec 2026: Punya carries its extra sign when Yasas, Mitra and Mahatmya are built on it, and Samartha is
+    Jupiter - Mars when Mars itself rules the lagna (Samjna Tantra 3.9, Hayanaratna 4.3)."""
+    xs = variant != "no_extra_sign"
     P = {p["name"]: p["longitude"] for p in vc["planets"]}
     asc = vc["lagna"]["longitude"]
     asc_s = int(asc // 30)
-    P["Punya"] = norm((P["Moon"] - P["Sun"] if day else P["Sun"] - P["Moon"]) + asc)
+    P["Punya"] = saham_point(*((P["Moon"], P["Sun"]) if day else (P["Sun"], P["Moon"])), asc, xs)
     for h in (1, 2, 9, 11):
         P[f"H{h}"] = norm(asc + 30 * (h - 1))
         P[f"L{h}"] = P[SIGN_LORD[(asc_s + h - 1) % 12]]
     out = {}
     table = dict(SAHAM)
+    if SIGN_LORD[asc_s] == "Mars":
+        table["Samartha (ability)"] = ("Jupiter", "Mars", False)
     if variant == "tajika_neelakanthi":
         table["Asha (hopes)"] = ("Saturn", "Venus", True)
         table.pop("Labha (gains)", None)
     for name, (a, b_, rev) in table.items():
         A, B = (P[a], P[b_]) if (day or not rev) else (P[b_], P[a])
-        v = norm(A - B + asc)
-        if variant == "tajika_neelakanthi" and name.startswith("Mitra"):
-            guru = norm((P["Jupiter"] - P["Sun"] if day else P["Sun"] - P["Jupiter"]) + asc)   # Guru saham (Tajika: Jupiter - Sun by day)
-            v = norm(guru - P["Punya"] + P["Venus"])
-        if not ((asc - B) % 360 < (A - B) % 360):            # lagna not between B and A (counting forward)
-            v = norm(v + 30)
+        v = saham_point(A, B, asc, xs)
+        if variant == "tajika_neelakanthi" and name.startswith("Mitra"):      # Guru saham is Punya with day and night reversed
+            guru = saham_point(*((P["Sun"], P["Moon"]) if day else (P["Moon"], P["Sun"])), asc)
+            v = saham_point(*((guru, P["Punya"]) if day else (P["Punya"], guru)), P["Venus"])
         s_ = int(v // 30)
         hh = (s_ - asc_s) % 12 + 1
         out[name] = {"sign": SIGNS[s_], "house": hh, "reading": "weak this year" if hh in (6, 8, 12) else "supported this year" if hh in (1, 4, 5, 7, 9, 10, 11) else "steady"}
@@ -225,34 +235,38 @@ FRIENDLY = {60, 120, 240, 300}                                                  
 HOSTILE = {0, 90, 180, 270}                                                        # 1/7, 4/10
 
 
-def _tajika_link(P, a, b):
-    """aspect between a and b within the mean of their deeptamsas; applying or separating (retrograde aware)."""
+def _tajika_link(P, a, b, orb_way="mean"):
+    """aspect between a and b within the mean of their deeptamsas; applying or separating (retrograde aware). The aspect is the
+    one their signs make (30 Dec 2026: 1 deg Aries and 29 deg Cancer were read as a trine of 118 deg; by sign they are a square, far
+    out of orb). orb_way "swifter": the texts' own measure, the swifter planet's orb (Samjna Tantra 2.19-20; Hayanaratna 3.3),
+    a fallback in rules/variants.py."""
     la, lb = P[a]["longitude"], P[b]["longitude"]
-    sep = (lb - la) % 360
-    asp = min(TAJIKA_ASPECT, key=lambda x: abs((sep - x + 180) % 360 - 180))
-    off = (sep - asp + 180) % 360 - 180
-    orb = (DEEPTAMSA[a] + DEEPTAMSA[b]) / 2
-    if abs(off) > orb or sign_dist(la, lb) not in (1, 3, 4, 5, 7, 9, 10, 11):
+    asp = (sign_dist(la, lb) - 1) * 30
+    if asp not in TAJIKA_ASPECT:
         return None
-    fast, slow = (a, b) if SPEED_RANK.index(a) < SPEED_RANK.index(b) else (b, a)
+    off = (lb - la) % 360 - asp if asp else lb - la
+    fast, slow = sorted((a, b), key=SPEED_RANK.index)
+    if abs(off) > ((DEEPTAMSA[a] + DEEPTAMSA[b]) / 2 if orb_way == "mean" else DEEPTAMSA[fast]):
+        return None
     df, ds = P[fast]["longitude"] % 30, P[slow]["longitude"] % 30
-    applying = df < ds
-    if P[fast].get("retrograde"):
-        applying = not applying
-    if P[slow].get("retrograde") and not P[fast].get("retrograde"):
-        applying = True if df < ds else applying
+    to_go = df - ds if P[fast].get("retrograde") else ds - df          # degrees until the aspect is exact, minus once past
+    applying = to_go > -1      # equal, or less than one degree past, is still ithasala (Samjna Tantra 2.18; Hayanaratna 3.3-3.4)
     return {"aspect": asp, "kind": "friendly" if asp in FRIENDLY else "hostile", "applying": applying,
-            "fast": fast, "slow": slow, "gap": abs(ds - df)}
+            "fast": fast, "slow": slow, "gap": abs(ds - df), "to_go": to_go}
 
 
 def tajika_yogas(vc: dict, sig_houses=(2, 4, 5, 7, 9, 10, 11)) -> list:
-    """The 16 Tajika yogas (Tajika Neelakanthi), judged between the year's lagna lord and each house lord."""
+    """The 16 Tajika yogas (Tajika Neelakanthi), judged between the year's lagna lord and each house lord. Corrected 30 Dec
+    2026 from the texts' own examples (Hayanaratna 3.5-3.8): Nakta, Yamaya, Manau (Mars or Saturn on either side of the
+    swifter lord), Kamboola (the Moon reaching either lord, not only the lagna lord), Dutthottha-davira for linked weak lords,
+    and Gairi-kamboola (used to be given to a Moon that already had links)."""
     P = {p["name"]: p for p in vc["planets"] if p["name"] in DEEPTAMSA}
     asc = SIGNS.index(vc["lagna"]["sign"])
     lords = {h: SIGN_LORD[(asc + h - 1) % 12] for h in range(1, 13)}
     house = {q: (int(P[q]["longitude"] // 30) - asc) % 12 + 1 for q in P}
     weak = lambda q: P[q].get("dignity") == "debilitated" or P[q].get("retrograde") or house[q] in (6, 8, 12)
-    strong = lambda q: P[q].get("dignity") in ("exalted", "own sign", "own") or house[q] in (1, 4, 7, 10)
+    dignified = lambda q: P[q].get("dignity") in ("exalted", "own", "moolatrikona_sign")
+    strong = lambda q: dignified(q) or house[q] in (1, 4, 7, 10)
     out = []
     hs = set(house.values())
     if hs <= {1, 2, 4, 5, 7, 8, 10, 11}:
@@ -272,9 +286,13 @@ def tajika_yogas(vc: dict, sig_houses=(2, 4, 5, 7, 9, 10, 11)) -> list:
             if not link["applying"]:
                 add("Ishrafa", "matter of this house has passed its peak this year")
                 continue
+            # two weak lords, linked, one of them also linked to a third planet in its own or exalted sign (Hayanaratna 3.13)
+            helper = next((q for q in P if q not in (a, b) and dignified(q) and (_tajika_link(P, q, a) or _tajika_link(P, q, b))), None)
             blockers = [m for m in ("Mars", "Saturn") if m not in (a, b) and m in P and
-                        (l2 := _tajika_link(P, link["fast"], m)) and l2["kind"] == "hostile" and l2["applying"]]
-            if blockers:
+                        (l2 := _tajika_link(P, link["fast"], m)) and l2["kind"] == "hostile"]
+            if weak(a) and weak(b) and helper:
+                add("Dutthottha-davira", f"both significators weak, but strong {helper} helps: support from others")
+            elif blockers:
                 add("Manau", f"the matter is promised but {blockers[0]} obstructs it; expect delay")
             elif weak(a) or weak(b):
                 add("Radda", "the matter starts but a weak significator holds it back")
@@ -284,8 +302,7 @@ def tajika_yogas(vc: dict, sig_houses=(2, 4, 5, 7, 9, 10, 11)) -> list:
                 add("Duhphali-kuttha", "the stronger partner carries the matter: success with effort")
             else:
                 add("Ithasala", "matter of this house is coming together this year")
-            mlink = _tajika_link(P, "Moon", a) if a != "Moon" else None
-            if mlink and mlink["applying"]:
+            if "Moon" not in (a, b) and any((ml := _tajika_link(P, "Moon", q)) and ml["applying"] for q in (a, b)):
                 add("Kamboola", "the Moon joins the link: the matter is helped along")
             continue
         # no direct link: transfer or collection of light, or a sign change about to make the link
@@ -293,13 +310,18 @@ def tajika_yogas(vc: dict, sig_houses=(2, 4, 5, 7, 9, 10, 11)) -> list:
         done = False
         for q in helpers:
             la_, lb_ = _tajika_link(P, q, a), _tajika_link(P, q, b)
-            if la_ and lb_ and la_["applying"] and lb_["applying"]:
-                if SPEED_RANK.index(q) < min(SPEED_RANK.index(a), SPEED_RANK.index(b)):
+            if la_ and lb_:
+                rq, ra, rb_ = (SPEED_RANK.index(x) for x in (q, a, b))
+                # Nakta: a swifter planet leaves one lord and reaches the other; Yamaya: a planet slower than both, which the
+                # swifter lord is reaching (Samjna Tantra 2.25-30 with its two examples; Hayanaratna 3.5-3.6)
+                if rq < min(ra, rb_) and la_["applying"] != lb_["applying"]:
                     add("Nakta", f"{q} carries the link between them: the matter happens through a go-between")
-                else:
+                    done = True
+                    break
+                if rq > max(ra, rb_) and (la_ if ra < rb_ else lb_)["applying"]:
                     add("Yamaya", f"{q} gathers the link: the matter happens through an elder or authority")
-                done = True
-                break
+                    done = True
+                    break
             if (la_ or lb_) and weak(a) and weak(b) and strong(q):
                 add("Dutthottha-davira", f"both significators weak, but strong {q} helps: support from others")
                 done = True
@@ -312,9 +334,17 @@ def tajika_yogas(vc: dict, sig_houses=(2, 4, 5, 7, 9, 10, 11)) -> list:
                 add("Durupha", "both significators weak and unlinked: the matter is not supported this year")
     moon_links = [q for q in P if q != "Moon" and (l := _tajika_link(P, "Moon", q)) and l["applying"]]
     if not moon_links:
-        out.append({"yoga": "Khallasara", "between": ["Moon"], "house_matter": 4, "meaning": "the Moon links to no planet: plans can drift; keep them simple"})
-    elif P["Moon"]["longitude"] % 30 > 27:
-        out.append({"yoga": "Gairi-kamboola", "between": ["Moon"], "house_matter": 4, "meaning": "the Moon links only after changing sign: help arrives late"})
+        # Gairi-kamboola: the Moon, linked to none, is about to enter a sign where it reaches a planet in its own or exalted sign,
+        # while the lagna lord is in ithasala with some lord (Samjna Tantra 2.56-60; Hayanaratna 3.9); "about to" = past 27 degrees
+        nxt = (int(P["Moon"]["longitude"] // 30) + 1) % 12
+        P2 = {**P, "Moon": {**P["Moon"], "longitude": nxt * 30.0}}
+        reach = [q for q in P if q != "Moon" and int(P[q]["longitude"] // 30) == nxt and dignified(q)
+                 and (l := _tajika_link(P2, "Moon", q)) and l["applying"]]
+        pair = any((l := _tajika_link(P, L1, lords[h])) and l["applying"] for h in sig_houses if lords[h] != L1)
+        if P["Moon"]["longitude"] % 30 > 27 and reach and pair:
+            out.append({"yoga": "Gairi-kamboola", "between": ["Moon"], "house_matter": 4, "meaning": f"the Moon links only after changing sign, to {reach[0]}: help comes late, through another person"})
+        else:
+            out.append({"yoga": "Khallasara", "between": ["Moon"], "house_matter": 4, "meaning": "the Moon links to no planet: plans can drift; keep them simple"})
     return out
 
 

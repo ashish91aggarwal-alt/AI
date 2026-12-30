@@ -263,6 +263,24 @@
    "build": "Year-chart corrections: night tri-rashi lords of Capricorn, Aquarius, Pisces (annual.TRI_RASHI) and the muntha's good houses (annual.MUNTHA_GOOD, also the month charts); tajika_more.year_balas now also gives year_lord_grade and the Moon rule (acting_lord), not yet used in reports",
    "checks": "300 random year charts: the tri-rashi fix changes the year lord in 11 (shadbala pick; 9 by five-fold strength); the muntha fix turns 37 growth years into effort years and 55 mixed years into growth years; the texts' own strength way still differs from the engine's in 90. Hadda table for Gemini and Sagittarius confirmed by a second text; Aquarius follows the engine's row.",
    "note": "Teacher slot 1 has no handle, so no reels and no credits today; next_teacher back to 0. Checker fixes: 29 year-chart conditions that dropped part of a verse or used birth-chart aspects moved to not_built (kept as draft_cond), promises and royal-favour lines held back, 12 texts corrected, 3 missing verses added. The rules about year charts are not read by reports yet."
+  },
+  {
+   "date": "2026-12-30",
+   "by": "daily",
+   "teacher": "officiallovegautam",
+   "vidiq_credits": 5,
+   "reels_watched": 0,
+   "claims": 0,
+   "adopted": 7,
+   "known": 0,
+   "rejected": 0,
+   "remedies_to_remedy_scout": 0,
+   "topic": "corpus: Hayanaratna ch.3 (sixteen configurations) and ch.4 (sahamas): 268 rules in hayanaratna.json, 153 advise true, all coded as methods (year-chart results wait for condition words)",
+   "coverage_before": "86% (872/1017)",
+   "coverage_after": "86% (874/1017)",
+   "build": "Year-chart corrections in annual.py: Nakta, Yamaya, Manau, Kamboola, Dutthottha-davira, Gairi-kamboola, aspect by sign, equal or under one degree past still ithasala; saham points for name, friends, greatness, ability. New engine/sahams_more.py (73 sahams, strength) and tajika_more.link_points; not used in reports yet",
+   "checks": "300 random year charts: the yoga list changes in 205; name, friends and greatness move a sign in 83, ability in 36. The texts' own worked examples now come out right (fortune by day and night, Nakta, Yamaya, Manau, Kamboola, Dutthottha, Gairi, points of 20)",
+   "note": "vidIQ balance 3030 (read with the 5-credit list call); the newest page had no unwatched teaching reel, so none was watched. Checker (24 points): fixed; kept as they are: the engine's own hopes and friends points and its orb lead, the texts' way is the fallback (Ashish's 16 Dec rule), queued for a decision; a link across a sign end is still missing."
   }
  ]
 }
