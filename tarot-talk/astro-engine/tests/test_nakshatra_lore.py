@@ -407,5 +407,31 @@ _r2 = _SM.saham_reading(_yc(5, Sun=75, Moon=50, Mars=70, Mercury=20, Jupiter=245
 check("trouble first, good later", _r2["order"] == "trouble first, good later" and _r2["grade"] == "strong")
 check("held and reversed sahams", {"Mrityu", "Roga", "Vivaha", "Putra", "Bandhana"} <= _SM.HELD and _SM.saham_reading(_w, True, "Roga")["reversed"] and not {"Karma", "Punya", "Artha"} & _SM.HELD and _SM.REVERSED <= _SM.HELD <= set(_SM.SAHAMS))
 
+# 31 Dec 2026: Hayanaratna 6 (the twelve houses of the year chart)
+import year_houses as _YH
+_y1 = _yc(5, Sun=335, Moon=100, Mars=65, Mercury=340, Jupiter=95, Venus=40, Saturn=155, Rahu=215, Ketu=35)      # Aries lagna, made-up chart
+_h2 = _YH.house_state(_y1, 2)      # Taurus: Venus (its lord) and Ketu sit there; Jupiter and Moon from Cancer, Sun and Mercury from Pisces, Saturn from Virgo see it
+check("house state", set(_h2["helped_by"]) == {"Venus", "Jupiter", "Moon", "Mercury"} and set(_h2["hurt_by"]) == {"Sun", "Saturn", "Ketu"} and _h2["state"] == "good")
+check("house lord at home raises its house", _h2["lord"] == "Venus" and _h2["lord_raises_from"] == ["house"] and _h2["lord_lowers_from"] == [])
+_h6 = _YH.house_state(_y1, 6)      # Saturn sits in the 6th: helps, as the Tajika authors say
+check("sixth house turned round for planets in it", "Saturn" in _h6["helped_by"] and _h6["lord"] == "Mercury" and _h6["lord_lowers_from"] == ["lagna"])
+check("no aspect to the next sign", "Mars" not in _h2["helped_by"] + _h2["hurt_by"])
+check("Moon by tithi", [_YH.moon_is_benefic(0, m) for m in (89, 90, 180, 269, 270)] == [False, True, True, True, False])
+check("travel direction", _YH.travel_direction(_y1, {"Mars": 5, "Venus": 9}) == "south" and _YH.travel_direction(_y1, {"Mars": 9, "Jupiter": 9}) == "north"
+      and _YH.travel_direction(_y1, {"Mars": 9, "Venus": 9}) == "east" and _YH.travel_direction(_y1, {}) == "east")
+_y2 = _yc(5, Sun=335, Moon=200, Mars=100, Mercury=340, Jupiter=95, Venus=40, Saturn=155)
+check("equal travel planets in angles", _YH.travel_direction(_y2, {"Mars": 9, "Jupiter": 9}) == "north" and _YH.travel_direction(_y2, {"Moon": 9, "Jupiter": 9}) == "unclear")
+_h6r = {k: e for k, e in _hr.items() if k.startswith("hayanaratna_6_")}
+_pk = lambda b, p, h: [e for k, e in _h6r.items() if k.startswith(f"hayanaratna_6_{h + 1}_{b}_{p.lower()}")]
+check("both planet-in-house lists complete", all(_pk(b, p, h) for b in ("pk", "mn") for p in ("Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu") for h in range(1, 13)))
+_v = _AN.varshaphal(_b, 2010)["_chart"]
+_sh, _al = _YH.house_lines(_v), _YH.house_lines(_v, include_held=True)
+check("year house lines", _sh and all(not x["held"] for x in _sh) and {x["id"] for x in _sh} < {x["id"] for x in _al})
+_asc = int(_v["lagna"]["longitude"] // 30)
+check("each line fits its planet's house", all(f"in house {(int(next(p['longitude'] for p in _v['planets'] if p['name'] == x['planet']) // 30) - _asc) % 12 + 1}:" in x["text"] for x in _al))
+check("every planet has a line from each book", all(any(x["planet"] == p and b in x["id"] for x in _al) for p in ("Sun", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu") for b in ("_pk_", "_mn_")))
+check("no death, birth or marriage forecast is shown", not [r["id"] for r in json.load(open(os.path.join(ROOT, "rules", "corpus", "hayanaratna.json")))["rules"]
+      if r["id"].startswith("hayanaratna_6_") and r["advise"] and __import__("re").search(r"\bdeath|\bdies\b|child is born|children come|children increase|happiness from children, money|a spouse|spouse is found|wedding takes|good health|pregnan", r["content"])])
+
 print("FAIL\n" + "\n".join(fails) if fails else f"nakshatra lore: all checks passed")
 sys.exit(1 if fails else 0)

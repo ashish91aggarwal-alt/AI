@@ -129,6 +129,15 @@ ADOPTED = [
   "Hayanaratna 3.3-3.4 (Balabhadra's own verses, with his example); Tajikayogasudhanidhi 6.35", "corpus reading", "engine/tajika_more.py link_points"),
  ("hayanaratna_ch3_ch4", "A", "Hayanaratna chapters 3 and 4: the sixteen year-chart yogas and the sahams with their results; loss, danger, death, relatives, marriage, children and promises are held back; most results wait for year-chart condition words",
   "Hayanaratna (Balabhadra, 1649), ed. and tr. Gansten, Brill 2020, CC BY 4.0", "corpus reading", "rules/corpus/hayanaratna.json, rules/coded/hayanaratna.json"),
+ # 31 Dec 2026 daily run
+ ("year_house_judgement", "A", "In the year chart a house does well when its lord and benefics sit in it or see it and badly under malefics; the greater number wins; its lord in an angle from the lagna or from the house raises it, in the 6th, 8th or 12th lowers it; planets sitting in the 6th work the other way round",
+  "Abdatantra (Varsha Tantra) 5.1 and Balabhadra in Hayanaratna 6.1, p.557-561 (Gansten 2020)", "text reading", "engine/year_houses.py house_state"),
+ ("year_planet_in_house_two_books", "A", "What each planet from the Sun to Rahu gives in each house of the year chart, from two old lists that often agree and sometimes contradict (Mercury in the 8th, Venus in the 3rd); both are kept, health, birth, rival and hard halves are held back",
+  "Tajikapadmakosha 1.1-8.12 and Manittha, quoted in Hayanaratna 6.2-6.13 (these Manittha verses are not in his standard text)", "text reading", "engine/year_houses.py house_lines"),
+ ("year_travel_direction", "B", "A year or question journey goes by the sign of the strongest planet of the travel link: fire east, earth south, air west, water north; if equal, the planet in an angle; if none, the ninth sign",
+  "Romaka and Balabhadra's rule, Hayanaratna 6.10, p.699", "text reading", "engine/year_houses.py travel_direction"),
+ ("hayanaratna_ch6", "A", "Hayanaratna chapter 6, the twelve houses of the year chart, read in full: money, siblings, home, children, partner, travel, work, gains and spending; death, illness, birth, marriage and war forecasts are held back; most lord links wait for year-chart condition words",
+  "Hayanaratna 6.1-6.13 (Gansten 2020, CC BY 4.0)", "corpus reading", "rules/corpus/hayanaratna.json, rules/coded/hayanaratna.json"),
 ]
 
 # Already in the engine before scouting (counted, nothing to add)
