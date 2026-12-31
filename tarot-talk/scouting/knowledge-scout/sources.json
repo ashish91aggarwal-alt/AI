@@ -1,6 +1,6 @@
 {
  "note": "Teachers are rotated one per day (next_teacher). Add handles freely. 'until' = cursor for older reels; empty = start from newest. A stored 'until' no longer works (vidIQ: cannot jump to a date): list the newest first, then page with the nextUntil of that same session.",
- "next_teacher": 1,
+ "next_teacher": 0,
  "teachers": [
   {
    "handle": "officiallovegautam",
@@ -59,7 +59,7 @@
   },
   {
    "handle": null,
-   "name": "find: a nakshatra or KP teacher with worked charts (one web search, verify handle) (18 Dec: one search found no verifiable handle; skipped, try again; 22 Dec: same again; 24 Dec: same again; 25 and 26 Dec: same again, 7 times; 27 Dec: not searched, waiting for a handle from Ashish; 29 Dec: skipped the same way)",
+   "name": "find: a nakshatra or KP teacher with worked charts (one web search, verify handle) (18 Dec: one search found no verifiable handle; skipped, try again; 22 Dec: same again; 24 Dec: same again; 25 and 26 Dec: same again, 7 times; 27 Dec: not searched, waiting for a handle from Ashish; 29 and 31 Dec: skipped the same way)",
    "until": "",
    "watched": [],
    "to_watch": []
@@ -99,18 +99,23 @@
    "kind": "build"
   },
   {
-   "topic": "Year-chart condition words for coded_eval (muntha house, planet with or seeing the muntha, year lord and its grade, ithasala between two lords, Tajika aspects instead of the birth-chart ones, a saham joined or seen by a planet, grade of a kambula), so the waiting Hayanaratna and Varshphal rules can be evaluated",
+   "topic": "Year-chart condition words for coded_eval (muntha house, planet with or seeing the muntha, year lord and its grade, ithasala between two lords, Tajika aspects instead of the birth-chart ones, a saham joined or seen by a planet, grade of a kambula), rising or burnt lords, and conditions on birth and year chart together (a planet on another planet's birth sign), so the waiting Hayanaratna and Varshphal rules can be evaluated",
    "source": "rules/coded/hayanaratna.json and varsh_phal_hindi.json needs and draft_cond fields; engine/annual.py. Also check: rare_more harsha bala counts Mercury as male, Samjna Tantra 2.4 calls it female",
    "kind": "build"
   },
   {
-   "topic": "Hayanaratna chapters 6 (twelve houses), 7 (periods), 8 (months and days), then 1",
+   "topic": "Hayanaratna chapters 7 (periods), 8 (months and days), then 1",
    "source": "archive.org oapen-20.500.12657-42540 (CC BY 4.0), English on odd pages; in pdftotext output split by form feed, printed page p is item p+14 counted from 0",
    "kind": "learn"
   },
   {
    "topic": "Use the full saham table and saham strength in the year part of reports: Hayanaratna 4.6 says weigh a saham in the birth chart first and read only the strong ones; today reports use the house of 17 points only",
    "source": "engine/sahams_more.py; rules/corpus/hayanaratna.json 4.6; engine/report_pack.py _sahams_good, engine/ask.py _annual",
+   "kind": "build"
+  },
+  {
+   "topic": "Use engine/year_houses.py in the year part of reports: state of each house and the planet-in-house lines both books agree on; decide what to show when Tajikapadmakosha and Manittha disagree (Mercury in 8, Venus in 3), and weigh strength when a house comes out mixed (22% of houses on 120 random year charts)",
+   "source": "Hayanaratna 6.1-6.13; engine/year_houses.py; engine/report_pack.py",
    "kind": "build"
   },
   {

@@ -281,6 +281,24 @@
    "build": "Year-chart corrections in annual.py: Nakta, Yamaya, Manau, Kamboola, Dutthottha-davira, Gairi-kamboola, aspect by sign, equal or under one degree past still ithasala; saham points for name, friends, greatness, ability. New engine/sahams_more.py (73 sahams, strength) and tajika_more.link_points; not used in reports yet",
    "checks": "300 random year charts: the yoga list changes in 205; name, friends and greatness move a sign in 83, ability in 36. The texts' own worked examples now come out right (fortune by day and night, Nakta, Yamaya, Manau, Kamboola, Dutthottha, Gairi, points of 20)",
    "note": "vidIQ balance 3030 (read with the 5-credit list call); the newest page had no unwatched teaching reel, so none was watched. Checker (24 points): fixed; kept as they are: the engine's own hopes and friends points and its orb lead, the texts' way is the fallback (Ashish's 16 Dec rule), queued for a decision; a link across a sign end is still missing."
+  },
+  {
+   "date": "2026-12-31",
+   "by": "daily",
+   "teacher": null,
+   "vidiq_credits": 0,
+   "reels_watched": 0,
+   "claims": 0,
+   "adopted": 4,
+   "known": 0,
+   "rejected": 0,
+   "remedies_to_remedy_scout": 0,
+   "topic": "corpus: Hayanaratna ch.6 (the twelve houses of the year chart): 698 rules in hayanaratna.json, 330 advise true, all coded; 310 of them as live year-chart conditions (planet-in-house lists of Tajikapadmakosha and Manittha, simple lord places), the rest wait for condition words",
+   "coverage_before": "86% (874/1017)",
+   "coverage_after": "86% (875/1017)",
+   "build": "New engine/year_houses.py: house_state (6.1), house_lines (planet in house, two books), travel_direction (6.10); not used in reports yet",
+   "checks": "120 random year charts: houses good 710, hard 414, mixed 314, quiet 2; about 9 client-visible lines a chart",
+   "note": "Teacher slot 1 has no handle, so no reels and no credits; next_teacher back to 0. Checker (23 points) fixed: equal travel planets in angles, birth, marriage and obedience wording held back, one planet filling two roles, 9 missing verses added, page numbers of the two lists. No existing engine file changed, so the short test list was run."
   }
  ]
 }
