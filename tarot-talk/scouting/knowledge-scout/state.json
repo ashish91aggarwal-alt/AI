@@ -299,6 +299,24 @@
    "build": "New engine/year_houses.py: house_state (6.1), house_lines (planet in house, two books), travel_direction (6.10); not used in reports yet",
    "checks": "120 random year charts: houses good 710, hard 414, mixed 314, quiet 2; about 9 client-visible lines a chart",
    "note": "Teacher slot 1 has no handle, so no reels and no credits; next_teacher back to 0. Checker (23 points) fixed: equal travel planets in angles, birth, marriage and obedience wording held back, one planet filling two roles, 9 missing verses added, page numbers of the two lists. No existing engine file changed, so the short test list was run."
+  },
+  {
+   "date": "2027-01-01",
+   "by": "daily",
+   "teacher": "officiallovegautam",
+   "vidiq_credits": 15,
+   "reels_watched": 1,
+   "claims": 3,
+   "adopted": 4,
+   "known": 1,
+   "rejected": 1,
+   "remedies_to_remedy_scout": 3,
+   "topic": "corpus: Hayanaratna ch.7 (periods inside the year): 397 rules in hayanaratna.json, 181 advise true, all coded as methods; period and sub-period results are read by engine/year_periods.py period_lines",
+   "coverage_before": "86% (875/1017)",
+   "coverage_after": "86% (876/1017)",
+   "build": "New engine/year_periods.py: mudda with balance, Mahadeva, Balarama, aspect, hour, hadda and natural periods, which system to use, result lines; not used in reports yet. annual.py mudda_dasha: dates stretched to the calendar year (the last five days before a birthday had no period), way='balance' as a fallback",
+   "checks": "The text's own examples come out right for the patyayini, aspect, hour, hadda, natural, mudda and Balarama periods, and its hadda table for all twelve signs",
+   "note": "vidIQ balance 2998 before the run. Checker (30 points) fixed; kept: the engine's whole first mudda period leads and the text's balance is the fallback (Ashish's 16 Dec rule), queued for a decision; house periods of 7.3 not coded. Mudda dates in reports move by up to five days."
   }
  ]
 }

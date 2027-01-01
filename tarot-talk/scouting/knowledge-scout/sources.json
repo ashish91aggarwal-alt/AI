@@ -1,13 +1,13 @@
 {
  "note": "Teachers are rotated one per day (next_teacher). Add handles freely. 'until' = cursor for older reels; empty = start from newest. A stored 'until' no longer works (vidIQ: cannot jump to a date): list the newest first, then page with the nextUntil of that same session.",
- "next_teacher": 0,
+ "next_teacher": 1,
  "teachers": [
   {
    "handle": "officiallovegautam",
    "name": "Love Gautam",
    "focus": "nakshatra, navatara, ashtakavarga",
    "until": "",
-   "newest_seen": "2026-12-25",
+   "newest_seen": "2026-12-30",
    "watched": [
     "Dgz4_PBToOb",
     "Dg7hBz_TCBO",
@@ -53,7 +53,8 @@
     "DhIrTdnziZV",
     "DhAsRDRz-lB",
     "DhYHw_Sza2S",
-    "DfUbvpNzGy2"
+    "DfUbvpNzGy2",
+    "DhkRUHnzFNl"
    ],
    "to_watch": []
   },
@@ -104,7 +105,7 @@
    "kind": "build"
   },
   {
-   "topic": "Hayanaratna chapters 7 (periods), 8 (months and days), then 1",
+   "topic": "Hayanaratna chapters 8 (months and days, printed pp.885-985), then 1",
    "source": "archive.org oapen-20.500.12657-42540 (CC BY 4.0), English on odd pages; in pdftotext output split by form feed, printed page p is item p+14 counted from 0",
    "kind": "learn"
   },
@@ -114,13 +115,18 @@
    "kind": "build"
   },
   {
+   "topic": "Use engine/year_periods.py in the year part of reports: read the running mudda period and sub-period with period_lines, weigh it by the planet's strength at birth and in the year (7.7) and by its ithasala with the year lord; books differ on some pairs (Venus in Jupiter), so show only where they agree",
+   "source": "Hayanaratna 7.7-7.11; engine/year_periods.py; engine/report_pack.py years, engine/ask.py _annual",
+   "kind": "build"
+  },
+  {
    "topic": "Use engine/year_houses.py in the year part of reports: state of each house and the planet-in-house lines both books agree on; decide what to show when Tajikapadmakosha and Manittha disagree (Mercury in 8, Venus in 3), and weigh strength when a house comes out mixed (22% of houses on 120 random year charts)",
    "source": "Hayanaratna 6.1-6.13; engine/year_houses.py; engine/report_pack.py",
    "kind": "build"
   },
   {
-   "topic": "Year chart: engine way vs the texts, on random charts, then a decision card for Ashish as for the year lord: orb (half the sum vs the swifter planet's own), hopes point (Saturn less Mars vs less Venus), friends point (Jupiter less fortune vs teacher less fortune plus Venus), and a link across a sign end, which the engine never makes",
-   "source": "rules/variants.py tajika_orb; engine/annual.py _tajika_link orb_way",
+   "topic": "Year chart: engine way vs the texts, on random charts, then a decision card for Ashish as for the year lord: orb (half the sum vs the swifter planet's own), hopes point (Saturn less Mars vs less Venus), friends point (Jupiter less fortune vs teacher less fortune plus Venus), and a link across a sign end, which the engine never makes; and mudda periods with the first one cut by the birth star balance (Hayanaratna 7.9) vs whole from the birthday",
+   "source": "rules/variants.py tajika_orb; engine/annual.py _tajika_link orb_way; engine/annual.py mudda_dasha way",
    "kind": "check"
   },
   {

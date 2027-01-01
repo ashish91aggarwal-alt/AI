@@ -254,6 +254,13 @@ VARIANTS = [
      "fallbacks": [{"rule": "Never add the sign", "ref": "Haribhatta, Keshava and Ganesha, reported in Hayanaratna 4.2; the editor finds this closer to Samarasimha",
                     "how": "sahams(vc, day, variant='no_extra_sign'); sahams_more.saham_table(vc, day, False)"}],
      "wired": "annual.sahams variant, sahams_more.saham_table"},
+    {"id": "mudda_balance", "topic": "tajika", "client": False,
+     "primary": {"rule": "Mudda periods start on the birthday with the first planet's whole period", "src": "engine/annual.py mudda_dasha; no verse found for leaving the balance out"},
+     "fallbacks": [{"rule": "Cut the first period by the part of the birth star the Moon had crossed at birth; the past part closes the year",
+                    "ref": "Tajikamuktavali 82-86 and tippani, quoted in Hayanaratna 7.9 with a worked example", "how": "annual.mudda_dasha(b, year, start, way='balance')"},
+                   {"rule": "Count from the Moon's star at the year's start, eight planets without Ketu", "ref": "school of Balarama, Hayanaratna 7.10",
+                    "how": "year_periods.balarama(year_moon)"}],
+     "wired": "annual.mudda_dasha way"},
 ]
 
 BY_ID = {v["id"]: v for v in VARIANTS}

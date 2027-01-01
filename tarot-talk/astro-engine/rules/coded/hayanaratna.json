@@ -22,6 +22,41 @@
    "client": false,
    "en": "risk of accident or injury",
    "hi": "चोट का जोखिम"
+  },
+  "loss_of_position": {
+   "theme": "career",
+   "tone": "-",
+   "client": false,
+   "en": "Loss of position or work.",
+   "hi": "पद या काम की हानि।"
+  },
+  "eye_trouble": {
+   "theme": "health",
+   "tone": "-",
+   "client": false,
+   "en": "Eye or sight trouble indicated",
+   "hi": "आँखों या दृष्टि की परेशानी का संकेत"
+  },
+  "good_year": {
+   "theme": "other",
+   "tone": "+",
+   "client": false,
+   "en": "Favourable year",
+   "hi": "शुभ वर्ष"
+  },
+  "theft_risk": {
+   "theme": "money",
+   "tone": "-",
+   "client": false,
+   "en": "risk of theft",
+   "hi": "चोरी का भय"
+  },
+  "gains": {
+   "theme": "money",
+   "tone": "+",
+   "client": false,
+   "en": "Gains",
+   "hi": "लाभ"
   }
  },
  "entries": {
@@ -21541,6 +21576,6282 @@
     },
     {
      "key": "spouse_health",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_1_1": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:patyayini_dasha",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_1_2": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:patyayini_dasha",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_1_3": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:civil",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_1_4": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "dates by the Sun's true motion; the engine shares the days evenly",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_1_5": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "degrees of the muntha as a ninth member of the patyayini list",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_1_6": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "tie rule by strength and speed",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_1_7": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "tie rule by rising",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_1_8": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "tie rule for the lagna",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_1_9": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "patyayini on the month chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_1_10": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "reverse patyayini; the verse is unclear to the editor",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_2_1": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "patyayini with signs, a rejected way",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_2_2": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "periods by distance from the lagna; the editor thinks this nearer to the older Arabic source",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_2_3": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:patyayini_dasha",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_2_4": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "result weight by degree in the sign",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_3_1": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:aspect_periods",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_3_2": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "house cusps of the year chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_3_3": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "rising times of signs",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_3_4": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "house junctions of the year chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_3_5": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "house periods joined to house state",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_3_6": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "house periods in month and day charts",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_3_7": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "rough house periods. Tajikasara: completed signs times five, less a thirteenth, twelve for zero",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_4_1": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:hour_periods",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_5_1": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:hadda_periods",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_5_2": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "hadda periods in month and day charts",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_5_3": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:civil",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_6_1": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:natural_periods",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_6_2": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:natural_periods",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_6_3": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "natural periods in month and day charts",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_1": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "strength of the period lord at three times",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_2": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "strength of the period lord at three times",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_3": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "strength of the period lord at three times",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_4": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "strength of the period lord at three times",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_5": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "strength of the period lord at three times",
+   "traits": [
+    {
+     "key": "hard_life",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_6": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "the Moon's strength beside the period lord's; the verse is not in the known copies of Tejahsimha",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_7": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord read together with the running period",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_8": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "ithasala of the period lord with the year lord",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_9": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_10": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "raise the grade by house",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_11": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "lagna period read through its lord's strength",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_12": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:lagna_period_tone",
+   "status": "built",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_13": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "planets joining or seeing the year lagna",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_14": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "planets seeing the year lagna",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_15": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "join the 5.11 results to the period",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_1": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:patyayini_dasha",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_2": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "third level of patyayini",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_2b": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "benefics joining or seeing the sub-period lord",
+   "traits": [
+    {
+     "key": "gains_through_friends",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_3": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_4": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "lagna period read through its lord",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_5": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "GOOD_SUBS in engine/year_periods.py is not read by any report; it differs from Tajikasara, e.g. Venus in Jupiter",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_1": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:mudda_dasha",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_2": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:mudda",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_3": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:mudda_dasha",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_4": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:mahadeva",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_5": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "month and day charts",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_6": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:mudda_subs",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_7": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "first mudda lord of the year is a benefic",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_7b": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "first mudda lord of the year is a malefic",
+   "traits": [
+    {
+     "key": "hard_life",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_8": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_1": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:balarama",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_2": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:balarama",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_3": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "a simpler balance that differs from the main one",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_4": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "natal Moon sign and the Sun's passage",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_5": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:balarama_subs",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_11_1": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:systems_to_use",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_11_2": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:systems_to_use",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_11_3": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "strength of the period lord in the birth chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_11_4": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "chart at the start of the period",
+   "traits": [
+    {
+     "key": "hard_life",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_11_5": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "chart at the start of the period",
+   "traits": [
+    {
+     "key": "hard_life",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_11_6": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "chart at the start of the period",
+   "traits": [
+    {
+     "key": "hard_life",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_11_7": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "chart at the start of the period",
+   "traits": [
+    {
+     "key": "hard_life",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_11_8": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "chart at the start of the period",
+   "traits": [
+    {
+     "key": "hard_life",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_11_9": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "chart at the start of the period",
+   "traits": [
+    {
+     "key": "hard_life",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_11_10": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "chart at the start of the period",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_3_7b": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "rough house periods",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_2_5": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "a dispute between books; Balabhadra answers with the verse on the start of a sign",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_4_2": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "hour periods in month and day charts",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_5_4": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "month charts",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_6_4": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "month and day charts",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_6_5": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "sub-periods of the natural periods",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_5b": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "GOOD_SUBS in engine/year_periods.py",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_9": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "used by hand: the unnamed lines under Sun and Jupiter; no line is given for Jupiter in the Sun's period",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_10": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "month and day charts",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_4b": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "natal Moon sign and the Sun's passage; broken verse",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_sun_full_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun; grade of its strength",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    },
+    {
+     "key": "owns_property",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_sun_mid_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun; grade of its strength",
+   "traits": [
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "business_minded",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_sun_mid_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun; grade of its strength",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_sun_low_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun; grade of its strength",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "low_energy",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_sun_burnt_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun; grade of its strength",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_vm_sun_full_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun; grade of its strength",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_vm_sun_mid_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun; grade of its strength",
+   "traits": [
+    {
+     "key": "business_minded",
+     "tone": "+"
+    },
+    {
+     "key": "gains",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_pleasures",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_vm_sun_low_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun; grade of its strength",
+   "traits": [
+    {
+     "key": "low_energy",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_vm_sun_lost_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun; grade of its strength",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_moon_full_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon; grade of its strength",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_moon_full_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon; grade of its strength",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_moon_mid_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon; grade of its strength",
+   "traits": [
+    {
+     "key": "business_minded",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    },
+    {
+     "key": "many_friends",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "religious",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_moon_low_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon; grade of its strength",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_moon_burnt_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon; grade of its strength",
+   "traits": [
+    {
+     "key": "debts",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "easily_confused",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_vm_moon_full_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon; grade of its strength",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_vm_moon_full_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon; grade of its strength",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_vm_moon_mid_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon; grade of its strength",
+   "traits": [
+    {
+     "key": "business_minded",
+     "tone": "+"
+    },
+    {
+     "key": "happy_family",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_vm_moon_low_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon; grade of its strength",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "low_energy",
+     "tone": "-"
+    },
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_vm_moon_lost_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon; grade of its strength",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "low_energy",
+     "tone": "-"
+    },
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_mars_full_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars; grade of its strength",
+   "traits": [
+    {
+     "key": "leadership",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_mars_mid_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars; grade of its strength",
+   "traits": [
+    {
+     "key": "low_energy",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_mars_low_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars; grade of its strength",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_mars_burnt_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars; grade of its strength",
+   "traits": [
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_vm_mars_full_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars; grade of its strength",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "law_and_justice",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_vm_mars_mid_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars; grade of its strength",
+   "traits": [
+    {
+     "key": "courageous",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "political_skill",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_vm_mars_low_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars; grade of its strength",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_vm_mars_lost_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars; grade of its strength",
+   "traits": [
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_mercury_full_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury; grade of its strength",
+   "traits": [
+    {
+     "key": "intelligent",
+     "tone": "+"
+    },
+    {
+     "key": "self_made",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_mercury_mid_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury; grade of its strength",
+   "traits": [
+    {
+     "key": "intelligent",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "close_to_family",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_pleasures",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_mercury_mid_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury; grade of its strength",
+   "traits": [
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_mercury_low_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury; grade of its strength",
+   "traits": [
+    {
+     "key": "reputation_loss",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_mercury_burnt_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury; grade of its strength",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_vm_mercury_full_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury; grade of its strength",
+   "traits": [
+    {
+     "key": "service_work",
+     "tone": "~"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_vm_mercury_mid_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury; grade of its strength",
+   "traits": [
+    {
+     "key": "virtuous",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "writing_skill",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_vm_mercury_low_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury; grade of its strength",
+   "traits": [
+    {
+     "key": "reputation_loss",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_vm_mercury_lost_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury; grade of its strength",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "easily_confused",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_jupiter_full_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter; grade of its strength",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_jupiter_mid_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter; grade of its strength",
+   "traits": [
+    {
+     "key": "business_minded",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "many_friends",
+     "tone": "+"
+    },
+    {
+     "key": "virtuous",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_jupiter_mid_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter; grade of its strength",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_jupiter_low_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter; grade of its strength",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_jupiter_burnt_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter; grade of its strength",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_vm_jupiter_full_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter; grade of its strength",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "influential",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_vm_jupiter_full_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter; grade of its strength",
+   "traits": [
+    {
+     "key": "strong_constitution",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_vm_jupiter_mid_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter; grade of its strength",
+   "traits": [
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "teacher",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_pleasures",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_vm_jupiter_low_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter; grade of its strength",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "less_religious",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_vm_jupiter_lost_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter; grade of its strength",
+   "traits": [
+    {
+     "key": "loss_of_position",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_venus_full_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus; grade of its strength",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "many_friends",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_venus_full_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus; grade of its strength",
+   "traits": [
+    {
+     "key": "married",
+     "tone": "+"
+    },
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_venus_mid_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus; grade of its strength",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_good_food",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_fine_things",
+     "tone": "+"
+    },
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_venus_mid_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus; grade of its strength",
+   "traits": [
+    {
+     "key": "gains_through_women",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_venus_low_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus; grade of its strength",
+   "traits": [
+    {
+     "key": "reputation_loss",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_venus_burnt_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus; grade of its strength",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_vm_venus_full_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus; grade of its strength",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_pleasures",
+     "tone": "+"
+    },
+    {
+     "key": "many_friends",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_vm_venus_full_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus; grade of its strength",
+   "traits": [
+    {
+     "key": "married",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_vm_venus_mid_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus; grade of its strength",
+   "traits": [
+    {
+     "key": "law_and_justice",
+     "tone": "+"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_vm_venus_low_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus; grade of its strength",
+   "traits": [
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_vm_venus_lost_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus; grade of its strength",
+   "traits": [
+    {
+     "key": "home_needs_care",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_saturn_full_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn; grade of its strength",
+   "traits": [
+    {
+     "key": "leadership",
+     "tone": "+"
+    },
+    {
+     "key": "owns_property",
+     "tone": "+"
+    },
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_saturn_full_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn; grade of its strength",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_saturn_mid_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn; grade of its strength",
+   "traits": [
+    {
+     "key": "service_work",
+     "tone": "~"
+    },
+    {
+     "key": "protective_work",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_saturn_mid_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn; grade of its strength",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_saturn_low_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn; grade of its strength",
+   "traits": [
+    {
+     "key": "theft_risk",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_ts_saturn_burnt_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn; grade of its strength",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_vm_saturn_full_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn; grade of its strength",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "lives_abroad",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_vm_saturn_mid_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn; grade of its strength",
+   "traits": [
+    {
+     "key": "service_work",
+     "tone": "~"
+    },
+    {
+     "key": "protective_work",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_vm_saturn_low_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn; grade of its strength",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_vm_saturn_lost_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn; grade of its strength",
+   "traits": [
+    {
+     "key": "works_for_others",
+     "tone": "~"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "theft_risk",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_hl_lagna_full_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Lagna; grade of its strength",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_hl_lagna_full_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Lagna; grade of its strength",
+   "traits": [
+    {
+     "key": "strong_constitution",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_hl_lagna_mid_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Lagna; grade of its strength",
+   "traits": [
+    {
+     "key": "works_for_others",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_hl_lagna_low_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Lagna; grade of its strength",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_7_hl_lagna_malefic_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Lagna; grade of its strength",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_sun_moon_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun, sub-period = Moon",
+   "traits": [
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "many_friends",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_sun_moon_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun, sub-period = Moon",
+   "traits": [
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_sun_mars_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun, sub-period = Mars",
+   "traits": [
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "many_friends",
+     "tone": "+"
+    },
+    {
+     "key": "owns_property",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_sun_mercury_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun, sub-period = Mercury",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "low_energy",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_sun_jupiter_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun, sub-period = Jupiter",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    },
+    {
+     "key": "many_friends",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_sun_jupiter_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun, sub-period = Jupiter",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_sun_venus_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun, sub-period = Venus",
+   "traits": [
+    {
+     "key": "reputation_loss",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_sun_saturn_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun, sub-period = Saturn",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "eye_trouble",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_moon_sun_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon, sub-period = Sun",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_moon_mars_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon, sub-period = Mars",
+   "traits": [
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_moon_mercury_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon, sub-period = Mercury",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "well_liked",
+     "tone": "+"
+    },
+    {
+     "key": "intelligent",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_moon_jupiter_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon, sub-period = Jupiter",
+   "traits": [
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "many_friends",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_moon_jupiter_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon, sub-period = Jupiter",
+   "traits": [
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_moon_venus_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon, sub-period = Venus",
+   "traits": [
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "gains_through_friends",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_moon_venus_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon, sub-period = Venus",
+   "traits": [
+    {
+     "key": "strong_constitution",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_moon_saturn_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon, sub-period = Saturn",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "low_energy",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_mars_sun_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars, sub-period = Sun",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "owns_property",
+     "tone": "+"
+    },
+    {
+     "key": "has_support",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_mars_sun_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars, sub-period = Sun",
+   "traits": [
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_mars_moon_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars, sub-period = Moon",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_mars_moon_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars, sub-period = Moon",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_mars_mercury_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars, sub-period = Mercury",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_mars_jupiter_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars, sub-period = Jupiter",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_mars_venus_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars, sub-period = Venus",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_mars_saturn_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars, sub-period = Saturn",
+   "traits": [
+    {
+     "key": "eye_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_mercury_sun_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury, sub-period = Sun",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "close_to_family",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_mercury_moon_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury, sub-period = Moon",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_mercury_mars_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury, sub-period = Mars",
+   "traits": [
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_mercury_jupiter_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury, sub-period = Jupiter",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_pleasures",
+     "tone": "+"
+    },
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_mercury_jupiter_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury, sub-period = Jupiter",
+   "traits": [
+    {
+     "key": "strong_constitution",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_mercury_venus_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury, sub-period = Venus",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_mercury_saturn_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury, sub-period = Saturn",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_jupiter_sun_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter, sub-period = Sun",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "many_friends",
+     "tone": "+"
+    },
+    {
+     "key": "religious",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_jupiter_sun_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter, sub-period = Sun",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_jupiter_moon_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter, sub-period = Moon",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_pleasures",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_jupiter_mars_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter, sub-period = Mars",
+   "traits": [
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_jupiter_mars_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter, sub-period = Mars",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_jupiter_mercury_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter, sub-period = Mercury",
+   "traits": [
+    {
+     "key": "reputation_loss",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_jupiter_venus_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter, sub-period = Venus",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_jupiter_saturn_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter, sub-period = Saturn",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_venus_sun_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus, sub-period = Sun",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_venus_moon_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus, sub-period = Moon",
+   "traits": [
+    {
+     "key": "gains",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_venus_moon_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus, sub-period = Moon",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "easily_confused",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_venus_mars_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus, sub-period = Mars",
+   "traits": [
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_venus_mercury_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus, sub-period = Mercury",
+   "traits": [
+    {
+     "key": "intelligent",
+     "tone": "+"
+    },
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_venus_mercury_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus, sub-period = Mercury",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_venus_jupiter_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus, sub-period = Jupiter",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_good_food",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "many_friends",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_venus_saturn_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus, sub-period = Saturn",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "influential",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_venus_saturn_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus, sub-period = Saturn",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_saturn_sun_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn, sub-period = Sun",
+   "traits": [
+    {
+     "key": "low_mood",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_saturn_moon_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn, sub-period = Moon",
+   "traits": [
+    {
+     "key": "low_mood",
+     "tone": "-"
+    },
+    {
+     "key": "low_energy",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_saturn_mars_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn, sub-period = Mars",
+   "traits": [
+    {
+     "key": "low_mood",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_saturn_mercury_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn, sub-period = Mercury",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "many_friends",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_saturn_mercury_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn, sub-period = Mercury",
+   "traits": [
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_saturn_jupiter_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn, sub-period = Jupiter",
+   "traits": [
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_saturn_jupiter_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn, sub-period = Jupiter",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_saturn_venus_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn, sub-period = Venus",
+   "traits": [
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_pleasures",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_8_saturn_venus_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn, sub-period = Venus",
+   "traits": [
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_sun_sun_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun, sub-period = Sun",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_sun_moon_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun, sub-period = Moon",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_sun_moon_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun, sub-period = Moon",
+   "traits": [
+    {
+     "key": "strong_constitution",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_sun_mars_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun, sub-period = Mars",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_sun_mars_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun, sub-period = Mars",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_sun_mercury_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun, sub-period = Mercury",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_sun_venus_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun, sub-period = Venus",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "religious",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_sun_venus_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun, sub-period = Venus",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_sun_saturn_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun, sub-period = Saturn",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_sun_nodes_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun, sub-period = Rahu and Ketu",
+   "traits": [
+    {
+     "key": "reputation_loss",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_moon_moon_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon, sub-period = Moon",
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_fine_things",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_moon_moon_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon, sub-period = Moon",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_moon_sun_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon, sub-period = Sun",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_moon_sun_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon, sub-period = Sun",
+   "traits": [
+    {
+     "key": "strong_constitution",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_moon_mars_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon, sub-period = Mars",
+   "traits": [
+    {
+     "key": "theft_risk",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_moon_mercury_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon, sub-period = Mercury",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_pleasures",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_moon_jupiter_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon, sub-period = Jupiter",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_fine_things",
+     "tone": "+"
+    },
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_moon_venus_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon, sub-period = Venus",
+   "traits": [
+    {
+     "key": "many_friends",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_fine_things",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_moon_venus_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon, sub-period = Venus",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_moon_saturn_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon, sub-period = Saturn",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "low_mood",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_moon_rahu_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon, sub-period = Rahu",
+   "traits": [
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_moon_ketu_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon, sub-period = Ketu",
+   "traits": [
+    {
+     "key": "famous",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_moon_ketu_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon, sub-period = Ketu",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_mars_mars_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars, sub-period = Mars",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_mars_sun_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars, sub-period = Sun",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_mars_sun_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars, sub-period = Sun",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_mars_moon_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars, sub-period = Moon",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "many_friends",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_mars_mercury_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars, sub-period = Mercury",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_mars_jupiter_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars, sub-period = Jupiter",
+   "traits": [
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "many_friends",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_mars_venus_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars, sub-period = Venus",
+   "traits": [
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_mars_saturn_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars, sub-period = Saturn",
+   "traits": [
+    {
+     "key": "hard_life",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_mars_rahu_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars, sub-period = Rahu",
+   "traits": [
+    {
+     "key": "loss_of_position",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_mars_ketu_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars, sub-period = Ketu",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_mercury_mercury_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury, sub-period = Mercury",
+   "traits": [
+    {
+     "key": "close_to_family",
+     "tone": "+"
+    },
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "well_liked",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_mercury_mercury_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury, sub-period = Mercury",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_mercury_sun_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury, sub-period = Sun",
+   "traits": [
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_mercury_moon_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury, sub-period = Moon",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_mercury_mars_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury, sub-period = Mars",
+   "traits": [
+    {
+     "key": "low_mood",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_mercury_jupiter_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury, sub-period = Jupiter",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_mercury_venus_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury, sub-period = Venus",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_fine_things",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_mercury_saturn_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury, sub-period = Saturn",
+   "traits": [
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_mercury_rahu_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury, sub-period = Rahu",
+   "traits": [
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_mercury_ketu_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury, sub-period = Ketu",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_jupiter_jupiter_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter, sub-period = Jupiter",
+   "traits": [
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "religious",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_jupiter_jupiter_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter, sub-period = Jupiter",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_jupiter_sun_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter, sub-period = Sun",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "guided_by_teacher",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_jupiter_moon_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter, sub-period = Moon",
+   "traits": [
+    {
+     "key": "gains",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_jupiter_mars_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter, sub-period = Mars",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "courageous",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_jupiter_mars_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter, sub-period = Mars",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_jupiter_mercury_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter, sub-period = Mercury",
+   "traits": [
+    {
+     "key": "close_to_parents",
+     "tone": "+"
+    },
+    {
+     "key": "many_friends",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_jupiter_mercury_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter, sub-period = Mercury",
+   "traits": [
+    {
+     "key": "strong_constitution",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_jupiter_venus_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter, sub-period = Venus",
+   "traits": [
+    {
+     "key": "depends_on_others",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_jupiter_saturn_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter, sub-period = Saturn",
+   "traits": [
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    },
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_jupiter_nodes_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter, sub-period = Rahu and Ketu",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "stretches_truth",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_venus_venus_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus, sub-period = Venus",
+   "traits": [
+    {
+     "key": "enjoys_fine_things",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_venus_venus_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus, sub-period = Venus",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_venus_sun_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus, sub-period = Sun",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_venus_moon_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus, sub-period = Moon",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_venus_mars_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus, sub-period = Mars",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_venus_mercury_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus, sub-period = Mercury",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "owns_property",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "wishes_fulfilled",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_venus_jupiter_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus, sub-period = Jupiter",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "virtuous",
+     "tone": "+"
+    },
+    {
+     "key": "religious",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_venus_saturn_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus, sub-period = Saturn",
+   "traits": [
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_venus_rahu_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus, sub-period = Rahu",
+   "traits": [
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_venus_ketu_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus, sub-period = Ketu",
+   "traits": [
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_saturn_saturn_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn, sub-period = Saturn",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "low_energy",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_saturn_sun_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn, sub-period = Sun",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_saturn_moon_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn, sub-period = Moon",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_saturn_mars_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn, sub-period = Mars",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "jealous",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_saturn_mercury_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn, sub-period = Mercury",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "fortunate",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_saturn_jupiter_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn, sub-period = Jupiter",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_saturn_venus_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn, sub-period = Venus",
+   "traits": [
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_saturn_venus_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn, sub-period = Venus",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_saturn_rahu_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn, sub-period = Rahu",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_saturn_ketu_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn, sub-period = Ketu",
+   "traits": [
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_rahu_rahu_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Rahu, sub-period = Rahu",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_rahu_rahu2_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Rahu, sub-period = Rahu",
+   "traits": [
+    {
+     "key": "reputation_loss",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_rahu_sun_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Rahu, sub-period = Sun",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_rahu_moon_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Rahu, sub-period = Moon",
+   "traits": [
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_rahu_mars_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Rahu, sub-period = Mars",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_rahu_mercury_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Rahu, sub-period = Mercury",
+   "traits": [
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_rahu_jupiter_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Rahu, sub-period = Jupiter",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "stretches_truth",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_rahu_venus_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Rahu, sub-period = Venus",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "low_mood",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_rahu_saturn_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Rahu, sub-period = Saturn",
+   "traits": [
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_ketu_ketu_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Ketu, sub-period = Ketu",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_ketu_sun_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Ketu, sub-period = Sun",
+   "traits": [
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_ketu_moon_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Ketu, sub-period = Moon",
+   "traits": [
+    {
+     "key": "gains",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_ketu_moon_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Ketu, sub-period = Moon",
+   "traits": [
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_ketu_mars_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Ketu, sub-period = Mars",
+   "traits": [
+    {
+     "key": "theft_risk",
+     "tone": "-"
+    },
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_ketu_mercury_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Ketu, sub-period = Mercury",
+   "traits": [
+    {
+     "key": "theft_risk",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_ketu_jupiter_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Ketu, sub-period = Jupiter",
+   "traits": [
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_ketu_jupiter_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Ketu, sub-period = Jupiter",
+   "traits": [
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_ketu_venus_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Ketu, sub-period = Venus",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_ketu_saturn_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Ketu, sub-period = Saturn",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_9_ketu_rahu_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Ketu, sub-period = Rahu",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_sun_sun_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun, sub-period = Sun",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_sun_moon_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun, sub-period = Moon",
+   "traits": [
+    {
+     "key": "gains",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_sun_moon_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun, sub-period = Moon",
+   "traits": [
+    {
+     "key": "strong_constitution",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_sun_mars_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun, sub-period = Mars",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "gains",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_sun_mars_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun, sub-period = Mars",
+   "traits": [
+    {
+     "key": "strong_constitution",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_sun_mercury_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun, sub-period = Mercury",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_sun_saturn_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun, sub-period = Saturn",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_sun_jupiter_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun, sub-period = Jupiter",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_sun_rahu_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun, sub-period = Rahu",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_sun_venus_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun, sub-period = Venus",
+   "traits": [
+    {
+     "key": "gains",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_sun_venus_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Sun, sub-period = Venus",
+   "traits": [
+    {
+     "key": "easily_confused",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_moon_moon_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon, sub-period = Moon",
+   "traits": [
+    {
+     "key": "gains",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_moon_moon_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon, sub-period = Moon",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_moon_mars_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon, sub-period = Mars",
+   "traits": [
+    {
+     "key": "business_minded",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_moon_mars_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon, sub-period = Mars",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_moon_mercury_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon, sub-period = Mercury",
+   "traits": [
+    {
+     "key": "gains",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_moon_mercury_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon, sub-period = Mercury",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_moon_saturn_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon, sub-period = Saturn",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "parent_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_moon_jupiter_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon, sub-period = Jupiter",
+   "traits": [
+    {
+     "key": "enjoys_fine_things",
+     "tone": "+"
+    },
+    {
+     "key": "gains",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_moon_rahu_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon, sub-period = Rahu",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_moon_venus_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon, sub-period = Venus",
+   "traits": [
+    {
+     "key": "gains",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_moon_venus_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon, sub-period = Venus",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_moon_sun_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon, sub-period = Sun",
+   "traits": [
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_fine_things",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_moon_sun_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Moon, sub-period = Sun",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_mars_mars_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars, sub-period = Mars",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_mars_mercury_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars, sub-period = Mercury",
+   "traits": [
+    {
+     "key": "gains",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_mars_mercury_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars, sub-period = Mercury",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_mars_saturn_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars, sub-period = Saturn",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_mars_jupiter_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars, sub-period = Jupiter",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "many_friends",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_mars_rahu_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars, sub-period = Rahu",
+   "traits": [
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    },
+    {
+     "key": "theft_risk",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_mars_venus_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars, sub-period = Venus",
+   "traits": [
+    {
+     "key": "theft_risk",
+     "tone": "-"
+    },
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_mars_sun_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars, sub-period = Sun",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "has_support",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "many_friends",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_mars_sun_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars, sub-period = Sun",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_mars_moon_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars, sub-period = Moon",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "has_support",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_mars_moon_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mars, sub-period = Moon",
+   "traits": [
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_mercury_mercury_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury, sub-period = Mercury",
+   "traits": [
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "intelligent",
+     "tone": "+"
+    },
+    {
+     "key": "gains",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_mercury_mercury_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury, sub-period = Mercury",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_mercury_saturn_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury, sub-period = Saturn",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "reputation_loss",
+     "tone": "-"
+    },
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_mercury_jupiter_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury, sub-period = Jupiter",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "gains",
+     "tone": "+"
+    },
+    {
+     "key": "many_friends",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_mercury_rahu_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury, sub-period = Rahu",
+   "traits": [
+    {
+     "key": "easily_confused",
+     "tone": "-"
+    },
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_mercury_venus_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury, sub-period = Venus",
+   "traits": [
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "gains",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_mercury_venus_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury, sub-period = Venus",
+   "traits": [
+    {
+     "key": "gains_through_women",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_mercury_sun_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury, sub-period = Sun",
+   "traits": [
+    {
+     "key": "close_to_family",
+     "tone": "+"
+    },
+    {
+     "key": "many_friends",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_mercury_sun_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury, sub-period = Sun",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_mercury_moon_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury, sub-period = Moon",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "low_energy",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_mercury_mars_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Mercury, sub-period = Mars",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_saturn_saturn_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn, sub-period = Saturn",
+   "traits": [
+    {
+     "key": "good_saver",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_saturn_saturn_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn, sub-period = Saturn",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_saturn_jupiter_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn, sub-period = Jupiter",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "religious",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_saturn_jupiter_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn, sub-period = Jupiter",
+   "traits": [
+    {
+     "key": "strong_constitution",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_saturn_rahu_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn, sub-period = Rahu",
+   "traits": [
+    {
+     "key": "theft_risk",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_saturn_venus_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn, sub-period = Venus",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "gains_through_friends",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_saturn_venus_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn, sub-period = Venus",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_saturn_sun_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn, sub-period = Sun",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_saturn_moon_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn, sub-period = Moon",
+   "traits": [
+    {
+     "key": "gains",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_saturn_moon_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn, sub-period = Moon",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_saturn_mars_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn, sub-period = Mars",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_saturn_mercury_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Saturn, sub-period = Mercury",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_jupiter_jupiter_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter, sub-period = Jupiter",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_jupiter_jupiter_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter, sub-period = Jupiter",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_jupiter_rahu_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter, sub-period = Rahu",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_jupiter_venus_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter, sub-period = Venus",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_jupiter_sun_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter, sub-period = Sun",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_jupiter_sun_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter, sub-period = Sun",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_jupiter_moon_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter, sub-period = Moon",
+   "traits": [
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_jupiter_mars_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter, sub-period = Mars",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_jupiter_mars_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter, sub-period = Mars",
+   "traits": [
+    {
+     "key": "strong_constitution",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_jupiter_mercury_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter, sub-period = Mercury",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_jupiter_mercury_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter, sub-period = Mercury",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_jupiter_saturn_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Jupiter, sub-period = Saturn",
+   "traits": [
+    {
+     "key": "easily_confused",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_rahu_rahu_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Rahu, sub-period = Rahu",
+   "traits": [
+    {
+     "key": "theft_risk",
+     "tone": "-"
+    },
+    {
+     "key": "reputation_loss",
+     "tone": "-"
+    },
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_rahu_venus_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Rahu, sub-period = Venus",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_rahu_sun_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Rahu, sub-period = Sun",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_rahu_moon_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Rahu, sub-period = Moon",
+   "traits": [
+    {
+     "key": "reputation_loss",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_rahu_mars_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Rahu, sub-period = Mars",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_rahu_mercury_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Rahu, sub-period = Mercury",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_rahu_saturn_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Rahu, sub-period = Saturn",
+   "traits": [
+    {
+     "key": "reputation_loss",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_rahu_jupiter_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Rahu, sub-period = Jupiter",
+   "traits": [
+    {
+     "key": "many_friends",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_rahu_jupiter_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Rahu, sub-period = Jupiter",
+   "traits": [
+    {
+     "key": "ups_and_downs",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_venus_venus_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus, sub-period = Venus",
+   "traits": [
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_venus_venus_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus, sub-period = Venus",
+   "traits": [
+    {
+     "key": "strong_constitution",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_venus_sun_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus, sub-period = Sun",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "hardworking",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_venus_sun_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus, sub-period = Sun",
+   "traits": [
+    {
+     "key": "strong_constitution",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_venus_moon_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus, sub-period = Moon",
+   "traits": [
+    {
+     "key": "gains",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_venus_moon_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus, sub-period = Moon",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_venus_mars_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus, sub-period = Mars",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_venus_mercury_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus, sub-period = Mercury",
+   "traits": [
+    {
+     "key": "enjoys_fine_things",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_venus_mercury_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus, sub-period = Mercury",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_venus_saturn_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus, sub-period = Saturn",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "gains",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_venus_jupiter_g": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus, sub-period = Jupiter",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "gains",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "wishes_fulfilled",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_7_10_venus_rahu_h": {
+   "domain": "method",
+   "maps_to": "engine/year_periods.py:period_lines",
+   "status": "not_built",
+   "needs": "running year period = Venus, sub-period = Rahu",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
      "tone": "-"
     }
    ],

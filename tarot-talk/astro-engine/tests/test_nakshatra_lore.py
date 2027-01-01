@@ -433,5 +433,52 @@ check("every planet has a line from each book", all(any(x["planet"] == p and b i
 check("no death, birth or marriage forecast is shown", not [r["id"] for r in json.load(open(os.path.join(ROOT, "rules", "corpus", "hayanaratna.json")))["rules"]
       if r["id"].startswith("hayanaratna_6_") and r["advise"] and __import__("re").search(r"\bdeath|\bdies\b|child is born|children come|children increase|happiness from children, money|a spouse|spouse is found|wedding takes|good health|pregnan", r["content"])])
 
+# 1 Jan 2027: Hayanaratna 7 (periods inside the year), the text's own examples
+import year_periods as _YP
+from datetime import datetime as _DT, date as _DA
+_dms = lambda d, m=0, s=0: d + m / 60 + s / 3600
+_near = lambda got, want, tol=0.02: len(got) == len(want) and all(a == p and abs(x - y) <= tol for (a, x), (p, y) in zip(got, want))
+_ex = {"Mercury": _dms(2, 18, 24), "Sun": _dms(9, 36, 59), "Venus": _dms(16, 36, 26), "Jupiter": _dms(19, 23, 37), "Mars": _dms(19, 57, 8), "Saturn": _dms(21, 57, 3), "Moon": _dms(28, 16, 31)}
+_raw = __import__("points_more").patyayini(_ex, _dms(8, 53, 2), _DT(2000, 1, 1)); _tot = sum(x["days"] for x in _raw)
+check("patyayini example 7.1", _near([(x["lord"], x["days"] / _tot * 360) for x in _raw], [("Mercury", 29.37), ("Lagna", 83.74), ("Sun", 9.33), ("Venus", 89.01), ("Jupiter", 35.48), ("Mars", 7.11), ("Saturn", 25.45), ("Moon", 80.52)], 0.1))
+check("aspect periods example 7.3", _near(_YP.aspect_periods({"Saturn": 10, "Moon": 40, "Sun": 50, "Jupiter": 20, "Mercury": 30}), [("Sun", 120), ("Moon", 96), ("Mercury", 72), ("Jupiter", 48), ("Saturn", 24)])
+      and _near(_YP.aspect_periods({"Sun": 40, "Mars": 25, "Venus": 15, "Moon": 10}, 30), [("Sun", 13.33), ("Mars", 8.33), ("Venus", 5), ("Moon", 3.33)]))
+_sv = 360 / 7
+check("hour periods example 7.4", _near(_YP.hour_periods("Venus", _dms(3, 3)), [("Mercury", _dms(40, 6, 51)), ("Moon", _sv), ("Saturn", _sv), ("Jupiter", _sv), ("Mars", _sv), ("Sun", _sv), ("Venus", _sv), ("Mercury", _dms(11, 18, 51))]))
+check("hadda periods example 7.5", _near(_YP.hadda_periods(120 + _dms(8, 53, 10)), [("Venus", _dms(25, 22)), ("Saturn", 84), ("Mercury", 72), ("Mars", 72), ("Jupiter", 72), ("Venus", _dms(34, 38))]))
+_HT = """Ju 72 Ve 72 Me 96 Ma 60 Sa 60/Ve 96 Me 72 Ju 96 Sa 60 Ma 36/Me 72 Ve 72 Ju 60 Ma 84 Sa 72/Ma 84 Ve 72 Me 72 Ju 84 Sa 48/Ju 72 Ve 60 Sa 84 Me 72 Ma 72/Me 84 Ve 120 Ju 48 Ma 84 Sa 24
+Sa 72 Me 96 Ju 84 Ve 84 Ma 24/Ma 84 Ve 48 Me 96 Ju 60 Sa 72/Ju 144 Ve 60 Me 48 Ma 60 Sa 48/Me 84 Ju 84 Ve 96 Sa 48 Ma 48/Me 84 Ve 72 Ju 84 Ma 60 Sa 60/Ve 144 Ju 48 Me 36 Ma 108 Sa 24""".replace("\n", "/").split("/")
+check("hadda table 7.5, all twelve signs", all(" ".join(f"{p[:2]} {d:.0f}" for p, d in _YP.hadda_periods(30 * i)) == _HT[i] for i in range(12)))
+check("natural periods example 7.6", _near(_YP.natural_periods("Mars", 240 + _dms(19, 57, 8)), [("Mars", _dms(2, 0, 35)), ("Mercury", 27), ("Venus", 60), ("Jupiter", 54), ("Sun", 60), ("Saturn", 150), ("Moon", 3), ("Mars", _dms(3, 59, 25))]))
+_ro = 40 + 40 / 3 * 2 / 3      # Rohini, 40 of 60 ghatis gone; the eighth year
+check("mudda example 7.9", _near(_YP.mudda(_ro, 7), [("Venus", 20), ("Sun", 18), ("Moon", 30), ("Mars", 21), ("Rahu", 54), ("Jupiter", 48), ("Saturn", 57), ("Mercury", 51), ("Ketu", 21), ("Venus", 40)]))
+check("mudda first years 7.9", [_YP.mudda(_ro, n)[0][0] for n in (0, 1, 2)] == ["Moon", "Mars", "Rahu"])
+check("mudda sub-periods table 7.9", _near(_YP.mudda_subs("Moon")[:3], [("Moon", 4), ("Mars", 2.5), ("Rahu", 3.5)]) and _near(_YP.mudda_subs("Venus")[-1:], [("Ketu", 5)]) and all(abs(sum(x for _, x in _YP.mudda_subs(p)) - d) < 1e-9 for p, d in _YP.MUDDA))
+check("Balarama example 7.10", _near(_YP.balarama(280 / 3 + 40 / 3 * 0.2), [("Sun", 9), ("Moon", 50), ("Mars", 26.67), ("Mercury", 56.67), ("Saturn", 33.33), ("Jupiter", 63.33), ("Rahu", 40), ("Venus", 70), ("Sun", 11)]))
+check("Balarama stars", [_YP.balarama(x)[0][0] for x in (67, 121, 161, 214, 254, 278, 281, 294, 334, 0, 27, 66)] == ["Sun", "Moon", "Mars", "Mercury", "Saturn", "Saturn", "Saturn", "Jupiter", "Rahu", "Rahu", "Venus", "Venus"])
+check("Mahadeva stars", [_YP.mahadeva(k * 40 / 3 + 1)[0][0] for k in (5, 7, 8, 11, 14, 17, 20, 23, 26, 1, 2, 4)] == ["Sun", "Sun", "Moon", "Mars", "Rahu", "Jupiter", "Saturn", "Mercury", "Ketu", "Ketu", "Venus", "Venus"])
+check("every system fills the year", all(abs(sum(d for _, d in x) - 360) < 1e-6 for l in range(0, 360, 7) for x in (_YP.mudda(l, 5), _YP.mahadeva(l), _YP.balarama(l), _YP.hadda_periods(l), _YP.hour_periods("Sun", l / 6), _YP.natural_periods("Venus", l))))
+check("lagna period by decanate", [_YP.lagna_period_tone(x) for x in (5, 15, 25, 35, 45, 55, 65, 75, 85)] == ["good", "middling", "poor", "bad", "good", "neutral", "bad", "middling", "good"])
+check("which system", _YP.systems_to_use({}) == ["tasira"] and _YP.systems_to_use({"moon": True, "birth_moon_lord": True}) == ["natural", "mudda"] and _YP.systems_to_use({}, 0) == ["house tasira"]
+      and _YP.systems_to_use({"moon": True}, 7) == ["tasira", "natural"] and _YP.systems_to_use({k: True for k in ("least_degrees", "lagna", "hour_lord", "hadda_lord", "moon", "birth_moon_lord", "year_moon_lord")}, 3) == ["tasira"])
+for _yy in range(2001, 2012):
+    _s0 = _DT.fromisoformat(_AN.varshaphal(_b, _yy)["return_moment_local"]); _n0 = _DT.fromisoformat(_AN.varshaphal(_b, _yy + 1)["return_moment_local"])
+    _m0, _m1 = _AN.mudda_dasha(_b, _yy, _s0), _AN.mudda_dasha(_b, _yy, _s0, "balance")
+    _moon = next(p["longitude"] for p in _AN.vedic_chart(_b)["planets"] if p["name"] == "Moon")
+    check(f"mudda fills the year {_yy}", all(abs((_DA.fromisoformat(m[-1]["end"]) - _n0.date()).days) <= 1 and all(p["end"] == q["start"] for p, q in zip(m, m[1:])) for m in (_m0, _m1)))
+    check(f"mudda two ways agree {_yy}", _near([(x["lord"], x["days"]) for x in _m1], _YP.mudda(_moon, _yy - _b.year)) and _m0[0]["lord"] == _m1[0]["lord"] == _m1[-1]["lord"])
+_h7 = {r["id"]: r for r in json.load(open(os.path.join(ROOT, "rules", "corpus", "hayanaratna.json")))["rules"] if r["id"].startswith("hayanaratna_7_")}
+_has = lambda k: any(i in _h7 for i in (k + "_g", k + "_h"))
+_sevn = ["sun", "moon", "mars", "mercury", "jupiter", "venus", "saturn"]
+check("period results complete", all(_has(f"hayanaratna_7_7_{a}_{p}_{g}") for p in _sevn for a, gs in (("ts", ("full", "mid", "low", "burnt")), ("vm", ("full", "mid", "low", "lost"))) for g in gs))
+check("sub-period results complete", all(_has(f"hayanaratna_7_8_{p}_{q}") for p in _sevn for q in _sevn if p != q) and all(_has(f"hayanaratna_7_10_{p}_{q}") for p, _, _ in [(x[0].lower(), 0, 0) for x in _YP.BALARAMA] for q in [x[0].lower() for x in _YP.BALARAMA]))
+check("every period and sub-period reads", all(_YP.period_lines(p, 3 * k + 1, include_held=True) for p in _YP.HALF_GOOD for k in range(5))
+      and all(_YP.period_lines(p, 10, sub=q, system="patyayini", include_held=True) for p in _YP.HALF_GOOD for q in _YP.HALF_GOOD))
+check("lagna and second Rahu lines are reached", _YP.period_lines("Lagna", 13) and len(_YP.period_lines("Rahu", sub="Rahu", system="mudda", include_held=True)) == 2 and not _YP.period_lines("Saturn", 3, house=11))
+_pl = _YP.period_lines("Saturn", 5.5, house=11)
+check("weak planet in a helping house gives half", [x["half"] for x in _pl] == [True] and not _YP.period_lines("Saturn", 5.5, house=8) and "sub" not in _pl[0])
+check("held period lines stay held", all(not x["held"] for p in _YP.HALF_GOOD for x in _YP.period_lines(p, 13)) and any(x["held"] for x in _YP.period_lines("Venus", 13, include_held=True)))
+check("no death, birth, marriage or illness line is shown", not [i for i, r in _h7.items() if r["advise"] and i.endswith("_g") and __import__("re").search(r"\bdeath|child|wife|women|illness|disease|enem|good health|robber|daughter", r["content"])])
+
 print("FAIL\n" + "\n".join(fails) if fails else f"nakshatra lore: all checks passed")
 sys.exit(1 if fails else 0)
