@@ -180,6 +180,10 @@ def main(argv=None):
                       "rulebook": dict(cn.get("rulebook") or {}, areas={k: v for k, v in ((cn.get("rulebook") or {}).get("areas") or {}).items()
                                                                        if k in _area_keys(pr.get("areas"))})},
     }
+    # 6. owner, 1 Jan 2027: all 22 checks behind every report; no data file is written unless every check ran
+    import full_check as FC
+    out["full_check"] = FC.require(FC.for_report(b, a.today))
+    print("private check sheet:", FC.write_sheet(out["full_check"], a.out))
     blob = json.dumps(out, ensure_ascii=False, sort_keys=True, indent=1, default=str)
     out_hash = hashlib.sha256(blob.encode()).hexdigest()[:16]
     with open(a.out, "w") as f:

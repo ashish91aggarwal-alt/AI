@@ -163,3 +163,10 @@ balance rules as every other prayer or daan (prayer_ok, daan_ok, two-prayer cap)
 | `padmini_build.py` | `scaffold` (the template as a TODO skeleton), `check` (the gate) and `render` (Markdown in a fixed layout) |
 | `TEMPLATE.md` | The report's fixed shape and the rules for filling it (no readings or verses in it) |
 | `test_padmini.py` | Gate tests. They need the private example, and skip without it: `PADMINI_EXAMPLE=... python -m pytest tarot-talk/padmini/test_padmini.py` |
+
+## All 22 checks (Ashish, 1 Jan 2027)
+
+Every run also works through the 22 checks of `astro-engine/engine/full_check.py` for each life area. No report is written if one is missing.
+The private sheet `<report>.22-checks.md` is saved beside the output: read it before writing, use what bears on each point, and never let a
+reading stand against a clear majority of the checks without saying so. The sheet is for Ashish and Sakshi, never for a client. It names what is
+still needed (the person's past events). The other person's chart is added only when the question is about them.

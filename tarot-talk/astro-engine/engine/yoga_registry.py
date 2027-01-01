@@ -282,7 +282,7 @@ def _more_points(b):
 def _engine_yogas(key):
     import report_pack as R
     b = BirthData(*key)
-    return tuple((y["name"], tuple(y.get("members") or []), y.get("why", ""), y.get("level", "")) for y in R.pack(b, datetime(2026, 1, 1))["yogas"])
+    return tuple((y["name"], tuple(y.get("members") or []), y.get("why", ""), y.get("level", "")) for y in R.pack(b, datetime(2026, 1, 1), yogas_only=True)["yogas"])
 
 
 def register(b: BirthData, on: str, male: bool = True) -> dict:

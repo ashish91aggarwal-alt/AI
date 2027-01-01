@@ -85,3 +85,10 @@ planets in 8/12), each with the periods of that planet; every sub-period marked 
 
 Pages: the answer (job or own work per main period, best and hardest periods), main periods, timeline, buying months,
 family and child dates, money map, money by period, remedies, health body areas and tests, and where each line comes from. The `path` gate profile adds: no rupee forecasts, no planet page.
+
+## All 22 checks (Ashish, 1 Jan 2027)
+
+Every run also works through the 22 checks of `astro-engine/engine/full_check.py` for each life area. No report is written if one is missing.
+The private sheet `<report>.22-checks.md` is saved beside the output: read it before writing, use what bears on each point, and never let a
+reading stand against a clear majority of the checks without saying so. The sheet is for Ashish and Sakshi, never for a client. It names what is
+still needed (the person's past events). The other person's chart is added only when the question is about them.

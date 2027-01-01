@@ -123,7 +123,10 @@ if __name__ == "__main__":
         sp = json.load(open(x.role_json))
         roles += sp if isinstance(sp, list) else [sp]
     R = RA.assess(b, x.today, roles)
+    import full_check as FC         # owner, 1 Jan 2027: all 22 checks behind every report
+    fc = FC.require(FC.for_report(b, x.today, ("career_job", "business", "money_income", "savings_retention", "debt_loans")))
     open(x.out, "w").write(md(R))
+    print("private check sheet:", FC.write_sheet(fc, x.out))
     if x.json:
         json.dump(R, open(x.json, "w"), indent=1, default=str)
     print("wrote", x.out)

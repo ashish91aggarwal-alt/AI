@@ -203,7 +203,10 @@ def main(argv=None):
     if a.cmd == "data":
         y, m, dd = map(int, a.date.split("-")); hh, mm = map(int, a.time.split(":"))
         D = SR.S.read(SR.BirthData(y, m, dd, hh, mm, a.tz, a.lat, a.lon), a.today, gender=a.gender)
+        import full_check as FC         # owner, 1 Jan 2027: all 22 checks behind every report
+        fc = FC.require(FC.for_report(SR.BirthData(y, m, dd, hh, mm, a.tz, a.lat, a.lon), a.today))
         _write(a.out, json.dumps(D, ensure_ascii=False, sort_keys=True, default=str))
+        print("private check sheet:", FC.write_sheet(fc, a.out))
         return 0
     D = json.load(open(a.data, encoding="utf-8"))
     if a.cmd == "todo":

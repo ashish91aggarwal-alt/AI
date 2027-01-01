@@ -250,3 +250,11 @@ After testing (see data/public/README.md) the engine is NOT used for dated predi
 - `remedy_answer.answer(text, birth)` now adds a "home and number links" block.
 - `python3 engine/mulank_series.py [--json]` prints the 9-reel "Mulank ke upay, reason ke saath" data.
 These links are for content and remedies. They were not tested as predictors.
+
+## Full check (1 Jan 2027)
+
+`engine/full_check.py` runs the fixed list of 22 checks for one life area and returns one row per check (done or failed, what it shows, which way
+it leans, which planet it rests on). `ask.py` attaches it to every answer with a birth chart (table for the astrologer; the client sees one line,
+only when a clear majority goes against the verdict). Report builders call `for_report` and `require`, which refuses to go on when a check is
+missing. Leans use plain thresholds written in the file, not fitted to outcomes, and never change a verdict. `rules/full_check_base.json` holds
+house scores of 1,000 random charts (`--build-base` rebuilds it; do so after a change to house scoring in `analysis.py`).

@@ -435,7 +435,10 @@ def main():
     if os.path.abspath(a.out).startswith(REPO + os.sep): sys.exit("refused: client output must stay outside the repo")
     y, m, dd = map(int, a.date.split("-")); hh, mm = map(int, a.time.split(":"))
     b = BirthData(y, m, dd, hh, mm, a.tz, a.lat, a.lon)
-    c = build(b, json.load(open(a.pack)), json.load(open(a.plan)), a.today)
+    pk = json.load(open(a.pack))
+    import full_check as FC         # owner, 1 Jan 2027: no plan from a pack made without all 22 checks
+    FC.require(pk.get("full_check"))
+    c = build(b, pk, json.load(open(a.plan)), a.today)
     json.dump(c, open(a.out, "w"), ensure_ascii=False, indent=1)
     print(a.out, len(c["pages"]), "pages,", len(c["trace"]), "traced lines")
 

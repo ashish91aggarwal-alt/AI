@@ -60,6 +60,13 @@ It is added to `team/roles.json` and every other session sees it at its next sta
 
 ## Rules that always hold
 
+- **All 22 checks, every time** (Ashish, 1 Jan 2027): every question put to the astro engine and every report considers the full list:
+  dispositor, house lords, navamsa, yogas, running period, opposite rules, planet strength, occupants, aspects, house strength, role for the
+  lagna, karaka, from Moon and Sun, nakshatra, topic varga, transits, second method, reality check, yearly chart, second dasha, finer planet
+  condition, muhurta. The other person's chart is added only when the question is about that person. Run
+  `python3 astro-engine/engine/full_check.py --date .. --time .. --lat .. --lon .. --area <life area> --today ..` (report builders and `ask.py` run
+  it themselves and stop if a check is missing). Read the table, weigh it, say which checks go against the answer, count one fact once, and end
+  with one line on what was not checked. A chart answered by hand follows the same list.
 - Reply to the owner (Ashish) in simple, short text. Times in IST.
 - Every decision that will be shown or posted gets an independent review by a separate session or helper; nobody approves their own work.
 - Instagram is looked at only through the built-in browser on the owner's PC, view only, slowly, and all viewing stops at the first warning.

@@ -641,7 +641,8 @@ def v5_deep(b, today, debt=False, live=None, parallel=True) -> dict:
 
 
 def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str | None = None, live=None, debt: bool = False,
-         deep: bool = False) -> dict:
+         deep: bool = False, yogas_only: bool = False) -> dict:
+    """yogas_only: stop after the yoga list, which reads nothing computed later (yoga_registry needs only that; the full pack took ~20 s)"""
     on = today.date().isoformat()
     v5h = v5_start(b, today, debt, live) if deep else None   # runs beside the rest of the pack (deep only from the CLI:
     # yoga_registry calls pack() inside summary_engine, so a default of True would start workers inside workers)
@@ -678,7 +679,7 @@ def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str
                  "ishta_kashta": ik[p]["net"] if p in ik else None}
     # the weighed book rules nudge each planet's net effect (capped at 0.3 either way), so the planet cards,
     # helper / pressure and the remedy choice all read the books too (17 Dec 2026)
-    coded = _safe_coded(v, gender, bts["lagna_stable"], today.date() if hasattr(today, "date") else None, b)
+    coded = {} if yogas_only else _safe_coded(v, gender, bts["lagna_stable"], today.date() if hasattr(today, "date") else None, b)
     for p in PL:
         zb = (coded.get("planets") or {}).get(p, {}).get("z", 0.0) or 0.0
         nudge = max(-0.3, min(0.3, 0.1 * zb))
@@ -737,6 +738,8 @@ def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str
     if sign_of["Moon"] == sign_of["Mars"]:
         add("Chandra-Mangal", "चंद्र-मंगल", ["Moon", "Mars"], "Moon and Mars together",
             0.3 * min(P["Moon"]["S"], P["Mars"]["S"]), "classical", "good")
+    if yogas_only:
+        return {"yogas": ys}
 
     # ---------- classical verse gists (Phaladeepika 18 conjunctions, 20 dasha), softened and fear-filtered
     from texts import conj_text, dasha_text, client_text
@@ -903,6 +906,7 @@ def main(argv=None):
     ap.add_argument("--story", default=None, help="path to a private file with the client's life events (life_story.py format)")
     ap.add_argument("--no-deep", action="store_true", help="leave out the v5 layer (summary windows, KP, muhurta...): for scopes that do not print it")
     ap.add_argument("--live", default=None, help="lat,lon,tz,name of where the person lives now (start-day times)")
+    ap.add_argument("--sheet-for", default=None, help="path of the report; the private 22-check sheet is written beside it")
     a = ap.parse_args(argv)
     y, m, d = map(int, a.date.split("-")); hh, mm = map(int, a.time.split(":"))
     b = BirthData(y, m, d, hh, mm, a.tz, a.lat, a.lon)
@@ -916,6 +920,10 @@ def main(argv=None):
         out["story"] = LS.read(b, open(a.story).read() if a.story and os.path.exists(a.story) else "", today.date().isoformat(), a.debt)
     except Exception as e:  # noqa: BLE001
         out["story"] = {"error": str(e)}
+    import full_check as FC         # owner, 1 Jan 2027: all 22 checks in every report (here, not in pack(): yoga_registry calls pack())
+    out["full_check"] = FC.for_report(b, today.date().isoformat(), live=live)
+    if a.sheet_for and out["full_check"]["complete"]:
+        out["full_check"]["sheet"] = FC.write_sheet(out["full_check"], a.sheet_for)
     print(json.dumps(out, ensure_ascii=False, default=str))
 
 
