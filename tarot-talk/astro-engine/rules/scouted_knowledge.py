@@ -138,6 +138,15 @@ ADOPTED = [
   "Romaka and Balabhadra's rule, Hayanaratna 6.10, p.699", "text reading", "engine/year_houses.py travel_direction"),
  ("hayanaratna_ch6", "A", "Hayanaratna chapter 6, the twelve houses of the year chart, read in full: money, siblings, home, children, partner, travel, work, gains and spending; death, illness, birth, marriage and war forecasts are held back; most lord links wait for year-chart condition words",
   "Hayanaratna 6.1-6.13 (Gansten 2020, CC BY 4.0)", "corpus reading", "rules/corpus/hayanaratna.json, rules/coded/hayanaratna.json"),
+ # 1 Jan 2027 daily run
+ ("year_period_systems", "A", "A year can be divided among the planets in many ways: by degree differences, aspect strength, the houses, planetary hours, the lagna's haddas, natural days, the birth star (mudda) or the Moon's star at the year's start (Balarama); the text uses the one whose own mark is strong",
+  "Hayanaratna 7.1-7.6, 7.9-7.11, p.743-881 (Gansten 2020), with worked examples", "text reading", "engine/year_periods.py (house periods not coded); not tested as timing"),
+ ("mudda_first_period_balance", "A", "The first mudda period of a year is cut by the part of the birth star the Moon had crossed at birth, and the crossed part closes the year",
+  "Tajikamuktavali 82-86 and tippani in Hayanaratna 7.9, p.841-845", "text reading", "engine/annual.py mudda_dasha way='balance' (fallback, rules/variants.py mudda_balance)"),
+ ("mudda_dates_fill_the_year", "A", "The 360 days of the year periods are solar days, so their dates must be stretched to the calendar year; before this the last five days before each birthday had no mudda period",
+  "Hayanaratna 7.1 and 7.5, p.747-753, 801", "text reading", "engine/annual.py mudda_dasha SOLAR_DAY"),
+ ("hayanaratna_ch7", "A", "Hayanaratna chapter 7, the periods inside the year, read in full: what each planet's period gives at four strengths (two books) and its sub-periods in three systems; hard, health, birth, marriage and rival halves are held back",
+  "Hayanaratna 7.1-7.11 (Gansten 2020, CC BY 4.0)", "corpus reading", "rules/corpus/hayanaratna.json, rules/coded/hayanaratna.json, engine/year_periods.py period_lines"),
 ]
 
 # Already in the engine before scouting (counted, nothing to add)
@@ -182,6 +191,8 @@ KNOWN = [
  # 28 Dec 2026 daily run
  ("sampat_tara_wealth", "Sampat, the 2nd, 11th and 20th star from the birth star, is the wealth star of the nine; all three share one star lord", "engine/nakshatra_lore.py navatara (officiallovegautam DfUbvpNzGy2)"),
  ("samudrika_mark_lists", "Fish, umbrella, lotus, flag, plough and like marks on palm or sole as signs of rank and wealth", "Brihat Samhita 68-70 and Samudrik Bhagya in rules/corpus; Bhava Kutuhalam 8 says much the same"),
+ # 1 Jan 2027 daily run
+ ("tenth_lord_star_and_house", "The star lord of the 10th lord colours the work and its house the place (10th lord in a star of Mercury in the 8th: research, insurance, accounts, writing; in a star of Rahu in the 1st: technology, online work, abroad, advice)", "the star-lord part is in engine/kp.py, relations.py; the house as the place of the remedy is this teacher's own (officiallovegautam DhkRUHnzFNl)"),
 ]
 
 # Not adopted, with the reason (so the daily run does not pick them up again)
@@ -225,4 +236,6 @@ REJECTED = [
  ("sampat_lord_100_wealth", "'Worship the deity of your Sampat star's lord and you will 100% build great wealth': a guarantee; the worship itself went to the remedy scout"),
  ("deity_table_venus_ganesha", "The reel's deity table gives Venus to Ganesha and Mercury to Lakshmi; ours keeps Venus with Lakshmi and Mercury with Vishnu or Ganesha (rules/remedy_universe.py PLANET); no source given in the reel"),
  ("womens_body_marks", "Bhava Kutuhalam 10 judges a woman's worth, conduct, fertility and her husband's life by her body: recorded as held back, never used; the symbolic marriage rite in 10.125-127 is not advised either"),
+ # 1 Jan 2027 daily run
+ ("remedy_only_by_star", "'A remedy gives fruit only when done by the planet's nakshatra': an absolute with no text found; our books give remedies by planet, period and house too. The tree and service acts went to the remedy scout (officiallovegautam DhkRUHnzFNl)"),
 ]

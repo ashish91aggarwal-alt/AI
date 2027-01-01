@@ -108,7 +108,14 @@ def varshaphal(b: BirthData, year: int, lat=None, lon=None, tz=None) -> dict:
             "source": "Tajika Neelakanthi", "status": "built: year lord from five candidates incl. tri-rashi pati, chosen by the Tajika texts' own pancha-vargiya bala; Tajika aspects with deeptamsa orbs"}
 
 
-def mudda_dasha(b: BirthData, year: int, start_local: datetime) -> list:
+SOLAR_DAY = 365.25875 / 360   # the 360 "solar days" of a year chart in calendar days (Hayanaratna 7.1, 7.5)
+
+
+def mudda_dasha(b: BirthData, year: int, start_local: datetime, way: str = "engine") -> list:
+    """The year's periods from the birth star and the completed years (Hayanaratna 7.9). way "engine": every period whole, from the
+    birthday on; way "balance" (fallback, rules/variants.py mudda_balance): the first one is cut by the part of the birth star the
+    Moon had crossed and its past part closes the year. "days" are the text's 360 solar days; the dates are stretched to
+    the calendar year since 1 Jan 2027 (before, the last five days of the year had no period)."""
     natal = vedic_chart(b)
     moon = next(p for p in natal["planets"] if p["name"] == "Moon")
     age = year - b.year
@@ -116,13 +123,16 @@ def mudda_dasha(b: BirthData, year: int, start_local: datetime) -> list:
     r = (moon["nakshatra_no"] + age - 2) % 9
     first = seq[r - 1] if r else "Venus"
     i0 = DASHA_ORDER.index(first)
+    parts = [(DASHA_ORDER[(i0 + k) % 9], DASHA_YEARS[DASHA_ORDER[(i0 + k) % 9]] * 3) for k in range(9)]
+    gone = (moon["longitude"] % NAK_SPAN) / NAK_SPAN
+    if way == "balance" and gone > 0:
+        whole = parts[0][1]
+        parts = [(first, round(whole * (1 - gone), 2))] + parts[1:] + [(first, round(whole * gone, 2))]
     t, out = start_local, []
-    for k in range(9):
-        l = DASHA_ORDER[(i0 + k) % 9]
-        days = DASHA_YEARS[l] * 3
-        out.append({"lord": l, "days": days, "start": t.date().isoformat(),
-                    "end": (t + timedelta(days=days)).date().isoformat()})
-        t += timedelta(days=days)
+    for l, days in parts:
+        end = t + timedelta(days=days * SOLAR_DAY)
+        out.append({"lord": l, "days": days, "start": t.date().isoformat(), "end": end.date().isoformat()})
+        t = end
     return out
 
 
