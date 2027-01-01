@@ -108,5 +108,8 @@ if __name__ == "__main__":
     y, m, d = map(int, a.date.split("-")); hh, mm = map(int, a.time.split(":"))
     b = BirthData(y, m, d, hh, mm, a.tz, a.lat, a.lon)
     on = a.today or date.today().isoformat()
+    import full_check as FC         # owner, 1 Jan 2027: all 22 checks behind every report
+    fc = FC.require(FC.for_report(b, on))
+    print("private check sheet:", FC.write_sheet(fc, a.out))
     open(a.out, "w").write(render(a.name, RP.build(b, on), on))
     print("wrote", a.out)

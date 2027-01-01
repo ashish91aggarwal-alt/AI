@@ -137,7 +137,10 @@ if __name__ == "__main__":
     intake = json.load(open(x.intake)) if x.intake else {}
     intake.setdefault("name", x.name)
     out = pack(BirthData(y, m, d, hh, mm, x.tz, x.lat, x.lon), intake, x.today)
+    import full_check as FC         # owner, 1 Jan 2027: all 22 checks behind every report
+    out["full_check"] = FC.require(FC.for_report(BirthData(y, m, d, hh, mm, x.tz, x.lat, x.lon), x.today))
     os.makedirs(os.path.dirname(os.path.abspath(x.out)), exist_ok=True)
+    print("private check sheet:", FC.write_sheet(out["full_check"], os.path.abspath(x.out)))
     json.dump(out, open(x.out, "w"), indent=1, default=str)
     print("pack:", x.out)
     for r in out["bands"]:   # every occupation, by verdict then name (no top-N cut)

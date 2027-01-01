@@ -157,3 +157,10 @@ When the person asked questions (`--problems`), the run writes **one report** fo
 - Engine source, build and tests live in the AI repo at `tarot-talk/kundli-report/`. Change report wording or layout only in `src/`, and remedies only in the rulebook's Python sources in `tarot-talk/astro-engine/rules/`. Then run `node build.js`, `node test_model.js` (0 sign, house, nakshatra and dasha-lord mismatches) `node content_gate.js` (must print PASS; an intended removal needs `--accept` and a reason in the commit) and `node client_gate.js` (must print PASS). Republish the page from the fresh `dist/` build.
 - The page makes its PDF in the browser (html2canvas and jsPDF) and cuts pages only between cards, rows and blocks. The skill makes its PDF with the repo's `dist/to_pdf.py`.
 - Never edit `dist/kundli_engine.js` by hand and never keep a copy of it anywhere; it is rebuilt on every run.
+
+## All 22 checks (Ashish, 1 Jan 2027)
+
+Every run also works through the 22 checks of `astro-engine/engine/full_check.py` for each life area. No report is written if one is missing.
+The private sheet `<report>.22-checks.md` is saved beside the output: read it before writing, use what bears on each point, and never let a
+reading stand against a clear majority of the checks without saying so. The sheet is for Ashish and Sakshi, never for a client. It names what is
+still needed (the person's past events). The other person's chart is added only when the question is about them.

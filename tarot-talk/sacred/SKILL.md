@@ -69,3 +69,10 @@ What the reviewers caught on the first two charts, so check it yourself first:
 
 After corpus or coded rules change, rebuild the comparison (about 25 seconds) and run the test:
 `python engine/sacred.py --base && python tests/test_sacred.py` in `tarot-talk/astro-engine`. The test fails when the comparison is out of date.
+
+## All 22 checks (Ashish, 1 Jan 2027)
+
+Every run also works through the 22 checks of `astro-engine/engine/full_check.py` for each life area. No report is written if one is missing.
+The private sheet `<report>.22-checks.md` is saved beside the output: read it before writing, use what bears on each point, and never let a
+reading stand against a clear majority of the checks without saying so. The sheet is for Ashish and Sakshi, never for a client. It names what is
+still needed (the person's past events). The other person's chart is added only when the question is about them.

@@ -75,8 +75,14 @@ if (a.date && a.time && place && a.date !== true && a.time !== true) {
   if (a.story && a.story !== true) args.push("--story", a.story);    // private file of the client's life events, outside the repo
   // the v5 layer (summary windows, KP check, muhurta, book remedies...) is printed only by the complete report without questions
   if ((a.scope && a.scope !== "complete") || (a.problems && a.problems !== true)) args.push("--no-deep");
+  if (a.out && a.out !== true) args.push("--sheet-for", path.resolve(a.out));
   try { pack = JSON.parse(require("child_process").execFileSync("python3", args, { encoding: "utf8", maxBuffer: 64 << 20 })); }
-  catch (e) { console.error("Note: the deep chart pack failed (" + String(e.message).split("\n")[0] + "); the simple chart chapters are used."); }
+  catch (e) { console.error("The deep chart pack failed (" + String(e.message).split("\n")[0] + "), so the 22 checks did not run. No report."); process.exit(6); }
+  // owner, 1 Jan 2027: all 22 checks (astro-engine/engine/full_check.py) are considered in every report; the table goes to a private sheet, never into the report
+  const fc = pack.full_check;
+  if (!fc || !fc.complete) { console.error("Not all 22 checks ran: " + JSON.stringify(fc ? fc.failed : "no full check") + ". No report."); process.exit(6); }
+  if (fc.sheet) console.error("Private check sheet: " + fc.sheet);
+  delete pack.full_check;
 }
 // --intake: the client's form answers (from intake/intake_to_args.py; kept in /tmp, never in the repo)
 const intake = a.intake && a.intake !== true && fs.existsSync(a.intake) ? JSON.parse(fs.readFileSync(a.intake, "utf8")) : null;

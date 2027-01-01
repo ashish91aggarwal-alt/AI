@@ -208,7 +208,10 @@ def main(argv=None):
         sys.exit("refused: the sacred report never goes inside a git repository (this one is public). Use /mnt/project-files/sacred/<name>/")
     y, m, d = map(int, a.date.split("-")); hh, mm = map(int, a.time.split(":"))
     R = S.read(BirthData(y, m, d, hh, mm, a.tz, a.lat, a.lon), a.today, gender=a.gender)
+    import full_check as FC         # owner, 1 Jan 2027: all 22 checks behind every report
+    fc = FC.require(FC.for_report(BirthData(y, m, d, hh, mm, a.tz, a.lat, a.lon), a.today))
     os.makedirs(a.out, exist_ok=True)
+    print("wrote", FC.write_sheet(fc, os.path.join(a.out, f"Sacred report {a.name}.md")))
     for fn, txt in ((f"Sacred report {a.name} - engine notes.md", report(R, a.name)), (f"Sacred report {a.name} - all rules.md", appendix(R, a.name))):
         with open(os.path.join(a.out, fn), "w") as f:
             f.write(txt)

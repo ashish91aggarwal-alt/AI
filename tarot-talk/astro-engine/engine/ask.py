@@ -433,6 +433,41 @@ def ask(question: str, birth: BirthData | None = None, today: datetime | None = 
         partner: BirthData | None = None, place: tuple | None = None, relation: str | None = None, gender: str | None = None,
         audience: str = "client") -> dict:
     """place = (lat, lon, tz) where the client is now (for prashna, muhurta, today). audience: client | astrologer."""
+    A = _ask(question, birth, today, name=name, partner=partner, place=place, relation=relation, gender=gender, audience=audience)
+    if birth is not None and A["mode"] != "stop":
+        _all_checks(A, birth, today or datetime.now(), partner, place)
+    return A
+
+
+CLASH = ("Some other checks in the chart point the other way, so treat this answer as mixed, not firm.",
+         "कुंडली की कुछ और जाँचें उल्टी दिशा दिखाती हैं, इसलिए इस उत्तर को पक्का नहीं, मिला-जुला मानें।")
+
+
+def _all_checks(A, b, today, partner, place):
+    """owner, 1 Jan 2027: all 22 checks are considered in every question (engine/full_check.py); the other person's chart only
+    when the question is about them. The table is for the astrologer; a client sees one line, and only when a clear majority
+    of the checks goes against the engine's verdict for an area the client may be given a verdict on."""
+    import full_check as FC
+    ar = A.get("areas") or (["marital_harmony"] if A["intent"] == "compatibility" else ["career_job"] if A["intent"] == "career_fit" else [])
+    f = A["full_check"] = FC.for_question(b, today.date().isoformat(), ar, place, partner if A["intent"] == "compatibility" else None)
+    A["used"].append("full_check.for_question [" + ", ".join(f["areas"]) + "] (22 checks)")
+    bad = []
+    if any("summary_engine area " in str(l["src"]) for l in A["lines"]):
+        S = _summary((_bkey(b), today.date().isoformat()))
+        for d, v in f["areas"].items():
+            row = _area_row(S, d) or {}
+            v_hit = "final" in row and FC.clash(v, row["final"])
+            f["areas"][d] = dict(v, clash=v_hit)
+            if v_hit and (A["audience"] == "astrologer" or _rule(d) == "gates"):
+                bad.append(d)
+    if bad:
+        A["lines"].append({"en": CLASH[0], "hi": CLASH[1], "src": "full_check.clash " + ", ".join(bad)})
+        A["text"] = to_text(A)
+    if A["audience"] == "astrologer":
+        A["text"] += "\n\n" + "\n".join(FC.to_md(v) for v in f["areas"].values())
+
+
+def _ask(question, birth, today, *, name, partner, place, relation, gender, audience) -> dict:
     question = (question or "").strip()[:2000]
     today = today or datetime.now()
     tiso = today.date().isoformat()
