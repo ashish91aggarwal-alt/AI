@@ -134,3 +134,7 @@
 - **Delusional-lover one-liner** (Source: https://www.instagram.com/reel/DhSG6BoSQK4/, 230K; https://www.instagram.com/reel/DhXKuG0CLns/, 4.8M): one static shot + one funny/relatable love line on an upbeat or soft romantic song; rashi version for Tarot Talk. Status: candidate. For: tarot-talk, hindi-romance.
 - **Two cards at the lens, 24–48 h prediction** (Source: https://www.instagram.com/reel/DhZxF2oCbia/, 471K, 523x): reader holds two cards to camera, save-and-watch hook, pinned-comment detail. Status: candidate. For: tarot-talk.
 - **Deity art cut with own selfie** (Source: https://www.instagram.com/reel/DhP7EZjIUDe/, 3.8M): AI Radha-Krishna stills alternating with the creator's photos on Der Na Ho Jaye Kahi. Status: candidate. For: tarot-talk.
+
+## Quality notes: mood-contrast overlay (2027-01-01)
+- A stand-in figure cannot sell a mood switch; keep both halves equally bright (as in the ref) and let the face carry it. Grade-only mood swaps score low.
+- Tape-stop (slow pitch drop over 0.3 s) at the cut keeps the upbeat track from ending abruptly (audio-rules).

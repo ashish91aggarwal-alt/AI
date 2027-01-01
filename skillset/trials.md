@@ -703,3 +703,4 @@ Preview: ready (2026-12-20, first 15 s from stills; gap: needs night temple clip
 - Ddi2s5XuiQ4 'Floating chat bubble: ex's message twist': preview ready 2026-12-23 (tarot-talk/previews/Ddi2s5XuiQ4), overlay only, score 4/4/4/4/4/4/4; needs Sakshi's selfie take.
 - DglTF87SunY 'He ended up changing you' countdown list: preview ready 2026-12-24 (tarot-talk/previews/DglTF87SunY), score 4/2/3/4/4/3/3; needs Sakshi's prayer clip as background.
 - DemTDbUILgs 'Calm pond + one-line truth (Machli bholi thi)': preview ready 2026-12-26 (tarot-talk/previews/DemTDbUILgs), score 5/3/4/4/2/3/3 (v1; v2 warmer); needs pond clip with leaves at the edge.
+- DghwM7JuY2F 'When someone hurts me / when I hurt someone' (water rashis): preview ready 2027-01-01 (tarot-talk/previews/DghwM7JuY2F), overlay only, score 5/2/2/4/2/4/2; needs Sakshi's two takes in the daylight studio.
