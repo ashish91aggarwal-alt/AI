@@ -138,3 +138,10 @@
 ## Quality notes: mood-contrast overlay (2027-01-01)
 - A stand-in figure cannot sell a mood switch; keep both halves equally bright (as in the ref) and let the face carry it. Grade-only mood swaps score low.
 - Tape-stop (slow pitch drop over 0.3 s) at the cut keeps the upbeat track from ending abruptly (audio-rules).
+
+## Quality notes (2027-01-02 preview DeZJsD8MK0Z, infographic cards)
+- Devanagari font that downloads in the cloud: Mukta (raw.githubusercontent.com/google/fonts/main/ofl/mukta/), embedded as base64 @font-face in Playwright HTML.
+- GBIF CC0 photos: 429 after ~9 searches in a row; sleep 4 s between species queries. Skip photos with a burned-in © watermark even if tagged CC0.
+- Infographic cards: cream panel on a warm saffron-maroon grade scored better than navy (grade 2→3); to reach 4, put a blurred real temple/marigold photo behind the panel.
+- Title: break lines by hand (`<br>`) so no word is orphaned; photo rings 360 px (3 rows) / 265 px (4 rows) fill the card.
+- Card transition: xfade slideup 0.2 s + gblur sigmaV=40 only over the transition window reads like the source's blur scroll.
