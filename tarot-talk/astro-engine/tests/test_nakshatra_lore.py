@@ -480,5 +480,63 @@ check("weak planet in a helping house gives half", [x["half"] for x in _pl] == [
 check("held period lines stay held", all(not x["held"] for p in _YP.HALF_GOOD for x in _YP.period_lines(p, 13)) and any(x["held"] for x in _YP.period_lines("Venus", 13, include_held=True)))
 check("no death, birth, marriage or illness line is shown", not [i for i, r in _h7.items() if r["advise"] and i.endswith("_g") and __import__("re").search(r"\bdeath|child|wife|women|illness|disease|enem|good health|robber|daughter", r["content"])])
 
+# 2 Jan 2027: Hayanaratna 8 (month and day charts)
+import month_day as _MD
+from datetime import datetime as _DT
+# the text's example, p.909-921: born Saturday 2 July 1616, 34;33 ghatis after sunrise at Ajmer, Sagittarius rising, Moon in Dhanishtha; 33rd year from
+# Thursday 51;15 ghatis (about 1:41 on 3 July 1648 by local time, p.919), second month from Monday 23;49 ghatis: 31.54 days later
+_sh = _BD(1616, 7, 2, 19, 10, 4.975, 26.45, 74.64)
+_d1, _d31 = _MD.day_entry(_sh, 1648, 1), _MD.day_entry(_sh, 1648, 31)
+_sv = _AN.vedic_chart(_sh)
+check("Shah Shuja birth chart", _sv["lagna"]["sign"] == "Sagittarius" and next(p for p in _sv["planets"] if p["name"] == "Moon")["nakshatra_no"] == 23)
+check("Shah Shuja year start", abs((_DT.fromisoformat(_d1["entry_local"]) - _DT(1648, 7, 3, 1, 41)).total_seconds()) < 3 * 3600, _d1["entry_local"])
+check("Shah Shuja second month", abs((_DT.fromisoformat(_d31["entry_local"]) - _DT.fromisoformat(_d1["entry_local"])).total_seconds() / 86400 - 31.54) < 0.2)
+_sun = lambda v: next(p["longitude"] for p in v["planets"] if p["name"] == "Sun")
+check("day chart: Sun one degree on", abs((_sun(_MD.day_entry(_b, 2026, 101)["chart"]) - _sun(_MD.day_entry(_b, 2026, 1)["chart"])) % 360 - 100) < 0.01)
+check("month start is day 30m + 1", all(_MD.day_entry(_b, 2026, 30 * (m - 1) + 1)["entry_local"][:13] == _TM.masa_pravesh(_b, 2026, m)["entry_local"][:13] for m in (1, 2, 7, 12)))
+_ml = {w: _MD.month_lord(_b, 2026, 2, w) for w in ("varsha_tantra", "yadava", "lagna", "ninth")}
+check("month lord candidates", len(_ml["varsha_tantra"]["candidates"]) == 6 and set(_ml["varsha_tantra"]["candidates"]) - set(_ml["yadava"]["candidates"]) == {"birth_lagna_lord"}
+      and all(x["lord"] in x["candidates"].values() for x in _ml.values()))
+_dl = _MD.day_lord(_b, 2026, 300)
+check("day lord has seven candidates", len(_dl["candidates"]) == 7 and _dl["lord"] in _dl["candidates"].values())
+# p.951-953: Aries haddas 6, 6, 8, 5, 5; inside Jupiter's six days Jupiter, Saturn, Mercury, Ketu, Venus, Sun; inside Venus's Venus, Sun, Moon, Mars, Rahu, Jupiter
+_mh = _MD.month_haddas(0)
+check("month haddas example", [(x["planet"], x["days"]) for x in _mh] == [("Jupiter", 6), ("Venus", 6), ("Mercury", 8), ("Mars", 5), ("Saturn", 5)]
+      and _mh[0]["subs"] == ["Jupiter", "Saturn", "Mercury", "Ketu", "Venus", "Sun"] and _mh[1]["subs"] == ["Venus", "Sun", "Moon", "Mars", "Rahu", "Jupiter"])
+check("month haddas fill 30 days", all(sum(x["days"] for x in _MD.month_haddas(s)) == 30 for s in range(12)))
+check("sub-period tone", [_MD.sub_tone(*x) for x in (("Jupiter", "Venus"), ("Jupiter", "Saturn"), ("Saturn", "Jupiter"), ("Mars", "Saturn"))] == ["good", "hard", "hard", "hard"])
+# p.967: remainders 1, 6, 9, 2, 4, 8, 7, 3, 5 for Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rahu, Ketu; same star = 1, so 4 + tithi + weekday
+check("day period remainders", [_MD.day_period(5, 5, t, 1) for t in (5, 1, 4, 6, 8, 3, 2, 7, 9)] == ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"])
+_ms = lambda m, asc=5, **k: _MD.moon_state(_yc(asc, Moon=m, Sun=m - 20), **k)
+check("moon states", [_ms(60 + x)["no"] for x in (0, 2.4, 2.5, 29.9)] == [1, 1, 2, 12] and _ms(60 + 8)["state"] == "victory")
+check("moon state turned in the eighth", (lambda x: x["turned"] and x["tone"] == "hard" and x["state"] == "love")(_ms(224, 5)) and _ms(74, 5, birth_moon=220.0)["turned"])
+check("hard state softened in a benefic's ninth-part", _ms(218, 5)["turned"] and _ms(218, 5)["softened"] and _ms(218, 5)["tone"] == "good")
+_h8 = {r["id"]: r for r in json.load(open(os.path.join(ROOT, "rules", "corpus", "hayanaratna.json")))["rules"] if r["ref"].startswith("Hayanaratna 8.")}
+check("chapter 8: no death, birth, wife, illness or enemy line is shown", not [i for i, r in _h8.items() if r["advise"] and __import__("re").search(r"\bdeath|child|wife|wives|illness|disease|enem|good health|robber|hunt|prostitut|women|woman|wedding|\bson\b|lovemaking|verse|gloss|uncertain", r["content"])])
+check("sixth and twelfth only when asked", not _ms(155, 5)["turned"] and _ms(155, 5, wide=True)["turned"])
+# ninth-part links: Aries 5 rising (ninth-part Taurus, Venus); lagna lord Mars at Aries 1 (ninth-part Aries, Mars): X Mars, Y Venus for the 1st
+_nl = lambda **k: _MD.ninth_part_links(_yc(5, **{**dict(Mars=1, Venus=121, Moon=61), **k}))[1]
+check("ninth-part link good", _nl() == {"lords": ("Mars", "Venus"), "state": "good"})
+check("ninth-part link hard", _nl(Venus=91, Moon=181)["state"] == "hard" and _nl(Venus=31)["state"] is None and _nl(Moon=31)["state"] is None)
+# 1st house by its own two lords: Y Venus (ninth-part of the lagna), Z Mars (ninth-part Mars stands in)
+_ol = lambda **k: _MD.own_lord_links(_yc(5, **{**dict(Mars=1, Venus=121, Moon=61), **k}))[1]["state"]
+check("own lords", _ol() == "good" and _ol(Venus=91, Moon=181) == "hard" and _ol(Venus=2, Moon=92) == "hard" and _ol(Venus=2, Moon=3) is None)
+_lp2 = _MD.lords_placed(_yc(5, Mars=155, Saturn=160, Jupiter=125, Sun=125, Venus=215, Moon=40, Mercury=65), {"lagna": "Mars", "month": "Jupiter", "year": "Venus", "muntha": "Sun"})
+_lpc = _yc(5, Mars=155, Saturn=65, Jupiter=125, Sun=125, Venus=130, Moon=40, Mercury=100)      # Mars in the 6th, Saturn sees it from the 3rd by a square
+check("main lords placed", [_lp2[k]["state"] for k in ("lagna", "month", "year")] == ["hard", "good if strong", "hard"] and _lp2["lagna"]["house"] == 6 and _lp2["muntha"]["state"] is None)
+check("main lords: day rule wants joining, month rule strength", _MD.lords_placed(_lpc, {"year": "Mars"})["year"]["state"] == "hard" and _MD.lords_placed(_lpc, {"year": "Mars"}, day=True)["year"]["state"] is None
+      and _MD.lords_placed(_lpc, {"month": "Jupiter"}, {"month": True})["month"]["state"] == "good" and _MD.lords_placed(_lpc, {"month": "Jupiter"}, {"month": False})["month"]["state"] is None)
+check("the Moon as a house's ninth-part lord", _MD.ninth_part_links(_yc(11, Mars=1, Moon=121))[1] == {"lords": ("Mars", "Moon"), "state": "good"})
+def _bs(back, front, retro=(), asc=5, **k):
+    v = _yc(asc, **{**dict.fromkeys(("Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"), 125), **{p: 335 for p in back}, **{p: 35 for p in front}})
+    for p in v["planets"]: p["retrograde"] = p["name"] in retro
+    return _MD.besieged(v, **k)
+check("hemmed in", _bs(("Mars",), ("Saturn",), ("Saturn",)) == "malefics" and _bs(("Mars",), ("Saturn",)) is None and _bs(("Mars",), ("Saturn",), ("Mars", "Saturn")) is None)
+check("hemming in cancelled", _bs(("Mars", "Jupiter"), ("Saturn", "Moon"), ("Saturn",)) is None and _bs(("Mars", "Jupiter"), ("Saturn",), ("Saturn",)) == "malefics")
+check("hemmed in by degree", _bs(("Mars",), ("Saturn",), ("Saturn",), same_degree=True) == "malefics" and _bs(("Mars",), ("Saturn",), ("Saturn",), asc=9, same_degree=True) is None)
+check("hemmed in by benefics", _bs(("Venus",), ("Jupiter",), ("Jupiter",)) == "benefics")
+_vt = _MD.house_lines(_MD.day_entry(_b, 2026, 31)["chart"], True)
+check("three house lists in a month chart", {i["id"].split("_")[3] for i in _vt} == {"vt", "pk", "mn"} and not any("_vt_" in i["id"] for i in _YH.house_lines(_MD.day_entry(_b, 2026, 31)["chart"], True)))
+
 print("FAIL\n" + "\n".join(fails) if fails else f"nakshatra lore: all checks passed")
 sys.exit(1 if fails else 0)

@@ -1,6 +1,6 @@
 {
  "note": "Teachers are rotated one per day (next_teacher). Add handles freely. 'until' = cursor for older reels; empty = start from newest. A stored 'until' no longer works (vidIQ: cannot jump to a date): list the newest first, then page with the nextUntil of that same session.",
- "next_teacher": 1,
+ "next_teacher": 0,
  "teachers": [
   {
    "handle": "officiallovegautam",
@@ -60,7 +60,7 @@
   },
   {
    "handle": null,
-   "name": "find: a nakshatra or KP teacher with worked charts (one web search, verify handle) (18 Dec: one search found no verifiable handle; skipped, try again; 22 Dec: same again; 24 Dec: same again; 25 and 26 Dec: same again, 7 times; 27 Dec: not searched, waiting for a handle from Ashish; 29 and 31 Dec: skipped the same way)",
+   "name": "find: a nakshatra or KP teacher with worked charts (one web search, verify handle) (18 Dec: one search found no verifiable handle; skipped, try again; 22 Dec: same again; 24 Dec: same again; 25 and 26 Dec: same again, 7 times; 27 Dec: not searched, waiting for a handle from Ashish; 29 and 31 Dec and 2 Jan: skipped the same way)",
    "until": "",
    "watched": [],
    "to_watch": []
@@ -105,9 +105,19 @@
    "kind": "build"
   },
   {
-   "topic": "Hayanaratna chapters 8 (months and days, printed pp.885-985), then 1",
+   "topic": "Hayanaratna chapter 1 (fundamentals: signs, planets, casting the year), the last one left",
    "source": "archive.org oapen-20.500.12657-42540 (CC BY 4.0), English on odd pages; in pdftotext output split by form feed, printed page p is item p+14 counted from 0",
    "kind": "learn"
+  },
+  {
+   "topic": "Use engine/month_day.py in the month part of reports: month lord, houses by ninth-part lords, three house lists; first choose between the ways (six or five candidates) and a muntha that moves through the months, and check on random charts how often the lists disagree",
+   "source": "Hayanaratna 8.4-8.7; engine/month_day.py; engine/report_pack.py masa, engine/ask.py _year_months",
+   "kind": "build"
+  },
+  {
+   "topic": "Planets in the ninth-parts of the houses (month and day charts): settle what 'ninth-part of a house' means, then a condition word so the 8.5 and 8.8 lists can be evaluated",
+   "source": "Hayanaratna 8.5, 8.8 and the editor's note on p.959; rules/coded/hayanaratna.json needs fields",
+   "kind": "build"
   },
   {
    "topic": "Use the full saham table and saham strength in the year part of reports: Hayanaratna 4.6 says weigh a saham in the birth chart first and read only the strong ones; today reports use the house of 17 points only",
