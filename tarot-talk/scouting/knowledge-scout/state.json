@@ -317,6 +317,24 @@
    "build": "New engine/year_periods.py: mudda with balance, Mahadeva, Balarama, aspect, hour, hadda and natural periods, which system to use, result lines; not used in reports yet. annual.py mudda_dasha: dates stretched to the calendar year (the last five days before a birthday had no period), way='balance' as a fallback",
    "checks": "The text's own examples come out right for the patyayini, aspect, hour, hadda, natural, mudda and Balarama periods, and its hadda table for all twelve signs",
    "note": "vidIQ balance 2998 before the run. Checker (30 points) fixed; kept: the engine's whole first mudda period leads and the text's balance is the fallback (Ashish's 16 Dec rule), queued for a decision; house periods of 7.3 not coded. Mudda dates in reports move by up to five days."
+  },
+  {
+   "date": "2027-01-02",
+   "by": "daily",
+   "teacher": null,
+   "vidiq_credits": 0,
+   "reels_watched": 0,
+   "claims": 0,
+   "adopted": 7,
+   "known": 0,
+   "rejected": 0,
+   "remedies_to_remedy_scout": 0,
+   "topic": "corpus: Hayanaratna ch.8 (month and day charts): 426 rules in hayanaratna.json, 213 advise true, all coded; 41 as live conditions (Varsha Tantra's planet-in-house list), the rest methods, 293 of them waiting for condition words",
+   "coverage_before": "86% (876/1017)",
+   "coverage_after": "86% (877/1017)",
+   "build": "New engine/month_day.py: day chart, month lord (four ways), day lord, houses by ninth-part lords, main lords' places, month hadda periods, planet of a day, twelve Moon states, hemming in; not used in reports yet. year_houses.house_lines takes a third book",
+   "checks": "The text's example (Shah Shuja, 1616): birth chart matches, year start within 2 hours and second month within 4 hours of the book's old Sun tables. 60 random month charts: ninth-part links good in 24% of houses, hard in 6%; own-lord links good 18%, hard 12%",
+   "note": "Teacher slot 1 has no handle, so no reels and no credits; next_teacher back to 0. Checker (24 points) fixed; kept: the year's muntha sign in month charts, and the year lord's tie rules for month and day lords, both written in the docstring."
   }
  ]
 }

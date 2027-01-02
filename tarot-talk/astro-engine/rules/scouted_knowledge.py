@@ -147,6 +147,21 @@ ADOPTED = [
   "Hayanaratna 7.1 and 7.5, p.747-753, 801", "text reading", "engine/annual.py mudda_dasha SOLAR_DAY"),
  ("hayanaratna_ch7", "A", "Hayanaratna chapter 7, the periods inside the year, read in full: what each planet's period gives at four strengths (two books) and its sub-periods in three systems; hard, health, birth, marriage and rival halves are held back",
   "Hayanaratna 7.1-7.11 (Gansten 2020, CC BY 4.0)", "corpus reading", "rules/corpus/hayanaratna.json, rules/coded/hayanaratna.json, engine/year_periods.py period_lines"),
+ # 2 Jan 2027 daily run
+ ("month_and_day_lord", "A", "A month has its own lord: the strongest of six lords (month lagna, muntha, birth lagna, triplicity, Sun's or Moon's sign, year lagna) that sees the month's lagna; a day has seven candidates; other authors take five, or simply the lagna's lord, or the stronger of two ninth-part lords; we use the year's muntha sign and borrow the year lord's tie rules",
+  "Varsha Tantra 18.3-6 and 18.17, Yadava 15.5, Tajikabhushana 15, in Hayanaratna 8.4 and 8.9, p.923-925, 963 (Gansten 2020)", "text reading", "engine/month_day.py month_lord, day_lord; not in reports yet"),
+ ("day_chart", "A", "Each day of a year has its own chart, cast when the Sun has moved one more degree on from its birth place",
+  "Hayanaratna 8.2 (Tajikamuktavali-tippani 2.12-13) and 8.8 (Vamana); Samjna Tantra 3.69-71; the text's own example comes out within the limits of its old Sun tables", "text reading", "engine/month_day.py day_entry"),
+ ("month_by_ninth_part_lords", "B", "A house does well in a month when the lord of the ninth-part the lagna lord stands in and the Moon are both in friendly aspect to, or joined with, the lord of that house's ninth-part; strain when both are hostile. A second way sets the house's ninth-part lord against the ninth-part lord of the house's own lord, with the Moon seeing both",
+  "Balabhadra's rule from Vamana, and Varsha Tantra 18.9, Hayanaratna 8.4, p.927-931; taking the house's ninth-part at the lagna's degree is our reading", "text reading", "engine/month_day.py ninth_part_links, own_lord_links"),
+ ("month_hadda_periods", "A", "A month's periods run by the haddas of its lagna sign, one day to a degree; some take the stronger of the lagna sign and the muntha sign",
+  "Romaka through Yadava 15.7-8, and Varsha Tantra 18.14, Hayanaratna 8.7, p.951-953; the one-day sub-periods are Balabhadra's and the editor doubts them", "text reading", "engine/month_day.py month_haddas, sub_tone; not tested as timing"),
+ ("moon_twelve_states_day", "A", "On a day chart the Moon passes twelve states of two and a half degrees in each sign, from going abroad to stable; they turn round when it is eighth from the lagna or the birth Moon, and a hard one is softened in a benefic's ninth-part",
+  "Varsha Tantra 18.30-33, Tajikasara 386, Vamana, Hayanaratna 8.11, p.969", "text reading", "engine/month_day.py moon_state"),
+ ("hemming_in_by_motion", "A", "In a year, month or day chart the lagna is hemmed in only when the planet behind it moves forward and the one ahead is retrograde; it is cancelled when the Moon or a benefic is ahead and Jupiter behind; Garga also asks for the same degree",
+  "Vasishtha Samhita 32.43, Garga and Badarayana in Hayanaratna 8.9, p.963-965", "text reading", "engine/month_day.py besieged (use for other houses is our extension); the birth-chart kartari rules are left as they are"),
+ ("hayanaratna_ch8", "A", "Hayanaratna chapter 8, month and day charts, read in full: month lords, planets in ninth-parts and houses, periods in a month and a day, meals and dreams; death, illness, birth, marriage, rivals, hunting and caste lines are held back",
+  "Hayanaratna 8.1-8.15 (Gansten 2020, CC BY 4.0)", "corpus reading", "rules/corpus/hayanaratna.json, rules/coded/hayanaratna.json, engine/month_day.py"),
 ]
 
 # Already in the engine before scouting (counted, nothing to add)

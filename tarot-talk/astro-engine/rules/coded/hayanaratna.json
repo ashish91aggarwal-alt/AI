@@ -57,6 +57,27 @@
    "client": false,
    "en": "Gains",
    "hi": "लाभ"
+  },
+  "fear_of_king": {
+   "theme": "status",
+   "tone": "-",
+   "client": false,
+   "en": "Trouble or fear from authority.",
+   "hi": "शासन या अधिकारी से भय/परेशानी।"
+  },
+  "false_accusation": {
+   "theme": "status",
+   "tone": "-",
+   "client": false,
+   "en": "Faces blame or false accusations.",
+   "hi": "झूठे आरोप।"
+  },
+  "travel": {
+   "theme": "other",
+   "tone": "+",
+   "client": false,
+   "en": "Travel",
+   "hi": "Travel"
   }
  },
  "entries": {
@@ -27856,6 +27877,5914 @@
     }
    ],
    "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_1_1": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:masa_pravesh",
+   "status": "partial",
+   "topic": "month charts are cast, results only by muntha house",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_1_2": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "engine uses the ephemeris",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_1_3": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "engine uses the ephemeris",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_1_4": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "engine uses the ephemeris",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_1_5": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "engine uses the ephemeris",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_1_6": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "engine uses the ephemeris",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_1_7": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "engine uses the ephemeris",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_2_1": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "engine uses the ephemeris",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_2_2": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "engine uses the ephemeris",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_2_3": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "engine uses the ephemeris",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_2_4": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "engine uses the ephemeris",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_2_5": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "engine uses the ephemeris",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_2_6": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:solar_return",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_2_7": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_2_8": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "engine solves for the Sun's place directly",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_2_9": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "engine solves for the Sun's place directly",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_2_10": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "engine uses the ephemeris",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_2_11": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "engine uses the calendar",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_2_12": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_2_13": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "results of a day chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_2_14": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "periods counted from the lagna's star",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_1": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:month_lord",
+   "status": "partial",
+   "topic": "built, with the year's muntha sign instead of a moving muntha",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_2": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:month_lord",
+   "status": "partial",
+   "topic": "built for the month; for the day it is only one of the candidates",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_3": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:month_lord",
+   "status": "not_built",
+   "needs": "month lord results by strength and house",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_4": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:month_lord",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_5": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:month_lord",
+   "status": "not_built",
+   "needs": "the two ninth-part lords' friendship or aspect alone, without the Moon",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_6": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:month_lord",
+   "status": "not_built",
+   "needs": "the two ninth-part lords' friendship or aspect alone, without the Moon",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_7": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:month_lord",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_8": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:month_lord",
+   "status": "not_built",
+   "needs": "month lord is the Sun",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_9": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:month_lord",
+   "status": "not_built",
+   "needs": "month lord is the Sun",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_10": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:month_lord",
+   "status": "not_built",
+   "needs": "month lord is the Moon",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "religious",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_11": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:month_lord",
+   "status": "not_built",
+   "needs": "month lord is Mars",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "gains_from_property",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_12": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:month_lord",
+   "status": "not_built",
+   "needs": "month lord is Mars",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_13": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:month_lord",
+   "status": "not_built",
+   "needs": "month lord is Mercury",
+   "traits": [
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "writing_skill",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_14": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:month_lord",
+   "status": "not_built",
+   "needs": "month lord is Mercury",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_15": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:month_lord",
+   "status": "not_built",
+   "needs": "month lord is Jupiter",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_fine_things",
+     "tone": "+"
+    },
+    {
+     "key": "writing_skill",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_16": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:month_lord",
+   "status": "not_built",
+   "needs": "month lord is Venus",
+   "traits": [
+    {
+     "key": "close_to_family",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "modest",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_17": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:month_lord",
+   "status": "not_built",
+   "needs": "month lord is Venus",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_18": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:month_lord",
+   "status": "not_built",
+   "needs": "month lord is Saturn",
+   "traits": [
+    {
+     "key": "loves_nature",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "fortunate",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_19": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:month_lord",
+   "status": "not_built",
+   "needs": "month lord results scaled by strength",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_20": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "the two lords' aspect with the Moon's, and their friendship",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_21": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "the two lords' aspect with the Moon's",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_22": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "ninth-part lord burnt or fallen",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_23": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "ninth-part lords burnt or fallen",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_24": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "ninth-part lord with a malefic",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_25": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "the engine never reads death",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_26": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "the engine uses the lagna lord's ninth-part lord for every house",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_27": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "the engine uses the lagna lord's ninth-part lord for every house",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_28": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "partial",
+   "topic": "built with the Moon's aspect added (Balabhadra's rule)",
+   "traits": [
+    {
+     "key": "close_to_siblings",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_29": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "partial",
+   "topic": "built with the Moon's aspect added (Balabhadra's rule)",
+   "traits": [
+    {
+     "key": "many_friends",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_30": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "partial",
+   "topic": "built with the Moon's aspect added (Balabhadra's rule)",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_31": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "partial",
+   "topic": "built with the Moon's aspect added (Balabhadra's rule)",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_32": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "partial",
+   "topic": "built with the Moon's aspect added (Balabhadra's rule)",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_33": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "ninth-part lord of the eighth lord",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_34": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "ninth-part lord of a house lord",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_35": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "ninth-part lord of a house lord",
+   "traits": [
+    {
+     "key": "religious",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_36": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "ninth-part lord of a house lord",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_37": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "ninth-part lord of a house lord",
+   "traits": [
+    {
+     "key": "business_minded",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_38": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "ninth-part lord of a house lord",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_39": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "strength of ninth-part lords",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_40": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_41": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "ninth-part lord risen or exalted",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_42": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "built",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_43": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "ninth-part lord burnt",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_44": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "daily motion of the three planets in the month",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_45": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:own_lord_links",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_46": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:own_lord_links",
+   "status": "built",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_47": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:own_lord_links",
+   "status": "not_built",
+   "needs": "state of ninth-part lords",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_48": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:own_lord_links",
+   "status": "not_built",
+   "needs": "state of ninth-part lords",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_49": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "ninth-part lords of month lord and year lord",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_50": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "ninth-part lords of month lord and year lord",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_51": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:lords_placed",
+   "status": "built",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_52": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:lords_placed",
+   "status": "partial",
+   "topic": "place is read; strength only if the caller passes it",
+   "traits": [
+    {
+     "key": "gains",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "influential",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_53": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:lords_placed",
+   "status": "partial",
+   "topic": "place is read; strength only if the caller passes it",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_54": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:month_lord",
+   "status": "not_built",
+   "needs": "muntha degree and its hadda in the month",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_55": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:lords_placed",
+   "status": "partial",
+   "topic": "lagna lord and year lord are read, the ninth-part lord is not",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_56": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:lords_placed",
+   "status": "partial",
+   "topic": "lagna lord and year lord are read, the ninth-part lord is not",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_57": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:lords_placed",
+   "status": "not_built",
+   "needs": "house of a ninth-part lord",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_58": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "lagna lord with the lagna's ninth-part lord",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_59": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "ninth-part of the month lord",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_60": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "transit of a ninth-part lord",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_61": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "dignity of a ninth-part lord",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_62": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "dignity of a ninth-part lord",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_63": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "lagna lord with the lagna's ninth-part lord in a house",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_64": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "lagna lord with the lagna's ninth-part lord in a house",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_65": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "lagna lord with the lagna's ninth-part lord in a house",
+   "traits": [
+    {
+     "key": "close_to_siblings",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_66": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "lagna lord with the lagna's ninth-part lord in a house",
+   "traits": [
+    {
+     "key": "happy_family",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_67": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "lagna lord with the lagna's ninth-part lord in a house",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_68": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "lagna lord with the lagna's ninth-part lord in a house",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_69": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "lagna lord with the lagna's ninth-part lord in a house",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_70": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "lagna lord with the lagna's ninth-part lord in a house",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_71": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "lagna lord with the lagna's ninth-part lord in a house",
+   "traits": [
+    {
+     "key": "religious",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_72": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "lagna lord with the lagna's ninth-part lord in a house",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_73": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "lagna lord with the lagna's ninth-part lord in a house",
+   "traits": [
+    {
+     "key": "gains",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_74": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "lagna lord with the lagna's ninth-part lord in a house",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_4_75": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "lagna lord with the lagna's ninth-part lord in a house",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_1": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_2": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_3": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_4": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_5": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_6": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_7": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_8": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_9": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_10": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_11": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_12": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_13": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "gains",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_14": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_15": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_16": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "enjoys_comforts",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_17": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_18": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "gains_from_property",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_19": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "close_to_siblings",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_20": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "enjoys_good_food",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_21": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "gains",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_22": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_23": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_24": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_25": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_26": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_27": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "enjoys_fine_things",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_28": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_29": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "the engine never reads death",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_30": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "tenth house in a sign or ninth-part of Jupiter or Venus",
+   "traits": [
+    {
+     "key": "gains_from_property",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_31": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "gains",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_32": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "all planets joining or seeing a house",
+   "traits": [
+    {
+     "key": "enjoys_fine_things",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_33": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "benefics joining or seeing a house in the month chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_34": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "malefics joining or seeing a house in the month chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_35": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_36": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_37": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_38": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_39": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_40": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_41": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "land_and_water_work",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_42": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_43": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_44": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_45": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_46": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_47": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_48": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_49": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_50": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_51": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_52": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_53": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "artistic",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_54": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_55": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_56": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_57": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_58": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_59": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "artistic",
+     "tone": "+"
+    },
+    {
+     "key": "craft_skills",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_60": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "craft_skills",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_61": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_62": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "advisor",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_fine_things",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_63": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_64": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "courageous",
+     "tone": "+"
+    },
+    {
+     "key": "sweet_speech",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_65": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "influential",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_good_food",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_66": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "wise",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_67": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_68": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_69": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_70": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_71": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "generous",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_72": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "influential",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_73": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "gains",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_74": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_75": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "well_liked",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_76": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_77": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_78": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "close_to_siblings",
+     "tone": "+"
+    },
+    {
+     "key": "gains",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_79": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "well_liked",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_80": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_81": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "wise",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_82": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_83": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_84": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_85": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_86": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "influential",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_87": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_88": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "gains",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_89": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_90": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_91": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_92": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_93": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "theft_risk",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_94": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_95": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_96": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_97": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_98": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_99": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_100": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_101": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_102": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "reputation_loss",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_103": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "gains",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_104": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_105": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_106": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_107": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_108": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_109": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_110": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_111": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_112": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_113": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_114": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [
+    {
+     "key": "religious",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_115": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_116": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_117": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_118": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_119": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_120": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "planet in a house's ninth-part, month or day chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_121": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:ninth_part_links",
+   "status": "not_built",
+   "needs": "dignity decides between two results",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_122": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:NINTH_DAYS",
+   "status": "not_built",
+   "needs": "result by ninth-part crossed",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_5_123": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:NINTH_DAYS",
+   "status": "partial",
+   "topic": "kept as a table, not used yet",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_hot_1": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Sun",
+        1
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        1
+       ]
+      },
+      {
+       "in_house": [
+        "Saturn",
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_moon_1h": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      1
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Moon",
+        "Sun"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Mars"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Saturn"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Rahu"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Ketu"
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_moon_1g": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      1
+     ]
+    },
+    {
+     "paksha": "shukla"
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Moon",
+        "Mercury"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Jupiter"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Venus"
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_soft_1": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Jupiter",
+        1
+       ]
+      },
+      {
+       "in_house": [
+        "Mercury",
+        1
+       ]
+      },
+      {
+       "in_house": [
+        "Venus",
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "influential",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_soft_2": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Moon",
+        2
+       ]
+      },
+      {
+       "in_house": [
+        "Mercury",
+        2
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        2
+       ]
+      },
+      {
+       "in_house": [
+        "Venus",
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_comforts",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_hot_2": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Sun",
+        2
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        2
+       ]
+      },
+      {
+       "in_house": [
+        "Saturn",
+        2
+       ]
+      },
+      {
+       "in_house": [
+        "Rahu",
+        2
+       ]
+      },
+      {
+       "in_house": [
+        "Ketu",
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_saturn_2": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      2
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "fear_of_king",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_hot_3": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Sun",
+        3
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        3
+       ]
+      },
+      {
+       "in_house": [
+        "Saturn",
+        3
+       ]
+      },
+      {
+       "in_house": [
+        "Rahu",
+        3
+       ]
+      },
+      {
+       "in_house": [
+        "Ketu",
+        3
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "influential",
+     "tone": "+"
+    },
+    {
+     "key": "gains",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_hot_3s": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "in_house": [
+          "Sun",
+          3
+         ]
+        },
+        {
+         "strong": "Sun"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Mars",
+          3
+         ]
+        },
+        {
+         "strong": "Mars"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Saturn",
+          3
+         ]
+        },
+        {
+         "strong": "Saturn"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "gains_from_property",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_soft_3": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mercury",
+        3
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        3
+       ]
+      },
+      {
+       "in_house": [
+        "Venus",
+        3
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "gains",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_moon_3": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      3
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_moon_4h": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      4
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Moon",
+        "Sun"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Mars"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Saturn"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Rahu"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Ketu"
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_moon_4g": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      4
+     ]
+    },
+    {
+     "paksha": "shukla"
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Moon",
+        "Mercury"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Jupiter"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Venus"
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_soft_4": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mercury",
+        4
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        4
+       ]
+      },
+      {
+       "in_house": [
+        "Venus",
+        4
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_hot_4": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Sun",
+        4
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        4
+       ]
+      },
+      {
+       "in_house": [
+        "Saturn",
+        4
+       ]
+      },
+      {
+       "in_house": [
+        "Rahu",
+        4
+       ]
+      },
+      {
+       "in_house": [
+        "Ketu",
+        4
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_soft_5g": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mercury",
+        5
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        5
+       ]
+      },
+      {
+       "in_house": [
+        "Venus",
+        5
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_soft_5h": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mercury",
+        5
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        5
+       ]
+      },
+      {
+       "in_house": [
+        "Venus",
+        5
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_venus_5": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Venus",
+      5
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_hot_5": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Sun",
+        5
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        5
+       ]
+      },
+      {
+       "in_house": [
+        "Saturn",
+        5
+       ]
+      },
+      {
+       "in_house": [
+        "Rahu",
+        5
+       ]
+      },
+      {
+       "in_house": [
+        "Ketu",
+        5
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "theft_risk",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_hot_6": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Sun",
+        6
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        6
+       ]
+      },
+      {
+       "in_house": [
+        "Saturn",
+        6
+       ]
+      },
+      {
+       "in_house": [
+        "Rahu",
+        6
+       ]
+      },
+      {
+       "in_house": [
+        "Ketu",
+        6
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_mars_6": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      6
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_soft_6": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mercury",
+        6
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        6
+       ]
+      },
+      {
+       "in_house": [
+        "Venus",
+        6
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_moon_6": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      6
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Moon",
+        "Sun"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Mars"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Saturn"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Rahu"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Ketu"
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_moon_7": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      7
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Moon",
+        "Sun"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Mars"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Saturn"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Rahu"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Ketu"
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_hot_7": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Sun",
+        7
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        7
+       ]
+      },
+      {
+       "in_house": [
+        "Saturn",
+        7
+       ]
+      },
+      {
+       "in_house": [
+        "Rahu",
+        7
+       ]
+      },
+      {
+       "in_house": [
+        "Ketu",
+        7
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_soft_7": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mercury",
+        7
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        7
+       ]
+      },
+      {
+       "in_house": [
+        "Venus",
+        7
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "close_to_family",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_moon_8": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      8
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Moon",
+        "Sun"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Mars"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Saturn"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Rahu"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Ketu"
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_hot_8": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Sun",
+        8
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        8
+       ]
+      },
+      {
+       "in_house": [
+        "Saturn",
+        8
+       ]
+      },
+      {
+       "in_house": [
+        "Rahu",
+        8
+       ]
+      },
+      {
+       "in_house": [
+        "Ketu",
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "not": {
+      "in_house": [
+       "Moon",
+       8
+      ]
+     }
+    }
+   ],
+   "chart": "varsha",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_soft_8h": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mercury",
+        8
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        8
+       ]
+      },
+      {
+       "in_house": [
+        "Venus",
+        8
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "reputation_loss",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_1": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:house_lines",
+   "status": "not_built",
+   "needs": "ithasala of a planet in a house",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_hot_9": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mars",
+        9
+       ]
+      },
+      {
+       "in_house": [
+        "Saturn",
+        9
+       ]
+      },
+      {
+       "in_house": [
+        "Rahu",
+        9
+       ]
+      },
+      {
+       "in_house": [
+        "Ketu",
+        9
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_sun_9": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Sun",
+      9
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_soft_9": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mercury",
+        9
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        9
+       ]
+      },
+      {
+       "in_house": [
+        "Venus",
+        9
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_2": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:house_lines",
+   "status": "not_built",
+   "needs": "a second opinion on the same place, kept as a fallback",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_saturn_10": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      10
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_warm_10": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Sun",
+        10
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "determined",
+     "tone": "+"
+    },
+    {
+     "key": "courageous",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_soft_10g": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Moon",
+        10
+       ]
+      },
+      {
+       "in_house": [
+        "Mercury",
+        10
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        10
+       ]
+      },
+      {
+       "in_house": [
+        "Venus",
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_soft_10h": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Moon",
+        10
+       ]
+      },
+      {
+       "in_house": [
+        "Mercury",
+        10
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        10
+       ]
+      },
+      {
+       "in_house": [
+        "Venus",
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_all_11g": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "in_house": [
+          "Sun",
+          11
+         ]
+        },
+        {
+         "not": {
+          "weak": "Sun"
+         }
+        }
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        11
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Mars",
+          11
+         ]
+        },
+        {
+         "not": {
+          "weak": "Mars"
+         }
+        }
+       ]
+      },
+      {
+       "in_house": [
+        "Mercury",
+        11
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        11
+       ]
+      },
+      {
+       "in_house": [
+        "Venus",
+        11
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Saturn",
+          11
+         ]
+        },
+        {
+         "not": {
+          "weak": "Saturn"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "many_friends",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_hot_11": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "in_house": [
+          "Sun",
+          11
+         ]
+        },
+        {
+         "weak": "Sun"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Mars",
+          11
+         ]
+        },
+        {
+         "weak": "Mars"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Saturn",
+          11
+         ]
+        },
+        {
+         "weak": "Saturn"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_3": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:house_lines",
+   "status": "not_built",
+   "needs": "result scaled by strength",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_hot_12": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Sun",
+        12
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        12
+       ]
+      },
+      {
+       "in_house": [
+        "Rahu",
+        12
+       ]
+      },
+      {
+       "in_house": [
+        "Ketu",
+        12
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "eye_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "theft_risk",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_soft_12": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mercury",
+        12
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        12
+       ]
+      },
+      {
+       "in_house": [
+        "Venus",
+        12
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "high_expenses",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_vt_saturn_12": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      12
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_4": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:house_lines",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_6_5": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:house_lines",
+   "status": "not_built",
+   "needs": "compare the year chart's matters with each month chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_7_1": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:month_haddas",
+   "status": "not_built",
+   "needs": "year period systems scaled to a month",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_7_2": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:month_haddas",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_7_3": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:month_haddas",
+   "status": "not_built",
+   "needs": "results by planet nature in a month period",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_7_4": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:month_haddas",
+   "status": "partial",
+   "topic": "the caller chooses the sign",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_7_5": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:month_haddas",
+   "status": "not_built",
+   "needs": "planet sees its own hadda within orb",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_7_6": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:month_haddas",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_7_7": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:month_haddas",
+   "status": "not_built",
+   "needs": "strength of the period lords",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_7_8": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:sub_tone",
+   "status": "built",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "contented",
+     "tone": "+"
+    },
+    {
+     "key": "many_friends",
+     "tone": "+"
+    },
+    {
+     "key": "gains",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_7_9": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:sub_tone",
+   "status": "built",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_7_10": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:sub_tone",
+   "status": "built",
+   "traits": [
+    {
+     "key": "false_accusation",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_7_11": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:sub_tone",
+   "status": "built",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_7_12": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:sub_tone",
+   "status": "built",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_7_13": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:month_haddas",
+   "status": "not_built",
+   "needs": "dignity of the period lord in birth and year charts",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_7_14": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:month_haddas",
+   "status": "not_built",
+   "needs": "dignity of the period lord in birth and year charts",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_7_15": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:month_haddas",
+   "status": "not_built",
+   "needs": "Moon's house in the month chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_7_16": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:month_haddas",
+   "status": "partial",
+   "topic": "muntha house is read in the month chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_1": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_2": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "Moon in a house's ninth-part, day chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_3": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "Moon in a house's ninth-part, day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_4": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "Moon in a house's ninth-part, day chart",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_good_food",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_5": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "Moon in a house's ninth-part, day chart",
+   "traits": [
+    {
+     "key": "close_to_siblings",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_6": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "Moon in a house's ninth-part, day chart",
+   "traits": [
+    {
+     "key": "enjoys_good_food",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_7": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "Moon in a house's ninth-part, day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_8": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "Moon in a house's ninth-part, day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_9": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "Moon in a house's ninth-part, day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_10": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "Moon in a house's ninth-part, day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_11": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "Moon in a house's ninth-part, day chart",
+   "traits": [
+    {
+     "key": "pilgrimage",
+     "tone": "+"
+    },
+    {
+     "key": "religious",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_12": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "Moon in a house's ninth-part, day chart",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_13": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "Moon in a house's ninth-part, day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_14": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "Moon in a house's ninth-part, day chart",
+   "traits": [
+    {
+     "key": "gains",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_15": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "Moon in a house's ninth-part, day chart",
+   "traits": [
+    {
+     "key": "high_expenses",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_16": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "full state of the day's Moon",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_17": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "full state of the day's Moon",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_18": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "planets on a house's ninth-part, day chart",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_19": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "planets on a house's ninth-part, day chart",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_20": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "planets on a house's ninth-part, day chart",
+   "traits": [
+    {
+     "key": "close_to_siblings",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_21": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "planets on a house's ninth-part, day chart",
+   "traits": [
+    {
+     "key": "enjoys_good_food",
+     "tone": "+"
+    },
+    {
+     "key": "close_to_family",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_22": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "planets on a house's ninth-part, day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_23": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "planets on a house's ninth-part, day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_24": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "planets on a house's ninth-part, day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_25": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "planets on a house's ninth-part, day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_26": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "planets on a house's ninth-part, day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_27": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "planets on a house's ninth-part, day chart",
+   "traits": [
+    {
+     "key": "generous",
+     "tone": "+"
+    },
+    {
+     "key": "religious",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_28": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "planets on a house's ninth-part, day chart",
+   "traits": [
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_29": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "planets on a house's ninth-part, day chart",
+   "traits": [
+    {
+     "key": "gains",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_30": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "planets on a house's ninth-part, day chart",
+   "traits": [
+    {
+     "key": "high_expenses",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_31": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "planets on a house's ninth-part, day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_32": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "day chart conditions",
+   "traits": [
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_33": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "day chart conditions",
+   "traits": [
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_34": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "day chart conditions",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_35": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "day chart conditions",
+   "traits": [
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_36": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "day chart conditions",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_37": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "day chart conditions",
+   "traits": [
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "gains",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_38": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "day chart conditions",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_39": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "day chart conditions",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_40": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "day chart conditions",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_41": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "reading advice",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_42": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "partial",
+   "topic": "besieged() reads the lagna or any house",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_43": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "the engine never reads death",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_44": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "the engine never reads death",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_45": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "joining by degree in the day chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_46": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "the engine never reads death or illness",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_8_47": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "order of reading, year then month then day",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_9_1": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_lord",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_9_2": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:lords_placed",
+   "status": "built",
+   "traits": [
+    {
+     "key": "reputation_loss",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_9_3": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:lords_placed",
+   "status": "built",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_9_4": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "planets on a house's ninth-part, day chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_9_5": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "planets on a house's ninth-part, day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_9_6": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:besieged",
+   "status": "not_built",
+   "needs": "malefics in the second and twelfth, day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_9_7": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:besieged",
+   "status": "not_built",
+   "needs": "benefics in the twelfth, day chart",
+   "traits": [
+    {
+     "key": "high_expenses",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_9_8": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:besieged",
+   "status": "built",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_9_9": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:besieged",
+   "status": "built",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_9_10": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:besieged",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_9_11": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:besieged",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_9_12": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:besieged",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_9_13": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "day chart conditions",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_9_14": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "day chart conditions",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_9_15": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "day chart conditions",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_9_16": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "day chart conditions",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_9_17": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "day chart conditions",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_9_18": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "day chart conditions",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_9_19": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "aspect exact within the day",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_9_20": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "planet in the Sun's degree, day chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_10_1": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_period",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_10_2": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_period",
+   "status": "partial",
+   "topic": "the planet of the day is found, its result is not given",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_10_3": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_period",
+   "status": "partial",
+   "topic": "the planet of the day is found, its result is not given",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_10_4": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_period",
+   "status": "partial",
+   "topic": "the planet of the day is found, its result is not given",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_good_food",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_10_5": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_period",
+   "status": "partial",
+   "topic": "the planet of the day is found, its result is not given",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_10_6": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_period",
+   "status": "partial",
+   "topic": "the planet of the day is found, its result is not given",
+   "traits": [
+    {
+     "key": "enjoys_good_food",
+     "tone": "+"
+    },
+    {
+     "key": "many_friends",
+     "tone": "+"
+    },
+    {
+     "key": "playful",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_10_7": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_period",
+   "status": "partial",
+   "topic": "the planet of the day is found, its result is not given",
+   "traits": [
+    {
+     "key": "enjoys_good_food",
+     "tone": "+"
+    },
+    {
+     "key": "gains_through_friends",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "gains_from_travel",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_10_8": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_period",
+   "status": "partial",
+   "topic": "the planet of the day is found, its result is not given",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_good_food",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_10_9": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_period",
+   "status": "partial",
+   "topic": "the planet of the day is found, its result is not given",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_10_10": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_period",
+   "status": "partial",
+   "topic": "the planet of the day is found, its result is not given",
+   "traits": [
+    {
+     "key": "fear_of_king",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_10_11": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_period",
+   "status": "partial",
+   "topic": "the planet of the day is found, its result is not given",
+   "traits": [
+    {
+     "key": "fear_of_king",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_11_1": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:moon_state",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_11_2": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:moon_state",
+   "status": "built",
+   "traits": [
+    {
+     "key": "travel",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_11_3": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:moon_state",
+   "status": "built",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_11_4": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:moon_state",
+   "status": "built",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_11_5": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:moon_state",
+   "status": "built",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_11_6": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:moon_state",
+   "status": "built",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_11_7": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:moon_state",
+   "status": "built",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_11_8": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:moon_state",
+   "status": "built",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "playful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_11_9": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:moon_state",
+   "status": "built",
+   "traits": [
+    {
+     "key": "low_energy",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_11_10": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:moon_state",
+   "status": "built",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_11_11": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:moon_state",
+   "status": "built",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_11_12": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:moon_state",
+   "status": "built",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_11_13": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:moon_state",
+   "status": "built",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_11_14": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:moon_state",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_11_15": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:moon_state",
+   "status": "built",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_12_1": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "meal reading of the day chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_12_2": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "meal reading of the day chart",
+   "traits": [
+    {
+     "key": "enjoys_good_food",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_12_3": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "meal reading of the day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_12_4": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "meal reading of the day chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_12_5": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "meal reading of the day chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_12_6": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "meal reading of the day chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_12_7": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "meal reading of the day chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_12_8": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "meal reading of the day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_12_9": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "meal reading of the day chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_12_10": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "meal reading of the day chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_12_11": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "meal reading of the day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_12_12": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "meal reading of the day chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_12_13": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "meal reading of the day chart",
+   "traits": [
+    {
+     "key": "enjoys_good_food",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_12_14": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "meal reading of the day chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_12_15": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "meal reading of the day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_12_16": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "meal reading of the day chart",
+   "traits": [
+    {
+     "key": "enjoys_good_food",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_12_17": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "meal reading of the day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_12_18": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "meal reading of the day chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_12_19": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "meal reading of the day chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_12_20": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "meal reading of the day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_12_21": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "meal reading of the day chart",
+   "traits": [
+    {
+     "key": "enjoys_good_food",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_12_22": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "meal reading of the day chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_12_23": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "meal reading of the day chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_12_24": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "meal reading of the day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_12_25": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "meal reading of the day chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_13_1": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "hunt reading, kept for completeness",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_13_2": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "hunt reading, kept for completeness",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_13_3": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "hunt reading, kept for completeness",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_13_4": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "hunt reading, kept for completeness",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_13_5": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "hunt reading, kept for completeness",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_13_6": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "hunt reading, kept for completeness",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_13_7": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "hunt reading, kept for completeness",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_13_8": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "hunt reading, kept for completeness",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_13_9": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "hunt reading, kept for completeness",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_13_10": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "hunt reading, kept for completeness",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_13_11": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "hunt reading, kept for completeness",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_13_12": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "hunt reading, kept for completeness",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_13_13": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "hunt reading, kept for completeness",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_14_1": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "dream reading of the day chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_14_2": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "dream reading of the day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_14_3": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "dream reading of the day chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_14_4": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "dream reading of the day chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_14_5": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "dream reading of the day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_14_6": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "dream reading of the day chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_14_7": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "dream reading of the day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_14_8": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "dream reading of the day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_14_9": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "dream reading of the day chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_14_10": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "dream reading of the day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_14_11": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "dream reading of the day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_14_12": {
+   "domain": "method",
+   "maps_to": "engine/month_day.py:day_entry",
+   "status": "not_built",
+   "needs": "dream reading of the day chart",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "hayanaratna_8_15_1": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:year_view",
+   "status": "partial",
+   "topic": "year part of reports has most of these",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "hayanaratna_8_15_2": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py:masa_all",
+   "status": "partial",
+   "topic": "month charts are cast; month lord and periods are now in month_day.py",
+   "traits": [],
+   "advisable": true,
    "weight": 1.0
   }
  }

@@ -51,8 +51,9 @@ def house_state(vc: dict, house: int) -> dict:
             "lord_lowers_from": lowers, "rule": "Hayanaratna 6.1, p.557-563", "tier": "A"}
 
 
-def house_lines(vc: dict, include_held: bool = False) -> list:
-    """planet-in-house lines that hold in this year chart, both books. Held-back lines (health, birth, enemies, hard results)
+def house_lines(vc: dict, include_held: bool = False, books: tuple = ("pk", "mn")) -> list:
+    """planet-in-house lines that hold in this year chart, both books; a third, "vt" (Varsha Tantra 17.50-61, in Hayanaratna 8.6), can be
+    asked for, and the text allows all three in a month chart. Held-back lines (health, birth, enemies, hard results)
     only with include_held, for private reading."""
     import json, os
     import coded_eval as ce
@@ -65,7 +66,7 @@ def house_lines(vc: dict, include_held: bool = False) -> list:
     c = ce.FullChart.from_vedic(vc)
     out = []
     for r in json.load(open(os.path.join(root, "corpus", "hayanaratna.json"), encoding="utf-8"))["rules"]:
-        if "_pk_" not in r["id"] and "_mn_" not in r["id"]:
+        if not any(f"_{k}_" in r["id"] for k in books):
             continue
         held = not r["advise"] or bool(gate_hits(r))
         if held and not include_held:
